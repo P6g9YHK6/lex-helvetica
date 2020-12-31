@@ -3,19 +3,19 @@ sr: "101"
 title: "Bundesverfassung der Schweizerischen Eidgenossenschaft vom 18. April 1999"
 short: "BV"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20200101/de"
-version_date: "2020-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20210101/de"
+version_date: "2021-01-01"
 type: "Bundesbeschluss der dem obligatorschen Referendum untersteht"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
-source_format: "doc"
+source_format: "xml"
 ---
 
-# Bundesverfassung <br>der Schweizerischen Eidgenossenschaft
+# Bundesverfassung der Schweizerischen Eidgenossenschaft
 
-vom 18. April 1999 (Stand am 1. Januar 2020)
+vom 18. April 1999 (Stand am 1. Januar 2021)
 
-## Präambel
+**Präambel**
 
 Im Namen Gottes des Allmächtigen!
 
@@ -31,9 +31,9 @@ im Bewusstsein der gemeinsamen Errungenschaften und der Verantwortung gegenüber
 
 gewiss, dass frei nur ist, wer seine Freiheit gebraucht, und dass die Stärke des Volkes sich misst am Wohl der Schwachen,
 
-geben sich folgende Verfassung[^präambel-1]:
+geben sich folgende Verfassung*[^preamble-1]*:
 
-[^präambel-1]: Angenommen in der Volksabstimmung vom 18. April 1999 (BB vom 18. Dez. 1998, BRB vom 11. Aug. 1999 – AS 1999 2556; BBl 1997 I 1, 1999 162 5986).
+[^preamble-1]: Angenommen in der [Volksabstimmung vom 18. April 1999](http://www.admin.ch/ch/d/pore/va/19990418/index.html)(BB vom 18. Dez. 1998, BRB vom 11. Aug. 1999 – [AS **1999** 2556](https://fedlex.data.admin.ch/eli/oc/1999/404); [BBl **1997** I 1](https://fedlex.data.admin.ch/eli/fga/1997/1_1_1_1), **1999** 162 [5986](https://fedlex.data.admin.ch/eli/fga/1999/1_5986_5306_4968)).
 
 ## 1. Titel: Allgemeine Bestimmungen
 
@@ -69,11 +69,11 @@ Die Landessprachen sind Deutsch, Französisch, Italienisch und Rätoromanisch.
 
 <sup>4</sup> Bund und Kantone beachten das Völkerrecht.
 
-### Art. 5*a*[^art_5asubsidiarit-1] Subsidiarität
+### Art. 5*a*[^art_5a-1] Subsidiarität
 
 Bei der Zuweisung und Erfüllung staatlicher Aufgaben ist der Grundsatz der Subsidiarität zu beachten.
 
-[^art_5asubsidiarit-1]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^art_5a-1]: Angenommen in der [Volksabstimmung vom 28. Nov. 2004](http://www.admin.ch/ch/d/pore/va/20041128/index.html), in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – [AS **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [BBl **2002** 2291](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6591](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 951](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
 ### Art. 6 Individuelle und gesellschaftliche Verantwortung
 
@@ -229,11 +229,11 @@ Die Freiheit der Kunst ist gewährleistet.
 
 <sup>3</sup> Jede Person, die nicht über die erforderlichen Mittel verfügt, hat Anspruch auf unentgeltliche Rechtspflege, wenn ihr Rechtsbegehren nicht aussichtslos erscheint. Soweit es zur Wahrung ihrer Rechte notwendig ist, hat sie ausserdem Anspruch auf unentgeltlichen Rechtsbeistand.
 
-#### Art. 29*a*[^art_29arechtsweggarantie-1] Rechtsweggarantie
+#### Art. 29*a*[^art_29a-1] Rechtsweggarantie
 
 Jede Person hat bei Rechtsstreitigkeiten Anspruch auf Beurteilung durch eine richterliche Behörde. Bund und Kantone können durch Gesetz die richterliche Beurteilung in Ausnahmefällen ausschliessen.
 
-[^art_29arechtsweggarantie-1]: Angenommen in der Volksabstimmung vom 12. März 2000, in Kraft seit 1. Jan. 2007 (BB vom 8. Okt. 1999, BRB vom 17. Mai 2000, BB vom 8. März 2005 – AS 2002 3148, 2006 1059; BBl 1997 I 1, 1999 8633, 2000 2990, 2001 4202).
+[^art_29a-1]: Angenommen in der [Volksabstimmung vom 12. März 2000](http://www.admin.ch/ch/d/pore/va/20000312/index.html), in Kraft seit 1. Jan. 2007 (BB vom 8. Okt. 1999, BRB vom 17. Mai 2000, BB vom 8. März 2005 – [AS **2002** 3148](https://fedlex.data.admin.ch/eli/oc/2002/467), [**2006** 1059](https://fedlex.data.admin.ch/eli/oc/2006/185); [BBl **1997** I 1](https://fedlex.data.admin.ch/eli/fga/1997/1_1_1_1), [**1999** 8633](https://fedlex.data.admin.ch/eli/fga/1999/1_8633_7831_7454), [**2000** 2990](https://fedlex.data.admin.ch/eli/fga/2000/615), [**2001** 4202](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
 #### Art. 30 Gerichtliche Verfahren
 
@@ -308,9 +308,9 @@ Jede Person hat bei Rechtsstreitigkeiten Anspruch auf Beurteilung durch eine ric
 <sup>3</sup> Er erleichtert die Einbürgerung von:
 
 - a. Personen der dritten Ausländergeneration;
-- b. staatenlosen Kindern.[^art_38erwerb-1]
+- b. staatenlosen Kindern.[^art_38-1]
 
-[^art_38erwerb-1]: Angenommen in der Volksabstimmung vom 12. Febr. 2017, in Kraft seit 12. Febr. 2017 (BB vom 30. Sept. 2016, BRB vom 13. April 2017 – AS 2017 2643; BBl 2015 769 1327, 2017 3387).
+[^art_38-1]: Angenommen in der [Volksabstimmung vom 12. Febr. 2017](http://www.admin.ch/ch/d/pore/va/20170212/index.html), in Kraft seit 12. Febr. 2017 (BB vom 30. Sept. 2016, BRB vom 13. April 2017 – [AS **2017** 2643](https://fedlex.data.admin.ch/eli/oc/2017/259); [BBl **2015** 769](https://fedlex.data.admin.ch/eli/fga/2015/62)[1327](https://fedlex.data.admin.ch/eli/fga/2015/132), [**2017** 3387](https://fedlex.data.admin.ch/eli/fga/2017/748)).
 
 #### Art. 39 Ausübung der politischen Rechte
 
@@ -358,15 +358,15 @@ Jede Person hat bei Rechtsstreitigkeiten Anspruch auf Beurteilung durch eine ric
 
 <sup>1</sup> Der Bund erfüllt die Aufgaben, die ihm die Bundesverfassung zuweist.
 
-<sup>2</sup> …[^art_42aufgaben-1]
+<sup>2</sup> …[^art_42-1]
 
-[^art_42aufgaben-1]: Aufgehoben in der Volksabstimmung vom 28. Nov. 2004, mit Wirkung seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^art_42-1]: Aufgehoben in der [Volksabstimmung vom 28. Nov. 2004](http://www.admin.ch/ch/d/pore/va/20041128/index.html), mit Wirkung seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – [AS **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [BBl **2002** 2291](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6591](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 951](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
 ##### Art. 43 Aufgaben der Kantone
 
 Die Kantone bestimmen, welche Aufgaben sie im Rahmen ihrer Zuständigkeiten erfüllen.
 
-##### Art. 43*a*[^art_43agrunds-1] Grundsätze für die Zuweisung und Erfüllung staatlicher Aufgaben
+##### Art. 43*a*[^art_43a-1] Grundsätze für die Zuweisung und Erfüllung staatlicher Aufgaben
 
 <sup>1</sup> Der Bund übernimmt nur die Aufgaben, welche die Kraft der Kantone übersteigen oder einer einheitlichen Regelung durch den Bund bedürfen.
 
@@ -378,7 +378,7 @@ Die Kantone bestimmen, welche Aufgaben sie im Rahmen ihrer Zuständigkeiten erf�
 
 <sup>5</sup> Staatliche Aufgaben müssen bedarfsgerecht und wirtschaftlich erfüllt werden.
 
-[^art_43agrunds-1]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^art_43a-1]: Angenommen in der [Volksabstimmung vom 28. Nov. 2004](http://www.admin.ch/ch/d/pore/va/20041128/index.html), in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – [AS **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [BBl **2002** 2291](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6591](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 951](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
 #### 2. Abschnitt: Zusammenwirken von Bund und Kantonen
 
@@ -400,20 +400,20 @@ Die Kantone bestimmen, welche Aufgaben sie im Rahmen ihrer Zuständigkeiten erf�
 
 <sup>1</sup> Die Kantone setzen das Bundesrecht nach Massgabe von Verfassung und Gesetz um.
 
-<sup>2</sup> Bund und Kantone können miteinander vereinbaren, dass die Kantone bei der Umsetzung von Bundesrecht bestimmte Ziele erreichen und zu diesem Zweck Programme ausführen, die der Bund finanziell unterstützt.[^art_46umsetzung-1]
+<sup>2</sup> Bund und Kantone können miteinander vereinbaren, dass die Kantone bei der Umsetzung von Bundesrecht bestimmte Ziele erreichen und zu diesem Zweck Programme ausführen, die der Bund finanziell unterstützt.[^art_46-1]
 
-<sup>3</sup> Der Bund belässt den Kantonen möglichst grosse Gestaltungsfreiheit und trägt den kantonalen Besonderheiten Rechnung.[^art_46umsetzung-2]
+<sup>3</sup> Der Bund belässt den Kantonen möglichst grosse Gestaltungsfreiheit und trägt den kantonalen Besonderheiten Rechnung.[^art_46-2]
 
-[^art_46umsetzung-1]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^art_46umsetzung-2]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^art_46-1]: Angenommen in der [Volksabstimmung vom 28. Nov. 2004](http://www.admin.ch/ch/d/pore/va/20041128/index.html), in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – [AS **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [BBl **2002** 2291](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6591](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 951](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^art_46-2]: Angenommen in der [Volksabstimmung vom 28. Nov. 2004](http://www.admin.ch/ch/d/pore/va/20041128/index.html), in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – [AS **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [BBl **2002** 2291](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6591](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 951](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
 ##### Art. 47 Eigenständigkeit der Kantone
 
 <sup>1</sup> Der Bund wahrt die Eigenständigkeit der Kantone.
 
-<sup>2</sup> Er belässt den Kantonen ausreichend eigene Aufgaben und beachtet ihre Organisationsautonomie. Er belässt den Kantonen ausreichende Finanzierungsquellen und trägt dazu bei, dass sie über die notwendigen finanziellen Mittel zur Erfüllung ihrer Aufgaben verfügen.[^art_47eigenst-1]
+<sup>2</sup> Er belässt den Kantonen ausreichend eigene Aufgaben und beachtet ihre Organisationsautonomie. Er belässt den Kantonen ausreichende Finanzierungsquellen und trägt dazu bei, dass sie über die notwendigen finanziellen Mittel zur Erfüllung ihrer Aufgaben verfügen.[^art_47-1]
 
-[^art_47eigenst-1]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^art_47-1]: Angenommen in der [Volksabstimmung vom 28. Nov. 2004](http://www.admin.ch/ch/d/pore/va/20041128/index.html), in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – [AS **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [BBl **2002** 2291](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6591](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 951](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
 ##### Art. 48 Verträge zwischen Kantonen
 
@@ -426,20 +426,20 @@ Die Kantone bestimmen, welche Aufgaben sie im Rahmen ihrer Zuständigkeiten erf�
 <sup>4</sup> Die Kantone können interkantonale Organe durch interkantonalen Vertrag zum Erlass rechtsetzender Bestimmungen ermächtigen, die einen interkantonalen Vertrag umsetzen, sofern der Vertrag:
 
 - a. nach dem gleichen Verfahren, das für die Gesetzgebung gilt, genehmigt worden ist;
-- b. die inhaltlichen Grundzüge der Bestimmungen festlegt.[^art_48vertr-1]
+- b. die inhaltlichen Grundzüge der Bestimmungen festlegt.[^art_48-1]
 
-<sup>5</sup> Die Kantone beachten das interkantonale Recht.[^art_48vertr-2]
+<sup>5</sup> Die Kantone beachten das interkantonale Recht.[^art_48-2]
 
-[^art_48vertr-1]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^art_48vertr-2]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^art_48-1]: Angenommen in der [Volksabstimmung vom 28. Nov. 2004](http://www.admin.ch/ch/d/pore/va/20041128/index.html), in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – [AS **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [BBl **2002** 2291](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6591](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 951](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^art_48-2]: Angenommen in der [Volksabstimmung vom 28. Nov. 2004](http://www.admin.ch/ch/d/pore/va/20041128/index.html), in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – [AS **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [BBl **2002** 2291](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6591](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 951](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
-##### Art. 48*a*[^art_48aallgemeinverbindlicherkl-1] Allgemeinverbindlicherklärung und Beteiligungspflicht
+##### Art. 48*a*[^art_48a-1] Allgemeinverbindlicherklärung und Beteiligungspflicht
 
 <sup>1</sup> Auf Antrag interessierter Kantone kann der Bund in folgenden Aufgabenbereichen interkantonale Verträge allgemein verbindlich erklären oder Kantone zur Beteiligung an interkantonalen Verträgen verpflichten:
 
 - a. Straf- und Massnahmenvollzug;
-- b. [^art_48aallgemeinverbindlicherkl-2] Schulwesen hinsichtlich der in Artikel 62 Absatz 4 genannten Bereiche;
-- c. [^art_48aallgemeinverbindlicherkl-3] kantonale Hochschulen;
+- b.[^art_48a-2] Schulwesen hinsichtlich der in Artikel 62 Absatz 4 genannten Bereiche;
+- c.[^art_48a-3] kantonale Hochschulen;
 - d. Kultureinrichtungen von überregionaler Bedeutung;
 - e. Abfallbewirtschaftung;
 - f. Abwasserreinigung;
@@ -451,9 +451,9 @@ Die Kantone bestimmen, welche Aufgaben sie im Rahmen ihrer Zuständigkeiten erf�
 
 <sup>3</sup> Das Gesetz legt die Voraussetzungen für die Allgemeinverbindlicherklärung und für die Beteiligungsverpflichtung fest und regelt das Verfahren.
 
-[^art_48aallgemeinverbindlicherkl-1]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^art_48aallgemeinverbindlicherkl-2]: Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
-[^art_48aallgemeinverbindlicherkl-3]: Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+[^art_48a-1]: Angenommen in der [Volksabstimmung vom 28. Nov. 2004](http://www.admin.ch/ch/d/pore/va/20041128/index.html), in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – [AS **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [BBl **2002** 2291](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6591](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 951](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^art_48a-2]: Angenommen in der [Volksabstimmung vom 21. Mai 2006](http://www.admin.ch/ch/d/pore/va/20060521/index.html), in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – [AS **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [BBl **2005** 5479](https://fedlex.data.admin.ch/eli/fga/2005/860)[5547](https://fedlex.data.admin.ch/eli/fga/2005/862)[7273](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6725](https://fedlex.data.admin.ch/eli/fga/2006/818)).
+[^art_48a-3]: Angenommen in der [Volksabstimmung vom 21. Mai 2006](http://www.admin.ch/ch/d/pore/va/20060521/index.html), in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – [AS **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [BBl **2005** 5479](https://fedlex.data.admin.ch/eli/fga/2005/860)[5547](https://fedlex.data.admin.ch/eli/fga/2005/862)[7273](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6725](https://fedlex.data.admin.ch/eli/fga/2006/818)).
 
 ##### Art. 49 Vorrang und Einhaltung des Bundesrechts
 
@@ -537,9 +537,9 @@ Die Kantone bestimmen, welche Aufgaben sie im Rahmen ihrer Zuständigkeiten erf�
 
 <sup>2</sup> Die Armee dient der Kriegsverhinderung und trägt bei zur Erhaltung des Friedens; sie verteidigt das Land und seine Bevölkerung. Sie unterstützt die zivilen Behörden bei der Abwehr schwerwiegender Bedrohungen der inneren Sicherheit und bei der Bewältigung anderer ausserordentlicher Lagen. Das Gesetz kann weitere Aufgaben vorsehen.
 
-<sup>3</sup> Der Einsatz der Armee ist Sache des Bundes.[^art_58armee-1]
+<sup>3</sup> Der Einsatz der Armee ist Sache des Bundes.[^art_58-1]
 
-[^art_58armee-1]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^art_58-1]: Angenommen in der [Volksabstimmung vom 28. Nov. 2004](http://www.admin.ch/ch/d/pore/va/20041128/index.html), in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – [AS **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [BBl **2002** 2291](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6591](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 951](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
 ##### Art. 59 Militär- und Ersatzdienst
 
@@ -557,11 +557,11 @@ Die Kantone bestimmen, welche Aufgaben sie im Rahmen ihrer Zuständigkeiten erf�
 
 <sup>1</sup> Die Militärgesetzgebung sowie Organisation, Ausbildung und Ausrüstung der Armee sind Sache des Bundes.
 
-<sup>2</sup> …[^art_60organisation-1]
+<sup>2</sup> …[^art_60-1]
 
 <sup>3</sup> Der Bund kann militärische Einrichtungen der Kantone gegen angemessene Entschädigung übernehmen.
 
-[^art_60organisation-1]: Aufgehoben in der Volksabstimmung vom 28. Nov. 2004, mit Wirkung seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^art_60-1]: Aufgehoben in der [Volksabstimmung vom 28. Nov. 2004](http://www.admin.ch/ch/d/pore/va/20041128/index.html), mit Wirkung seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – [AS **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [BBl **2002** 2291](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6591](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 951](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
 ##### Art. 61 Zivilschutz
 
@@ -577,47 +577,47 @@ Die Kantone bestimmen, welche Aufgaben sie im Rahmen ihrer Zuständigkeiten erf�
 
 #### 3. Abschnitt: Bildung, Forschung und Kultur
 
-##### Art. 61*a*[^art_61abildungsraum-1] Bildungsraum Schweiz
+##### Art. 61*a*[^art_61a-1] Bildungsraum Schweiz
 
 <sup>1</sup> Bund und Kantone sorgen gemeinsam im Rahmen ihrer Zuständigkeiten für eine hohe Qualität und Durchlässigkeit des Bildungsraumes Schweiz.
 
 <sup>2</sup> Sie koordinieren ihre Anstrengungen und stellen ihre Zusammenarbeit durch gemeinsame Organe und andere Vorkehren sicher.
 
-<sup>3</sup> Sie setzen sich bei der Erfüllung ihrer Aufgaben[^art_61abildungsraum-2] dafür ein, dass allgemein bildende und berufsbezogene Bildungswege eine gleichwertige gesellschaftliche Anerkennung finden.
+<sup>3</sup> Sie setzen sich bei der Erfüllung ihrer Aufgaben[^art_61a-2] dafür ein, dass allgemein bildende und berufsbezogene Bildungswege eine gleichwertige gesellschaftliche Anerkennung finden.
 
-[^art_61abildungsraum-1]: Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
-[^art_61abildungsraum-2]: Berichtigt von der Redaktionskommission der BVers, Art. 58 Abs. 1 ParlG (SR 171.10).
+[^art_61a-1]: Angenommen in der [Volksabstimmung vom 21. Mai 2006](http://www.admin.ch/ch/d/pore/va/20060521/index.html), in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – [AS **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [BBl **2005** 5479](https://fedlex.data.admin.ch/eli/fga/2005/860)[5547](https://fedlex.data.admin.ch/eli/fga/2005/862)[7273](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6725](https://fedlex.data.admin.ch/eli/fga/2006/818)).
+[^art_61a-2]: Berichtigt von der Redaktionskommission der BVers, Art. 58 Abs. 1 ParlG ([SR **171.10**](https://fedlex.data.admin.ch/eli/cc/2003/510)).
 
-##### Art. 62 Schulwesen[^art_62schulwesen-1]*
+##### Art. 62 Schulwesen[^art_62-1]*
 
 <sup>1</sup> Für das Schulwesen sind die Kantone zuständig.
 
-<sup>2</sup> Sie sorgen für einen ausreichenden Grundschulunterricht, der allen Kindern offen steht. Der Grundschulunterricht ist obligatorisch und untersteht staatlicher Leitung oder Aufsicht. An öffentlichen Schulen ist er unentgeltlich.[^art_62schulwesen-2]
+<sup>2</sup> Sie sorgen für einen ausreichenden Grundschulunterricht, der allen Kindern offen steht. Der Grundschulunterricht ist obligatorisch und untersteht staatlicher Leitung oder Aufsicht. An öffentlichen Schulen ist er unentgeltlich.[^art_62-2]
 
-<sup>3</sup> Die Kantone sorgen für eine ausreichende Sonderschulung aller behinderten Kinder und Jugendlichen bis längstens zum vollendeten 20. Altersjahr.[^art_62schulwesen-3]
+<sup>3</sup> Die Kantone sorgen für eine ausreichende Sonderschulung aller behinderten Kinder und Jugendlichen bis längstens zum vollendeten 20. Altersjahr.[^art_62-3]
 
-<sup>4</sup> Kommt auf dem Koordinationsweg keine Harmonisierung des Schulwesens im Bereich des Schuleintrittsalters und der Schulpflicht, der Dauer und Ziele der Bildungsstufen und von deren Übergängen sowie der Anerkennung von Abschlüssen zustande, so erlässt der Bund die notwendigen Vorschriften.[^art_62schulwesen-4]
+<sup>4</sup> Kommt auf dem Koordinationsweg keine Harmonisierung des Schulwesens im Bereich des Schuleintrittsalters und der Schulpflicht, der Dauer und Ziele der Bildungsstufen und von deren Übergängen sowie der Anerkennung von Abschlüssen zustande, so erlässt der Bund die notwendigen Vorschriften.[^art_62-4]
 
-<sup>5</sup> Der Bund regelt den Beginn des Schuljahres.[^art_62schulwesen-5]
+<sup>5</sup> Der Bund regelt den Beginn des Schuljahres.[^art_62-5]
 
-<sup>6</sup> Bei der Vorbereitung von Erlassen des Bundes, welche die Zuständigkeit der Kantone betreffen, kommt der Mitwirkung der Kantone besonderes Gewicht zu.[^art_62schulwesen-6]
+<sup>6</sup> Bei der Vorbereitung von Erlassen des Bundes, welche die Zuständigkeit der Kantone betreffen, kommt der Mitwirkung der Kantone besonderes Gewicht zu.[^art_62-6]
 
-[^art_62schulwesen-1]: * Mit Übergangsbestimmung.
-[^art_62schulwesen-2]: Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
-[^art_62schulwesen-3]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^art_62schulwesen-4]: Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
-[^art_62schulwesen-5]: Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
-[^art_62schulwesen-6]: Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+[^art_62-1]: <sup>*</sup> Mit Übergangsbestimmung.
+[^art_62-2]: Angenommen in der [Volksabstimmung vom 21. Mai 2006](http://www.admin.ch/ch/d/pore/va/20060521/index.html), in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – [AS **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [BBl **2005** 5479](https://fedlex.data.admin.ch/eli/fga/2005/860)[5547](https://fedlex.data.admin.ch/eli/fga/2005/862)[7273](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6725](https://fedlex.data.admin.ch/eli/fga/2006/818)).
+[^art_62-3]: Angenommen in der [Volksabstimmung vom 28. Nov. 2004](http://www.admin.ch/ch/d/pore/va/20041128/index.html), in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – [AS **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [BBl **2002** 2291](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6591](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 951](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^art_62-4]: Angenommen in der [Volksabstimmung vom 21. Mai 2006](http://www.admin.ch/ch/d/pore/va/20060521/index.html), in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – [AS **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [BBl **2005** 5479](https://fedlex.data.admin.ch/eli/fga/2005/860)[5547](https://fedlex.data.admin.ch/eli/fga/2005/862)[7273](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6725](https://fedlex.data.admin.ch/eli/fga/2006/818)).
+[^art_62-5]: Angenommen in der [Volksabstimmung vom 21. Mai 2006](http://www.admin.ch/ch/d/pore/va/20060521/index.html), in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – [AS **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [BBl **2005** 5479](https://fedlex.data.admin.ch/eli/fga/2005/860)[5547](https://fedlex.data.admin.ch/eli/fga/2005/862)[7273](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6725](https://fedlex.data.admin.ch/eli/fga/2006/818)).
+[^art_62-6]: Angenommen in der [Volksabstimmung vom 21. Mai 2006](http://www.admin.ch/ch/d/pore/va/20060521/index.html), in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – [AS **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [BBl **2005** 5479](https://fedlex.data.admin.ch/eli/fga/2005/860)[5547](https://fedlex.data.admin.ch/eli/fga/2005/862)[7273](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6725](https://fedlex.data.admin.ch/eli/fga/2006/818)).
 
-##### Art. 63[^art_63berufsbildung-1] Berufsbildung
+##### Art. 63[^art_63-1] Berufsbildung
 
 <sup>1</sup> Der Bund erlässt Vorschriften über die Berufsbildung.
 
 <sup>2</sup> Er fördert ein breites und durchlässiges Angebot im Bereich der Berufsbildung.
 
-[^art_63berufsbildung-1]: Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+[^art_63-1]: Angenommen in der [Volksabstimmung vom 21. Mai 2006](http://www.admin.ch/ch/d/pore/va/20060521/index.html), in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – [AS **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [BBl **2005** 5479](https://fedlex.data.admin.ch/eli/fga/2005/860)[5547](https://fedlex.data.admin.ch/eli/fga/2005/862)[7273](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6725](https://fedlex.data.admin.ch/eli/fga/2006/818)).
 
-##### Art. 63*a*[^art_63ahochschulen-1] Hochschulen
+##### Art. 63*a*[^art_63a-1] Hochschulen
 
 <sup>1</sup> Der Bund betreibt die Eidgenössischen Technischen Hochschulen. Er kann weitere Hochschulen und andere Institutionen des Hochschulbereichs errichten, übernehmen oder betreiben.
 
@@ -629,20 +629,20 @@ Die Kantone bestimmen, welche Aufgaben sie im Rahmen ihrer Zuständigkeiten erf�
 
 <sup>5</sup> Erreichen Bund und Kantone auf dem Weg der Koordination die gemeinsamen Ziele nicht, so erlässt der Bund Vorschriften über die Studienstufen und deren Übergänge, über die Weiterbildung und über die Anerkennung von Institutionen und Abschlüssen. Zudem kann der Bund die Unterstützung der Hochschulen an einheitliche Finanzierungsgrundsätze binden und von der Aufgabenteilung zwischen den Hochschulen in besonders kostenintensiven Bereichen abhängig machen.
 
-[^art_63ahochschulen-1]: Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+[^art_63a-1]: Angenommen in der [Volksabstimmung vom 21. Mai 2006](http://www.admin.ch/ch/d/pore/va/20060521/index.html), in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – [AS **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [BBl **2005** 5479](https://fedlex.data.admin.ch/eli/fga/2005/860)[5547](https://fedlex.data.admin.ch/eli/fga/2005/862)[7273](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6725](https://fedlex.data.admin.ch/eli/fga/2006/818)).
 
 ##### Art. 64 Forschung
 
-<sup>1</sup> Der Bund fördert die wissenschaftliche Forschung und die Innovation.[^art_64forschung-1]
+<sup>1</sup> Der Bund fördert die wissenschaftliche Forschung und die Innovation.[^art_64-1]
 
-<sup>2</sup> Er kann die Förderung insbesondere davon abhängig machen, dass die Qualitätssicherung und die Koordination sichergestellt sind.[^art_64forschung-2]
+<sup>2</sup> Er kann die Förderung insbesondere davon abhängig machen, dass die Qualitätssicherung und die Koordination sichergestellt sind.[^art_64-2]
 
 <sup>3</sup> Er kann Forschungsstätten errichten, übernehmen oder betreiben.
 
-[^art_64forschung-1]: Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
-[^art_64forschung-2]: Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+[^art_64-1]: Angenommen in der [Volksabstimmung vom 21. Mai 2006](http://www.admin.ch/ch/d/pore/va/20060521/index.html), in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – [AS **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [BBl **2005** 5479](https://fedlex.data.admin.ch/eli/fga/2005/860)[5547](https://fedlex.data.admin.ch/eli/fga/2005/862)[7273](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6725](https://fedlex.data.admin.ch/eli/fga/2006/818)).
+[^art_64-2]: Angenommen in der [Volksabstimmung vom 21. Mai 2006](http://www.admin.ch/ch/d/pore/va/20060521/index.html), in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – [AS **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [BBl **2005** 5479](https://fedlex.data.admin.ch/eli/fga/2005/860)[5547](https://fedlex.data.admin.ch/eli/fga/2005/862)[7273](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6725](https://fedlex.data.admin.ch/eli/fga/2006/818)).
 
-##### Art. 64*a*[^art_64aweiterbildung-1] Weiterbildung
+##### Art. 64*a*[^art_64a-1] Weiterbildung
 
 <sup>1</sup> Der Bund legt Grundsätze über die Weiterbildung fest.
 
@@ -650,35 +650,35 @@ Die Kantone bestimmen, welche Aufgaben sie im Rahmen ihrer Zuständigkeiten erf�
 
 <sup>3</sup> Das Gesetz legt die Bereiche und die Kriterien fest.
 
-[^art_64aweiterbildung-1]: Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+[^art_64a-1]: Angenommen in der [Volksabstimmung vom 21. Mai 2006](http://www.admin.ch/ch/d/pore/va/20060521/index.html), in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – [AS **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [BBl **2005** 5479](https://fedlex.data.admin.ch/eli/fga/2005/860)[5547](https://fedlex.data.admin.ch/eli/fga/2005/862)[7273](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6725](https://fedlex.data.admin.ch/eli/fga/2006/818)).
 
 ##### Art. 65 Statistik
 
-<sup>1</sup> Der Bund erhebt die notwendigen statistischen Daten über den Zustand und die Entwicklung von Bevölkerung, Wirtschaft, Gesellschaft, Bildung, Forschung, Raum und Umwelt in der Schweiz.[^art_65statistik-1]
+<sup>1</sup> Der Bund erhebt die notwendigen statistischen Daten über den Zustand und die Entwicklung von Bevölkerung, Wirtschaft, Gesellschaft, Bildung, Forschung, Raum und Umwelt in der Schweiz.[^art_65-1]
 
 <sup>2</sup> Er kann Vorschriften über die Harmonisierung und Führung amtlicher Register erlassen, um den Erhebungsaufwand möglichst gering zu halten.
 
-[^art_65statistik-1]: Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+[^art_65-1]: Angenommen in der [Volksabstimmung vom 21. Mai 2006](http://www.admin.ch/ch/d/pore/va/20060521/index.html), in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – [AS **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [BBl **2005** 5479](https://fedlex.data.admin.ch/eli/fga/2005/860)[5547](https://fedlex.data.admin.ch/eli/fga/2005/862)[7273](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6725](https://fedlex.data.admin.ch/eli/fga/2006/818)).
 
-##### Art. 66 Ausbildungsbeiträge[^art_66ausbildungsbeitr-1]
+##### Art. 66 Ausbildungsbeiträge[^art_66-1]
 
-<sup>1</sup> Der Bund kann den Kantonen Beiträge an ihre Aufwendungen für Ausbildungsbeiträge an Studierende von Hochschulen und anderen Institutionen des höheren Bildungswesens gewähren. Er kann die interkantonale Harmonisierung der Ausbildungsbeiträge fördern und Grundsätze für die Ausrichtung von Ausbildungsbeiträgen festlegen.[^art_66ausbildungsbeitr-2]
+<sup>1</sup> Der Bund kann den Kantonen Beiträge an ihre Aufwendungen für Ausbildungsbeiträge an Studierende von Hochschulen und anderen Institutionen des höheren Bildungswesens gewähren. Er kann die interkantonale Harmonisierung der Ausbildungsbeiträge fördern und Grundsätze für die Ausrichtung von Ausbildungsbeiträgen festlegen.[^art_66-2]
 
 <sup>2</sup> Er kann zudem in Ergänzung zu den kantonalen Massnahmen und unter Wahrung der kantonalen Schulhoheit eigene Massnahmen zur Förderung der Ausbildung ergreifen.
 
-[^art_66ausbildungsbeitr-1]: Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
-[^art_66ausbildungsbeitr-2]: Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+[^art_66-1]: Angenommen in der [Volksabstimmung vom 21. Mai 2006](http://www.admin.ch/ch/d/pore/va/20060521/index.html), in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – [AS **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [BBl **2005** 5479](https://fedlex.data.admin.ch/eli/fga/2005/860)[5547](https://fedlex.data.admin.ch/eli/fga/2005/862)[7273](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6725](https://fedlex.data.admin.ch/eli/fga/2006/818)).
+[^art_66-2]: Angenommen in der [Volksabstimmung vom 21. Mai 2006](http://www.admin.ch/ch/d/pore/va/20060521/index.html), in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – [AS **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [BBl **2005** 5479](https://fedlex.data.admin.ch/eli/fga/2005/860)[5547](https://fedlex.data.admin.ch/eli/fga/2005/862)[7273](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6725](https://fedlex.data.admin.ch/eli/fga/2006/818)).
 
-##### Art. 67 Förderung von Kindern und Jugendlichen[^art_67f-1]
+##### Art. 67 Förderung von Kindern und Jugendlichen[^art_67-1]
 
 <sup>1</sup> Bund und Kantone tragen bei der Erfüllung ihrer Aufgaben den besonderen Förderungs- und Schutzbedürfnissen von Kindern und Jugendlichen Rechnung.
 
-<sup>2</sup> Der Bund kann in Ergänzung zu kantonalen Massnahmen die ausserschulische Arbeit mit Kindern und Jugendlichen unterstützen.[^art_67f-2]
+<sup>2</sup> Der Bund kann in Ergänzung zu kantonalen Massnahmen die ausserschulische Arbeit mit Kindern und Jugendlichen unterstützen.[^art_67-2]
 
-[^art_67f-1]: Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
-[^art_67f-2]: Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+[^art_67-1]: Angenommen in der [Volksabstimmung vom 21. Mai 2006](http://www.admin.ch/ch/d/pore/va/20060521/index.html), in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – [AS **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [BBl **2005** 5479](https://fedlex.data.admin.ch/eli/fga/2005/860)[5547](https://fedlex.data.admin.ch/eli/fga/2005/862)[7273](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6725](https://fedlex.data.admin.ch/eli/fga/2006/818)).
+[^art_67-2]: Angenommen in der [Volksabstimmung vom 21. Mai 2006](http://www.admin.ch/ch/d/pore/va/20060521/index.html), in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – [AS **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [BBl **2005** 5479](https://fedlex.data.admin.ch/eli/fga/2005/860)[5547](https://fedlex.data.admin.ch/eli/fga/2005/862)[7273](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6725](https://fedlex.data.admin.ch/eli/fga/2006/818)).
 
-##### Art. 67*a*[^art_67amusikalische-1] Musikalische Bildung
+##### Art. 67*a*[^art_67a-1] Musikalische Bildung
 
 <sup>1</sup> Bund und Kantone fördern die musikalische Bildung, insbesondere von Kindern und Jugendlichen.
 
@@ -686,7 +686,7 @@ Die Kantone bestimmen, welche Aufgaben sie im Rahmen ihrer Zuständigkeiten erf�
 
 <sup>3</sup> Der Bund legt unter Mitwirkung der Kantone Grundsätze fest für den Zugang der Jugend zum Musizieren und die Förderung musikalisch Begabter.
 
-[^art_67amusikalische-1]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 23. Sept. 2012 (BB vom 15. März 2012, BRB vom 29. Jan. 2013 – AS 2013 435; BBl 2009 613, 2010 1, 2012 3443 6899, 2013 1135).
+[^art_67a-1]: Angenommen in der [Volksabstimmung vom 23. Sept. 2012](http://www.admin.ch/ch/d/pore/va/20120923/index.html), in Kraft seit 23. Sept. 2012 (BB vom 15. März 2012, BRB vom 29. Jan. 2013 – [AS **2013** 435](https://fedlex.data.admin.ch/eli/oc/2013/85); [BBl **2009** 613](https://fedlex.data.admin.ch/eli/fga/2009/122), [**2010** 1](https://fedlex.data.admin.ch/eli/fga/2010/1), [**2012** 3443](https://fedlex.data.admin.ch/eli/fga/2012/452)[6899](https://fedlex.data.admin.ch/eli/fga/2012/1001), [**2013** 1135](https://fedlex.data.admin.ch/eli/fga/2013/166)).
 
 ##### Art. 68 Sport
 
@@ -728,9 +728,9 @@ Die Kantone bestimmen, welche Aufgaben sie im Rahmen ihrer Zuständigkeiten erf�
 
 <sup>2</sup> Bund und Kantone können im Rahmen ihrer Zuständigkeit Massnahmen treffen zur Wahrung des öffentlichen Friedens zwischen den Angehörigen der verschiedenen Religionsgemeinschaften.
 
-<sup>3</sup> Der Bau von Minaretten ist verboten.[^art_72kirche-1]
+<sup>3</sup> Der Bau von Minaretten ist verboten.[^art_72-1]
 
-[^art_72kirche-1]: Angenommen in der Volksabstimmung vom 29. Nov. 2009, in Kraft seit 29. Nov. 2009 (BB vom 12. Juni 2009, BRB vom 5. Mai 2010 – AS 2010 2161; BBl 2008 6851 7603, 2009 4381, 2010 3437).
+[^art_72-1]: Angenommen in der [Volksabstimmung vom 29. Nov. 2009](http://www.admin.ch/ch/d/pore/va/20091129/index.html), in Kraft seit 29. Nov. 2009 (BB vom 12. Juni 2009, BRB vom 5. Mai 2010 – [AS **2010** 2161](https://fedlex.data.admin.ch/eli/oc/2010/293); [BBl **2008** 6851](https://fedlex.data.admin.ch/eli/fga/2008/1174)[7603](https://fedlex.data.admin.ch/eli/fga/2008/1294), [**2009** 4381](https://fedlex.data.admin.ch/eli/fga/2009/776), [**2010** 3437](https://fedlex.data.admin.ch/eli/fga/2010/606)).
 
 #### 4. Abschnitt: Umwelt und Raumplanung
 
@@ -754,7 +754,7 @@ Bund und Kantone streben ein auf Dauer ausgewogenes Verhältnis zwischen der Nat
 
 <sup>3</sup> Bund und Kantone berücksichtigen bei der Erfüllung ihrer Aufgaben die Erfordernisse der Raumplanung.
 
-##### Art. 75*a*[^art_75avermessung-1] Vermessung
+##### Art. 75*a*[^art_75a-1] Vermessung
 
 <sup>1</sup> Die Landesvermessung ist Sache des Bundes.
 
@@ -762,16 +762,16 @@ Bund und Kantone streben ein auf Dauer ausgewogenes Verhältnis zwischen der Nat
 
 <sup>3</sup> Er kann Vorschriften erlassen über die Harmonisierung amtlicher Informationen, welche Grund und Boden betreffen.
 
-[^art_75avermessung-1]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^art_75a-1]: Angenommen in der [Volksabstimmung vom 28. Nov. 2004](http://www.admin.ch/ch/d/pore/va/20041128/index.html), in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – [AS **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [BBl **2002** 2291](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6591](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 951](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
-##### Art. 75*b*[^art_75bzweitwohnungen-1] Zweitwohnungen[^art_75bzweitwohnungen-2]*
+##### Art. 75*b*[^art_75b-1] Zweitwohnungen[^art_75b-2]*
 
 <sup>1</sup> Der Anteil von Zweitwohnungen am Gesamtbestand der Wohneinheiten und der für Wohnzwecke genutzten Bruttogeschossfläche einer Gemeinde ist auf höchstens 20 Prozent beschränkt.
 
 <sup>2</sup> Das Gesetz verpflichtet die Gemeinden, ihren Erstwohnungsanteilplan und den detaillierten Stand seines Vollzugs alljährlich zu veröffentlichen.
 
-[^art_75bzweitwohnungen-1]: Angenommen in der Volksabstimmung vom 11. März 2012, in Kraft seit 11. März 2012 (BB vom 17. Juni 2011, BRB vom 20. Juni 2012 – AS 2012 3627; BBl 2008 1113 8757, 2011 4825, 2012 6623).
-[^art_75bzweitwohnungen-2]: * Mit Übergangsbestimmung.
+[^art_75b-1]: Angenommen in der [Volksabstimmung vom 11. März 2012](http://www.admin.ch/ch/d/pore/va/20120311/index.html), in Kraft seit 11. März 2012 (BB vom 17. Juni 2011, BRB vom 20. Juni 2012 – [AS **2012** 3627](https://fedlex.data.admin.ch/eli/oc/2012/416); [BBl **2008** 1113](https://fedlex.data.admin.ch/eli/fga/2008/235)[8757](https://fedlex.data.admin.ch/eli/fga/2008/1556), [**2011** 4825](https://fedlex.data.admin.ch/eli/fga/2011/766), [**2012** 6623](https://fedlex.data.admin.ch/eli/fga/2012/969)).
+[^art_75b-2]: <sup>*</sup> Mit Übergangsbestimmung.
 
 ##### Art. 76 Wasser
 
@@ -789,7 +789,7 @@ Bund und Kantone streben ein auf Dauer ausgewogenes Verhältnis zwischen der Nat
 
 ##### Art. 77 Wald
 
-<sup>1</sup> Der Bund sorgt dafür, dass der Wald seine Schutz, Nutz- und Wohlfahrtsfunktionen erfüllen kann.
+<sup>1</sup> Der Bund sorgt dafür, dass der Wald seine Schutz‑, Nutz- und Wohlfahrtsfunktionen erfüllen kann.
 
 <sup>2</sup> Er legt Grundsätze über den Schutz des Waldes fest.
 
@@ -838,7 +838,7 @@ Der Bund kann im Interesse des ganzen oder eines grossen Teils des Landes öffen
 
 <sup>2</sup> Die Kosten des öffentlichen Verkehrs werden zu einem angemessenen Teil durch die von den Nutzerinnen und Nutzern bezahlten Preise gedeckt.
 
-[^art_81a-1]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. Jan. 2016 (BB vom 20. Juni 2013, BRB vom 13. Mai 2014, BRB vom 2. Juni 2014, BRB vom 6. Juni 2014 – AS 2015 645; BBl 2010 6637, 2012 1577, 2013 4725 6518, 2014 4113 4117).
+[^art_81a-1]: Angenommen in der [Volksabstimmung vom 9. Febr. 2014](http://www.admin.ch/ch/d/pore/va/20140209/index.html), in Kraft seit 1. Jan. 2016 (BB vom 20. Juni 2013, BRB vom 13. Mai 2014, BRB vom 2. Juni 2014, BRB vom 6. Juni 2014 – [AS **2015** 645](https://fedlex.data.admin.ch/eli/oc/2015/104); [BBl **2010** 6637](https://fedlex.data.admin.ch/eli/fga/2010/1168), [**2012** 1577](https://fedlex.data.admin.ch/eli/fga/2012/305), [**2013** 4725](https://fedlex.data.admin.ch/eli/fga/2013/897)[6518](https://fedlex.data.admin.ch/eli/fga/2013/1136), [**2014** 4113](https://fedlex.data.admin.ch/eli/fga/2014/970)[4117](https://fedlex.data.admin.ch/eli/fga/2014/972)).
 
 ##### Art. 82 Strassenverkehr
 
@@ -848,15 +848,15 @@ Der Bund kann im Interesse des ganzen oder eines grossen Teils des Landes öffen
 
 <sup>3</sup> Die Benützung öffentlicher Strassen ist gebührenfrei. Die Bundesversammlung kann Ausnahmen bewilligen.
 
-##### Art. 83[^art_83strasseninfrastruktur-1] Strasseninfrastruktur
+##### Art. 83[^art_83-1] Strasseninfrastruktur
 
 <sup>1</sup> Bund und Kantone sorgen für eine ausreichende Strasseninfrastruktur in allen Landesgegenden.
 
 <sup>2</sup> Der Bund stellt die Errichtung eines Netzes von Nationalstrassen und dessen Benutzbarkeit sicher. Er baut, betreibt und unterhält die Nationalstrassen. Er trägt die Kosten dafür. Er kann die Aufgabe ganz oder teilweise öffentlichen, privaten oder gemischten Trägerschaften übertragen.
 
-[^art_83strasseninfrastruktur-1]: Angenommen in der Volksabstimmung vom 12. Febr. 2017, in Kraft seit 1. Jan. 2018 (BB vom 30. Sept. 2016, BRB vom 10. Nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387).
+[^art_83-1]: Angenommen in der [Volksabstimmung vom 12. Febr. 2017](http://www.admin.ch/ch/d/pore/va/20170212/index.html), in Kraft seit 1. Jan. 2018 (BB vom 30. Sept. 2016, BRB vom 10. Nov. 2016 – [AS **2017** 6731](https://fedlex.data.admin.ch/eli/oc/2017/751); [BBl **2015** 2065](https://fedlex.data.admin.ch/eli/fga/2015/416), [**2016** 7587](https://fedlex.data.admin.ch/eli/fga/2016/1628), [**2017** 3387](https://fedlex.data.admin.ch/eli/fga/2017/748)).
 
-##### Art. 84 Alpenquerender Transitverkehr[^art_84alpenquerender-1]*
+##### Art. 84 Alpenquerender Transitverkehr[^art_84-1]*
 
 <sup>1</sup> Der Bund schützt das Alpengebiet vor den negativen Auswirkungen des Transitverkehrs. Er begrenzt die Belastungen durch den Transitverkehr auf ein Mass, das für Menschen, Tiere und Pflanzen sowie ihre Lebensräume nicht schädlich ist.
 
@@ -864,26 +864,26 @@ Der Bund kann im Interesse des ganzen oder eines grossen Teils des Landes öffen
 
 <sup>3</sup> Die Transitstrassen-Kapazität im Alpengebiet darf nicht erhöht werden. Von dieser Beschränkung ausgenommen sind Umfahrungsstrassen, die Ortschaften vom Durchgangsverkehr entlasten.
 
-[^art_84alpenquerender-1]: * Mit Übergangsbestimmung.
+[^art_84-1]: <sup>*</sup> Mit Übergangsbestimmung.
 
-##### Art. 85 Schwerverkehrsabgabe[^art_85schwerverkehrsabgabe-1]*
+##### Art. 85 Schwerverkehrsabgabe[^art_85-1]*
 
 <sup>1</sup> Der Bund kann auf dem Schwerverkehr eine leistungs- oder verbrauchsabhängige Abgabe erheben, soweit der Schwerverkehr der Allgemeinheit Kosten verursacht, die nicht durch andere Leistungen oder Abgaben gedeckt sind.
 
-<sup>2</sup> Der Reinertrag der Abgabe wird zur Deckung von Kosten verwendet, die im Zusammenhang mit dem Landverkehr stehen.[^art_85schwerverkehrsabgabe-2]
+<sup>2</sup> Der Reinertrag der Abgabe wird zur Deckung von Kosten verwendet, die im Zusammenhang mit dem Landverkehr stehen.[^art_85-2]
 
 <sup>3</sup> Die Kantone werden am Reinertrag beteiligt. Bei der Bemessung der Anteile sind die besonderen Auswirkungen der Abgabe in Berg- und Randgebieten zu berücksichtigen.
 
-[^art_85schwerverkehrsabgabe-1]: * Mit Übergangsbestimmung.
-[^art_85schwerverkehrsabgabe-2]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. Jan. 2016 (BB vom 20. Juni 2013, BRB vom 13. Mai 2014, BRB vom 2. Juni 2014, BRB vom 6. Juni 2014 – AS 2015 645; BBl 2010 6637, 2012 1577, 2013 4725 6518, 2014 4113 4117).
+[^art_85-1]: <sup>*</sup> Mit Übergangsbestimmung.
+[^art_85-2]: Angenommen in der [Volksabstimmung vom 9. Febr. 2014](http://www.admin.ch/ch/d/pore/va/20140209/index.html), in Kraft seit 1. Jan. 2016 (BB vom 20. Juni 2013, BRB vom 13. Mai 2014, BRB vom 2. Juni 2014, BRB vom 6. Juni 2014 – [AS **2015** 645](https://fedlex.data.admin.ch/eli/oc/2015/104); [BBl **2010** 6637](https://fedlex.data.admin.ch/eli/fga/2010/1168), [**2012** 1577](https://fedlex.data.admin.ch/eli/fga/2012/305), [**2013** 4725](https://fedlex.data.admin.ch/eli/fga/2013/897)[6518](https://fedlex.data.admin.ch/eli/fga/2013/1136), [**2014** 4113](https://fedlex.data.admin.ch/eli/fga/2014/970)[4117](https://fedlex.data.admin.ch/eli/fga/2014/972)).
 
-##### Art. 85*a*[^art_85aabgabe-1] Abgabe für die Benützung der Nationalstrassen
+##### Art. 85*a*[^art_85a-1] Abgabe für die Benützung der Nationalstrassen
 
 Der Bund erhebt eine Abgabe für die Benützung der Nationalstrassen durch Motorfahrzeuge und Anhänger, die nicht der Schwerverkehrsabgabe unterstehen.
 
-[^art_85aabgabe-1]: Angenommen in der Volksabstimmung vom 12. Febr. 2017, in Kraft seit 1. Jan. 2018 (BB vom 30. Sept. 2016, BRB vom 10. Nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387).
+[^art_85a-1]: Angenommen in der [Volksabstimmung vom 12. Febr. 2017](http://www.admin.ch/ch/d/pore/va/20170212/index.html), in Kraft seit 1. Jan. 2018 (BB vom 30. Sept. 2016, BRB vom 10. Nov. 2016 – [AS **2017** 6731](https://fedlex.data.admin.ch/eli/oc/2017/751); [BBl **2015** 2065](https://fedlex.data.admin.ch/eli/fga/2015/416), [**2016** 7587](https://fedlex.data.admin.ch/eli/fga/2016/1628), [**2017** 3387](https://fedlex.data.admin.ch/eli/fga/2017/748)).
 
-##### Art. 86[^art_86verwendung-1] Verwendung von Abgaben für Aufgaben und Aufwendungen im Zusammenhang mit dem Strassenverkehr[^art_86verwendung-2]*
+##### Art. 86[^art_86-1] Verwendung von Abgaben für Aufgaben und Aufwendungen im Zusammenhang mit dem Strassenverkehr[^art_86-2]*
 
 <sup>1</sup> Die Nationalstrassen sowie die Beiträge an Massnahmen zur Verbesserung der Verkehrsinfrastruktur in Städten und Agglomerationen im Zusammenhang mit dem Strassenverkehr werden über einen Fonds finanziert.
 
@@ -895,7 +895,7 @@ Der Bund erhebt eine Abgabe für die Benützung der Nationalstrassen durch Motor
 - d. der Reinertrag der Abgabe nach Artikel 131 Absatz 2 Buchstabe b;
 - e. ein Anteil des Reinertrags der Verbrauchssteuer auf allen Treibstoffen, ausser den Flugtreibstoffen, nach Artikel 131 Absatz 1 Buchstabe e; der Anteil beträgt je 9 Prozent der Mittel nach Buchstabe c und der Hälfte des Reinertrags der Verbrauchssteuer auf allen Treibstoffen, ausser den Flugtreibstoffen, höchstens aber 310 Millionen Franken pro Jahr; das Gesetz regelt die Indexierung dieses Betrags;
 - f. in der Regel 10 Prozent des Reinertrags der Verbrauchssteuer auf allen Treibstoffen, ausser den Flugtreibstoffen, nach Artikel 131 Absatz 1 Buchstabe e;
-- g. die Erträge zur Kompensation von Mehraufwendungen für neu ins Nationalstrassennetz aufgenommene Strecken aus der Spezialfinanzierung nach Absatz 3 Buchstabe g und aus Beiträgen der Kantone;
+- g. die Erträge zur Kompensation von Mehraufwendungen für neu ins Nationalstrassennetz aufgenommene Strecken aus der Spezialfinanzierung nach Absatz 3 Buchstabe g und aus Beiträgen der Kantone
 - h. weitere vom Gesetz zugewiesene Mittel, die im Zusammenhang mit dem Strassenverkehr stehen.
 
 <sup>3</sup> Für folgende Aufgaben und Aufwendungen im Zusammenhang mit dem Strassenverkehr wird eine Spezialfinanzierung geführt:
@@ -912,23 +912,23 @@ Der Bund erhebt eine Abgabe für die Benützung der Nationalstrassen durch Motor
 
 <sup>5</sup> Ist der Bedarf in der Spezialfinanzierung ausgewiesen und soll in der Spezialfinanzierung eine angemessene Rückstellung gebildet werden, so sind Erträge aus der Verbrauchssteuer nach Artikel 131 Absatz 1 Buchstabe d, statt dem Fonds zuzuweisen, der Spezialfinanzierung gutzuschreiben.
 
-[^art_86verwendung-1]: Angenommen in der Volksabstimmung vom 12. Febr. 2017, in Kraft seit 1. Jan. 2018, Abs. 2 Bst. g und 3 Bst. g in in Kraft seit 1. Jan. 2020 (BB vom 30. Sept. 2016, BRB vom 10. Nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387).
-[^art_86verwendung-2]: * Mit Übergangsbestimmung.
+[^art_86-1]: Angenommen in der [Volksabstimmung vom 12. Febr. 2017](http://www.admin.ch/ch/d/pore/va/20170212/index.html), in Kraft seit 1. Jan. 2018, Abs. 2 Bst. g und 3 Bst. g in in Kraft seit 1. Jan. 2020 (BB vom 30. Sept. 2016, BRB vom 10. Nov. 2016 – [AS **2017** 6731](https://fedlex.data.admin.ch/eli/oc/2017/751); [BBl **2015** 2065](https://fedlex.data.admin.ch/eli/fga/2015/416), [**2016** 7587](https://fedlex.data.admin.ch/eli/fga/2016/1628), [**2017** 3387](https://fedlex.data.admin.ch/eli/fga/2017/748)).
+[^art_86-2]: <sup>*</sup> Mit Übergangsbestimmung.
 
-##### Art. 87 Eisenbahnen und weitere Verkehrsträger[^art_87eisenbahnen-1]*
+##### Art. 87 Eisenbahnen und weitere Verkehrsträger[^art_87-1]*
 
 Die Gesetzgebung über den Eisenbahnverkehr, die Seilbahnen, die Schifffahrt sowie über die Luft- und Raumfahrt ist Sache des Bundes.
 
-[^art_87eisenbahnen-1]: * Mit Übergangsbestimmung.
+[^art_87-1]: <sup>*</sup> Mit Übergangsbestimmung.
 
-##### Art. 87*a*[^art_87aeisenbahninfrastruktur-1] Eisenbahninfrastruktur[^art_87aeisenbahninfrastruktur-2]*
+##### Art. 87*a*[^art_87a-1] Eisenbahninfrastruktur[^art_87a-2]*
 
 <sup>1</sup> Der Bund trägt die Hauptlast der Finanzierung der Eisenbahninfrastruktur.
 
 <sup>2</sup> Die Eisenbahninfrastruktur wird über einen Fonds finanziert. Dem Fonds werden folgende Mittel zugewiesen:
 
 - a. höchstens zwei Drittel des Ertrags der Schwerverkehrsabgabe nach Artikel 85;
-- b. der Ertrag aus der Mehrwertsteuererhöhung nach Artikel 130 Absatz 3bis;
+- b. der Ertrag aus der Mehrwertsteuererhöhung nach Artikel 130 Absatz 3<sup>bis</sup>;
 - c. 2,0 Prozent der Einnahmen aus der direkten Bundessteuer der natürlichen Personen;
 - d. 2300 Millionen Franken pro Jahr aus dem allgemeinen Bundeshaushalt; das Gesetz regelt die Indexierung dieses Betrags.
 
@@ -936,10 +936,10 @@ Die Gesetzgebung über den Eisenbahnverkehr, die Seilbahnen, die Schifffahrt sow
 
 <sup>4</sup> Das Gesetz kann eine ergänzende Finanzierung durch Dritte vorsehen.
 
-[^art_87aeisenbahninfrastruktur-1]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. Jan. 2016 (BB vom 20. Juni 2013, BRB vom 13. Mai 2014, BRB vom 2. Juni 2014, BRB vom 6. Juni 2014 – AS 2015 645; BBl 2010 6637, 2012 1577, 2013 4725 6518, 2014 4113 4117).
-[^art_87aeisenbahninfrastruktur-2]: * Mit Übergangsbestimmung.
+[^art_87a-1]: Angenommen in der [Volksabstimmung vom 9. Febr. 2014](http://www.admin.ch/ch/d/pore/va/20140209/index.html), in Kraft seit 1. Jan. 2016 (BB vom 20. Juni 2013, BRB vom 13. Mai 2014, BRB vom 2. Juni 2014, BRB vom 6. Juni 2014 – [AS **2015** 645](https://fedlex.data.admin.ch/eli/oc/2015/104); [BBl **2010** 6637](https://fedlex.data.admin.ch/eli/fga/2010/1168), [**2012** 1577](https://fedlex.data.admin.ch/eli/fga/2012/305), [**2013** 4725](https://fedlex.data.admin.ch/eli/fga/2013/897)[6518](https://fedlex.data.admin.ch/eli/fga/2013/1136), [**2014** 4113](https://fedlex.data.admin.ch/eli/fga/2014/970)[4117](https://fedlex.data.admin.ch/eli/fga/2014/972)).
+[^art_87a-2]: <sup>*</sup> Mit Übergangsbestimmung.
 
-##### Art. 87*b*[^art_87bverwendung-1] Verwendung von Abgaben für Aufgaben und Aufwendungen im Zusammenhang mit dem Luftverkehr
+##### Art. 87*b*[^art_87b-1] Verwendung von Abgaben für Aufgaben und Aufwendungen im Zusammenhang mit dem Luftverkehr
 
 Für die folgenden Aufgaben und Aufwendungen im Zusammenhang mit dem Luftverkehr werden die Hälfte des Reinertrags der Verbrauchssteuer auf Flugtreibstoffen und der Zuschlag auf der Verbrauchssteuer auf Flugtreibstoffen verwendet:
 
@@ -947,9 +947,9 @@ Für die folgenden Aufgaben und Aufwendungen im Zusammenhang mit dem Luftverkehr
 - b. Beiträge an Sicherheitsmassnahmen zur Abwehr widerrechtlicher Handlungen gegen den Luftverkehr, namentlich von Terroranschlägen und Entführungen, soweit diese Massnahmen nicht staatlichen Behörden obliegen;
 - c. Beiträge an Massnahmen zur Förderung eines hohen technischen Sicherheitsniveaus im Luftverkehr.
 
-[^art_87bverwendung-1]: Angenommen in der Volksabstimmung vom 12. Febr. 2017, in Kraft seit 1. Jan. 2018 (BB vom 30. Sept. 2016, BRB vom 10. Nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387).
+[^art_87b-1]: Angenommen in der [Volksabstimmung vom 12. Febr. 2017](http://www.admin.ch/ch/d/pore/va/20170212/index.html), in Kraft seit 1. Jan. 2018 (BB vom 30. Sept. 2016, BRB vom 10. Nov. 2016 – [AS **2017** 6731](https://fedlex.data.admin.ch/eli/oc/2017/751); [BBl **2015** 2065](https://fedlex.data.admin.ch/eli/fga/2015/416), [**2016** 7587](https://fedlex.data.admin.ch/eli/fga/2016/1628), [**2017** 3387](https://fedlex.data.admin.ch/eli/fga/2017/748)).
 
-##### Art. 88[^art_88fuss-1] Fuss-, Wander- und Velowege
+##### Art. 88[^art_88-1] Fuss-, Wander- und Velowege
 
 <sup>1</sup> Der Bund legt Grundsätze über Fuss-, Wander- und Velowegnetze fest.
 
@@ -957,7 +957,7 @@ Für die folgenden Aufgaben und Aufwendungen im Zusammenhang mit dem Luftverkehr
 
 <sup>3</sup> Er nimmt bei der Erfüllung seiner Aufgaben Rücksicht auf solche Netze. Er ersetzt Wege, die er aufheben muss.
 
-[^art_88fuss-1]: Angenommen in der Volksabstimmung vom 23. Sept. 2018, in Kraft seit 23. Sept. 2018 (BB vom 13. März 2018, BRB vom 27. Jan. 2019 – AS 2019 525; BBl 2016 1791, 2017 5901, 2018 1859, 2019 1311).
+[^art_88-1]: Angenommen in der [Volksabstimmung vom 23. Sept. 2018](http://www.admin.ch/ch/d/pore/va/20180923/index.html), in Kraft seit 23. Sept. 2018 (BB vom 13. März 2018, BRB vom 27. Jan. 2019 – [AS **2019** 525](https://fedlex.data.admin.ch/eli/oc/2019/91); [BBl **2016** 1791](https://fedlex.data.admin.ch/eli/fga/2016/385), [**2017** 5901](https://fedlex.data.admin.ch/eli/fga/2017/1639), [**2018** 1859](https://fedlex.data.admin.ch/eli/fga/2018/685), [**2019** 1311](https://fedlex.data.admin.ch/eli/fga/2019/279)).
 
 #### 6. Abschnitt: Energie und Kommunikation
 
@@ -973,11 +973,11 @@ Für die folgenden Aufgaben und Aufwendungen im Zusammenhang mit dem Luftverkehr
 
 <sup>5</sup> Der Bund trägt in seiner Energiepolitik den Anstrengungen der Kantone und Gemeinden sowie der Wirtschaft Rechnung; er berücksichtigt die Verhältnisse in den einzelnen Landesgegenden und die wirtschaftliche Tragbarkeit.
 
-##### Art. 90 Kernenergie[^art_90kernenergie-1]*
+##### Art. 90 Kernenergie[^art_90-1]*
 
 Die Gesetzgebung auf dem Gebiet der Kernenergie ist Sache des Bundes.
 
-[^art_90kernenergie-1]: * Mit Übergangsbestimmung.
+[^art_90-1]: <sup>*</sup> Mit Übergangsbestimmung.
 
 ##### Art. 91 Transport von Energie
 
@@ -1015,7 +1015,7 @@ Die Gesetzgebung auf dem Gebiet der Kernenergie ist Sache des Bundes.
 
 <sup>4</sup> Abweichungen vom Grundsatz der Wirtschaftsfreiheit, insbesondere auch Massnahmen, die sich gegen den Wettbewerb richten, sind nur zulässig, wenn sie in der Bundesverfassung vorgesehen oder durch kantonale Regalrechte begründet sind.
 
-##### Art. 95 Privatwirtschaftliche Erwerbstätigkeit[^art_95privatwirtschaftliche-1]*
+##### Art. 95 Privatwirtschaftliche Erwerbstätigkeit[^art_95-1]*
 
 <sup>1</sup> Der Bund kann Vorschriften erlassen über die Ausübung der privatwirtschaftlichen Erwerbstätigkeit.
 
@@ -1026,10 +1026,10 @@ Die Gesetzgebung auf dem Gebiet der Kernenergie ist Sache des Bundes.
 - a. Die Generalversammlung stimmt jährlich über die Gesamtsumme aller Vergütungen (Geld und Wert der Sachleistungen) des Verwaltungsrates, der Geschäftsleitung und des Beirates ab. Sie wählt jährlich die Verwaltungsratspräsidentin oder den Verwaltungsratspräsidenten und einzeln die Mitglieder des Verwaltungsrates und des Vergütungsausschusses sowie die unabhängige Stimmrechtsvertreterin oder den unabhängigen Stimmrechtsvertreter. Die Pensionskassen stimmen im Interesse ihrer Versicherten ab und legen offen, wie sie gestimmt haben. Die Aktionärinnen und Aktionäre können elektronisch fernabstimmen; die Organ- und Depotstimmrechtsvertretung ist untersagt.
 - b. Die Organmitglieder erhalten keine Abgangs- oder andere Entschädigung, keine Vergütung im Voraus, keine Prämie für Firmenkäufe und -verkäufe und keinen zusätzlichen Berater- oder Arbeitsvertrag von einer anderen Gesellschaft der Gruppe. Die Führung der Gesellschaft kann nicht an eine juristische Person delegiert werden.
 - c. Die Statuten regeln die Höhe der Kredite, Darlehen und Renten an die Organmitglieder, deren Erfolgs- und Beteiligungspläne und deren Anzahl Mandate ausserhalb des Konzerns sowie die Dauer der Arbeitsverträge der Geschäftsleitungsmitglieder.
-- d. Widerhandlung gegen die Bestimmungen nach den Buchstaben a–c wird mit Freiheitsstrafe bis zu drei Jahren und Geldstrafe bis zu sechs Jahresvergütungen bestraft.[^art_95privatwirtschaftliche-2]
+- d. Widerhandlung gegen die Bestimmungen nach den Buchstaben a–c wird mit Freiheitsstrafe bis zu drei Jahren und Geldstrafe bis zu sechs Jahresvergütungen bestraft.[^art_95-2]
 
-[^art_95privatwirtschaftliche-1]: * Mit Übergangsbestimmung.
-[^art_95privatwirtschaftliche-2]: Angenommen in der Volksabstimmung vom 3. März 2013, in Kraft seit 3. März 2013 (BRB vom 15. Nov. 2012 und 30. April 2013 – AS 2013 1303; BBl 2006 8755, 2008 2577, 2009 299, 2012 9219, 2013 3129).
+[^art_95-1]: <sup>*</sup> Mit Übergangsbestimmung.
+[^art_95-2]: Angenommen in der [Volksabstimmung vom 3. März 2013](http://www.admin.ch/ch/d/pore/va/20130303/index.html), in Kraft seit 3. März 2013 (BRB vom 15. Nov. 2012 und 30. April 2013 – [AS **2013** 1303](https://fedlex.data.admin.ch/eli/oc/2013/297); [BBl **2006** 8755](https://fedlex.data.admin.ch/eli/fga/2006/1115), [**2008** 2577](https://fedlex.data.admin.ch/eli/fga/2008/557), [**2009** 299](https://fedlex.data.admin.ch/eli/fga/2009/37), [**2012** 9219](https://fedlex.data.admin.ch/eli/fga/2012/1688), [**2013** 3129](https://fedlex.data.admin.ch/eli/fga/2013/646)).
 
 ##### Art. 96 Wettbewerbspolitik
 
@@ -1086,19 +1086,19 @@ Die Gesetzgebung auf dem Gebiet der Kernenergie ist Sache des Bundes.
 
 <sup>2</sup> In besonderen Fällen kann er Massnahmen treffen zum Schutz der inländischen Wirtschaft. Er kann nötigenfalls vom Grundsatz der Wirtschaftsfreiheit abweichen.
 
-##### Art. 102 Landesversorgung[^art_102landesversorgung-1]*
+##### Art. 102 Landesversorgung[^art_102-1]*
 
 <sup>1</sup> Der Bund stellt die Versorgung des Landes mit lebenswichtigen Gütern und Dienstleistungen sicher für den Fall machtpolitischer oder kriegerischer Bedrohungen sowie in schweren Mangellagen, denen die Wirtschaft nicht selbst zu begegnen vermag. Er trifft vorsorgliche Massnahmen.
 
 <sup>2</sup> Er kann nötigenfalls vom Grundsatz der Wirtschaftsfreiheit abweichen.
 
-[^art_102landesversorgung-1]: * Mit Übergangsbestimmung.
+[^art_102-1]: <sup>*</sup> Mit Übergangsbestimmung.
 
-##### Art. 103 Strukturpolitik[^art_103strukturpolitik-1]*
+##### Art. 103 Strukturpolitik[^art_103-1]*
 
 Der Bund kann wirtschaftlich bedrohte Landesgegenden unterstützen sowie Wirtschaftszweige und Berufe fördern, wenn zumutbare Selbsthilfemassnahmen zur Sicherung ihrer Existenz nicht ausreichen. Er kann nötigenfalls vom Grundsatz der Wirtschaftsfreiheit abweichen.
 
-[^art_103strukturpolitik-1]: * Mit Übergangsbestimmung.
+[^art_103-1]: <sup>*</sup> Mit Übergangsbestimmung.
 
 ##### Art. 104 Landwirtschaft
 
@@ -1121,7 +1121,7 @@ Der Bund kann wirtschaftlich bedrohte Landesgegenden unterstützen sowie Wirtsch
 
 <sup>4</sup> Er setzt dafür zweckgebundene Mittel aus dem Bereich der Landwirtschaft und allgemeine Bundesmittel ein.
 
-##### Art. 104*a*[^art_104aern-1] Ernährungssicherheit
+##### Art. 104*a*[^art_104a-1] Ernährungssicherheit
 
 Zur Sicherstellung der Versorgung der Bevölkerung mit Lebensmitteln schafft der Bund Voraussetzungen für:
 
@@ -1131,13 +1131,13 @@ Zur Sicherstellung der Versorgung der Bevölkerung mit Lebensmitteln schafft der
 - d. grenzüberschreitende Handelsbeziehungen, die zur nachhaltigen Entwicklung der Land- und Ernährungswirtschaft beitragen;
 - e. einen ressourcenschonenden Umgang mit Lebensmitteln.
 
-[^art_104aern-1]: Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 24. Sept. 2017 (BB vom 14. März 2017, BRB vom 30. Nov. 2017 – AS 2017 6735; BBl 2014 6135, 2015 5753, 2017 2495 7829).
+[^art_104a-1]: Angenommen in der [Volksabstimmung vom 24. Sept. 2017](http://www.admin.ch/ch/d/pore/va/20170924/index.html), in Kraft seit 24. Sept. 2017 (BB vom 14. März 2017, BRB vom 30. Nov. 2017 – [AS **2017** 6735](https://fedlex.data.admin.ch/eli/oc/2017/752); [BBl **2014** 6135](https://fedlex.data.admin.ch/eli/fga/2014/1287), [**2015** 5753](https://fedlex.data.admin.ch/eli/fga/2015/1320), [**2017** 2495](https://fedlex.data.admin.ch/eli/fga/2017/484)[7829](https://fedlex.data.admin.ch/eli/fga/2017/2279)).
 
 ##### Art. 105 Alkohol
 
 Die Gesetzgebung über Herstellung, Einfuhr, Reinigung und Verkauf gebrannter Wasser ist Sache des Bundes. Der Bund trägt insbesondere den schädlichen Wirkungen des Alkoholkonsums Rechnung.
 
-##### Art. 106[^art_106geldspiele-1] Geldspiele
+##### Art. 106[^art_106-1] Geldspiele
 
 <sup>1</sup> Der Bund erlässt Vorschriften über die Geldspiele; er trägt dabei den Interessen der Kantone Rechnung.
 
@@ -1157,13 +1157,13 @@ Die Gesetzgebung über Herstellung, Einfuhr, Reinigung und Verkauf gebrannter Wa
 
 <sup>7</sup> Der Bund und die Kantone koordinieren sich bei der Erfüllung ihrer Aufgaben. Das Gesetz schafft zu diesem Zweck ein gemeinsames Organ, das hälftig aus Mitgliedern der Vollzugsorgane des Bundes und der Kantone zusammengesetzt ist.
 
-[^art_106geldspiele-1]: Angenommen in der Volksabstimmung vom 11. März 2012, in Kraft seit 11. März 2012 (BB vom 29. Sept. 2011, BRB vom 20. Juni 2012 – AS 2012 3629; BBl 2009 7019, 2010 7961, 2012 6623).
+[^art_106-1]: Angenommen in der [Volksabstimmung vom 11. März 2012](http://www.admin.ch/ch/d/pore/va/20120311/index.html), in Kraft seit 11. März 2012 (BB vom 29. Sept. 2011, BRB vom 20. Juni 2012 – [AS **2012** 3629](https://fedlex.data.admin.ch/eli/oc/2012/417); [BBl **2009** 7019](https://fedlex.data.admin.ch/eli/fga/2009/1248), [**2010** 7961](https://fedlex.data.admin.ch/eli/fga/2010/1467), [**2012** 6623](https://fedlex.data.admin.ch/eli/fga/2012/969)).
 
 ##### Art. 107 Waffen und Kriegsmaterial
 
 <sup>1</sup> Der Bund erlässt Vorschriften gegen den Missbrauch von Waffen, Waffenzubehör und Munition.
 
-<sup>2</sup> Er erlässt Vorschriften über die Herstellung, die Beschaffung und den Vertrieb sowie über die Ein, Aus- und Durchfuhr von Kriegsmaterial.
+<sup>2</sup> Er erlässt Vorschriften über die Herstellung, die Beschaffung und den Vertrieb sowie über die Ein‑, Aus‑ und Durchfuhr von Kriegsmaterial.
 
 #### 8. Abschnitt: Wohnen, Arbeit, soziale Sicherheit und Gesundheit
 
@@ -1183,7 +1183,7 @@ Die Gesetzgebung über Herstellung, Einfuhr, Reinigung und Verkauf gebrannter Wa
 
 <sup>2</sup> Er kann Vorschriften über die Allgemeinverbindlicherklärung von Rahmenmietverträgen erlassen. Solche dürfen nur allgemeinverbindlich erklärt werden, wenn sie begründeten Minderheitsinteressen sowie regionalen Verschiedenheiten angemessen Rechnung tragen und die Rechtsgleichheit nicht beeinträchtigen.
 
-##### Art. 110 Arbeit[^art_110arbeit-1]*
+##### Art. 110 Arbeit[^art_110-1]*
 
 <sup>1</sup> Der Bund kann Vorschriften erlassen über:
 
@@ -1196,26 +1196,26 @@ Die Gesetzgebung über Herstellung, Einfuhr, Reinigung und Verkauf gebrannter Wa
 
 <sup>3</sup> Der 1. August ist Bundesfeiertag. Er ist arbeitsrechtlich den Sonntagen gleichgestellt und bezahlt.
 
-[^art_110arbeit-1]: * Mit Übergangsbestimmung.
+[^art_110-1]: <sup>*</sup> Mit Übergangsbestimmung.
 
 ##### Art. 111 Alters-, Hinterlassenen- und Invalidenvorsorge
 
-<sup>1</sup> Der Bund trifft Massnahmen für eine ausreichende Alters, Hinterlassenen- und Invalidenvorsorge. Diese beruht auf drei Säulen, nämlich der eidgenössischen Alters, Hinterlassenen- und Invalidenversicherung, der beruflichen Vorsorge und der Selbstvorsorge.
+<sup>1</sup> Der Bund trifft Massnahmen für eine ausreichende Alters‑, Hinterlassenen- und Invalidenvorsorge. Diese beruht auf drei Säulen, nämlich der eidgenössischen Alters‑, Hinterlassenen- und Invalidenversicherung, der beruflichen Vorsorge und der Selbstvorsorge.
 
-<sup>2</sup> Der Bund sorgt dafür, dass die eidgenössische Alters, Hinterlassenen- und Invalidenversicherung sowie die berufliche Vorsorge ihren Zweck dauernd erfüllen können.
+<sup>2</sup> Der Bund sorgt dafür, dass die eidgenössische Alters‑, Hinterlassenen- und Invalidenversicherung sowie die berufliche Vorsorge ihren Zweck dauernd erfüllen können.
 
-<sup>3</sup> Er kann die Kantone verpflichten, Einrichtungen der eidgenössischen Alters, Hinterlassenen- und Invalidenversicherung sowie der beruflichen Vorsorge von der Steuerpflicht zu befreien und den Versicherten und ihren Arbeitgeberinnen und Arbeitgebern auf Beiträgen und anwartschaftlichen Ansprüchen Steuererleichterungen zu gewähren.
+<sup>3</sup> Er kann die Kantone verpflichten, Einrichtungen der eidgenössischen Alters‑, Hinterlassenen- und Invalidenversicherung sowie der beruflichen Vorsorge von der Steuerpflicht zu befreien und den Versicherten und ihren Arbeitgeberinnen und Arbeitgebern auf Beiträgen und anwartschaftlichen Ansprüchen Steuererleichterungen zu gewähren.
 
 <sup>4</sup> Er fördert in Zusammenarbeit mit den Kantonen die Selbstvorsorge namentlich durch Massnahmen der Steuer- und Eigentumspolitik.
 
-##### Art. 112 Alters, Hinterlassenen- und Invalidenversicherung
+##### Art. 112 Alters‑, Hinterlassenen‑ und Invalidenversicherung
 
-<sup>1</sup> Der Bund erlässt Vorschriften über die Alters, Hinterlassenen- und Invalidenversicherung.
+<sup>1</sup> Der Bund erlässt Vorschriften über die Alters‑, Hinterlassenen- und Invalidenversicherung.
 
 <sup>2</sup> Er beachtet dabei folgende Grundsätze:
 
 - a. Die Versicherung ist obligatorisch.
-- abis. [^art_112alters-1] Sie gewährt Geld- und Sachleistungen.
+- a<sup>bis</sup>.[^art_112-1] Sie gewährt Geld- und Sachleistungen.
 - b. Die Renten haben den Existenzbedarf angemessen zu decken.
 - c. Die Höchstrente beträgt maximal das Doppelte der Mindestrente.
 - d. Die Renten werden mindestens der Preisentwicklung angepasst.
@@ -1223,28 +1223,28 @@ Die Gesetzgebung über Herstellung, Einfuhr, Reinigung und Verkauf gebrannter Wa
 <sup>3</sup> Die Versicherung wird finanziert:
 
 - a. durch Beiträge der Versicherten, wobei die Arbeitgeberinnen und Arbeitgeber für ihre Arbeitnehmerinnen und Arbeitnehmer die Hälfte der Beiträge bezahlen;
-- b. [^art_112alters-2] durch Leistungen des Bundes.
+- b.[^art_112-2] durch Leistungen des Bundes.
 
-<sup>4</sup> Die Leistungen des Bundes betragen höchstens die Hälfte der Ausgaben.[^art_112alters-3]
+<sup>4</sup> Die Leistungen des Bundes betragen höchstens die Hälfte der Ausgaben.[^art_112-3]
 
 <sup>5</sup> Die Leistungen des Bundes werden in erster Linie aus dem Reinertrag der Tabaksteuer, der Steuer auf gebrannten Wassern und der Abgabe aus dem Betrieb von Spielbanken gedeckt.
 
-<sup>6</sup> …[^art_112alters-4]
+<sup>6</sup> …[^art_112-4]
 
-[^art_112alters-1]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^art_112alters-2]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^art_112alters-3]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^art_112alters-4]: Aufgehoben in der Volksabstimmung vom 28. Nov. 2004, mit Wirkung seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^art_112-1]: Angenommen in der [Volksabstimmung vom 28. Nov. 2004](http://www.admin.ch/ch/d/pore/va/20041128/index.html), in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – [AS **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [BBl **2002** 2291](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6591](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 951](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^art_112-2]: Angenommen in der [Volksabstimmung vom 28. Nov. 2004](http://www.admin.ch/ch/d/pore/va/20041128/index.html), in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – [AS **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [BBl **2002** 2291](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6591](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 951](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^art_112-3]: Angenommen in der [Volksabstimmung vom 28. Nov. 2004](http://www.admin.ch/ch/d/pore/va/20041128/index.html), in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – [AS **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [BBl **2002** 2291](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6591](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 951](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^art_112-4]: Aufgehoben in der [Volksabstimmung vom 28. Nov. 2004](http://www.admin.ch/ch/d/pore/va/20041128/index.html), mit Wirkung seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – [AS **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [BBl **2002** 2291](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6591](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 951](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
-##### Art. 112*a*[^art_112aerg-1] Ergänzungsleistungen
+##### Art. 112*a*[^art_112a-1] Ergänzungsleistungen
 
 <sup>1</sup> Bund und Kantone richten Ergänzungsleistungen aus an Personen, deren Existenzbedarf durch die Leistungen der Alters-, Hinterlassenen- und Invalidenversicherung nicht gedeckt ist.
 
 <sup>2</sup> Das Gesetz legt den Umfang der Ergänzungsleistungen sowie die Aufgaben und Zuständigkeiten von Bund und Kantonen fest.
 
-[^art_112aerg-1]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^art_112a-1]: Angenommen in der [Volksabstimmung vom 28. Nov. 2004](http://www.admin.ch/ch/d/pore/va/20041128/index.html), in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – [AS **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [BBl **2002** 2291](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6591](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 951](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
-##### Art. 112*b*[^art_112bf-1] Förderung der Eingliederung Invalider[^art_112bf-2]*
+##### Art. 112*b*[^art_112b-1] Förderung der Eingliederung Invalider[^art_112b-2]*
 
 <sup>1</sup> Der Bund fördert die Eingliederung Invalider durch die Ausrichtung von Geld- und Sachleistungen. Zu diesem Zweck kann er Mittel der Invalidenversicherung verwenden.
 
@@ -1252,25 +1252,25 @@ Die Gesetzgebung über Herstellung, Einfuhr, Reinigung und Verkauf gebrannter Wa
 
 <sup>3</sup> Das Gesetz legt die Ziele der Eingliederung und die Grundsätze und Kriterien fest.
 
-[^art_112bf-1]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^art_112bf-2]: * Mit Übergangsbestimmung.
+[^art_112b-1]: Angenommen in der [Volksabstimmung vom 28. Nov. 2004](http://www.admin.ch/ch/d/pore/va/20041128/index.html), in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – [AS **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [BBl **2002** 2291](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6591](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 951](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^art_112b-2]: <sup>*</sup> Mit Übergangsbestimmung.
 
-##### Art. 112*c*[^art_112cbetagten-1] Betagten- und Behindertenhilfe[^art_112cbetagten-2]*
+##### Art. 112*c*[^art_112c-1] Betagten- und Behindertenhilfe[^art_112c-2]*
 
 <sup>1</sup> Die Kantone sorgen für die Hilfe und Pflege von Betagten und Behinderten zu Hause.
 
 <sup>2</sup> Der Bund unterstützt gesamtschweizerische Bestrebungen zu Gunsten Betagter und Behinderter. Zu diesem Zweck kann er Mittel aus der Alters-, Hinterlassenen- und Invalidenversicherung verwenden.
 
-[^art_112cbetagten-1]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^art_112cbetagten-2]: * Mit Übergangsbestimmung.
+[^art_112c-1]: Angenommen in der [Volksabstimmung vom 28. Nov. 2004](http://www.admin.ch/ch/d/pore/va/20041128/index.html), in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – [AS **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [BBl **2002** 2291](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6591](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 951](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^art_112c-2]: <sup>*</sup> Mit Übergangsbestimmung.
 
-##### Art. 113 Berufliche Vorsorge[^art_113berufliche-1]*
+##### Art. 113 Berufliche Vorsorge[^art_113-1]*
 
 <sup>1</sup> Der Bund erlässt Vorschriften über die berufliche Vorsorge.
 
 <sup>2</sup> Er beachtet dabei folgende Grundsätze:
 
-- a. Die berufliche Vorsorge ermöglicht zusammen mit der Alters, Hinterlassenen- und Invalidenversicherung die Fortsetzung der gewohnten Lebenshaltung in angemessener Weise.
+- a. Die berufliche Vorsorge ermöglicht zusammen mit der Alters‑, Hinterlassenen- und Invalidenversicherung die Fortsetzung der gewohnten Lebenshaltung in angemessener Weise.
 - b. Die berufliche Vorsorge ist für Arbeitnehmerinnen und Arbeitnehmer obligatorisch; das Gesetz kann Ausnahmen vorsehen.
 - c. Die Arbeitgeberinnen und Arbeitgeber versichern ihre Arbeitnehmerinnen und Arbeitnehmer bei einer Vorsorgeeinrichtung; soweit erforderlich, ermöglicht ihnen der Bund, die Arbeitnehmerinnen und Arbeitnehmer in einer eidgenössischen Vorsorgeeinrichtung zu versichern.
 - d. Selbstständigerwerbende können sich freiwillig bei einer Vorsorgeeinrichtung versichern.
@@ -1280,7 +1280,7 @@ Die Gesetzgebung über Herstellung, Einfuhr, Reinigung und Verkauf gebrannter Wa
 
 <sup>4</sup> Vorsorgeeinrichtungen müssen den bundesrechtlichen Mindestanforderungen genügen; der Bund kann für die Lösung besonderer Aufgaben gesamtschweizerische Massnahmen vorsehen.
 
-[^art_113berufliche-1]: * Mit Übergangsbestimmung.
+[^art_113-1]: <sup>*</sup> Mit Übergangsbestimmung.
 
 ##### Art. 114 Arbeitslosenversicherung
 
@@ -1318,7 +1318,7 @@ Bedürftige werden von ihrem Wohnkanton unterstützt. Der Bund regelt die Ausnah
 
 <sup>2</sup> Er kann die Kranken- und die Unfallversicherung allgemein oder für einzelne Bevölkerungsgruppen obligatorisch erklären.
 
-##### Art. 117*a*[^art_117amedizinische-1] Medizinische Grundversorgung
+##### Art. 117*a*[^art_117a-1] Medizinische Grundversorgung
 
 <sup>1</sup> Bund und Kantone sorgen im Rahmen ihrer Zuständigkeiten für eine ausreichende, allen zugängliche medizinische Grundversorgung von hoher Qualität. Sie anerkennen und fördern die Hausarztmedizin als einen wesentlichen Bestandteil dieser Grundversorgung.
 
@@ -1327,7 +1327,7 @@ Bedürftige werden von ihrem Wohnkanton unterstützt. Der Bund regelt die Ausnah
 - a. die Aus- und Weiterbildung für Berufe der medizinischen Grundversorgung und über die Anforderungen zur Ausübung dieser Berufe;
 - b. die angemessene Abgeltung der Leistungen der Hausarztmedizin.
 
-[^art_117amedizinische-1]: Angenommen in der Volksabstimmung vom 18. Mai 2014, in Kraft seit 18. Mai 2014 (BB vom 19. Sept. 2013, BRB vom 18. Aug. 2014 – AS 2014 2769; BBl 2010 2939, 2011 7553, 2013 7347, 2014 6349).
+[^art_117a-1]: Angenommen in der [Volksabstimmung vom 18. Mai 2014](http://www.admin.ch/ch/d/pore/va/20140518/index.html), in Kraft seit 18. Mai 2014 (BB vom 19. Sept. 2013, BRB vom 18. Aug. 2014 – [AS **2014** 2769](https://fedlex.data.admin.ch/eli/oc/2014/476); [BBl **2010** 2939](https://fedlex.data.admin.ch/eli/fga/2010/515), [**2011** 7553](https://fedlex.data.admin.ch/eli/fga/2011/1253), [**2013** 7347](https://fedlex.data.admin.ch/eli/fga/2013/1412), [**2014** 6349](https://fedlex.data.admin.ch/eli/fga/2014/1415)).
 
 ##### Art. 118 Schutz der Gesundheit
 
@@ -1339,13 +1339,13 @@ Bedürftige werden von ihrem Wohnkanton unterstützt. Der Bund regelt die Ausnah
 - b. die Bekämpfung übertragbarer, stark verbreiteter oder bösartiger Krankheiten von Menschen und Tieren;
 - c. den Schutz vor ionisierenden Strahlen.
 
-##### Art. 118*a*[^art_118akomplement-1] Komplementärmedizin
+##### Art. 118*a*[^art_118a-1] Komplementärmedizin
 
 Bund und Kantone sorgen im Rahmen ihrer Zuständigkeiten für die Berücksichtigung der Komplementärmedizin.
 
-[^art_118akomplement-1]: Angenommen in der Volksabstimmung vom 17. Mai 2009, in Kraft seit 17. Mai 2009 (BB vom 3. Okt. 2008, BRB vom 21. Okt. 2009 – AS 2009 5325; BBl 2005 6001, 2006 7591, 2008 8229, 2009 7539).
+[^art_118a-1]: Angenommen in der [Volksabstimmung vom 17. Mai 2009](http://www.admin.ch/ch/d/pore/va/20090517/index.html), in Kraft seit 17. Mai 2009 (BB vom 3. Okt. 2008, BRB vom 21. Okt. 2009 – [AS **2009** 5325](https://fedlex.data.admin.ch/eli/oc/2009/633); [BBl **2005** 6001](https://fedlex.data.admin.ch/eli/fga/2005/966), [**2006** 7591](https://fedlex.data.admin.ch/eli/fga/2006/947), [**2008** 8229](https://fedlex.data.admin.ch/eli/fga/2008/1400), [**2009** 7539](https://fedlex.data.admin.ch/eli/fga/2009/1326)).
 
-##### Art. 118*b*[^art_118bforschung-1] Forschung am Menschen
+##### Art. 118*b*[^art_118b-1] Forschung am Menschen
 
 <sup>1</sup> Der Bund erlässt Vorschriften über die Forschung am Menschen, soweit der Schutz seiner Würde und seiner Persönlichkeit es erfordert. Er wahrt dabei die Forschungsfreiheit und trägt der Bedeutung der Forschung für Gesundheit und Gesellschaft Rechnung.
 
@@ -1356,7 +1356,7 @@ Bund und Kantone sorgen im Rahmen ihrer Zuständigkeiten für die Berücksichtig
 - c. Mit urteilsunfähigen Personen darf ein Forschungsvorhaben nur durchgeführt werden, wenn gleichwertige Erkenntnisse nicht mit urteilsfähigen Personen gewonnen werden können. Lässt das Forschungsvorhaben keinen unmittelbaren Nutzen für die urteilsunfähigen Personen erwarten, so dürfen die Risiken und Belastungen nur minimal sein.
 - d. Eine unabhängige Überprüfung des Forschungsvorhabens muss ergeben haben, dass der Schutz der teilnehmenden Personen gewährleistet ist.
 
-[^art_118bforschung-1]: Angenommen in der Volksabstimmung vom 7. März 2010, in Kraft seit 7. März 2010 (BB vom 25. Sept. 2009, BRB vom 15. April 2010 – AS 2010 1569; BBl 2007 6713, 2009 6649, 2010 2625).
+[^art_118b-1]: Angenommen in der [Volksabstimmung vom 7. März 2010](http://www.admin.ch/ch/d/pore/va/20100307/index.html), in Kraft seit 7. März 2010 (BB vom 25. Sept. 2009, BRB vom 15. April 2010 – [AS **2010** 1569](https://fedlex.data.admin.ch/eli/oc/2010/224); [BBl **2007** 6713](https://fedlex.data.admin.ch/eli/fga/2007/1025), [**2009** 6649](https://fedlex.data.admin.ch/eli/fga/2009/1171), [**2010** 2625](https://fedlex.data.admin.ch/eli/fga/2010/455)).
 
 ##### Art. 119 Fortpflanzungsmedizin und Gentechnologie im Humanbereich
 
@@ -1366,15 +1366,15 @@ Bund und Kantone sorgen im Rahmen ihrer Zuständigkeiten für die Berücksichtig
 
 - a. Alle Arten des Klonens und Eingriffe in das Erbgut menschlicher Keimzellen und Embryonen sind unzulässig.
 - b. Nichtmenschliches Keim- und Erbgut darf nicht in menschliches Keimgut eingebracht oder mit ihm verschmolzen werden.
-- c. [^art_119fortpflanzungsmedizin-1] Die Verfahren der medizinisch unterstützten Fortpflanzung dürfen nur angewendet werden, wenn die Unfruchtbarkeit oder die Gefahr der Übertragung einer schweren Krankheit nicht anders behoben werden kann, nicht aber um beim Kind bestimmte Eigenschaften herbeizuführen oder um Forschung zu betreiben; die Befruchtung menschlicher Eizellen ausserhalb des Körpers der Frau ist nur unter den vom Gesetz festgelegten Bedingungen erlaubt; es dürfen nur so viele menschliche Eizellen ausserhalb des Körpers der Frau zu Embryonen entwickelt werden, als für die medizinisch unterstützte Fortpflanzung notwendig sind.
+- c.[^art_119-1] Die Verfahren der medizinisch unterstützten Fortpflanzung dürfen nur angewendet werden, wenn die Unfruchtbarkeit oder die Gefahr der Übertragung einer schweren Krankheit nicht anders behoben werden kann, nicht aber um beim Kind bestimmte Eigenschaften herbeizuführen oder um Forschung zu betreiben; die Befruchtung menschlicher Eizellen ausserhalb des Körpers der Frau ist nur unter den vom Gesetz festgelegten Bedingungen erlaubt; es dürfen nur so viele menschliche Eizellen ausserhalb des Körpers der Frau zu Embryonen entwickelt werden, als für die medizinisch unterstützte Fortpflanzung notwendig sind.
 - d. Die Embryonenspende und alle Arten von Leihmutterschaft sind unzulässig.
 - e. Mit menschlichem Keimgut und mit Erzeugnissen aus Embryonen darf kein Handel getrieben werden.
 - f. Das Erbgut einer Person darf nur untersucht, registriert oder offenbart werden, wenn die betroffene Person zustimmt oder das Gesetz es vorschreibt.
 - g. Jede Person hat Zugang zu den Daten über ihre Abstammung.
 
-[^art_119fortpflanzungsmedizin-1]: Angenommen in der Volksabstimmung vom 14. Juni 2015, in Kraft seit 14. Juni 2015 (BB vom 12. Dez. 2014, BRB vom 21. Aug. 2015 – AS 2015 2887; BBl 2013 5853, 2014 9675, 2015 6313).
+[^art_119-1]: Angenommen in der [Volksabstimmung vom 14. Juni 2015](http://www.admin.ch/ch/d/pore/va/20150614/index.html), in Kraft seit 14. Juni 2015 (BB vom 12. Dez. 2014, BRB vom 21. Aug. 2015 – [AS **2015** 2887](https://fedlex.data.admin.ch/eli/oc/2015/541); [BBl **2013** 5853](https://fedlex.data.admin.ch/eli/fga/2013/1075), [**2014** 9675](https://fedlex.data.admin.ch/eli/fga/2014/2098), [**2015** 6313](https://fedlex.data.admin.ch/eli/fga/2015/1509)).
 
-##### Art. 119*a*[^art_119atransplantationsmedizin-1] Transplantationsmedizin
+##### Art. 119*a*[^art_119a-1] Transplantationsmedizin
 
 <sup>1</sup> Der Bund erlässt Vorschriften auf dem Gebiet der Transplantation von Organen, Geweben und Zellen. Er sorgt dabei für den Schutz der Menschenwürde, der Persönlichkeit und der Gesundheit.
 
@@ -1382,19 +1382,19 @@ Bund und Kantone sorgen im Rahmen ihrer Zuständigkeiten für die Berücksichtig
 
 <sup>3</sup> Die Spende von menschlichen Organen, Geweben und Zellen ist unentgeltlich. Der Handel mit menschlichen Organen ist verboten.
 
-[^art_119atransplantationsmedizin-1]: Angenommen in der Volksabstimmung vom 7. Febr. 1999, in Kraft seit 1. Jan. 2000 (BB vom 26. Juni 1998, BRB vom 23. März 1999 – AS 1999 1341; BBl 1997 III 653, 1998 3473, 1999 2912 8768).
+[^art_119a-1]: Angenommen in der [Volksabstimmung vom 7. Febr. 1999](http://www.admin.ch/ch/d/pore/va/19990207/index.html), in Kraft seit 1. Jan. 2000 (BB vom 26. Juni 1998, BRB vom 23. März 1999 – [AS **1999** 1341](https://fedlex.data.admin.ch/eli/oc/1999/186); [BBl **1997** III 653](https://fedlex.data.admin.ch/eli/fga/1997/3_653_613_557), **1998** 3473, **1999** 2912 [8768](https://fedlex.data.admin.ch/eli/fga/1999/1_8768_7967_7589)).
 
-##### Art. 120 Gentechnologie im Ausserhumanbereich[^art_120gentechnologie-1]*
+##### Art. 120 Gentechnologie im Ausserhumanbereich[^art_120-1]*
 
 <sup>1</sup> Der Mensch und seine Umwelt sind vor Missbräuchen der Gentechnologie geschützt.
 
 <sup>2</sup> Der Bund erlässt Vorschriften über den Umgang mit Keim- und Erbgut von Tieren, Pflanzen und anderen Organismen. Er trägt dabei der Würde der Kreatur sowie der Sicherheit von Mensch, Tier und Umwelt Rechnung und schützt die genetische Vielfalt der Tier- und Pflanzenarten.
 
-[^art_120gentechnologie-1]: * Mit Übergangsbestimmung.
+[^art_120-1]: <sup>*</sup> Mit Übergangsbestimmung.
 
-#### 9. Abschnitt: <br>Aufenthalt und Niederlassung von Ausländerinnen und Ausländern
+#### 9. Abschnitt: Aufenthalt und Niederlassung von Ausländerinnen und Ausländern
 
-##### Art. 121 Gesetzgebung im Ausländer- und Asylbereich[^art_121gesetzgebung-1]*[^art_121gesetzgebung-2]
+##### Art. 121 Gesetzgebung im Ausländer- und Asylbereich[^art_121-1]*[^art_121-2]
 
 <sup>1</sup> Die Gesetzgebung über die Ein- und Ausreise, den Aufenthalt und die Niederlassung von Ausländerinnen und Ausländern sowie über die Gewährung von Asyl ist Sache des Bundes.
 
@@ -1403,22 +1403,22 @@ Bund und Kantone sorgen im Rahmen ihrer Zuständigkeiten für die Berücksichtig
 <sup>3</sup> Sie verlieren unabhängig von ihrem ausländerrechtlichen Status ihr Aufenthaltsrecht sowie alle Rechtsansprüche auf Aufenthalt in der Schweiz, wenn sie:
 
 - a. wegen eines vorsätzlichen Tötungsdelikts, wegen einer Vergewaltigung oder eines anderen schweren Sexualdelikts, wegen eines anderen Gewaltdelikts wie Raub, wegen Menschenhandels, Drogenhandels oder eines Einbruchsdelikts rechtskräftig verurteilt worden sind; oder
-- b. missbräuchlich Leistungen der Sozialversicherungen oder der Sozialhilfe bezogen haben.[^art_121gesetzgebung-3]
+- b. missbräuchlich Leistungen der Sozialversicherungen oder der Sozialhilfe bezogen haben.[^art_121-3]
 
-<sup>4</sup> Der Gesetzgeber umschreibt die Tatbestände nach Absatz 3 näher. Er kann sie um weitere Tatbestände ergänzen.[^art_121gesetzgebung-4]
+<sup>4</sup> Der Gesetzgeber umschreibt die Tatbestände nach Absatz 3 näher. Er kann sie um weitere Tatbestände ergänzen.[^art_121-4]
 
-<sup>5</sup> Ausländerinnen und Ausländer, die nach den Absätzen 3 und 4 ihr Aufenthaltsrecht sowie alle Rechtsansprüche auf Aufenthalt in der Schweiz verlieren, sind von der zuständigen Behörde aus der Schweiz auszuweisen und mit einem Einreiseverbot von 5–15 Jahren zu belegen. Im Wiederholungsfall ist das Einreiseverbot auf 20 Jahre anzusetzen.[^art_121gesetzgebung-5]
+<sup>5</sup> Ausländerinnen und Ausländer, die nach den Absätzen 3 und 4 ihr Aufenthaltsrecht sowie alle Rechtsansprüche auf Aufenthalt in der Schweiz verlieren, sind von der zuständigen Behörde aus der Schweiz auszuweisen und mit einem Einreiseverbot von 5–15 Jahren zu belegen. Im Wiederholungsfall ist das Einreiseverbot auf 20 Jahre anzusetzen.[^art_121-5]
 
-<sup>6</sup> Wer das Einreiseverbot missachtet oder sonstwie illegal in die Schweiz einreist, macht sich strafbar. Der Gesetzgeber erlässt die entsprechenden Bestimmungen.[^art_121gesetzgebung-6]
+<sup>6</sup> Wer das Einreiseverbot missachtet oder sonstwie illegal in die Schweiz einreist, macht sich strafbar. Der Gesetzgeber erlässt die entsprechenden Bestimmungen.[^art_121-6]
 
-[^art_121gesetzgebung-1]: * Mit Übergangsbestimmung.
-[^art_121gesetzgebung-2]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 9. Febr. 2014 (BB vom 27. Sept. 2013, BRB vom 13. Mai 2014 – AS 2014 1391; BBl 2011 6269, 2012 3869, 2013 291 7351, 2014 4117).
-[^art_121gesetzgebung-3]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010 (BB vom 18. Juni 2010, BRB 17. März 2011 – AS 2011 1199; BBl 2008 1927, 2009 5097, 2010 4241, 2011 2771).
-[^art_121gesetzgebung-4]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010 (BB vom 18. Juni 2010, BRB 17. März 2011 – AS 2011 1199; BBl 2008 1927, 2009 5097, 2010 4241, 2011 2771).
-[^art_121gesetzgebung-5]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010 (BB vom 18. Juni 2010, BRB 17. März 2011 – AS 2011 1199; BBl 2008 1927, 2009 5097, 2010 4241, 2011 2771).
-[^art_121gesetzgebung-6]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010 (BB vom 18. Juni 2010, BRB 17. März 2011 – AS 2011 1199; BBl 2008 1927, 2009 5097, 2010 4241, 2011 2771).
+[^art_121-1]: <sup>*</sup> Mit Übergangsbestimmung.
+[^art_121-2]: Angenommen in der [Volksabstimmung vom 9. Febr. 2014](http://www.admin.ch/ch/d/pore/va/20140209/index.html), in Kraft seit 9. Febr. 2014 (BB vom 27. Sept. 2013, BRB vom 13. Mai 2014 – [AS **2014** 1391](https://fedlex.data.admin.ch/eli/oc/2014/295); [BBl **2011** 6269](https://fedlex.data.admin.ch/eli/fga/2011/924), [**2012** 3869](https://fedlex.data.admin.ch/eli/fga/2012/506), [**2013** 291](https://fedlex.data.admin.ch/eli/fga/2013/50)[7351](https://fedlex.data.admin.ch/eli/fga/2013/1414), [**2014** 4117](https://fedlex.data.admin.ch/eli/fga/2014/972)).
+[^art_121-3]: Angenommen in der [Volksabstimmung vom 28. Nov. 2010](http://www.admin.ch/ch/d/pore/va/20101128/index.html), in Kraft seit 28. Nov. 2010 (BB vom 18. Juni 2010, BRB 17. März 2011 – [AS **2011** 1199](https://fedlex.data.admin.ch/eli/oc/2011/175); [BBl **2008** 1927](https://fedlex.data.admin.ch/eli/fga/2008/430), [**2009** 5097](https://fedlex.data.admin.ch/eli/fga/2009/876), [**2010** 4241](https://fedlex.data.admin.ch/eli/fga/2010/717), [**2011** 2771](https://fedlex.data.admin.ch/eli/fga/2011/395)).
+[^art_121-4]: Angenommen in der [Volksabstimmung vom 28. Nov. 2010](http://www.admin.ch/ch/d/pore/va/20101128/index.html), in Kraft seit 28. Nov. 2010 (BB vom 18. Juni 2010, BRB 17. März 2011 – [AS **2011** 1199](https://fedlex.data.admin.ch/eli/oc/2011/175); [BBl **2008** 1927](https://fedlex.data.admin.ch/eli/fga/2008/430), [**2009** 5097](https://fedlex.data.admin.ch/eli/fga/2009/876), [**2010** 4241](https://fedlex.data.admin.ch/eli/fga/2010/717), [**2011** 2771](https://fedlex.data.admin.ch/eli/fga/2011/395)).
+[^art_121-5]: Angenommen in der [Volksabstimmung vom 28. Nov. 2010](http://www.admin.ch/ch/d/pore/va/20101128/index.html), in Kraft seit 28. Nov. 2010 (BB vom 18. Juni 2010, BRB 17. März 2011 – [AS **2011** 1199](https://fedlex.data.admin.ch/eli/oc/2011/175); [BBl **2008** 1927](https://fedlex.data.admin.ch/eli/fga/2008/430), [**2009** 5097](https://fedlex.data.admin.ch/eli/fga/2009/876), [**2010** 4241](https://fedlex.data.admin.ch/eli/fga/2010/717), [**2011** 2771](https://fedlex.data.admin.ch/eli/fga/2011/395)).
+[^art_121-6]: Angenommen in der [Volksabstimmung vom 28. Nov. 2010](http://www.admin.ch/ch/d/pore/va/20101128/index.html), in Kraft seit 28. Nov. 2010 (BB vom 18. Juni 2010, BRB 17. März 2011 – [AS **2011** 1199](https://fedlex.data.admin.ch/eli/oc/2011/175); [BBl **2008** 1927](https://fedlex.data.admin.ch/eli/fga/2008/430), [**2009** 5097](https://fedlex.data.admin.ch/eli/fga/2009/876), [**2010** 4241](https://fedlex.data.admin.ch/eli/fga/2010/717), [**2011** 2771](https://fedlex.data.admin.ch/eli/fga/2011/395)).
 
-##### Art. 121*a*[^art_121asteuerung-1] Steuerung der Zuwanderung[^art_121asteuerung-2]*
+##### Art. 121*a*[^art_121a-1] Steuerung der Zuwanderung[^art_121a-2]*
 
 <sup>1</sup> Die Schweiz steuert die Zuwanderung von Ausländerinnen und Ausländern eigenständig.
 
@@ -1430,20 +1430,20 @@ Bund und Kantone sorgen im Rahmen ihrer Zuständigkeiten für die Berücksichtig
 
 <sup>5</sup> Das Gesetz regelt die Einzelheiten.
 
-[^art_121asteuerung-1]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 9. Febr. 2014 (BB vom 27. Sept. 2013, BRB vom 13. Mai 2014 – AS 2014 1391; BBl 2011 6269, 2012 3869, 2013 291 7351, 2014 4117).
-[^art_121asteuerung-2]: * Mit Übergangsbestimmung.
+[^art_121a-1]: Angenommen in der [Volksabstimmung vom 9. Febr. 2014](http://www.admin.ch/ch/d/pore/va/20140209/index.html), in Kraft seit 9. Febr. 2014 (BB vom 27. Sept. 2013, BRB vom 13. Mai 2014 – [AS **2014** 1391](https://fedlex.data.admin.ch/eli/oc/2014/295); [BBl **2011** 6269](https://fedlex.data.admin.ch/eli/fga/2011/924), [**2012** 3869](https://fedlex.data.admin.ch/eli/fga/2012/506), [**2013** 291](https://fedlex.data.admin.ch/eli/fga/2013/50)[7351](https://fedlex.data.admin.ch/eli/fga/2013/1414), [**2014** 4117](https://fedlex.data.admin.ch/eli/fga/2014/972)).
+[^art_121a-2]: <sup>*</sup> Mit Übergangsbestimmung.
 
 #### 10. Abschnitt: Zivilrecht, Strafrecht, Messwesen
 
-##### Art. 122[^art_122zivilrecht-1] Zivilrecht
+##### Art. 122[^art_122-1] Zivilrecht
 
 <sup>1</sup> Die Gesetzgebung auf dem Gebiet des Zivilrechts und des Zivilprozessrechts ist Sache des Bundes.
 
 <sup>2</sup> Für die Organisation der Gerichte und die Rechtsprechung in Zivilsachen sind die Kantone zuständig, soweit das Gesetz nichts anderes vorsieht.
 
-[^art_122zivilrecht-1]: Angenommen in der Volksabstimmung vom 12. März 2000, in Kraft seit 1. Jan. 2007 (BB vom 8. Okt. 1999, BRB vom 17. Mai 2000, BB vom 8. März 2005 – AS 2002 3148, 2006 1059; BBl 1997 I 1, 1999 8633, 2000 2990, 2001 4202).
+[^art_122-1]: Angenommen in der [Volksabstimmung vom 12. März 2000](http://www.admin.ch/ch/d/pore/va/20000312/index.html), in Kraft seit 1. Jan. 2007 (BB vom 8. Okt. 1999, BRB vom 17. Mai 2000, BB vom 8. März 2005 – [AS **2002** 3148](https://fedlex.data.admin.ch/eli/oc/2002/467), [**2006** 1059](https://fedlex.data.admin.ch/eli/oc/2006/185); [BBl **1997** I 1](https://fedlex.data.admin.ch/eli/fga/1997/1_1_1_1), [**1999** 8633](https://fedlex.data.admin.ch/eli/fga/1999/1_8633_7831_7454), [**2000** 2990](https://fedlex.data.admin.ch/eli/fga/2000/615), [**2001** 4202](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
-##### Art. 123[^art_123strafrecht-1] Strafrecht
+##### Art. 123[^art_123-1] Strafrecht
 
 <sup>1</sup> Die Gesetzgebung auf dem Gebiet des Strafrechts und des Strafprozessrechts ist Sache des Bundes.
 
@@ -1453,10 +1453,10 @@ Bund und Kantone sorgen im Rahmen ihrer Zuständigkeiten für die Berücksichtig
 
 - a. für die Errichtung von Anstalten;
 - b. für Verbesserungen im Straf- und Massnahmenvollzug;
-- c. an Einrichtungen, die erzieherische Massnahmen an Kindern, Jugendlichen und jungen Erwachsenen vollziehen.[^art_123strafrecht-2]
+- c. an Einrichtungen, die erzieherische Massnahmen an Kindern, Jugendlichen und jungen Erwachsenen vollziehen.[^art_123-2]
 
-[^art_123strafrecht-1]: Angenommen in der Volksabstimmung vom 12. März 2000, in Kraft seit 1. April 2003 (BB vom 8. Okt. 1999, BRB vom 17. Mai 2000, BB vom 24. Sept. 2002 – AS 2002 3148; BBl 1997 I 1, 1999 8633, 2000 2990, 2001 4202).
-[^art_123strafrecht-2]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^art_123-1]: Angenommen in der [Volksabstimmung vom 12. März 2000](http://www.admin.ch/ch/d/pore/va/20000312/index.html), in Kraft seit 1. April 2003 (BB vom 8. Okt. 1999, BRB vom 17. Mai 2000, BB vom 24. Sept. 2002 – [AS **2002** 3148](https://fedlex.data.admin.ch/eli/oc/2002/467); [BBl **1997** I 1](https://fedlex.data.admin.ch/eli/fga/1997/1_1_1_1), [**1999** 8633](https://fedlex.data.admin.ch/eli/fga/1999/1_8633_7831_7454), [**2000** 2990](https://fedlex.data.admin.ch/eli/fga/2000/615), [**2001** 4202](https://fedlex.data.admin.ch/eli/fga/2001/731)).
+[^art_123-2]: Angenommen in der [Volksabstimmung vom 28. Nov. 2004](http://www.admin.ch/ch/d/pore/va/20041128/index.html), in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – [AS **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [BBl **2002** 2291](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6591](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 951](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
 ##### Art. 123*a*[^art_123a-1]
 
@@ -1466,19 +1466,19 @@ Bund und Kantone sorgen im Rahmen ihrer Zuständigkeiten für die Berücksichtig
 
 <sup>3</sup> Alle Gutachten zur Beurteilung der Sexual- und Gewaltstraftäter sind von mindestens zwei voneinander unabhängigen, erfahrenen Fachleuten unter Berücksichtigung aller für die Beurteilung wichtigen Grundlagen zu erstellen.
 
-[^art_123a-1]: Angenommen in der Volksabstimmung vom 8. Febr. 2004, in Kraft seit 8. Febr. 2004 (BB vom 20. Juni 2003, BRB vom 21. April 2004 – AS 2004 2341; BBl 2000 3336, 2001 3433, 2003 4434, 2004 2199).
+[^art_123a-1]: Angenommen in der [Volksabstimmung vom 8. Febr. 2004](http://www.admin.ch/ch/d/pore/va/20040208/index.html), in Kraft seit 8. Febr. 2004 (BB vom 20. Juni 2003, BRB vom 21. April 2004 – [AS **2004** 2341](https://fedlex.data.admin.ch/eli/oc/2004/272); [BBl **2000** 3336](https://fedlex.data.admin.ch/eli/fga/2000/693), [**2001** 3433](https://fedlex.data.admin.ch/eli/fga/2001/638), [**2003** 4434](https://fedlex.data.admin.ch/eli/fga/2003/678), [**2004** 2199](https://fedlex.data.admin.ch/eli/fga/2004/404)).
 
-##### Art. 123*b*[^art_123bunverj-1] Unverjährbarkeit der Strafverfolgung und der Strafe bei sexuellen und bei pornografischen Straftaten an Kindern vor der Pubertät
+##### Art. 123*b*[^art_123b-1] Unverjährbarkeit der Strafverfolgung und der Strafe bei sexuellen und bei pornografischen Straftaten an Kindern vor der Pubertät
 
 Die Verfolgung sexueller oder pornografischer Straftaten an Kindern vor der Pubertät und die Strafe für solche Taten sind unverjährbar.
 
-[^art_123bunverj-1]: Angenommen in der Volksabstimmung vom 30. Nov. 2008, in Kraft seit 30. Nov. 2008 (BB vom 13. Juni 2008, BRB vom 23. Jan. 2009 – AS 2009 471; BBl 2006 3657, 2007 5369, 2008 5245, 2009 605).
+[^art_123b-1]: Angenommen in der [Volksabstimmung vom 30. Nov. 2008](http://www.admin.ch/ch/d/pore/va/20081130/index.html), in Kraft seit 30. Nov. 2008 (BB vom 13. Juni 2008, BRB vom 23. Jan. 2009 – [AS **2009** 471](https://fedlex.data.admin.ch/eli/oc/2009/82); [BBl **2006** 3657](https://fedlex.data.admin.ch/eli/fga/2006/386), [**2007** 5369](https://fedlex.data.admin.ch/eli/fga/2007/758), [**2008** 5245](https://fedlex.data.admin.ch/eli/fga/2008/935), [**2009** 605](https://fedlex.data.admin.ch/eli/fga/2009/121)).
 
-##### Art. 123*c*[^art_123cmassnahme-1] Massnahme nach Sexualdelikten an Kindern oder an zum Widerstand unfähigen oder urteilsunfähigen Personen
+##### Art. 123*c*[^art_123c-1] Massnahme nach Sexualdelikten an Kindern oder an zum Widerstand unfähigen oder urteilsunfähigen Personen
 
 Personen, die verurteilt werden, weil sie die sexuelle Unversehrtheit eines Kindes oder einer abhängigen Person beeinträchtigt haben, verlieren endgültig das Recht, eine berufliche oder ehrenamtliche Tätigkeit mit Minderjährigen oder Abhängigen auszuüben.
 
-[^art_123cmassnahme-1]: Angenommen in der Volksabstimmung vom 18. Mai 2014, in Kraft seit 18. Mai 2014 (BRB vom 20. Febr. 2014 – AS 2014 2771; BBl 2009 7021, 2011 4435, 2012 8819, 2014 6349 1779).
+[^art_123c-1]: Angenommen in der [Volksabstimmung vom 18. Mai 2014](http://www.admin.ch/ch/d/pore/va/20140518/index.html), in Kraft seit 18. Mai 2014 (BRB vom 20. Febr. 2014 – [AS **2014** 2771](https://fedlex.data.admin.ch/eli/oc/2014/477); [BBl **2009** 7021](https://fedlex.data.admin.ch/eli/fga/2009/1249), [**2011** 4435](https://fedlex.data.admin.ch/eli/fga/2011/670), [**2012** 8819](https://fedlex.data.admin.ch/eli/fga/2012/1575), [**2014** 6349](https://fedlex.data.admin.ch/eli/fga/2014/1415)[1779](https://fedlex.data.admin.ch/eli/fga/2014/304)).
 
 ##### Art. 124 Opferhilfe
 
@@ -1490,7 +1490,7 @@ Die Gesetzgebung über das Messwesen ist Sache des Bundes.
 
 ### 3. Kapitel: Finanzordnung
 
-#### Art. 126[^art_126haushaltf-1] Haushaltführung
+#### Art. 126[^art_126-1] Haushaltführung
 
 <sup>1</sup> Der Bund hält seine Ausgaben und Einnahmen auf Dauer im Gleichgewicht.
 
@@ -1502,7 +1502,7 @@ Die Gesetzgebung über das Messwesen ist Sache des Bundes.
 
 <sup>5</sup> Das Gesetz regelt die Einzelheiten.
 
-[^art_126haushaltf-1]: Angenommen in der Volksabstimmung vom 2. Dez. 2001, in Kraft seit 2. Dez. 2001 (BB vom 22. Juni 2001, BRB vom 4. Febr. 2002 – AS 2002 241; BBl 2000 4653, 2001 2387 2878, 2002 1209).
+[^art_126-1]: Angenommen in der [Volksabstimmung vom 2. Dez. 2001](http://www.admin.ch/ch/d/pore/va/20011202/index.html), in Kraft seit 2. Dez. 2001 (BB vom 22. Juni 2001, BRB vom 4. Febr. 2002 – [AS **2002** 241](https://fedlex.data.admin.ch/eli/oc/2002/51); [BBl **2000** 4653](https://fedlex.data.admin.ch/eli/fga/2000/962), [**2001** 2387](https://fedlex.data.admin.ch/eli/fga/2001/510)[2878](https://fedlex.data.admin.ch/eli/fga/2001/554), [**2002** 1209](https://fedlex.data.admin.ch/eli/fga/2002/150)).
 
 #### Art. 127 Grundsätze der Besteuerung
 
@@ -1512,24 +1512,24 @@ Die Gesetzgebung über das Messwesen ist Sache des Bundes.
 
 <sup>3</sup> Die interkantonale Doppelbesteuerung ist untersagt. Der Bund trifft die erforderlichen Massnahmen.
 
-#### Art. 128 Direkte Steuern[^art_128direkte-1]*
+#### Art. 128 Direkte Steuern[^art_128-1]*
 
 <sup>1</sup> Der Bund kann eine direkte Steuer erheben:
 
 - a. von höchstens 11,5 Prozent auf dem Einkommen der natürlichen Personen;
-- b. [^art_128direkte-2] von höchstens 8,5 Prozent auf dem Reinertrag der juristischen Personen;
-- c. [^art_128direkte-3] …
+- b.[^art_128-2] von höchstens 8,5 Prozent auf dem Reinertrag der juristischen Personen;
+- c.[^art_128-3] …
 
 <sup>2</sup> Der Bund nimmt bei der Festsetzung der Tarife auf die Belastung durch die direkten Steuern der Kantone und Gemeinden Rücksicht.
 
 <sup>3</sup> Bei der Steuer auf dem Einkommen der natürlichen Personen werden die Folgen der kalten Progression periodisch ausgeglichen.
 
-<sup>4</sup> Die Steuer wird von den Kantonen veranlagt und eingezogen. Vom Rohertrag der Steuer fallen ihnen mindestens 17 Prozent zu. Der Anteil kann bis auf 15 Prozent gesenkt werden, sofern die Auswirkungen des Finanzausgleichs dies erfordern.[^art_128direkte-4]
+<sup>4</sup> Die Steuer wird von den Kantonen veranlagt und eingezogen. Vom Rohertrag der Steuer fallen ihnen mindestens 17 Prozent zu. Der Anteil kann bis auf 15 Prozent gesenkt werden, sofern die Auswirkungen des Finanzausgleichs dies erfordern.[^art_128-4]
 
-[^art_128direkte-1]: * Mit Übergangsbestimmung.
-[^art_128direkte-2]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2007 (BB vom 19. März 2004, BRB vom 26. Jan. 2005, BRB vom 2. Febr. 2006 – AS 2006 1057; BBl 2003 1531, 2004 1363, 2005 951).
-[^art_128direkte-3]: Aufgehoben in der Volksabstimmung vom 28. Nov. 2004, mit Wirkung seit 1. Jan. 2007 (BB vom 19. März 2004, BRB vom 26. Jan. 2005, BRB vom 2. Febr. 2006 – AS 2006 1057; BBl 2003 1531, 2004 1363, 2005 951).
-[^art_128direkte-4]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^art_128-1]: <sup>*</sup> Mit Übergangsbestimmung.
+[^art_128-2]: Angenommen in der [Volksabstimmung vom 28. Nov. 2004](http://www.admin.ch/ch/d/pore/va/20041128/index.html), in Kraft seit 1. Jan. 2007 (BB vom 19. März 2004, BRB vom 26. Jan. 2005, BRB vom 2. Febr. 2006 – [AS **2006** 1057](https://fedlex.data.admin.ch/eli/oc/2006/184); [BBl **2003** 1531](https://fedlex.data.admin.ch/eli/fga/2003/220), [**2004** 1363](https://fedlex.data.admin.ch/eli/fga/2004/254), [**2005** 951](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^art_128-3]: Aufgehoben in der [Volksabstimmung vom 28. Nov. 2004](http://www.admin.ch/ch/d/pore/va/20041128/index.html), mit Wirkung seit 1. Jan. 2007 (BB vom 19. März 2004, BRB vom 26. Jan. 2005, BRB vom 2. Febr. 2006 – [AS **2006** 1057](https://fedlex.data.admin.ch/eli/oc/2006/184); [BBl **2003** 1531](https://fedlex.data.admin.ch/eli/fga/2003/220), [**2004** 1363](https://fedlex.data.admin.ch/eli/fga/2004/254), [**2005** 951](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^art_128-4]: Angenommen in der [Volksabstimmung vom 28. Nov. 2004](http://www.admin.ch/ch/d/pore/va/20041128/index.html), in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – [AS **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [BBl **2002** 2291](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6591](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 951](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
 #### Art. 129 Steuerharmonisierung
 
@@ -1539,25 +1539,25 @@ Die Gesetzgebung über das Messwesen ist Sache des Bundes.
 
 <sup>3</sup> Der Bund kann Vorschriften gegen ungerechtfertigte steuerliche Vergünstigungen erlassen.
 
-#### Art. 130[^art_130mehrwertsteuer-1] Mehrwertsteuer[^art_130mehrwertsteuer-2]*
+#### Art. 130[^art_130-1] Mehrwertsteuer[^art_130-2]*
 
 <sup>1</sup> Der Bund kann auf Lieferungen von Gegenständen und auf Dienstleistungen einschliesslich Eigenverbrauch sowie auf Einfuhren eine Mehrwertsteuer mit einem Normalsatz von höchstens 6,5 Prozent und einem reduzierten Satz von mindestens 2,0 Prozent erheben.
 
-<sup>2</sup> Das Gesetz kann für die Besteuerung der Beherbergungsleistungen einen Satz zwischen dem reduzierten Satz und dem Normalsatz festlegen.[^art_130mehrwertsteuer-3]
+<sup>2</sup> Das Gesetz kann für die Besteuerung der Beherbergungsleistungen einen Satz zwischen dem reduzierten Satz und dem Normalsatz festlegen.[^art_130-3]
 
-<sup>3</sup> Ist wegen der Entwicklung des Altersaufbaus die Finanzierung der Alters-, Hinterlassenen- und Invalidenversicherung nicht mehr gewährleistet, so kann in der Form eines Bundesgesetzes der Normalsatz um höchstens 1 Prozentpunkt und der reduzierte Satz um höchstens 0,3 Prozentpunkte erhöht werden.[^art_130mehrwertsteuer-4]
+<sup>3</sup> Ist wegen der Entwicklung des Altersaufbaus die Finanzierung der Alters-, Hinterlassenen- und Invalidenversicherung nicht mehr gewährleistet, so kann in der Form eines Bundesgesetzes der Normalsatz um höchstens 1 Prozentpunkt und der reduzierte Satz um höchstens 0,3 Prozentpunkte erhöht werden.[^art_130-4]
 
-<sup>3bis</sup> Zur Finanzierung der Eisenbahninfrastruktur werden die Sätze um 0,1 Prozentpunkte erhöht.[^art_130mehrwertsteuer-5]
+<sup>3bis</sup> Zur Finanzierung der Eisenbahninfrastruktur werden die Sätze um 0,1 Prozentpunkte erhöht.[^art_130-5]
 
-4 5 Prozent des nicht zweckgebundenen Ertrags werden für die Prämienverbilligung in der Krankenversicherung zu Gunsten unterer Einkommensschichten verwendet, sofern nicht durch Gesetz eine andere Verwendung zur Entlastung unterer Einkommensschichten festgelegt wird.
+<sup>4</sup> 5 Prozent des nicht zweckgebundenen Ertrags werden für die Prämienverbilligung in der Krankenversicherung zu Gunsten unterer Einkommensschichten verwendet, sofern nicht durch Gesetz eine andere Verwendung zur Entlastung unterer Einkommensschichten festgelegt wird.
 
-[^art_130mehrwertsteuer-1]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2007 (BB vom 19. März 2004, BRB vom 26. Jan. 2005, BRB vom 2. Febr. 2006 – AS 2006 1057; BBl 2003 1531, 2004 1363, 2005 951).
-[^art_130mehrwertsteuer-2]: * Mit Übergangsbestimmung.
-[^art_130mehrwertsteuer-3]: Vom 1. Jan. 2018 bis längstens zum 31. Dez. 2027 beträgt der Sondersatz für Beherbergungsleistungen 3,7 % (Art. 25 Abs. 4 des Mehrwertsteuergesetzes vom 12. Juni 2009 – SR 641.20).
-[^art_130mehrwertsteuer-4]: Vom 1. Jan. 2018 bis längstens zum 31. Dez. 2030 betragen die Mehrwertsteuersätze 7,7 % (Normalsatz) und 2,5 % (ermässigter Satz) (Art. 25 Abs. 1 und 2 des Mehrwertsteuergesetzes vom 12. Juni 2009 – SR 641.20).
-[^art_130mehrwertsteuer-5]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. Jan. 2016 (BB vom 20. Juni 2013, BRB vom 13. Mai 2014, BRB vom 2. Juni 2014, BRB vom 6. Juni 2014 – AS 2015 645; BBl 2010 6637, 2012 1577, 2013 4725 6518, 2014 4113 4117).
+[^art_130-1]: Angenommen in der [Volksabstimmung vom 28. Nov. 2004](http://www.admin.ch/ch/d/pore/va/20041128/index.html), in Kraft seit 1. Jan. 2007 (BB vom 19. März 2004, BRB vom 26. Jan. 2005, BRB vom 2. Febr. 2006 – [AS **2006** 1057](https://fedlex.data.admin.ch/eli/oc/2006/184); [BBl **2003** 1531](https://fedlex.data.admin.ch/eli/fga/2003/220), [**2004** 1363](https://fedlex.data.admin.ch/eli/fga/2004/254), [**2005** 951](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^art_130-2]: <sup>*</sup> Mit Übergangsbestimmung.
+[^art_130-3]: Vom 1. Jan. 2018 bis längstens zum 31. Dez. 2027 beträgt der Sondersatz für Beherbergungsleistungen 3,7 % (Art. 25 Abs. 4 des Mehrwertsteuergesetzes vom 12. Juni 2009 – [SR **641.20**](https://fedlex.data.admin.ch/eli/cc/2009/615)).
+[^art_130-4]: Vom 1. Jan. 2018 bis längstens zum 31. Dez. 2030 betragen die Mehrwertsteuersätze 7,7 % (Normalsatz) und 2,5 % (ermässigter Satz) (Art. 25 Abs. 1 und 2 des Mehrwertsteuergesetzes vom 12. Juni 2009 – [SR **641.20**](https://fedlex.data.admin.ch/eli/cc/2009/615)).
+[^art_130-5]: Angenommen in der [Volksabstimmung vom 9. Febr. 2014](http://www.admin.ch/ch/d/pore/va/20140209/index.html), in Kraft seit 1. Jan. 2016 (BB vom 20. Juni 2013, BRB vom 13. Mai 2014, BRB vom 2. Juni 2014, BRB vom 6. Juni 2014 – [AS **2015** 645](https://fedlex.data.admin.ch/eli/oc/2015/104); [BBl **2010** 6637](https://fedlex.data.admin.ch/eli/fga/2010/1168), [**2012** 1577](https://fedlex.data.admin.ch/eli/fga/2012/305), [**2013** 4725](https://fedlex.data.admin.ch/eli/fga/2013/897)[6518](https://fedlex.data.admin.ch/eli/fga/2013/1136), [**2014** 4113](https://fedlex.data.admin.ch/eli/fga/2014/970)[4117](https://fedlex.data.admin.ch/eli/fga/2014/972)).
 
-#### Art. 131 Besondere Verbrauchssteuern[^art_131besondere-1]*
+#### Art. 131 Besondere Verbrauchssteuern[^art_131-1]*
 
 <sup>1</sup> Der Bund kann besondere Verbrauchssteuern erheben auf:
 
@@ -1570,23 +1570,23 @@ Die Gesetzgebung über das Messwesen ist Sache des Bundes.
 <sup>2</sup> Er kann zudem erheben:
 
 - a. einen Zuschlag auf der Verbrauchssteuer auf allen Treibstoffen, ausser den Flugtreibstoffen;
-- b. eine Abgabe, wenn für das Motorfahrzeug andere Antriebsmittel als Treibstoffe nach Absatz 1 Buchstabe e verwendet werden.[^art_131besondere-2]
+- b. eine Abgabe, wenn für das Motorfahrzeug andere Antriebsmittel als Treibstoffe nach Absatz 1 Buchstabe e verwendet werden.[^art_131-2]
 
-<sup>2bis</sup> Reichen die Mittel für die Erfüllung der in Artikel 87*b* vorgesehenen Aufgaben im Zusammenhang mit dem Luftverkehr nicht aus, so erhebt der Bund auf den Flugtreibstoffen einen Zuschlag auf der Verbrauchssteuer.[^art_131besondere-3]
+<sup>2bis</sup> Reichen die Mittel für die Erfüllung der in Artikel 87*b* vorgesehenen Aufgaben im Zusammenhang mit dem Luftverkehr nicht aus, so erhebt der Bund auf den Flugtreibstoffen einen Zuschlag auf der Verbrauchssteuer.[^art_131-3]
 
 <sup>3</sup> Die Kantone erhalten 10 Prozent des Reinertrags aus der Besteuerung der gebrannten Wasser. Diese Mittel sind zur Bekämpfung der Ursachen und Wirkungen von Suchtproblemen zu verwenden.
 
-[^art_131besondere-1]: * Mit Übergangsbestimmung.
-[^art_131besondere-2]: Angenommen in der Volksabstimmung vom 12. Febr. 2017, in Kraft seit 1. Jan. 2018 (BB vom 30. Sept. 2016, BRB vom 10. Nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387).
-[^art_131besondere-3]: Angenommen in der Volksabstimmung vom 12. Febr. 2017, in Kraft seit 1. Jan. 2018 (BB vom 30. Sept. 2016, BRB vom 10. Nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387).
+[^art_131-1]: <sup>*</sup> Mit Übergangsbestimmung.
+[^art_131-2]: Angenommen in der [Volksabstimmung vom 12. Febr. 2017](http://www.admin.ch/ch/d/pore/va/20170212/index.html), in Kraft seit 1. Jan. 2018 (BB vom 30. Sept. 2016, BRB vom 10. Nov. 2016 – [AS **2017** 6731](https://fedlex.data.admin.ch/eli/oc/2017/751); [BBl **2015** 2065](https://fedlex.data.admin.ch/eli/fga/2015/416), [**2016** 7587](https://fedlex.data.admin.ch/eli/fga/2016/1628), [**2017** 3387](https://fedlex.data.admin.ch/eli/fga/2017/748)).
+[^art_131-3]: Angenommen in der [Volksabstimmung vom 12. Febr. 2017](http://www.admin.ch/ch/d/pore/va/20170212/index.html), in Kraft seit 1. Jan. 2018 (BB vom 30. Sept. 2016, BRB vom 10. Nov. 2016 – [AS **2017** 6731](https://fedlex.data.admin.ch/eli/oc/2017/751); [BBl **2015** 2065](https://fedlex.data.admin.ch/eli/fga/2015/416), [**2016** 7587](https://fedlex.data.admin.ch/eli/fga/2016/1628), [**2017** 3387](https://fedlex.data.admin.ch/eli/fga/2017/748)).
 
 #### Art. 132 Stempelsteuer und Verrechnungssteuer
 
 <sup>1</sup> Der Bund kann auf Wertpapieren, auf Quittungen von Versicherungsprämien und auf anderen Urkunden des Handelsverkehrs eine Stempelsteuer erheben; ausgenommen von der Stempelsteuer sind Urkunden des Grundstück- und Grundpfandverkehrs.
 
-<sup>2</sup> Der Bund kann auf dem Ertrag von beweglichem Kapitalvermögen, auf Lotteriegewinnen und auf Versicherungsleistungen eine Verrechnungssteuer erheben. Vom Steuerertrag fallen 10 Prozent den Kantonen zu.[^art_132stempelsteuer-1]
+<sup>2</sup> Der Bund kann auf dem Ertrag von beweglichem Kapitalvermögen, auf Lotteriegewinnen und auf Versicherungsleistungen eine Verrechnungssteuer erheben. Vom Steuerertrag fallen 10 Prozent den Kantonen zu.[^art_132-1]
 
-[^art_132stempelsteuer-1]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^art_132-1]: Angenommen in der [Volksabstimmung vom 28. Nov. 2004](http://www.admin.ch/ch/d/pore/va/20041128/index.html), in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – [AS **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [BBl **2002** 2291](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6591](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 951](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
 #### Art. 133 Zölle
 
@@ -1596,7 +1596,7 @@ Die Gesetzgebung über Zölle und andere Abgaben auf dem grenzüberschreitenden 
 
 Was die Bundesgesetzgebung als Gegenstand der Mehrwertsteuer, der besonderen Verbrauchssteuern, der Stempelsteuer und der Verrechnungssteuer bezeichnet oder für steuerfrei erklärt, dürfen die Kantone und Gemeinden nicht mit gleichartigen Steuern belasten.
 
-#### Art. 135[^art_135finanz-1] Finanz- und Lastenausgleich
+#### Art. 135[^art_135-1] Finanz- und Lastenausgleich
 
 <sup>1</sup> Der Bund erlässt Vorschriften über einen angemessenen Finanz- und Lastenausgleich zwischen Bund und Kantonen sowie zwischen den Kantonen.
 
@@ -1610,7 +1610,7 @@ Was die Bundesgesetzgebung als Gegenstand der Mehrwertsteuer, der besonderen Ver
 
 <sup>3</sup> Die Mittel für den Ausgleich der Ressourcen werden durch die ressourcenstarken Kantone und den Bund zur Verfügung gestellt. Die Leistungen der ressourcenstarken Kantone betragen mindestens zwei Drittel und höchstens 80 Prozent der Leistungen des Bundes.
 
-[^art_135finanz-1]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^art_135-1]: Angenommen in der [Volksabstimmung vom 28. Nov. 2004](http://www.admin.ch/ch/d/pore/va/20041128/index.html), in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – [AS **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [BBl **2002** 2291](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6591](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 951](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
 ## 4. Titel: Volk und Stände
 
@@ -1630,15 +1630,15 @@ Die politischen Parteien wirken an der Meinungs- und Willensbildung des Volkes m
 
 #### Art. 138 Volksinitiative auf Totalrevision der Bundesverfassung
 
-1 100 000 Stimmberechtigte können innert 18 Monaten seit der amtlichen Veröffentlichung ihrer Initiative eine Totalrevision der Bundesverfassung vorschlagen.[^art_138volksinitiative-1]
+<sup>1</sup> 100 000 Stimmberechtigte können innert 18 Monaten seit der amtlichen Veröffentlichung ihrer Initiative eine Totalrevision der Bundesverfassung vorschlagen.[^art_138-1]
 
 <sup>2</sup> Dieses Begehren ist dem Volk zur Abstimmung zu unterbreiten.
 
-[^art_138volksinitiative-1]: Angenommen in der Volksabstimmung vom 9. Febr. 2003, in Kraft seit 1. Aug. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003, BB vom 19. Juni 2003 – AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960).
+[^art_138-1]: Angenommen in der [Volksabstimmung vom 9. Febr. 2003](http://www.admin.ch/ch/d/pore/va/20030209/index.html), in Kraft seit 1. Aug. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003, BB vom 19. Juni 2003 – [AS **2003** 1949](https://fedlex.data.admin.ch/eli/oc/2003/296); [BBl **2001** 4803](https://fedlex.data.admin.ch/eli/fga/2001/781)[6080](https://fedlex.data.admin.ch/eli/fga/2001/1021), [**2002** 6485](https://fedlex.data.admin.ch/eli/fga/2002/1020), [**2003** 3111](https://fedlex.data.admin.ch/eli/fga/2003/390)[3954](https://fedlex.data.admin.ch/eli/fga/2003/586)[3960](https://fedlex.data.admin.ch/eli/fga/2003/588)).
 
-#### Art. 139[^art_139volksinitiative-1] Volksinitiative auf Teilrevision der Bundesverfassung
+#### Art. 139[^art_139-1] Volksinitiative auf Teilrevision der Bundesverfassung
 
-1 100 000 Stimmberechtigte können innert 18 Monaten seit der amtlichen Veröffentlichung ihrer Initiative eine Teilrevision der Bundesverfassung verlangen.
+<sup>1</sup> 100 000 Stimmberechtigte können innert 18 Monaten seit der amtlichen Veröffentlichung ihrer Initiative eine Teilrevision der Bundesverfassung verlangen.
 
 <sup>2</sup> Die Volksinitiative auf Teilrevision der Bundesverfassung kann die Form der allgemeinen Anregung oder des ausgearbeiteten Entwurfs haben.
 
@@ -1648,22 +1648,22 @@ Die politischen Parteien wirken an der Meinungs- und Willensbildung des Volkes m
 
 <sup>5</sup> Eine Initiative in der Form des ausgearbeiteten Entwurfs wird Volk und Ständen zur Abstimmung unterbreitet. Die Bundesversammlung empfiehlt die Initiative zur Annahme oder zur Ablehnung. Sie kann der Initiative einen Gegenentwurf gegenüberstellen.
 
-[^art_139volksinitiative-1]: Angenommen in der Volksabstimmung vom 27. Sept. 2009, in Kraft seit 27. Sept. 2009 (BB vom 19. Dez. 2008, BRB vom 1. Dez. 2009 – AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719).
+[^art_139-1]: Angenommen in der [Volksabstimmung vom 27. Sept. 2009](http://www.admin.ch/ch/d/pore/va/20090927/index.html), in Kraft seit 27. Sept. 2009 (BB vom 19. Dez. 2008, BRB vom 1. Dez. 2009 – [AS **2009** 6409](https://fedlex.data.admin.ch/eli/oc/2009/783); [BBl **2008** 2891](https://fedlex.data.admin.ch/eli/fga/2008/642)[2907](https://fedlex.data.admin.ch/eli/fga/2008/644), [**2009** 13](https://fedlex.data.admin.ch/eli/fga/2009/3)[8719](https://fedlex.data.admin.ch/eli/fga/2009/1477)).
 
 #### Art. 139*a*[^art_139a-1]
 
-[^art_139a-1]: Angenommen in der Volksabstimmung vom 9. Febr. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003 – AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111). Aufgehoben in der Volksabstimmung vom 27. Sept. 2009, mit Wirkung seit 27. Sept. 2009 (BB vom 19. Dez. 2008, BRB vom 1. Dez. 2009 – AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719). Dieser Art. in der Fassung des BB vom 4. Okt. 2002 ist nie in Kraft getreten.
+[^art_139a-1]: Angenommen in der [Volksabstimmung vom 9. Febr. 2003](http://www.admin.ch/ch/d/pore/va/20030209/index.html)(BB vom 4. Okt. 2002, BRB vom 25. März 2003 – [AS **2003** 1949](https://fedlex.data.admin.ch/eli/oc/2003/296); [BBl **2001** 4803](https://fedlex.data.admin.ch/eli/fga/2001/781)[6080](https://fedlex.data.admin.ch/eli/fga/2001/1021), [**2002** 6485](https://fedlex.data.admin.ch/eli/fga/2002/1020), [**2003** 3111](https://fedlex.data.admin.ch/eli/fga/2003/390)). Aufgehoben in der [Volksabstimmung vom 27. Sept. 2009](http://www.admin.ch/ch/d/pore/va/20090927/index.html), mit Wirkung seit 27. Sept. 2009 (BB vom 19. Dez. 2008, BRB vom 1. Dez. 2009 – [AS **2009** 6409](https://fedlex.data.admin.ch/eli/oc/2009/783); [BBl **2008** 2891](https://fedlex.data.admin.ch/eli/fga/2008/642)[2907](https://fedlex.data.admin.ch/eli/fga/2008/644), [**2009** 13](https://fedlex.data.admin.ch/eli/fga/2009/3)[8719](https://fedlex.data.admin.ch/eli/fga/2009/1477)). Dieser Art. in der Fassung des BB vom 4. Okt. 2002 ist nie in Kraft getreten.
 
-#### Art. 139*b*[^art_139bverfahren-1] Verfahren bei Initiative und Gegenentwurf
+#### Art. 139*b*[^art_139b-1] Verfahren bei Initiative und Gegenentwurf
 
-<sup>1</sup> Die Stimmberechtigten stimmen gleichzeitig über die Initiative und den Gegenentwurf ab.[^art_139bverfahren-2]
+<sup>1</sup> Die Stimmberechtigten stimmen gleichzeitig über die Initiative und den Gegenentwurf ab.[^art_139b-2]
 
 <sup>2</sup> Sie können beiden Vorlagen zustimmen. In der Stichfrage können sie angeben, welcher Vorlage sie den Vorrang geben, falls beide angenommen werden.
 
 <sup>3</sup> Erzielt bei angenommenen Verfassungsänderungen in der Stichfrage die eine Vorlage mehr Volks- und die andere mehr Standesstimmen, so tritt die Vorlage in Kraft, bei welcher der prozentuale Anteil der Volksstimmen und der prozentuale Anteil der Standesstimmen in der Stichfrage die grössere Summe ergeben.
 
-[^art_139bverfahren-1]: Angenommen in der Volksabstimmung vom 9. Febr. 2003, Abs. 2 und 3 in Kraft seit 1. Aug. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003, BB vom 19. Juni 2003 – AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960). Abs. 1 in der Fassung des BB vom 4. Okt. 2002 ist nie in Kraft getreten.
-[^art_139bverfahren-2]: Angenommen in der Volksabstimmung vom 27. Sept. 2009, in Kraft seit 27. Sept. 2009 (BB vom 19. Dez. 2008, BRB vom 1. Dez. 2009 – AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719).
+[^art_139b-1]: Angenommen in der [Volksabstimmung vom 9. Febr. 2003](http://www.admin.ch/ch/d/pore/va/20030209/index.html), Abs. 2 und 3 in Kraft seit 1. Aug. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003, BB vom 19. Juni 2003 – [AS **2003** 1949](https://fedlex.data.admin.ch/eli/oc/2003/296); [BBl **2001** 4803](https://fedlex.data.admin.ch/eli/fga/2001/781)[6080](https://fedlex.data.admin.ch/eli/fga/2001/1021), [**2002** 6485](https://fedlex.data.admin.ch/eli/fga/2002/1020), [**2003** 3111](https://fedlex.data.admin.ch/eli/fga/2003/390)[3954](https://fedlex.data.admin.ch/eli/fga/2003/586)[3960](https://fedlex.data.admin.ch/eli/fga/2003/588)). Abs. 1 in der Fassung des BB vom 4. Okt. 2002 ist nie in Kraft getreten.
+[^art_139b-2]: Angenommen in der [Volksabstimmung vom 27. Sept. 2009](http://www.admin.ch/ch/d/pore/va/20090927/index.html), in Kraft seit 27. Sept. 2009 (BB vom 19. Dez. 2008, BRB vom 1. Dez. 2009 – [AS **2009** 6409](https://fedlex.data.admin.ch/eli/oc/2009/783); [BBl **2008** 2891](https://fedlex.data.admin.ch/eli/fga/2008/642)[2907](https://fedlex.data.admin.ch/eli/fga/2008/644), [**2009** 13](https://fedlex.data.admin.ch/eli/fga/2009/3)[8719](https://fedlex.data.admin.ch/eli/fga/2009/1477)).
 
 #### Art. 140 Obligatorisches Referendum
 
@@ -1676,38 +1676,39 @@ Die politischen Parteien wirken an der Meinungs- und Willensbildung des Volkes m
 <sup>2</sup> Dem Volk werden zur Abstimmung unterbreitet:
 
 - a. die Volksinitiativen auf Totalrevision der Bundesverfassung;
-- abis. [^art_140obligatorisches-1] …
-- b. [^art_140obligatorisches-2] die Volksinitiativen auf Teilrevision der Bundesverfassung in der Form der allgemeinen Anregung, die von der Bundesversammlung abgelehnt worden sind;
+- a<sup>bis</sup>.[^art_140-1] …
+- b.[^art_140-2] die Volksinitiativen auf Teilrevision der Bundesverfassung in der Form der allgemeinen Anregung, die von der Bundesversammlung abgelehnt worden sind;
 - c. die Frage, ob eine Totalrevision der Bundesverfassung durchzuführen ist, bei Uneinigkeit der beiden Räte.
 
-[^art_140obligatorisches-1]: Angenommen in der Volksabstimmung vom 9. Febr. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003 – AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111). Aufgehoben in der Volksabstimmung vom 27. Sept. 2009, mit Wirkung seit 27. Sept. 2009 (BB vom 19. Dez. 2008, BRB vom 1. Dez. 2009 – AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719). Dieser Bst. in der Fassung des BB vom 4. Okt. 2002 ist nie in Kraft getreten.
-[^art_140obligatorisches-2]: Angenommen in der Volksabstimmung vom 27. Sept. 2009, in Kraft seit 27. Sept. 2009 (BB vom 19. Dez. 2008, BRB vom 1. Dez. 2009 – AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719).
+[^art_140-1]: Angenommen in der [Volksabstimmung vom 9. Febr. 2003](http://www.admin.ch/ch/d/pore/va/20030209/index.html)(BB vom 4. Okt. 2002, BRB vom 25. März 2003 – [AS **2003** 1949](https://fedlex.data.admin.ch/eli/oc/2003/296); [BBl **2001** 4803](https://fedlex.data.admin.ch/eli/fga/2001/781)[6080](https://fedlex.data.admin.ch/eli/fga/2001/1021), [**2002** 6485](https://fedlex.data.admin.ch/eli/fga/2002/1020), [**2003** 3111](https://fedlex.data.admin.ch/eli/fga/2003/390)). Aufgehoben in der [Volksabstimmung vom 27. Sept. 2009](http://www.admin.ch/ch/d/pore/va/20090927/index.html), mit Wirkung seit 27. Sept. 2009 (BB vom 19. Dez. 2008, BRB vom 1. Dez. 2009 – [AS **2009** 6409](https://fedlex.data.admin.ch/eli/oc/2009/783); [BBl **2008** 2891](https://fedlex.data.admin.ch/eli/fga/2008/642)[2907](https://fedlex.data.admin.ch/eli/fga/2008/644), [**2009** 13](https://fedlex.data.admin.ch/eli/fga/2009/3)[8719](https://fedlex.data.admin.ch/eli/fga/2009/1477)). Dieser Bst. in der Fassung des BB vom 4. Okt. 2002 ist nie in Kraft getreten.
+[^art_140-2]: Angenommen in der [Volksabstimmung vom 27. Sept. 2009](http://www.admin.ch/ch/d/pore/va/20090927/index.html), in Kraft seit 27. Sept. 2009 (BB vom 19. Dez. 2008, BRB vom 1. Dez. 2009 – [AS **2009** 6409](https://fedlex.data.admin.ch/eli/oc/2009/783); [BBl **2008** 2891](https://fedlex.data.admin.ch/eli/fga/2008/642)[2907](https://fedlex.data.admin.ch/eli/fga/2008/644), [**2009** 13](https://fedlex.data.admin.ch/eli/fga/2009/3)[8719](https://fedlex.data.admin.ch/eli/fga/2009/1477)).
 
 #### Art. 141 Fakultatives Referendum
 
-<sup>1</sup> Verlangen es 50 000 Stimmberechtigte oder acht Kantone innerhalb von 100 Tagen seit der amtlichen Veröffentlichung des Erlasses, so werden dem Volk zur Abstimmung vorgelegt:[^art_141fakultatives-1]
+<sup>1</sup> Verlangen es 50 000 Stimmberechtigte oder acht Kantone innerhalb von 100 Tagen seit der amtlichen Veröffentlichung des Erlasses, so werden dem Volk zur Abstimmung vorgelegt:[^art_141-1]
 
 - a. Bundesgesetze;
 - b. dringlich erklärte Bundesgesetze, deren Geltungsdauer ein Jahr übersteigt;
 - c. Bundesbeschlüsse, soweit Verfassung oder Gesetz dies vorsehen;
-- d. völkerrechtliche Verträge, die:
+  völkerrechtliche Verträge, die:
   - 1. unbefristet und unkündbar sind,
   - 2. den Beitritt zu einer internationalen Organisation vorsehen,
-  - 3. [^art_141fakultatives-2] wichtige rechtsetzende Bestimmungen enthalten oder deren Umsetzung den Erlass von Bundesgesetzen erfordert.
+  - 3.[^art_141-2] wichtige rechtsetzende Bestimmungen enthalten oder deren Umsetzung den Erlass von Bundesgesetzen erfordert.
+- d.
 
-<sup>2</sup> …[^art_141fakultatives-3]
+<sup>2</sup> …[^art_141-3]
 
-[^art_141fakultatives-1]: Angenommen in der Volksabstimmung vom 9. Febr. 2003, in Kraft seit 1. Aug. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003, BB vom 19. Juni 2003 – AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960).
-[^art_141fakultatives-2]: Angenommen in der Volksabstimmung vom 9. Febr. 2003, in Kraft seit 1. Aug. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003, BB vom 19. Juni 2003 – AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960).
-[^art_141fakultatives-3]: Aufgehoben in der Volksabstimmung vom 9. Febr. 2003, mit Wirkung seit 1. Aug. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003, BB vom 19. Juni 2003 – AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960).
+[^art_141-1]: Angenommen in der [Volksabstimmung vom 9. Febr. 2003](http://www.admin.ch/ch/d/pore/va/20030209/index.html), in Kraft seit 1. Aug. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003, BB vom 19. Juni 2003 – [AS **2003** 1949](https://fedlex.data.admin.ch/eli/oc/2003/296); [BBl **2001** 4803](https://fedlex.data.admin.ch/eli/fga/2001/781)[6080](https://fedlex.data.admin.ch/eli/fga/2001/1021), [**2002** 6485](https://fedlex.data.admin.ch/eli/fga/2002/1020), [**2003** 3111](https://fedlex.data.admin.ch/eli/fga/2003/390)[3954](https://fedlex.data.admin.ch/eli/fga/2003/586)[3960](https://fedlex.data.admin.ch/eli/fga/2003/588)).
+[^art_141-2]: Angenommen in der [Volksabstimmung vom 9. Febr. 2003](http://www.admin.ch/ch/d/pore/va/20030209/index.html), in Kraft seit 1. Aug. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003, BB vom 19. Juni 2003 – [AS **2003** 1949](https://fedlex.data.admin.ch/eli/oc/2003/296); [BBl **2001** 4803](https://fedlex.data.admin.ch/eli/fga/2001/781)[6080](https://fedlex.data.admin.ch/eli/fga/2001/1021), [**2002** 6485](https://fedlex.data.admin.ch/eli/fga/2002/1020), [**2003** 3111](https://fedlex.data.admin.ch/eli/fga/2003/390)[3954](https://fedlex.data.admin.ch/eli/fga/2003/586)[3960](https://fedlex.data.admin.ch/eli/fga/2003/588)).
+[^art_141-3]: Aufgehoben in der [Volksabstimmung vom 9. Febr. 2003](http://www.admin.ch/ch/d/pore/va/20030209/index.html), mit Wirkung seit 1. Aug. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003, BB vom 19. Juni 2003 – [AS **2003** 1949](https://fedlex.data.admin.ch/eli/oc/2003/296); [BBl **2001** 4803](https://fedlex.data.admin.ch/eli/fga/2001/781)[6080](https://fedlex.data.admin.ch/eli/fga/2001/1021), [**2002** 6485](https://fedlex.data.admin.ch/eli/fga/2002/1020), [**2003** 3111](https://fedlex.data.admin.ch/eli/fga/2003/390)[3954](https://fedlex.data.admin.ch/eli/fga/2003/586)[3960](https://fedlex.data.admin.ch/eli/fga/2003/588)).
 
-#### Art. 141*a*[^art_141aumsetzung-1] Umsetzung von völkerrechtlichen Verträgen
+#### Art. 141*a*[^art_141a-1] Umsetzung von völkerrechtlichen Verträgen
 
 <sup>1</sup> Untersteht der Genehmigungsbeschluss eines völkerrechtlichen Vertrags dem obligatorischen Referendum, so kann die Bundesversammlung die Verfassungsänderungen, die der Umsetzung des Vertrages dienen, in den Genehmigungsbeschluss aufnehmen.
 
 <sup>2</sup> Untersteht der Genehmigungsbeschluss eines völkerrechtlichen Vertrags dem fakultativen Referendum, so kann die Bundesversammlung die Gesetzesänderungen, die der Umsetzung des Vertrages dienen, in den Genehmigungsbeschluss aufnehmen.
 
-[^art_141aumsetzung-1]: Angenommen in der Volksabstimmung vom 9. Febr. 2003, in Kraft seit 1. Aug. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003, BB vom 19. Juni 2003 – AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960).
+[^art_141a-1]: Angenommen in der [Volksabstimmung vom 9. Febr. 2003](http://www.admin.ch/ch/d/pore/va/20030209/index.html), in Kraft seit 1. Aug. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003, BB vom 19. Juni 2003 – [AS **2003** 1949](https://fedlex.data.admin.ch/eli/oc/2003/296); [BBl **2001** 4803](https://fedlex.data.admin.ch/eli/fga/2001/781)[6080](https://fedlex.data.admin.ch/eli/fga/2001/1021), [**2002** 6485](https://fedlex.data.admin.ch/eli/fga/2002/1020), [**2003** 3111](https://fedlex.data.admin.ch/eli/fga/2003/390)[3954](https://fedlex.data.admin.ch/eli/fga/2003/586)[3960](https://fedlex.data.admin.ch/eli/fga/2003/588)).
 
 #### Art. 142 Erforderliche Mehrheiten
 
@@ -1814,13 +1815,13 @@ Die Bundesversammlung verfügt über Parlamentsdienste. Sie kann Dienststellen d
 <sup>3</sup> Das Gesetz sieht Bestimmungen vor, um sicherzustellen, dass bei Uneinigkeit der Räte Beschlüsse zu Stande kommen über:
 
 - a. die Gültigkeit oder Teilungültigkeit einer Volksinitiative;
-- b. [^art_156getrennte-1] die Umsetzung einer vom Volk angenommenen Volksinitiative in Form der allgemeinen Anregung;
-- c. [^art_156getrennte-2] die Umsetzung eines vom Volk gutgeheissenen Bundesbeschlusses zur Einleitung einer Totalrevision der Bundesverfassung;
-- d. den Voranschlag oder einen Nachtrag.[^art_156getrennte-3]
+- b.[^art_156-1] die Umsetzung einer vom Volk angenommenen Volksinitiative in Form der allgemeinen Anregung;
+- c.[^art_156-2] die Umsetzung eines vom Volk gutgeheissenen Bundesbeschlusses zur Einleitung einer Totalrevision der Bundesverfassung;
+- d. den Voranschlag oder einen Nachtrag.[^art_156-3]
 
-[^art_156getrennte-1]: Angenommen in der Volksabstimmung vom 27. Sept. 2009, in Kraft seit 27. Sept. 2009 (BB vom 19. Dez. 2008, BRB vom 1. Dez. 2009 – AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719).
-[^art_156getrennte-2]: Angenommen in der Volksabstimmung vom 27. Sept. 2009, in Kraft seit 27. Sept. 2009 (BB vom 19. Dez. 2008, BRB vom 1. Dez. 2009 – AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719).
-[^art_156getrennte-3]: Angenommen in der Volksabstimmung vom 9. Febr. 2003, Bst. a und d in Kraft seit 1. Aug. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003, BB vom 19. Juni 2003 – AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960).
+[^art_156-1]: Angenommen in der [Volksabstimmung vom 27. Sept. 2009](http://www.admin.ch/ch/d/pore/va/20090927/index.html), in Kraft seit 27. Sept. 2009 (BB vom 19. Dez. 2008, BRB vom 1. Dez. 2009 – [AS **2009** 6409](https://fedlex.data.admin.ch/eli/oc/2009/783); [BBl **2008** 2891](https://fedlex.data.admin.ch/eli/fga/2008/642)[2907](https://fedlex.data.admin.ch/eli/fga/2008/644), [**2009** 13](https://fedlex.data.admin.ch/eli/fga/2009/3)[8719](https://fedlex.data.admin.ch/eli/fga/2009/1477)).
+[^art_156-2]: Angenommen in der [Volksabstimmung vom 27. Sept. 2009](http://www.admin.ch/ch/d/pore/va/20090927/index.html), in Kraft seit 27. Sept. 2009 (BB vom 19. Dez. 2008, BRB vom 1. Dez. 2009 – [AS **2009** 6409](https://fedlex.data.admin.ch/eli/oc/2009/783); [BBl **2008** 2891](https://fedlex.data.admin.ch/eli/fga/2008/642)[2907](https://fedlex.data.admin.ch/eli/fga/2008/644), [**2009** 13](https://fedlex.data.admin.ch/eli/fga/2009/3)[8719](https://fedlex.data.admin.ch/eli/fga/2009/1477)).
+[^art_156-3]: Angenommen in der [Volksabstimmung vom 9. Febr. 2003](http://www.admin.ch/ch/d/pore/va/20030209/index.html), Bst. a und d in Kraft seit 1. Aug. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003, BB vom 19. Juni 2003 – [AS **2003** 1949](https://fedlex.data.admin.ch/eli/oc/2003/296); [BBl **2001** 4803](https://fedlex.data.admin.ch/eli/fga/2001/781)[6080](https://fedlex.data.admin.ch/eli/fga/2001/1021), [**2002** 6485](https://fedlex.data.admin.ch/eli/fga/2002/1020), [**2003** 3111](https://fedlex.data.admin.ch/eli/fga/2003/390)[3954](https://fedlex.data.admin.ch/eli/fga/2003/586)[3960](https://fedlex.data.admin.ch/eli/fga/2003/588)).
 
 ##### Art. 157 Gemeinsame Verhandlung
 
@@ -1846,12 +1847,12 @@ Die Sitzungen der Räte sind öffentlich. Das Gesetz kann Ausnahmen vorsehen.
 
 - a. die Dringlicherklärung von Bundesgesetzen;
 - b. Subventionsbestimmungen sowie Verpflichtungskredite und Zahlungsrahmen, die neue einmalige Ausgaben von mehr als 20 Millionen Franken oder neue wiederkehrende Ausgaben von mehr als 2 Millionen Franken nach sich ziehen;
-- c. [^art_159verhandlungsf-1] die Erhöhung der Gesamtausgaben bei ausserordentlichem Zahlungsbedarf nach Artikel 126 Absatz 3.
+- c.[^art_159-1] die Erhöhung der Gesamtausgaben bei ausserordentlichem Zahlungsbedarf nach Artikel 126 Absatz 3.
 
-<sup>4</sup> Die Bundesversammlung kann die Beträge nach Absatz 3 Buchstabe b mit einer Verordnung der Teuerung anpassen.[^art_159verhandlungsf-2]
+<sup>4</sup> Die Bundesversammlung kann die Beträge nach Absatz 3 Buchstabe b mit einer Verordnung der Teuerung anpassen.[^art_159-2]
 
-[^art_159verhandlungsf-1]: Angenommen in der Volksabstimmung vom 2. Dez. 2001, in Kraft seit 2. Dez. 2001 (BB vom 22. Juni 2001, BRB vom 4. Febr. 2002 – AS 2002 241; BBl 2000 4653, 2001 2387 2878, 2002 1209).
-[^art_159verhandlungsf-2]: Angenommen in der Volksabstimmung vom 2. Dez. 2001, in Kraft seit 2. Dez. 2001 (BB vom 22. Juni 2001, BRB vom 4. Febr. 2002 – AS 2002 241; BBl 2000 4653, 2001 2387 2878, 2002 1209).
+[^art_159-1]: Angenommen in der [Volksabstimmung vom 2. Dez. 2001](http://www.admin.ch/ch/d/pore/va/20011202/index.html), in Kraft seit 2. Dez. 2001 (BB vom 22. Juni 2001, BRB vom 4. Febr. 2002 – [AS **2002** 241](https://fedlex.data.admin.ch/eli/oc/2002/51); [BBl **2000** 4653](https://fedlex.data.admin.ch/eli/fga/2000/962), [**2001** 2387](https://fedlex.data.admin.ch/eli/fga/2001/510)[2878](https://fedlex.data.admin.ch/eli/fga/2001/554), [**2002** 1209](https://fedlex.data.admin.ch/eli/fga/2002/150)).
+[^art_159-2]: Angenommen in der [Volksabstimmung vom 2. Dez. 2001](http://www.admin.ch/ch/d/pore/va/20011202/index.html), in Kraft seit 2. Dez. 2001 (BB vom 22. Juni 2001, BRB vom 4. Febr. 2002 – [AS **2002** 241](https://fedlex.data.admin.ch/eli/oc/2002/51); [BBl **2000** 4653](https://fedlex.data.admin.ch/eli/fga/2000/962), [**2001** 2387](https://fedlex.data.admin.ch/eli/fga/2001/510)[2878](https://fedlex.data.admin.ch/eli/fga/2001/554), [**2002** 1209](https://fedlex.data.admin.ch/eli/fga/2002/150)).
 
 ##### Art. 160 Initiativrecht und Antragsrecht
 
@@ -1974,12 +1975,12 @@ Der Bundesrat ist die oberste leitende und vollziehende Behörde des Bundes.
 
 <sup>2</sup> Die Mitglieder des Bundesrates werden von der Bundesversammlung nach jeder Gesamterneuerung des Nationalrates gewählt.
 
-<sup>3</sup> Sie werden aus allen Schweizerbürgerinnen und Schweizerbürgern, welche als Mitglieder des Nationalrates wählbar sind, auf die Dauer von vier Jahren gewählt.[^art_175zusammensetzung-1]
+<sup>3</sup> Sie werden aus allen Schweizerbürgerinnen und Schweizerbürgern, welche als Mitglieder des Nationalrates wählbar sind, auf die Dauer von vier Jahren gewählt.[^art_175-1]
 
-<sup>4</sup> Dabei ist darauf Rücksicht zu nehmen, dass die Landesgegenden und Sprachregionen angemessen vertreten sind.[^art_175zusammensetzung-2]
+<sup>4</sup> Dabei ist darauf Rücksicht zu nehmen, dass die Landesgegenden und Sprachregionen angemessen vertreten sind.[^art_175-2]
 
-[^art_175zusammensetzung-1]: Angenommen in der Volksabstimmung vom 7. Febr. 1999, in Kraft seit 1. Jan. 2000 (BB vom 9. Okt. 1998, BRB vom 2. März 1999 – AS 1999 1239; BBl 1993 IV 554, 1994 III 1370, 1998 4800, 1999 2475 8768).
-[^art_175zusammensetzung-2]: Angenommen in der Volksabstimmung vom 7. Febr. 1999, in Kraft seit 1. Jan. 2000 (BB vom 9. Okt. 1998, BRB vom 2. März 1999 – AS 1999 1239; BBl 1993 IV 554, 1994 III 1370, 1998 4800, 1999 2475 8768).
+[^art_175-1]: Angenommen in der [Volksabstimmung vom 7. Febr. 1999](http://www.admin.ch/ch/d/pore/va/19990207/index.html), in Kraft seit 1. Jan. 2000 (BB vom 9. Okt. 1998, BRB vom 2. März 1999 – [AS **1999** 1239](https://fedlex.data.admin.ch/eli/oc/1999/168); [BBl **1993** IV 554](https://fedlex.data.admin.ch/eli/fga/1993/4_554_566_501), [**1994** III 1370](https://fedlex.data.admin.ch/eli/fga/1994/3_1370_1356_1236), **1998** 4800, **1999** 2475 [8768](https://fedlex.data.admin.ch/eli/fga/1999/1_8768_7967_7589)).
+[^art_175-2]: Angenommen in der [Volksabstimmung vom 7. Febr. 1999](http://www.admin.ch/ch/d/pore/va/19990207/index.html), in Kraft seit 1. Jan. 2000 (BB vom 9. Okt. 1998, BRB vom 2. März 1999 – [AS **1999** 1239](https://fedlex.data.admin.ch/eli/oc/1999/168); [BBl **1993** IV 554](https://fedlex.data.admin.ch/eli/fga/1993/4_554_566_501), [**1994** III 1370](https://fedlex.data.admin.ch/eli/fga/1994/3_1370_1356_1236), **1998** 4800, **1999** 2475 [8768](https://fedlex.data.admin.ch/eli/fga/1999/1_8768_7967_7589)).
 
 ##### Art. 176 Vorsitz
 
@@ -2072,9 +2073,9 @@ Der Bundesrat unterbreitet der Bundesversammlung Entwürfe zu ihren Erlassen.
 
 <sup>2</sup> Das Gesetz kann dem Bundesrat weitere Aufgaben und Befugnisse übertragen.
 
-### 4. Kapitel:[^4_kapitel_bundesgericht_und_andere_richt-1] Bundesgericht und andere richterliche Behörden
+### 4. Kapitel:**[^4_kapitel_bundesgericht_und_andere_richt-1]** Bundesgericht und andere richterliche Behörden
 
-[^4_kapitel_bundesgericht_und_andere_richt-1]: Angenommen in der Volksabstimmung vom 12. März 2000, in Kraft seit 1. Jan. 2007 (BB vom 8. Okt. 1999, BRB vom 17. Mai 2000, BB vom 8. März 2005 – AS 2002 3148, 2006 1059; BBl 1997 I 1, 1999 8633, 2000 2990, 2001 4202).
+[^4_kapitel_bundesgericht_und_andere_richt-1]: Angenommen in der [Volksabstimmung vom 12. März 2000](http://www.admin.ch/ch/d/pore/va/20000312/index.html), in Kraft seit 1. Jan. 2007 (BB vom 8. Okt. 1999, BRB vom 17. Mai 2000, BB vom 8. März 2005 – [AS **2002** 3148](https://fedlex.data.admin.ch/eli/oc/2002/467), [**2006** 1059](https://fedlex.data.admin.ch/eli/oc/2006/185); [BBl **1997** I 1](https://fedlex.data.admin.ch/eli/fga/1997/1_1_1_1), [**1999** 8633](https://fedlex.data.admin.ch/eli/fga/1999/1_8633_7831_7454), [**2000** 2990](https://fedlex.data.admin.ch/eli/fga/2000/615), [**2001** 4202](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
 #### Art. 188 Stellung des Bundesgerichts
 
@@ -2095,7 +2096,7 @@ Der Bundesrat unterbreitet der Bundesversammlung Entwürfe zu ihren Erlassen.
 - e. der Gemeindeautonomie und anderer Garantien der Kantone zu Gunsten von öffentlich-rechtlichen Körperschaften;
 - f. von eidgenössischen und kantonalen Bestimmungen über die politischen Rechte.
 
-<sup>1bis</sup> …[^art_189zust-1]
+<sup>1bis</sup> …[^art_189-1]
 
 <sup>2</sup> Es beurteilt Streitigkeiten zwischen Bund und Kantonen oder zwischen Kantonen.
 
@@ -2103,7 +2104,7 @@ Der Bundesrat unterbreitet der Bundesversammlung Entwürfe zu ihren Erlassen.
 
 <sup>4</sup> Akte der Bundesversammlung und des Bundesrates können beim Bundesgericht nicht angefochten werden. Ausnahmen bestimmt das Gesetz.
 
-[^art_189zust-1]: Angenommen in der Volksabstimmung vom 9. Febr. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003 – AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111). Aufgehoben in der Volksabstimmung vom 27. Sept. 2009, mit Wirkung seit 27. Sept. 2009 (BB vom 19. Dez. 2008, BRB vom 1. Dez. 2009 – AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719). Dieser Abs. in der Fassung des BB vom 4. Okt. 2002 ist nie in Kraft getreten.
+[^art_189-1]: Angenommen in der [Volksabstimmung vom 9. Febr. 2003](http://www.admin.ch/ch/d/pore/va/20030209/index.html)(BB vom 4. Okt. 2002, BRB vom 25. März 2003 – [AS **2003** 1949](https://fedlex.data.admin.ch/eli/oc/2003/296); [BBl **2001** 4803](https://fedlex.data.admin.ch/eli/fga/2001/781)[6080](https://fedlex.data.admin.ch/eli/fga/2001/1021), [**2002** 6485](https://fedlex.data.admin.ch/eli/fga/2002/1020), [**2003** 3111](https://fedlex.data.admin.ch/eli/fga/2003/390)). Aufgehoben in der [Volksabstimmung vom 27. Sept. 2009](http://www.admin.ch/ch/d/pore/va/20090927/index.html), mit Wirkung seit 27. Sept. 2009 (BB vom 19. Dez. 2008, BRB vom 1. Dez. 2009 – [AS **2009** 6409](https://fedlex.data.admin.ch/eli/oc/2009/783); [BBl **2008** 2891](https://fedlex.data.admin.ch/eli/fga/2008/642)[2907](https://fedlex.data.admin.ch/eli/fga/2008/644), [**2009** 13](https://fedlex.data.admin.ch/eli/fga/2009/3)[8719](https://fedlex.data.admin.ch/eli/fga/2009/1477)). Dieser Abs. in der Fassung des BB vom 4. Okt. 2002 ist nie in Kraft getreten.
 
 #### Art. 190 Massgebendes Recht
 
@@ -2119,7 +2120,7 @@ Bundesgesetze und Völkerrecht sind für das Bundesgericht und die anderen recht
 
 <sup>4</sup> Für offensichtlich unbegründete Beschwerden kann das Gesetz ein vereinfachtes Verfahren vorsehen.
 
-#### Art. 191*a*[^art_191aweitere-1] Weitere richterliche Behörden des Bundes
+#### Art. 191*a*[^art_191a-1] Weitere richterliche Behörden des Bundes
 
 <sup>1</sup> Der Bund bestellt ein Strafgericht; dieses beurteilt erstinstanzlich Straffälle, die das Gesetz der Gerichtsbarkeit des Bundes zuweist. Das Gesetz kann weitere Zuständigkeiten des Bundesstrafgerichts begründen.
 
@@ -2127,7 +2128,7 @@ Bundesgesetze und Völkerrecht sind für das Bundesgericht und die anderen recht
 
 <sup>3</sup> Das Gesetz kann weitere richterliche Behörden des Bundes vorsehen.
 
-[^art_191aweitere-1]: Angenommen in der Volksabstimmung vom 12. März 2000, Abs. 1 in Kraft seit 1. April 2003 und die Abs. 2 und 3 seit 1. Sept. 2005 (BB vom 8. Okt. 1999, BRB vom 17. Mai 2000, BB vom 24. Sept. 2002 und 2. März 2005 – AS 2002 3148, 2005 1475; BBl 1997 I 1, 1999 8633, 2000 2990, 2001 4202, 2004 4787).
+[^art_191a-1]: Angenommen in der [Volksabstimmung vom 12. März 2000](http://www.admin.ch/ch/d/pore/va/20000312/index.html), Abs. 1 in Kraft seit 1. April 2003 und die Abs. 2 und 3 seit 1. Sept. 2005 (BB vom 8. Okt. 1999, BRB vom 17. Mai 2000, BB vom 24. Sept. 2002 und 2. März 2005 – [AS **2002** 3148](https://fedlex.data.admin.ch/eli/oc/2002/467), [**2005** 1475](https://fedlex.data.admin.ch/eli/oc/2005/222); [BBl **1997** I 1](https://fedlex.data.admin.ch/eli/fga/1997/1_1_1_1), [**1999** 8633](https://fedlex.data.admin.ch/eli/fga/1999/1_8633_7831_7454), [**2000** 2990](https://fedlex.data.admin.ch/eli/fga/2000/615), [**2001** 4202](https://fedlex.data.admin.ch/eli/fga/2001/731), [**2004** 4787](https://fedlex.data.admin.ch/eli/fga/2004/845)).
 
 #### Art. 191*b* Richterliche Behörden der Kantone
 
@@ -2173,34 +2174,37 @@ Die ganz oder teilweise revidierte Bundesverfassung tritt in Kraft, wenn sie von
 
 ### 2. Kapitel: Übergangsbestimmungen
 
-#### Art. 196 Übergangsbestimmungen gemäss Bundesbeschluss vom <br>18. Dezember 1998 über eine neue Bundesverfassung[^art_196-1]
+#### Art. 196 Übergangsbestimmungen gemäss Bundesbeschluss vom 18. Dezember 1998 über eine neue Bundesverfassung[^art_196-1]
 
-1\. Übergangsbestimmung zu Art. 84 (Alpenquerender Transitverkehr)
+#### Übergangsbestimmung zu Art. 84 (Alpenquerender Transitverkehr)
+
+[^art_196-1]: Angenommen in der [Volksabstimmung vom 3. März 2002](http://www.admin.ch/ch/d/pore/va/20020303/index.html), in Kraft seit 3. März 2002 (BB vom 5. Okt. 2001, BRB vom 26. April 2002 – [AS **2002** 885](https://fedlex.data.admin.ch/eli/oc/2002/156); [BBl **2000** 2453](https://fedlex.data.admin.ch/eli/fga/2000/488), [**2001** 1183](https://fedlex.data.admin.ch/eli/fga/2001/230)[5731](https://fedlex.data.admin.ch/eli/fga/2001/891), [**2002** 3690](https://fedlex.data.admin.ch/eli/fga/2002/523)).
 
 Die Verlagerung des Gütertransitverkehrs auf die Schiene muss zehn Jahre nach der Annahme der Volksinitiative zum Schutz des Alpengebietes vor dem Transitverkehr abgeschlossen sein.
 
-2\. Übergangsbestimmung zu Art. 85 (Pauschale Schwerverkehrsabgabe)
+#### Übergangsbestimmung zu Art. 85 (Pauschale Schwerverkehrsabgabe)
 
 <sup>1</sup> Der Bund erhebt für die Benützung der dem allgemeinen Verkehr geöffneten Strassen auf in- und ausländischen Motorfahrzeugen und Anhängern mit einem Gesamtgewicht von je über 3,5 t eine jährliche Abgabe.
 
 <sup>2</sup> Diese Abgabe beträgt:
 
-|  | Fr. |
-|---|---|
-| a. für Lastwagen und Sattelmotorfahrzeuge von |  |
-| – über 3,5 bis 12 t | 650 |
-| – über 12 bis 18 t | 2000 |
-| – über 18 bis 26 t | 3000 |
-| – über 26 t | 4000 |
-| b. für Anhänger von |  |
-| – über 3,5 bis 8 t | 650 |
-| – über 8 bis 10 t | 1500 |
-| – über 10 t | 2000 |
-| c. für Gesellschaftswagen | 650 |
+<table>
+<tr><td></td><td>Fr.</td></tr>
+<tr><td>- a. für Lastwagen und Sattelmotorfahrzeuge von</td><td></td></tr>
+<tr><td>- – über 3,5 bis 12 t</td><td>650</td></tr>
+<tr><td>- – über 12 bis 18 t</td><td>2000</td></tr>
+<tr><td>- – über 18 bis 26 t</td><td>3000</td></tr>
+<tr><td>- – über 26 t</td><td>4000</td></tr>
+<tr><td colspan="2">- b. für Anhänger von</td></tr>
+<tr><td>- – über 3,5 bis 8 t</td><td>650</td></tr>
+<tr><td>- – über 8 bis 10 t</td><td>1500</td></tr>
+<tr><td>- – über 10 t</td><td>2000</td></tr>
+<tr><td>- c. für Gesellschaftswagen</td><td>650</td></tr>
+</table>
 
 <sup>3</sup> Die Abgabesätze können in der Form eines Bundesgesetzes angepasst werden, sofern die Strassenverkehrskosten dies rechtfertigen.
 
-<sup>4</sup> Ausserdem kann der Bundesrat die Tarifkategorie ab 12 t nach Absatz 2 auf dem Verordnungsweg an allfällige Änderungen der Gewichtskategorien im Strassenverkehrsgesetz vom 19. Dezember 1958[^art_196-2] anpassen.
+<sup>4</sup> Ausserdem kann der Bundesrat die Tarifkategorie ab 12 t nach Absatz 2 auf dem Verordnungsweg an allfällige Änderungen der Gewichtskategorien im Strassenverkehrsgesetz vom 19. Dezember 1958[^übergangsbestimmung_zu_art_85_pauschale_-1] anpassen.
 
 <sup>5</sup> Der Bundesrat bestimmt für Fahrzeuge, die nicht das ganze Jahr in der Schweiz im Verkehr stehen, entsprechend abgestufte Abgabesätze; er berücksichtigt den Erhebungsaufwand.
 
@@ -2208,205 +2212,221 @@ Die Verlagerung des Gütertransitverkehrs auf die Schiene muss zehn Jahre nach d
 
 <sup>7</sup> Auf dem Weg der Gesetzgebung kann ganz oder teilweise auf diese Abgabe verzichtet werden.
 
-<sup>8</sup> Diese Bestimmung gilt bis zum Inkrafttreten des Schwerverkehrsabgabegesetzes vom 19. Dezember 1997[^art_196-3].
+<sup>8</sup> Diese Bestimmung gilt bis zum Inkrafttreten des Schwerverkehrsabgabegesetzes vom 19. Dezember 1997[^übergangsbestimmung_zu_art_85_pauschale_-2].
 
-3\. Übergangsbestimmungen zu Art. 86 (Verwendung von Abgaben für Aufgaben und Aufwendungen im Zusammenhang mit dem Strassenverkehr), Art. 87 (Eisenbahnen und weitere Verkehrsträger) und Art. 87a (Eisenbahninfrastruktur)[^art_196-4]
+#### Übergangsbestimmungen zu Art. 86 (Verwendung von Abgaben für Aufgaben und Aufwendungen im Zusammenhang mit dem Strassenverkehr), Art. 87 (Eisenbahnen und weitere Verkehrsträger) und Art. 87a (Eisenbahninfrastruktur)*[^übergangsbestimmungen_zu_art_86_verwendu-1]*
+
+[^übergangsbestimmung_zu_art_85_pauschale_-1]: [SR **741.01**](https://fedlex.data.admin.ch/eli/cc/1959/679_705_685)
+[^übergangsbestimmung_zu_art_85_pauschale_-2]: [SR **641.81**](https://fedlex.data.admin.ch/eli/cc/2000/24)
+[^übergangsbestimmungen_zu_art_86_verwendu-1]: Angenommen in der [Volksabstimmung vom 12. Febr. 2017](http://www.admin.ch/ch/d/pore/va/20170212/index.html), in Kraft seit 1. Jan. 2018 (BB vom 30. Sept. 2016, BRB vom 10. Nov. 2016 – [AS **2017** 6731](https://fedlex.data.admin.ch/eli/oc/2017/751); [BBl **2015** 2065](https://fedlex.data.admin.ch/eli/fga/2015/416), [**2016** 7587](https://fedlex.data.admin.ch/eli/fga/2016/1628), [**2017** 3387](https://fedlex.data.admin.ch/eli/fga/2017/748)).
 
 <sup>1</sup> Die Eisenbahngrossprojekte umfassen die Neue Eisenbahn-Alpentransversale (NEAT), BAHN 2000, den Anschluss der Ost- und Westschweiz an das europäische Eisenbahn-Hochleistungsnetz sowie die Verbesserung des Lärmschutzes entlang der Eisenbahnstrecken durch aktive und passive Massnahmen.
 
-<sup>2</sup> Bis zum Abschluss von Verzinsung und Rückzahlung der Bevorschussung des Fonds nach Artikel 87*a* Absatz 2 werden die Mittel nach Artikel 86 Absatz 2 Buchstabe e statt dem Fonds nach Artikel 86 Absatz 2 der Spezialfinanzierung Strassenverkehr nach Artikel 86 Absatz 4 gutgeschrieben.[^art_196-5]
+<sup>2</sup> Bis zum Abschluss von Verzinsung und Rückzahlung der Bevorschussung des Fonds nach Artikel 87*a* Absatz 2 werden die Mittel nach Artikel 86 Absatz 2 Buchstabe e statt dem Fonds nach Artikel 86 Absatz 2 der Spezialfinanzierung Strassenverkehr nach Artikel 86 Absatz 4 gutgeschrieben.[^übergangsbestimmungen_zu_art_86_verwendu-2]
 
-<sup>2bis</sup> Der Bundesrat kann die Mittel nach Absatz 2 bis zum 31. Dezember 2018 zur Finanzierung der Eisenbahninfrastruktur und anschliessend zur Verzinsung und zur Rückzahlung der Bevorschussung des Fonds nach Artikel 87*a* Absatz 2 verwenden. Die Mittel berechnen sich nach Artikel 86 Absatz 2 Buchstabe e.[^art_196-6]
+<sup>2bis</sup> Der Bundesrat kann die Mittel nach Absatz 2 bis zum 31. Dezember 2018 zur Finanzierung der Eisenbahninfrastruktur und anschliessend zur Verzinsung und zur Rückzahlung der Bevorschussung des Fonds nach Artikel 87*a* Absatz 2 verwenden. Die Mittel berechnen sich nach Artikel 86 Absatz 2 Buchstabe e.[^übergangsbestimmungen_zu_art_86_verwendu-3]
 
-<sup>2ter</sup> Der Prozentsatz nach Artikel 86 Absatz 2 Buchstabe f gilt zwei Jahre nach Inkrafttreten dieser Bestimmung. Davor beträgt er 5 Prozent.[^art_196-7]
+<sup>2ter</sup> Der Prozentsatz nach Artikel 86 Absatz 2 Buchstabe f gilt zwei Jahre nach Inkrafttreten dieser Bestimmung. Davor beträgt er 5 Prozent.[^übergangsbestimmungen_zu_art_86_verwendu-4]
 
-<sup>3</sup> Die Eisenbahngrossprojekte nach Absatz 1 werden über den Fonds nach Artikel 87*a* Absatz 2 finanziert.[^art_196-8]
+<sup>3</sup> Die Eisenbahngrossprojekte nach Absatz 1 werden über den Fonds nach Artikel 87*a* Absatz 2 finanziert.[^übergangsbestimmungen_zu_art_86_verwendu-5]
 
 <sup>4</sup> Die vier Eisenbahngrossprojekte gemäss Absatz 1 werden in der Form von Bundesgesetzen beschlossen. Für jedes Grossprojekt als Ganzes sind Bedarf und Ausführungsreife nachzuweisen. Beim NEAT-Projekt bilden die einzelnen Bauphasen Bestandteil des Bundesgesetzes. Die Bundesversammlung bewilligt die erforderlichen Mittel mit Verpflichtungskrediten. Der Bundesrat genehmigt die Bauetappen und bestimmt den Zeitplan.
 
 <sup>5</sup> Diese Bestimmung gilt bis zum Abschluss der Bauarbeiten und der Finanzierung (Rückzahlung der Bevorschussung) der in Absatz 1 erwähnten Eisenbahngrossprojekte.
 
-4\. Übergangsbestimmung zu Art. 90 (Kernenergie)
+#### Übergangsbestimmung zu Art. 90 (Kernenergie)
 
-Bis zum 23. September 2000 werden keine Rahmen, Bau, Inbetriebnahme- oder Betriebsbewilligungen für neue Einrichtungen zur Erzeugung von Kernenergie erteilt.
+[^übergangsbestimmungen_zu_art_86_verwendu-2]: Angenommen in der [Volksabstimmung vom 12. Febr. 2017](http://www.admin.ch/ch/d/pore/va/20170212/index.html), in Kraft seit 1. Jan. 2018 (BB vom 30. Sept. 2016, BRB vom 10. Nov. 2016 – [AS **2017** 6731](https://fedlex.data.admin.ch/eli/oc/2017/751); [BBl **2015** 2065](https://fedlex.data.admin.ch/eli/fga/2015/416), [**2016** 7587](https://fedlex.data.admin.ch/eli/fga/2016/1628), [**2017** 3387](https://fedlex.data.admin.ch/eli/fga/2017/748)).
+[^übergangsbestimmungen_zu_art_86_verwendu-3]: Angenommen in der [Volksabstimmung vom 12. Febr. 2017](http://www.admin.ch/ch/d/pore/va/20170212/index.html), in Kraft seit 1. Jan. 2018 (BB vom 30. Sept. 2016, BRB vom 10. Nov. 2016 – [AS **2017** 6731](https://fedlex.data.admin.ch/eli/oc/2017/751); [BBl **2015** 2065](https://fedlex.data.admin.ch/eli/fga/2015/416), [**2016** 7587](https://fedlex.data.admin.ch/eli/fga/2016/1628), [**2017** 3387](https://fedlex.data.admin.ch/eli/fga/2017/748)).
+[^übergangsbestimmungen_zu_art_86_verwendu-4]: Angenommen in der [Volksabstimmung vom 12. Febr. 2017](http://www.admin.ch/ch/d/pore/va/20170212/index.html), in Kraft seit 1. Jan. 2018 (BB vom 30. Sept. 2016, BRB vom 10. Nov. 2016 – [AS **2017** 6731](https://fedlex.data.admin.ch/eli/oc/2017/751); [BBl **2015** 2065](https://fedlex.data.admin.ch/eli/fga/2015/416), [**2016** 7587](https://fedlex.data.admin.ch/eli/fga/2016/1628), [**2017** 3387](https://fedlex.data.admin.ch/eli/fga/2017/748)).
+[^übergangsbestimmungen_zu_art_86_verwendu-5]: Angenommen in der [Volksabstimmung vom 9. Febr. 2014](http://www.admin.ch/ch/d/pore/va/20140209/index.html), in Kraft seit 1. Jan. 2016 (BB vom 20. Juni 2013, BRB vom 13. Mai 2014, BRB vom 2. Juni 2014, BRB vom 6. Juni 2014 – [AS **2015** 645](https://fedlex.data.admin.ch/eli/oc/2015/104); [BBl **2010** 6637](https://fedlex.data.admin.ch/eli/fga/2010/1168), [**2012** 1577](https://fedlex.data.admin.ch/eli/fga/2012/305), [**2013** 4725](https://fedlex.data.admin.ch/eli/fga/2013/897)[6518](https://fedlex.data.admin.ch/eli/fga/2013/1136), [**2014** 4113](https://fedlex.data.admin.ch/eli/fga/2014/970)[4117](https://fedlex.data.admin.ch/eli/fga/2014/972)).
 
-5\. Übergangsbestimmung zu Art. 95 (Privatwirtschaftliche Erwerbstätigkeit)
+Bis zum 23. September 2000 werden keine Rahmen‑, Bau‑, Inbetriebnahme- oder Betriebsbewilligungen für neue Einrichtungen zur Erzeugung von Kernenergie erteilt.
+
+#### Übergangsbestimmung zu Art. 95 (Privatwirtschaftliche Erwerbstätigkeit)
 
 Bis zum Erlass einer Bundesgesetzgebung sind die Kantone zur gegenseitigen Anerkennung von Ausbildungsabschlüssen verpflichtet.
 
-6\. Übergangsbestimmung zu Art. 102 (Landesversorgung)
+#### Übergangsbestimmung zu Art. 102 (Landesversorgung)
 
 <sup>1</sup> Der Bund stellt die Versorgung des Landes mit Brotgetreide und Backmehl sicher.
 
 <sup>2</sup> Diese Übergangsbestimmung bleibt längstens bis zum 31. Dezember 2003 in Kraft.
 
-7\. Übergangsbestimmung zu Art. 103 (Strukturpolitik)
+#### Übergangsbestimmung zu Art. 103 (Strukturpolitik)
 
 Die Kantone können während längstens zehn Jahren ab Inkrafttreten der Verfassung bestehende Regelungen beibehalten, welche zur Sicherung der Existenz bedeutender Teile eines bestimmten Zweigs des Gastgewerbes die Eröffnung von Betrieben vom Bedürfnis abhängig machen.
 
-8.[^art_196-9] …
+#### 8.*[^8-1]* …
 
-9\. Übergangsbestimmung zu Art. 110 Abs. 3 (Bundesfeiertag)
+[^8-1]: Art. 106 hat seit dem 11. März 2012 eine neue Fassung.
+
+#### Übergangsbestimmung zu Art. 110 Abs. 3 (Bundesfeiertag)
 
 <sup>1</sup> Bis zum Inkrafttreten der geänderten Bundesgesetzgebung regelt der Bundesrat die Einzelheiten.
 
-<sup>2</sup> Der Bundesfeiertag wird der Zahl der Feiertage nach Artikel 18 Absatz 2 des Arbeitsgesetzes vom 13. März 1964[^art_196-10] nicht angerechnet.
+<sup>2</sup> Der Bundesfeiertag wird der Zahl der Feiertage nach Artikel 18 Absatz 2 des Arbeitsgesetzes vom 13. März 1964[^übergangsbestimmung_zu_art_110_abs_3_bun-1] nicht angerechnet.
 
-10.[^art_196-11] …
+#### 10.*[^10-1]* …
 
-11\. Übergangsbestimmung zu Art. 113 (Berufliche Vorsorge)
+[^übergangsbestimmung_zu_art_110_abs_3_bun-1]: [SR **822.11**](https://fedlex.data.admin.ch/eli/cc/1966/57_57_57)
+[^10-1]: Aufgehoben in der [Volksabstimmung vom 28. Nov. 2004](http://www.admin.ch/ch/d/pore/va/20041128/index.html), mit Wirkung seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – [AS **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [BBl **2002** 2291](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6591](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 951](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+
+#### Übergangsbestimmung zu Art. 113 (Berufliche Vorsorge)
 
 Versicherte, die zur Eintrittsgeneration gehören und deswegen nicht über die volle Beitragszeit verfügen, sollen je nach Höhe ihres Einkommens innert 10 bis 20 Jahren nach Inkrafttreten des Gesetzes den gesetzlich vorgeschriebenen Mindestschutz erhalten.
 
-12.[^art_196-12] …
+#### 12.*[^12-1]* …
 
-13.[^art_196-13] Übergangsbestimmung zu Art. 128 (Dauer der Steuererhebung)
+[^12-1]: Art. 126 hat seit dem 2. Dez. 2001 eine neue Fassung.
 
-Die Befugnis zur Erhebung der direkten Bundessteuer ist bis Ende 2020 befristet.
+#### 13.*[^13_übergangsbestimmung_zu_art_128_dauer_-1]* Übergangsbestimmung zu Art. 128 (Dauer der Steuererhebung)
 
-14.[^art_196-14] Übergangsbestimmung zu Art. 130 (Mehrwertsteuer)[^art_196-15]
+[^13_übergangsbestimmung_zu_art_128_dauer_-1]: Angenommen in der [Volksabstimmung vom 4. März 2018](http://www.admin.ch/ch/d/pore/va/20180304/index.html), in Kraft seit 1. Jan. 2021 (BB vom 16. Juni 2017, BRB vom 13. Febr. 2019 – [AS **2019** 769](https://fedlex.data.admin.ch/eli/oc/2019/137); [BBl **2016** 6221](https://fedlex.data.admin.ch/eli/fga/2016/1193), [**2017** 4205](https://fedlex.data.admin.ch/eli/fga/2017/1059), [**2018** 2761](https://fedlex.data.admin.ch/eli/fga/2018/1088)).
 
-<sup>1</sup> Die Befugnis zur Erhebung der Mehrwertsteuer ist bis Ende 2020 befristet.
+Die Befugnis zur Erhebung der direkten Bundessteuer ist bis Ende 2035 befristet.
+
+#### 14.*[^14_übergangsbestimmung_zu_art_130_mehrwe-1]* Übergangsbestimmung zu Art. 130 (Mehrwertsteuer)*[^14_übergangsbestimmung_zu_art_130_mehrwe-2]*
+
+[^14_übergangsbestimmung_zu_art_130_mehrwe-1]: Angenommen in der [Volksabstimmung vom 28. Nov. 2004](http://www.admin.ch/ch/d/pore/va/20041128/index.html), in Kraft seit 1. Jan. 2007 (BB vom 19. März 2004, BRB vom 26. Jan. 2005, BRB vom 2. Febr. 2006 – [AS **2006** 1057](https://fedlex.data.admin.ch/eli/oc/2006/184); [BBl **2003** 1531](https://fedlex.data.admin.ch/eli/fga/2003/220), [**2004** 1363](https://fedlex.data.admin.ch/eli/fga/2004/254), [**2005** 951](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^14_übergangsbestimmung_zu_art_130_mehrwe-2]: Angenommen in der [Volksabstimmung vom 27. Sept. 2009](http://www.admin.ch/ch/d/pore/va/20090927/index.html), in Kraft seit 1. Jan. 2011 (BB vom 13. Juni 2008 und vom 12. Juni 2009, BRB vom 7. Sept. 2010 – [AS **2010** 3821](https://fedlex.data.admin.ch/eli/oc/2010/542); [BBl **2005** 4623](https://fedlex.data.admin.ch/eli/fga/2005/721), [**2008** 5241](https://fedlex.data.admin.ch/eli/fga/2008/933), [**2009** 4371](https://fedlex.data.admin.ch/eli/fga/2009/772)[4377](https://fedlex.data.admin.ch/eli/fga/2009/774)[4379](https://fedlex.data.admin.ch/eli/fga/2009/775)[8719](https://fedlex.data.admin.ch/eli/fga/2009/1477)).
+
+<sup>1</sup> Die Befugnis zur Erhebung der Mehrwertsteuer ist bis Ende 2035 befristet.[^14_übergangsbestimmung_zu_art_130_mehrwe-3]
 
 <sup>2</sup> Zur Sicherung der Finanzierung der Invalidenversicherung hebt der Bundesrat die Mehrwertsteuersätze vom 1. Januar 2011 bis 31. Dezember 2017 wie folgt an: …
 
-<sup>3</sup> Der Ertrag aus der Anhebung nach Absatz 2 wird vollumfänglich dem Ausgleichsfonds der Invalidenversicherung zugewiesen.[^art_196-16]
+<sup>3</sup> Der Ertrag aus der Anhebung nach Absatz 2 wird vollumfänglich dem Ausgleichsfonds der Invalidenversicherung zugewiesen.[^14_übergangsbestimmung_zu_art_130_mehrwe-4]
 
-<sup>4</sup> Zur Sicherung der Finanzierung der Eisenbahninfrastruktur hebt der Bundesrat die Steuersätze nach Artikel 25 des Mehrwertsteuergesetzes vom 12. Juni 2009[^art_196-17] ab 1. Januar 2018 um 0,1 Prozentpunkt an, im Fall einer Verlängerung der Frist gemäss Absatz 1 bis längstens 31. Dezember 2030.[^art_196-18]
+<sup>4</sup> Zur Sicherung der Finanzierung der Eisenbahninfrastruktur hebt der Bundesrat die Steuersätze nach Artikel 25 des Mehrwertsteuergesetzes vom 12. Juni 2009[^14_übergangsbestimmung_zu_art_130_mehrwe-5] ab 1. Januar 2018 um 0,1 Prozentpunkt an, im Fall einer Verlängerung der Frist gemäss Absatz 1 bis längstens 31. Dezember 2030.[^14_übergangsbestimmung_zu_art_130_mehrwe-6]
 
-<sup>5</sup> Der Ertrag aus der Anhebung nach Absatz 4 wird vollumfänglich dem Fonds nach Artikel 87*a* zugewiesen.[^art_196-19]
+<sup>5</sup> Der Ertrag aus der Anhebung nach Absatz 4 wird vollumfänglich dem Fonds nach Artikel 87*a* zugewiesen.[^14_übergangsbestimmung_zu_art_130_mehrwe-7]
 
-15\. Übergangsbestimmung zu Art. 131 (Biersteuer)
+#### 15.*[^15-1]* …
 
-Die Biersteuer wird bis zum Erlass eines Bundesgesetzes[^art_196-20] nach dem bisherigen Recht erhoben.
+[^14_übergangsbestimmung_zu_art_130_mehrwe-3]: Angenommen in der [Volksabstimmung vom 4. März 2018](http://www.admin.ch/ch/d/pore/va/20180304/index.html), in Kraft seit 1. Jan. 2021 (BB vom 16. Juni 2017, BRB vom 13. Febr. 2019 – [AS **2019** 769](https://fedlex.data.admin.ch/eli/oc/2019/137); [BBl **2016** 6221](https://fedlex.data.admin.ch/eli/fga/2016/1193), [**2017** 4205](https://fedlex.data.admin.ch/eli/fga/2017/1059), [**2018** 2761](https://fedlex.data.admin.ch/eli/fga/2018/1088)).
+[^14_übergangsbestimmung_zu_art_130_mehrwe-4]: Angenommen in der [Volksabstimmung vom 27. Sept. 2009](http://www.admin.ch/ch/d/pore/va/20090927/index.html), in Kraft seit 1. Jan. 2011 (BB vom 13. Juni 2008 und vom 12. Juni 2009, BRB vom 7. Sept. 2010 – [AS **2010** 3821](https://fedlex.data.admin.ch/eli/oc/2010/542); [BBl **2005** 4623](https://fedlex.data.admin.ch/eli/fga/2005/721), [**2008** 5241](https://fedlex.data.admin.ch/eli/fga/2008/933), [**2009** 4371](https://fedlex.data.admin.ch/eli/fga/2009/772)[4377](https://fedlex.data.admin.ch/eli/fga/2009/774)[4379](https://fedlex.data.admin.ch/eli/fga/2009/775)[8719](https://fedlex.data.admin.ch/eli/fga/2009/1477)).
+[^14_übergangsbestimmung_zu_art_130_mehrwe-5]: [SR **641.20**](https://fedlex.data.admin.ch/eli/cc/2009/615)
+[^14_übergangsbestimmung_zu_art_130_mehrwe-6]: Angenommen in der [Volksabstimmung vom 9. Febr. 2014](http://www.admin.ch/ch/d/pore/va/20140209/index.html), in Kraft seit 1. Jan. 2016 (BB vom 20. Juni 2013, BRB vom 13. Mai 2014, BRB vom 2. Juni 2014, BRB vom 6. Juni 2014 – [AS **2015** 645](https://fedlex.data.admin.ch/eli/oc/2015/104); [BBl **2010** 6637](https://fedlex.data.admin.ch/eli/fga/2010/1168), [**2012** 1577](https://fedlex.data.admin.ch/eli/fga/2012/305), [**2013** 4725](https://fedlex.data.admin.ch/eli/fga/2013/897)[6518](https://fedlex.data.admin.ch/eli/fga/2013/1136), [**2014** 4113](https://fedlex.data.admin.ch/eli/fga/2014/970)[4117](https://fedlex.data.admin.ch/eli/fga/2014/972)).
+[^14_übergangsbestimmung_zu_art_130_mehrwe-7]: Angenommen in der [Volksabstimmung vom 9. Febr. 2014](http://www.admin.ch/ch/d/pore/va/20140209/index.html), in Kraft seit 1. Jan. 2016 (BB vom 20. Juni 2013, BRB vom 13. Mai 2014, BRB vom 2. Juni 2014, BRB vom 6. Juni 2014 – [AS **2015** 645](https://fedlex.data.admin.ch/eli/oc/2015/104); [BBl **2010** 6637](https://fedlex.data.admin.ch/eli/fga/2010/1168), [**2012** 1577](https://fedlex.data.admin.ch/eli/fga/2012/305), [**2013** 4725](https://fedlex.data.admin.ch/eli/fga/2013/897)[6518](https://fedlex.data.admin.ch/eli/fga/2013/1136), [**2014** 4113](https://fedlex.data.admin.ch/eli/fga/2014/970)[4117](https://fedlex.data.admin.ch/eli/fga/2014/972)).
+[^15-1]: Aufgehoben in der [Volksabstimmung vom 4. März 2018](http://www.admin.ch/ch/d/pore/va/20180304/index.html), mit Wirkung seit 1. Jan. 2021 (BB vom 16. Juni 2017, BRB vom 13. Febr. 2019 – [AS **2019** 769](https://fedlex.data.admin.ch/eli/oc/2019/137); [BBl **2016** 6221](https://fedlex.data.admin.ch/eli/fga/2016/1193), [**2017** 4205](https://fedlex.data.admin.ch/eli/fga/2017/1059), [**2018** 2761](https://fedlex.data.admin.ch/eli/fga/2018/1088)).
 
-16.[^art_196-21] …
+#### 16.*[^16-1]* …
 
-[^art_196-1]: Angenommen in der Volksabstimmung vom 3. März 2002, in Kraft seit 3. März 2002 (BB vom 5. Okt. 2001, BRB vom 26. April 2002 – AS 2002 885; BBl 2000 2453, 2001 1183 5731, 2002 3690).
-[^art_196-2]: SR 741.01
-[^art_196-3]: SR 641.81
-[^art_196-4]: Angenommen in der Volksabstimmung vom 12. Febr. 2017, in Kraft seit 1. Jan. 2018 (BB vom 30. Sept. 2016, BRB vom 10. Nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387).
-[^art_196-5]: Angenommen in der Volksabstimmung vom 12. Febr. 2017, in Kraft seit 1. Jan. 2018 (BB vom 30. Sept. 2016, BRB vom 10. Nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387).
-[^art_196-6]: Angenommen in der Volksabstimmung vom 12. Febr. 2017, in Kraft seit 1. Jan. 2018 (BB vom 30. Sept. 2016, BRB vom 10. Nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387).
-[^art_196-7]: Angenommen in der Volksabstimmung vom 12. Febr. 2017, in Kraft seit 1. Jan. 2018 (BB vom 30. Sept. 2016, BRB vom 10. Nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387).
-[^art_196-8]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. Jan. 2016 (BB vom 20. Juni 2013, BRB vom 13. Mai 2014, BRB vom 2. Juni 2014, BRB vom 6. Juni 2014 – AS 2015 645; BBl 2010 6637, 2012 1577, 2013 4725 6518, 2014 4113 4117).
-[^art_196-9]: Art. 106 hat seit dem 11. März 2012 eine neue Fassung.
-[^art_196-10]: SR 822.11
-[^art_196-11]: Aufgehoben in der Volksabstimmung vom 28. Nov. 2004, mit Wirkung seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^art_196-12]: Art. 126 hat seit dem 2. Dez. 2001 eine neue Fassung.
-[^art_196-13]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2007 (BB vom 19. März 2004, BRB vom 26. Jan. 2005, BRB vom 2. Febr. 2006 – AS 2006 1057; BBl 2003 1531, 2004 1363, 2005 951).
-[^art_196-14]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2007 (BB vom 19. März 2004, BRB vom 26. Jan. 2005, BRB vom 2. Febr. 2006 – AS 2006 1057; BBl 2003 1531, 2004 1363, 2005 951).
-[^art_196-15]: Angenommen in der Volksabstimmung vom 27. Sept. 2009, in Kraft seit 1. Jan. 2011 (BB vom 13. Juni 2008 und vom 12. Juni 2009, BRB vom 7. Sept. 2010 – AS 2010 3821; BBl 2005 4623, 2008 5241, 2009 4371 4377 4379 8719).
-[^art_196-16]: Angenommen in der Volksabstimmung vom 27. Sept. 2009, in Kraft seit 1. Jan. 2011 (BB vom 13. Juni 2008 und vom 12. Juni 2009, BRB vom 7. Sept. 2010 – AS 2010 3821; BBl 2005 4623, 2008 5241, 2009 4371 4377 4379 8719).
-[^art_196-17]: SR 641.20
-[^art_196-18]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. Jan. 2016 (BB vom 20. Juni 2013, BRB vom 13. Mai 2014, BRB vom 2. Juni 2014, BRB vom 6. Juni 2014 – AS 2015 645; BBl 2010 6637, 2012 1577, 2013 4725 6518, 2014 4113 4117).
-[^art_196-19]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. Jan. 2016 (BB vom 20. Juni 2013, BRB vom 13. Mai 2014, BRB vom 2. Juni 2014, BRB vom 6. Juni 2014 – AS 2015 645; BBl 2010 6637, 2012 1577, 2013 4725 6518, 2014 4113 4117).
-[^art_196-20]: SR 641.411. Das Biersteuergesetz vom 6. Okt. 2006 ist am 1. Juli 2007 in Kraft getreten.
-[^art_196-21]: Aufgehoben in der Volksabstimmung vom 28. Nov. 2004, mit Wirkung seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^16-1]: Aufgehoben in der [Volksabstimmung vom 28. Nov. 2004](http://www.admin.ch/ch/d/pore/va/20041128/index.html), mit Wirkung seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – [AS **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [BBl **2002** 2291](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6591](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 951](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
 #### Art. 197[^art_197-1] Übergangsbestimmungen nach Annahme der Bundesverfassung vom 18. April 1999
 
-1\. Beitritt der Schweiz zur UNO
+#### Beitritt der Schweiz zur UNO
+
+[^art_197-1]: Angenommen in der [Volksabstimmung vom 3. März 2002](http://www.admin.ch/ch/d/pore/va/20020303/index.html), in Kraft seit 3. März 2002 (BB vom 5. Okt. 2001, BRB vom 26. April 2002 – [AS **2002** 885](https://fedlex.data.admin.ch/eli/oc/2002/156); [BBl **2000** 2453](https://fedlex.data.admin.ch/eli/fga/2000/488), [**2001** 1183](https://fedlex.data.admin.ch/eli/fga/2001/230)[5731](https://fedlex.data.admin.ch/eli/fga/2001/891), [**2002** 3690](https://fedlex.data.admin.ch/eli/fga/2002/523)).
 
 <sup>1</sup> Die Schweiz tritt der Organisation der Vereinten Nationen bei.
 
-<sup>2</sup> Der Bundesrat wird ermächtigt, an den Generalsekretär der Organisation der Vereinten Nationen (UNO) ein Gesuch der Schweiz um Aufnahme in diese Organisation und eine Erklärung zur Erfüllung der in der UN-Charta[^art_197-2] enthaltenen Verpflichtungen zu richten.
+<sup>2</sup> Der Bundesrat wird ermächtigt, an den Generalsekretär der Organisation der Vereinten Nationen (UNO) ein Gesuch der Schweiz um Aufnahme in diese Organisation und eine Erklärung zur Erfüllung der in der UN-Charta[^beitritt_der_schweiz_zur_uno-1] enthaltenen Verpflichtungen zu richten.
 
-2.[^art_197-3] Übergangsbestimmung zu Art. 62 (Schulwesen)
+#### 2.*[^2_übergangsbestimmung_zu_art_62_schulwes-1]* Übergangsbestimmung zu Art. 62 (Schulwesen)
 
-Die Kantone übernehmen ab Inkrafttreten des Bundesbeschlusses vom 3. Oktober 2003[^art_197-4] zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen die bisherigen Leistungen der Invalidenversicherung an die Sonderschulung (einschliesslich der heilpädagogischen Früherziehung gemäss Art. 19 des BG vom 19. Juni 1959[^art_197-5] über die Invalidenversicherung), bis sie über kantonal genehmigte Sonderschulkonzepte verfügen, mindestens jedoch während drei Jahren.
+[^beitritt_der_schweiz_zur_uno-1]: [SR **0.120**](https://fedlex.data.admin.ch/eli/cc/2003/160)
+[^2_übergangsbestimmung_zu_art_62_schulwes-1]: Angenommen in der [Volksabstimmung vom 28. Nov. 2004](http://www.admin.ch/ch/d/pore/va/20041128/index.html), in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – [AS **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [BBl **2002** 2291](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6591](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 951](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
-3.[^art_197-6] Übergangsbestimmung zu Art. 83 (Nationalstrassen)
+Die Kantone übernehmen ab Inkrafttreten des Bundesbeschlusses vom 3. Oktober 2003[^2_übergangsbestimmung_zu_art_62_schulwes-2] zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen die bisherigen Leistungen der Invalidenversicherung an die Sonderschulung (einschliesslich der heilpädagogischen Früherziehung gemäss Art. 19 des BG vom 19. Juni 1959[^2_übergangsbestimmung_zu_art_62_schulwes-3] über die Invalidenversicherung), bis sie über kantonal genehmigte Sonderschulkonzepte verfügen, mindestens jedoch während drei Jahren.
 
-Die Kantone erstellen die im Bundesbeschluss vom 21. Juni 1960[^art_197-7] über das Nationalstrassennetz aufgeführten Nationalstrassen (Stand bei Inkrafttreten des BB vom 3. Okt. 2003[^art_197-8] zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen) nach den Vorschriften und unter der Oberaufsicht des Bundes fertig. Bund und Kantone tragen die Kosten gemeinsam. Der Kostenanteil der einzelnen Kantone richtet sich nach ihrer Belastung durch die Nationalstrassen, nach ihrem Interesse an diesen Strassen und nach ihrer finanziellen Leistungsfähigkeit.
+#### 3.*[^3_übergangsbestimmung_zu_art_83_national-1]* Übergangsbestimmung zu Art. 83 (Nationalstrassen)
 
-4.[^art_197-9] Übergangsbestimmung zu Art. 112b (Förderung der Eingliederung Invalider)
+[^2_übergangsbestimmung_zu_art_62_schulwes-2]: [AS **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785)
+[^2_übergangsbestimmung_zu_art_62_schulwes-3]: [SR **831.20**](https://fedlex.data.admin.ch/eli/cc/1959/827_857_845)
+[^3_übergangsbestimmung_zu_art_83_national-1]: Art. 83 hat heute eine neue Fassung. Angenommen in der [Volksabstimmung vom 28. Nov. 2004](http://www.admin.ch/ch/d/pore/va/20041128/index.html), in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – [AS **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [BBl **2002** 2291](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6591](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 951](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
-Die Kantone übernehmen ab Inkrafttreten des Bundesbeschlusses vom 3. Oktober 2003[^art_197-10] zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen die bisherigen Leistungen der Invalidenversicherung an Anstalten, Werkstätten und Wohnheime, bis sie über genehmigte Behindertenkonzepte verfügen, welche auch die Gewährung kantonaler Beiträge an Bau und Betrieb von Institutionen mit ausserkantonalen Platzierungen regeln, mindestens jedoch während drei Jahren.
+Die Kantone erstellen die im Bundesbeschluss vom 21. Juni 1960[^3_übergangsbestimmung_zu_art_83_national-2] über das Nationalstrassennetz aufgeführten Nationalstrassen (Stand bei Inkrafttreten des BB vom 3. Okt. 2003[^3_übergangsbestimmung_zu_art_83_national-3] zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen) nach den Vorschriften und unter der Oberaufsicht des Bundes fertig. Bund und Kantone tragen die Kosten gemeinsam. Der Kostenanteil der einzelnen Kantone richtet sich nach ihrer Belastung durch die Nationalstrassen, nach ihrem Interesse an diesen Strassen und nach ihrer finanziellen Leistungsfähigkeit.
 
-5.[^art_197-11] Übergangsbestimmung zu Art. 112c (Betagten- und Behindertenhilfe)
+#### 4.*[^4_übergangsbestimmung_zu_art_112b_förder-1]* Übergangsbestimmung zu Art. 112b (Förderung der Eingliederung Invalider)
 
-Die bisherigen Leistungen gemäss Artikel 101bis des Bundesgesetzes vom 20. Dezember 1946[^art_197-12] über die Alters- und Hinterlassenenversicherung an die Hilfe und Pflege zu Hause für Betagte und Behinderte werden durch die Kantone weiter ausgerichtet bis zum Inkrafttreten einer kantonalen Finanzierungsregelung für die Hilfe und Pflege zu Hause.
+[^3_übergangsbestimmung_zu_art_83_national-2]: [SR **725.113.11**](https://fedlex.data.admin.ch/eli/cc/1960/872_912_900)
+[^3_übergangsbestimmung_zu_art_83_national-3]: [AS **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785)
+[^4_übergangsbestimmung_zu_art_112b_förder-1]: Angenommen in der [Volksabstimmung vom 28. Nov. 2004](http://www.admin.ch/ch/d/pore/va/20041128/index.html), in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – [AS **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [BBl **2002** 2291](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6591](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 951](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
-7.[^art_197-13] Übergangsbestimmung zu Art. 120 (Gentechnologie im Ausserhumanbereich)
+Die Kantone übernehmen ab Inkrafttreten des Bundesbeschlusses vom 3. Oktober 2003[^4_übergangsbestimmung_zu_art_112b_förder-2] zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen die bisherigen Leistungen der Invalidenversicherung an Anstalten, Werkstätten und Wohnheime, bis sie über genehmigte Behindertenkonzepte verfügen, welche auch die Gewährung kantonaler Beiträge an Bau und Betrieb von Institutionen mit ausserkantonalen Platzierungen regeln, mindestens jedoch während drei Jahren.
+
+#### 5.*[^5_übergangsbestimmung_zu_art_112c_betagt-1]* Übergangsbestimmung zu Art. 112c (Betagten- und Behindertenhilfe)
+
+[^4_übergangsbestimmung_zu_art_112b_förder-2]: [AS **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785)
+[^5_übergangsbestimmung_zu_art_112c_betagt-1]: Angenommen in der [Volksabstimmung vom 28. Nov. 2004](http://www.admin.ch/ch/d/pore/va/20041128/index.html), in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – [AS **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [BBl **2002** 2291](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6591](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 951](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+
+Die bisherigen Leistungen gemäss Artikel 101<sup>bis</sup> des Bundesgesetzes vom 20. Dezember 1946[^5_übergangsbestimmung_zu_art_112c_betagt-2] über die Alters- und Hinterlassenenversicherung an die Hilfe und Pflege zu Hause für Betagte und Behinderte werden durch die Kantone weiter ausgerichtet bis zum Inkrafttreten einer kantonalen Finanzierungsregelung für die Hilfe und Pflege zu Hause.
+
+#### 7.*[^7_übergangsbestimmung_zu_art_120_gentech-1]* Übergangsbestimmung zu Art. 120 (Gentechnologie im Ausserhumanbereich)
+
+[^5_übergangsbestimmung_zu_art_112c_betagt-2]: [SR **831.10**](https://fedlex.data.admin.ch/eli/cc/63/837_843_843)
+[^7_übergangsbestimmung_zu_art_120_gentech-1]: Angenommen in der [Volksabstimmung vom 27. Nov. 2005](http://www.admin.ch/ch/d/pore/va/20051127/index.html), in Kraft seit 27. Nov. 2005 (BB vom 17. Juni 2005, BRB vom 19. Jan. 2006 – [AS **2006** 89](https://fedlex.data.admin.ch/eli/oc/2006/23); [BBl **2003** 6903](https://fedlex.data.admin.ch/eli/fga/2003/1148), [**2004** 4937](https://fedlex.data.admin.ch/eli/fga/2004/882), [**2005** 4039](https://fedlex.data.admin.ch/eli/fga/2005/591), [**2006** 1061](https://fedlex.data.admin.ch/eli/fga/2006/111)).
 
 Die schweizerische Landwirtschaft bleibt für die Dauer von fünf Jahren nach Annahme dieser Verfassungsbestimmung gentechnikfrei. Insbesondere dürfen weder eingeführt noch in Verkehr gebracht werden:
 
 - a. gentechnisch veränderte vermehrungsfähige Pflanzen, Pflanzenteile und Saatgut, welche für die landwirtschaftliche, gartenbauliche oder forstwirtschaftliche Anwendung in der Umwelt bestimmt sind;
 - b. gentechnisch veränderte Tiere, welche für die Produktion von Lebensmitteln und anderen landwirtschaftlichen Erzeugnissen bestimmt sind.
 
-8.[^art_197-14] Übergangsbestimmung zu Art. 121 (Aufenthalt und Niederlassung von Ausländerinnen und Ausländern)
+#### 8.*[^8_übergangsbestimmung_zu_art_121_aufenth-1]* Übergangsbestimmung zu Art. 121 (Aufenthalt und Niederlassung von Ausländerinnen und Ausländern)
+
+[^8_übergangsbestimmung_zu_art_121_aufenth-1]: Angenommen in der [Volksabstimmung vom 28. Nov. 2010](http://www.admin.ch/ch/d/pore/va/20101128/index.html), in Kraft seit 28. Nov. 2010 (BB vom 18. Juni 2010, BRB 17. März 2011 – [AS **2011** 1199](https://fedlex.data.admin.ch/eli/oc/2011/175); [BBl **2008** 1927](https://fedlex.data.admin.ch/eli/fga/2008/430), [**2009** 5097](https://fedlex.data.admin.ch/eli/fga/2009/876), [**2010** 4241](https://fedlex.data.admin.ch/eli/fga/2010/717), [**2011** 2771](https://fedlex.data.admin.ch/eli/fga/2011/395)).
 
 Der Gesetzgeber hat innert fünf Jahren seit Annahme von Artikel 121 Absätze 3–6 durch Volk und Stände die Tatbestände nach Artikel 121 Absatz 3 zu definieren und zu ergänzen und die Strafbestimmungen bezüglich illegaler Einreise nach Artikel 121 Absatz 6 zu erlassen.
 
-9.[^art_197-15] Übergangsbestimmungen zu Art. 75b (Zweitwohnungen)
+#### 9.*[^9_übergangsbestimmungen_zu_art_75b_zweit-1]* Übergangsbestimmungen zu Art. 75b (Zweitwohnungen)
+
+[^9_übergangsbestimmungen_zu_art_75b_zweit-1]: Angenommen in der [Volksabstimmung vom 11. März 2012](http://www.admin.ch/ch/d/pore/va/20120311/index.html), in Kraft seit 11. März 2012 (BB vom 17. Juni 2011, BRB vom 20. Juni 2012 – [AS **2012** 3627](https://fedlex.data.admin.ch/eli/oc/2012/416); [BBl **2008** 1113](https://fedlex.data.admin.ch/eli/fga/2008/235)[8757](https://fedlex.data.admin.ch/eli/fga/2008/1556), [**2011** 4825](https://fedlex.data.admin.ch/eli/fga/2011/766), [**2012** 6623](https://fedlex.data.admin.ch/eli/fga/2012/969)).
 
 <sup>1</sup> Tritt die entsprechende Gesetzgebung nach Annahme von Artikel 75*b* nicht innerhalb von zwei Jahren in Kraft, so erlässt der Bundesrat die nötigen Ausführungsbestimmungen über Erstellung, Verkauf und Registrierung im Grundbuch durch Verordnung.
 
 <sup>2</sup> Baubewilligungen für Zweitwohnungen, die zwischen dem 1. Januar des auf die Annahme von Artikel 75*b* folgenden Jahres und dem Inkrafttreten der Ausführungsbestimmungen erteilt werden, sind nichtig.
 
-10.[^art_197-16] Übergangsbestimmung zu Art. 95 Abs. 3
+#### 10.*[^10_übergangsbestimmung_zu_art_95_abs_3-1]* Übergangsbestimmung zu Art. 95 Abs. 3
+
+[^10_übergangsbestimmung_zu_art_95_abs_3-1]: Angenommen in der [Volksabstimmung vom 3. März 2013](http://www.admin.ch/ch/d/pore/va/20130303/index.html), in Kraft seit 3. März 2013 (BRB vom 15. Nov. 2012 und 30. April 2013 – [AS **2013** 1303](https://fedlex.data.admin.ch/eli/oc/2013/297); [BBl **2006** 8755](https://fedlex.data.admin.ch/eli/fga/2006/1115), [**2008** 2577](https://fedlex.data.admin.ch/eli/fga/2008/557), [**2009** 299](https://fedlex.data.admin.ch/eli/fga/2009/37), [**2012** 9219](https://fedlex.data.admin.ch/eli/fga/2012/1688), [**2013** 3129](https://fedlex.data.admin.ch/eli/fga/2013/646)).
 
 Bis zum Inkrafttreten der gesetzlichen Bestimmungen erlässt der Bundesrat innerhalb eines Jahres nach Annahme von Artikel 95 Absatz 3 durch Volk und Stände die erforderlichen Ausführungsbestimmungen.
 
-11.[^art_197-17] Übergangsbestimmung zu Art. 121a (Steuerung der Zuwanderung)
+#### 11.*[^11_übergangsbestimmung_zu_art_121a_steue-1]* Übergangsbestimmung zu Art. 121a (Steuerung der Zuwanderung)
+
+[^11_übergangsbestimmung_zu_art_121a_steue-1]: Angenommen in der [Volksabstimmung vom 9. Febr. 2014](http://www.admin.ch/ch/d/pore/va/20140209/index.html), in Kraft seit 9. Febr. 2014 (BB vom 27. Sept. 2013, BRB vom 13. Mai 2014 – [AS **2014** 1391](https://fedlex.data.admin.ch/eli/oc/2014/295); [BBl **2011** 6269](https://fedlex.data.admin.ch/eli/fga/2011/924), [**2012** 3869](https://fedlex.data.admin.ch/eli/fga/2012/506), [**2013** 291](https://fedlex.data.admin.ch/eli/fga/2013/50)[7351](https://fedlex.data.admin.ch/eli/fga/2013/1414), [**2014** 4117](https://fedlex.data.admin.ch/eli/fga/2014/972)).
 
 <sup>1</sup> Völkerrechtliche Verträge, die Artikel 121*a* widersprechen, sind innerhalb von drei Jahren nach dessen Annahme durch Volk und Stände neu zu verhandeln und anzupassen.
 
 <sup>2</sup> Ist die Ausführungsgesetzgebung zu Artikel 121*a* drei Jahre nach dessen Annahme durch Volk und Stände noch nicht in Kraft getreten, so erlässt der Bundesrat auf diesen Zeitpunkt hin die Ausführungsbestimmungen vorübergehend auf dem Verordnungsweg.
 
-Datum des Inkrafttretens: 1. Januar 2000[^art_197-18]
+Datum des Inkrafttretens: 1. Januar 2000[^11_übergangsbestimmung_zu_art_121a_steue-2]
 
-[^art_197-1]: Angenommen in der Volksabstimmung vom 3. März 2002, in Kraft seit 3. März 2002 (BB vom 5. Okt. 2001, BRB vom 26. April 2002 – AS 2002 885; BBl 2000 2453, 2001 1183 5731, 2002 3690).
-[^art_197-2]: SR 0.120
-[^art_197-3]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^art_197-4]: AS 2007 5765
-[^art_197-5]: SR 831.20
-[^art_197-6]: Art. 83 hat heute eine neue Fassung. Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^art_197-7]: SR 725.113.11
-[^art_197-8]: AS 2007 5765
-[^art_197-9]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^art_197-10]: AS 2007 5765
-[^art_197-11]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^art_197-12]: SR 831.10
-[^art_197-13]: Angenommen in der Volksabstimmung vom 27. Nov. 2005, in Kraft seit 27. Nov. 2005 (BB vom 17. Juni 2005, BRB vom 19. Jan. 2006 – AS 2006 89; BBl 2003 6903, 2004 4937, 2005 4039, 2006 1061).
-[^art_197-14]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010 (BB vom 18. Juni 2010, BRB 17. März 2011 – AS 2011 1199; BBl 2008 1927, 2009 5097, 2010 4241, 2011 2771).
-[^art_197-15]: Angenommen in der Volksabstimmung vom 11. März 2012, in Kraft seit 11. März 2012 (BB vom 17. Juni 2011, BRB vom 20. Juni 2012 – AS 2012 3627; BBl 2008 1113 8757, 2011 4825, 2012 6623).
-[^art_197-16]: Angenommen in der Volksabstimmung vom 3. März 2013, in Kraft seit 3. März 2013 (BRB vom 15. Nov. 2012 und 30. April 2013 – AS 2013 1303; BBl 2006 8755, 2008 2577, 2009 299, 2012 9219, 2013 3129).
-[^art_197-17]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 9. Febr. 2014 (BB vom 27. Sept. 2013, BRB vom 13. Mai 2014 – AS 2014 1391; BBl 2011 6269, 2012 3869, 2013 291 7351, 2014 4117).
-[^art_197-18]: BB vom 28. Sept. 1999 (AS 1999 2555; BBl 1999 7922)
+[^11_übergangsbestimmung_zu_art_121a_steue-2]: BB vom 28. Sept. 1999 ([AS **1999** 2555](https://fedlex.data.admin.ch/eli/oc/1999/403); [BBl **1999** 7922](https://fedlex.data.admin.ch/eli/fga/1999/1_7922_7145_6784))
 
 ## Schlussbestimmungen des Bundesbeschlusses vom 18. Dezember 1998
 
 II
 
-1 Die Bundesverfassung der Schweizerischen Eidgenossenschaft vom 29. Mai 1874[^schlussbestimmungen_des_bundesbeschlusse-1] wird aufgehoben.
+<sup>1</sup> Die Bundesverfassung der Schweizerischen Eidgenossenschaft vom 29. Mai 1874[^schlussbestimmungen_des_bundesbeschlusse-1] wird aufgehoben.
 
-2 Die folgenden Bestimmungen der Bundesverfassung, die in Gesetzesrecht zu überführen sind, gelten weiter bis zum Inkrafttreten der entsprechenden gesetzlichen Bestimmungen:
+<sup>2</sup> Die folgenden Bestimmungen der Bundesverfassung, die in Gesetzesrecht zu überführen sind, gelten weiter bis zum Inkrafttreten der entsprechenden gesetzlichen Bestimmungen:
 
-a. Art. 32quater Abs. 6[^schlussbestimmungen_des_bundesbeschlusse-2]
+a. Art. 32<sup>quater</sup> Abs. 6*[^schlussbestimmungen_des_bundesbeschlusse-2]*
 
 Das Hausieren mit geistigen Getränken sowie ihr Verkauf im Umherziehen sind untersagt.
 
-b. Art. 36quinquies Abs. 1 erster Satz, 2 zweiter–letzter Satz und 4 zweiter Satz[^schlussbestimmungen_des_bundesbeschlusse-3]
+b. Art. 36<sup>quinquies</sup> Abs. 1 erster Satz, 2 zweiter–letzter Satz und 4 zweiter Satz*[^schlussbestimmungen_des_bundesbeschlusse-3]*
 
-1 Der Bund erhebt für die Benützung der Nationalstrassen erster und zweiter Klasse auf in- und ausländischen Motorfahrzeugen und Anhängern bis zu einem Gesamtgewicht von je 3,5 Tonnen eine jährliche Abgabe von 40 Franken. …
+<sup>1</sup> Der Bund erhebt für die Benützung der Nationalstrassen erster und zweiter Klasse auf in- und ausländischen Motorfahrzeugen und Anhängern bis zu einem Gesamtgewicht von je 3,5 Tonnen eine jährliche Abgabe von 40 Franken. …
 
-2 … Der Bundesrat kann bestimmte Fahrzeuge von der Abgabe befreien und Sonderregelungen treffen, insbesondere für Fahrten im Grenzbereich. Dadurch dürfen im Ausland immatrikulierte Fahrzeuge nicht besser gestellt werden als schweizerische. Der Bundesrat kann für Übertretungen Bussen vorsehen. Die Kantone ziehen die Abgabe für die im Inland immatrikulierten Fahrzeuge ein und überwachen die Einhaltung der Vorschriften bei allen Fahrzeugen.
+<sup>2</sup> … Der Bundesrat kann bestimmte Fahrzeuge von der Abgabe befreien und Sonderregelungen treffen, insbesondere für Fahrten im Grenzbereich. Dadurch dürfen im Ausland immatrikulierte Fahrzeuge nicht besser gestellt werden als schweizerische. Der Bundesrat kann für Übertretungen Bussen vorsehen. Die Kantone ziehen die Abgabe für die im Inland immatrikulierten Fahrzeuge ein und überwachen die Einhaltung der Vorschriften bei allen Fahrzeugen.
 
-4 … Das Gesetz kann die Abgabe auf weitere Fahrzeugkategorien, die nicht der Schwerverkehrsabgabe unterstehen, ausdehnen.
+<sup>4</sup> … Das Gesetz kann die Abgabe auf weitere Fahrzeugkategorien, die nicht der Schwerverkehrsabgabe unterstehen, ausdehnen.
 
-c. Art. 121bis Abs. 1, 2 und Abs. 3 erster und zweiter Satz[^schlussbestimmungen_des_bundesbeschlusse-4]
+c. Art. 121<sup>bis</sup> Abs. 1, 2 und Abs. 3 erster und zweiter Satz*[^schlussbestimmungen_des_bundesbeschlusse-4]*
 
-1 Beschliesst die Bundesversammlung einen Gegenentwurf, so werden den Stimmberechtigten auf dem gleichen Stimmzettel drei Fragen vorgelegt. Jeder Stimmberechtigte kann uneingeschränkt erklären:
+<sup>1</sup> Beschliesst die Bundesversammlung einen Gegenentwurf, so werden den Stimmberechtigten auf dem gleichen Stimmzettel drei Fragen vorgelegt. Jeder Stimmberechtigte kann uneingeschränkt erklären:
 
 - 1. ob er das Volksbegehren dem geltenden Recht vorziehe;
 - 2. ob er den Gegenentwurf dem geltenden Recht vorziehe;
 - 3. welche der beiden Vorlagen in Kraft treten soll, falls Volk und Stände beide Vorlagen dem geltenden Recht vorziehen sollten.
 
-2 Das absolute Mehr wird für jede Frage getrennt ermittelt. Unbeantwortete Fragen fallen ausser Betracht.
+<sup>2</sup> Das absolute Mehr wird für jede Frage getrennt ermittelt. Unbeantwortete Fragen fallen ausser Betracht.
 
-3 Werden sowohl das Volksbegehren als auch der Gegenentwurf angenommen, so entscheidet das Ergebnis der dritten Frage. In Kraft tritt die Vorlage, die bei dieser Frage mehr Volks- und mehr Standesstimmen erzielt. …
+<sup>3</sup> Werden sowohl das Volksbegehren als auch der Gegenentwurf angenommen, so entscheidet das Ergebnis der dritten Frage. In Kraft tritt die Vorlage, die bei dieser Frage mehr Volks- und mehr Standesstimmen erzielt. …
 
 III
 
@@ -2414,16 +2434,16 @@ III
 
 IV
 
-1 Dieser Beschluss wird Volk und Ständen zur Abstimmung unterbreitet.
+<sup>1</sup> Dieser Beschluss wird Volk und Ständen zur Abstimmung unterbreitet.
 
-2 Die Bundesversammlung bestimmt das Inkrafttreten.
+<sup>2</sup> Die Bundesversammlung bestimmt das Inkrafttreten.
 
-[^schlussbestimmungen_des_bundesbeschlusse-1]: [BS 1 3; AS 1949 1511, 1951 606, 1957 1027, 1958 362 768 770, 1959 224 912, 1961 476, 1962 749 1637 1804, 1964 97, 1966 1672, 1969 1249, 1970 1649, 1971 325 905 907, 1972 1481 1484, 1973 429 1051 1455, 1974 721, 1975 1205, 1976 713 715 2003, 1977 807 1849 2228 2230, 1978 212 484 1578, 1979 678, 1980 380, 1981 1243 1244, 1982 138, 1983 240 444, 1984 290, 1985 150, 151 658 659 1025 1026 1648, 1987 282 1125, 1988 352, 1991 246 247 1122, 1992 1578 1579, 1993 3040 3041, 1994 258 263 265 267 1096 1097 1099 1101, 1995 1455, 1996 1490 1491 1492 2502, 1998 918 2031, 1999 741 743 1239 1341]
+## Sachverzeichnis
+
+[^schlussbestimmungen_des_bundesbeschlusse-1]: [BS **1** 3; [AS **1949** 1511](https://fedlex.data.admin.ch/eli/oc/1949/1511_1614_1544), [**1951** 606](https://fedlex.data.admin.ch/eli/oc/1951/606_603_619), [**1957** 1027](https://fedlex.data.admin.ch/eli/oc/1957/1027_1041_1065), [**1958** 362](https://fedlex.data.admin.ch/eli/oc/1958/362_371_375)[768](https://fedlex.data.admin.ch/eli/oc/1958/768_798_804)[770](https://fedlex.data.admin.ch/eli/oc/1958/770_800_806), [**1959** 224](https://fedlex.data.admin.ch/eli/oc/1959/224_234_234)[912](https://fedlex.data.admin.ch/eli/oc/1959/912_942_933), [**1961** 476](https://fedlex.data.admin.ch/eli/oc/1961/476_486_498), [**1962** 749](https://fedlex.data.admin.ch/eli/oc/1962/749_783_803)[1637](https://fedlex.data.admin.ch/eli/oc/1962/1637_1695_1717)[1804](https://fedlex.data.admin.ch/eli/oc/1962/1804_1858_1888), [**1964** 97](https://fedlex.data.admin.ch/eli/oc/1964/97_93_93), [**1966** 1672](https://fedlex.data.admin.ch/eli/oc/1966/1672_1730_1714), [**1969** 1249](https://fedlex.data.admin.ch/eli/oc/1969/1249_1265_1267), [**1970** 1649](https://fedlex.data.admin.ch/eli/oc/1970/1649_1653_1653), [**1971** 325](https://fedlex.data.admin.ch/eli/oc/1971/325_329_329)[905](https://fedlex.data.admin.ch/eli/oc/1971/905_905_905)[907](https://fedlex.data.admin.ch/eli/oc/1971/907_907_907), [**1972** 1481](https://fedlex.data.admin.ch/eli/oc/1972/1481_1509_1681)[1484](https://fedlex.data.admin.ch/eli/oc/1972/1484_1512_1684), [**1973** 429](https://fedlex.data.admin.ch/eli/oc/1973/429_429_429)[1051](https://fedlex.data.admin.ch/eli/oc/1973/1051_1051_1049)[1455](https://fedlex.data.admin.ch/eli/oc/1973/1455_1455_1455), [**1974** 721](https://fedlex.data.admin.ch/eli/oc/1974/721_721_721), [**1975** 1205](https://fedlex.data.admin.ch/eli/oc/1975/1205_1205_1205), [**1976** 713](https://fedlex.data.admin.ch/eli/oc/1976/713_713_713)[715](https://fedlex.data.admin.ch/eli/oc/1976/715_715_715)[2003](https://fedlex.data.admin.ch/eli/oc/1976/2003_2003_2003), [**1977** 807](https://fedlex.data.admin.ch/eli/oc/1977/807_807_807)[1849](https://fedlex.data.admin.ch/eli/oc/1977/1849_1849_1849)[2228](https://fedlex.data.admin.ch/eli/oc/1977/2228_2228_2228)[2230](https://fedlex.data.admin.ch/eli/oc/1977/2230_2230_2230), [**1978** 212](https://fedlex.data.admin.ch/eli/oc/1978/212_212_212)[484](https://fedlex.data.admin.ch/eli/oc/1978/484_484_484)[1578](https://fedlex.data.admin.ch/eli/oc/1978/1578_1578_1578), [**1979** 678](https://fedlex.data.admin.ch/eli/oc/1979/678_678_678), [**1980** 380](https://fedlex.data.admin.ch/eli/oc/1980/380_380_380), [**1981** 1243](https://fedlex.data.admin.ch/eli/oc/1981/1243_1243_1243)[1244](https://fedlex.data.admin.ch/eli/oc/1981/1244_1244_1244), [**1982** 138](https://fedlex.data.admin.ch/eli/oc/1982/138_138_138), [**1983** 240](https://fedlex.data.admin.ch/eli/oc/1983/240_240_240)[444](https://fedlex.data.admin.ch/eli/oc/1983/444_444_444), [**1984** 290](https://fedlex.data.admin.ch/eli/oc/1984/290_290_290), [**1985** 150](https://fedlex.data.admin.ch/eli/oc/1985/150_150_150), [151](https://fedlex.data.admin.ch/eli/oc/1985/151_151_151)[658](https://fedlex.data.admin.ch/eli/oc/1985/658_658_658)[659](https://fedlex.data.admin.ch/eli/oc/1985/659_659_659)[1025](https://fedlex.data.admin.ch/eli/oc/1985/1025_1025_1025)[1026](https://fedlex.data.admin.ch/eli/oc/1985/1026_1026_1026)[1648](https://fedlex.data.admin.ch/eli/oc/1985/1648_1648_1648), [**1987** 282](https://fedlex.data.admin.ch/eli/oc/1987/282_282_282)[1125](https://fedlex.data.admin.ch/eli/oc/1987/1125_1125_1125), [**1988** 352](https://fedlex.data.admin.ch/eli/oc/1988/352_352_352), [**1991** 246](https://fedlex.data.admin.ch/eli/oc/1991/246_246_246)[247](https://fedlex.data.admin.ch/eli/oc/1991/247_247_247)[1122](https://fedlex.data.admin.ch/eli/oc/1991/1122_1122_1122), [**1992** 1578](https://fedlex.data.admin.ch/eli/oc/1992/1578_1578_1578)[1579](https://fedlex.data.admin.ch/eli/oc/1992/1579_1579_1579), [**1993** 3040](https://fedlex.data.admin.ch/eli/oc/1993/3040_3040_3040)[3041](https://fedlex.data.admin.ch/eli/oc/1993/3041_3041_3041), [**1994** 258](https://fedlex.data.admin.ch/eli/oc/1994/258_258_258)[263](https://fedlex.data.admin.ch/eli/oc/1994/263_263_263)[265](https://fedlex.data.admin.ch/eli/oc/1994/265_265_265)[267](https://fedlex.data.admin.ch/eli/oc/1994/267_267_267)[1096](https://fedlex.data.admin.ch/eli/oc/1994/1096_1096_1096)[1097](https://fedlex.data.admin.ch/eli/oc/1994/1097_1097_1097)[1099](https://fedlex.data.admin.ch/eli/oc/1994/1099_1099_1099)[1101](https://fedlex.data.admin.ch/eli/oc/1994/1101_1101_1101), [**1995** 1455](https://fedlex.data.admin.ch/eli/oc/1995/1455_1455_1455), [**1996** 1490](https://fedlex.data.admin.ch/eli/oc/1996/1490_1490_1490)[1491](https://fedlex.data.admin.ch/eli/oc/1996/1491_1491_1491)[1492](https://fedlex.data.admin.ch/eli/oc/1996/1492_1492_1492)[2502](https://fedlex.data.admin.ch/eli/oc/1996/2502_2502_2502), [**1998** 918](https://fedlex.data.admin.ch/eli/oc/1998/918_918_918)[2031](https://fedlex.data.admin.ch/eli/oc/1998/2031_2031_2031), [**1999** 741](https://fedlex.data.admin.ch/eli/oc/1999/110)[743](https://fedlex.data.admin.ch/eli/oc/1999/111)[1239](https://fedlex.data.admin.ch/eli/oc/1999/168)[1341](https://fedlex.data.admin.ch/eli/oc/1999/186)]
 [^schlussbestimmungen_des_bundesbeschlusse-2]: Art. 105
 [^schlussbestimmungen_des_bundesbeschlusse-3]: Art. 86 Abs. 2
 [^schlussbestimmungen_des_bundesbeschlusse-4]: Siehe heute: Art. 139*b*
-
-## Sachverzeichnis
 
 Die arabischen Zahlen beziehen sich auf die Artikelnummern, römische Ziffern auf die Schlussbestimmungen des Bundesbeschlusses vom 18. Dezember 1998.
 
@@ -2431,7 +2451,7 @@ Die Hinweise sind bloss informell und haben keine rechtliche Verbindlichkeit.
 
 ### A
 
-Aargau 1
+**Aargau** 1
 
 Abgaben
 
@@ -2449,9 +2469,9 @@ Abgeordnete
 - – des Volkes 149
 - – der Kantone 150
 
-Abschluss von völkerrechtlichen Verträgen 166
+**Abschluss** von völkerrechtlichen Verträgen 166
 
-Abstammung 38
+**Abstammung** 38
 
 Abstimmungen
 
@@ -2461,15 +2481,13 @@ Abstimmungen
 - – über dringlich erklärte Bundesgesetze 165
 - – über Initiativen 138, 139, 139*b*
 
-Adoption 38
+**Adoption** 38
 
-Agglomerationen 50, 86
+**Agglomerationen** 50, 86
 
-Aktivdienst 173, 185
+**Aktivdienst** 173, 185
 
-Alkohol 105
-
-Alkoholkonsum 105
+**Alkohol** 105
 
 Allgemeinverbindlicherklärung
 
@@ -2479,19 +2497,19 @@ Allgemeinverbindlicherklärung
 
 Alpen Schutz vor Transitverkehr 84, 196
 
-Alter 8, 41
+**Alter** 8, 41
 
-Alters-, Hinterlassenen- und Invalidenvorsorge 111
+**Alters-, Hinterlassenen- und Invaliden****vorsorge** 111
 
-Alters-, Hinterlassenen- und Invalidenversicherung 112–112*c*, 130
+**Alters-, Hinterlassenen- und Invaliden****versicherung** 112–112*c*, 130
 
-Altersjahr 62, 136
+**Altersjahr** 62, 136
 
-Amnestie 173
+**Amnestie** 173
 
-Amt, Unvereinbarkeiten mit einem 144
+**Amt**, Unvereinbarkeiten mit einem 144
 
-Amtshilfe 44
+**Amtshilfe** 44
 
 Amtsdauer
 
@@ -2508,69 +2526,69 @@ Amtssprachen
 - – der Bundesverfassung 140
 - – im Bestand der Kantone 53
 
-Anerkennung von Ausbildungsabschlüssen 95, 196 Ziff. 5
+**Anerkennung** von Ausbildungsabschlüssen 95, 196 Ziff. 5
 
-Anfechtbarkeit missbräuchlicher Kündigungen 109
+**Anfechtbarkeit** missbräuchlicher Kündigungen 109
 
-Angehörige, Benachrichtigung 31
+**Angehörig**e, Benachrichtigung 31
 
-Angelegenheiten, auswärtige 54, 184
+**Angelegenheiten**, auswärtige 54, 184
 
-Anhänger 196 Ziff. 2, Ziff. II
+**Anhänger** 196 Ziff. 2, Ziff. II
 
-Anklage 32
+**Anklage** 32
 
 Anlagen
 
 - – in Mooren 78
 - – Energieverbrauch von 89
 
-Anpassung von Revisionsvorlagen Ziff. III
+**Anpassung** von Revisionsvorlagen Ziff. III
 
-Anregung, allgemeine 139, 140, 156 Abs. 3 Bst. b
+**Anregung**, allgemeine 139, 140, 156 Abs. 3 Bst. b
 
-Ansprüche auf staatliche Leistung 41
+**Ansprüche** auf staatliche Leistung 41
 
-Antragsrecht 160
+**Antragsrecht** 160
 
 Appenzell
 
 - – Ausserrhoden 1
 - – Innerrhoden 1
 
-Arbeit 8, 41, 110, 196 Ziff. 9
+**Arbeit** 8, 41, 110, 196 Ziff. 9
 
-Arbeit, ausserschulische 67
+**Arbeit,** ausserschulische 67
 
-Arbeitgeber, Arbeitgeberinnen 28, 110, 111, 112, 113, 114
+**Arbeitgeber**, Arbeitgeberinnen 28, 110, 111, 112, 113, 114
 
-Arbeitnehmer, Arbeitnehmerinnen 28, 110, 111, 112, 113, 114
+**Arbeitnehmer**, Arbeitnehmerinnen 28, 110, 111, 112, 113, 114
 
-Arbeitsbeschaffung 100
+**Arbeitsbeschaffung** 100
 
-Arbeitsbeziehungen 28
+**Arbeitsbeziehungen** 28
 
-Arbeitsfrieden 28
+**Arbeitsfrieden** 28
 
-Arbeitslosenfürsorge 114
+**Arbeitslosenfürsorge** 114
 
-Arbeitslosenversicherung 114
+**Arbeitslosenversicherung** 114
 
-Arbeitslosigkeit 41, 100, 114
+**Arbeitslosigkeit** 41, 100, 114
 
-Arbeitsvermittlung 110
+**Arbeitsvermittlung** 110
 
-Armee 58, 60, 173, 185
+**Armee** 58, 60, 173, 185
 
-Armut in der Welt 54
+**Armut** in der Welt 54
 
-Arten, bedrohte 78
+**Arten,** bedrohte 78
 
-Artenvielfalt 79
+**Artenvielfalt** 79
 
-Asyl 121, 121*a*
+**Asyl** 121, 121*a*
 
-Aufenthalt 121, 121*a*
+**Aufenthalt** 121, 121*a*
 
 Aufgaben
 
@@ -2578,91 +2596,91 @@ Aufgaben
 - – regionale 48
 - – staatliche 35, 43*a*
 
-Aufgabenteilung zwischen Bund und <br>Kantonen 3, 54–135
+**Aufgabenteilung** zwischen Bund und <br>Kantonen 3, 54–135
 
-Aufgebot der Armee 173, 185
+**Aufgebot** der Armee 173, 185
 
-Aufhebung der Bundesverfassung vom 29. Mai 1874 Ziff. II
+**Aufhebung** der Bundesverfassung vom 29. Mai 1874 Ziff. II
 
-Aufrechterhaltung der öffentlichen <br>Ordnung 52
+**Aufrechterhaltung** der öffentlichen <br>Ordnung 52
 
 Aufsicht
 
 - – über Bundesverwaltung 187
 - – über Schulen 62
 
-Aufsichtskommissionen 169
+**Aufsichtskommissionen** 169
 
-Aufträge an den Bundesrat 171
+**Aufträge** an den Bundesrat 171
 
-Ausbildung
+**Ausbildung**
 
-- – Sozialziel 41
-- – in der Armee 60
+- **–** Sozialziel 41
+- **–** in der Armee 60
 
-Ausbildungsabschluss 95, 196 Ziff. 5
+**Ausbildungsabschluss** 95, 196 Ziff. 5
 
-Ausbildungsbeiträge 66
+**Ausbildungsbeiträge** 66
 
-- – im Sport 68
-- – in der Armee 60
-- – in Kunst und Musik 69
-- – landwirtschaftliche 104
-- – wissenschaftliche 95, 196 Ziff. 5
+- **–** im Sport 68
+- **–** in der Armee 60
+- **–** in Kunst und Musik 69
+- **–** landwirtschaftliche 104
+- **–** wissenschaftliche 95, 196 Ziff. 5
 
-Ausfuhr von Kriegsmaterial 107
+**Ausfuhr** von Kriegsmaterial 107
 
 Ausgaben
 
-- – allgemein 126, 167
+- **–** allgemein 126, 167
 - – erforderliches Mehr für 159
 
-Ausgabenpolitik 100
+**Ausgabenpolitik** 100
 
-Auskunftsrechte der Kommissionen 153
+**Auskunftsrechte** der Kommissionen 153
 
-Ausland 54–56, 166, 184
+**Ausland** 54–56, 166, 184
 
-Ausländer, Ausländerin 121, 121*a*
+**Ausländer,** Ausländerin 121, 121*a*
 
-Auslandschweizer, Auslandschweizerinnen 40
+**Auslandschweizer,** Auslandschweizerinnen 40
 
-Auslieferung 25
+**Auslieferung** 25
 
-Ausnahmegerichte 30
+**Ausnahmegerichte** 30
 
-Ausreise 24, 121
+**Ausreise** 24, 121
 
-Ausrottung, Schutz bedrohter Arten vor 78
+**Ausrottung,** Schutz bedrohter Arten vor 78
 
-Ausrüstung der Armee 60
+**Ausrüstun**g der Armee 60
 
-Ausschaffung 25, 121
+**Ausschaffung** 25, 121
 
-Aussenpolitik 54, 55, 166
+**Aussenpolitik** 54, 55, 166
 
-Aussenwirtschaft 100
+**Aussenwirtschaft** 100
 
-Aussenwirtschaftspolitik 101
+**Aussenwirtschaftspolitik** 101
 
-Ausserhumanbereich der Gentechnologie 120, 197 Ziff. 7
+**Ausserhumanbereich** der Gentechnologie 120, 197 Ziff. 7
 
-Äusserungen in den Räten 162
+**Äusserungen** in den Räten 162
 
-Aussperrung 28
+**Aussperrung** 28
 
 Ausübung
 
 - – politischer Rechte 39
 - – einer Erwerbstätigkeit 27
 
-Auswärtige Angelegenheiten 54
+**Auswärtige Angelegenheiten** 54
 
-Ausweisung 25, 121
+**Ausweisung** 25, 121
 
-Autobahnvignette 86, Ziff. II
+**Autobahnvignette** 86, Ziff. II
 
-Automobilsteuer 131
+**Automobilsteuer** 131
 
 Autonomie
 
@@ -2671,40 +2689,40 @@ Autonomie
 
 ### B
 
-Backmehl 196 Ziff. 6
+**Backmehl** 196 Ziff. 6
 
-Bahn 2000 196 Ziff. 3
+**Bahn 2000** 196 Ziff. 3
 
-Banken 98
+**Banken** 98
 
-Banknoten 99
+**Banknoten** 99
 
 Basel
 
 - – Landschaft 1
 - – Stadt 1
 
-Baubewilligung 197 Ziff. 9 II
+**Baubewilligung** 197 Ziff. 9 II
 
-Bauernbetriebe 104
+**Bauernbetriebe** 104
 
-Baurationalisierung 108
+**Baurationalisierung** 108
 
-Bedrohungen 58, 102
+**Bedrohungen** 58, 102
 
-Bedürfnisklausel im Gastgewerbe 196 <br>Ziff. 7
+**Bedürfnisklausel** im Gastgewerbe 196 <br>Ziff. 7
 
-Bedürftige 108, 115
+**Bedürftige** 108, 115
 
-Befruchtung 119
+**Befruchtung** 119
 
-Begnadigung 157, 173
+**Begnadigung** 157, 173
 
-Behandlung, grausame, unmenschliche oder erniedrigende 10, 25
+**Behandlung**, grausame, unmenschliche oder erniedrigende 10, 25
 
-Behinderte 8, 108, 112*c*
+**Behinderte** 8, 108, 112*c*
 
-Behinderung 8
+**Behinderung** 8
 
 Behörden
 
@@ -2712,29 +2730,29 @@ Behörden
 - – des Bundes 143–191*c*
 - – zivile 58
 
-Beistand von Bund und Kantonen 44
+**Beistand** von Bund und Kantonen 44
 
-Beitragszeit in der beruflichen Vorsorge 196 Ziff. 11
+**Beitragszeit** in der beruflichen Vorsorge 196 Ziff. 11
 
-Beitritt zu Organisationen und Gemeinschaften 140
+**Beitritt** zu Organisationen und Gemeinschaften 140
 
-Bemessung von Steuern 127, 129
+**Bemessung** von Steuern 127, 129
 
-Benachrichtigung der Angehörigen 31
+**Benachrichtigung** der Angehörigen 31
 
-Benachteiligung 8
+**Benachteiligung** 8
 
-Benützbarkeit der Nationalstrassen 83
+**Benützbarkeit** der Nationalstrassen 83
 
-Benützung der Strassen 85, 86, 196 Ziff. 2, Ziff. II
+**Benützung** der Strassen 85, 86, 196 Ziff. 2, Ziff. II
 
-Beratung, landwirtschaftliche 104
+**Beratung**, landwirtschaftliche 104
 
-Berggebiete 50, 85
+**Berggebiete** 50, 85
 
-Bericht des Bundesrats 187
+**Bericht** des Bundesrats 187
 
-Bern 1
+**Bern** 1
 
 Berufe
 
@@ -2742,45 +2760,45 @@ Berufe
 - – Förderung der 103, 196 Ziff. 7
 - – Berufswahl 27, 123*c*
 
-Berufsbildung 63
+**Berufsbildung** 63
 
-Berufsverbände 97
+**Berufsverbände** 97
 
-Beschaffung
+**Beschaffung**
 
 - – von Kriegsmaterial 107
 - – von Land 108
 
-Beschluss der Bundesversammlung 156
+**Beschluss** der Bundesversammlung 156
 
-Beschwerdeinstanz für Programmbeschwerden 93
+**Beschwerdeinstanz** für Programmbeschwerden 93
 
-Beschwerden an den Bundesrat 187
+**Beschwerden** an den Bundesrat 187
 
-Besiedlung 75, 104
+**Besiedlung** 75, 104
 
-Besonderheiten, kantonale 47
+**Besonderheiten**, kantonale 47
 
-Bestand der Kantone 53
+**Bestand** der Kantone 53
 
 Besteuerung
 
 - – Grundsätze der 127
 - – Ausschluss der 134
 
-Bestimmungen, rechtsetzende 163, 164
+**Bestimmungen**, rechtsetzende 163, 164
 
-Bestrafung, grausame, unmenschliche oder erniedrigende 10, 25
+**Bestrafung**, grausame, unmenschliche oder erniedrigende 10, 25
 
-Betagte 108, 112*c*
+**Betagte** 108, 112*c*
 
-Betäubungsmittel 118
+**Betäubungsmittel** 118
 
-Beteiligungspflicht an interkantonalen Verträgen 48*a*
+**Beteiligungspflicht** aninterkantonalen Verträgen 48*a*
 
-Betreuung 12
+**Betreuung** 12
 
-Betriebe, bäuerliche 104
+**Betriebe**, bäuerliche 104
 
 Beurteilung
 
@@ -2792,16 +2810,16 @@ Bevölkerung
 - – Schutz der 57, 58
 - – Statistik 65
 
-Bewegungsfreiheit 10
+**Bewegungsfreiheit** 10
 
-Beziehungen
+**Beziehungen**
 
 - – zum Ausland 54, 166
 - – zwischen Bund und Kantonen 44–49, 172, 186
 
-Biersteuer 131, 196 Ziff. 15
+**Bier** 131
 
-Bildung 41, 48*a*, 61*a*–68, 93
+**Bildung** 41, 48*a*, 61*a*–68, 93
 
 - – Bildungsraum Schweiz 61*a*
 - – musikalische Bildung 67*a*
@@ -2811,17 +2829,17 @@ Biologie
 
 - – Forschung am Menschen 118*b*
 
-Boden 75, 75*a*
+**Boden** 75, 75*a*
 
-Bodenveränderungen in Mooren 78
+**Bodenveränderungen** in Mooren 78
 
-Börsenwesen 98
+**Börsenwesen** 98
 
-Brennstoffe, Beförderung in Rohrleitungen 91
+**Brennstoffe**, Beförderung in Rohrleitungen 91
 
-Briefverkehr 13
+**Briefverkehr** 13
 
-Brotgetreide 196 Ziff. 6
+**Brotgetreide** 196 Ziff. 6
 
 Bund
 
@@ -2830,16 +2848,16 @@ Bund
 - – Zuständigkeiten 54–125
 - – Zweck 2
 
-Bundesbehörden 143–191*c*
+**Bundesbehörden** 143–191*c*
 
 Bundesbeschluss
 
 - – Erlassformen 163
 - – fakultatives Referendum 141
 
-Bundesfeiertag 110, 196 Ziff. 9
+**Bundesfeiertag** 110, 196 Ziff. 9
 
-Bundesgarantien 51–53
+**Bundesgarantien** 51–53
 
 Bundesgericht
 
@@ -2858,14 +2876,14 @@ Bundesgesetz
 - – Massgeblichkeit 190
 - – obligatorisches Referendum 140
 
-Bundeskanzlei 179
+**Bundeskanzlei** 179
 
-Bundeskanzler, Bundeskanzlerin
+**Bundeskanzler**, Bundeskanzlerin
 
 - – Amtsdauer 145
 - – Wahl 168
 
-Bundespräsident, Bundespräsidentin 176
+**Bundespräsident**, Bundespräsidentin 176
 
 Bundesrat
 
@@ -2881,7 +2899,7 @@ Bundesrecht
 - – Durchführung und Einhaltung 186
 - – Vorrang 49
 
-Bundesrichter, Bundesrichterinnen
+**Bundesrichter**, Bundesrichterinnen
 
 - – Amtsdauer 145
 - – Unvereinbarkeiten 144
@@ -2897,13 +2915,14 @@ Bundesstrafgericht 191*a*
 
 Bundesverfassung
 
-- – Beschränkung der Souveränität der <br>Kantone 3
+- – Beschränkung der Souveränität der <br>
+  Kantone 3
 - – Durchsetzung 173
 - – Inkrafttreten 195
 - – Revision 192–194
 - – Zweck 2
 
-Bundesverfassung vom 29. Mai 1874, Aufhebung Ziff. II
+**Bundesverfassung vom 29. Mai 1874**, Aufhebung Ziff. II
 
 Bundesversammlung
 
@@ -2912,23 +2931,23 @@ Bundesversammlung
 - – Verfahren 156–162
 - – Zuständigkeiten 163–173
 
-Bundesverwaltung 178–179, 191*a*
+**Bundesverwaltung** 178–179, 191*a*
 
-Bürgergemeinden 37
+**Bürgergemeinden** 37
 
-Bürger, Bürgerinnen 2
+**Bürger**, Bürgerinnen 2
 
-Bürgerrecht 37, 38
+**Bürgerrecht** 37, 38
 
 ### C
 
-Chancengleichheit 2
+**Chancengleichheit** 2
 
-Chemikalien 104, 118
+**Chemikalien** 104, 118
 
 ### D
 
-Dasein, menschenwürdiges 12
+**Dasein**, menschenwürdiges 12
 
 Daten
 
@@ -2936,11 +2955,11 @@ Daten
 - – statistische 65
 - – über die Abstammung 119
 
-Deklaration für Lebensmittel 104
+**Deklaration** für Lebensmittel 104
 
-Delegation von Rechtsetzungsbefugnissen 164
+**Delegation** von Rechtsetzungsbefugnissen 164
 
-Delegationen von Aufsichtskommissionen 169
+**Delegationen** von Aufsichtskommissionen 169
 
 Demokratie
 
@@ -2948,59 +2967,59 @@ Demokratie
 - – in der Welt 54
 - – demokratische Verfassungen 51
 
-Departemente 177–178
+**Departemente** 177–178
 
-Departementsvorsteher, Departementsvorsteherin 178
+**Departementsvorsteher**, Departementsvorsteherin 178
 
-Departementalprinzip 177
+**Departementalprinzip** 177
 
-Derogation kantonalen Rechts 49
+**Derogation** kantonalen Rechts 49
 
-Deutsch 4, 70
+**Deutsc****h** 4, 70
 
-Dienstleistungen, lebenswichtige 102
+**Dienstleistungen,** lebenswichtige 102
 
-Direktzahlungen 104
+**Direktzahlungen** 104
 
-Diskriminierung 8
+**Diskriminierung** 8
 
-Doppelbesteuerung, interkantonale 127
+**Doppelbesteuerung,** interkantonale 127
 
-Dringlicherklärung von Bundesgesetzen 159, 165
+**Dringlicherklärung** von Bundesgesetzen 159, 165
 
-Drittwirkung der Grundrechte 35
+**Drittwirkung** der Grundrechte 35
 
-Düngstoffe 104
+**Düngstoffe** 104
 
-Durchfuhr von Kriegsmaterial 107
+**Durchfuhr** von Kriegsmaterial 107
 
-Durchführung des Bundesrechts 186
+**Durchführung** des Bundesrechts 186
 
-Durchgangsstrassen 82
+**Durchgangsstrassen** 82
 
-Durchgangsverkehr 84, 196 Ziff. 1
+**Durchgangsverkehr** 84, 196 Ziff. 1
 
-Durchsetzung des Bundesrechts 49, 173
+**Durchsetzung** des Bundesrechts 49, 173
 
 ### E
 
-Ehe 14
+**Ehe** 14
 
-Eidgenossenschaft 1, 2
+**Eidgenossenschaft** 1, 2
 
-Eigenbedarf 108
+**Eigenbedarf** 108
 
-Eigenständigkeit der Kantone 3, 43, 47
+**Eigenständigkeit** der Kantone 3, 43, 47
 
-Eigentum 26
+**Eigentum** 26
 
-Eigentumsbeschränkungen 26
+**Eigentumsbeschränkungen** 26
 
-Eigentumsgarantie 26
+**Eigentumsgarantie** 26
 
-Eigentumspolitik 111
+**Eigentumspolitik** 111
 
-Einberufung der Räte 151
+**Einberufung** der Räte 151
 
 Einbürgerung
 
@@ -3008,19 +3027,20 @@ Einbürgerung
 - – von Personen der dritten Ausländergeneration 38
 - – von staatenlosen Kindern 38
 
-Einbürgerungsbewilligung 38
+**Einbürgerungsbewilligung** 38
 
 Einfuhr
 
 - – gebrannter Wasser 105
 - – von Kriegsmaterial 107
-- – gentechnisch veränderter Organismen <br>197 Ziff. 7
+- – gentechnisch veränderter Organismen <br>
+  197 Ziff. 7
 
-Eingliederung Invalider 112*b*
+**Eingliederung** Invalider 112*b*
 
-Eingriffe am lebenden Tier 80
+**Eingriffe** am lebenden Tier 80
 
-Einhaltung des Bundesrechts 49, 186
+**Einhaltung** des Bundesrechts 49, 186
 
 Einheit
 
@@ -3029,30 +3049,30 @@ Einheit
 - – der Form 139, 194
 - – einheitliche Regelung 42
 
-Einkommen, bäuerliches 104
+**Einkommen**, bäuerliches 104
 
-Einkommenssteuer 128, 129, 196 Ziff. 13
+**Einkommenssteuer** 128, 129, 196 Ziff. 13
 
-Einnahmen 126
+**Einnahmen** 126
 
-Einnahmenpolitik 100
+**Einnahmenpolitik** 100
 
-Einreise 24, 121
+**Einreise** 24, 121
 
-Einrichtungen
+**Einrichtungen**
 
 - – der Kantone 48
 - – militärische 60
 
-Einsatz der Armee 58, 185
+**Einsatz** der Armee 58, 185
 
-Einschränkungen von Grundrechten 36
+**Einschränkungen** von Grundrechten 36
 
-Einsprache gegen Verträge der Kantone 172, 186
+**Einsprache** gegen Verträge der Kantone 172, 186
 
-Eintrittsgeneration 196 Ziff. 11
+**Eintrittsgeneration** 196 Ziff. 11
 
-Einzelakte 173
+**Einzelakte** 173
 
 Eisenbahnen
 
@@ -3061,146 +3081,146 @@ Eisenbahnen
 - – Eisenbahninfrastruktur 87*a*
 - – Eisenbahnverkehr 87, 196 Ziff. 3
 
-Eizellen 119
+**Eizellen** 119
 
-Elementarschäden 196 Ziff. 8
+**Elementarschäden** 196 Ziff. 8
 
-Embryonen 119
+**Embryonen** 119
 
-Embryonenspende 119
+**Embryonenspende** 119
 
-Energie, Zuständigkeiten des Bundes 89–91
+**Energie,** Zuständigkeiten des Bundes 89–91
 
-Energietransport 91
+**Energietransport** 91
 
-Energiepolitik 89
+**Energiepolitik** 89
 
-Enteignung im Interesse des Natur- und Heimatschutzes 78
+**Enteignung** im Interesse des Natur- und Heimatschutzes 78
 
-Entmündigung 136
+**Entmündigung** 136
 
-Entschädigung bei Enteignungen 26
+**Entschädigung** bei Enteignungen 26
 
 Entwicklung
 
-- – nachhaltige 2
-- – der Kinder und Jugendlichen 11
+- **–** nachhaltige 2
+- **–** der Kinder und Jugendlichen 11
 
 Entwurf
 
-- – ausgearbeiteter 139
-- – des Bundesrates 181
+- **–** ausgearbeiteter 139
+- **–** des Bundesrates 181
 
-Epidemien 118
+**Epidemien** 118
 
 Erbgut
 
-- – von Menschen 119
-- – von Tieren, Pflanzen und Organismen 120
+- **–** von Menschen 119
+- **–** von Tieren, Pflanzen und Organismen 120
 
-Erdgas, Besteuerung von 131
+**Erdgas**, Besteuerung von 131
 
-Erdöl, Besteuerung von 131
+**Erdöl**, Besteuerung von 131
 
-Ergänzungsleistungen 112*a*, 196 Ziff. 10
+**Ergänzungsleistungen** 112*a*, 196 Ziff. 10
 
-Erklärungen des Bundesrates 157
+**Erklärungen** des Bundesrates 157
 
 Erlasse
 
-- – der Bundesversammlung, Form der 163
+- **–** der Bundesversammlung, Form der 163
 - – Entwürfe des Bundesrats 181
 - – Vernehmlassung über 147
 
-Ernährungssicherheit 104*a*
+**Ernährungssicherheit** 104*a*
 
-Erneuerung befristeter Gesetze 165
+**Erneuerung** befristeter Gesetze 165
 
-Errichtung öffentlicher Werke 81
+**Errichtung** öffentlicher Werke 81
 
-Errungenschaften (Präambel)
+**Errungenschaften** (Präambel)
 
-Ersatzabgabe anstelle von Militär- und <br>Ersatzdienst 59
+**Ersatzabgabe** anstelle von Militär- und <br>Ersatzdienst 59
 
-Ersatzdienst, ziviler 40, 59
+**Ersatzdienst**, ziviler 40, 59
 
 - – Erschliessung 108
 - – Erstreckung von Mietverhältnissen 109
 
-Erwachsene, Sozialziele 41
+**Erwachsene,** Sozialziele 41
 
 Erwerbsausfall
 
 - – im Militär 59
 - – im Zivilschutz 61
 
-Erwerbsersatz 114
+**Erwerbsersatz** 114
 
-Erwerbsfähige, Sozialziele 41
+**Erwerbsfähige,** Sozialziele 41
 
 Erwerbstätigkeit
 
 - – allgemein 95, 196 Ziff. 5
 - – in Bundesbehörden 144
 
-Evaluation 170
+**Evaluation** 170
 
-Existenzbedarf 112, 112*a*, 196 Ziff. 10
+**Existenzbedarf** 112, 112*a*, 196 Ziff. 10
 
 ### F
 
-Fahrzeuge, Energieverbrauch der 89
+**Fahrzeuge,** Energieverbrauch der 89
 
 Fahrzeugkategorien
 
 - – für die Schwerverkehrsabgabe 196 Ziff. 2
 - – für die Nationalstrassenabgabe Ziff. II
 
-Familie 8, 14, 41, 108, 116
+**Familie** 8, 14, 41, 108, 116
 
-Familienausgleichskasse 116
+**Familienausgleichskasse** 116
 
-Familienleben 13
+**Familienleben** 13
 
-Familienzulagen 116
+**Familienzulagen** 116
 
-Feiertag 110, 196 Ziff. 9
+**Feiertag** 110, 196 Ziff. 9
 
-Fernmeldedienste 92
+**Fernmeldedienste** 92
 
-Fernmeldetechnik 17, 92
+**Fernmeldetechnik** 17, 92
 
-Fernmeldeverkehr 13
+**Fernmeldeverkehr** 13
 
-Fernmeldewesen 92
+**Fernmeldewesen** 92
 
-Fernsehen 17, 93
+**Fernsehen** 17, 93
 
-Film 71
+**Film** 71
 
-Finanzausgleich unter den Kantonen <br>46, 128, 135, 196 Ziff. 16
+**Finanzausgleich** unter den Kantonen <br>46, 128, 135, 196 Ziff. 16
 
-Finanzdienstleistungen 98
+**Finanzdienstleistungen** 98
 
-Finanzen, öffentliche 100, 167, 183
+**Finanzen**, öffentliche 100, 167, 183
 
-Finanzierungsquellen 46, 47
+**Finanzierungsquellen** 46, 47
 
-Finanzordnung 126–135, 196 Ziff. 13–15
+**Finanzordnung** 126–135, 196 Ziff. 13–15
 
-Finanzplan 183
+**Finanzplan** 183
 
-Fische 79
+**Fische** 79
 
-Fischerei 79
+**Fischerei** 79
 
-Flüchtlinge 25
+**Flüchtlinge** 25
 
-Flugtreibstoffe 86
+**Flugtreibstoffe** 86
 
-Folter 10, 25
+**Folter** 10, 25
 
-Formationen kantonale 58
+**Formationen** kantonale 58
 
 Forschung
 
@@ -3211,18 +3231,18 @@ Forschung
 - – landwirtschaftliche 104
 - – Statistik 65
 
-Forschungsstätten 64
+**Forschungsstätten** 64
 
-Fortpflanzung 119
+**Fortpflanzung** 119
 
-Fortpflanzungsmedizin 119
+**Fortpflanzungsmedizin** 119
 
 Fraktion
 
 - – Initiativrecht 160
 - – Institution 154
 
-Französisch 4, 70
+**Französisch** 4, 70
 
 Frau
 
@@ -3230,7 +3250,7 @@ Frau
 - – Militärdienst 59
 - – Mutterschaftsversicherung 116
 
-Freiburg 1
+**Freiburg** 1
 
 Freiheit
 
@@ -3238,115 +3258,115 @@ Freiheit
 - – persönliche 10
 - – Entzug der 31
 
-Fremdenverkehr 196 Ziff. 8
+**Fremdenverkehr** 196 Ziff. 8
 
 Frieden
 
 - – allgemein (Präambel), 58
 - – zwischen Religionsgemeinschaften 72
 
-Fürsorgeeinrichtungen 196 Ziff. 8
+**Fürsorgeeinrichtungen** 196 Ziff. 8
 
-Fusswege 88
+**Fusswege** 88
 
 ### G
 
-Garantien der Kantone 189
+**Garantien** der Kantone 189
 
-Gastgewerbe 196 Ziff. 7
+**Gastgewerbe** 196 Ziff. 7
 
-Gebäude, Energieverbrauch 89
+**Gebäude,** Energieverbrauch 89
 
-Gebiet der Kantone 53
+**Gebiet** der Kantone 53
 
-Gebietsveränderungen zwischen Kantonen 53
+**Gebietsveränderungen** zwischen Kantonen 53
 
-Gebühren für die Strassenbenützung 82
+**Gebühren** für die Strassenbenützung 82
 
-Gefährdung der Gesundheit 118
+**Gefährdung** der Gesundheit 118
 
-Gegenentwurf 139, 139*b*, Ziff. II
+**Gegenentwurf** 139, 139*b*, Ziff. II
 
-Geheimhaltungspflichten gegenüber Kommissionen 169
+**Geheimhaltungspflichten** gegenüber Kommissionen 169
 
-Gehör, rechtliches 29
+**Gehör**, rechtliches 29
 
-Geisteskrankheit 136
+**Geisteskrankhei**t 136
 
-Geistesschwäche 136
+**Geistesschwäche** 136
 
-Geldleistungen 112
+**Geldleistungen** 112
 
-Geldpolitik 99
+**Geldpolitik** 99
 
-Geldspiele 106, 196 Ziff. 8
+**Geldspiele** 106, 196 Ziff. 8
 
-Geldwesen 99, 100
+**Geldwesen** 99, 100
 
-Geltungsdauer von Bundesgesetzen 140, 141
+**Geltungsdauer** von Bundesgesetzen 140, 141
 
-Gemeinden 50
+**Gemeinden** 50
 
-Gemeindeautonomie 50, 189
+**Gemeindeautonomie** 50, 189
 
-Gemeinschaften
+**Gemeinschaften**
 
 - – supranationale 140
 - – religiöse 15
 
-Genehmigung
+**Genehmigung**
 
 - – kantonaler Erlasse 186
 - – völkerrechtlicher Verträge 141*a*, 184
 - – von Verträgen der Kantone 172
 
-General, Wahl 168
+**General**, Wahl 168
 
-Generationen, künftige (Präambel)
+**Generationen**, künftige (Präambel)
 
-Genf 1
+**Genf** 1
 
-Gentechnologie 119, 120, 197 Ziff. 7
+**Gentechnologie** 119, 120, 197 Ziff. 7
 
-Geräte, Energieverbrauch der 89
+**Geräte**, Energieverbrauch der 89
 
 Gericht
 
 - – zuständiges 30
 - – des Wohnsitzes 30
 
-Gerichtsinstanzen 29
+**Gerichtsinstanzen** 29
 
-Gerichtsstand 30
+**Gerichtsstand** 30
 
-Gerichtsverfahren betreffend Konsumentenschutz 97
+**Gerichtsverfahren** betreffend Konsumentenschutz 97
 
-Gerichtsverhandlung 30
+**Gerichtsverhandlung** 30
 
-Gerichtsverwaltung 188
+**Gerichtsverwaltung** 188
 
-Gesamtarbeitsverträge 110
+**Gesamtarbeitsverträge** 110
 
-Gesamterneuerung des Nationalrates 149
+**Gesamterneuerung** des Nationalrates 149
 
-Gesamtgewicht 196 Ziff. 2
+**Gesamtgewicht** 196 Ziff. 2
 
-Gesamtwirtschaft 94
+**Gesamtwirtschaft** 94
 
-Geschäftsbericht des Bundesrats 187
+**Geschäftsbericht** des Bundesrats 187
 
-Geschäftsführung des Bundesrats 187
+**Geschäftsführung** des Bundesrats 187
 
-Geschicklichkeitsspiele 106
+**Geschicklichkeitsspiele** 106
 
-Geschlecht 8
+**Geschlecht** 8
 
 Gesellschaft
 
 - – allgemein 6
 - – Statistik 65
 
-Gesellschaftswagen 196 Ziff. 2
+**Gesellschaftswagen** 196 Ziff. 2
 
 Gesetze
 
@@ -3358,43 +3378,43 @@ Gesetze
 - – Rechtsgleichheit 8
 - – Vollzug 182
 
-Gestaltungsfreiheit der Kantone 46
+**Gestaltungsfreiheit** der Kantone 46
 
-Gesundheit 41, 118–120*a*
+**Gesundheit** 41, 118–120*a*
 
-Getränke, alkoholische 105, 131, 196 <br>Ziff. 15, Ziff. II
+**Getränke**, alkoholische 105, 131, 196 <br>Ziff. 15, Ziff. II
 
-Gewährleistung von Kantonsverfassungen durch den Bund 51, 172
+**Gewährleistung** von Kantonsverfassungen durch den Bund 51, 172
 
-Gewalt, oberste 148
+**Gewalt**, oberste 148
 
-Gewässerschutz 76
+**Gewässerschutz** 76
 
-Gewissensfreiheit 15
+**Gewissensfreiheit** 15
 
-Glarus 1
+**Glarus** 1
 
-Glaubensfreiheit 15
+**Glaubensfreiheit** 15
 
-Gleichberechtigung 8
+**Gleichberechtigung** 8
 
-Gleichstellung 8
+**Gleichstellung** 8
 
-Glücksspiele s. Geldspiele
+**Glücksspiele** s. Geldspiele
 
-Gold 99
+**Gold** 99
 
-Gott (Präambel)
+**Gott** (Präambel)
 
-Graubünden 1, 70
+**Graubünden** 1, 70
 
-Grenzbereinigungen unter Kantonen 53
+**Grenzbereinigungen** unter Kantonen 53
 
-Grundbesitz, bäuerlicher 104
+**Grundbesitz**, bäuerlicher 104
 
-Grundbuch 197 Ziff. 9 I
+**Grundbuch** 197 Ziff. 9 I
 
-Grundlage, gesetzliche 5, 36
+**Grundlage**, gesetzliche 5, 36
 
 Grundrechte
 
@@ -3402,38 +3422,38 @@ Grundrechte
 - – Einschränkung 36
 - – Verwirklichung 35
 
-Grundsätze rechtsstaatlichen Handelns 5
+**Grundsätze** rechtsstaatlichen Handelns 5
 
-Grundschulunterricht
+**Grundschulunterricht**
 
 - – Grundrecht 19
 - – Zuständigkeiten 62
 
-Grundstück- und Grundpfandverkehr, Besteuerung 132
+**Grundstück- und Grundpfandverkehr**, Besteuerung 132
 
-Grundversorgung 43*a*
+**Grundversorgung** 43*a*
 
 – im Post- und Fernmeldewesen 92
 
 - – medizinische 117a
 
-Gültigkeit von Volksinitiativen 156, 173
+**Gültigkeit** von Volksinitiativen 156, 173
 
-Güter, lebenswichtige 102, 196 Ziff. 6
+**Güter**, lebenswichtige 102, 196 Ziff. 6
 
-Gütertransitverkehr 84, 196 Ziff. 1
+**Gütertransitverkehr** 84, 196 Ziff. 1
 
 ### H
 
-Haft 31
+**Haft** 31
 
-Halbkantone 1, 142, 150
+**Halbkantone** 1, 142, 150
 
-Handel mit menschlichem Keimgut und Embryonen 119
+**Handel** mit menschlichem Keimgut und Embryonen 119
 
-Handeln des Staates 5
+**Handeln** des Staates 5
 
-Handlung, religiöse 15
+**Handlung**, religiöse 15
 
 Harmonisierung
 
@@ -3442,23 +3462,23 @@ Harmonisierung
 - – der direkten Steuern 129
 - – des Schulwesens 62
 
-Hauptstrassen 86
+**Hauptstrassen** 86
 
-Hausarztmedizin 117*a*
+**Hausarztmedizin** 117*a*
 
-Hauseigentum 108
+**Hauseigentum** 108
 
-Hausieren mit geistigen Getränken Ziff. II
+**Hausieren** mit geistigen Getränken Ziff. II
 
-Haushaltführung 126, 183, 196 Ziff. 12
+**Haushaltführung** 126, 183, 196 Ziff. 12
 
-Heilmittel 118
+**Heilmittel** 118
 
-Heimatschutz 78
+**Heimatschutz** 78
 
-Heirat 38
+**Heirat** 38
 
-Herkunft 8
+**Herkunft** 8
 
 Herstellung
 
@@ -3471,23 +3491,23 @@ Hilfe
 - – anderer Kantone 52
 - – von Betagten und Behinderten 112*c*
 
-Hilfsstoffe 104
+**Hilfsstoffe** 104
 
-Hinterlassenenvorsorge 111
+**Hinterlassenenvorsorge** 111
 
-Hinterlassenenversicherung 112–112*c*, 130, 196 Ziff. 10
+**Hinterlassenenversicherung** 112–112*c*, 130, 196 Ziff. 10
 
-Hochschulen 63*a*
+**Hochschulen** 63*a*
 
-Höchstrente 112
+**Höchstrente** 112
 
-Humanbereich der Gentechnologie 119
+**Humanbereich** der Gentechnologie 119
 
 ### I
 
-Immunität 162
+**Immunität** 162
 
-Import
+**Import**
 
 - – gebrannter Wasser 105
 - – von Kriegsmaterial 107
@@ -3499,7 +3519,7 @@ Information
 - – durch Radio und Fernsehen 93
 - – durch Bundesrat 180
 
-Informationsfreiheit 16
+**Informationsfreiheit** 16
 
 Infrastruktur
 
@@ -3520,41 +3540,42 @@ Inkrafttreten
 - – der Verfassung Ziff. IV
 - – bei Dringlichkeit 165
 
-Innovation 64
+**Innovation** 64
 
-Instruktionsverbot 161
+**Instruktionsverbot** 161
 
-Integration 41
+**Integration** 41
 
-Interesse, öffentliches 5, 36
+**Interesse**, öffentliches 5, 36
 
-Interessen der Kantone 45, 54, 55
+**Interessen** der Kantone 45, 54, 55
 
-Interessenbindungen der Parlamentarier 161
+**Interessenbindungen** der Parlamentarier 161
 
-Invalidenversicherung 112–112*c*, 130, <br>196 Ziff. 14
+**Invalidenversicherung** 112–112*c*, 130, <br>196 Ziff. 14
 
-Invalidenvorsorge 111
+**Invalidenvorsorge** 111
 
-Invalide, Eingliederung 112*b*
+**Invalide**, Eingliederung 112*b*
 
-Invalidität 41
+**Invalidität** 41
 
-Inverkehrbringen
+**Inverkehrbringen**
 
-- – gentechnisch veränderter Organismen <br>197 Ziff. 7
+- – gentechnisch veränderter Organismen <br>
+  197 Ziff. 7
 
-Investitionshilfen 104
+**Investitionshilfen** 104
 
-Italienisch 4, 70
+**Italienisch** 4, 70
 
 ### J
 
-Ja, doppeltes 139*b*, Ziff. II
+**Ja**, doppeltes 139*b*, Ziff. II
 
-Jackpotsysteme 106
+**Jackpotsysteme** 106
 
-Jagd 79
+**Jagd** 79
 
 Jugendliche
 
@@ -3565,13 +3586,13 @@ Jugendliche
 - – Schutz 11
 - – Sozialziele 41
 
-Jugendsport 68
+**Jugendsport** 68
 
 Jura 1
 
 ### K
 
-Kammern 148
+**Kammern** 148
 
 Kantone
 
@@ -3586,7 +3607,7 @@ Kantone
 - – Verhältnis zum Bund 3, 42–53
 - – Vertretung im Nationalrat 149
 
-Kantonalbanken 98
+**Kantonalbanken** 98
 
 Kantonsanteil
 
@@ -3594,13 +3615,13 @@ Kantonsanteil
 - – am Ertrag der Schwerverkehrsabgabe 85, 196 Ziff. 2
 - – am Ertrag der Verrechnungssteuer 196 Ziff. 16
 
-Kantonsverfassungen 51, 172, 186
+**Kantonsverfassungen** 51, 172, 186
 
-Kapazität der Transitstrassen 84, 196 Ziff. 1
+**Kapazität** der Transitstrassen 84, 196 Ziff. 1
 
-Kartelle 96
+**Kartelle** 96
 
-Katastrophen 61
+**Katastrophen** 61
 
 Keimgut
 
@@ -3609,9 +3630,9 @@ Keimgut
 
 Keimzellen 119
 
-Kernenergie 90, 196 Ziff. 4
+**Kernenergie** 90, 196 Ziff. 4
 
-Kerngehalt der Grundrechte 36
+**Kerngehalt** der Grundrechte 36
 
 Kinder
 
@@ -3625,47 +3646,48 @@ Kinder
 - – musikalische Bildung 67*a*
 - – Schutz 11
 - – Sozialziele 41
-- – Unverjährbarkeit pornografischer <br>Straftaten an Kindern 123*b*
+- – Unverjährbarkeit pornografischer <br>
+  Straftaten an Kindern 123*b*
 
-Kino 71
+**Kino** 71
 
-Kirche 72
+**Kirche** 72
 
-Klonen 119
+**Klonen** 119
 
-Koalitionsfreiheit 28, 110
+**Koalitionsfreiheit** 28, 110
 
-Kollegialprinzip 177
+**Kollegialprinzip** 177
 
 Kommission
 
 - – parlamentarische 153
 - – Initiativrecht 160
 
-Kommunikation 92–93
+**Kommunikation** 92–93
 
 Kompetenzen
 
 - – des Bundes 54–125
 - – der Kantone 3
 
-Komplementärmedizin 118*a*
+**Komplementärmedizin** 118*a*
 
-Konflikte, bewaffnete 61
+**Konflikte**, bewaffnete 61
 
-Konjunktur, Entwicklung der 100
+**Konjunktur**, Entwicklung der 100
 
-Konjunkturlage 100
+**Konjunkturlage** 100
 
-Konjunkturpolitik 100
+**Konjunkturpolitik** 100
 
-Konkordate 48
+**Konkordate** 48
 
-Konsumenten, Konsumentinnen 97
+**Konsumenten**, Konsumentinnen 97
 
-Konsumentenorganisationen 97
+**Konsumentenorganisationen** 97
 
-Konzession für Spielbanken 106
+**Konzession** für Spielbanken 106
 
 Koordination
 
@@ -3673,7 +3695,7 @@ Koordination
 - – im Hochschulwesen 63*a*
 - – im Schulwesen 62
 
-Korporationen 37
+**Korporationen** 37
 
 Kosten
 
@@ -3694,29 +3716,29 @@ Krankheit
 - – Krankenversicherung 118
 - – Schutz vor 119
 
-Kreatur 120
+**Kreatur** 120
 
-Kreditwesen 100
+**Kreditwesen** 100
 
-Kriegsmaterial 107
+**Kriegsmaterial** 107
 
-Kriegsverhinderung 58
+**Kriegsverhinderung** 58
 
-Kühlzwecke, Wasser für 76
+**Kühlzwecke**, Wasser für 76
 
-Kultur 69
+**Kultur** 69
 
-Kulturdenkmäler 78
+**Kulturdenkmäler** 78
 
-Kulturlandschaft 104
+**Kulturlandschaft** 104
 
-Kündigungen im Mietwesen 109
+**Kündigungen** im Mietwesen 109
 
-Kunst 69
+**Kunst** 69
 
-Kunstfreiheit 21
+**Kunstfreiheit** 21
 
-Kursäle 196 Ziff. 8
+**Kursäle** 196 Ziff. 8
 
 ### L
 
@@ -3727,96 +3749,97 @@ Land
 - – Schutz 58
 - – Wohnungsbau 108
 
-Landesgegenden, wirtschaftlich bedrohte 103, 196 Ziff. 7
+**Landesgegenden**, wirtschaftlich bedrohte 103, 196 Ziff. 7
 
-Landessprachen 4
+**Landessprachen** 4
 
-Landesvermessung 75*a*
+**Landesvermessung** 75*a*
 
-Landesversorgung 102, 104*a*, 196 Ziff. 6
+**Landesversorgung** 102, 104*a*, 196 Ziff. 6
 
-Landesverteidigung 57–61
+**Landesverteidigung** 57–61
 
-Landschaften 78
+**Landschaften** 78
 
-Landschaftsschutz 86
+**Landschaftsschutz** 86
 
-Landwirtschaft 104, 104*a*, 197 Ziff. 7
+**Landwirtschaft** 104, 104*a*, 197 Ziff. 7
 
-Lärmschutz bei Eisenbahnen 196 Ziff. 3
+**Lärmschutz** bei Eisenbahnen 196 Ziff. 3
 
-Lastenausgleich 135
+**Lastenausgleich** 135
 
-Lastwagen 85, 196 Ziff. 2
+**Lastwagen** 85, 196 Ziff. 2
 
-Leben, Recht auf 10
+**Leben,** Recht auf 10
 
-Lebensform 8
+**Lebensform** 8
 
-Lebensgrundlagen, natürliche 2, 54, 104
+**Lebensgrundlagen**, natürliche 2, 54, 104
 
-Lebenshaltung, gewohnte 113, 196 Ziff. 11
+**Lebenshaltung**, gewohnte 113, 196 Ziff. 11
 
-Lebensmittel 104*a*, 118
+**Lebensmittel** 104*a*, 118
 
-Lebensräume 78
+**Lebensräume** 78
 
-Lebensunterhalt 41
+**Lebensunterhalt** 41
 
-Legalitätsprinzip 5
+**Legalitätsprinzip** 5
 
-Lehre 20
+**Lehre** 20
 
-Leihmutterschaft 119
+**Leihmutterschaft** 119
 
-Leistungen
+**Leistungen**
 
 - – der Alters-, Hinterlassenen- und Invalidenversicherung 112*a*
 - – der ressourcenstarken Kantone 135
 - – staatliche 43*a*
 - – Geld- und Sachleistungen 112, 112*b*
 
-Leistungsfähigkeit
+**Leistungsfähigkeit**
 
-- – wirtschaftliche 127
-- – finanzielle 135
+– wirtschaftliche 127
 
-Leistungsnachweis ökologischer 104
+– finanzielle 135
 
-Leitung von Schulen 62
+**Leistungsnachweis** ökologischer 104
 
-Lieferung von Energie 91
+**Leitung** von Schulen 62
 
-Lohn 8
+**Lieferung** von Energie 91
 
-Lotteriegewinne 132
+**Lohn** 8
 
-Luftfahrt 87
+**Lotteriegewinne** 132
 
-Luftverkehr 86
+**Luftfahrt** 87
 
-Luzern 1
+**Luftverkehr** 86
+
+**Luzern** 1
 
 ### M
 
-Mangellagen 102
+**Mangellagen** 102
 
 Mann
 
 - – Rechtsgleichheit 8
 - – Militärdienst 59
 
-Markt für landwirtschaftliche Produkte 104
+**Markt** für landwirtschaftliche Produkte 104
 
-Mass und Gewicht 125
+**Mass** und Gewicht 125
 
-Massnahmen, erzieherische 123
+**Massnahmen**, erzieherische 123
 
-Medien 93
+**Medien** 93
 
-Medienfreiheit 17
+**Medienfreiheit** 17
 
-Medizin
+**Medizin**
 
 - – Forschung am Menschen 118*b*
 - – Fortpflanzungsmedizin 119
@@ -3830,13 +3853,13 @@ Mehrheiten
 - – bei Volksabstimmungen 142
 - – bei Ratsabstimmungen 159
 
-Mehrsprachigkeit 70
+**Mehrsprachigkeit** 70
 
-Mehrwertsteuer 130, 134, 196 Ziff. 14
+**Mehrwertsteuer** 130, 134, 196 Ziff. 14
 
-Meinungsbildung 93, 137
+**Meinungsbildung** 93, 137
 
-Meinungsfreiheit 16
+**Meinungsfreiheit** 16
 
 Mensch
 
@@ -3844,40 +3867,40 @@ Mensch
 - – Würde 7
 - – Rechtsgleichheit 8
 
-Menschenrechte 54
+**Menschenrechte** 54
 
-Menschenwürde 7, 12, 118*b*, 119
+**Menschenwürde** 7, 12, 118*b*, 119
 
-Messwesen 125
+**Messwesen** 125
 
-Mietverhältnisse 109
+**Mietverhältnisse** 109
 
-Mietwesen 109
+**Mietwesen** 109
 
-Mietzinse 109
+**Mietzinse** 109
 
-Militärdienst 40, 59
+**Militärdienst** 40, 59
 
-Militärgesetzgebung 60
+**Militärgesetzgebung** 60
 
-Milizprinzip 58
+**Milizprinzip** 58
 
-Minarette 723
+**Minarette** 72<sup>3</sup>
 
-Minderheiten, sprachliche 70
+**Minderheiten**, sprachliche 70
 
-Mindestrente 112
+**Mindestrente** 112
 
-Mineralöle
+**Mineralöle**
 
 - – Besteuerung 131
 - – Verwendung der Mittel aus der Steuer 86, 196 Ziff. 3
 
-Missbrauch persönlicher Daten 13
+**Missbrauch** persönlicher Daten 13
 
-Missbräuche im Mietwesen 109
+**Missbräuche** im Mietwesen 109
 
-Mittel
+**Mittel**
 
 - – aus der Alters-, Hinterlassenen- und Invalidenversicherung 112*c*
 - – der Invalidenversicherung 112*b*
@@ -3891,29 +3914,29 @@ Mitwirkung
 - – der Kantone an aussenpolitischen Entscheiden 55
 - – Mitwirkungsrechte der Bundesversammlung 184
 
-Moore 78
+**Moore** 78
 
-Moratorium in der Kernenergie 196 Ziff. 4
+**Moratorium** in der Kernenergie 196 Ziff. 4
 
-Motorfahrzeuge 82–86, Ziff. II
+**Motorfahrzeuge** 82–86, Ziff. II
 
-Munition 107
+**Munition** 107
 
-Münzen 99
+**Münzen** 99
 
-Musik 67*a*, 69
+**Musik** 67*a*, 69
 
-Mutterschaft 41
+**Mutterschaft** 41
 
-Mutterschaftsversicherung 116
+**Mutterschaftsversicherung** 116
 
 ### N
 
-Nachhaltigkeit (Präambel), 2, 73
+**Nachhaltigkeit** (Präambel), 2, 73
 
-Nationalbank 99
+**Nationalbank** 99
 
-Nationalrat
+**Nationalrat**
 
 - – Amtsdauer 145
 - – Neuwahl bei Totalrevision der Verfassung 193
@@ -3923,47 +3946,47 @@ Nationalrat
 - – Zusammensetzung und Wahl 149
 - – Zweikammersystem 148
 
-Nationalratspräsident, Nationalratspräsidentin 152, 157
+**Nationalratspräsident**, Nationalratspräsidentin 152, 157
 
-Nationalstrassen 83
+**Nationalstrassen** 83
 
-Nationalstrassenabgabe 86, Ziff. II
+**Nationalstrassenabgabe** 86, Ziff. II
 
-Natur 73
+**Natur** 73
 
-Naturdenkmäler 78
+**Naturdenkmäler** 78
 
-Naturgewalten 86
+**Naturgewalten** 86
 
-Naturschutz 78
+**Naturschutz** 78
 
-NEAT 196 Ziff. 3
+**NEAT** 196 Ziff. 3
 
-Netz der Nationalstrassen 83
+**Netz** der Nationalstrassen 83
 
-Neuenburg 1
+**Neuenburg** 1
 
-Neuwahlen wegen Verfassungsrevision 193
+**Neuwahlen** wegen Verfassungsrevision 193
 
-Neutralität 173, 185
+**Neutralität** 173, 185
 
-Neuzugezogene 39
+**Neuzugezogene** 39
 
-Nidwalden 1
+**Nidwalden** 1
 
-Niederlassung 24, 121
+**Niederlassung** 24, 121
 
-Niederlassungsfreiheit 24
+**Niederlassungsfreiheit** 24
 
-Niederschläge 76
+**Niederschläge** 76
 
-Not in der Welt 54
+**Not** in der Welt 54
 
-Notlage 12, 61
+**Notlage** 12, 61
 
-Notverordnung 185
+**Notverordnung** 185
 
-Notverfügung 185
+**Notverfügung** 185
 
 Nutzung
 
@@ -3979,17 +4002,17 @@ Oberaufsicht
 - – der Bundesversammlung 169
 - – über die Strassen 82
 
-Obwalden 1
+**Obwalden** 1
 
-Öffentlicher Verkehr 81*a*
+**Öffentlicher Verkehr** 81*a*
 
-Öffentlichkeit der Gerichtsverhandlung 30
+**Öffentlichkeit** der Gerichtsverhandlung 30
 
-Öffentlich-rechtliche Streitigkeiten 191*a*
+**Öffentlich-rechtliche** Streitigkeiten 191*a*
 
-Opfer von Elementarschäden 196 Ziff. 8
+**Opfer** von Elementarschäden 196 Ziff. 8
 
-Opferhilfe 124
+**Opferhilfe** 124
 
 Ordnung
 
@@ -3997,7 +4020,7 @@ Ordnung
 - – im Kanton 52
 - – verfassungsmässige 52
 
-Organe
+**Organe**
 
 - – interkantonale 48
 - – staatliche 5, 9
@@ -4005,7 +4028,8 @@ Organe
 Organisation
 
 - – der Armee 60
-- – der Bundesbehörden, grundlegende <br>Bestimmungen 164
+- – der Bundesbehörden, grundlegende <br>
+  Bestimmungen 164
 - – des Bundesgerichts 188
 - – der Bundesversammlung 148–155
 - – der Bundesverwaltung 178
@@ -4019,107 +4043,107 @@ Organisationen
 - – internationale 141
 - – marktmächtige 96
 
-Organisationsautonomie 47
+**Organisationsautonomie** 47
 
-Organismen 118, 120, 197 Ziff. 7
+**Organismen** 118, 120, 197 Ziff. 7
 
-Ortsbilder 78
+**Ortsbilder** 78
 
 ### P
 
-Pädophile 123*c*
+**Pädophile** 123*c*
 
-Parlamentsdienste 155
+**Parlamentsdienste** 155
 
 Parteien
 
 - – Beteiligung am Vernehmlassungsverfahren 147
 - – Institution 137
 
-Person 6, 9
+**Person** 6, 9
 
-Personenbeförderungsregal 92
+**Personenbeförderungsregal** 92
 
-Petitionen 33
+**Petitionen** 33
 
-Petitionsrecht 33
+**Petitionsrecht** 33
 
-Pflanzenarten 120, 197 Ziff. 7
+**Pflanzenarten** 120, 197 Ziff. 7
 
-Pflege 41
+**Pflege** 41
 
-Pflichten, politische 136
+**Pflichten**, politische 136
 
-Planungen der Staatstätigkeit 173
+**Planungen** der Staatstätigkeit 173
 
-Pornografische Straftaten an Kindern 123*b*
+**Pornografische** Straftaten an Kindern 123*b*
 
-Postwesen 92
+**Postwesen** 92
 
-Postverkehr 13
+**Postverkehr** 13
 
-Prämienverbilligung 130
+**Prämienverbilligung** 130
 
-Preisbildung 96
+**Preisbildung** 96
 
-Preisentwicklung, Anpassung der Renten an die 112
+**Preisentwicklung**, Anpassung der Renten an die 112
 
-Presse 17, 93
+**Presse** 17, 93
 
-Private 5
+**Private** 5
 
-Privatleben 13
+**Privatleben** 13
 
-Privatsphäre 13
+**Privatsphär**e 13
 
-Privatversicherungswesen 98
+**Privatversicherungswesen** 98
 
-Produktionsformen 104
+**Produktionsformen** 104
 
-Programmbeschwerden 93
+**Programmbeschwerden** 93
 
-Programmgestaltung 93
+**Programmgestaltung** 93
 
-Progression, kalte 128
+**Progression**, kalte 128
 
-Proporz 149
+**Proporz** 149
 
-Prozessrecht
+**Prozessrecht**
 
 - – Zivilrecht 122
 - – Strafrecht 123
 
 ### R
 
-Rabatte, konjunkturstabilisierende 100
+**Rabatte**, konjunkturstabilisierende 100
 
-Radio 17, 93
+**Radio** 17, 93
 
-Rahmenbedingungen für die Wirtschaft 94
+**Rahmenbedingungen** für die Wirtschaft 94
 
-Rahmenmietverträge 109
+**Rahmenmietverträge** 109
 
-Randgebiete 85
+**Randgebiete** 85
 
-Rasse 8
+**Rasse** 8
 
-Räte, Sessionen 151
+**Räte**, Sessionen 151
 
-Ratifizierung 184
+**Ratifizierung** 184
 
-Rationalisierung 108
+**Rationalisierung** 108
 
-Rätoromanisch 4, 70
+**Rätoromanisch** 4, 70
 
-Ratsmitglied, Initiativ- und Antragsrecht 160
+**Ratsmitglied**, Initiativ- und Antragsrecht 160
 
-Raum, Statistik 65
+**Raum**, Statistik 65
 
-Raumfahrt 87
+**Raumfahrt** 87
 
-Raumplanung 75
+**Raumplanung** 75
 
-Recht
+**Recht**
 
 - – allgemein 5
 - – für das Bundesgericht massgebendes 190
@@ -4135,9 +4159,9 @@ Rechte
 - – Verletzung verfassungsmässiger 189
 - – und Pflichten der Auslandschweizerinnen und Auslandschweizer 40
 
-Rechtmässigkeit des Freiheitsentzugs 31
+**Rechtmässigkeit** des Freiheitsentzugs 31
 
-Rechtsbeistand, unentgeltlicher 29
+**Rechtsbeistand**, unentgeltlicher 29
 
 Rechtsetzung
 
@@ -4146,15 +4170,15 @@ Rechtsetzung
 - – in völkerrechtlichen Verträgen 141
 - – Mitwirkung der Kantone 45
 
-Rechtsetzungsbefugnisse, Übertragung der 164
+**Rechtsetzungsbefugnisse**, Übertragung der 164
 
-Rechtsgleichheit 8, 109
+**Rechtsgleichheit** 8, 109
 
-Rechtshilfe 44
+**Rechtshilfe** 44
 
-Rechtsmittel der Konsumentenorganisationen 97
+**Rechtsmittel** der Konsumentenorganisationen 97
 
-Rechtspflege, unentgeltliche 29
+**Rechtspflege**, unentgeltliche 29
 
 Rechtsprechung
 
@@ -4162,13 +4186,13 @@ Rechtsprechung
 - – in Strafsachen 123
 - – in Zivilsachen 122
 
-Rechtsschutz in der Verwaltung 177
+**Rechtsschutz** in der Verwaltung 177
 
-Rechtsstaatlichkeit 5
+**Rechtsstaatlichkeit** 5
 
-Rechtsweggarantie 29*a*
+**Rechtsweggarantie** 29*a*
 
-Redaktionsgeheimnis 17
+**Redaktionsgeheimnis** 17
 
 Referendum
 
@@ -4177,45 +4201,45 @@ Referendum
 - – fakultatives 141, 141*a*
 - – obligatorisches 140, 141*a*
 
-Regalrechte der Kantone 94
+**Regalrechte** der Kantone 94
 
-Regelung, einheitliche 42
+**Regelung**, einheitliche 42
 
-Regierungspolitik 180
+**Regierungspolitik** 180
 
-Register, amtliche 65
+**Register**, amtliche 65
 
-Reinigung gebrannter Wasser 105
+**Reinigung** gebrannter Wasser 105
 
-Religion 15
+**Religion** 15
 
-Religionsgemeinschaften 15, 72
+**Religionsgemeinschaften** 15, 72
 
-Renten 112, 196 Ziff. 10
+**Renten** 112, 196 Ziff. 10
 
-Reserven in Gold 99
+**Reserven** in Gold 99
 
-Ressourcen, finanzielle 135
+**Ressourcen,** finanzielle 135
 
-Restwassermengen 76
+**Restwassermengen** 76
 
 Revision
 
 - – der Bundesverfassung 192–195
 - – kantonaler Verfassungen 51
 
-Richter, Richterin
+**Richter**, Richterin
 
 - – bei Freiheitsentzug 31
 - – des Bundesgerichts, Wahl 168
 - – des Bundesgerichts, Unvereinbarkeiten 144
 
-Richterliche Behörden
+**Richterliche Behörden**
 
 - – des Bundes 188–191*c*
 - – der Kantone 191*b*
 
-Rohrleitungsanlagen 91
+**Rohrleitungsanlagen** 91
 
 Rücksichtnahme
 
@@ -4224,42 +4248,42 @@ Rücksichtnahme
 
 ### S
 
-Sachleistungen 112
+**Sachleistungen** 112
 
-Sattelmotorfahrzeug 196 Ziff. 2
+**Sattelmotorfahrzeug** 196 Ziff. 2
 
-Säugetiere 79
+**Säugetiere** 79
 
-Säulen der Vorsorge 111–113
+**Säulen** der Vorsorge 111–113
 
 Schaden
 
 - – gesundheitlicher 59
 - – von Bundesorganen verursachter 146
 
-Schaffhausen 1
+**Schaffhausen** 1
 
-Schifffahrt 87
+**Schifffahrt** 87
 
-Schlichtungsverfahren 97
+**Schlichtungsverfahren** 97
 
-Schlichtungsverhandlungen 28
+**Schlichtungsverhandlungen** 28
 
-Schlussbestimmungen Ziff. II–IV
+**Schlussbestimmungen** Ziff. II–IV
 
-Schöpfung (Präambel)
+**Schöpfung** (Präambel)
 
-Schranken staatlichen Handelns 5
+**Schranken** staatlichen Handelns 5
 
-Schuldenbremse 126, 159 3 c
+**Schuldenbremse** 126, 159 <sup>3 c</sup>
 
-Schulen 19, 62
+**Schulen** 19, 62
 
-Schulhoheit 62, 66
+**Schulhoheit** 62, 66
 
-Schuljahr 62
+**Schuljahr** 62
 
-Schulwesen 62
+**Schulwesen** 62
 
 Schutz
 
@@ -4275,38 +4299,38 @@ Schutz
 - – vor Missbräuchen der Fortpflanzungsmedizin und der Gentechnologie 119, 120
 - – vor Willkür 9
 
-Schutzbauten gegen Naturgewalten 86
+**Schutzbauten** gegen Naturgewalten 86
 
-Schutzdienst 61
+**Schutzdienst** 61
 
-Schutzfunktion des Waldes 77
+**Schutzfunktion** des Waldes 77
 
-Schweizerbürger, Schweizerbürgerin 37
+**Schweizerbürger**, Schweizerbürgerin 37
 
-Schweizer, Schweizerinnen
+**Schweizer**, Schweizerinnen
 
 - – Ausweisungsverbot 25
 - – Militärdienst 59
 
-Schweizerische Eidgenossenschaft 1, 2
+**Schweizerische** Eidgenossenschaft 1, 2
 
-Schweizervolk (Präambel), 1
+**Schweizervolk** (Präambel), 1
 
-Schwerverkehrsabgabe 85, 86, 196 Ziff. 2 und 3
+**Schwerverkehrsabgabe** 85, 86, 196 Ziff. 2 und 3
 
-Schwyz 1
+**Schwyz** 1
 
-Seilbahnen 87
+**Seilbahnen** 87
 
-Selbstständigerwerbende 113, 114
+**Selbstständigerwerbende** 113, 114
 
-Selbsthilfe der Landwirtschaft 104
+**Selbsthilfe** der Landwirtschaft 104
 
-Selbsthilfemassnahmen 102
+**Selbsthilfemassnahmen** 102
 
-Selbstvorsorge 111
+**Selbstvorsorge** 111
 
-Sessionen 151
+**Sessionen** 151
 
 Sexual- und Gewaltstraftäter 123*a–c*
 
@@ -4318,36 +4342,36 @@ Sicherheit
 - – von Mensch, Tier und Umwelt 120
 - – wirtschaftliche 94
 
-Sitzungen, Öffentlichkeit der 158
+**Sitzungen**, Öffentlichkeit der 158
 
-Solidarität (Präambel)
+**Solidarität** (Präambel)
 
-Solothurn 1
+**Solothurn** 1
 
-Sonderschulung 62
+**Sonderschulung** 62
 
-Sonntag 110, 196 Ziff. 9
+**Sonntag** 110, 196 Ziff. 9
 
-Souveränität der Kantone 3
+**Souveränität** der Kantone 3
 
-Sozialversicherungen 111ff
+**Sozialversicherungen** 111ff
 
 - – Unterstützung der Auslandschweizerinnen und Auslandschweizer 40
 - – missbräuchlicher Bezug von Leistungen durch Ausländerinnen und Ausländer 121
 
-Sozialziele 41
+**Sozialziele** 41
 
-Spielbanken 106, 196 Ziff. 8
+**Spielbanken** 106, 196 Ziff. 8
 
-Spielbankenabgabe 106, 112
+**Spielbankenabgabe** 106, 112
 
-Sport 68
+**Sport** 68
 
-Sportschule 68
+**Sportschule** 68
 
-Sportunterricht 68
+**Sportunterricht** 68
 
-Sportwetten 106
+**Sportwetten** 106
 
 Sprache
 
@@ -4356,24 +4380,24 @@ Sprache
 - – im Gerichtsverfahren 31
 - – mehrsprachige Kantone 70
 
-Sprachenfreiheit 18
+**Sprachenfreiheit** 18
 
-Sprachgemeinschaften 70
+**Sprachgemeinschaften** 70
 
-Sprachminderheiten 70
+**Sprachminderheiten** 70
 
-St. Gallen 1
+**St. Gallen** 1
 
 Staat
 
 - – Verhältnis zur Gesellschaft 6
 - – Verhältnis zur Kirche 72
 
-Staatshaftung 146
+**Staatshaftung** 146
 
-Staatsrechnung 167, 183
+**Staatsrechnung** 167, 183
 
-Staatstätigkeit 173
+**Staatstätigkeit** 173
 
 Staatsverträge
 
@@ -4386,13 +4410,13 @@ Staatsverträge
 - – Zuständigkeit der Bundesversammlung 166
 - – Zuständigkeit des Bundesrates 184
 
-Stabilisierung der Konjunktur 100
+**Stabilisierung** der Konjunktur 100
 
-Stabsstelle des Bundesrates 179
+**Stabsstelle** des Bundesrates 179
 
-Städte 50, 86
+**Städte** 50, 86
 
-Stände 136–142, 195
+**Stände** 136–142, 195
 
 Ständerat
 
@@ -4401,106 +4425,109 @@ Ständerat
 - – Zusammensetzung und Wahl 150
 - – Zweikammersystem 148
 
-Ständemehr 139, 139*b*, 142
+**Ständemehr** 139, 139*b*, 142
 
-Standesstimme 142
+**Standesstimme** 142
 
-Statistik 65
+**Statistik** 65
 
-Stätte, geschichtliche 78
+**Stätte**, geschichtliche 78
 
-Stauanlagen 76
+**Stauanlagen** 76
 
-Stellung, soziale 8
+**Stellung**, soziale 8
 
-Stellungnahme der Kantone 45, 55
+**Stellungnahme** der Kantone 45, 55
 
-Stempelsteuer 132, 134
+**Stempelsteuer** 132, 134
 
-Steuererleichterungen 100, 111
+**Steuererleichterungen** 100, 111
 
-Steuerharmonisierung 129
+**Steuerharmonisierung** 129
 
 Steuern
 
 - – Ausgestaltung 127
 - – direkte 128, 196 Ziff. 13
-- – indirekte 85, 86, 106, 130–132, 196 <br>Ziff. 14, 15
-- – Zweckbindung von 85, 86, 112, 196 <br>Ziff. 3
+- – indirekte 85, 86, 106, 130–132, 196 <br>
+  Ziff. 14, 15
+- – Zweckbindung von 85, 86, 112, 196 <br>
+  Ziff. 3
 
-Steuerveranlagung 128
+**Steuerveranlagung** 128
 
-Stimmabgabe, unverfälschte 34
+**Stimmabgabe**, unverfälschte 34
 
-Stimmberechtigte 51, 143
+**Stimmberechtigte** 51, 143
 
 Stimmrecht
 
 - – in kantonalen und kommunalen Angelegenheiten 39
 - – in eidgenössischen Angelegenheiten 39
 
-Störung der Ordnung in einem Kanton 52
+**Störung** der Ordnung in einem Kanton 52
 
-Strafanstalten 123
+**Strafanstalten** 123
 
-Straffälle. Gerichtsbarkeit des Bundes 191*a*
+**Straffälle.** Gerichtsbarkeit des Bundes 191*a*
 
-Strafgericht des Bundes 191*a*
+**Strafgericht** des Bundes 191*a*
 
-Strafprozessrecht 123
+**Strafprozessrecht** 123
 
-Strafrecht 123
+**Strafrecht** 123
 
-Straftaten an Kindern 123*b,* 123*c*
+**Straftaten** an Kindern 123*b,* 123*c*
 
-Straf- und Massnahmenvollzug 123, 123*a*
+**Straf**- **und Massnahmenvollzug** 123, 123*a*
 
-Strafverfahren 32
+**Strafverfahren** 32
 
-Strahlen, ionisierende 118
+**Strahlen**, ionisierende 118
 
-Strassen, öffentliche 82, 83
+**Strassen**, öffentliche 82, 83
 
-Strassenverkehr
+**Strassenverkehr**
 
 - – Zuständigkeit des Bundes 82, 83
-- – Kosten 823, 85, 85*a*, 86, 196 Ziff. 2
+- – Kosten 82<sup>3</sup>, 85, 85*a*, 86, 196 Ziff. 2
 - – Verwendung der Abgaben 86, 196 Ziff. 3
 
-Streik 28 <br>Streitigkeiten
+**Streik** 28 <br>Streitigkeiten
 
 - – zwischen Arbeitnehmern und Arbeitgebern 28
-- – zwischen Bund und Kantonen oder <br>zwischen Kantonen 44, 189
+- – zwischen Bund und Kantonen oder <br>
+  zwischen Kantonen 44, 189
 
 Streitwertgrenze
 
 - – im Konsumentenschutz 97
 
-Strukturpolitik 103, 196 Ziff. 7
+**Strukturpolitik** 103, 196 Ziff. 7
 
-Subsidiarität 3, 5*a*, 42
+**Subsidiarität** 3, 5*a*, 42
 
-Subventionsbestimmungen 159
+**Subventionsbestimmungen** 159
 
-Suchtprobleme, Bekämpfung der 131
+**Suchtprobleme**, Bekämpfung der 131
 
 ### T
 
-Tabaksteuer 112, 131
+**Tabaksteuer** 112, 131
 
-Tarife im Post- und Fernmeldewesen 92
+**Tarife** im Post- und Fernmeldewesen 92
 
-Tätigkeit staatliche 180
+**Tätigkeit** staatliche 180
 
-Teilrevision der Bundesverfassung
+**Teilrevision** der Bundesverfassung
 
 - – Initiative auf 139
 - – obligatorisches Referendum 140, 141*a*
 - – Verfahren 194
 
-Territorialitätsprinzip bezüglich Sprachen 70
+**Territorialitätsprinzip** bezüglich Sprachen 70
 
-Tessin 1, 70
+**Tessin** 1, 70
 
 Teuerung
 
@@ -4508,33 +4535,33 @@ Teuerung
 - – Anpassung der Steuern an die 128
 - – Anpassung beschlossener Ausgaben an die 159
 
-Thurgau 1
+**Thurgau** 1
 
-Tierarten 120, 197 Ziff. 7
+**Tierarten** 120, 197 Ziff. 7
 
-Tier, Umgang mit dem 80
+**Tier**, Umgang mit dem 80
 
-Todesstrafe 10
+**Todesstrafe** 10
 
-Totalrevision der Bundesverfassung
+**Totalrevision** der Bundesverfassung
 
 - – Initiative auf 138
 - – Verfahren 156, 193
 - – obligatorisches Referendum 140
 
-Töten von Tieren 80
+**Töten** von Tieren 80
 
-Träger des gemeinnützigen Wohnungsbaus 108
+**Träger** des gemeinnützigen Wohnungsbaus 108
 
-Trägerschaften, öffentliche, private, <br>gemischte 83
+**Trägerschaften**, öffentliche, private, <br>gemischte 83
 
-Transitverkehr, alpenquerender 84, 196 Ziff. 1
+**Transitverkehr**, alpenquerender 84, 196 Ziff. 1
 
-Transplantation 119*a*
+**Transplantation** 119*a*
 
-Transplantationsmedizin 119*a*
+**Transplantationsmedizin** 119*a*
 
-Transport
+**Transport**
 
 - – von Energie 91
 - – begleiteter Fahrzeuge 86
@@ -4544,30 +4571,31 @@ Treibstoffe
 - – Besteuerung der 86, 131
 - – Beförderung in Rohrleitungen 91
 
-Trennung des Verkehrs 86
+**Trennung** des Verkehrs 86
 
-Treu und Glauben 5, 9
+**Treu** und Glauben 5, 9
 
-Truppen, Aufgebot in dringlichen Fällen 185
+**Truppen**, Aufgebot in dringlichen Fällen 185
 
 ### U
 
-Übergangsbestimmung 196
+**Übergangsbestimmung** 196
 
-- – nach Annahme der BV vom <br>18. April 1999 197
+- – nach Annahme der BV vom <br>
+  18\. April 1999 197
 
 Übertragung
 
 - – von Verwaltungsaufgaben 178
 - – schwerer Krankheiten 118, 119
 
-Überzeugung, religiöse, weltanschauliche 8, 15
+**Überzeugung**, religiöse, weltanschauliche 8, 15
 
-Überzeugung, politische 8
+**Überzeugung**, politische 8
 
-Umfahrungsstrassen 84, 196 Ziff. 1
+**Umfahrungsstrassen** 84, 196 Ziff. 1
 
-Umsetzung
+**Umsetzung**
 
 - – des Bundesrechts 46, 156, 164
 - – von Volksentscheiden 156
@@ -4582,32 +4610,32 @@ Umwelt
 - – in der Landwirtschaft 104
 - – Verwendung gentechnisch veränderter Organismen 120, 197 Ziff. 7
 
-Unabhängigkeit (Präambel), 2, 54, 173, 185
+**Unabhängigkeit** (Präambel), 2, 54, 173, 185
 
 Unabhängigkeit
 
 - – richterliche 30, 191*c*
 - – von Radio und Fernsehen 93
 
-Uneinigkeit der Räte 140, 156
+**Uneinigkeit** der Räte 140, 156
 
-Unfall 41
+**Unfall** 41
 
-Unfallversicherung 117
+**Unfallversicherung** 117
 
-Unfruchtbarkeit 119
+**Unfruchtbarkeit** 119
 
-Ungültigkeit einer Initiative 139, 156
+**Ungültigkeit** einer Initiative 139, 156
 
-UNO Beitritt der Schweiz 197 Ziff. 1
+**UNO** Beitritt der Schweiz 197 Ziff. 1
 
-Unschuldsvermutung 32
+**Unschuldsvermutung** 32
 
-Unterhaltung 93
+**Unterhaltung** 93
 
-Unterhaltungsspiele 196 Ziff. 8
+**Unterhaltungsspiele** 196 Ziff. 8
 
-Unternehmen, marktmächtige 96
+**Unternehmen**, marktmächtige 96
 
 Unterricht
 
@@ -4621,59 +4649,59 @@ Unterstützung
 - – der Auslandschweizerinnen und Auslandschweizer 40
 - – Bedürftiger 115
 
-Untersuchungshaft 31
+**Untersuchungshaft** 31
 
-Unvereinbarkeiten 144
+**Unvereinbarkeiten** 144
 
-Unversehrtheit 10, 11, 124
+**Unversehrtheit** 10, 11, 124
 
-Uri 1
+**Uri** 1
 
-Urteil 31
+**Urteil** 31
 
-Urteilsfähigkeit
+**Urteilsfähigkeit**
 
 - – der Kinder und Jugendlichen 11
 - – Massnahme nach Sexualdelikten an urteilsunfähigen Personen 123*c*
 
-Urteilsverkündung 30
+**Urteilsverkündung** 30
 
 ### V
 
-Velowege 88
+**Velowege** 88
 
 Verantwortung
 
 - – allgemein (Präambel), 6
 - – Persönliche 41
 
-Verbilligung des Wohnungsbaus und der Wohnkosten 108
+**Verbilligung** des Wohnungsbaus und der Wohnkosten 108
 
-Verbrauchssteuern 131, 134
+**Verbrauchssteuern** 131, 134
 
-Vereinigte Bundesversammlung 157
+**Vereinigte** Bundesversammlung 157
 
-Vereinigungen 23, 28
+**Vereinigungen** 23, 28
 
-Vereinigungsfreiheit 23
+**Vereinigungsfreiheit** 23
 
 - – Verfahren
 - – gerichtliches 30
 - – der Verfassungsrevision 192–195
 - – Garantien 29
 
-Verfassungsgerichtsbarkeit
+**Verfassungsgerichtsbarkeit**
 
 - – Zuständigkeit des Bundesgerichts 189
 - – nicht für Bundesgesetze 190
 
-Verfassungsgrundlage dringlich erklärter Bundesgesetze 165
+**Verfassungsgrundlage** dringlich erklärter Bundesgesetze 165
 
-Vergünstigungen, steuerliche 129
+**Vergünstigungen**, steuerliche 129
 
-Vergütungen durch Aktiengesellschaften 953
+**Vergütungen** durch Aktiengesellschaften 95<sup>3</sup>
 
-Verhältnismässigkeitsprinzip 5, 36
+**Verhältnismässigkeitsprinzip** 5, 36
 
 Verhandlungen
 
@@ -4681,7 +4709,7 @@ Verhandlungen
 - – der Räte 156, 157
 - – Verhandlungsfähigkeit der Räte 159
 
-Verkauf gebrannter Wasser 105
+**Verkauf** gebrannter Wasser 105
 
 Verkehr
 
@@ -4692,21 +4720,21 @@ Verkehr
 - – Trennung 86
 - – Verkehrsabgaben und Finanzierung 82, 85, 85*a*, 86, 87*a*, 87*b*
 
-Verkehrsbetriebe des Bundes auf dem Wasser 76
+**Verkehrsbetriebe** des Bundes auf dem Wasser 76
 
-Verkehrsinfrastruktur (Strassen) 83
+**Verkehrsinfrastruktur** (Strassen) 83
 
-Verkehrsträger, weitere 87
+**Verkehrsträger**, weitere 87
 
-Verletzung verfassungsmässiger Rechte 189
+**Verletzung** verfassungsmässiger Rechte 189
 
-Verlust des Bürgerrechts 38
+**Verlust** des Bürgerrechts 38
 
-Vermittlung des Bundes 56
+**Vermittlung** des Bundes 56
 
-Vermessung, amtliche 75*a*
+**Vermessung**, amtliche 75*a*
 
-Vernehmlassungsverfahren 147
+**Vernehmlassungsverfahren** 147
 
 Verordnungen
 
@@ -4715,29 +4743,29 @@ Verordnungen
 - – befristete 184, 185
 - – selbständige 184
 
-Verpflichtungen der Kantone, grundlegende Bestimmungen über 164
+**Verpflichtungen** der Kantone, grundlegende Bestimmungen über 164
 
-Verrechnungssteuer 132, 134, 196 Ziff. 16
+**Verrechnungssteuer** 132, 134, 196 Ziff. 16
 
-Versammlungsfreiheit 22
+**Versammlungsfreiheit** 22
 
-Versicherungen 98
+**Versicherungen** 98
 
-Versicherungsleistungen
+**Versicherungsleistungen**
 
 - – Besteuerung der 132
 - – der Mutterschaftsversicherung 116
 
-Versicherungsobligatorium 112, 113, 116, 117, 196 Ziff. 11
+**Versicherungsobligatorium** 112, 113, 116, 117, 196 Ziff. 11
 
-Versicherungsprämien, Steuern auf 132
+**Versicherungsprämien,** Steuern auf 132
 
 Versorgung
 
 - – des Landes 102, 196 Ziff. 6
 - – der Bevölkerung mit Landwirtschaftsprodukten 104
 
-Verteidigungsrechte 32
+**Verteidigungsrechte** 32
 
 Verträge
 
@@ -4745,25 +4773,25 @@ Verträge
 - – völkerrechtliche 140, 141, 141*a,* 147, 166, 184, 189, 190
 - – zwischen Kantonen 48, 48*a*, 172, 186, 189
 
-Vertretung der Schweiz nach aussen 184
+**Vertretung** der Schweiz nach aussen 184
 
-Vertrieb von Kriegsmaterial 107
+**Vertrieb** von Kriegsmaterial 107
 
-Verursacher von Umwelteinwirkungen 74
+**Verursacher** von Umwelteinwirkungen 74
 
-Verurteilung 32
+**Verurteilung** 32
 
-Verwahrung 123*a*
+**Verwahrung** 123*a*
 
-Verwaisung 41
+**Verwaisung** 41
 
-Verwaltungsaufgaben 178
+**Verwaltungsaufgaben** 178
 
-Verwaltungsinstanzen 29
+**Verwaltungsinstanzen** 29
 
-Verwirklichung der Grundrechte, 35
+**Verwirklichung** der Grundrechte, 35
 
-Verwitwung 41
+**Verwitwung** 41
 
 Vielfalt
 
@@ -4771,13 +4799,13 @@ Vielfalt
 - – kulturelle und sprachliche 69
 - – genetische 120
 
-Vögel 79
+**Vögel** 79
 
-Volk (Präambel)
+**Volk** (Präambel)
 
-Volk und Stände 136–142
+**Volk und Stände** 136–142
 
-Völkerrecht 5, 139, 141*a*, 189, 190, 193, 194
+**Völkerrecht** 5, 139, 141*a*, 189, 190, 193, 194
 
 Volksabstimmungen
 
@@ -4792,30 +4820,30 @@ Volksinitiative
 - – allgemein 136, 138, 139, 142, 156, 173
 - – mit Gegenentwurf 139, 139*b*, Ziff. II
 
-Volksmehr 139, 139*b*, 142
+**Volksmehr** 139, 139*b*, 142
 
 Vollzug
 
 - – allgemein 46, 182
 - – grundlegende Bestimmungen über den 164
 
-Voranschlag 126, 156, 167, 183
+**Voranschlag** 126,156,167, 183
 
-Vorrang des Bundesrechts 49
+**Vorrang** des Bundesrechts 49
 
-Vorsitz des National- und des Ständerats 152
+**Vorsitz** des National- und des Ständerats 152
 
-Vorsorge, berufliche 111, 113, 196 Ziff. 11
+**Vorsorge**, berufliche 111, 113, 196 Ziff. 11
 
-Vorsorgeeinrichtung 113
+**Vorsorgeeinrichtung** 113
 
 ### W
 
-Waadt 1
+**Waadt** 1
 
-Waffen 107
+**Waffen** 107
 
-Waffenzubehör 107
+**Waffenzubehör** 107
 
 Wahlen
 
@@ -4825,47 +4853,47 @@ Wahlen
 - – durch den Bundesrat 187
 - – durch die Bundesversammlung 157, 168
 
-Wählbarkeit in Bundesbehörden 143
+**Wählbarkeit** in Bundesbehörden 143
 
-Wahlkreis 149
+**Wahlkreis** 149
 
-Währungspolitik 99
+**Währungspolitik** 99
 
-Währungsreserven 99
+**Währungsreserven** 99
 
-Währungswesen 99
+**Währungswesen** 99
 
-Wald 77
+**Wald** 77
 
-Wallis 1
+**Wallis** 1
 
-Wanderwege 88
+**Wanderwege** 88
 
-Wanderwegnetze 88
+**Wanderwegnetze** 88
 
-Warenverkehr, grenzüberschreitender 133
+**Warenverkehr**, grenzüberschreitender 133
 
-Wartefrist 39
+**Wartefrist** 39
 
 Wasser 76
 
-Wasserbau 76
+**Wasserbau** 76
 
-Wasserkreislauf 76
+**Wasserkreislauf** 76
 
-Wasserzins 76
+**Wasserzins** 76
 
-Wasser, gebrannte 105, 131
+**Wasser,** gebrannte 105, 131
 
-Wehrpflichtersatz 59
+**Wehrpflichtersatz** 59
 
-Weiterbildung 64*a*
+**Weiterbildung** 64*a*
 
-Weltanschauung 15
+**Weltanschauung** 15
 
-Werke, öffentliche 81
+**Werke**, öffentliche 81
 
-Wertpapiere 132
+**Wertpapiere** 132
 
 Wettbewerb
 
@@ -4873,105 +4901,105 @@ Wettbewerb
 - – unlauterer 96, 97
 - – Beschränkungen 96
 
-Wettbewerbsfähigkeit, steuerliche 135
+**Wettbewerbsfähigkeit**, steuerliche 135
 
-Wettbewerbspolitik 96
+**Wettbewerbspolitik** 96
 
-Wetten 106
+**Wetten** 106
 
-Wiedereinbürgerung 38
+**Wiedereinbürgerung** 38
 
 Wiederwahl
 
 - – von Ratspräsidenten 152
 - – des Bundespräsidenten 176
 
-Willensbildung
+**Willensbildung**
 
 - – politische 34, 137
 - – des Bundes 45
 
-Willkürverbot 9
+**Willkürverbot** 9
 
-Wirksamkeit der Massnahmen 170
+**Wirksamkeit** der Massnahmen 170
 
 Wirtschaft
 
 - – Zuständigkeiten des Bundes 94–107
 - – Statistik 65
 
-Wirtschaftsfreiheit 27, 94, 100, 101, 102, 103, 104, 196 Ziff. 7
+**Wirtschaftsfreiheit** 27, 94, 100, 101, 102, 103, 104, 196 Ziff. 7
 
-Wirtschaftslage 126
+**Wirtschaftslage** 126
 
-Wirtschaftsordnung 94
+**Wirtschaftsordnung** 94
 
-Wirtschaftsraum 95
+**Wirtschaftsraum** 95
 
-Wirtschaftsverbände 97
+**Wirtschaftsverbände** 97
 
-Wirtschaftszweige 103, 196 Ziff. 7
+**Wirtschaftszweige** 103, 196 Ziff. 7
 
-Wissenschaftsfreiheit 20
+**Wissenschaftsfreiheit** 20
 
-Wohl (Präambel)
+**Wohl** (Präambel)
 
-Wohlfahrt 2, 54, 94
+**Wohlfahrt** 2, 54, 94
 
-Wohnbauförderung 108
+**Wohnbauförderung** 108
 
-Wohneigentumsförderung 108
+**Wohneigentumsförderung** 108
 
-Wohnen 108–109
+**Wohnen** 108–109
 
-Wohnkanton 115
+**Wohnkanton** 115
 
-Wohnkosten 108
+**Wohnkosten** 108
 
-Wohnsitz 39
+**Wohnsitz** 39
 
-Wohnung 41
+**Wohnung** 41
 
-Wohnungsbau 108
+**Wohnungsbau** 108
 
-Wohnungssuchende 41
+**Wohnungssuchende** 41
 
-Würde 7, 118*b*, 120
+**Würde** 7, 118*b*, 120
 
 ### Z
 
-Zensur 17
+**Zensur** 17
 
-Zentralbank 99
+**Zentralbank** 99
 
-Zivilklage 30
+**Zivilklage** 30
 
-Zivilprozessrecht 122
+**Zivilprozessrecht** 122
 
-Zivilrecht 122
+**Zivilrecht** 122
 
-Zivilschutz 61
+**Zivilschutz** 61
 
-Zölle 133
+**Zölle** 133
 
-Zug 1
+**Zug** 1
 
 Zugang
 
 - – zu privatwirtschaftlicher Erwerbstätigkeit 27
 
-Zürich 1
+**Zürich** 1
 
 Zusammenarbeit
 
 - – von Bund und Kantonen 44–49, 135, 172, 185
 - – von Bund und Kantonen in der Raumplanung 75
 
-Zusammenhalt des Landes 2
+**Zusammenhalt** des Landes 2
 
-Zusammenwirken von Bund und Kantonen 44–49
+**Zusammenwirken** von Bund und Kantonen 44–49
 
-Zuschlag zur Verbrauchssteuer auf Treibstoffen 86, 131
+**Zuschlag** zur Verbrauchssteuer auf Treibstoffen 86, 131
 
 Zuständigkeiten
 
@@ -4981,16 +5009,14 @@ Zuständigkeiten
 - – des Bundesgerichts 189
 - – der Kantone gegenüber Ausland 56
 
-Zuständigkeitskonflikte oberster Bundesbehörden 157, 173
+**Zuständigkeitskonflikte** oberster Bundesbehörden 157, 173
 
-Zustimmung des Volkes 51
+**Zustimmung** des Volkes 51
 
-Zuwanderung 121*a,* 197 Ziff. 11
+**Zuwanderung** 121*a,* 197 Ziff. 11
 
-Zweck 2
+**Zweck** 2
 
-Zweikammersystem 148
+**Zweikammersystem** 148
 
-Zweitwohnungen 75*b*, 197 Ziff. 9
-
-## Inhaltsverzeichnis
+**Zweitwohnungen** 75*b*, 197 Ziff. 9

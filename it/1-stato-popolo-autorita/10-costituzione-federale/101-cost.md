@@ -3,19 +3,19 @@ sr: "101"
 title: "Costituzione federale della Confederazione Svizzera del 18 aprile 1999"
 short: "Cost."
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20200101/it"
-version_date: "2020-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20210101/it"
+version_date: "2021-01-01"
 type: "Decreti federali che sottostanno a referendum obbligatorio"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
-source_format: "doc"
+source_format: "xml"
 ---
 
-# Costituzione federale <br>della Confederazione Svizzera
+# Costituzione federale della Confederazione Svizzera
 
-del 18 aprile 1999 (Stato 1° gennaio 2020)
+del 18 aprile 1999 (Stato 1° gennaio 2021)
 
-## Preambolo
+**Preambolo**
 
 In nome di Dio Onnipotente,
 
@@ -31,9 +31,9 @@ Coscienti delle acquisizioni comuni nonché delle loro responsabilità verso le 
 
 Consci che libero è soltanto chi usa della sua libertà e che la forza di un popolo si commisura al benessere dei più deboli dei suoi membri,
 
-*si sono dati la presente Costituzione*[^preambolo-1]:
+*si sono dati la presente Costituzione*[^preamble-1]:
 
-[^preambolo-1]: Accettata nella votazione popolare del 18 apr. 1999 (DF del 18 dic. 1998, DCF dell’11 ago. 1999 – RU 1999 2556; FF 1997 I 1, 1999 151 4968).
+[^preamble-1]: Accettata nella [votazione popolare del 18 apr. 1999](http://www.admin.ch/ch/i/pore/va/19990418/index.html)(DF del 18 dic. 1998, DCF dell’11 ago. 1999 – [RU **1999** 2556](https://fedlex.data.admin.ch/eli/oc/1999/404); [FF **1997** I 1](https://fedlex.data.admin.ch/eli/fga/1997/1_1_1_1), **1999** 151 [4968](https://fedlex.data.admin.ch/eli/fga/1999/1_5986_5306_4968)).
 
 ## Titolo primo: Disposizioni generali
 
@@ -69,11 +69,11 @@ Le lingue nazionali sono il tedesco, il francese, l’italiano e il romancio.
 
 <sup>4</sup> La Confederazione e i Cantoni rispettano il diritto internazionale.
 
-### Art. 5*a*[^art_5asussidiariet-1] Sussidiarietà
+### Art. 5*a*[^art_5a-1] Sussidiarietà
 
 Nell’assegnazione e nell’adempimento dei compiti statali va osservato il principio della sussidiarietà.
 
-[^art_5asussidiariet-1]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
+[^art_5a-1]: Accettato nella [votazione popolare del 28 nov. 2004](http://www.admin.ch/ch/i/pore/va/20041128/index.html), in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – [RU **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2065](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 5745](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 849](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
 ### Art. 6 Responsabilità individuale e sociale
 
@@ -229,11 +229,11 @@ La libertà dell’arte è garantita.
 
 <sup>3</sup> Chi non dispone dei mezzi necessari ha diritto alla gratuità della procedura se la sua causa non sembra priva di probabilità di successo. Ha inoltre diritto al patrocinio gratuito qualora la presenza di un legale sia necessaria per tutelare i suoi diritti.
 
-#### Art. 29*a*[^art_29agaranzia-1] Garanzia della via giudiziaria
+#### Art. 29*a*[^art_29a-1] Garanzia della via giudiziaria
 
 Nelle controversie giuridiche ognuno ha diritto al giudizio da parte di un’autorità giudiziaria. In casi eccezionali, la Confederazione e i Cantoni possono escludere per legge la via giudiziaria.
 
-[^art_29agaranzia-1]: Accettato nella votazione popolare del 12 mar. 2000, in vigore dal 1° gen. 2007 (DF dell’8 ott. 1999, DCF del 17 mag. 2000, DF del 8 mar. 2005 – RU 2002 3148, 2006 1059; FF 1997 I 1, 1999 7454, 2000 2656, 2001 3764).
+[^art_29a-1]: Accettato nella [votazione popolare del 12 mar. 2000](http://www.admin.ch/ch/i/pore/va/20000312/index.html), in vigore dal 1° gen. 2007 (DF dell’8 ott. 1999, DCF del 17 mag. 2000, DF del 8 mar. 2005 – [RU **2002** 3148](https://fedlex.data.admin.ch/eli/oc/2002/467), [**2006** 1059](https://fedlex.data.admin.ch/eli/oc/2006/185); [FF **1997** I 1](https://fedlex.data.admin.ch/eli/fga/1997/1_1_1_1), [**1999** 7454](https://fedlex.data.admin.ch/eli/fga/1999/1_8633_7831_7454), [**2000** 2656](https://fedlex.data.admin.ch/eli/fga/2000/615), [**2001** 3764](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
 #### Art. 30 Procedura giudiziaria
 
@@ -308,9 +308,9 @@ Nelle controversie giuridiche ognuno ha diritto al giudizio da parte di un’aut
 <sup>3</sup> Essa agevola la naturalizzazione:
 
 - a. degli stranieri della terza generazione;
-- b. dei fanciulli apolidi.[^art_38acquisizione-1]
+- b. dei fanciulli apolidi.[^art_38-1]
 
-[^art_38acquisizione-1]: Accettato nella votazione popolare del 12 feb. 2017, in vigore dal 12 feb. 2017 (DF del 30 set. 2016, DCF del 13 apr. 2017– RU 2017 2643; FF 2015 717 1201, 2017 2821).
+[^art_38-1]: Accettato nella [votazione popolare del 12 feb. 2017](http://www.admin.ch/ch/i/pore/va/20170212/index.html), in vigore dal 12 feb. 2017 (DF del 30 set. 2016, DCF del 13 apr. 2017– [RU **2017** 2643](https://fedlex.data.admin.ch/eli/oc/2017/259); [FF **2015** 717](https://fedlex.data.admin.ch/eli/fga/2015/62)[1201](https://fedlex.data.admin.ch/eli/fga/2015/132), [**2017** 2821](https://fedlex.data.admin.ch/eli/fga/2017/657)).
 
 #### Art. 39 Esercizio dei diritti politici
 
@@ -358,15 +358,15 @@ Nelle controversie giuridiche ognuno ha diritto al giudizio da parte di un’aut
 
 <sup>1</sup> La Confederazione adempie i compiti che le sono assegnati dalla Costituzione.
 
-<sup>2</sup> …[^art_42compiti-1]
+<sup>2</sup> …[^art_42-1]
 
-[^art_42compiti-1]: Abrogato nella votazione popolare del 28 nov. 2004, con effetto dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
+[^art_42-1]: Abrogato nella [votazione popolare del 28 nov. 2004](http://www.admin.ch/ch/i/pore/va/20041128/index.html), con effetto dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – [RU **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2065](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 5745](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 849](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
 ##### Art. 43 Compiti dei Cantoni
 
 I Cantoni determinano quali compiti essi adempiono nell’ambito delle loro competenze.
 
-##### Art. 43*a*[^art_43aprincipi-1] Principi per l’assegnazione e l’esecuzione dei compiti statali
+##### Art. 43*a*[^art_43a-1] Principi per l’assegnazione e l’esecuzione dei compiti statali
 
 <sup>1</sup> La Confederazione assume unicamente i compiti che superano la capacità dei Cantoni o che esigono un disciplinamento uniforme da parte sua.
 
@@ -378,7 +378,7 @@ I Cantoni determinano quali compiti essi adempiono nell’ambito delle loro comp
 
 <sup>5</sup> I compiti statali devono essere eseguiti in modo economicamente razionale e adeguato ai bisogni.
 
-[^art_43aprincipi-1]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
+[^art_43a-1]: Accettato nella [votazione popolare del 28 nov. 2004](http://www.admin.ch/ch/i/pore/va/20041128/index.html), in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – [RU **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2065](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 5745](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 849](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
 #### Sezione 2: Collaborazione fra Confederazione e Cantoni
 
@@ -388,9 +388,9 @@ I Cantoni determinano quali compiti essi adempiono nell’ambito delle loro comp
 
 <sup>2</sup> Si devono rispetto e sostegno. Si prestano assistenza amministrativa e giudiziaria.
 
-<sup>3</sup> Le controversie tra i Cantoni o tra i Comuni[^art_44principi-1] e la Confederazione vanno composte per quanto possibile con il negoziato e la mediazione.
+<sup>3</sup> Le controversie tra i Cantoni o tra i Comuni[^art_44-1] e la Confederazione vanno composte per quanto possibile con il negoziato e la mediazione.
 
-[^art_44principi-1]: Nel testo francese «cantons» e nel testo tedesco «Kantonen».
+[^art_44-1]: Nel testo francese «cantons» e nel testo tedesco «Kantonen».
 
 ##### Art. 45 Partecipazione al processo decisionale della Confederazione
 
@@ -402,20 +402,20 @@ I Cantoni determinano quali compiti essi adempiono nell’ambito delle loro comp
 
 <sup>1</sup> I Cantoni attuano il diritto federale secondo quanto previsto dalla Costituzione e dalla legge.
 
-<sup>2</sup> Per l’attuazione del diritto federale la Confederazione e i Cantoni possono concordare determinati obiettivi, nonché programmi cantonali sostenuti finanziariamente dalla Confederazione.[^art_46attuazione-1]
+<sup>2</sup> Per l’attuazione del diritto federale la Confederazione e i Cantoni possono concordare determinati obiettivi, nonché programmi cantonali sostenuti finanziariamente dalla Confederazione.[^art_46-1]
 
-<sup>3</sup> La Confederazione lascia ai Cantoni la massima libertà d’azione possibile e tiene conto delle loro particolarità.[^art_46attuazione-2]
+<sup>3</sup> La Confederazione lascia ai Cantoni la massima libertà d’azione possibile e tiene conto delle loro particolarità.[^art_46-2]
 
-[^art_46attuazione-1]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
-[^art_46attuazione-2]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
+[^art_46-1]: Accettato nella [votazione popolare del 28 nov. 2004](http://www.admin.ch/ch/i/pore/va/20041128/index.html), in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – [RU **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2065](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 5745](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 849](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^art_46-2]: Accettato nella [votazione popolare del 28 nov. 2004](http://www.admin.ch/ch/i/pore/va/20041128/index.html), in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – [RU **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2065](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 5745](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 849](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
 ##### Art. 47 Autonomia dei Cantoni
 
 <sup>1</sup> La Confederazione salvaguarda l’autonomia dei Cantoni.
 
-<sup>2</sup> Lascia ai Cantoni sufficienti compiti propri e rispetta la loro autonomia organizzativa. Lascia ai Cantoni anche sufficienti fonti di finanziamento e contribuisce a fare in modo ch’essi dispongano dei mezzi finanziari necessari per adempiere i loro compiti.[^art_47autonomia-1]
+<sup>2</sup> Lascia ai Cantoni sufficienti compiti propri e rispetta la loro autonomia organizzativa. Lascia ai Cantoni anche sufficienti fonti di finanziamento e contribuisce a fare in modo ch’essi dispongano dei mezzi finanziari necessari per adempiere i loro compiti.[^art_47-1]
 
-[^art_47autonomia-1]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
+[^art_47-1]: Accettato nella [votazione popolare del 28 nov. 2004](http://www.admin.ch/ch/i/pore/va/20041128/index.html), in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – [RU **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2065](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 5745](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 849](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
 ##### Art. 48 Trattati intercantonali
 
@@ -428,20 +428,20 @@ I Cantoni determinano quali compiti essi adempiono nell’ambito delle loro comp
 <sup>4</sup> Mediante trattato intercantonale i Cantoni possono autorizzare organi intercantonali a emanare disposizioni contenenti norme di diritto per l’attuazione di un trattato intercantonale, a condizione che il trattato autorizzante:
 
 - a. sia stato approvato secondo la stessa procedura applicabile alle leggi;
-- b. stabilisca le linee direttrici di queste disposizioni.[^art_48trattati-1]
+- b. stabilisca le linee direttrici di queste disposizioni.[^art_48-1]
 
-<sup>5</sup> I Cantoni rispettano il diritto intercantonale.[^art_48trattati-2]
+<sup>5</sup> I Cantoni rispettano il diritto intercantonale.[^art_48-2]
 
-[^art_48trattati-1]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
-[^art_48trattati-2]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
+[^art_48-1]: Accettato nella [votazione popolare del 28 nov. 2004](http://www.admin.ch/ch/i/pore/va/20041128/index.html), in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – [RU **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2065](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 5745](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 849](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^art_48-2]: Accettato nella [votazione popolare del 28 nov. 2004](http://www.admin.ch/ch/i/pore/va/20041128/index.html), in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – [RU **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2065](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 5745](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 849](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
-##### Art. 48*a*[^art_48aobbligatoriet-1] Obbligatorietà generale e obbligo di partecipazione
+##### Art. 48*a*[^art_48a-1] Obbligatorietà generale e obbligo di partecipazione
 
 <sup>1</sup> Su domanda dei Cantoni interessati, la Confederazione può dichiarare di obbligatorietà generale i trattati intercantonali conclusi nei settori seguenti o obbligare determinati Cantoni a parteciparvi:
 
 - a. esecuzione di pene e misure;
-- b. [^art_48aobbligatoriet-2] scuola, relativamente agli ambiti di cui all’articolo 62 capoverso 4;
-- c. [^art_48aobbligatoriet-3] scuole universitarie cantonali;
+- b.[^art_48a-2] scuola, relativamente agli ambiti di cui all’articolo 62 capoverso 4;
+- c.[^art_48a-3] scuole universitarie cantonali;
 - d. istituzioni culturali d’importanza sovraregionale;
 - e. gestione dei rifiuti;
 - f. depurazione delle acque;
@@ -453,9 +453,9 @@ I Cantoni determinano quali compiti essi adempiono nell’ambito delle loro comp
 
 <sup>3</sup> La legge definisce le condizioni per il conferimento dell’obbligatorietà generale e per l’obbligo di partecipazione e disciplina la procedura.
 
-[^art_48aobbligatoriet-1]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
-[^art_48aobbligatoriet-2]: Accettato nella votazione popolare del 21 mag. 2006, in vigore dal 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
-[^art_48aobbligatoriet-3]: Accettato nella votazione popolare del 21 mag. 2006, in vigore dal 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
+[^art_48a-1]: Accettato nella [votazione popolare del 28 nov. 2004](http://www.admin.ch/ch/i/pore/va/20041128/index.html), in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – [RU **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2065](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 5745](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 849](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^art_48a-2]: Accettato nella [votazione popolare del 21 mag. 2006](http://www.admin.ch/ch/i/pore/va/20060521/index.html), in vigore dal 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – [RU **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [FF **2005** 4893](https://fedlex.data.admin.ch/eli/fga/2005/860)[4957](https://fedlex.data.admin.ch/eli/fga/2005/862)[6457](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6177](https://fedlex.data.admin.ch/eli/fga/2006/818)).
+[^art_48a-3]: Accettato nella [votazione popolare del 21 mag. 2006](http://www.admin.ch/ch/i/pore/va/20060521/index.html), in vigore dal 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – [RU **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [FF **2005** 4893](https://fedlex.data.admin.ch/eli/fga/2005/860)[4957](https://fedlex.data.admin.ch/eli/fga/2005/862)[6457](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6177](https://fedlex.data.admin.ch/eli/fga/2006/818)).
 
 ##### Art. 49 Preminenza e rispetto del diritto federale
 
@@ -539,9 +539,9 @@ I Cantoni determinano quali compiti essi adempiono nell’ambito delle loro comp
 
 <sup>2</sup> L’esercito serve a prevenire la guerra e contribuisce a preservare la pace; difende il Paese e ne protegge la popolazione. Sostiene le autorità civili nel far fronte a gravi minacce per la sicurezza interna e ad altre situazioni straordinarie. La legge può prevedere altri compiti.
 
-<sup>3</sup> Soltanto la Confederazione ha il potere di disporre dell’esercito.[^art_58esercito-1]
+<sup>3</sup> Soltanto la Confederazione ha il potere di disporre dell’esercito.[^art_58-1]
 
-[^art_58esercito-1]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
+[^art_58-1]: Accettato nella [votazione popolare del 28 nov. 2004](http://www.admin.ch/ch/i/pore/va/20041128/index.html), in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – [RU **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2065](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 5745](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 849](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
 ##### Art. 59 Servizio militare e servizio sostitutivo
 
@@ -559,11 +559,11 @@ I Cantoni determinano quali compiti essi adempiono nell’ambito delle loro comp
 
 <sup>1</sup> La legislazione militare nonché l’organizzazione, l’istruzione e l’equipaggiamento dell’esercito competono alla Confederazione.
 
-<sup>2</sup> …[^art_60organizzazione-1]
+<sup>2</sup> …[^art_60-1]
 
 <sup>3</sup> La Confederazione può, contro equa indennità, assumere in proprio installazioni militari cantonali.
 
-[^art_60organizzazione-1]: Abrogato nella votazione popolare del 28 nov. 2004, con effetto dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
+[^art_60-1]: Abrogato nella [votazione popolare del 28 nov. 2004](http://www.admin.ch/ch/i/pore/va/20041128/index.html), con effetto dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – [RU **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2065](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 5745](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 849](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
 ##### Art. 61 Protezione civile
 
@@ -579,7 +579,7 @@ I Cantoni determinano quali compiti essi adempiono nell’ambito delle loro comp
 
 #### Sezione 3: Formazione, ricerca e cultura
 
-##### Art. 61*a*[^art_61aspazio-1] Spazio formativo svizzero
+##### Art. 61*a*[^art_61a-1] Spazio formativo svizzero
 
 <sup>1</sup> La Confederazione e i Cantoni provvedono insieme nell’ambito delle rispettive competenze a un’elevata qualità e permeabilità dello spazio formativo svizzero.
 
@@ -587,37 +587,37 @@ I Cantoni determinano quali compiti essi adempiono nell’ambito delle loro comp
 
 <sup>3</sup> Nell’adempimento dei loro compiti, la Confederazione e i Cantoni s’impegnano altresì affinché le vie della formazione generale e quelle della formazione professionale trovino un riconoscimento equivalente nella società.
 
-[^art_61aspazio-1]: Accettato nella votazione popolare del 21 mag. 2006, in vigore dal 21 mag. 2006 (FF del 16 dic. 2005, Dec. presidenziale del 27 lug. 2006 – RU 2006 3033; FF 2005 4893 4957 6457, 2006 6457). * Con disposizione transitoria.
+[^art_61a-1]: Accettato nella votazione popolare del 21 mag. 2006, in vigore dal 21 mag. 2006 (FF del 16 dic. 2005, Dec. presidenziale del 27 lug. 2006 – RU **2006** 3033; FF **2005** 4893 4957 6457, **2006** 6457). <sup>*</sup> Con disposizione transitoria.
 
-##### Art. 62 Scuola*
+##### Art. 62 Scuola<sup>*</sup>
 
 <sup>1</sup> Il settore scolastico compete ai Cantoni.
 
-<sup>2</sup> I Cantoni provvedono a una sufficiente istruzione scolastica di base, accessibile a tutti i giovani. L’istruzione di base è obbligatoria e sottostà alla direzione o vigilanza dello Stato. Nelle scuole pubbliche è gratuita.[^art_62scuola-1]
+<sup>2</sup> I Cantoni provvedono a una sufficiente istruzione scolastica di base, accessibile a tutti i giovani. L’istruzione di base è obbligatoria e sottostà alla direzione o vigilanza dello Stato. Nelle scuole pubbliche è gratuita.[^art_62-1]
 
-<sup>3</sup> I Cantoni provvedono altresì a una sufficiente istruzione scolastica speciale per tutti i fanciulli e giovani disabili, fino al massimo al compimento del ventesimo anno di età.[^art_62scuola-2]
+<sup>3</sup> I Cantoni provvedono altresì a una sufficiente istruzione scolastica speciale per tutti i fanciulli e giovani disabili, fino al massimo al compimento del ventesimo anno di età.[^art_62-2]
 
-<sup>4</sup> Se gli sforzi di coordinamento non sfociano in un’armonizzazione del settore scolastico per quanto riguarda l’età d’inizio della scolarità e la scuola dell’obbligo, la durata e gli obiettivi delle fasi della formazione e il passaggio dall’una all’altra fase, nonché il riconoscimento dei diplomi, la Confederazione emana le norme necessarie.[^art_62scuola-3]
+<sup>4</sup> Se gli sforzi di coordinamento non sfociano in un’armonizzazione del settore scolastico per quanto riguarda l’età d’inizio della scolarità e la scuola dell’obbligo, la durata e gli obiettivi delle fasi della formazione e il passaggio dall’una all’altra fase, nonché il riconoscimento dei diplomi, la Confederazione emana le norme necessarie.[^art_62-3]
 
-<sup>5</sup> La Confederazione disciplina l’inizio dell’anno scolastico.[^art_62scuola-4]
+<sup>5</sup> La Confederazione disciplina l’inizio dell’anno scolastico.[^art_62-4]
 
-<sup>6</sup> È attribuita particolare importanza alla partecipazione dei Cantoni all’elaborazione degli atti legislativi federali che concernono le loro competenze.[^art_62scuola-5]
+<sup>6</sup> È attribuita particolare importanza alla partecipazione dei Cantoni all’elaborazione degli atti legislativi federali che concernono le loro competenze.[^art_62-5]
 
-[^art_62scuola-1]: Accettato nella votazione popolare del 21 mag. 2006, in vigore dal 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
-[^art_62scuola-2]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
-[^art_62scuola-3]: Accettato nella votazione popolare del 21 mag. 2006, in vigore dal 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
-[^art_62scuola-4]: Accettato nella votazione popolare del 21 mag. 2006, in vigore dal 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
-[^art_62scuola-5]: Accettato nella votazione popolare del 21 mag. 2006, in vigore dal 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
+[^art_62-1]: Accettato nella [votazione popolare del 21 mag. 2006](http://www.admin.ch/ch/i/pore/va/20060521/index.html), in vigore dal 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – [RU **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [FF **2005** 4893](https://fedlex.data.admin.ch/eli/fga/2005/860)[4957](https://fedlex.data.admin.ch/eli/fga/2005/862)[6457](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6177](https://fedlex.data.admin.ch/eli/fga/2006/818)).
+[^art_62-2]: Accettato nella [votazione popolare del 28 nov. 2004](http://www.admin.ch/ch/i/pore/va/20041128/index.html), in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – [RU **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2065](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 5745](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 849](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^art_62-3]: Accettato nella [votazione popolare del 21 mag. 2006](http://www.admin.ch/ch/i/pore/va/20060521/index.html), in vigore dal 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – [RU **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [FF **2005** 4893](https://fedlex.data.admin.ch/eli/fga/2005/860)[4957](https://fedlex.data.admin.ch/eli/fga/2005/862)[6457](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6177](https://fedlex.data.admin.ch/eli/fga/2006/818)).
+[^art_62-4]: Accettato nella [votazione popolare del 21 mag. 2006](http://www.admin.ch/ch/i/pore/va/20060521/index.html), in vigore dal 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – [RU **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [FF **2005** 4893](https://fedlex.data.admin.ch/eli/fga/2005/860)[4957](https://fedlex.data.admin.ch/eli/fga/2005/862)[6457](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6177](https://fedlex.data.admin.ch/eli/fga/2006/818)).
+[^art_62-5]: Accettato nella [votazione popolare del 21 mag. 2006](http://www.admin.ch/ch/i/pore/va/20060521/index.html), in vigore dal 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – [RU **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [FF **2005** 4893](https://fedlex.data.admin.ch/eli/fga/2005/860)[4957](https://fedlex.data.admin.ch/eli/fga/2005/862)[6457](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6177](https://fedlex.data.admin.ch/eli/fga/2006/818)).
 
-##### Art. 63[^art_63formazione-1] Formazione professionale
+##### Art. 63[^art_63-1] Formazione professionale
 
 <sup>1</sup> La Confederazione emana prescrizioni in materia di formazione professionale.
 
 <sup>2</sup> In questo settore, promuove la diversità e la permeabilità dell’offerta.
 
-[^art_63formazione-1]: Accettato nella votazione popolare del 21 mag. 2006, in vigore dal 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
+[^art_63-1]: Accettato nella [votazione popolare del 21 mag. 2006](http://www.admin.ch/ch/i/pore/va/20060521/index.html), in vigore dal 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – [RU **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [FF **2005** 4893](https://fedlex.data.admin.ch/eli/fga/2005/860)[4957](https://fedlex.data.admin.ch/eli/fga/2005/862)[6457](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6177](https://fedlex.data.admin.ch/eli/fga/2006/818)).
 
-##### Art. 63*a*[^art_63ascuole-1] Scuole universitarie
+##### Art. 63*a*[^art_63a-1] Scuole universitarie
 
 <sup>1</sup> La Confederazione gestisce i politecnici federali. Può istituire, rilevare o gestire altre scuole universitarie e altri istituti accademici.
 
@@ -629,20 +629,20 @@ I Cantoni determinano quali compiti essi adempiono nell’ambito delle loro comp
 
 <sup>5</sup> Se la Confederazione e i Cantoni non raggiungono gli obiettivi comuni mediante il coordinamento, la Confederazione emana prescrizioni sulle fasi degli studi e sul passaggio dall’una all’altra fase, sul perfezionamento, nonché sul riconoscimento di istituti e diplomi. La Confederazione può inoltre vincolare il sostegno alle scuole universitarie a principi di finanziamento unitari e subordinarlo alla ripartizione dei compiti tra le scuole universitarie in settori con costi particolarmente onerosi.
 
-[^art_63ascuole-1]: Accettato nella votazione popolare del 21 mag. 2006, in vigore dal 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
+[^art_63a-1]: Accettato nella [votazione popolare del 21 mag. 2006](http://www.admin.ch/ch/i/pore/va/20060521/index.html), in vigore dal 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – [RU **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [FF **2005** 4893](https://fedlex.data.admin.ch/eli/fga/2005/860)[4957](https://fedlex.data.admin.ch/eli/fga/2005/862)[6457](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6177](https://fedlex.data.admin.ch/eli/fga/2006/818)).
 
 ##### Art. 64 Ricerca
 
-<sup>1</sup> La Confederazione promuove la ricerca scientifica e l’innovazione.[^art_64ricerca-1]
+<sup>1</sup> La Confederazione promuove la ricerca scientifica e l’innovazione.[^art_64-1]
 
-<sup>2</sup> Può subordinare il suo sostegno in particolare all’assicurazione della qualità e al coordinamento.[^art_64ricerca-2]
+<sup>2</sup> Può subordinare il suo sostegno in particolare all’assicurazione della qualità e al coordinamento.[^art_64-2]
 
 <sup>3</sup> Può istituire, assumere in proprio o gestire centri di ricerca.
 
-[^art_64ricerca-1]: Accettato nella votazione popolare del 21 mag. 2006, in vigore dal 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
-[^art_64ricerca-2]: Accettato nella votazione popolare del 21 mag. 2006, in vigore dal 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
+[^art_64-1]: Accettato nella [votazione popolare del 21 mag. 2006](http://www.admin.ch/ch/i/pore/va/20060521/index.html), in vigore dal 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – [RU **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [FF **2005** 4893](https://fedlex.data.admin.ch/eli/fga/2005/860)[4957](https://fedlex.data.admin.ch/eli/fga/2005/862)[6457](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6177](https://fedlex.data.admin.ch/eli/fga/2006/818)).
+[^art_64-2]: Accettato nella [votazione popolare del 21 mag. 2006](http://www.admin.ch/ch/i/pore/va/20060521/index.html), in vigore dal 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – [RU **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [FF **2005** 4893](https://fedlex.data.admin.ch/eli/fga/2005/860)[4957](https://fedlex.data.admin.ch/eli/fga/2005/862)[6457](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6177](https://fedlex.data.admin.ch/eli/fga/2006/818)).
 
-##### Art. 64*a*[^art_64aperfezionamento-1] Perfezionamento
+##### Art. 64*a*[^art_64a-1] Perfezionamento
 
 <sup>1</sup> La Confederazione stabilisce principi in materia di perfezionamento.
 
@@ -650,35 +650,35 @@ I Cantoni determinano quali compiti essi adempiono nell’ambito delle loro comp
 
 <sup>3</sup> La legge ne determina i settori e i criteri.
 
-[^art_64aperfezionamento-1]: Accettato nella votazione popolare del 21 mag. 2006, in vigore dal 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
+[^art_64a-1]: Accettato nella [votazione popolare del 21 mag. 2006](http://www.admin.ch/ch/i/pore/va/20060521/index.html), in vigore dal 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – [RU **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [FF **2005** 4893](https://fedlex.data.admin.ch/eli/fga/2005/860)[4957](https://fedlex.data.admin.ch/eli/fga/2005/862)[6457](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6177](https://fedlex.data.admin.ch/eli/fga/2006/818)).
 
 ##### Art. 65 Statistica
 
-<sup>1</sup> La Confederazione rileva i dati statistici necessari sullo stato e l’evoluzione della popolazione, dell’economia, della società, della formazione, della ricerca, del territorio e dell’ambiente in Svizzera.[^art_65statistica-1]
+<sup>1</sup> La Confederazione rileva i dati statistici necessari sullo stato e l’evoluzione della popolazione, dell’economia, della società, della formazione, della ricerca, del territorio e dell’ambiente in Svizzera.[^art_65-1]
 
 <sup>2</sup> Può emanare prescrizioni sull’armonizzazione e la gestione di registri ufficiali per contenere quanto possibile l’onere dei rilevamenti.
 
-[^art_65statistica-1]: Accettato nella votazione popolare del 21 mag. 2006, in vigore dal 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
+[^art_65-1]: Accettato nella [votazione popolare del 21 mag. 2006](http://www.admin.ch/ch/i/pore/va/20060521/index.html), in vigore dal 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – [RU **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [FF **2005** 4893](https://fedlex.data.admin.ch/eli/fga/2005/860)[4957](https://fedlex.data.admin.ch/eli/fga/2005/862)[6457](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6177](https://fedlex.data.admin.ch/eli/fga/2006/818)).
 
-##### Art. 66 Sussidi all’istruzione[^art_66sussidi-1]
+##### Art. 66 Sussidi all’istruzione[^art_66-1]
 
-<sup>1</sup> La Confederazione può sussidiare i Cantoni per le loro spese in materia di sussidi all’istruzione concessi a studenti di scuole universitarie e di altri istituti superiori. Può promuovere l’armonizzazione intercantonale dei sussidi e stabilire principi per la loro concessione.[^art_66sussidi-2]
+<sup>1</sup> La Confederazione può sussidiare i Cantoni per le loro spese in materia di sussidi all’istruzione concessi a studenti di scuole universitarie e di altri istituti superiori. Può promuovere l’armonizzazione intercantonale dei sussidi e stabilire principi per la loro concessione.[^art_66-2]
 
 <sup>2</sup> A complemento delle misure cantonali, nel rispetto dell’autonomia cantonale nel campo scolastico, può inoltre prendere propri provvedimenti per promuovere la formazione.
 
-[^art_66sussidi-1]: Accettato nella votazione popolare del 21 mag. 2006, in vigore dal 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
-[^art_66sussidi-2]: Accettato nella votazione popolare del 21 mag. 2006, in vigore dal 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
+[^art_66-1]: Accettato nella [votazione popolare del 21 mag. 2006](http://www.admin.ch/ch/i/pore/va/20060521/index.html), in vigore dal 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – [RU **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [FF **2005** 4893](https://fedlex.data.admin.ch/eli/fga/2005/860)[4957](https://fedlex.data.admin.ch/eli/fga/2005/862)[6457](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6177](https://fedlex.data.admin.ch/eli/fga/2006/818)).
+[^art_66-2]: Accettato nella [votazione popolare del 21 mag. 2006](http://www.admin.ch/ch/i/pore/va/20060521/index.html), in vigore dal 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – [RU **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [FF **2005** 4893](https://fedlex.data.admin.ch/eli/fga/2005/860)[4957](https://fedlex.data.admin.ch/eli/fga/2005/862)[6457](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6177](https://fedlex.data.admin.ch/eli/fga/2006/818)).
 
-##### Art. 67 Promozione dell’infanzia e della gioventù[^art_67promozione-1]
+##### Art. 67 Promozione dell’infanzia e della gioventù[^art_67-1]
 
 <sup>1</sup> Nell’adempimento dei loro compiti, la Confederazione e i Cantoni tengono conto degli speciali bisogni di incoraggiamento e protezione dell’infanzia e della gioventù.
 
-<sup>2</sup> A complemento delle misure cantonali, la Confederazione può sostenere l’attività extrascolastica di fanciulli e adolescenti.[^art_67promozione-2]
+<sup>2</sup> A complemento delle misure cantonali, la Confederazione può sostenere l’attività extrascolastica di fanciulli e adolescenti.[^art_67-2]
 
-[^art_67promozione-1]: Accettato nella votazione popolare del 21 mag. 2006, in vigore dal 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
-[^art_67promozione-2]: Accettato nella votazione popolare del 21 mag. 2006, in vigore dal 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – RU 2006 3033; FF 2005 4893 4957 6457, 2006 6177).
+[^art_67-1]: Accettato nella [votazione popolare del 21 mag. 2006](http://www.admin.ch/ch/i/pore/va/20060521/index.html), in vigore dal 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – [RU **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [FF **2005** 4893](https://fedlex.data.admin.ch/eli/fga/2005/860)[4957](https://fedlex.data.admin.ch/eli/fga/2005/862)[6457](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6177](https://fedlex.data.admin.ch/eli/fga/2006/818)).
+[^art_67-2]: Accettato nella [votazione popolare del 21 mag. 2006](http://www.admin.ch/ch/i/pore/va/20060521/index.html), in vigore dal 21 mag. 2006 (DF del 16 dic. 2005, DCF del 27 lug. 2006 – [RU **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [FF **2005** 4893](https://fedlex.data.admin.ch/eli/fga/2005/860)[4957](https://fedlex.data.admin.ch/eli/fga/2005/862)[6457](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6177](https://fedlex.data.admin.ch/eli/fga/2006/818)).
 
-##### Art. 67*a*[^art_67aformazione-1] Formazione musicale
+##### Art. 67*a*[^art_67a-1] Formazione musicale
 
 <sup>1</sup> La Confederazione e i Cantoni promuovono la formazione musicale, in particolare dell’infanzia e della gioventù.
 
@@ -686,7 +686,7 @@ I Cantoni determinano quali compiti essi adempiono nell’ambito delle loro comp
 
 <sup>3</sup> Con la collaborazione dei Cantoni, la Confederazione stabilisce i principi per l’accesso dei giovani alla pratica musicale e la promozione dei talenti musicali.
 
-[^art_67aformazione-1]: Accettato nella votazione popolare del 23 set. 2012, in vigore dal 23 set. 2012 (DF del 15 mar. 2012, DCF del 29 gen. 2013 – RU 2013 435; FF 2009 491, 2010 1, 2012 3059 6177, 2013 1015).
+[^art_67a-1]: Accettato nella [votazione popolare del 23 set. 2012](http://www.admin.ch/ch/i/pore/va/20120923/index.html), in vigore dal 23 set. 2012 (DF del 15 mar. 2012, DCF del 29 gen. 2013 – [RU **2013** 435](https://fedlex.data.admin.ch/eli/oc/2013/85); FF **2009** 419, [**2010** 1](https://fedlex.data.admin.ch/eli/fga/2010/1), [**2012** 3059](https://fedlex.data.admin.ch/eli/fga/2012/452)[6177](https://fedlex.data.admin.ch/eli/fga/2012/1001), [**2013** 1015](https://fedlex.data.admin.ch/eli/fga/2013/166)).
 
 ##### Art. 68 Sport
 
@@ -728,9 +728,9 @@ I Cantoni determinano quali compiti essi adempiono nell’ambito delle loro comp
 
 <sup>2</sup> Nell’ambito delle loro competenze, la Confederazione e i Cantoni possono prendere provvedimenti per preservare la pace pubblica fra gli aderenti alle diverse comunità religiose.
 
-<sup>3</sup> L’edificazione di minareti è vietata.[^art_72chiesa-1]
+<sup>3</sup> L’edificazione di minareti è vietata.[^art_72-1]
 
-[^art_72chiesa-1]: Accettato nella votazione popolare del 29 nov. 2009, in vigore dal 29 nov. 2009 (DF del 12 giu. 2009, DCF del 5 mag. 2010 – RU 2010 2161; FF 2008 6017 6659, 2009 3763, 2010 2991).
+[^art_72-1]: Accettato nella [votazione popolare del 29 nov. 2009](http://www.admin.ch/ch/i/pore/va/20091129/index.html), in vigore dal 29 nov. 2009 (DF del 12 giu. 2009, DCF del 5 mag. 2010 – [RU **2010** 2161](https://fedlex.data.admin.ch/eli/oc/2010/293); [FF **2008** 6017](https://fedlex.data.admin.ch/eli/fga/2008/1174)[6659](https://fedlex.data.admin.ch/eli/fga/2008/1294), [**2009** 3763](https://fedlex.data.admin.ch/eli/fga/2009/776), [**2010** 2991](https://fedlex.data.admin.ch/eli/fga/2010/606)).
 
 #### Sezione 4: Ambiente e pianificazione del territorio
 
@@ -754,7 +754,7 @@ La Confederazione e i Cantoni operano a favore di un rapporto durevolmente equil
 
 <sup>3</sup> Nell’adempimento dei loro compiti, la Confederazione e i Cantoni considerano le esigenze della pianificazione territoriale.
 
-##### Art. 75*a*[^art_75amisurazione-1] Misurazione
+##### Art. 75*a*[^art_75a-1] Misurazione
 
 <sup>1</sup> La misurazione nazionale compete alla Confederazione.
 
@@ -762,16 +762,16 @@ La Confederazione e i Cantoni operano a favore di un rapporto durevolmente equil
 
 <sup>3</sup> Può emanare prescrizioni sull’armonizzazione delle informazioni fondiarie ufficiali.
 
-[^art_75amisurazione-1]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
+[^art_75a-1]: Accettato nella [votazione popolare del 28 nov. 2004](http://www.admin.ch/ch/i/pore/va/20041128/index.html), in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – [RU **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2065](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 5745](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 849](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
-##### Art. 75*b*[^art_75b-1] Abitazioni secondarie[^art_75b-2]*
+##### Art. 75*b*[^art_75b-1] Abitazionisecondarie[^art_75b-2]*
 
 <sup>1</sup> La quota di abitazioni secondarie rispetto al totale delle unità abitative e della superficie lorda per piano utilizzata a scopo abitativo di un Comune non può eccedere il 20 per cento.
 
 <sup>2</sup> La legge obbliga i Comuni a pubblicare ogni anno il loro piano delle quote di abitazioni principali unitamente allo stato dettagliato della sua esecuzione.
 
-[^art_75b-1]: Accettato nella votazione popolare dell’11 mar. 2012, in vigore dall’11 mar. 2012 (DF del 17 giu. 2011, DCF del 20 giu. 2012 – RU 2012 3627; FF 2008 955 7597, 2011 4317, 2012 5909).
-[^art_75b-2]: * Con disposizione transitoria.
+[^art_75b-1]: Accettato nella votazione popolare dell’11 mar. 2012, in vigore dall’11 mar. 2012 (DF del 17 giu. 2011, DCF del 20 giu. 2012 – [RU **2012** 3627](https://fedlex.data.admin.ch/eli/oc/2012/416); [FF **2008** 955](https://fedlex.data.admin.ch/eli/fga/2008/235)[7597](https://fedlex.data.admin.ch/eli/fga/2008/1556), [**2011** 4317](https://fedlex.data.admin.ch/eli/fga/2011/766), [**2012** 5909](https://fedlex.data.admin.ch/eli/fga/2012/969)).
+[^art_75b-2]: <sup>*</sup> Con disposizione transitoria.
 
 ##### Art. 76 Acque
 
@@ -832,13 +832,13 @@ La Confederazione emana principi sull’esercizio della pesca e della caccia, in
 
 Nell’interesse del Paese o di una sua gran parte, la Confederazione può realizzare e gestire opere pubbliche o sostenerne la realizzazione.
 
-##### Art. 81*a*[^art_81atrasporti-1] Trasporti pubblici
+##### Art. 81*a*[^art_81a-1] Trasporti pubblici
 
 <sup>1</sup> La Confederazione e i Cantoni provvedono a un’offerta sufficiente in materia di trasporti pubblici su strada, per ferrovia, vie d’acqua e filovia in tutte le regioni del Paese. Al riguardo va tenuto conto in misura adeguata del trasporto di merci per ferrovia.
 
 <sup>2</sup> I costi dei trasporti pubblici sono coperti in misura adeguata dai prezzi pagati dagli utenti dei trasporti pubblici.
 
-[^art_81atrasporti-1]: Accettato nella votazione popolare del 9 feb. 2014, in vigore dal 1° gen. 2016 (DF del 20 giu. 2013, DCF 13 mag. 2014, DCF 2 giu. 2014, DCF 6 giu. 2014 – RU 2015 645; FF 2010 5843, 2012 1283, 2013 4003 5646, 2014 3507 3511).
+[^art_81a-1]: Accettato nella [votazione popolare del 9 feb. 2014](http://www.admin.ch/ch/i/pore/va/20140209/index.html), in vigore dal 1° gen. 2016 (DF del 20 giu. 2013, DCF 13 mag. 2014, DCF 2 giu. 2014, DCF 6 giu. 2014 – [RU **2015** 645](https://fedlex.data.admin.ch/eli/oc/2015/104); [FF **2010** 5843](https://fedlex.data.admin.ch/eli/fga/2010/1168), [**2012** 1283](https://fedlex.data.admin.ch/eli/fga/2012/305), [**2013** 4003](https://fedlex.data.admin.ch/eli/fga/2013/897)5646, [**2014** 3507](https://fedlex.data.admin.ch/eli/fga/2014/970)[3511](https://fedlex.data.admin.ch/eli/fga/2014/972)).
 
 ##### Art. 82 Circolazione stradale
 
@@ -848,15 +848,15 @@ Nell’interesse del Paese o di una sua gran parte, la Confederazione può reali
 
 <sup>3</sup> L’utilizzazione delle strade pubbliche è esente da tasse. L’Assemblea federale può consentire eccezioni.
 
-##### Art. 83[^art_83infrastruttura-1] Infrastruttura stradale
+##### Art. 83[^art_83-1] Infrastruttura stradale
 
 <sup>1</sup> La Confederazione e i Cantoni provvedono affinché sia garantita un’infrastruttura stradale sufficiente in tutte le regioni del Paese.
 
 <sup>2</sup> La Confederazione assicura la realizzazione e la viabilità di una rete di strade nazionali. Costruisce e gestisce le strade nazionali e provvede alla loro manutenzione. Ne assume essa stessa le spese. Può affidare tali compiti, in tutto o in parte, a istituzioni pubbliche, private o miste.
 
-[^art_83infrastruttura-1]: Accettato nella votazione popolare del 12 feb. 2017, in vigore dal 1° gen. 2018 (DF del 18 feb. 2015, DF del 30 set. 2016, DCF del 10 nov. 2016, DCF 13 apr. 2017; RU 2017 6731; FF 2015 1717, 2016 6825 7467, 2017 2961).
+[^art_83-1]: Accettato nella [votazione popolare del 12 feb. 2017](http://www.admin.ch/ch/i/pore/va/20170212/index.html), in vigore dal 1° gen. 2018 (DF del 18 feb. 2015, DF del 30 set. 2016, DCF del 10 nov. 2016, DCF 13 apr. 2017; [RU **2017** 6731](https://fedlex.data.admin.ch/eli/oc/2017/751); [FF **2015** 1717](https://fedlex.data.admin.ch/eli/fga/2015/416), [**2016** 6825](https://fedlex.data.admin.ch/eli/fga/2016/1628)[7467](https://fedlex.data.admin.ch/eli/fga/2016/1957), [**2017** 2961](https://fedlex.data.admin.ch/eli/fga/2017/748)).
 
-##### Art. 84 Transito alpino[^art_84transito-1]*
+##### Art. 84 Transito alpino[^art_84-1]*
 
 <sup>1</sup> La Confederazione protegge la regione alpina dalle ripercussioni negative del traffico di transito. Limita il carico inquinante del traffico di transito a una misura inoffensiva per l’uomo, la fauna, la flora e i loro spazi vitali.
 
@@ -864,26 +864,26 @@ Nell’interesse del Paese o di una sua gran parte, la Confederazione può reali
 
 <sup>3</sup> La capacità delle strade di transito nella regione alpina non può essere aumentata. Sono eccettuate le strade di circonvallazione che sgravano gli abitati dal traffico di transito.
 
-[^art_84transito-1]: * Con disposizione transitoria.
+[^art_84-1]: <sup>*</sup> Con disposizione transitoria.
 
-##### Art. 85 Tassa sul traffico pesante[^art_85tassa-1]*
+##### Art. 85 Tassa sul traffico pesante[^art_85-1]*
 
 <sup>1</sup> La Confederazione può riscuotere sul traffico pesante una tassa commisurata alle prestazioni o al consumo, per quanto tale traffico causi alla collettività costi che non possono essere coperti con altre prestazioni o tasse.
 
-<sup>2</sup> Il prodotto netto della tassa è impiegato per coprire le spese connesse ai trasporti terrestri.[^art_85tassa-2]
+<sup>2</sup> Il prodotto netto della tassa è impiegato per coprire le spese connesse ai trasporti terrestri.[^art_85-2]
 
 <sup>3</sup> Una parte del prodotto netto è devoluta ai Cantoni. Per il calcolo delle quote cantonali si considerano le particolari ripercussioni della tassa nelle regioni di montagna e periferiche.
 
-[^art_85tassa-1]: * Con disposizione transitoria.
-[^art_85tassa-2]: Accettato nella votazione popolare del 9 feb. 2014, in vigore dal 1° gen. 2016 (DF del 20 giu. 2013, DCF 13 mag. 2014, DCF 2 giu. 2014, DCF 6 giu. 2014 – RU 2015 645; FF 2010 5843, 2012 1283, 2013 4003 5646, 2014 3507 3511).
+[^art_85-1]: <sup>*</sup> Con disposizione transitoria.
+[^art_85-2]: Accettato nella [votazione popolare del 9 feb. 2014](http://www.admin.ch/ch/i/pore/va/20140209/index.html), in vigore dal 1° gen. 2016 (DF del 20 giu. 2013, DCF 13 mag. 2014, DCF 2 giu. 2014, DCF 6 giu. 2014 – [RU **2015** 645](https://fedlex.data.admin.ch/eli/oc/2015/104); [FF **2010** 5843](https://fedlex.data.admin.ch/eli/fga/2010/1168), [**2012** 1283](https://fedlex.data.admin.ch/eli/fga/2012/305), [**2013** 4003](https://fedlex.data.admin.ch/eli/fga/2013/897)5646, [**2014** 3507](https://fedlex.data.admin.ch/eli/fga/2014/970)[3511](https://fedlex.data.admin.ch/eli/fga/2014/972)).
 
-##### Art. 85*a*[^art_85atassa-1] Tassa per l’utilizzazione delle strade nazionali
+##### Art. 85*a*[^art_85a-1] Tassa per l’utilizzazione delle strade nazionali
 
 La Confederazione riscuote una tassa per l’utilizzazione delle strade nazionali con veicoli a motore e rimorchi non sottostanti alla tassa sul traffico pesante
 
-[^art_85atassa-1]: Accettato nella votazione popolare del 12 feb. 2017, in vigore dal 1° gen. 2018 (DF del 18 feb. 2015, DF del 30 set. 2016, DCF del 10 nov. 2016, DCF 13 apr. 2017; RU 2017 6731; FF 2015 1717, 2016 6825 7467, 2017 2961).
+[^art_85a-1]: Accettato nella [votazione popolare del 12 feb. 2017](http://www.admin.ch/ch/i/pore/va/20170212/index.html), in vigore dal 1° gen. 2018 (DF del 18 feb. 2015, DF del 30 set. 2016, DCF del 10 nov. 2016, DCF 13 apr. 2017; [RU **2017** 6731](https://fedlex.data.admin.ch/eli/oc/2017/751); [FF **2015** 1717](https://fedlex.data.admin.ch/eli/fga/2015/416), [**2016** 6825](https://fedlex.data.admin.ch/eli/fga/2016/1628)[7467](https://fedlex.data.admin.ch/eli/fga/2016/1957), [**2017** 2961](https://fedlex.data.admin.ch/eli/fga/2017/748)).
 
-##### Art. 86[^art_86impiego-1] Impiego di tasse per compiti e spese connessi alla circolazione stradale[^art_86impiego-2]*
+##### Art. 86[^art_86-1] Impiego di tasse per compiti e spese connessi alla circolazione stradale[^art_86-2]*
 
 <sup>1</sup> Le strade nazionali e i contributi ai provvedimenti volti a migliorare, nell’ambito della circolazione stradale, l’infrastruttura dei trasporti nelle città e negli agglomerati sono finanziati mediante un fondo.
 
@@ -912,23 +912,23 @@ La Confederazione riscuote una tassa per l’utilizzazione delle strade nazional
 
 <sup>5</sup> Se ne è comprovata la necessità per il finanziamento speciale o per la costituzione di riserve adeguate nell’ambito di tale finanziamento, il prodotto dell’imposta di consumo di cui all’articolo 131 capoverso 1 lettera d è accreditato al finanziamento speciale anziché al fondo.
 
-[^art_86impiego-1]: Accettato nella votazione popolare del 12 feb. 2017, in vigore dal 1° gen. 2018, i cpv. 2 lett. g e 3 lett. g entrano in vigore il 1° gen. 2020 (DF del 18 feb. 2015, DF del 30 set. 2016, DCF del 10 nov. 2016, DCF 13 apr. 2017; RU 2017 6731; FF 2015 1717, 2016 6825 7467, 2017 2961).
-[^art_86impiego-2]: * Con disposizione transitoria.
+[^art_86-1]: Accettato nella [votazione popolare del 12 feb. 2017](http://www.admin.ch/ch/i/pore/va/20170212/index.html), in vigore dal 1° gen. 2018, i cpv. 2 lett. g e 3 lett. g entrano in vigore il 1° gen. 2020 (DF del 18 feb. 2015, DF del 30 set. 2016, DCF del 10 nov. 2016, DCF 13 apr. 2017; [RU **2017** 6731](https://fedlex.data.admin.ch/eli/oc/2017/751); [FF **2015** 1717](https://fedlex.data.admin.ch/eli/fga/2015/416), [**2016** 6825](https://fedlex.data.admin.ch/eli/fga/2016/1628)[7467](https://fedlex.data.admin.ch/eli/fga/2016/1957), [**2017** 2961](https://fedlex.data.admin.ch/eli/fga/2017/748)).
+[^art_86-2]: <sup>*</sup> Con disposizione transitoria.
 
-##### Art. 87 Ferrovie e altri mezzi di trasporto[^art_87ferrovie-1]*
+##### Art. 87 Ferrovie e altri mezzi di trasporto[^art_87-1]*
 
 La legislazione sui trasporti ferroviari, sulle filovie, sulla navigazione nonché sull’aviazione e l’astronautica compete alla Confederazione.
 
-[^art_87ferrovie-1]: * Con disposizione transitoria.
+[^art_87-1]: <sup>*</sup> Con disposizione transitoria.
 
-##### Art. 87*a*[^art_87ainfrastruttura-1] Infrastruttura ferroviaria[^art_87ainfrastruttura-2]*
+##### Art. 87*a*[^art_87a-1] Infrastruttura ferroviaria[^art_87a-2]*
 
 <sup>1</sup> La Confederazione assume l’onere maggiore del finanziamento dell’infrastruttura ferroviaria.
 
 <sup>2</sup> L’infrastruttura ferroviaria è finanziata mediante un fondo. A tale fondo sono assegnati i mezzi seguenti:
 
 - a. al massimo due terzi del prodotto della tassa sul traffico pesante di cui all’articolo 85;
-- b. il prodotto dell’aumento dell’imposta sul valore aggiunto di cui all’articolo 130 capoverso 3bis;
+- b. il prodotto dell’aumento dell’imposta sul valore aggiunto di cui all’articolo 130 capoverso 3<sup>bis</sup>;
 - c. il 2 per cento delle entrate provenienti dall’imposta federale diretta sul reddito delle persone fisiche;
 - d. 2300 milioni di franchi all’anno dal bilancio generale della Confederazione; la legge disciplina l’indicizzazione di questo importo.
 
@@ -936,10 +936,10 @@ La legislazione sui trasporti ferroviari, sulle filovie, sulla navigazione nonch
 
 <sup>4</sup> La legge può prevedere un finanziamento complementare da parte di terzi.
 
-[^art_87ainfrastruttura-1]: Accettato nella votazione popolare del 9 feb. 2014, in vigore dal 1° gen. 2016 (DF del 20 giu. 2013, DCF 13 mag. 2014, DCF 2 giu. 2014, DCF 6 giu. 2014 – RU 2015 645; FF 2010 5843, 2012 1283, 2013 4003 5646, 2014 3507 3511).
-[^art_87ainfrastruttura-2]: * Con disposizione transitoria.
+[^art_87a-1]: Accettato nella [votazione popolare del 9 feb. 2014](http://www.admin.ch/ch/i/pore/va/20140209/index.html), in vigore dal 1° gen. 2016 (DF del 20 giu. 2013, DCF 13 mag. 2014, DCF 2 giu. 2014, DCF 6 giu. 2014 – [RU **2015** 645](https://fedlex.data.admin.ch/eli/oc/2015/104); [FF **2010** 5843](https://fedlex.data.admin.ch/eli/fga/2010/1168), [**2012** 1283](https://fedlex.data.admin.ch/eli/fga/2012/305), [**2013** 4003](https://fedlex.data.admin.ch/eli/fga/2013/897)5646, [**2014** 3507](https://fedlex.data.admin.ch/eli/fga/2014/970)[3511](https://fedlex.data.admin.ch/eli/fga/2014/972)).
+[^art_87a-2]: <sup>*</sup> Con disposizione transitoria.
 
-##### Art. 87*b*[^art_87bimpiego-1] Impiego di tasse per compiti e spese connessi al traffico aereo
+##### Art. 87*b*[^art_87b-1] Impiego di tasse per compiti e spese connessi al traffico aereo
 
 La metà del prodotto netto dell’imposta di consumo sui carburanti per l’aviazione e il supplemento dell’imposta di consumo sui carburanti per l’aviazione sono impiegati per finanziare i seguenti compiti e spese connessi al traffico aereo:
 
@@ -947,9 +947,9 @@ La metà del prodotto netto dell’imposta di consumo sui carburanti per l’avi
 - b. contributi a provvedimenti di sicurezza volti a prevenire atti illeciti compiuti contro il traffico aereo, segnatamente attacchi terroristici e dirottamenti aerei, purché l’adozione di tali provvedimenti non spetti alle autorità pubbliche;
 - c. contributi a provvedimenti volti a promuovere un elevato livello di sicurezza tecnica nel traffico aereo.
 
-[^art_87bimpiego-1]: Accettato nella votazione popolare del 12 feb. 2017, in vigore dal 1° gen. 2018 (DF del 30 set. 2016, DCF del 10 nov. 2016; RU 2017 6731; FF 2015 1717, 2016 6825, 2017 2961).
+[^art_87b-1]: Accettato nella [votazione popolare del 12 feb. 2017](http://www.admin.ch/ch/i/pore/va/20170212/index.html), in vigore dal 1° gen. 2018 (DF del 30 set. 2016, DCF del 10 nov. 2016; [RU **2017** 6731](https://fedlex.data.admin.ch/eli/oc/2017/751); [FF **2015** 1717](https://fedlex.data.admin.ch/eli/fga/2015/416), [**2016** 6825](https://fedlex.data.admin.ch/eli/fga/2016/1628), [**2017** 2961](https://fedlex.data.admin.ch/eli/fga/2017/748)).
 
-##### Art. 88[^art_88sentieri-1] Sentieri, percorsi pedonali e vie ciclabili
+##### Art. 88[^art_88-1] Sentieri, percorsi pedonali e vie ciclabili
 
 <sup>1</sup> La Confederazione emana principi sulle reti di sentieri, percorsi pedonali e vie ciclabili.
 
@@ -957,7 +957,7 @@ La metà del prodotto netto dell’imposta di consumo sui carburanti per l’avi
 
 <sup>3</sup> Nell’adempimento dei suoi compiti, prende in considerazione tali reti. Sostituisce i sentieri, i percorsi pedonali o le vie ciclabili che deve sopprimere.
 
-[^art_88sentieri-1]: Accettato nella votazione popolare del 23 set. 2018, in vigore dal 23 set. 2018 (DF del 13 mar. 2018, DCF del 21 gen. 2019; RU 2019 525; FF 2016 1493, 2017 5033, 2018 1549, 2019 1181).
+[^art_88-1]: Accettato nella [votazione popolare del 23 set. 2018](http://www.admin.ch/ch/i/pore/va/20180923/index.html), in vigore dal 23 set. 2018 (DF del 13 mar. 2018, DCF del 21 gen. 2019; [RU **2019** 525](https://fedlex.data.admin.ch/eli/oc/2019/91); [FF **2016** 1493](https://fedlex.data.admin.ch/eli/fga/2016/385), [**2017** 5033](https://fedlex.data.admin.ch/eli/fga/2017/1639), [**2018** 1549](https://fedlex.data.admin.ch/eli/fga/2018/685), [**2019** 1181](https://fedlex.data.admin.ch/eli/fga/2019/279)).
 
 #### Sezione 6: Energia e comunicazioni
 
@@ -973,11 +973,11 @@ La metà del prodotto netto dell’imposta di consumo sui carburanti per l’avi
 
 <sup>5</sup> Nella sua politica energetica, la Confederazione tiene conto di quanto intrapreso dai Cantoni e dai Comuni nonché dall’economia; prende in considerazione le condizioni nelle singole regioni del Paese e la sostenibilità economica.
 
-##### Art. 90 Energia nucleare[^art_90energia-1]*
+##### Art. 90 Energia nucleare[^art_90-1]*
 
 La legislazione nel campo dell’energia nucleare compete alla Confederazione.
 
-[^art_90energia-1]: * Con disposizione transitoria.
+[^art_90-1]: <sup>*</sup> Con disposizione transitoria.
 
 ##### Art. 91 Trasporto di energia
 
@@ -1015,7 +1015,7 @@ La legislazione nel campo dell’energia nucleare compete alla Confederazione.
 
 <sup>4</sup> Sono ammissibili deroghe al principio della libertà economica, in particolare anche i provvedimenti diretti contro la concorrenza, soltanto se previste dalla presente Costituzione o fondate su regalie cantonali.
 
-##### Art. 95 Attività economica privata[^art_95attivit-1]*
+##### Art. 95 Attività economica privata[^art_95-1]*
 
 <sup>1</sup> La Confederazione può emanare prescrizioni sull’esercizio dell’attività economica privata.
 
@@ -1026,10 +1026,10 @@ La legislazione nel campo dell’energia nucleare compete alla Confederazione.
 - a. l’assemblea generale vota annualmente l’importo globale delle retribuzioni (prestazioni in denaro e valore delle prestazioni in natura) del consiglio di amministrazione, della direzione e dell’organo consultivo. Elegge annualmente il presidente del consiglio di amministrazione, i singoli membri del consiglio di amministrazione e del comitato di retribuzione (Compensation Committee) e il rappresentante indipendente degli aventi diritto di voto. Le casse pensioni votano nell’interesse dei loro assicurati e rendono pubblico il loro voto. Gli azionisti possono votare elettronicamente a distanza; la rappresentanza del diritto di voto da parte degli organi e per i titoli in deposito è vietata;
 - b. i membri dei vari organi non ricevono liquidazioni, altre indennità, retribuzioni anticipate, premi per acquisizioni e vendite di ditte e contratti supplementari di consulenza o di lavoro da parte di società del gruppo. La direzione della società non può essere delegata a una persona giuridica;
 - c. gli statuti disciplinano l’ammontare dei crediti, dei prestiti e delle rendite ai membri degli organi, il piano economico, il piano di partecipazione e il numero di mandati esterni di questi ultimi, nonché la durata dei contratti di lavoro dei membri di direzione;
-- d. l’infrazione delle disposizioni di cui alle lettere a–c è punita con la pena detentiva fino a tre anni e con la pena pecuniaria fino a sei retribuzioni annuali.[^art_95attivit-2]
+- d. l’infrazione delle disposizioni di cui alle lettere a–c è punita con la pena detentiva fino a tre anni e con la pena pecuniaria fino a sei retribuzioni annuali.[^art_95-2]
 
-[^art_95attivit-1]: * Con disposizione transitoria.
-[^art_95attivit-2]: Accettato nella votazione popolare del 3 mar. 2013, in vigore dal 3 mar. 2013 (DCF del 15 nov. 2012 e 30 apr. 2013 – RU 2013 1303; FF 2006 8055, 2008 2225, 2009 265, 2012 8099, 2013 2619).
+[^art_95-1]: <sup>*</sup> Con disposizione transitoria.
+[^art_95-2]: Accettato nella [votazione popolare del 3 mar. 2013](http://www.admin.ch/ch/i/pore/va/20130303/index.html), in vigore dal 3 mar. 2013 (DCF del 15 nov. 2012 e 30 apr. 2013 – [RU **2013** 1303](https://fedlex.data.admin.ch/eli/oc/2013/297); [FF **2006** 8055](https://fedlex.data.admin.ch/eli/fga/2006/1115), [**2008** 2225](https://fedlex.data.admin.ch/eli/fga/2008/557), [**2009** 265](https://fedlex.data.admin.ch/eli/fga/2009/37), [**2012** 8099](https://fedlex.data.admin.ch/eli/fga/2012/1689), [**2013** 2619](https://fedlex.data.admin.ch/eli/fga/2013/646)).
 
 ##### Art. 96 Politica di concorrenza
 
@@ -1086,19 +1086,19 @@ La legislazione nel campo dell’energia nucleare compete alla Confederazione.
 
 <sup>2</sup> In casi speciali può prendere provvedimenti a tutela dell’economia indigena. Se necessario può derogare al principio della libertà economica.
 
-##### Art. 102 Approvvigionamento del Paese[^art_102approvvigionamento-1]*
+##### Art. 102 Approvvigionamento del Paese[^art_102-1]*
 
 <sup>1</sup> La Confederazione assicura l’approvvigionamento del Paese in beni e servizi vitali in caso di minacce d’ordine egemonico o bellico nonché in caso di gravi situazioni di penuria cui l’economia non è in grado di rimediare da sé. Prende misure preventive.
 
 <sup>2</sup> Se necessario, può derogare al principio della libertà economica.
 
-[^art_102approvvigionamento-1]: * Con disposizione transitoria.
+[^art_102-1]: <sup>*</sup> Con disposizione transitoria.
 
-##### Art. 103 Politica strutturale[^art_103politica-1]*
+##### Art. 103 Politica strutturale[^art_103-1]*
 
 La Confederazione può sostenere le regioni del Paese economicamente minacciate nonché promuovere rami economici e professioni che, nonostante le misure di solidarietà che si possono ragionevolmente esigere da loro, non riescono ad assicurare la propria esistenza. Se necessario, può derogare al principio della libertà economica.
 
-[^art_103politica-1]: * Con disposizione transitoria.
+[^art_103-1]: <sup>*</sup> Con disposizione transitoria.
 
 ##### Art. 104 Agricoltura
 
@@ -1121,7 +1121,7 @@ La Confederazione può sostenere le regioni del Paese economicamente minacciate 
 
 <sup>4</sup> Impiega a tali scopi mezzi finanziari a destinazione vincolata del settore agricolo e proprie risorse generali.
 
-##### Art. 104*a*[^art_104asicurezza-1] Sicurezza alimentare
+##### Art. 104*a*[^art_104a-1] Sicurezza alimentare
 
 Al fine di garantire l’approvvigionamento della popolazione con derrate alimentari la Confederazione crea presupposti per:
 
@@ -1131,13 +1131,13 @@ Al fine di garantire l’approvvigionamento della popolazione con derrate alimen
 - d. relazioni commerciali transfrontaliere che concorrano allo sviluppo ecologicamente sostenibile dell’agricoltura e della filiera alimentare;
 - e. un impiego di derrate alimentari rispettoso delle risorse.
 
-[^art_104asicurezza-1]: Accettato nella votazione popolare del 24 set. 2017, in vigore dal 24 set. 2017 (DF del 14 mar. 2017, DCF del 30 nov. 2017 – RU 2017 6735; FF 2014 5289, 2015 4749, 2017 2177 6715).
+[^art_104a-1]: Accettato nella [votazione popolare del 24 set. 2017](http://www.admin.ch/ch/i/pore/va/20170924/index.html), in vigore dal 24 set. 2017 (DF del 14 mar. 2017, DCF del 30 nov. 2017 – [RU **2017** 6735](https://fedlex.data.admin.ch/eli/oc/2017/752); [FF **2014** 5289](https://fedlex.data.admin.ch/eli/fga/2014/1287), [**2015** 4749](https://fedlex.data.admin.ch/eli/fga/2015/1320), [**2017** 2177](https://fedlex.data.admin.ch/eli/fga/2017/484)[6715](https://fedlex.data.admin.ch/eli/fga/2017/2279)).
 
 ##### Art. 105 Alcol
 
 La legislazione sulla fabbricazione, l’importazione, la rettificazione e la vendita di distillati compete alla Confederazione. La Confederazione tiene conto in particolare degli effetti nocivi del consumo di alcol.
 
-##### Art. 106[^art_106giochi-1] Giochi in denaro
+##### Art. 106[^art_106-1] Giochi in denaro
 
 <sup>1</sup> La Confederazione emana prescrizioni sui giochi in denaro; al riguardo tiene conto degli interessi dei Cantoni.
 
@@ -1157,7 +1157,7 @@ La legislazione sulla fabbricazione, l’importazione, la rettificazione e la ve
 
 <sup>7</sup> La Confederazione e i Cantoni si coordinano nell’adempimento dei rispettivi compiti. A tale scopo la legge istituisce un organo comune composto in parti uguali da membri delle autorità esecutive della Confederazione e dei Cantoni.
 
-[^art_106giochi-1]: Accettato nella votazione popolare dell’11 mar. 2012, in vigore dall’11 mar. 2012 (DF del 29 set. 2011, DCF del 20 giu. 2012 – RU 2012 3629; FF 2009 6125, 2010 7023, 2012 5909).
+[^art_106-1]: Accettato nella votazione popolare dell’11 mar. 2012, in vigore dall’11 mar. 2012 (DF del 29 set. 2011, DCF del 20 giu. 2012 – [RU **2012** 3629](https://fedlex.data.admin.ch/eli/oc/2012/417); [FF **2009** 6125](https://fedlex.data.admin.ch/eli/fga/2009/1248), [**2010** 7023](https://fedlex.data.admin.ch/eli/fga/2010/1467), [**2012** 5909](https://fedlex.data.admin.ch/eli/fga/2012/969)).
 
 ##### Art. 107 Armi e materiale bellico
 
@@ -1183,7 +1183,7 @@ La legislazione sulla fabbricazione, l’importazione, la rettificazione e la ve
 
 <sup>2</sup> Può emanare prescrizioni sul conferimento dell’obbligatorietà generale a contratti quadro di locazione. I contratti quadro possono essere dichiarati di obbligatorietà generale soltanto se tengono adeguatamente conto di legittimi interessi minoritari e delle diversità regionali e non pregiudicano l’uguaglianza giuridica.
 
-##### Art. 110 Lavoro[^art_110lavoro-1]*
+##### Art. 110 Lavoro[^art_110-1]*
 
 <sup>1</sup> La Confederazione può emanare prescrizioni su:
 
@@ -1196,7 +1196,7 @@ La legislazione sulla fabbricazione, l’importazione, la rettificazione e la ve
 
 <sup>3</sup> Il 1° agosto è il giorno della festa nazionale. Per il diritto del lavoro, è equiparato a una domenica ed è rimunerato.
 
-[^art_110lavoro-1]: * Con disposizione transitoria.
+[^art_110-1]: <sup>*</sup> Con disposizione transitoria.
 
 ##### Art. 111 Previdenza vecchiaia, superstiti e invalidità
 
@@ -1215,7 +1215,7 @@ La legislazione sulla fabbricazione, l’importazione, la rettificazione e la ve
 <sup>2</sup> In tale ambito si attiene ai principi seguenti:
 
 - a. l’assicurazione è obbligatoria;
-- abis. [^art_112assicurazione-1] versa prestazioni in denaro e in natura;
+- a<sup>bis</sup>.[^art_112-1] versa prestazioni in denaro e in natura;
 - b. le rendite devono coprire adeguatamente il fabbisogno vitale;
 - c. la rendita massima non può superare il doppio di quella minima;
 - d. le rendite vanno adattate almeno all’evoluzione dei prezzi.
@@ -1223,28 +1223,28 @@ La legislazione sulla fabbricazione, l’importazione, la rettificazione e la ve
 <sup>3</sup> L’assicurazione è finanziata:
 
 - a. con i contributi degli assicurati; la metà dei contributi dei dipendenti è a carico del datore di lavoro;
-- b. [^art_112assicurazione-2]con prestazioni finanziarie della Confederazione.
+- b.[^art_112-2]con prestazioni finanziarie della Confederazione.
 
-<sup>4</sup> Le prestazioni della Confederazione assommano a non oltre la metà delle spese.[^art_112assicurazione-3]
+<sup>4</sup> Le prestazioni della Confederazione assommano a non oltre la metà delle spese.[^art_112-3]
 
 <sup>5</sup> Le prestazioni della Confederazione sono coperte anzitutto con il prodotto netto dell’imposta sul tabacco, dell’imposta sulle bevande distillate e della tassa sui casinò.
 
-<sup>6</sup> …[^art_112assicurazione-4]
+<sup>6</sup> …[^art_112-4]
 
-[^art_112assicurazione-1]: Accettata nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
-[^art_112assicurazione-2]: Accettata nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
-[^art_112assicurazione-3]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
-[^art_112assicurazione-4]: Abrogato nella votazione popolare del 28 nov. 2004, con effetto dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
+[^art_112-1]: Accettata nella [votazione popolare del 28 nov. 2004](http://www.admin.ch/ch/i/pore/va/20041128/index.html), in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – [RU **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2065](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 5745](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 849](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^art_112-2]: Accettata nella [votazione popolare del 28 nov. 2004](http://www.admin.ch/ch/i/pore/va/20041128/index.html), in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – [RU **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2065](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 5745](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 849](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^art_112-3]: Accettato nella [votazione popolare del 28 nov. 2004](http://www.admin.ch/ch/i/pore/va/20041128/index.html), in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – [RU **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2065](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 5745](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 849](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^art_112-4]: Abrogato nella [votazione popolare del 28 nov. 2004](http://www.admin.ch/ch/i/pore/va/20041128/index.html), con effetto dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – [RU **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2065](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 5745](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 849](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
-##### Art. 112*a*[^art_112aprestazioni-1] Prestazioni complementari
+##### Art. 112*a*[^art_112a-1] Prestazioni complementari
 
 <sup>1</sup> La Confederazione e i Cantoni versano prestazioni complementari a persone il cui fabbisogno vitale non è coperto dall’assicurazione vecchiaia, superstiti e invalidità.
 
 <sup>2</sup> La legge stabilisce l’entità delle prestazioni complementari nonché i compiti e le competenze di Confederazione e Cantoni.
 
-[^art_112aprestazioni-1]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
+[^art_112a-1]: Accettato nella [votazione popolare del 28 nov. 2004](http://www.admin.ch/ch/i/pore/va/20041128/index.html), in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – [RU **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2065](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 5745](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 849](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
-##### Art. 112*b*[^art_112bpromozione-1] Promozione dell’integrazione degli invalidi[^art_112bpromozione-2]*
+##### Art. 112*b*[^art_112b-1] Promozione dell’integrazione degli invalidi[^art_112b-2]*
 
 <sup>1</sup> La Confederazione promuove l’integrazione degli invalidi versando prestazioni in denaro e in natura. A questo scopo può utilizzare fondi dell’assicurazione invalidità.
 
@@ -1252,19 +1252,19 @@ La legislazione sulla fabbricazione, l’importazione, la rettificazione e la ve
 
 <sup>3</sup> La legge stabilisce gli obiettivi, i principi e i criteri dell’integrazione degli invalidi.
 
-[^art_112bpromozione-1]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
-[^art_112bpromozione-2]: * Con disposizione transitoria.
+[^art_112b-1]: Accettato nella [votazione popolare del 28 nov. 2004](http://www.admin.ch/ch/i/pore/va/20041128/index.html), in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – [RU **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2065](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 5745](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 849](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^art_112b-2]: <sup>*</sup> Con disposizione transitoria.
 
-##### Art. 112*c*[^art_112caiuto-1] Aiuto agli anziani e ai disabili[^art_112caiuto-2]*
+##### Art. 112*c*[^art_112c-1] Aiuto agli anziani e ai disabili[^art_112c-2]*
 
 <sup>1</sup> I Cantoni provvedono all’aiuto e alle cure a domicilio per gli anziani e i disabili.
 
 <sup>2</sup> La Confederazione sostiene sforzi a livello nazionale a favore degli anziani e dei disabili. A questo scopo può utilizzare fondi dell’assicurazione vecchiaia, superstiti e invalidità.
 
-[^art_112caiuto-1]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
-[^art_112caiuto-2]: * Con disposizione transitoria.
+[^art_112c-1]: Accettato nella [votazione popolare del 28 nov. 2004](http://www.admin.ch/ch/i/pore/va/20041128/index.html), in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – [RU **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2065](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 5745](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 849](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^art_112c-2]: <sup>*</sup> Con disposizione transitoria.
 
-##### Art. 113 Previdenza professionale[^art_113previdenza-1]*
+##### Art. 113 Previdenza professionale[^art_113-1]*
 
 <sup>1</sup> La Confederazione emana prescrizioni sulla previdenza professionale.
 
@@ -1280,7 +1280,7 @@ La legislazione sulla fabbricazione, l’importazione, la rettificazione e la ve
 
 <sup>4</sup> Gli istituti di previdenza devono soddisfare alle esigenze minime prescritte dal diritto federale; per risolvere compiti speciali la Confederazione può prevedere misure a livello nazionale.
 
-[^art_113previdenza-1]: * Con disposizione transitoria.
+[^art_113-1]: <sup>*</sup> Con disposizione transitoria.
 
 ##### Art. 114 Assicurazione contro la disoccupazione
 
@@ -1318,7 +1318,7 @@ Gli indigenti sono assistiti dal loro Cantone di domicilio. La Confederazione di
 
 <sup>2</sup> Può dichiararne obbligatoria l’affiliazione, in generale o per singoli gruppi della popolazione.
 
-##### Art. 117*a*[^art_117acure-1] Cure mediche di base
+##### Art. 117*a*[^art_117a-1] Cure mediche di base
 
 <sup>1</sup> Nell’ambito delle loro competenze, la Confederazione e i Cantoni provvedono affinché tutti abbiano accesso a cure mediche di base sufficienti e di qualità. Entrambi riconoscono e promuovono la medicina di famiglia come componente fondamentale di tali cure.
 
@@ -1327,7 +1327,7 @@ Gli indigenti sono assistiti dal loro Cantone di domicilio. La Confederazione di
 - a. la formazione e il perfezionamento per le professioni delle cure mediche di base, nonché i requisiti per l’esercizio delle stesse;
 - b. l’adeguata remunerazione delle prestazioni della medicina di famiglia.
 
-[^art_117acure-1]: Accettato nella votazione popolare del 18 mag. 2014, in vigore il 18 mag. 2014 (DF del 19 set. 2013, DCF del 18 ago. 2014 – RU 2014 2769; FF 2010 2581, 2011 6713, 2013 6299, 2014 5431).
+[^art_117a-1]: Accettato nella [votazione popolare del 18 mag. 2014](http://www.admin.ch/ch/i/pore/va/20140518/index.html), in vigore il 18 mag. 2014 (DF del 19 set. 2013, DCF del 18 ago. 2014 – [RU **2014** 2769](https://fedlex.data.admin.ch/eli/oc/2014/476); [FF **2010** 2581](https://fedlex.data.admin.ch/eli/fga/2010/515), [**2011** 6713](https://fedlex.data.admin.ch/eli/fga/2011/1253), [**2013** 6299](https://fedlex.data.admin.ch/eli/fga/2013/1412), [**2014** 5431](https://fedlex.data.admin.ch/eli/fga/2014/1415)).
 
 ##### Art. 118 Protezione della salute
 
@@ -1339,13 +1339,13 @@ Gli indigenti sono assistiti dal loro Cantone di domicilio. La Confederazione di
 - b. la lotta contro malattie trasmissibili, fortemente diffuse o maligne dell’uomo e degli animali;
 - c. la protezione dalle radiazioni ionizzanti.
 
-##### Art. 118*a*[^art_118amedicina-1] Medicina complementare
+##### Art. 118*a*[^art_118a-1] Medicina complementare
 
 Nell’ambito delle loro competenze, la Confederazione e i Cantoni provvedono alla considerazione della medicina complementare.
 
-[^art_118amedicina-1]: Accettato nella votazione popolare del 17 mag. 2009, in vigore dal 17 mag. 2009 (DF del 3 ott. 2008, DCF del 21 ott. 2009 – RU 2009 5325; FF 2005 5341, 2006 6953, 2008 7191, 2009 6571).
+[^art_118a-1]: Accettato nella [votazione popolare del 17 mag. 2009](http://www.admin.ch/ch/i/pore/va/20090517/index.html), in vigore dal 17 mag. 2009 (DF del 3 ott. 2008, DCF del 21 ott. 2009 – [RU **2009** 5325](https://fedlex.data.admin.ch/eli/oc/2009/633); [FF **2005** 5341](https://fedlex.data.admin.ch/eli/fga/2005/966), [**2006** 6953](https://fedlex.data.admin.ch/eli/fga/2006/947), [**2008** 7191](https://fedlex.data.admin.ch/eli/fga/2008/1400), [**2009** 6571](https://fedlex.data.admin.ch/eli/fga/2009/1326)).
 
-##### 1Art. 118*b*[^1art_118bricerca_sull_essere_umano-1] Ricerca sull’essere umano
+##### Art. 118*b*[^art_118b-1] Ricerca sull’essere umano
 
 <sup>1</sup> La Confederazione emana prescrizioni in materia di ricerca sull’essere umano, per quanto la tutela della dignità umana e della personalità lo richieda. In tale ambito salvaguarda la libertà della ricerca e tiene conto dell’importanza della ricerca per la salute e la società.
 
@@ -1353,10 +1353,10 @@ Nell’ambito delle loro competenze, la Confederazione e i Cantoni provvedono al
 
 - a. ogni progetto di ricerca presuppone che la persona che vi partecipa o la persona autorizzata dalla legge abbia dato il proprio consenso dopo essere stata sufficientemente informata; la legge può prevedere eccezioni; un rifiuto è in ogni caso vincolante;
 - b. i rischi e gli incomodi per le persone che partecipano a un progetto di ricerca non devono essere sproporzionati rispetto al beneficio che ne risulta;
-- c. un progetto di ricerca può essere effettuato con persone incapaci di discernimento soltanto se non si possono ottenere risultati equivalenti con persone capaci di discernimento; se il progetto di ricerca non lascia sperare in un be1modi devono essere ridotti al minimo;
+- c. un progetto di ricerca può essere effettuato con persone incapaci di discernimento soltanto se non si possono ottenere risultati equivalenti con persone capaci di discernimento; se il progetto di ricerca non lascia sperare in un beneficio diretto per la persona incapace di discernimento, i rischi e gli incomodi devono essere ridotti al minimo;
 - d. un esame indipendente del progetto di ricerca deve aver accertato che è garantita la tutela delle persone che vi partecipano.
 
-[^1art_118bricerca_sull_essere_umano-1]: Accettato nella votazione popolare del 7 mar. 2010, in vigore dal 7 mar. 2010 (DF del 25 set. 2009, DCF del 15 apr. 2010 – RU 2010 1569; FF 2007 6099, 2009 5789, 2010 2317).
+[^art_118b-1]: Accettato nella [votazione popolare del 7 mar. 2010](http://www.admin.ch/ch/i/pore/va/20100307/index.html), in vigore dal 7 mar. 2010 (DF del 25 set. 2009, DCF del 15 apr. 2010 – [RU **2010** 1569](https://fedlex.data.admin.ch/eli/oc/2010/224); [FF **2007** 6099](https://fedlex.data.admin.ch/eli/fga/2007/1025), [**2009** 5789](https://fedlex.data.admin.ch/eli/fga/2009/1171), [**2010** 2317](https://fedlex.data.admin.ch/eli/fga/2010/455)).
 
 ##### Art. 119 Medicina riproduttiva e ingegneria genetica in ambito umano
 
@@ -1366,15 +1366,15 @@ Nell’ambito delle loro competenze, la Confederazione e i Cantoni provvedono al
 
 - a. tutti i tipi di clonazione e gli interventi nel patrimonio genetico di cellule germinali e embrioni umani sono inammissibili;
 - b. il patrimonio germinale e genetico non umano non può essere trasferito nel patrimonio genetico umano né fuso con quest’ultimo;
-- c. [^art_119medicina-1] le tecniche di procreazione assistita possono essere applicate solo quando non vi sono altri modi per curare l’infecondità o per ovviare al pericolo di trasmissione di malattie gravi, non però per preformare determinati caratteri nel nascituro o a fini di ricerca; la fecondazione di oociti umani fuori del corpo della donna è permessa solo alle condizioni stabilite dalla legge; fuori del corpo della donna può essere sviluppato in embrioni soltanto il numero di oociti umani necessario ai fini della procreazione assistita;
+- c.[^art_119-1] le tecniche di procreazione assistita possono essere applicate solo quando non vi sono altri modi per curare l’infecondità o per ovviare al pericolo di trasmissione di malattie gravi, non però per preformare determinati caratteri nel nascituro o a fini di ricerca; la fecondazione di oociti umani fuori del corpo della donna è permessa solo alle condizioni stabilite dalla legge; fuori del corpo della donna può essere sviluppato in embrioni soltanto il numero di oociti umani necessario ai fini della procreazione assistita;
 - d. la donazione di embrioni e ogni altra forma di maternità sostitutiva sono inammissibili;
 - e. non può essere fatto commercio di patrimonio germinale umano né di prodotti da embrioni;
 - f. il patrimonio genetico di una persona può essere analizzato, registrato o rivelato soltanto con il suo consenso o in base a una prescrizione legale;
 - g. ognuno ha accesso ai suoi dati genetici.
 
-[^art_119medicina-1]: Accettato nella votazione popolare del 14 giu. 2015, in vigore dal 14 giu. 2015 (DF del 12 dic. 2014, DCF del 21 ago. 2015 – RU 2015 2887; FF 2013 5041, 2014 8363, 2015 5163).
+[^art_119-1]: Accettato nella [votazione popolare del 14 giu. 2015](http://www.admin.ch/ch/i/pore/va/20150614/index.html), in vigore dal 14 giu. 2015 (DF del 12 dic. 2014, DCF del 21 ago. 2015 – [RU **2015** 2887](https://fedlex.data.admin.ch/eli/oc/2015/541); [FF **2013** 5041](https://fedlex.data.admin.ch/eli/fga/2013/1075), [**2014** 8363](https://fedlex.data.admin.ch/eli/fga/2014/2098), [**2015** 5163](https://fedlex.data.admin.ch/eli/fga/2015/1509)).
 
-##### Art. 119*a*[^art_119amedicina-1] Medicina dei trapianti
+##### Art. 119*a*[^art_119a-1] Medicina dei trapianti
 
 <sup>1</sup> La Confederazione emana prescrizioni in materia di trapianto di organi, tessuti e cellule. Provvede in tale ambito alla protezione della dignità umana, della personalità e della salute.
 
@@ -1382,19 +1382,19 @@ Nell’ambito delle loro competenze, la Confederazione e i Cantoni provvedono al
 
 <sup>3</sup> La donazione di organi, tessuti e cellule umane è gratuita. Il commercio di organi umani è vietato.
 
-[^art_119amedicina-1]: Accettato nella votazione popolare del 7 feb. 1999, in vigore dal 1° gen. 2000 (DF del 26 giu. 1998, DCF del 23 mar. 1999 – RU 1999 1341; FF 1997 III 557, 1998 2741, 1999 2511 7589).
+[^art_119a-1]: Accettato nella [votazione popolare del 7 feb. 1999](http://www.admin.ch/ch/i/pore/va/19990207/index.html), in vigore dal 1° gen. 2000 (DF del 26 giu. 1998, DCF del 23 mar. 1999 – [RU **1999** 1341](https://fedlex.data.admin.ch/eli/oc/1999/186); [FF **1997** III 557](https://fedlex.data.admin.ch/eli/fga/1997/3_653_613_557), **1998** 2741, **1999** 2511 [7589](https://fedlex.data.admin.ch/eli/fga/1999/1_8768_7967_7589)).
 
-##### Art. 120 Ingegneria genetica in ambito non umano[^art_120ingegneria-1]*
+##### Art. 120 Ingegneria genetica in ambito non umano[^art_120-1]*
 
 <sup>1</sup> L’essere umano e il suo ambiente vanno protetti dagli abusi dell’ingegneria genetica.
 
 <sup>2</sup> La Confederazione emana prescrizioni sull’impiego del patrimonio germinale e genetico di animali, piante e altri organismi. In tale ambito tiene conto della dignità della creatura nonché della sicurezza dell’essere umano, degli animali e dell’ambiente e protegge la varietà genetica delle specie animali e vegetali.
 
-[^art_120ingegneria-1]: * Con disposizione transitoria.
+[^art_120-1]: <sup>*</sup> Con disposizione transitoria.
 
 #### Sezione 9: Dimora e domicilio degli stranieri
 
-##### Art. 121 Legislazione sugli stranieri e sull’asilo[^art_121legislazione-1]*[^art_121legislazione-2]
+##### Art. 121 Legislazione sugli stranieri e sull’asilo[^art_121-1]*[^art_121-2]
 
 <sup>1</sup> La legislazione sull’entrata, l’uscita, la dimora e il domicilio degli stranieri nonché sulla concessione dell’asilo compete alla Confederazione.
 
@@ -1403,22 +1403,22 @@ Nell’ambito delle loro competenze, la Confederazione e i Cantoni provvedono al
 <sup>3</sup> A prescindere dallo statuto loro riconosciuto in base alla legislazione sugli stranieri, gli stranieri perdono il diritto di dimora in Svizzera e ogni diritto di soggiorno se:
 
 - a. sono stati condannati con sentenza passata in giudicato per omicidio intenzionale, violenza carnale o un altro grave reato sessuale, per un reato violento quale ad esempio la rapina, per tratta di esseri umani, traffico di stupefacenti o effrazione; o
-- b. hanno percepito abusivamente prestazioni delle assicurazioni sociali o dell’aiuto sociale.[^art_121legislazione-3]
+- b. hanno percepito abusivamente prestazioni delle assicurazioni sociali o dell’aiuto sociale.[^art_121-3]
 
-<sup>4</sup> Il legislatore definisce le fattispecie di cui al capoverso 3. Può aggiungervi altre fattispecie.[^art_121legislazione-4]
+<sup>4</sup> Il legislatore definisce le fattispecie di cui al capoverso 3. Può aggiungervi altre fattispecie.[^art_121-4]
 
-<sup>5</sup> L’autorità competente espelle gli stranieri che perdono il diritto di dimora e ogni diritto di soggiorno secondo i capoversi 3 e 4 e pronuncia nei loro confronti un divieto d’entrata di durata compresa tra 5 e 15 anni. In caso di recidiva, la durata del divieto d’entrata è di 20 anni.[^art_121legislazione-5]
+<sup>5</sup> L’autorità competente espelle gli stranieri che perdono il diritto di dimora e ogni diritto di soggiorno secondo i capoversi 3 e 4 e pronuncia nei loro confronti un divieto d’entrata di durata compresa tra 5 e 15 anni. In caso di recidiva, la durata del divieto d’entrata è di 20 anni.[^art_121-5]
 
-<sup>6</sup> Chi trasgredisce il divieto d’entrata o entra in Svizzera in modo altrimenti illegale è punibile. Il legislatore emana le relative disposizioni.[^art_121legislazione-6]
+<sup>6</sup> Chi trasgredisce il divieto d’entrata o entra in Svizzera in modo altrimenti illegale è punibile. Il legislatore emana le relative disposizioni.[^art_121-6]
 
-[^art_121legislazione-1]: * Con disposizione transitoria.
-[^art_121legislazione-2]: Accettato nella votazione popolare del 9 feb. 2014, in vigore dal 9 feb. 2014 (DF del 27 set. 2013, DCF del 13 mag. 2014 – RU 2014 1391; FF 2011 5663, 2012 3451, 2013 275 6303, 2014 3511).
-[^art_121legislazione-3]: Accettato nella votazione popolare del 28 nov. 2010, in vigore dal 28 nov. 2010 (DF del 18 giu. 2010, DCF del 17 mag. 2011 – RU 2011 1199; FF 2008 1649, 2009 4427, 2010 3171, 2011 2529).
-[^art_121legislazione-4]: Accettato nella votazione popolare del 28 nov. 2010, in vigore dal 28 nov. 2010 (DF del 18 giu. 2010, DCF del 17 mag. 2011 – RU 2011 1199; FF 2008 1649, 2009 4427, 2010 3171, 2011 2529).
-[^art_121legislazione-5]: Accettato nella votazione popolare del 28 nov. 2010, in vigore dal 28 nov. 2010 (DF del 18 giu. 2010, DCF del 17 mag. 2011 – RU 2011 1199; FF 2008 1649, 2009 4427, 2010 3171, 2011 2529).
-[^art_121legislazione-6]: Accettato nella votazione popolare del 28 nov. 2010, in vigore dal 28 nov. 2010 (DF del 18 giu. 2010, DCF del 17 mag. 2011 – RU 2011 1199; FF 2008 1649, 2009 4427, 2010 3171, 2011 2529).
+[^art_121-1]: <sup>*</sup> Con disposizione transitoria.
+[^art_121-2]: Accettato nella [votazione popolare del 9 feb. 2014](http://www.admin.ch/ch/i/pore/va/20140209/index.html), in vigore dal 9 feb. 2014 (DF del 27 set. 2013, DCF del 13 mag. 2014 – RU**2014**1391;[FF **2011** 5663](https://fedlex.data.admin.ch/eli/fga/2011/924), [**2012** 3451](https://fedlex.data.admin.ch/eli/fga/2012/506),[**2013** 275](https://fedlex.data.admin.ch/eli/fga/2013/50)[6303](https://fedlex.data.admin.ch/eli/fga/2013/1414),[**2014** 3511](https://fedlex.data.admin.ch/eli/fga/2014/972)).
+[^art_121-3]: Accettato nella [votazione popolare del 28 nov. 2010](http://www.admin.ch/ch/i/pore/va/20101128/index.html), in vigore dal 28 nov. 2010 (DF del 18 giu. 2010, DCF del 17 mag. 2011 – [RU **2011** 1199](https://fedlex.data.admin.ch/eli/oc/2011/175); [FF **2008** 1649](https://fedlex.data.admin.ch/eli/fga/2008/430), [**2009** 4427](https://fedlex.data.admin.ch/eli/fga/2009/876), **2010** 3171, [**2011** 2529](https://fedlex.data.admin.ch/eli/fga/2011/395)).
+[^art_121-4]: Accettato nella [votazione popolare del 28 nov. 2010](http://www.admin.ch/ch/i/pore/va/20101128/index.html), in vigore dal 28 nov. 2010 (DF del 18 giu. 2010, DCF del 17 mag. 2011 – [RU **2011** 1199](https://fedlex.data.admin.ch/eli/oc/2011/175); [FF **2008** 1649](https://fedlex.data.admin.ch/eli/fga/2008/430), [**2009** 4427](https://fedlex.data.admin.ch/eli/fga/2009/876), **2010** 3171, [**2011** 2529](https://fedlex.data.admin.ch/eli/fga/2011/395)).
+[^art_121-5]: Accettato nella [votazione popolare del 28 nov. 2010](http://www.admin.ch/ch/i/pore/va/20101128/index.html), in vigore dal 28 nov. 2010 (DF del 18 giu. 2010, DCF del 17 mag. 2011 – [RU **2011** 1199](https://fedlex.data.admin.ch/eli/oc/2011/175); [FF **2008** 1649](https://fedlex.data.admin.ch/eli/fga/2008/430), [**2009** 4427](https://fedlex.data.admin.ch/eli/fga/2009/876),**2010** 3171, [**2011** 2529](https://fedlex.data.admin.ch/eli/fga/2011/395)).
+[^art_121-6]: Accettato nella [votazione popolare del 28 nov. 2010](http://www.admin.ch/ch/i/pore/va/20101128/index.html), in vigore dal 28 nov. 2010 (DF del 18 giu. 2010, DCF del 17 mag. 2011 – [RU **2011** 1199](https://fedlex.data.admin.ch/eli/oc/2011/175); [FF **2008** 1649](https://fedlex.data.admin.ch/eli/fga/2008/430), [**2009** 4427](https://fedlex.data.admin.ch/eli/fga/2009/876), **2010** 3171, [**2011** 2529](https://fedlex.data.admin.ch/eli/fga/2011/395)).
 
-##### Art. 121*a*[^art_121aregolazione-1] Regolazione dell’immigrazione[^art_121aregolazione-2]*
+##### Art. 121*a*[^art_121a-1] Regolazione dell’immigrazione[^art_121a-2]*
 
 <sup>1</sup> La Svizzera gestisce autonomamente l’immigrazione degli stranieri.
 
@@ -1430,20 +1430,20 @@ Nell’ambito delle loro competenze, la Confederazione e i Cantoni provvedono al
 
 <sup>5</sup> La legge disciplina i particolari.
 
-[^art_121aregolazione-1]: * Con disposizione transitoria. ? Accettato nella votazione popolare del 9 feb. 2014, in vigore dal 9 feb. 2014 (DF del 27 set. 2013, DCF del 13 mag. 2014 – RU 2014 1391; FF 2011 5663, 2012 3451, 2013 275 6303, 2014 3511).
-[^art_121aregolazione-2]: * Con disposizione transitoria.
+[^art_121a-1]: <sup>*</sup> Con disposizione transitoria. Accettato nella votazione popolare del 9 feb. 2014, in vigore dal 9 feb. 2014 (DF del 27 set. 2013, DCF del 13 mag. 2014 – RU**2014**1391;FF **2011** 5663, **2012** 3451, **2013** 2756303, **2014** 3511).
+[^art_121a-2]: <sup>*</sup> Con disposizione transitoria.
 
 #### Sezione 10: Diritto civile, diritto penale, metrologia
 
-##### Art. 122[^art_122diritto-1] Diritto civile
+##### Art. 122[^art_122-1] Diritto civile
 
 <sup>1</sup> La legislazione nel campo del diritto civile e della procedura civile compete alla Confederazione.
 
 <sup>2</sup> L’organizzazione dei tribunali e l’amministrazione della giustizia in materia civile competono ai Cantoni, salvo diversa disposizione della legge.
 
-[^art_122diritto-1]: Accettato nella votazione popolare del 12 mar. 2000, in vigore dal 1° gen. 2007 (DF dell’8 ott. 1999, DCF del 17 mag. 2000, DF del 8 mar. 2005 – RU 2002 3148, 2006 1059; FF 1997 I 1, 1999 7454, 2000 2656, 2001 3764).
+[^art_122-1]: Accettato nella [votazione popolare del 12 mar. 2000](http://www.admin.ch/ch/i/pore/va/20000312/index.html), in vigore dal 1° gen. 2007 (DF dell’8 ott. 1999, DCF del 17 mag. 2000, DF del 8 mar. 2005 – [RU **2002** 3148](https://fedlex.data.admin.ch/eli/oc/2002/467), [**2006** 1059](https://fedlex.data.admin.ch/eli/oc/2006/185); [FF **1997** I 1](https://fedlex.data.admin.ch/eli/fga/1997/1_1_1_1), [**1999** 7454](https://fedlex.data.admin.ch/eli/fga/1999/1_8633_7831_7454), [**2000** 2656](https://fedlex.data.admin.ch/eli/fga/2000/615), [**2001** 3764](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
-##### Art. 123[^art_123diritto-1] Diritto penale
+##### Art. 123[^art_123-1] Diritto penale
 
 <sup>1</sup> La legislazione nel campo del diritto penale e della procedura penale compete alla Confederazione.
 
@@ -1453,10 +1453,10 @@ Nell’ambito delle loro competenze, la Confederazione e i Cantoni provvedono al
 
 - a. per la costruzione di stabilimenti;
 - b. per migliorie nell’esecuzione delle pene e delle misure;
-- c. per istituzioni dove vengono eseguite misure educative nei confronti di fanciulli, adolescenti e giovani adulti.[^art_123diritto-2]
+- c. per istituzioni dove vengono eseguite misure educative nei confronti di fanciulli, adolescenti e giovani adulti.[^art_123-2]
 
-[^art_123diritto-1]: Accettato nella votazione popolare del 12 mar. 2000, in vigore dal 1° apr. 2003 (DF dell’8 ott. 1999, DCF del 17 mag. 2000, DF del 24 set. 2002 – RU 2002 3148; FF 1997 I 1, 1999 7454, 2000 2656, 2001 3764).
-[^art_123diritto-2]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
+[^art_123-1]: Accettato nella [votazione popolare del 12 mar. 2000](http://www.admin.ch/ch/i/pore/va/20000312/index.html), in vigore dal 1° apr. 2003 (DF dell’8 ott. 1999, DCF del 17 mag. 2000, DF del 24 set. 2002 – [RU **2002** 3148](https://fedlex.data.admin.ch/eli/oc/2002/467); [FF **1997** I 1](https://fedlex.data.admin.ch/eli/fga/1997/1_1_1_1), [**1999** 7454](https://fedlex.data.admin.ch/eli/fga/1999/1_8633_7831_7454), [**2000** 2656](https://fedlex.data.admin.ch/eli/fga/2000/615), [**2001** 3764](https://fedlex.data.admin.ch/eli/fga/2001/731)).
+[^art_123-2]: Accettato nella [votazione popolare del 28 nov. 2004](http://www.admin.ch/ch/i/pore/va/20041128/index.html), in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – [RU **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2065](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 5745](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 849](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
 ##### Art. 123*a*[^art_123a-1]
 
@@ -1466,19 +1466,19 @@ Nell’ambito delle loro competenze, la Confederazione e i Cantoni provvedono al
 
 <sup>3</sup> Tutte le perizie necessarie al giudizio del criminale sessuomane o violento devono essere redatte da almeno due periti esperti reciprocamente indipendenti e tenendo conto di tutti gli elementi importanti per il giudizio.
 
-[^art_123a-1]: Accettato nella votazione popolare dell’8 feb. 2004, in vigore dall’8 feb. 2004 (DF del 20 giu. 2003, DCF del 21 apr. 2004 – RU 2004 2341; FF 2000 2947, 2001 3063, 2003 3833, 2004 1935).
+[^art_123a-1]: Accettato nella votazione popolare dell’8 feb. 2004, in vigore dall’8 feb. 2004 (DF del 20 giu. 2003, DCF del 21 apr. 2004 – [RU **2004** 2341](https://fedlex.data.admin.ch/eli/oc/2004/272); [FF **2000** 2947](https://fedlex.data.admin.ch/eli/fga/2000/693), [**2001** 3063](https://fedlex.data.admin.ch/eli/fga/2001/638), [**2003** 3833](https://fedlex.data.admin.ch/eli/fga/2003/678), [**2004** 1935](https://fedlex.data.admin.ch/eli/fga/2004/404)).
 
-##### Art. 123*b*[^art_123bimprescrittibilit-1] Imprescrittibilità dell’azione penale e della pena per gli autori di reati sessuali o di pornografia commessi su fanciulli impuberi
+##### Art. 123*b*[^art_123b-1] Imprescrittibilità dell’azione penale e della pena per gli autori di reati sessuali o di pornografia commessi su fanciulli impuberi
 
 L’azione penale e la pena per i reati sessuali o di pornografia commessi su fanciulli impuberi sono imprescrittibili.
 
-[^art_123bimprescrittibilit-1]: Accettato nella votazione popolare del 30 nov. 2008, in vigore dal 30 nov. 2008 (DF del 13 giu. 2008, DCF del 23 gen. 2009 – RU 2009 471; FF 2006 3399, 2007 4931, 2008 4577, 2009 483).
+[^art_123b-1]: Accettato nella [votazione popolare del 30 nov. 2008](http://www.admin.ch/ch/i/pore/va/20081130/index.html), in vigore dal 30 nov. 2008 (DF del 13 giu. 2008, DCF del 23 gen. 2009 – [RU **2009** 471](https://fedlex.data.admin.ch/eli/oc/2009/82); FF **2006** 3529, [**2007** 4931](https://fedlex.data.admin.ch/eli/fga/2007/758), [**2008** 4577](https://fedlex.data.admin.ch/eli/fga/2008/935), [**2009** 483](https://fedlex.data.admin.ch/eli/fga/2009/121)).
 
-##### Art. 123*c*[^art_123cmisura-1] Misura conseguente ai reati sessuali commessi su fanciulli o su persone inette a resistere o incapaci di discernimento
+##### Art. 123*c*[^art_123c-1] Misura conseguente ai reati sessuali commessi su fanciulli o su persone inette a resistere o incapaci di discernimento
 
 Chi è condannato per aver leso l’integrità sessuale di un fanciullo o di una persona dipendente è definitivamente privato del diritto di esercitare un’attività professionale od onorifica a contatto con minorenni o persone dipendenti.
 
-[^art_123cmisura-1]: Accettato nella votazione popolare del 18 mag. 2014, in vigore dal 18 mag. 2014 (DCF del 20 feb. 2014 – RU 2014 2771; FF 2009 6127, 2011 3995, 2012 7765, 2014 1611 5431).
+[^art_123c-1]: Accettato nella [votazione popolare del 18 mag. 2014](http://www.admin.ch/ch/i/pore/va/20140518/index.html), in vigore dal 18 mag. 2014 (DCF del 20 feb. 2014 – [RU **2014** 2771](https://fedlex.data.admin.ch/eli/oc/2014/477); [FF **2009** 6127](https://fedlex.data.admin.ch/eli/fga/2009/1249), [**2011** 3995](https://fedlex.data.admin.ch/eli/fga/2011/670), [**2012** 7765](https://fedlex.data.admin.ch/eli/fga/2012/1575),[**2014** 1611](https://fedlex.data.admin.ch/eli/fga/2014/304)[5431](https://fedlex.data.admin.ch/eli/fga/2014/1415)).
 
 ##### Art. 124 Aiuto alle vittime di reati
 
@@ -1490,7 +1490,7 @@ La legislazione sulla metrologia compete alla Confederazione.
 
 ### Capitolo 3: Ordinamento finanziario
 
-#### Art. 126[^art_126gestione-1] Gestione finanziaria
+#### Art. 126[^art_126-1] Gestione finanziaria
 
 <sup>1</sup> La Confederazione equilibra a lungo termine le sue uscite ed entrate.
 
@@ -1502,7 +1502,7 @@ La legislazione sulla metrologia compete alla Confederazione.
 
 <sup>5</sup> La legge disciplina i particolari.
 
-[^art_126gestione-1]: Accettato nella votazione popolare del 2 dic. 2001, in vigore dal 2 dic. 2001 (DF del 22 giu. 2001, DCF del 4 feb. 2002 – RU 2002 241; FF 2000 4047, 2001 2093 2565, 2002 1101).
+[^art_126-1]: Accettato nella [votazione popolare del 2 dic. 2001](http://www.admin.ch/ch/i/pore/va/20011202/index.html), in vigore dal 2 dic. 2001 (DF del 22 giu. 2001, DCF del 4 feb. 2002 – [RU **2002** 241](https://fedlex.data.admin.ch/eli/oc/2002/51); [FF **2000** 4047](https://fedlex.data.admin.ch/eli/fga/2000/962), [**2001** 2093](https://fedlex.data.admin.ch/eli/fga/2001/510)[2565](https://fedlex.data.admin.ch/eli/fga/2001/554), [**2002** 1101](https://fedlex.data.admin.ch/eli/fga/2002/150)).
 
 #### Art. 127 Principi dell’imposizione fiscale
 
@@ -1512,24 +1512,24 @@ La legislazione sulla metrologia compete alla Confederazione.
 
 <sup>3</sup> La doppia imposizione intercantonale è vietata. La Confederazione prende i provvedimenti necessari.
 
-#### Art. 128 Imposte dirette[^art_128imposte-1]*
+#### Art. 128 Imposte dirette[^art_128-1]*
 
 <sup>1</sup> La Confederazione può riscuotere un’imposta diretta:
 
 - a. sul reddito delle persone fisiche, con un’aliquota massima dell’11,5 per cento;
-- b. [^art_128imposte-2] sul reddito netto delle persone giuridiche, con un’aliquota massima dell’8,5 per cento;
-- c. [^art_128imposte-3] ...
+- b.[^art_128-2] sul reddito netto delle persone giuridiche, con un’aliquota massima dell’8,5 per cento;
+- c.[^art_128-3] …
 
 <sup>2</sup> Nella determinazione delle aliquote la Confederazione prende in considerazione l’onere causato dalle imposte dirette cantonali e comunali.
 
 <sup>3</sup> Le conseguenze della progressione a freddo per l’imposta sul reddito delle persone fisiche sono compensate periodicamente.
 
-<sup>4</sup> I Cantoni provvedono all’imposizione e all’esazione. Ad essi spetta almeno il 17 per cento del gettito fiscale lordo. Questa quota può essere ridotta sino al 15 per cento qualora lo esigano gli effetti della perequazione finanziaria.[^art_128imposte-4]
+<sup>4</sup> I Cantoni provvedono all’imposizione e all’esazione. Ad essi spetta almeno il 17 per cento del gettito fiscale lordo. Questa quota può essere ridotta sino al 15 per cento qualora lo esigano gli effetti della perequazione finanziaria.[^art_128-4]
 
-[^art_128imposte-1]: * Con disposizione transitoria.
-[^art_128imposte-2]: Accettata nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2007 (DF del del 19 mar. 2004, DCF del 26 gen. 2005, DCF del 2 feb. 2006 – RU 2006 1057; FF 2003 1361, 2004 1175, 2005 849).
-[^art_128imposte-3]: Abrogata nella votazione popolare del 28 nov. 2004, con effetto dal 1° gen. 2007 (DF del del 19 mar. 2004, DCF del 26 gen. 2005, DCF del 2 feb. 2006 – RU 2006 1057; FF 2003 1361, 2004 1175, 2005 849).
-[^art_128imposte-4]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
+[^art_128-1]: <sup>*</sup> Con disposizione transitoria.
+[^art_128-2]: Accettata nella [votazione popolare del 28 nov. 2004](http://www.admin.ch/ch/i/pore/va/20041128/index.html), in vigore dal 1° gen. 2007 (DF del del 19 mar. 2004, DCF del 26 gen. 2005, DCF del 2 feb. 2006 – [RU **2006** 1057](https://fedlex.data.admin.ch/eli/oc/2006/184); [FF **2003** 1361](https://fedlex.data.admin.ch/eli/fga/2003/220), [**2004** 1175](https://fedlex.data.admin.ch/eli/fga/2004/254), [**2005** 849](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^art_128-3]: Abrogata nella [votazione popolare del 28 nov. 2004](http://www.admin.ch/ch/i/pore/va/20041128/index.html), con effetto dal 1° gen. 2007 (DF del del 19 mar. 2004, DCF del 26 gen. 2005, DCF del 2 feb. 2006 – [RU **2006** 1057](https://fedlex.data.admin.ch/eli/oc/2006/184); [FF **2003** 1361](https://fedlex.data.admin.ch/eli/fga/2003/220), [**2004** 1175](https://fedlex.data.admin.ch/eli/fga/2004/254), [**2005** 849](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^art_128-4]: Accettato nella [votazione popolare del 28 nov. 2004](http://www.admin.ch/ch/i/pore/va/20041128/index.html), in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – [RU **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2065](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 5745](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 849](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
 #### Art. 129 Armonizzazione fiscale
 
@@ -1539,25 +1539,25 @@ La legislazione sulla metrologia compete alla Confederazione.
 
 <sup>3</sup> La Confederazione può emanare prescrizioni contro il conferimento di agevolazioni fiscali ingiustificate.
 
-#### Art. 130[^art_130imposta-1] Imposta sul valore aggiunto[^art_130imposta-2]*
+#### Art. 130[^art_130-1] Imposta sul valore aggiunto[^art_130-2]*
 
 <sup>1</sup> La Confederazione può riscuotere un’imposta sul valore aggiunto, con un’aliquota normale massima del 6,5 per cento e un’aliquota ridotta non inferiore al 2,0 per cento, sulle forniture di beni e sulle prestazioni di servizi, compreso il consumo proprio, nonché sulle importazioni.
 
-<sup>2</sup> Per l’imposizione delle prestazioni del settore alberghiero la legge può stabilire un’aliquota superiore a quella ridotta e inferiore a quella normale.[^art_130imposta-3]
+<sup>2</sup> Per l’imposizione delle prestazioni del settore alberghiero la legge può stabilire un’aliquota superiore a quella ridotta e inferiore a quella normale.[^art_130-3]
 
-<sup>3</sup> Se, a causa dell’evolversi della piramide delle età, il finanziamento dell’assicurazione vecchiaia, superstiti e invalidità non fosse più garantito, l’aliquota normale può essere maggiorata di 1 punto percentuale al massimo e l’aliquota ridotta di 0,3 punti percentuali al massimo mediante legge federale.[^art_130imposta-4]
+<sup>3</sup> Se, a causa dell’evolversi della piramide delle età, il finanziamento dell’assicurazione vecchiaia, superstiti e invalidità non fosse più garantito, l’aliquota normale può essere maggiorata di 1 punto percentuale al massimo e l’aliquota ridotta di 0,3 punti percentuali al massimo mediante legge federale.[^art_130-4]
 
-<sup>3bis</sup> Per finanziare l’infrastruttura ferroviaria le aliquote sono aumentate di 0,1 punti percentuali.[^art_130imposta-5]
+<sup>3bis</sup> Per finanziare l’infrastruttura ferroviaria le aliquote sono aumentate di 0,1 punti percentuali.[^art_130-5]
 
 <sup>4</sup> Il 5 per cento del gettito d’imposta la cui destinazione non è vincolata è impiegato per la riduzione dei premi dell’assicurazione malattie a favore delle classi di reddito inferiori, per quanto non si stabilisca per legge un’altra utilizzazione volta a sgravare queste classi di reddito.
 
-[^art_130imposta-1]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2007 (DF del del 19 mar. 2004, DCF del 26 gen. 2005, DCF del 2 feb. 2006 – RU 2006 1057; FF 2003 1361, 2004 1175, 2005 849).
-[^art_130imposta-2]: * Con disposizione transitoria.
-[^art_130imposta-3]: Dal 1° gen. 2018 fino al massimo il 31 dic. 2027 l’aliquota speciale per le prestazioni del settore alberghiero ammonta al 3,7 % (art. 25 cpv. 4 della L del 12 giu. 2009 sull’IVA; RS 641.20).
-[^art_130imposta-4]: Dal 1° gen. 2018 fino al massimo il 31 dic. 2030 l’aliquota normale ammonta al 7,7 % e l’aliquota ridotta al 2,5 % (art. 25 cpv. 1 e 2 della L del 12 giu. 2009 sull’IVA; RS 641.20).
-[^art_130imposta-5]: Accettato nella votazione popolare del 9 feb. 2014, in vigore dal 1° gen. 2016 (DF del 20 giu. 2013, DCF 13 mag. 2014, DCF 2 giu. 2014, DCF 6 giu. 2014 – RU 2015 645; FF 2010 5843, 2012 1283, 2013 4003 5646, 2014 3507 3511).
+[^art_130-1]: Accettato nella [votazione popolare del 28 nov. 2004](http://www.admin.ch/ch/i/pore/va/20041128/index.html), in vigore dal 1° gen. 2007 (DF del del 19 mar. 2004, DCF del 26 gen. 2005, DCF del 2 feb. 2006 – [RU **2006** 1057](https://fedlex.data.admin.ch/eli/oc/2006/184); [FF **2003** 1361](https://fedlex.data.admin.ch/eli/fga/2003/220), [**2004** 1175](https://fedlex.data.admin.ch/eli/fga/2004/254), [**2005** 849](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^art_130-2]: <sup>*</sup> Con disposizione transitoria.
+[^art_130-3]: Dal 1° gen. 2018 fino al massimo il 31 dic. 2027 l’aliquota speciale per le prestazioni del settore alberghiero ammonta al 3,7 % (art. 25 cpv. 4 della L del 12 giu. 2009 sull’IVA; [RS **641.20**](https://fedlex.data.admin.ch/eli/cc/2009/615)).
+[^art_130-4]: Dal 1° gen. 2018 fino al massimo il 31 dic. 2030 l’aliquota normale ammonta al 7,7 % e l’aliquota ridotta al 2,5 % (art. 25 cpv. 1 e 2 della L del 12 giu. 2009 sull’IVA; [RS **641.20**](https://fedlex.data.admin.ch/eli/cc/2009/615)).
+[^art_130-5]: Accettato nella [votazione popolare del 9 feb. 2014](http://www.admin.ch/ch/i/pore/va/20140209/index.html), in vigore dal 1° gen. 2016 (DF del 20 giu. 2013, DCF 13 mag. 2014, DCF 2 giu. 2014, DCF 6 giu. 2014 – [RU **2015** 645](https://fedlex.data.admin.ch/eli/oc/2015/104); [FF **2010** 5843](https://fedlex.data.admin.ch/eli/fga/2010/1168), [**2012** 1283](https://fedlex.data.admin.ch/eli/fga/2012/305), [**2013** 4003](https://fedlex.data.admin.ch/eli/fga/2013/897)5646, [**2014** 3507](https://fedlex.data.admin.ch/eli/fga/2014/970)[3511](https://fedlex.data.admin.ch/eli/fga/2014/972)).
 
-#### Art. 131 Imposte speciali di consumo[^art_131imposte-1]
+#### Art. 131 Imposte speciali di consumo[^art_131-1]
 
 <sup>1</sup> La Confederazione può riscuotere imposte speciali di consumo su:
 
@@ -1570,23 +1570,23 @@ La legislazione sulla metrologia compete alla Confederazione.
 <sup>2</sup> La Confederazione può inoltre riscuotere:
 
 - a. un supplemento sull’imposta di consumo sui carburanti, eccetto i carburanti per l’aviazione;
-- b. un’imposta in caso di impiego, nei veicoli a motore, di mezzi di propulsione diversi dai carburanti di cui al capoverso 1 lettera e.[^art_131imposte-2]
+- b. un’imposta in caso di impiego, nei veicoli a motore, di mezzi di propulsione diversi dai carburanti di cui al capoverso 1 lettera e.[^art_131-2]
 
-<sup>2bis</sup> Se i mezzi non sono sufficienti ai fini dell’adempimento dei compiti connessi al traffico aereo di cui all’articolo 87*b*, la Confederazione riscuote un supplemento sull’imposta di consumo sui carburanti per l’aviazione.[^art_131imposte-3]
+<sup>2bis</sup> Se i mezzi non sono sufficienti ai fini dell’adempimento dei compiti connessi al traffico aereo di cui all’articolo 87*b*, la Confederazione riscuote un supplemento sull’imposta di consumo sui carburanti per l’aviazione.[^art_131-3]
 
 <sup>3</sup> Il 10 per cento del prodotto netto dell’imposizione delle bevande distillate è devoluto ai Cantoni. È impiegato per combattere, nelle sue cause e nei suoi effetti, l’abuso di sostanze che generano dipendenza.
 
-[^art_131imposte-1]: Con disposizione transitoria.
-[^art_131imposte-2]: Accettato nella votazione popolare del 12 feb. 2017, in vigore dal 1° gen. 2018 (DF del 30 set. 2016, DCF del 10 nov. 2016; RU 2017 6731; FF 2015 1717, 2016 6825, 2017 2961).
-[^art_131imposte-3]: Accettato nella votazione popolare del 12 feb. 2017, in vigore dal 1° gen. 2018 (DF del 30 set. 2016, DCF del 10 nov. 2016; RU 2017 6731; FF 2015 1717, 2016 6825, 2017 2961).
+[^art_131-1]: <sup>*</sup> Con disposizione transitoria.
+[^art_131-2]: Accettato nella [votazione popolare del 12 feb. 2017](http://www.admin.ch/ch/i/pore/va/20170212/index.html), in vigore dal 1° gen. 2018 (DF del 30 set. 2016, DCF del 10 nov. 2016; [RU **2017** 6731](https://fedlex.data.admin.ch/eli/oc/2017/751); [FF **2015** 1717](https://fedlex.data.admin.ch/eli/fga/2015/416), [**2016** 6825](https://fedlex.data.admin.ch/eli/fga/2016/1628), [**2017** 2961](https://fedlex.data.admin.ch/eli/fga/2017/748)).
+[^art_131-3]: Accettato nella [votazione popolare del 12 feb. 2017](http://www.admin.ch/ch/i/pore/va/20170212/index.html), in vigore dal 1° gen. 2018 (DF del 30 set. 2016, DCF del 10 nov. 2016; [RU **2017** 6731](https://fedlex.data.admin.ch/eli/oc/2017/751); [FF **2015** 1717](https://fedlex.data.admin.ch/eli/fga/2015/416), [**2016** 6825](https://fedlex.data.admin.ch/eli/fga/2016/1628), [**2017** 2961](https://fedlex.data.admin.ch/eli/fga/2017/748)).
 
 #### Art. 132 Tassa di bollo e imposta preventiva
 
 <sup>1</sup> La Confederazione può riscuotere una tassa di bollo sui titoli, sulle quietanze di premi d’assicurazione e su altri documenti delle operazioni commerciali; ne sono eccettuati i documenti delle operazioni fondiarie e ipotecarie.
 
-<sup>2</sup> La Confederazione può riscuotere un’imposta preventiva sul reddito dei capitali mobili, sulle vincite alle lotterie e sulle prestazioni assicurative. Il 10 per cento del gettito dell’imposta spetta ai Cantoni.[^art_132tassa-1]
+<sup>2</sup> La Confederazione può riscuotere un’imposta preventiva sul reddito dei capitali mobili, sulle vincite alle lotterie e sulle prestazioni assicurative. Il 10 per cento del gettito dell’imposta spetta ai Cantoni.[^art_132-1]
 
-[^art_132tassa-1]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
+[^art_132-1]: Accettato nella [votazione popolare del 28 nov. 2004](http://www.admin.ch/ch/i/pore/va/20041128/index.html), in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – [RU **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2065](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 5745](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 849](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
 #### Art. 133 Dazi
 
@@ -1596,7 +1596,7 @@ La legislazione sui dazi e su altri tributi riscossi sul traffico transfrontalie
 
 Ciò che la legislazione federale sottomette all’imposta sul valore aggiunto, alle imposte speciali di consumo, alla tassa di bollo e all’imposta preventiva, o che dichiara esente da queste imposte, non può essere gravato da imposte dello stesso genere da parte dei Cantoni e dei Comuni.
 
-#### Art. 135[^art_135perequazione-1] Perequazione finanziaria e degli oneri
+#### Art. 135[^art_135-1] Perequazione finanziaria e degli oneri
 
 <sup>1</sup> La Confederazione emana prescrizioni su un’adeguata perequazione finanziaria e degli oneri tra Confederazione e Cantoni e tra i Cantoni.
 
@@ -1610,7 +1610,7 @@ Ciò che la legislazione federale sottomette all’imposta sul valore aggiunto, 
 
 <sup>3</sup> La perequazione finanziaria delle risorse è finanziata dai Cantoni finanziariamente forti e dalla Confederazione. Le prestazioni dei Cantoni finanziariamente forti ammontano al minimo a due terzi e al massimo all’80 per cento delle prestazioni della Confederazione.
 
-[^art_135perequazione-1]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
+[^art_135-1]: Accettato nella [votazione popolare del 28 nov. 2004](http://www.admin.ch/ch/i/pore/va/20041128/index.html), in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – [RU **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2065](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 5745](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 849](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
 ## Titolo quarto: Popolo e Cantoni
 
@@ -1630,15 +1630,15 @@ I partiti partecipano alla formazione dell’opinione e della volontà popolari.
 
 #### Art. 138 Iniziativa popolare per la revisione totale della Costituzione federale
 
-1 100 000 aventi diritto di voto possono proporre la revisione totale della Costituzione entro diciotto mesi dalla pubblicazione ufficiale della relativa iniziativa.[^art_138iniziativa-1]
+<sup>1</sup> 100 000 aventi diritto di voto possono proporre la revisione totale della Costituzione entro diciotto mesi dalla pubblicazione ufficiale della relativa iniziativa.[^art_138-1]
 
 <sup>2</sup> Tale proposta va sottoposta al Popolo per approvazione.
 
-[^art_138iniziativa-1]: Accettato nella votazione popolare del 9 feb. 2003, in vigore dal 1° ago. 2003 (DF del 4 ott. 2002, DCF del 25 mar. 2003, DF del 19 giu. 2003 – RU 2003 1949; FF 2001 4315 4511, 2002 5783, 2003 2713 3394 3401).
+[^art_138-1]: Accettato nella [votazione popolare del 9 feb. 2003](http://www.admin.ch/ch/i/pore/va/20030209/index.html), in vigore dal 1° ago. 2003 (DF del 4 ott. 2002, DCF del 25 mar. 2003, DF del 19 giu. 2003 – [RU **2003** 1949](https://fedlex.data.admin.ch/eli/oc/2003/296); [FF **2001** 4315](https://fedlex.data.admin.ch/eli/fga/2001/781)4511, [**2002** 5783](https://fedlex.data.admin.ch/eli/fga/2002/1020), [**2003** 2713](https://fedlex.data.admin.ch/eli/fga/2003/390)[3394](https://fedlex.data.admin.ch/eli/fga/2003/586)[3401](https://fedlex.data.admin.ch/eli/fga/2003/588)).
 
-#### Art. 139[^art_139iniziativa-1] Iniziativa popolare per la revisione parziale della Costituzione federale
+#### Art. 139[^art_139-1] Iniziativa popolare per la revisione parziale della Costituzione federale
 
-1 100 000 aventi diritto di voto possono chiedere la revisione parziale della Costituzione entro diciotto mesi dalla pubblicazione ufficiale della relativa iniziativa.
+<sup>1</sup> 100 000 aventi diritto di voto possono chiedere la revisione parziale della Costituzione entro diciotto mesi dalla pubblicazione ufficiale della relativa iniziativa.
 
 <sup>2</sup> L’iniziativa popolare per la revisione parziale della Costituzione può essere formulata come proposta generica o progetto elaborato.
 
@@ -1648,22 +1648,22 @@ I partiti partecipano alla formazione dell’opinione e della volontà popolari.
 
 <sup>5</sup> L’iniziativa presentata in forma di progetto elaborato è sottoposta al voto del Popolo e dei Cantoni. L’Assemblea federale ne raccomanda l’accettazione o il rifiuto. Può contrapporle un controprogetto.
 
-[^art_139iniziativa-1]: Accettato nella votazione popolare del 27 set. 2009, in vigore dal 27 set. 2009 (DF del 19 dic. 2008, DCF del 1° dic. 2009 – RU 2009 6409; FF 2008 2421 2437, 2009 13 7599).
+[^art_139-1]: Accettato nella [votazione popolare del 27 set. 2009](http://www.admin.ch/ch/i/pore/va/20090927/index.html), in vigore dal 27 set. 2009 (DF del 19 dic. 2008, DCF del 1° dic. 2009 – [RU **2009** 6409](https://fedlex.data.admin.ch/eli/oc/2009/783); [FF **2008** 2421](https://fedlex.data.admin.ch/eli/fga/2008/642)[2437](https://fedlex.data.admin.ch/eli/fga/2008/644), [**2009** 13](https://fedlex.data.admin.ch/eli/fga/2009/3)[7599](https://fedlex.data.admin.ch/eli/fga/2009/1477)).
 
 #### Art. 139*a*[^art_139a-1]
 
-[^art_139a-1]: Accettato nella votazione popolare del 9 feb. 2003 (DF 4 ott. 2002, DCF 25 mar. 2003 – RU 2003 1949; FF 2001 4315 4511, 2002 5783, 2003 2713). Abrogato nella votazione popolare del 27 set. 2009, con effetto dal 27 set. 2009 (DF del 19 dic. 2008, DCF del 1° dic. 2009 – RU 2009 6409; FF 2008 2421 2437, 2009 13 7599). Questo art. non è mai entrato in vigore nel testo del DF del 4 ott. 2002.
+[^art_139a-1]: Accettato nella [votazione popolare del 9 feb. 2003](http://www.admin.ch/ch/i/pore/va/20030209/index.html)(DF 4 ott. 2002, DCF 25 mar. 2003 – [RU **2003** 1949](https://fedlex.data.admin.ch/eli/oc/2003/296); [FF **2001** 4315](https://fedlex.data.admin.ch/eli/fga/2001/781)4511, [**2002** 5783](https://fedlex.data.admin.ch/eli/fga/2002/1020), [**2003** 2713](https://fedlex.data.admin.ch/eli/fga/2003/390)). Abrogato nella [votazione popolare del 27 set. 2009](http://www.admin.ch/ch/i/pore/va/20090927/index.html), con effetto dal 27 set. 2009 (DF del 19 dic. 2008, DCF del 1° dic. 2009 – [RU **2009** 6409](https://fedlex.data.admin.ch/eli/oc/2009/783); [FF **2008** 2421](https://fedlex.data.admin.ch/eli/fga/2008/642)[2437](https://fedlex.data.admin.ch/eli/fga/2008/644), [**2009** 13](https://fedlex.data.admin.ch/eli/fga/2009/3)[7599](https://fedlex.data.admin.ch/eli/fga/2009/1477)). Questo art. non è mai entrato in vigore nel testo del DF del 4 ott. 2002.
 
-#### Art. 139*b*[^art_139bprocedura-1] Procedura in caso di votazione su un’iniziativa e sul relativo controprogetto
+#### Art. 139*b*[^art_139b-1] Procedura in caso di votazione su un’iniziativa e sul relativo controprogetto
 
-<sup>1</sup> Gli aventi diritto di voto si pronunciano nel contempo sull’iniziativa e sul controprogetto.[^art_139bprocedura-2]
+<sup>1</sup> Gli aventi diritto di voto si pronunciano nel contempo sull’iniziativa e sul controprogetto.[^art_139b-2]
 
 <sup>2</sup> Possono approvare entrambi i testi. Nella domanda risolutiva possono indicare a quale dei due va la loro preferenza nel caso risultino entrambi accettati.
 
 <sup>3</sup> Per le modifiche costituzionali, se entrambi i testi risultano accettati e, nella domanda risolutiva, un testo ha ottenuto la maggioranza del Popolo e l’altro la maggioranza dei Cantoni, entra in vigore il testo che nella domanda risolutiva ha ottenuto complessivamente la percentuale più elevata di voti del Popolo e dei Cantoni.
 
-[^art_139bprocedura-1]: Accettato nella votazione popolare del 9 feb. 2003, in vigore per i cpv. 2 e 3 dal 1° ago. 2003 (DF 4 ott. 2002, DCF 25 mar. 2003, DF 19 giu. 2003 – RU 2003 1949; FF 2001 4315 4511, 2002 5783, 2003 2713 3394 3401). Il cpv. 1 non è mai entrato in vigore nel testo del DF del 4 ott. 2002.
-[^art_139bprocedura-2]: Accettato nella votazione popolare del 27 set. 2009, in vigore dal 27 set. 2009 (DF del 19 dic. 2008, DCF del 1° dic. 2009 – RU 2009 6409; FF 2008 2421 2437, 2009 13 7599).
+[^art_139b-1]: Accettato nella [votazione popolare del 9 feb. 2003](http://www.admin.ch/ch/i/pore/va/20030209/index.html), in vigore per i cpv. 2 e 3 dal 1° ago. 2003 (DF 4 ott. 2002, DCF 25 mar. 2003, DF 19 giu. 2003 – [RU **2003** 1949](https://fedlex.data.admin.ch/eli/oc/2003/296); [FF **2001** 4315](https://fedlex.data.admin.ch/eli/fga/2001/781)4511, [**2002** 5783](https://fedlex.data.admin.ch/eli/fga/2002/1020), [**2003** 2713](https://fedlex.data.admin.ch/eli/fga/2003/390)[3394](https://fedlex.data.admin.ch/eli/fga/2003/586)[3401](https://fedlex.data.admin.ch/eli/fga/2003/588)). Il cpv. 1 non è mai entrato in vigore nel testo del DF del 4 ott. 2002.
+[^art_139b-2]: Accettato nella [votazione popolare del 27 set. 2009](http://www.admin.ch/ch/i/pore/va/20090927/index.html), in vigore dal 27 set. 2009 (DF del 19 dic. 2008, DCF del 1° dic. 2009 – [RU **2009** 6409](https://fedlex.data.admin.ch/eli/oc/2009/783); [FF **2008** 2421](https://fedlex.data.admin.ch/eli/fga/2008/642)[2437](https://fedlex.data.admin.ch/eli/fga/2008/644), [**2009** 13](https://fedlex.data.admin.ch/eli/fga/2009/3)[7599](https://fedlex.data.admin.ch/eli/fga/2009/1477)).
 
 #### Art. 140 Referendum obbligatorio
 
@@ -1676,38 +1676,39 @@ I partiti partecipano alla formazione dell’opinione e della volontà popolari.
 <sup>2</sup> Sottostanno al voto del Popolo:
 
 - a. le iniziative popolari per la revisione totale della Costituzione;
-- abis. [^art_140referendum-1] ...
-- b. [^art_140referendum-2] le iniziative popolari per la revisione parziale della Costituzione presentate in forma di proposta generica e respinte dall’Assemblea federale;
+- a<sup>bis</sup>.[^art_140-1] …
+- b.[^art_140-2] le iniziative popolari per la revisione parziale della Costituzione presentate in forma di proposta generica e respinte dall’Assemblea federale;
 - c. il principio di una revisione totale della Costituzione in caso di disaccordo fra le due Camere.
 
-[^art_140referendum-1]: Accettata nella votazione popolare del 9 feb. 2003 (DF 4 ott. 2002, DCF 25 mar. 2003 – RU 2003 1949; FF 2001 4315 4511, 2002 5783, 2003 2713). Abrogata nella votazione popolare del 27 set. 2009, con effetto dal 27 set. 2009 (DF del 19 dic. 2008, DCF del 1° dic. 2009 – RU 2009 6409; FF 2008 2421 2437, 2009 13 7599). Questa lett. non è mai entrata in vigore nel testo del DF del 4 ott. 2002.
-[^art_140referendum-2]: Accettata nella votazione popolare del 27 set. 2009, in vigore dal 27 set. 2009 (DF del 19 dic. 2008, DCF del 1° dic. 2009 – RU 2009 6409; FF 2008 2421 2437, 2009 13 7599).
+[^art_140-1]: Accettata nella [votazione popolare del 9 feb. 2003](http://www.admin.ch/ch/i/pore/va/20030209/index.html)(DF 4 ott. 2002, DCF 25 mar. 2003 – [RU **2003** 1949](https://fedlex.data.admin.ch/eli/oc/2003/296); [FF **2001** 4315](https://fedlex.data.admin.ch/eli/fga/2001/781)4511, [**2002** 5783](https://fedlex.data.admin.ch/eli/fga/2002/1020), [**2003** 2713](https://fedlex.data.admin.ch/eli/fga/2003/390)). Abrogata nella [votazione popolare del 27 set. 2009](http://www.admin.ch/ch/i/pore/va/20090927/index.html), con effetto dal 27 set. 2009 (DF del 19 dic. 2008, DCF del 1° dic. 2009 – [RU **2009** 6409](https://fedlex.data.admin.ch/eli/oc/2009/783); [FF **2008** 2421](https://fedlex.data.admin.ch/eli/fga/2008/642)[2437](https://fedlex.data.admin.ch/eli/fga/2008/644), [**2009** 13](https://fedlex.data.admin.ch/eli/fga/2009/3)[7599](https://fedlex.data.admin.ch/eli/fga/2009/1477)). Questa lett. non è mai entrata in vigore nel testo del DF del 4 ott. 2002.
+[^art_140-2]: Accettata nella [votazione popolare del 27 set. 2009](http://www.admin.ch/ch/i/pore/va/20090927/index.html), in vigore dal 27 set. 2009 (DF del 19 dic. 2008, DCF del 1° dic. 2009 – [RU **2009** 6409](https://fedlex.data.admin.ch/eli/oc/2009/783); [FF **2008** 2421](https://fedlex.data.admin.ch/eli/fga/2008/642)[2437](https://fedlex.data.admin.ch/eli/fga/2008/644), [**2009** 13](https://fedlex.data.admin.ch/eli/fga/2009/3)[7599](https://fedlex.data.admin.ch/eli/fga/2009/1477)).
 
 #### Art. 141 Referendum facoltativo
 
-<sup>1</sup> Se 50 000 aventi diritto di voto o otto Cantoni ne fanno richiesta entro cento giorni dalla pubblicazione ufficiale dell’atto, sono sottoposti al voto del Popolo:[^art_141referendum-1]
+<sup>1</sup> Se 50 000 aventi diritto di voto o otto Cantoni ne fanno richiesta entro cento giorni dalla pubblicazione ufficiale dell’atto, sono sottoposti al voto del Popolo:[^art_141-1]
 
 - a. le leggi federali;
 - b. le leggi federali dichiarate urgenti e con durata di validità superiore a un anno;
 - c. i decreti federali, per quanto previsto dalla Costituzione o dalla legge;
-- d. i trattati internazionali:
+  i trattati internazionali:
   - 1. di durata indeterminata e indenunciabili,
   - 2. prevedenti l’adesione a un’organizzazione internazionale,
-  - 3. [^art_141referendum-2] comprendenti disposizioni importanti che contengono norme di diritto o per l’attuazione dei quali è necessaria l’emanazione di leggi federali.
+  - 3.[^art_141-2] comprendenti disposizioni importanti che contengono norme di diritto o per l’attuazione dei quali è necessaria l’emanazione di leggi federali.
+- d.
 
-<sup>2</sup> …[^art_141referendum-3]
+<sup>2</sup> …[^art_141-3]
 
-[^art_141referendum-1]: Accettato nella votazione popolare del 9 feb. 2003, in vigore dal 1° ago. 2003 (DF 4 ott. 2002, DCF 25 mar. 2003, DF 19 giu. 2003 – RU 2003 1949; FF 2001 4315 4511, 2002 5783, 2003 2713 3394 3401).
-[^art_141referendum-2]: Accettato nella votazione popolare del 9 feb. 2003, in vigore dal 1° ago. 2003 (DF 4 ott. 2002, DCF 25 mar. 2003, DF 19 giu. 2003 – RU 2003 1949; FF 2001 4315 4511, 2002 5783, 2003 2713 3394 3401).
-[^art_141referendum-3]: Abrogato nella votazione popolare del 9 feb. 2003, con effetto dal 1° ago. 2003 (DF 4 ott. 2002, DCF 25 mar. 2003, DF 19 giu. 2003 – RU 2003 1949; FF 2001 4315 4511, 2002 5783, 2003 2713).
+[^art_141-1]: Accettato nella [votazione popolare del 9 feb. 2003](http://www.admin.ch/ch/i/pore/va/20030209/index.html), in vigore dal 1° ago. 2003 (DF 4 ott. 2002, DCF 25 mar. 2003, DF 19 giu. 2003 – [RU **2003** 1949](https://fedlex.data.admin.ch/eli/oc/2003/296); [FF **2001** 4315](https://fedlex.data.admin.ch/eli/fga/2001/781)4511, [**2002** 5783](https://fedlex.data.admin.ch/eli/fga/2002/1020), [**2003** 2713](https://fedlex.data.admin.ch/eli/fga/2003/390)[3394](https://fedlex.data.admin.ch/eli/fga/2003/586)[3401](https://fedlex.data.admin.ch/eli/fga/2003/588)).
+[^art_141-2]: Accettato nella [votazione popolare del 9 feb. 2003](http://www.admin.ch/ch/i/pore/va/20030209/index.html), in vigore dal 1° ago. 2003 (DF 4 ott. 2002, DCF 25 mar. 2003, DF 19 giu. 2003 – [RU **2003** 1949](https://fedlex.data.admin.ch/eli/oc/2003/296); [FF **2001** 4315](https://fedlex.data.admin.ch/eli/fga/2001/781)4511, [**2002** 5783](https://fedlex.data.admin.ch/eli/fga/2002/1020), [**2003** 2713](https://fedlex.data.admin.ch/eli/fga/2003/390)[3394](https://fedlex.data.admin.ch/eli/fga/2003/586)[3401](https://fedlex.data.admin.ch/eli/fga/2003/588)).
+[^art_141-3]: Abrogato nella [votazione popolare del 9 feb. 2003](http://www.admin.ch/ch/i/pore/va/20030209/index.html), con effetto dal 1° ago. 2003 (DF 4 ott. 2002, DCF 25 mar. 2003, DF 19 giu. 2003 – [RU **2003** 1949](https://fedlex.data.admin.ch/eli/oc/2003/296); [FF **2001** 4315](https://fedlex.data.admin.ch/eli/fga/2001/781)4511, [**2002** 5783](https://fedlex.data.admin.ch/eli/fga/2002/1020), [**2003** 2713](https://fedlex.data.admin.ch/eli/fga/2003/390)).
 
-#### Art. 141*a*[^art_141aattuazione-1] Attuazione dei trattati internazionali
+#### Art. 141*a*[^art_141a-1] Attuazione dei trattati internazionali
 
 <sup>1</sup> Se il decreto di approvazione di un trattato internazionale sottostà al referendum obbligatorio, l’Assemblea federale può includere nel decreto le modifiche costituzionali necessarie per l’attuazione del trattato.
 
 <sup>2</sup> Se il decreto di approvazione di un trattato internazionale sottostà al referendum facoltativo, l’Assemblea federale può includere nel decreto le modifiche legislative necessarie per l’attuazione del trattato.
 
-[^art_141aattuazione-1]: Accettato nella votazione popolare del 9 feb. 2003, in vigore dal 1° ago. 2003 (DF 4 ott. 2002, DCF 25 mar. 2003, DF 19 giu. 2003 – RU 2003 1949; FF 2001 4315 4511, 2002 5783, 2003 2713).
+[^art_141a-1]: Accettato nella [votazione popolare del 9 feb. 2003](http://www.admin.ch/ch/i/pore/va/20030209/index.html), in vigore dal 1° ago. 2003 (DF 4 ott. 2002, DCF 25 mar. 2003, DF 19 giu. 2003 – [RU **2003** 1949](https://fedlex.data.admin.ch/eli/oc/2003/296); [FF **2001** 4315](https://fedlex.data.admin.ch/eli/fga/2001/781)4511, [**2002** 5783](https://fedlex.data.admin.ch/eli/fga/2002/1020), [**2003** 2713](https://fedlex.data.admin.ch/eli/fga/2003/390)).
 
 #### Art. 142 Maggioranze richieste
 
@@ -1814,13 +1815,13 @@ L’Assemblea federale dispone di servizi parlamentari. Può far capo ai servizi
 <sup>3</sup> La legge prevede deroghe al fine di garantire che, in caso di disaccordo fra le due Camere, sia presa una decisione concernente:
 
 - a. la validità o la nullità parziale di un’iniziativa popolare;
-- b. [^art_156deliberazione-1] la concretizzazione di un’iniziativa popolare presentata in forma di proposta generica e accettata dal Popolo;
-- c. [^art_156deliberazione-2] la concretizzazione di un decreto federale che dispone la revisione totale della Costituzione ed è stato accettato dal Popolo;
-- d. il preventivo o un’aggiunta al medesimo.[^art_156deliberazione-3]
+- b.[^art_156-1] la concretizzazione di un’iniziativa popolare presentata in forma di proposta generica e accettata dal Popolo;
+- c.[^art_156-2] la concretizzazione di un decreto federale che dispone la revisione totale della Costituzione ed è stato accettato dal Popolo;
+- d. il preventivo o un’aggiunta al medesimo.[^art_156-3]
 
-[^art_156deliberazione-1]: Accettata nella votazione popolare del 27 set. 2009, in vigore dal 27 set. 2009 (DF del 19 dic. 2008, DCF del 1° dic. 2009 – RU 2009 6409; FF 2008 2421 2437, 2009 13 7599).
-[^art_156deliberazione-2]: Accettata nella votazione popolare del 27 set. 2009, in vigore dal 27 set. 2009 (DF del 19 dic. 2008, DCF del 1° dic. 2009 – RU 2009 6409; FF 2008 2421 2437, 2009 13 7599).
-[^art_156deliberazione-3]: Accettato nella votazione popolare del 9 feb. 2003, in vigore dal 1° ago 2003, in vigore per le lett. a e d dal 1° ago. 2003 (DF 4 ott. 2002, DCF 25 mar. 2003, DF 19 giu. 2003 – RU 2003 1949; FF 2001 4315 4511, 2002 5783, 2003 2713 3394 3401).
+[^art_156-1]: Accettata nella [votazione popolare del 27 set. 2009](http://www.admin.ch/ch/i/pore/va/20090927/index.html), in vigore dal 27 set. 2009 (DF del 19 dic. 2008, DCF del 1° dic. 2009 – [RU **2009** 6409](https://fedlex.data.admin.ch/eli/oc/2009/783); [FF **2008** 2421](https://fedlex.data.admin.ch/eli/fga/2008/642)[2437](https://fedlex.data.admin.ch/eli/fga/2008/644), [**2009** 13](https://fedlex.data.admin.ch/eli/fga/2009/3)[7599](https://fedlex.data.admin.ch/eli/fga/2009/1477)).
+[^art_156-2]: Accettata nella [votazione popolare del 27 set. 2009](http://www.admin.ch/ch/i/pore/va/20090927/index.html), in vigore dal 27 set. 2009 (DF del 19 dic. 2008, DCF del 1° dic. 2009 – [RU **2009** 6409](https://fedlex.data.admin.ch/eli/oc/2009/783); [FF **2008** 2421](https://fedlex.data.admin.ch/eli/fga/2008/642)[2437](https://fedlex.data.admin.ch/eli/fga/2008/644), [**2009** 13](https://fedlex.data.admin.ch/eli/fga/2009/3)[7599](https://fedlex.data.admin.ch/eli/fga/2009/1477)).
+[^art_156-3]: Accettato nella [votazione popolare del 9 feb. 2003](http://www.admin.ch/ch/i/pore/va/20030209/index.html), in vigore dal 1° ago 2003, in vigore per le lett. a e d dal 1° ago. 2003 (DF 4 ott. 2002, DCF 25 mar. 2003, DF 19 giu. 2003 – [RU **2003** 1949](https://fedlex.data.admin.ch/eli/oc/2003/296); [FF **2001** 4315](https://fedlex.data.admin.ch/eli/fga/2001/781)4511, [**2002** 5783](https://fedlex.data.admin.ch/eli/fga/2002/1020), [**2003** 2713](https://fedlex.data.admin.ch/eli/fga/2003/390)[3394](https://fedlex.data.admin.ch/eli/fga/2003/586)[3401](https://fedlex.data.admin.ch/eli/fga/2003/588)).
 
 ##### Art. 157 Deliberazione in comune
 
@@ -1846,12 +1847,12 @@ Le sedute delle Camere sono pubbliche. La legge può prevedere eccezioni.
 
 - a. la dichiarazione dell’urgenza di leggi federali;
 - b. le disposizioni in materia di sussidi contenute in leggi e decreti federali di obbligatorietà generale nonché i crediti d’impegno e le dotazioni finanziarie implicanti nuove spese uniche di oltre 20 milioni di franchi o nuove spese ricorrenti di oltre 2 milioni di franchi;
-- c. [^art_159quorum-1] l’aumento delle uscite totali in caso di fabbisogno finanziario eccezionale ai sensi dell’articolo 126 capoverso 3.
+- c.[^art_159-1] l’aumento delle uscite totali in caso di fabbisogno finanziario eccezionale ai sensi dell’articolo 126 capoverso 3.
 
-<sup>4</sup> L’Assemblea federale può adeguare al rincaro mediante ordinanza gli importi di cui al capoverso 3 lettera b.[^art_159quorum-2]
+<sup>4</sup> L’Assemblea federale può adeguare al rincaro mediante ordinanza gli importi di cui al capoverso 3 lettera b.[^art_159-2]
 
-[^art_159quorum-1]: Accettata nella votazione popolare del 2 dic. 2001, in vigore dal 2 dic. 2001 (DF del 22 giu. 2001, DCF del 4 feb. 2002 – RU 2002 241; FF 2000 4047, 2001 2093 2565, 2002 1101).
-[^art_159quorum-2]: Accettato nella votazione popolare del 2 dic. 2001, in vigore dal 2 dic. 2001 (DF del 22 giu. 2001, DCF del 4 feb. 2002 – RU 2002 241; FF 2000 4047, 2001 2093 2565, 2002 1101).
+[^art_159-1]: Accettata nella [votazione popolare del 2 dic. 2001](http://www.admin.ch/ch/i/pore/va/20011202/index.html), in vigore dal 2 dic. 2001 (DF del 22 giu. 2001, DCF del 4 feb. 2002 – [RU **2002** 241](https://fedlex.data.admin.ch/eli/oc/2002/51); [FF **2000** 4047](https://fedlex.data.admin.ch/eli/fga/2000/962), [**2001** 2093](https://fedlex.data.admin.ch/eli/fga/2001/510)[2565](https://fedlex.data.admin.ch/eli/fga/2001/554), [**2002** 1101](https://fedlex.data.admin.ch/eli/fga/2002/150)).
+[^art_159-2]: Accettato nella [votazione popolare del 2 dic. 2001](http://www.admin.ch/ch/i/pore/va/20011202/index.html), in vigore dal 2 dic. 2001 (DF del 22 giu. 2001, DCF del 4 feb. 2002 – [RU **2002** 241](https://fedlex.data.admin.ch/eli/oc/2002/51); [FF **2000** 4047](https://fedlex.data.admin.ch/eli/fga/2000/962), [**2001** 2093](https://fedlex.data.admin.ch/eli/fga/2001/510)[2565](https://fedlex.data.admin.ch/eli/fga/2001/554), [**2002** 1101](https://fedlex.data.admin.ch/eli/fga/2002/150)).
 
 ##### Art. 160 Diritto di iniziativa e di proposta
 
@@ -1974,12 +1975,12 @@ Il Consiglio federale è la suprema autorità direttiva ed esecutiva della Confe
 
 <sup>2</sup> I membri del Consiglio federale sono eletti dall’Assemblea federale dopo ogni rinnovo integrale del Consiglio nazionale.
 
-<sup>3</sup> Sono eletti per quattro anni fra tutti i cittadini svizzeri eleggibili al Consiglio nazionale.[^art_175composizione-1]
+<sup>3</sup> Sono eletti per quattro anni fra tutti i cittadini svizzeri eleggibili al Consiglio nazionale.[^art_175-1]
 
-<sup>4</sup> Le diverse regioni e le componenti linguistiche del Paese devono essere equamente rappresentate.[^art_175composizione-2]
+<sup>4</sup> Le diverse regioni e le componenti linguistiche del Paese devono essere equamente rappresentate.[^art_175-2]
 
-[^art_175composizione-1]: Accettato nella votazione popolare del 7 feb. 1999, in vigore dal 1° gen. 2000 (DF del 9 ott. 1998, DCF del 2 mar. 1999 – RU 1999 1239; FF 1993 IV 501, 1994 III 1236, 1998 3787, 1999 2144 7589).
-[^art_175composizione-2]: Accettato nella votazione popolare del 7 feb. 1999, in vigore dal 1° gen. 2000 (DF del 9 ott. 1998, DCF del 2 mar. 1999 – RU 1999 1239; FF 1993 IV 501, 1994 III 1236, 1998 3787, 1999 2144 7589).
+[^art_175-1]: Accettato nella [votazione popolare del 7 feb. 1999](http://www.admin.ch/ch/i/pore/va/19990207/index.html), in vigore dal 1° gen. 2000 (DF del 9 ott. 1998, DCF del 2 mar. 1999 – [RU **1999** 1239](https://fedlex.data.admin.ch/eli/oc/1999/168); [FF **1993** IV 501](https://fedlex.data.admin.ch/eli/fga/1993/4_554_566_501), [**1994** III 1236](https://fedlex.data.admin.ch/eli/fga/1994/3_1370_1356_1236), **1998** 3787, **1999** 2144 [7589](https://fedlex.data.admin.ch/eli/fga/1999/1_8768_7967_7589)).
+[^art_175-2]: Accettato nella [votazione popolare del 7 feb. 1999](http://www.admin.ch/ch/i/pore/va/19990207/index.html), in vigore dal 1° gen. 2000 (DF del 9 ott. 1998, DCF del 2 mar. 1999 – [RU **1999** 1239](https://fedlex.data.admin.ch/eli/oc/1999/168); [FF **1993** IV 501](https://fedlex.data.admin.ch/eli/fga/1993/4_554_566_501), [**1994** III 1236](https://fedlex.data.admin.ch/eli/fga/1994/3_1370_1356_1236), **1998** 3787, **1999** 2144 [7589](https://fedlex.data.admin.ch/eli/fga/1999/1_8768_7967_7589)).
 
 ##### Art. 176 Presidenza
 
@@ -2072,9 +2073,9 @@ Il Consiglio federale sottopone all’Assemblea federale disegni di atti legisla
 
 <sup>2</sup> La legge può conferire al Consiglio federale altri compiti e attribuzioni.
 
-### Capitolo 4:[^capitolo_4_tribunale_federale_e_altre_au-1] Tribunale federale e altre autorità giudiziarie
+### Capitolo 4:**[^capitolo_4_tribunale_federale_e_altre_au-1]** Tribunale federale e altre autorità giudiziarie
 
-[^capitolo_4_tribunale_federale_e_altre_au-1]: Accettato nella votazione popolare del 12 mar. 2000, in vigore dal 1° gen. 2007 (DF dell’8 ott. 1999, DCF del 17 mag. 2000, DF del 8 mar. 2005 – RU 2002 3148, 2006 1059; FF 1997 I 1, 1999 7454, 2000 2656, 2001 3764).
+[^capitolo_4_tribunale_federale_e_altre_au-1]: Accettato nella [votazione popolare del 12 mar. 2000](http://www.admin.ch/ch/i/pore/va/20000312/index.html), in vigore dal 1° gen. 2007 (DF dell’8 ott. 1999, DCF del 17 mag. 2000, DF del 8 mar. 2005 – [RU **2002** 3148](https://fedlex.data.admin.ch/eli/oc/2002/467), [**2006** 1059](https://fedlex.data.admin.ch/eli/oc/2006/185); [FF **1997** I 1](https://fedlex.data.admin.ch/eli/fga/1997/1_1_1_1), [**1999** 7454](https://fedlex.data.admin.ch/eli/fga/1999/1_8633_7831_7454), [**2000** 2656](https://fedlex.data.admin.ch/eli/fga/2000/615), [**2001** 3764](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
 #### Art. 188 Statuto del Tribunale federale
 
@@ -2095,7 +2096,7 @@ Il Consiglio federale sottopone all’Assemblea federale disegni di atti legisla
 - e. dell’autonomia comunale e di altre garanzie che i Cantoni conferiscono ad altri enti di diritto pubblico;
 - f. delle disposizioni federali e cantonali sui diritti politici.
 
-<sup>1bis</sup> …[^art_189competenze-1]
+<sup>1bis</sup> …[^art_189-1]
 
 <sup>2</sup> Il Tribunale federale giudica inoltre le controversie tra la Confederazione e i Cantoni e quelle tra Cantoni.
 
@@ -2103,7 +2104,7 @@ Il Consiglio federale sottopone all’Assemblea federale disegni di atti legisla
 
 <sup>4</sup> Gli atti dell’Assemblea federale e del Consiglio federale non possono essere impugnati presso il Tribunale federale. Le eccezioni sono stabilite dalla legge.
 
-[^art_189competenze-1]: Accettata nella votazione popolare del 9 feb. 2003 (DF 4 ott. 2002, DCF 25 mar. 2003 – RU 2003 1949; FF 2001 4315 4511, 2002 5783, 2003 2713). Abrogato nella votazione popolare del 27 set. 2009, con effetto dal 27 set. 2009 (DF del 19 dic. 2008, DCF del 1° dic. 2009 – RU 2009 6409; FF 2008 2421 2437, 2009 13 7599). Questo cpv. non è mai entrato in vigore nel testo del DF del 4 ott. 2002.
+[^art_189-1]: Accettata nella [votazione popolare del 9 feb. 2003](http://www.admin.ch/ch/i/pore/va/20030209/index.html)(DF 4 ott. 2002, DCF 25 mar. 2003 – [RU **2003** 1949](https://fedlex.data.admin.ch/eli/oc/2003/296); [FF **2001** 4315](https://fedlex.data.admin.ch/eli/fga/2001/781)4511, [**2002** 5783](https://fedlex.data.admin.ch/eli/fga/2002/1020), [**2003** 2713](https://fedlex.data.admin.ch/eli/fga/2003/390)). Abrogato nella [votazione popolare del 27 set. 2009](http://www.admin.ch/ch/i/pore/va/20090927/index.html), con effetto dal 27 set. 2009 (DF del 19 dic. 2008, DCF del 1° dic. 2009 – [RU **2009** 6409](https://fedlex.data.admin.ch/eli/oc/2009/783); [FF **2008** 2421](https://fedlex.data.admin.ch/eli/fga/2008/642)[2437](https://fedlex.data.admin.ch/eli/fga/2008/644), [**2009** 13](https://fedlex.data.admin.ch/eli/fga/2009/3)[7599](https://fedlex.data.admin.ch/eli/fga/2009/1477)). Questo cpv. non è mai entrato in vigore nel testo del DF del 4 ott. 2002.
 
 #### Art. 190 Diritto determinante
 
@@ -2119,7 +2120,7 @@ Le leggi federali e il diritto internazionale sono determinanti per il Tribunale
 
 <sup>4</sup> La legge può prevedere una procedura semplificata per ricorsi manifestamente infondati.
 
-#### Art. 191*a*[^art_191aaltre-1] Altre autorità giudiziarie della Confederazione
+#### Art. 191*a*[^art_191a-1] Altre autorità giudiziarie della Confederazione
 
 <sup>1</sup> La Confederazione istituisce una Corte penale; la Corte giudica in prima istanza le cause penali che la legge attribuisce alla giurisdizione federale. La legge può conferirle altre competenze.
 
@@ -2127,7 +2128,7 @@ Le leggi federali e il diritto internazionale sono determinanti per il Tribunale
 
 <sup>3</sup> La legge può prevedere altre autorità giudiziarie della Confederazione.
 
-[^art_191aaltre-1]: Accettato nella votazione popolare del 12 mar. 2000, in vigore per il cpv. 1 dal 1° apr. 2003, per i cpv. 2 e 3 dal 1° set. 2005 (DF dell’8 ott. 1999, DCF del 17 mag. 2000, DF del 24 set. 2002, DF del 2 mar. 2005 – RU 2002 3148, 2005 1475; FF 1997 I 1, 1999 7454, 2000 2656, 2001 3764 e 2004 4228).
+[^art_191a-1]: Accettato nella [votazione popolare del 12 mar. 2000](http://www.admin.ch/ch/i/pore/va/20000312/index.html), in vigore per il cpv. 1 dal 1° apr. 2003, per i cpv. 2 e 3 dal 1° set. 2005 (DF dell’8 ott. 1999, DCF del 17 mag. 2000, DF del 24 set. 2002, DF del 2 mar. 2005 – [RU **2002** 3148](https://fedlex.data.admin.ch/eli/oc/2002/467), [**2005** 1475](https://fedlex.data.admin.ch/eli/oc/2005/222); [FF **1997** I 1](https://fedlex.data.admin.ch/eli/fga/1997/1_1_1_1), [**1999** 7454](https://fedlex.data.admin.ch/eli/fga/1999/1_8633_7831_7454), [**2000** 2656](https://fedlex.data.admin.ch/eli/fga/2000/615), [**2001** 3764](https://fedlex.data.admin.ch/eli/fga/2001/731)e [**2004** 4228](https://fedlex.data.admin.ch/eli/fga/2004/838)).
 
 #### Art. 191*b* Autorità giudiziarie dei Cantoni
 
@@ -2139,7 +2140,7 @@ Le leggi federali e il diritto internazionale sono determinanti per il Tribunale
 
 Nella loro attività giurisdizionale le autorità giudiziarie sono indipendenti e sottostanno al solo diritto.
 
-## Titolo sesto: <br>Revisione della Costituzione federale e disposizioni transitorie
+## Titolo sesto: Revisione della Costituzione federale e disposizioni transitorie
 
 ### Capitolo 1: Revisione
 
@@ -2173,33 +2174,36 @@ La Costituzione federale interamente o parzialmente riveduta entra in vigore con
 
 ### Capitolo 2: Disposizioni transitorie
 
-#### Art. 196 Disposizioni transitorie secondo il decreto federale <br>del 18 dicembre 1998 su una nuova Costituzione federale[^art_196disposizioni-1]
+#### Art. 196 Disposizioni transitorie secondo il decreto federale del 18 dicembre 1998 su una nuova Costituzione federale[^art_196-1]
 
-1\. Disposizione transitoria dell’art. 84 (Transito alpino)
+#### Disposizione transitoria dell’art. 84 (Transito alpino)
+
+[^art_196-1]: Accettato nella [votazione popolare del 3 mar. 2002](http://www.admin.ch/ch/i/pore/va/20020303/index.html), in vigore dal 3 mar. 2002 (DF del 5 ott. 2001, DCF del 26 apr. 2002 – [RU **2002** 885](https://fedlex.data.admin.ch/eli/oc/2002/156); [FF **2000** 2204](https://fedlex.data.admin.ch/eli/fga/2000/488), [**2001** 1035](https://fedlex.data.admin.ch/eli/fga/2001/230)[5157](https://fedlex.data.admin.ch/eli/fga/2001/891), [**2002** 3320](https://fedlex.data.admin.ch/eli/fga/2002/523)).
 
 Il trasferimento del trasporto merci di transito dalla strada alla ferrovia deve essere ultimato entro dieci anni dall’accettazione dell’iniziativa popolare per la protezione della regione alpina dal traffico di transito.
 
-2\. Disposizione transitoria dell’art. 85 (Tassa sul traffico pesante)
+#### Disposizione transitoria dell’art. 85 (Tassa sul traffico pesante)
 
 <sup>1</sup> Per l’utilizzazione delle strade aperte al traffico generale, la Confederazione riscuote una tassa annua sui veicoli a motore e rimorchi svizzeri ed esteri con un peso complessivo di oltre 3,5 tonnellate ciascuno.
 
 <sup>2</sup> La tassa ammonta a:
 
-| a. per gli autocarri e i veicoli articolati: | Fr. |
+|  | Fr. |
 |---|---|
-| – di oltre 3,5 fino a 12 tonnellate | 650 |
-| – di oltre 12 fino a 18 tonnellate | 2000 |
-| – di oltre 18 fino a 26 tonnellate | 3000 |
-| – di oltre 26 tonnellate | 4000 |
-| b. per i rimorchi: |  |
-| – di oltre 3,5 fino a 8 tonnellate | 650 |
-| – di oltre 8 fino a 10 tonnellate | 1500 |
-| – di oltre 10 tonnellate | 2000 |
-| c. per gli autobus: | 650 |
+| - a. per gli autocarri e i veicoli articolati: |  |
+| - – di oltre 3,5 fino a 12 tonnellate | 650 |
+| - – di oltre 12 fino a 18 tonnellate | 2000 |
+| - – di oltre 18 fino a 26 tonnellate | 3000 |
+| - – di oltre 26 tonnellate | 4000 |
+| - b. per i rimorchi: |  |
+| - – di oltre 3,5 fino a 8 tonnellate | 650 |
+| - – di oltre 8 fino a 10 tonnellate | 1500 |
+| - – di oltre 10 tonnellate | 2000 |
+| - c. per gli autobus: | 650 |
 
 <sup>3</sup> L’ammontare della tassa può essere adattato mediante legge federale, sempreché i costi del traffico stradale lo giustifichino.
 
-<sup>4</sup> Inoltre, il Consiglio federale può, mediante ordinanza, adeguare la categoria tariffale dalle 12 tonnellate in poi secondo il capoverso 2 a eventuali modifiche delle categorie di peso nella legge federale del 19 dicembre 1958[^art_196disposizioni-2] sulla circolazione stradale.
+<sup>4</sup> Inoltre, il Consiglio federale può, mediante ordinanza, adeguare la categoria tariffale dalle 12 tonnellate in poi secondo il capoverso 2 a eventuali modifiche delle categorie di peso nella legge federale del 19 dicembre 1958[^disposizione_transitoria_dell_art_85_tas-1] sulla circolazione stradale.
 
 <sup>5</sup> Per i veicoli che non circolano in Svizzera tutto l’anno, il Consiglio federale gradua corrispondentemente l’ammontare della tassa; considera il dispendio causato dalla riscossione.
 
@@ -2207,207 +2211,223 @@ Il trasferimento del trasporto merci di transito dalla strada alla ferrovia deve
 
 <sup>7</sup> In via legislativa si potrà rinunciare interamente o parzialmente alla tassa.
 
-<sup>8</sup> Il presente articolo ha effetto sino all’entrata in vigore della legge del 19 dicembre 1997[^art_196disposizioni-3] concernente una tassa sul traffico pesante commisurata alle prestazioni.
+<sup>8</sup> Il presente articolo ha effetto sino all’entrata in vigore della legge del 19 dicembre 1997[^disposizione_transitoria_dell_art_85_tas-2] concernente una tassa sul traffico pesante commisurata alle prestazioni.
 
-3\. Disposizioni transitorie dell’articolo 86 (Impiego di tasse per compiti e spese connessi alla circolazione stradale), dell’articolo 87 (Ferrovie e altri mezzi di trasporto) e dell’articolo 87a (Infrastruttura ferroviaria[^art_196disposizioni-4]
+#### Disposizioni transitorie dell’articolo 86 (Impiego di tasse per compiti e spese connessi alla circolazione stradale), dell’articolo 87 (Ferrovie e altri mezzi di trasporto) e dell’articolo 87a (Infrastruttura ferroviaria[^disposizioni_transitorie_dell_articolo_8-1]
+
+[^disposizione_transitoria_dell_art_85_tas-1]: [RS **741.01**](https://fedlex.data.admin.ch/eli/cc/1959/679_705_685)
+[^disposizione_transitoria_dell_art_85_tas-2]: [RS **641.81**](https://fedlex.data.admin.ch/eli/cc/2000/24)
+[^disposizioni_transitorie_dell_articolo_8-1]: Accettato nella [votazione popolare del 12 feb. 2017](http://www.admin.ch/ch/i/pore/va/20170212/index.html), in vigore dal 1° gen. 2018 (DF del 18 feb. 2015, DF del 30 set. 2016, DCF del 10 nov. 2016, DCF 13 apr. 2017; [RU **2017** 6731](https://fedlex.data.admin.ch/eli/oc/2017/751); [FF **2015** 1717](https://fedlex.data.admin.ch/eli/fga/2015/416), [**2016** 6825](https://fedlex.data.admin.ch/eli/fga/2016/1628)[7467](https://fedlex.data.admin.ch/eli/fga/2016/1957), [**2017** 2961](https://fedlex.data.admin.ch/eli/fga/2017/748)).
 
 <sup>1</sup> I grandi progetti ferroviari comprendono la nuova ferrovia transalpina (NFTA), Ferrovia 2000, il raccordo della Svizzera orientale e occidentale alla rete ferroviaria europea ad alta velocità e il miglioramento, per mezzo di provvedimenti attivi e passivi, della protezione contro l’inquinamento fonico lungo le tratte ferroviarie.
 
-<sup>2</sup> Fino alla conclusione della rimunerazione e del rimborso degli anticipi al fondo di cui all’articolo 87*a* capoverso 2, i mezzi di cui all’articolo 86 capoverso 2 lettera e sono accreditati al finanziamento speciale del traffico stradale di cui all’articolo 86 capoverso 4 anziché al fondo di cui all’articolo 86 capoverso 2.[^art_196disposizioni-5]
+<sup>2</sup> Fino alla conclusione della rimunerazione e del rimborso degli anticipi al fondo di cui all’articolo 87*a* capoverso 2, i mezzi di cui all’articolo 86 capoverso 2 lettera e sono accreditati al finanziamento speciale del traffico stradale di cui all’articolo 86 capoverso 4 anziché al fondo di cui all’articolo 86 capoverso 2.[^disposizioni_transitorie_dell_articolo_8-2]
 
-<sup>2bis</sup> Il Consiglio federale può utilizzare i mezzi di cui al capoverso 2 fino al 31 dicembre 2018 per finanziare l’infrastruttura ferroviaria e, in seguito, per rimunerare e rimborsare gli anticipi al fondo di cui all’articolo 87*a* capoverso 2. I mezzi sono calcolati conformemente all’articolo 86 capoverso 2 lettera e.[^art_196disposizioni-6]
+<sup>2bis</sup> Il Consiglio federale può utilizzare i mezzi di cui al capoverso 2 fino al 31 dicembre 2018 per finanziare l’infrastruttura ferroviaria e, in seguito, per rimunerare e rimborsare gli anticipi al fondo di cui all’articolo 87*a* capoverso 2. I mezzi sono calcolati conformemente all’articolo 86 capoverso 2 lettera e.[^disposizioni_transitorie_dell_articolo_8-3]
 
-<sup>2ter</sup> L’aliquota di cui all’articolo 86 capoverso 2 lettera f si applica due anni dopo l’entrata in vigore di tale disposizione. Prima di tale data ammonta al 5 per cento.[^art_196disposizioni-7]
+<sup>2ter</sup> L’aliquota di cui all’articolo 86 capoverso 2 lettera f si applica due anni dopo l’entrata in vigore di tale disposizione. Prima di tale data ammonta al 5 per cento.[^disposizioni_transitorie_dell_articolo_8-4]
 
-<sup>3</sup> Il finanziamento dei grandi progetti ferroviari conformemente al capoverso 1 avviene tramite il fondo di cui all’articolo 87*a* capoverso 2.[^art_196disposizioni-8]
+<sup>3</sup> Il finanziamento dei grandi progetti ferroviari conformemente al capoverso 1 avviene tramite il fondo di cui all’articolo 87*a* capoverso 2.[^disposizioni_transitorie_dell_articolo_8-5]
 
 <sup>4</sup> I quattro grandi progetti ferroviari previsti nel capoverso 1 sono decisi mediante leggi federali. Occorre provare la necessità e la realizzabilità di ogni grande progetto nel suo insieme. Per il progetto NFTA ogni diversa fase di costruzione è integrata nella legge federale. L’Assemblea federale stanzia i necessari mezzi finanziari mediante crediti d’impegno. Il Consiglio federale approva le tappe dei lavori e stabilisce le scadenze.
 
 <sup>5</sup> La presente disposizione è valida fino alla conclusione dei lavori di costruzione e del finanziamento (rimborso degli anticipi) dei grandi progetti ferroviari di cui al capoverso 1.
 
-4\. Disposizione transitoria dell’art. 90 (Energia nucleare)
+#### Disposizione transitoria dell’art. 90 (Energia nucleare)
+
+[^disposizioni_transitorie_dell_articolo_8-2]: Accettato nella [votazione popolare del 12 feb. 2017](http://www.admin.ch/ch/i/pore/va/20170212/index.html), in vigore dal 1° gen. 2018 (DF del 18 feb. 2015, DF del 30 set. 2016, DCF del 10 nov. 2016, DCF 13 apr. 2017; [RU **2017** 6731](https://fedlex.data.admin.ch/eli/oc/2017/751); [FF **2015** 1717](https://fedlex.data.admin.ch/eli/fga/2015/416), [**2016** 6825](https://fedlex.data.admin.ch/eli/fga/2016/1628)[7467](https://fedlex.data.admin.ch/eli/fga/2016/1957), [**2017** 2961](https://fedlex.data.admin.ch/eli/fga/2017/748)).
+[^disposizioni_transitorie_dell_articolo_8-3]: Accettato nella [votazione popolare del 12 feb. 2017](http://www.admin.ch/ch/i/pore/va/20170212/index.html), in vigore dal 1° gen. 2018 (DF del 18 feb. 2015, DF del 30 set. 2016, DCF del 10 nov. 2016, DCF 13 apr. 2017; [RU **2017** 6731](https://fedlex.data.admin.ch/eli/oc/2017/751); [FF **2015** 1717](https://fedlex.data.admin.ch/eli/fga/2015/416), [**2016** 6825](https://fedlex.data.admin.ch/eli/fga/2016/1628)[7467](https://fedlex.data.admin.ch/eli/fga/2016/1957), [**2017** 2961](https://fedlex.data.admin.ch/eli/fga/2017/748)).
+[^disposizioni_transitorie_dell_articolo_8-4]: Accettato nella [votazione popolare del 12 feb. 2017](http://www.admin.ch/ch/i/pore/va/20170212/index.html), in vigore dal 1° gen. 2018 (DF del 18 feb. 2015, DF del 30 set. 2016, DCF del 10 nov. 2016, DCF 13 apr. 2017; [RU **2017** 6731](https://fedlex.data.admin.ch/eli/oc/2017/751); [FF **2015** 1717](https://fedlex.data.admin.ch/eli/fga/2015/416), [**2016** 6825](https://fedlex.data.admin.ch/eli/fga/2016/1628)[7467](https://fedlex.data.admin.ch/eli/fga/2016/1957), [**2017** 2961](https://fedlex.data.admin.ch/eli/fga/2017/748)).
+[^disposizioni_transitorie_dell_articolo_8-5]: Accettato nella [votazione popolare del 9 feb. 2014](http://www.admin.ch/ch/i/pore/va/20140209/index.html), in vigore dal 1° gen. 2016 (DF del 20 giu. 2013, DCF 13 mag. 2014, DCF 2 giu. 2014, DCF 6 giu. 2014 – [RU **2015** 645](https://fedlex.data.admin.ch/eli/oc/2015/104); [FF **2010** 5843](https://fedlex.data.admin.ch/eli/fga/2010/1168), [**2012** 1283](https://fedlex.data.admin.ch/eli/fga/2012/305), [**2013** 4003](https://fedlex.data.admin.ch/eli/fga/2013/897)5646, [**2014** 3507](https://fedlex.data.admin.ch/eli/fga/2014/970)[3511](https://fedlex.data.admin.ch/eli/fga/2014/972)).
 
 Sino al 23 settembre 2000 non saranno rilasciate autorizzazioni di massima, di costruzione, di avviamento o d’esercizio per nuovi impianti di produzione di energia nucleare.
 
-5\. Disposizione transitoria dell’art. 95 (Attività economica privata)
+#### Disposizione transitoria dell’art. 95 (Attività economica privata)
 
 Fino all’emanazione della pertinente legislazione federale, i Cantoni sono tenuti a riconoscere reciprocamente gli attestati di fine studi.
 
-6\. Disposizione transitoria dell’art. 102 (Approvvigionamento del Paese)
+#### Disposizione transitoria dell’art. 102 (Approvvigionamento del Paese)
 
 <sup>1</sup> La Confederazione assicura l’approvvigionamento del Paese in cereali e farina panificabili.
 
 <sup>2</sup> La presente disposizione transitoria rimane in vigore sino al 31 dicembre 2003 al più tardi.
 
-7\. Disposizione transitoria dell’art. 103 (Politica strutturale)
+#### Disposizione transitoria dell’art. 103 (Politica strutturale)
 
 Per non oltre dieci anni dall’entrata in vigore della presente Costituzione, i Cantoni possono mantenere i loro disciplinamenti che, per assicurare l’esistenza di parti significative di un determinato ramo dell’industria alberghiera e della ristorazione, subordinano alla prova del bisogno l’apertura di nuovi esercizi pubblici.
 
-8\. ...[^art_196disposizioni-9]
+#### ...*[^x-1]*
 
-9\. Disposizione transitoria dell’art. 110 cpv. 3 (Festa nazionale)
+[^x-1]: L’art. 106 ha un nuovo testo dall’11 mar. 2012, le disp. trans. sono prive d’oggetto.
+
+#### Disposizione transitoria dell’art. 110 cpv. 3 (Festa nazionale)
 
 <sup>1</sup> Sino all’entrata in vigore della nuova legislazione federale, il Consiglio federale disciplina i particolari.
 
-<sup>2</sup> Il giorno della festa nazionale non è computato nel numero dei giorni festivi secondo l’articolo 18 capoverso 2 della legge del 13 marzo 1964[^art_196disposizioni-10] sul lavoro.
+<sup>2</sup> Il giorno della festa nazionale non è computato nel numero dei giorni festivi secondo l’articolo 18 capoverso 2 della legge del 13 marzo 1964[^disposizione_transitoria_dell_art_110_cp-1] sul lavoro.
 
-10\. ...[^art_196disposizioni-11]
+#### …*[^x-2]*
 
-11\. Disposizione transitoria dell’art. 113 (Previdenza professionale)
+[^disposizione_transitoria_dell_art_110_cp-1]: [RS **822.11**](https://fedlex.data.admin.ch/eli/cc/1966/57_57_57)
+[^x-2]: Abrogato nella [votazione popolare del 28 nov. 2004](http://www.admin.ch/ch/i/pore/va/20041128/index.html), con effetto dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – [RU **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2065](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 5745](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 849](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+
+#### Disposizione transitoria dell’art. 113 (Previdenza professionale)
 
 Gli assicurati che appartengono alla generazione d’entrata e che non dispongono pertanto di un periodo intero di contribuzione devono poter beneficiare della protezione minima prescritta dalla legge, a seconda dell’importo del loro reddito, entro 10–20 anni dall’entrata in vigore di quest’ultima.
 
-12\. ...[^art_196disposizioni-12]
+#### ...*[^x-3]*
 
-13.[^art_196disposizioni-13] Disposizione transitoria dell’art. 128 (Durata della riscossione dell’imposta)
+[^x-3]: L’art. 126 ha un nuovo testo dal 2 dic. 2001, le disp. trans. sono prive d’oggetto.
 
-La facoltà di riscuotere l’imposta federale diretta decade alla fine del 2020.
+#### 13.*[^13_disposizione_transitoria_dell_art_128-1]* Disposizione transitoria dell’art. 128 (Durata della riscossione dell’imposta)
 
-14.[^art_196disposizioni-14] Disposizioni transitorie ad art. 130 (Imposta sul valore aggiunto)[^art_196disposizioni-15]
+[^13_disposizione_transitoria_dell_art_128-1]: Accettato nella [votazione popolare del 4 mar. 2018](http://www.admin.ch/ch/i/pore/va/20180304/index.html), in vigore dal 1° gen. 2021 (DF del 16. giu. 2017, DCF del 13 feb. 2019 – [RU **2019** 769](https://fedlex.data.admin.ch/eli/oc/2019/137); [FF **2016** 5609](https://fedlex.data.admin.ch/eli/fga/2016/1193), [**2017** 3611](https://fedlex.data.admin.ch/eli/fga/2017/1059), [**2018** 2297](https://fedlex.data.admin.ch/eli/fga/2018/1088)).
 
-<sup>1</sup> La facoltà di riscuotere l’imposta sul valore aggiunto decade alla fine del 2020.
+La facoltà di riscuotere l’imposta federale diretta decade alla fine del 2035.
+
+#### 14.*[^14_disposizioni_transitorie_ad_art_130_i-1]* Disposizioni transitorie ad art. 130 (Imposta sul valore aggiunto)*[^14_disposizioni_transitorie_ad_art_130_i-2]*
+
+[^14_disposizioni_transitorie_ad_art_130_i-1]: Accettato nella [votazione popolare del 28 nov. 2004](http://www.admin.ch/ch/i/pore/va/20041128/index.html), in vigore dal 1° gen. 2007 (DF del del 19 mar. 2004, DCF del 26 gen. 2005, DCF del 2 feb. 2006 – [RU **2006** 1057](https://fedlex.data.admin.ch/eli/oc/2006/184); [FF **2003** 1361](https://fedlex.data.admin.ch/eli/fga/2003/220), [**2004** 1175](https://fedlex.data.admin.ch/eli/fga/2004/254), [**2005** 849](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^14_disposizioni_transitorie_ad_art_130_i-2]: Accettato nella [votazione popolare del 26 set. 2009](http://www.admin.ch/ch/i/pore/va/20090926/index.html), in vigore dal 1° gen. 2011 (DF del 13 giu. 2008 e del 12 giu. 2009, DCF del 7 set. 2010 – [RU **2010** 3821](https://fedlex.data.admin.ch/eli/oc/2010/542); [FF **2005** 4151](https://fedlex.data.admin.ch/eli/fga/2005/721), [**2008** 4573](https://fedlex.data.admin.ch/eli/fga/2008/933), [**2009** 3753](https://fedlex.data.admin.ch/eli/fga/2009/772)[3759](https://fedlex.data.admin.ch/eli/fga/2009/774)[3761](https://fedlex.data.admin.ch/eli/fga/2009/775)[7599](https://fedlex.data.admin.ch/eli/fga/2009/1477)).
+
+<sup>1</sup> La facoltà di riscuotere l’imposta sul valore aggiunto decade alla fine del 2035.[^14_disposizioni_transitorie_ad_art_130_i-3]
 
 <sup>2</sup> Per garantire il finanziamento dell’assicurazione invalidità, il Consiglio federale aumenta le aliquote dell’imposta sul valore aggiunto, dal 1° gennaio 2011 al 31 dicembre 2017, come segue:
 
-- .. .
+- ...
 
-<sup>3</sup> Il provento dell’aumento secondo il capoverso 2 è devoluto integralmente al fondo di compensazione dell’assicurazione invalidità.[^art_196disposizioni-16]
+<sup>3</sup> Il provento dell’aumento secondo il capoverso 2 è devoluto integralmente al fondo di compensazione dell’assicurazione invalidità.[^14_disposizioni_transitorie_ad_art_130_i-4]
 
-<sup>4</sup> Per garantire il finanziamento dell’infrastruttura ferroviaria, dal 1° gennaio 2018 il Consiglio federale aumenta di 0,1 punti percentuali le aliquote secondo l’articolo 25 della legge del 12 giugno 2009[^art_196disposizioni-17] sull’IVA; in caso di proroga del termine di cui al capoverso 1, l’aumento si applica al più tardi sino al 31 dicembre 2030.[^art_196disposizioni-18]
+<sup>4</sup> Per garantire il finanziamento dell’infrastruttura ferroviaria, dal 1° gennaio 2018 il Consiglio federale aumenta di 0,1 punti percentuali le aliquote secondo l’articolo 25 della legge del 12 giugno 2009[^14_disposizioni_transitorie_ad_art_130_i-5] sull’IVA; in caso di proroga del termine di cui al capoverso 1, l’aumento si applica al più tardi sino al 31 dicembre 2030.[^14_disposizioni_transitorie_ad_art_130_i-6]
 
-<sup>5</sup> Il provento dell’aumento secondo il capoverso 4 è devoluto integralmente al fondo di cui all’articolo 87*a.*[^art_196disposizioni-19]
+<sup>5</sup> Il provento dell’aumento secondo il capoverso 4 è devoluto integralmente al fondo di cui all’articolo 87*a.*[^14_disposizioni_transitorie_ad_art_130_i-7]
 
-15\. Disposizione transitoria dell’art. 131 (Imposta sulla birra)
+#### ...*[^x-4]*
 
-Fino all’emanazione della nuova legge federale[^art_196disposizioni-20], l’imposta sulla birra è riscossa secondo il diritto anteriore.
+[^14_disposizioni_transitorie_ad_art_130_i-3]: Accettato nella [votazione popolare del 4 mar. 2018](http://www.admin.ch/ch/i/pore/va/20180304/index.html), in vigore dal 1° gen. 2021 (DF del 16. giu. 2017, DCF del 13 feb. 2019 – [RU **2019** 769](https://fedlex.data.admin.ch/eli/oc/2019/137); [FF **2016** 5609](https://fedlex.data.admin.ch/eli/fga/2016/1193), [**2017** 3611](https://fedlex.data.admin.ch/eli/fga/2017/1059), [**2018** 2297](https://fedlex.data.admin.ch/eli/fga/2018/1088)).
+[^14_disposizioni_transitorie_ad_art_130_i-4]: Accettato nella [votazione popolare del 26 set. 2009](http://www.admin.ch/ch/i/pore/va/20090926/index.html), in vigore dal 1° gen. 2011 (DF del 13 giu. 2008 e del 12 giu. 2009, DCF del 7 set. 2010 – [RU **2010** 3821](https://fedlex.data.admin.ch/eli/oc/2010/542); [FF **2005** 4151](https://fedlex.data.admin.ch/eli/fga/2005/721), [**2008** 4573](https://fedlex.data.admin.ch/eli/fga/2008/933), [**2009** 3753](https://fedlex.data.admin.ch/eli/fga/2009/772)[3759](https://fedlex.data.admin.ch/eli/fga/2009/774)[3761](https://fedlex.data.admin.ch/eli/fga/2009/775)[7599](https://fedlex.data.admin.ch/eli/fga/2009/1477)).
+[^14_disposizioni_transitorie_ad_art_130_i-5]: [RS **641.20**](https://fedlex.data.admin.ch/eli/cc/2009/615)
+[^14_disposizioni_transitorie_ad_art_130_i-6]: Accettato nella [votazione popolare del 9 feb. 2014](http://www.admin.ch/ch/i/pore/va/20140209/index.html), in vigore dal 1° gen. 2016 (DF del 20 giu. 2013, DCF 13 mag. 2014, DCF 2 giu. 2014, DCF 6 giu. 2014 – [RU **2015** 645](https://fedlex.data.admin.ch/eli/oc/2015/104); [FF **2010** 5843](https://fedlex.data.admin.ch/eli/fga/2010/1168), [**2012** 1283](https://fedlex.data.admin.ch/eli/fga/2012/305), [**2013** 4003](https://fedlex.data.admin.ch/eli/fga/2013/897)5646, [**2014** 3507](https://fedlex.data.admin.ch/eli/fga/2014/970)[3511](https://fedlex.data.admin.ch/eli/fga/2014/972)).
+[^14_disposizioni_transitorie_ad_art_130_i-7]: Accettato nella [votazione popolare del 9 feb. 2014](http://www.admin.ch/ch/i/pore/va/20140209/index.html), in vigore dal 1° gen. 2016 (DF del 20 giu. 2013, DCF 13 mag. 2014, DCF 2 giu. 2014, DCF 6 giu. 2014 – [RU **2015** 645](https://fedlex.data.admin.ch/eli/oc/2015/104); [FF **2010** 5843](https://fedlex.data.admin.ch/eli/fga/2010/1168), [**2012** 1283](https://fedlex.data.admin.ch/eli/fga/2012/305), [**2013** 4003](https://fedlex.data.admin.ch/eli/fga/2013/897)5646, [**2014** 3507](https://fedlex.data.admin.ch/eli/fga/2014/970)[3511](https://fedlex.data.admin.ch/eli/fga/2014/972)).
+[^x-4]: Abrogato dalla [votazione popolare del 4 mar. 2018](http://www.admin.ch/ch/i/pore/va/20180304/index.html), con effetto dal 1° gen. 2021 (DF del 16. giu. 2017, DCF del 13 feb. 2019 – [RU **2019** 769](https://fedlex.data.admin.ch/eli/oc/2019/137); [FF **2016** 5609](https://fedlex.data.admin.ch/eli/fga/2016/1193), [**2017** 3611](https://fedlex.data.admin.ch/eli/fga/2017/1059), [**2018** 2297](https://fedlex.data.admin.ch/eli/fga/2018/1088)).
 
-16\. ...[^art_196disposizioni-21]
+#### …*[^x-5]*
 
-[^art_196disposizioni-1]: Accettato nella votazione popolare del 3 mar. 2002, in vigore dal 3 mar. 2002 (DF del 5 ott. 2001, DCF del 26 apr. 2002 – RU 2002 885; FF 2000 2204, 2001 1035 5157, 2002 3320).
-[^art_196disposizioni-2]: RS 741.01
-[^art_196disposizioni-3]: RS 641.81
-[^art_196disposizioni-4]: Accettato nella votazione popolare del 12 feb. 2017, in vigore dal 1° gen. 2018 (DF del 18 feb. 2015, DF del 30 set. 2016, DCF del 10 nov. 2016, DCF 13 apr. 2017; RU 2017 6731; FF 2015 1717, 2016 6825 7467, 2017 2961).
-[^art_196disposizioni-5]: Accettato nella votazione popolare del 12 feb. 2017, in vigore dal 1° gen. 2018 (DF del 18 feb. 2015, DF del 30 set. 2016, DCF del 10 nov. 2016, DCF 13 apr. 2017; RU 2017 6731; FF 2015 1717, 2016 6825 7467, 2017 2961).
-[^art_196disposizioni-6]: Accettato nella votazione popolare del 12 feb. 2017, in vigore dal 1° gen. 2018 (DF del 18 feb. 2015, DF del 30 set. 2016, DCF del 10 nov. 2016, DCF 13 apr. 2017; RU 2017 6731; FF 2015 1717, 2016 6825 7467, 2017 2961).
-[^art_196disposizioni-7]: Accettato nella votazione popolare del 12 feb. 2017, in vigore dal 1° gen. 2018 (DF del 18 feb. 2015, DF del 30 set. 2016, DCF del 10 nov. 2016, DCF 13 apr. 2017; RU 2017 6731; FF 2015 1717, 2016 6825 7467, 2017 2961).
-[^art_196disposizioni-8]: Accettato nella votazione popolare del 9 feb. 2014, in vigore dal 1° gen. 2016 (DF del 20 giu. 2013, DCF 13 mag. 2014, DCF 2 giu. 2014, DCF 6 giu. 2014 – RU 2015 645; FF 2010 5843, 2012 1283, 2013 4003 5646, 2014 3507 3511).
-[^art_196disposizioni-9]: L’art. 106 ha un nuovo testo dall’11 mar. 2012, le disp. trans. sono prive d’oggetto.
-[^art_196disposizioni-10]: RS 822.11
-[^art_196disposizioni-11]: Abrogato nella votazione popolare del 28 nov. 2004, con effetto dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
-[^art_196disposizioni-12]: L’art. 126 ha un nuovo testo dal 2 dic. 2001, le disp. trans. sono prive d’oggetto.
-[^art_196disposizioni-13]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2007 (DF del del 19 mar. 2004, DCF del 26 gen. 2005, DCF del 2 feb. 2006 – RU 2006 1057; FF 2003 1361, 2004 1175, 2005 849).
-[^art_196disposizioni-14]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2007 (DF del del 19 mar. 2004, DCF del 26 gen. 2005, DCF del 2 feb. 2006 – RU 2006 1057; FF 2003 1361, 2004 1175, 2005 849).
-[^art_196disposizioni-15]: Accettato nella votazione popolare del 26 set. 2009, in vigore dal 1° gen. 2011 (DF del 13 giu. 2008 e del 12 giu. 2009, DCF del 7 set. 2010 – RU 2010 3821; FF 2005 4151, 2008 4573, 2009 3753 3759 3761 7599).
-[^art_196disposizioni-16]: Accettato nella votazione popolare del 26 set. 2009, in vigore dal 1° gen. 2011 (DF del 13 giu. 2008 e del 12 giu. 2009, DCF del 7 set. 2010 – RU 2010 3821; FF 2005 4151, 2008 4573, 2009 3753 3759 3761 7599).
-[^art_196disposizioni-17]: RS 641.20
-[^art_196disposizioni-18]: Accettato nella votazione popolare del 9 feb. 2014, in vigore dal 1° gen. 2016 (DF del 20 giu. 2013, DCF 13 mag. 2014, DCF 2 giu. 2014, DCF 6 giu. 2014 – RU 2015 645; FF 2010 5843, 2012 1283, 2013 4003 5646, 2014 3507 3511).
-[^art_196disposizioni-19]: Accettato nella votazione popolare del 9 feb. 2014, in vigore dal 1° gen. 2016 (DF del 20 giu. 2013, DCF 13 mag. 2014, DCF 2 giu. 2014, DCF 6 giu. 2014 – RU 2015 645; FF 2010 5843, 2012 1283, 2013 4003 5646, 2014 3507 3511).
-[^art_196disposizioni-20]: RS 641.411. La L del 6 ott. 2006 è entrata in vigore il 1° lug. 2007.
-[^art_196disposizioni-21]: Abrogato nella votazione popolare del 28 nov. 2004, con effetto dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
+[^x-5]: Abrogato nella [votazione popolare del 28 nov. 2004](http://www.admin.ch/ch/i/pore/va/20041128/index.html), con effetto dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – [RU **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2065](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 5745](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 849](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
-#### Art. 197[^art_197disposizioni-1] Disposizioni transitorie successive all’accettazione <br>della Costituzione federale del 18 aprile 1999
+#### Art. 197[^art_197-1] Disposizioni transitorie successive all’accettazione della Costituzione federale del 18 aprile 1999
 
-1\. Adesione della Svizzera all’ONU
+#### Adesione della Svizzera all’ONU
+
+[^art_197-1]: Accettato nella [votazione popolare del 3 mar. 2002](http://www.admin.ch/ch/i/pore/va/20020303/index.html), in vigore dal 3 mar. 2002 (DF del 5 ott. 2001, DCF del 26 apr. 2002 – [RU **2002** 885](https://fedlex.data.admin.ch/eli/oc/2002/156); [FF **2000** 2204](https://fedlex.data.admin.ch/eli/fga/2000/488), [**2001** 1035](https://fedlex.data.admin.ch/eli/fga/2001/230)[5157](https://fedlex.data.admin.ch/eli/fga/2001/891), [**2002** 3320](https://fedlex.data.admin.ch/eli/fga/2002/523)).
 
 <sup>1</sup> La Svizzera aderisce all’Organizzazione delle Nazioni Unite.
 
-<sup>2</sup> Il Consiglio federale è abilitato a rivolgere al Segretario generale dell’Organizzazione delle Nazioni Unite una richiesta della Svizzera ai fini dell’ammissione in seno a tale organizzazione e una dichiarazione di intenti per l’adempimento degli obblighi che risultano dallo Statuto delle Nazioni Unite[^art_197disposizioni-2].
+<sup>2</sup> Il Consiglio federale è abilitato a rivolgere al Segretario generale dell’Organizzazione delle Nazioni Unite una richiesta della Svizzera ai fini dell’ammissione in seno a tale organizzazione e una dichiarazione di intenti per l’adempimento degli obblighi che risultano dallo Statuto delle Nazioni Unite[^adesione_della_svizzera_all_onu-1].
 
-2.[^art_197disposizioni-3] Disposizione transitoria dell’art. 62 (Scuola)
+#### 2.*[^2_disposizione_transitoria_dell_art_62_s-1]* Disposizione transitoria dell’art. 62 (Scuola)
 
-Dall’entrata in vigore del decreto federale del 3 ottobre 2003[^art_197disposizioni-4] concernente la nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, questi ultimi assumono, fino all’adozione di una propria strategia in materia di istruzione scolastica speciale ma almeno per tre anni, le prestazioni dell’assicurazione invalidità in materia di istruzione scolastica speciale (inclusa quella precoce di natura pedagogico–terapeutica secondo l’art. 19 della LF del 19 giu. 1959[^art_197disposizioni-5] sull’assicurazione per l’invalidità).
+[^adesione_della_svizzera_all_onu-1]: [RS **0.120**](https://fedlex.data.admin.ch/eli/cc/2003/160)
+[^2_disposizione_transitoria_dell_art_62_s-1]: Accettato nella [votazione popolare del 28 nov. 2004](http://www.admin.ch/ch/i/pore/va/20041128/index.html), in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – [RU **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2065](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 5745](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 849](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
-3.[^art_197disposizioni-6] Disposizione transitoria dell’art. 83 (Strade nazionali)
+Dall’entrata in vigore del decreto federale del 3 ottobre 2003[^2_disposizione_transitoria_dell_art_62_s-2] concernente la nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, questi ultimi assumono, fino all’adozione di una propria strategia in materia di istruzione scolastica speciale ma almeno per tre anni, le prestazioni dell’assicurazione invalidità in materia di istruzione scolastica speciale (inclusa quella precoce di natura pedagogico–terapeutica secondo l’art. 19 della LF del 19 giu. 1959[^2_disposizione_transitoria_dell_art_62_s-3] sull’assicurazione per l’invalidità).
 
-I Cantoni portano a termine la costruzione delle strade nazionali elencate nel decreto federale del 21 giugno 1960[^art_197disposizioni-7] concernente la rete delle strade nazionali (stato all’entrata in vigore del DF del 3 ott. 2003[^art_197disposizioni-8] concernente la nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni) secondo le prescrizioni e sotto l’alta vigilanza della Confederazione. La Confederazione e i Cantoni sopperiscono insieme alle spese. La quota a carico dei singoli Cantoni è commisurata all’onere causato loro dalle strade nazionali, nonché al loro interesse per quest’ultime e alla loro capacità finanziaria.
+#### 3.*[^3_disposizione_transitoria_dell_art_83_s-1]* Disposizione transitoria dell’art. 83 (Strade nazionali)
 
-4.[^art_197disposizioni-9] Disposizione transitoria dell’art. 112b (Promozione dell’integrazione <br>degli invalidi)
+[^2_disposizione_transitoria_dell_art_62_s-2]: [RU **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785)
+[^2_disposizione_transitoria_dell_art_62_s-3]: [RS **831.20**](https://fedlex.data.admin.ch/eli/cc/1959/827_857_845)
+[^3_disposizione_transitoria_dell_art_83_s-1]: L'art. 83 ha un nuovo testo. Accettato nella [votazione popolare del 28 nov. 2004](http://www.admin.ch/ch/i/pore/va/20041128/index.html), in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – [RU **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2065](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 5745](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 849](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
-Dall’entrata in vigore del decreto federale del 3 ottobre 2003[^art_197disposizioni-10] concernente la nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, questi ultimi assumono le prestazioni dell’assicurazione invalidità in materia di stabilimenti, laboratori e case per invalidi fino all’adozione di una loro propria strategia a favore degli invalidi che includa anche la concessione di sussidi cantonali alla costruzione e alla gestione di istituzioni che accolgono anche residenti fuori Cantone, ma almeno per tre anni.
+I Cantoni portano a termine la costruzione delle strade nazionali elencate nel decreto federale del 21 giugno 1960[^3_disposizione_transitoria_dell_art_83_s-2] concernente la rete delle strade nazionali (stato all’entrata in vigore del DF del 3 ott. 2003[^3_disposizione_transitoria_dell_art_83_s-3] concernente la nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni) secondo le prescrizioni e sotto l’alta vigilanza della Confederazione. La Confederazione e i Cantoni sopperiscono insieme alle spese. La quota a carico dei singoli Cantoni è commisurata all’onere causato loro dalle strade nazionali, nonché al loro interesse per quest’ultime e alla loro capacità finanziaria.
 
-5.[^art_197disposizioni-11] Disposizione transitoria dell’art. 112c (Aiuto agli anziani e ai disabili)
+#### 4.*[^4_disposizione_transitoria_dell_art_112b-1]* Disposizione transitoria dell’art. 112b (Promozione dell’integrazione degli invalidi)
 
-Fino all’entrata in vigore di un disciplinamento cantonale in materia, i Cantoni continuano a versare agli anziani e ai disabili le prestazioni per l’assistenza e le cure a domicilio conformemente all’articolo 101bis della legge federale del 20 dicembre 1946[^art_197disposizioni-12] sull’assicurazione per la vecchiaia e per i superstiti.
+[^3_disposizione_transitoria_dell_art_83_s-2]: [RS **725.113.11**](https://fedlex.data.admin.ch/eli/cc/1960/872_912_900)
+[^3_disposizione_transitoria_dell_art_83_s-3]: [RU **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785)
+[^4_disposizione_transitoria_dell_art_112b-1]: Accettato nella [votazione popolare del 28 nov. 2004](http://www.admin.ch/ch/i/pore/va/20041128/index.html), in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – [RU **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2065](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 5745](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 849](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
-7.[^art_197disposizioni-13] Disposizione transitoria dell’art. 120 (Ingegneria genetica in ambito non umano)
+Dall’entrata in vigore del decreto federale del 3 ottobre 2003[^4_disposizione_transitoria_dell_art_112b-2] concernente la nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, questi ultimi assumono le prestazioni dell’assicurazione invalidità in materia di stabilimenti, laboratori e case per invalidi fino all’adozione di una loro propria strategia a favore degli invalidi che includa anche la concessione di sussidi cantonali alla costruzione e alla gestione di istituzioni che accolgono anche residenti fuori Cantone, ma almeno per tre anni.
+
+#### 5.*[^5_disposizione_transitoria_dell_art_112c-1]* Disposizione transitoria dell’art. 112c (Aiuto agli anziani e ai disabili)
+
+[^4_disposizione_transitoria_dell_art_112b-2]: [RU **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785)
+[^5_disposizione_transitoria_dell_art_112c-1]: Accettato nella [votazione popolare del 28 nov. 2004](http://www.admin.ch/ch/i/pore/va/20041128/index.html), in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – [RU **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2065](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 5745](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 849](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+
+Fino all’entrata in vigore di un disciplinamento cantonale in materia, i Cantoni continuano a versare agli anziani e ai disabili le prestazioni per l’assistenza e le cure a domicilio conformemente all’articolo 101<sup>bis</sup> della legge federale del 20 dicembre 1946[^5_disposizione_transitoria_dell_art_112c-2] sull’assicurazione per la vecchiaia e per i superstiti.
+
+#### 7.*[^7_disposizione_transitoria_dell_art_120_-1]* Disposizione transitoria dell’art. 120 (Ingegneria genetica in ambito non umano)
+
+[^5_disposizione_transitoria_dell_art_112c-2]: [RS **831.10**](https://fedlex.data.admin.ch/eli/cc/63/837_843_843)
+[^7_disposizione_transitoria_dell_art_120_-1]: Accettato nella [votazione popolare del 27 nov. 2005](http://www.admin.ch/ch/i/pore/va/20051127/index.html), in vigore dal 27 nov. 2005 (DF del 17 giu. 2005, DCF del 19 gen. 2006 – [RU **2006** 89](https://fedlex.data.admin.ch/eli/oc/2006/23); [FF **2003** 6017](https://fedlex.data.admin.ch/eli/fga/2003/1148), [**2004** 4365](https://fedlex.data.admin.ch/eli/fga/2004/882), [**2005** 3637](https://fedlex.data.admin.ch/eli/fga/2005/591), [**2006** 973](https://fedlex.data.admin.ch/eli/fga/2006/111)).
 
 Nei cinque anni seguenti l’accettazione della presente disposizione costituzionale l’agricoltura svizzera non utilizza organismi geneticamente modificati. Non possono in particolare essere importati né messi in circolazione:
 
 - a. le piante, le parti di piante e le sementi geneticamente modificate che possono riprodursi e sono destinate a essere utilizzate nell’ambiente per fini agricoli, orticoli o forestali;
 - b. gli animali geneticamente modificati destinati alla produzione di alimenti e altri prodotti agricoli.
 
-8.[^art_197disposizioni-14] Disposizione transitoria dell’art. 121 (Dimora e domicilio degli stranieri)
+#### 8.*[^8_disposizione_transitoria_dell_art_121_-1]* Disposizione transitoria dell’art. 121 (Dimora e domicilio degli stranieri)
+
+[^8_disposizione_transitoria_dell_art_121_-1]: Accettato nella [votazione popolare del 28 nov. 2010](http://www.admin.ch/ch/i/pore/va/20101128/index.html), in vigore dal 28 nov. 2010 (DF del 18 giu. 2010, DCF del 17 mag. 2011 – [RU **2011** 1199](https://fedlex.data.admin.ch/eli/oc/2011/175); [FF **2008** 1649](https://fedlex.data.admin.ch/eli/fga/2008/430), [**2009** 4427](https://fedlex.data.admin.ch/eli/fga/2009/876), **2010** 3171, [**2011** 2529](https://fedlex.data.admin.ch/eli/fga/2011/395)).
 
 Entro cinque anni dall’accettazione dell’articolo 121 capoversi 3–6 da parte del Popolo e dei Cantoni, il legislatore definisce e completa le fattispecie di cui all’articolo 121 capoverso 3 ed emana le disposizioni penali relative all’entrata illegale di cui all’articolo 121 capoverso 6.
 
-9.[^art_197disposizioni-15] Disposizioni transitorie dell’art. 75b (Abitazioni secondarie)
+#### 9.*[^9_disposizioni_transitorie_dell_art_75b_-1]* Disposizioni transitorie dell’art. 75b (Abitazioni secondarie)
+
+[^9_disposizioni_transitorie_dell_art_75b_-1]: Accettato nella votazione popolare dell’11 mar. 2012, in vigore dall’11 mar. 2012 (DF del 17 giu. 2011, DCF del 20 giu. 2012 – [RU **2012** 3627](https://fedlex.data.admin.ch/eli/oc/2012/416); [FF **2008** 955](https://fedlex.data.admin.ch/eli/fga/2008/235)[7597](https://fedlex.data.admin.ch/eli/fga/2008/1556), [**2011** 4317](https://fedlex.data.admin.ch/eli/fga/2011/766), [**2012** 5909](https://fedlex.data.admin.ch/eli/fga/2012/969)).
 
 <sup>1</sup> Se la pertinente legislazione non entra in vigore entro due anni dall’accettazione dell’articolo 75*b*, il Consiglio federale emana mediante ordinanza le necessarie disposizioni d’esecuzione per la costruzione, la vendita e l’iscrizione nel registro fondiario.
 
 <sup>2</sup> I permessi di costruzione per residenze secondarie concessi tra il 1° gennaio dell’anno che segue l’accettazione dell’articolo 75*b* e l’entrata in vigore delle disposizioni d’esecuzione sono nulli.
 
-10.[^art_197disposizioni-16] Disposizione transitoria dell’art. 95 cpv. 3
+#### 10.*[^10_disposizione_transitoria_dell_art_95_-1]* Disposizione transitoria dell’art. 95 cpv. 3
+
+[^10_disposizione_transitoria_dell_art_95_-1]: Accettato nella [votazione popolare del 3 mar. 2013](http://www.admin.ch/ch/i/pore/va/20130303/index.html), in vigore dal 3 mar. 2013 (DCF del 15 nov. 2012 e 30 apr. 2013 – [RU **2013** 1303](https://fedlex.data.admin.ch/eli/oc/2013/297); [FF **2006** 8055](https://fedlex.data.admin.ch/eli/fga/2006/1115), [**2008** 2225](https://fedlex.data.admin.ch/eli/fga/2008/557), [**2009** 265](https://fedlex.data.admin.ch/eli/fga/2009/37), [**2012** 8099](https://fedlex.data.admin.ch/eli/fga/2012/1689), [**2013** 2619](https://fedlex.data.admin.ch/eli/fga/2013/646)).
 
 Entro un anno dall’accettazione dell’articolo 95 capoverso 3 da parte del Popolo e dei Cantoni, il Consiglio federale emana le disposizioni di esecuzione necessarie, che rimangono valide fino all’entrata in vigore delle disposizioni legali.
 
-11.[^art_197disposizioni-17] Disposizione transitoria dell’art. 121a (Regolazione dell’immigrazione)
+#### 11.*[^11_disposizione_transitoria_dell_art_121-1]* Disposizione transitoria dell’art. 121a (Regolazione dell’immigrazione)
+
+[^11_disposizione_transitoria_dell_art_121-1]: Accettato nella [votazione popolare del 9 feb. 2014](http://www.admin.ch/ch/i/pore/va/20140209/index.html), in vigore dal 9 feb. 2014 (DF del 27 set. 2013, DCF del 13 mag. 2014 – RU**2014**1391;[FF **2011** 5663](https://fedlex.data.admin.ch/eli/fga/2011/924), [**2012** 3451](https://fedlex.data.admin.ch/eli/fga/2012/506),[**2013** 275](https://fedlex.data.admin.ch/eli/fga/2013/50)[6303](https://fedlex.data.admin.ch/eli/fga/2013/1414),[**2014** 3511](https://fedlex.data.admin.ch/eli/fga/2014/972)).
 
 <sup>1</sup> I trattati internazionali che contraddicono all’articolo 121*a* devono essere rinegoziati e adeguati entro tre anni dall’accettazione di detto articolo da parte del Popolo e dei Cantoni.
 
 <sup>2</sup> Se la legislazione d’esecuzione relativa all’articolo 121*a* non è entrata in vigore entro tre anni dall’accettazione di detto articolo da parte del Popolo e dei Cantoni, il Consiglio federale emana provvisoriamente le disposizioni d’esecuzione in via d’ordinanza.
 
-Data dell’entrata in vigore: 1° gennaio 2000[^art_197disposizioni-18]
+Data dell’entrata in vigore: 1° gennaio 2000[^11_disposizione_transitoria_dell_art_121-2]
 
-[^art_197disposizioni-1]: Accettato nella votazione popolare del 3 mar. 2002, in vigore dal 3 mar. 2002 (DF del 5 ott. 2001, DCF del 26 apr. 2002 – RU 2002 885; FF 2000 2204, 2001 1035 5157, 2002 3320).
-[^art_197disposizioni-2]: RS 0.120
-[^art_197disposizioni-3]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
-[^art_197disposizioni-4]: RU 2007 5765
-[^art_197disposizioni-5]: RS 831.20
-[^art_197disposizioni-6]: L'art. 83 ha un nuovo testo. Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
-[^art_197disposizioni-7]: RS 725.113.11
-[^art_197disposizioni-8]: RU 2007 5765
-[^art_197disposizioni-9]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
-[^art_197disposizioni-10]: RU 2007 5765
-[^art_197disposizioni-11]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
-[^art_197disposizioni-12]: RS 831.10
-[^art_197disposizioni-13]: Accettato nella votazione popolare del 27 nov. 2005, in vigore dal 27 nov. 2005 (DF del 17 giu. 2005, DCF del 19 gen. 2006 – RU 2006 89; FF 2003 6017, 2004 4365, 2005 3637, 2006 973).
-[^art_197disposizioni-14]: Accettato nella votazione popolare del 28 nov. 2010, in vigore dal 28 nov. 2010 (DF del 18 giu. 2010, DCF del 17 mag. 2011 – RU 2011 1199; FF 2008 1649, 2009 4427, 2010 3171, 2011 2529).
-[^art_197disposizioni-15]: Accettato nella votazione popolare dell’11 mar. 2012, in vigore dall’11 mar. 2012 (DF del 17 giu. 2011, DCF del 20 giu. 2012 – RU 2012 3627; FF 2008 955 7597, 2011 4317, 2012 5909).
-[^art_197disposizioni-16]: Accettato nella votazione popolare del 3 mar. 2013, in vigore dal 3 mar. 2013 (DCF del 15 nov. 2012 e 30 apr. 2013 – RU 2013 1303; FF 2006 8055, 2008 2225, 2009 265, 2012 8099, 2013 2619).
-[^art_197disposizioni-17]: Accettato nella votazione popolare del 9 feb. 2014, in vigore dal 9 feb. 2014 (DF del 27 set. 2013, DCF del 13 mag. 2014 – RU 2014 1391; FF 2011 5663, 2012 3451, 2013 275 6303, 2014 3511).
-[^art_197disposizioni-18]: DF del 28 set. 1999 (RU 1999 2555; FF 1999 6784).
+[^11_disposizione_transitoria_dell_art_121-2]: DF del 28 set. 1999 ([RU **1999** 2555](https://fedlex.data.admin.ch/eli/oc/1999/403); [FF **1999** 6784](https://fedlex.data.admin.ch/eli/fga/1999/1_7922_7145_6784)).
 
 ## Disposizioni finali del Decreto federale del 18 dicembre 1998
 
 II
 
-1 La Costituzione federale della Confederazione Svizzera del 29 maggio 1874[^disposizioni_finali_del_decreto_federale-1] è abrogata.
+<sup>1</sup> La Costituzione federale della Confederazione Svizzera del 29 maggio 1874[^disposizioni_finali_del_decreto_federale-1] è abrogata.
 
-2 Le seguenti disposizioni della Costituzione federale abrogata che devono essere trasposte a livello di legge rimangono nondimeno applicabili fino all’entrata in vigore delle pertinenti disposizioni legislative:
+<sup>2</sup> Le seguenti disposizioni della Costituzione federale abrogata che devono essere trasposte a livello di legge rimangono nondimeno applicabili fino all’entrata in vigore delle pertinenti disposizioni legislative:
 
-a. Art. 32quater cpv. 6[^disposizioni_finali_del_decreto_federale-2]
+a. Art. 32<sup>quater</sup> cpv. 6*[^disposizioni_finali_del_decreto_federale-2]*
 
 Per le bevande spiritose sono vietati il commercio ambulante e ogni forma di vendita girovaga.
 
-b. Art. 36quinquies cpv. 1 primo periodo, 2 dal secondo all’ultimo periodo, e 4 secondo periodo[^disposizioni_finali_del_decreto_federale-3]
+b. Art. 36<sup>quinquies</sup> cpv. 1 primo periodo, 2 dal secondo all’ultimo periodo, e 4 secondo periodo*[^disposizioni_finali_del_decreto_federale-3]*
 
-1 La Confederazione riscuote, per l’utilizzazione delle strade nazionali di prima e seconda classe, una tassa annuale di 40 franchi sui veicoli a motore e sui rimorchi immatricolati in Svizzera o all’estero, il cui peso complessivo non superi le 3,5 tonnellate. ...
+<sup>1</sup> La Confederazione riscuote, per l’utilizzazione delle strade nazionali di prima e seconda classe, una tassa annuale di 40 franchi sui veicoli a motore e sui rimorchi immatricolati in Svizzera o all’estero, il cui peso complessivo non superi le 3,5 tonnellate. …
 
-2 ... [Il Consiglio federale] Può esentare dalla tassa determinati veicoli e prevedere disposizioni speciali, segnatamente per gli spostamenti nelle zone di confine. Queste disposizioni non devono privilegiare i veicoli immatricolati all’estero. Il Consiglio federale può prevedere multe in casi di contravvenzione. I Cantoni prelevano la tassa sui veicoli immatricolati in Svizzera e sorvegliano l’osservanza delle prescrizioni per tutti i veicoli.
+<sup>2</sup> … [Il Consiglio federale] Può esentare dalla tassa determinati veicoli e prevedere disposizioni speciali, segnatamente per gli spostamenti nelle zone di confine. Queste disposizioni non devono privilegiare i veicoli immatricolati all’estero. Il Consiglio federale può prevedere multe in casi di contravvenzione. I Cantoni prelevano la tassa sui veicoli immatricolati in Svizzera e sorvegliano l’osservanza delle prescrizioni per tutti i veicoli.
 
-4 ... Essa [la tassa] può anche essere applicata ad altre categorie di veicoli che non sono assoggettati alla tassa sul traffico pesante.
+<sup>4</sup> … Essa [la tassa] può anche essere applicata ad altre categorie di veicoli che non sono assoggettati alla tassa sul traffico pesante.
 
-c. Art. 121bis cpv. 1, 2 e 3 primo e secondo periodo[^disposizioni_finali_del_decreto_federale-4]
+c. Art. 121<sup>bis</sup> cpv. 1, 2 e 3 primo e secondo periodo*[^disposizioni_finali_del_decreto_federale-4]*
 
-1 Se l’Assemblea federale adotta un controprogetto, ai votanti sono poste sulla stessa scheda tre domande. Ogni votante può dichiarare senza riserve:
+<sup>1</sup> Se l’Assemblea federale adotta un controprogetto, ai votanti sono poste sulla stessa scheda tre domande. Ogni votante può dichiarare senza riserve:
 
 - 1. se preferisce l’iniziativa popolare al diritto vigente;
 - 2. se preferisce il controprogetto al diritto vigente;
 - 3. quale dei due testi dovrà entrare in vigore nel caso in cui Popolo e Cantoni li abbiano preferiti entrambi al diritto vigente.
 
-2 La maggioranza assoluta è accertata separatamente per ogni domanda. Non è tenuto conto delle domande lasciate senza risposta.
+<sup>2</sup> La maggioranza assoluta è accertata separatamente per ogni domanda. Non è tenuto conto delle domande lasciate senza risposta.
 
-3 Se risultano accettati sia l’iniziativa sia il controprogetto, è determinante l’esito della terza domanda. Entra in vigore il testo che, secondo le risposte a questa domanda, ha raccolto il maggior numero di voti del Popolo e dei Cantoni. ...
+<sup>3</sup> Se risultano accettati sia l’iniziativa sia il controprogetto, è determinante l’esito della terza domanda. Entra in vigore il testo che, secondo le risposte a questa domanda, ha raccolto il maggior numero di voti del Popolo e dei Cantoni. …
 
 III
 
@@ -2415,16 +2435,16 @@ L’Assemblea federale adeguerà formalmente alla nuova Costituzione federale le
 
 IV
 
-1 Il presente decreto sottostà al voto del Popolo e dei Cantoni.
+<sup>1</sup> Il presente decreto sottostà al voto del Popolo e dei Cantoni.
 
-2 L’Assemblea federale ne determina l’entrata in vigore.
+<sup>2</sup> L’Assemblea federale ne determina l’entrata in vigore.
 
-[^disposizioni_finali_del_decreto_federale-1]: [RS 1 3; RU 1949 1544 art. 2, 1951 619 art. 2, 1957 1065 art. 2, 1958 375 art. 2 804 art. 2 806 art. 2, 1959 234 art. 2 933 art. 2, 1961 498 art. 2, 1962 803 art. 2 1717 art. 2 1888, 1964 93 art. 2, 1966 1714 art. 2, 1969 1267 art. 2, 1970 1653 art. 2, 1971 329 art. 2 905 art. 2 907 art. 2, 1972 1681 art. 2 1684 art. 2, 1973 429 art. 2 n. I a IV 1049 art. 2 1455, 1974 721 art. 2 n. 1, 1975 1205 art. 2, 1976 713 715 2003, 1977 807 art. 2 1849 2228 2230, 1978 212 484 1578 n. I e II, 1979 678, 1980 380, 1981 1243 1244, 1982 138, 1983 240 444, 1984 290, 1985 150 151 658 659 1025 n. I e II, 1026 n. I e II 1648, 1987 282 art. 2 cpv. 2 1125, 1988 art. 1, cpv. 2, 1991 246 247 art. 1, cpv. 2 1122 1578, 1992 1579 art. 2, cpv. 2, 1993 3040 3041 art. 1, cpv. 2, 1994 258 n. I e II 263 n. I e II 265 267 n. II 1096 1097 1099 1101 art. 1, cpv. 2, 1995 1455, 1996 1490 a 1492 2502, 1998 918 2031, 1999 741 743 1239 1341]
+## Indice analitico
+
+[^disposizioni_finali_del_decreto_federale-1]: [RS **1** 3; [RU **1949** 1544](https://fedlex.data.admin.ch/eli/oc/1949/1511_1614_1544)art. 2, [**1951** 619](https://fedlex.data.admin.ch/eli/oc/1951/606_603_619)art. 2, [**1957** 1065](https://fedlex.data.admin.ch/eli/oc/1957/1027_1041_1065)art. 2, [**1958** 375](https://fedlex.data.admin.ch/eli/oc/1958/362_371_375)art. 2 [804](https://fedlex.data.admin.ch/eli/oc/1958/768_798_804)art. 2 [806](https://fedlex.data.admin.ch/eli/oc/1958/770_800_806)art. 2, [**1959** 234](https://fedlex.data.admin.ch/eli/oc/1959/224_234_234)art. 2 [933](https://fedlex.data.admin.ch/eli/oc/1959/912_942_933)art. 2, [**1961** 498](https://fedlex.data.admin.ch/eli/oc/1961/476_486_498)art. 2, [**1962** 803](https://fedlex.data.admin.ch/eli/oc/1962/749_783_803)art. 2 [1717](https://fedlex.data.admin.ch/eli/oc/1962/1637_1695_1717)art. 2 [1888](https://fedlex.data.admin.ch/eli/oc/1962/1804_1858_1888), [**1964** 93](https://fedlex.data.admin.ch/eli/oc/1964/97_93_93)art. 2, [**1966** 1714](https://fedlex.data.admin.ch/eli/oc/1966/1672_1730_1714)art. 2, [**1969** 1267](https://fedlex.data.admin.ch/eli/oc/1969/1249_1265_1267)art. 2, [**1970** 1653](https://fedlex.data.admin.ch/eli/oc/1970/1649_1653_1653)art. 2, [**1971** 329](https://fedlex.data.admin.ch/eli/oc/1971/325_329_329)art. 2 [905](https://fedlex.data.admin.ch/eli/oc/1971/905_905_905)art. 2 [907](https://fedlex.data.admin.ch/eli/oc/1971/907_907_907)art. 2, [**1972** 1681](https://fedlex.data.admin.ch/eli/oc/1972/1481_1509_1681)art. 2 [1684](https://fedlex.data.admin.ch/eli/oc/1972/1484_1512_1684)art. 2, [**1973** 429](https://fedlex.data.admin.ch/eli/oc/1973/429_429_429)art. 2 n. I a IV [1049](https://fedlex.data.admin.ch/eli/oc/1973/1051_1051_1049)art. 2 [1455](https://fedlex.data.admin.ch/eli/oc/1973/1455_1455_1455), [**1974** 721](https://fedlex.data.admin.ch/eli/oc/1974/721_721_721)art. 2 n. 1, [**1975** 1205](https://fedlex.data.admin.ch/eli/oc/1975/1205_1205_1205)art. 2, [**1976** 713](https://fedlex.data.admin.ch/eli/oc/1976/713_713_713)[715](https://fedlex.data.admin.ch/eli/oc/1976/715_715_715)[2003](https://fedlex.data.admin.ch/eli/oc/1976/2003_2003_2003), [**1977** 807](https://fedlex.data.admin.ch/eli/oc/1977/807_807_807)art. 2 [1849](https://fedlex.data.admin.ch/eli/oc/1977/1849_1849_1849)[2228](https://fedlex.data.admin.ch/eli/oc/1977/2228_2228_2228)[2230](https://fedlex.data.admin.ch/eli/oc/1977/2230_2230_2230), [**1978** 212](https://fedlex.data.admin.ch/eli/oc/1978/212_212_212)[484](https://fedlex.data.admin.ch/eli/oc/1978/484_484_484)[1578](https://fedlex.data.admin.ch/eli/oc/1978/1578_1578_1578)n. I e II, [**1979** 678](https://fedlex.data.admin.ch/eli/oc/1979/678_678_678), [**1980** 380](https://fedlex.data.admin.ch/eli/oc/1980/380_380_380), [**1981** 1243](https://fedlex.data.admin.ch/eli/oc/1981/1243_1243_1243)[1244](https://fedlex.data.admin.ch/eli/oc/1981/1244_1244_1244), [**1982** 138](https://fedlex.data.admin.ch/eli/oc/1982/138_138_138), [**1983** 240](https://fedlex.data.admin.ch/eli/oc/1983/240_240_240)[444](https://fedlex.data.admin.ch/eli/oc/1983/444_444_444), [**1984** 290](https://fedlex.data.admin.ch/eli/oc/1984/290_290_290), [**1985** 150](https://fedlex.data.admin.ch/eli/oc/1985/150_150_150)[151](https://fedlex.data.admin.ch/eli/oc/1985/151_151_151)[658](https://fedlex.data.admin.ch/eli/oc/1985/658_658_658)[659](https://fedlex.data.admin.ch/eli/oc/1985/659_659_659)[1025](https://fedlex.data.admin.ch/eli/oc/1985/1025_1025_1025)n. I e II, [1026](https://fedlex.data.admin.ch/eli/oc/1985/1026_1026_1026)n. I e II [1648](https://fedlex.data.admin.ch/eli/oc/1985/1648_1648_1648), [**1987** 282](https://fedlex.data.admin.ch/eli/oc/1987/282_282_282)art. 2 cpv. 2 [1125](https://fedlex.data.admin.ch/eli/oc/1987/1125_1125_1125), **1988** art. 1, cpv. 2, [**1991** 246](https://fedlex.data.admin.ch/eli/oc/1991/246_246_246)[247](https://fedlex.data.admin.ch/eli/oc/1991/247_247_247)art. 1, cpv. 2 [1122](https://fedlex.data.admin.ch/eli/oc/1991/1122_1122_1122)1578, [**1992** 1579](https://fedlex.data.admin.ch/eli/oc/1992/1579_1579_1579)art. 2, cpv. 2, [**1993** 3040](https://fedlex.data.admin.ch/eli/oc/1993/3040_3040_3040)[3041](https://fedlex.data.admin.ch/eli/oc/1993/3041_3041_3041)art. 1, cpv. 2, [**1994** 258](https://fedlex.data.admin.ch/eli/oc/1994/258_258_258)n. I e II [263](https://fedlex.data.admin.ch/eli/oc/1994/263_263_263)n. I e II [265](https://fedlex.data.admin.ch/eli/oc/1994/265_265_265)[267](https://fedlex.data.admin.ch/eli/oc/1994/267_267_267)n. II [1096](https://fedlex.data.admin.ch/eli/oc/1994/1096_1096_1096)[1097](https://fedlex.data.admin.ch/eli/oc/1994/1097_1097_1097)[1099](https://fedlex.data.admin.ch/eli/oc/1994/1099_1099_1099)[1101](https://fedlex.data.admin.ch/eli/oc/1994/1101_1101_1101)art. 1, cpv. 2, [**1995** 1455](https://fedlex.data.admin.ch/eli/oc/1995/1455_1455_1455), [**1996** 1490](https://fedlex.data.admin.ch/eli/oc/1996/1490_1490_1490)a 1492 2502, **1998** 918 2031, **1999** 741 743 1239 1341]
 [^disposizioni_finali_del_decreto_federale-2]: Art. 105
 [^disposizioni_finali_del_decreto_federale-3]: Art. 86 cpv. 2
 [^disposizioni_finali_del_decreto_federale-4]: Ora art. 139*b*
-
-## Indice analitico
 
 I numeri arabi si riferiscono agli articoli e i numeri romani alle disposizioni finali del Decreto federale del 18 dicembre 1998.
 
@@ -2432,13 +2452,13 @@ Le indicazioni sono solo informali e non sono giuridicamente vincolanti.
 
 ### A
 
-Abitazioni 41, 108–109
+**Abitazioni** 41, 108–109
 
-Abitazioni secondarie *75b*
+**Abitazioni** **secondarie** *75b*
 
-Abrogazione della Costituzione federale del 29 maggio 1874 cifra II
+**Abrogazione** della Costituzione federale del 29 maggio 1874 cifra II
 
-Abusi nel settore locativo 109
+**Abusi nel settore locativo** 109
 
 Accesso
 
@@ -2446,15 +2466,15 @@ Accesso
 - – ai propri dati genetici 119
 - – alla proprietà 108
 
-Accessori di armi 107
+**Accessori** di armi 107
 
-Accusa 32
+**Accusa** 32
 
-Acque 76, 78
+**Acque** 76, 78
 
-Acquisizione della cittadinanza 38
+**Acquisizione della cittadinanza** 38
 
-Acquisizioni (Preambolo)
+**Acquisizioni** (Preambolo)
 
 Acquisto
 
@@ -2462,9 +2482,9 @@ Acquisto
 - – di materiale bellico 107
 - – di terreni 108
 
-Adeguamento del disegno di revisione, <br>cifra III
+**Adeguamento** del disegno di revisione, <br>cifra III
 
-Adesione a organizzazioni o a comunità 140
+**Adesione** a organizzazioni o a comunità 140
 
 Adolescenti
 
@@ -2473,33 +2493,33 @@ Adolescenti
 - – obiettivi sociali 41
 - – protezione 11
 
-Adozione 38
+**Adozione** 38
 
-Adulti, obiettivi sociali 41
+**Adulti,** obiettivi sociali 41
 
-Affari esteri 54
+**Affari** esteri 54
 
-Affidamento
+**Affidamento**
 
 - – di compiti amministrativi 178
 - – di pratiche 177
 
-Agevolazioni fiscali 100, 111, 129
+**Agevolazioni fiscali** 100, 111, 129
 
-Agglomerati 50, 86
+**Agglomerati** 50, 86
 
-Agricoltura 104, 104*a*, 197 n. 7
+**Agricoltura** 104, 104*a*, 197 n. 7
 
-Aiuto
+**Aiuto**
 
 - – di altri Cantoni 52
 - – alle vittime di reati 124
 - – agli anziani e ai disabili 112*c*
 - – in situazioni di bisogno 12
 
-Alcol 105, 131, 196 n. 15, cifra II
+**Alcol** 105, 131, cifra II
 
-Alimenti 118
+**Alimenti** 118
 
 Aliquita
 
@@ -2509,9 +2529,10 @@ Aliquita
 
 Alpi
 
-- – protezione dal traffico di transito 84, <br>196 n. 1
+- – protezione dal traffico di transito 84, <br>
+  196 n. 1
 
-Alta vigilanza
+**Alta** vigilanza
 
 - – dell’Assemblea federale 169
 - – sulle strade d’importanza nazionale 82
@@ -2524,24 +2545,24 @@ Ambiente
 - – statistica 65
 - – utilizzazione di organismi geneticamente modificati 120, 197 n. 7
 
-Ambito
+**Ambito**
 
 - – non umano dell’ingegneria genetica 120, 197 n. 7
 - – sociale 106
 
-Amministrazione della giustizia in materia penale 123
+**Amministrazione** della giustizia in materia penale 123
 
-Amministrazione federale 178–179, 191*a*
+**Amministrazione** federale 178–179, 191*a*
 
-Amnistia 173
+**Amnistia** 173
 
-Anno d’età 136
+**Anno** d’età 136
 
-Anno scolastico 62
+**Anno** scolastico 62
 
-Anziani 108, 112c
+**Anziani** 108, 112c
 
-Apparecchi, consumo energetico di 89
+**Apparecchi**, consumo energetico di 89
 
 Appenzello
 
@@ -2560,11 +2581,11 @@ Approvvigionamento
 - – del Paese 102, 196 n. 6
 - – della popolazione con prodotti agricoli 104, 104*a*
 
-Arbitrio, protezione dall’- 9
+**Arbitrio,** protezione dall’- 9
 
-Argovia 1
+**Argovia** 1
 
-Armi 107
+**Armi** 107
 
 Armonizzazione
 
@@ -2575,13 +2596,13 @@ Armonizzazione
 - – intercantonale degli aiuti all’istruzione 66
 - – delle informazioni fondiarie ufficiali 75*a*
 
-Arte 69
+**Arte** 69
 
-Asilo 121, 121*a*
+**Asilo** 121, 121*a*
 
-Assegni familiari 116
+**Assegni familiari** 116
 
-Assemblea federale
+**Assemblea federale**
 
 - – competenze 163–173
 - – diritti di partecipazione 184
@@ -2597,13 +2618,13 @@ Assicurazione
 - – per la maternità 116
 - – vecchiaia, superstiti e invalidità 106, 112 - 112c, 130, 196 n. 14
 
-Assicurazioni 98
+**Assicurazioni** 98
 
-Assicurazioni obbligatorie 112, 113, 116, 117, 196 n. 11
+**Assicurazioni obbligatorie** 112, 113, 116, 117, 196 n. 11
 
-Assicurazioni private 98
+**Assicurazioni private** 98
 
-Assicurazioni sociali 111 ss
+**Assicurazioni sociali** 111 ss
 
 - – svizzeri all’estero 40
 
@@ -2615,11 +2636,11 @@ Assistenza
 - – ai disoccupati 114
 - – giudiziaria 44
 
-Associazioni 23, 28, 97
+**Associazioni** 23, 28, 97
 
-Astronautica 87
+**Astronautica** 87
 
-Attesa, termine di 39
+**Attesa**, termine di 39
 
 Atti
 
@@ -2635,9 +2656,9 @@ Attività
 - – indipendente 113, 114
 - – lucrativa, delle autorità federali 144
 
-Atto, religioso 15
+**Atto**, religioso 15
 
-Attrezzatura dei terreni 108
+**Attrezzatura** dei terreni 108
 
 Attuazione
 
@@ -2646,11 +2667,11 @@ Attuazione
 - – dei trattati 141*a*
 - – d’una iniziativa 156
 
-Autobus 196 n. 2
+**Autobus** 196 n. 2
 
-Autonomia cantonale nell’ambito scolastico 62, 66
+**Autonomia cantonale** nell’ambito scolastico 62, 66
 
-Autonomia comunale 50, 189
+**Autonomia comunale** 50, 189
 
 Autonomia
 
@@ -2666,78 +2687,78 @@ Autorità
 - – federali 143–191*a*
 - – giudiziarie 29, 29*a*, 188–191*c*
 
-Aviazione 87
+**Aviazione** 87
 
-Avviso dei congiunti 31
+**Avviso** dei congiunti 31
 
 Aziende
 
 - – contadine 104
 - – di trasporto della Confederazione 76
 
-Azioni civili 30
+**Azioni civili** 30
 
 ### B
 
-Bacini di accumulazione 76
+**Bacini di accumulazione** 76
 
-Banca nazionale 99
+**Banca nazionale** 99
 
-Banche 98
+**Banche** 98
 
-Banconote 99
+**Banconote** 99
 
-Base costituzionale delle leggi dichiarate urgenti 165
+**Base costituzionale** delle leggi dichiarate urgenti 165
 
-Base legale 5, 36
+**Base legale** 5, 36
 
-Basi naturali della vita 2, 54, 104
+**Basi naturali della vita** 2, 54, 104
 
 Basilea
 
 - – Campagna 1
 - – Città 1
 
-Benessere (Preambolo), 54, 94,
+**Benessere** (Preambolo), 54, 94,
 
-Beni vitali 102, 196 n. 6
+**Beni** vitali 102, 196 n. 6
 
-Berna 1
+**Berna** 1
 
-Bilancio 126
+**Bilancio** 126
 
 Bisogno
 
 - – popolazioni nel 54
 - – situazioni di 12
 
-Borse 98
+**Borse** 98
 
-Borse di studio 66
+**Borse di studio** 66
 
-Buona fede 5, 9
+**Buona fede** 5, 9
 
-Budget 126, 167, 156, 183
+**Budget** 126, 167, 156, 183
 
 ### C
 
-Caccia 79
+**Caccia** 79
 
 Calcolo
 
 - – dell’imponibile 127
 - – delle imposte 129
 
-Camere 148, 151
+**Camere** 148, 151
 
-Cancelleria federale 179
+**Cancelleria federale** 179
 
-Cancelliere federale
+**Cancelliere federale**
 
 - – durata del mandato 145
 - – elezione 168
 
-Cantone di domicilio 115
+**Cantone di domicilio** 115
 
 Cantoni
 
@@ -2749,64 +2770,65 @@ Cantoni
 - – consultazione dei 45, 55
 - – diritto d’iniziativa 160
 - – in generale (Preambolo)
-- – maggioranza dei 139, 142
-- – partecipazione alla procedura di <br>consultazione 147
+- – maggioranza dei139, 142
+- – partecipazione alla procedura di<br>
+  consultazione 147
 - – plurilingui 70
 - – referendum facoltativo dei 141
 - – relazioni con la Confederazione 3, 42-53
 - – sovranità 3
 - – statuto 148
 
-Capacità delle strade di transito 84, 196 n. 1
+**Capacità** delle strade di transito 84, 196 n. 1
 
 Capacità finanziaria
 
 - – dei Cantoni 135
 
-Capo di dipartimento 178
+**Capo di dipartimento** 178
 
 Carburanti
 
 - – imposta sui 131
 - – trasporto in condotta di 91
 
-Carcerazione 31
+**Carcerazione** 31
 
-Carcerazione preventiva 31
+**Carcerazione preventiva** 31
 
-Carica, incompatibilità con una 144
+**Carica**, incompatibilità con una 144
 
-Cartelli 96
+**Cartelli** 96
 
-Casinò 112
+**Casinò** 112
 
-Casa da gioco 106
+**Casa da gioco** 106
 
-Cassa di compensazione familiare 116
+**Cassa di compensazione familiare** 116
 
-Catastrofi 61
+**Catastrofi** 61
 
 Categorie di veicoli
 
 - – in merito alla tassa sul traffico pesante 196 n. 2
 - – in merito alla tassa sulle strade nazionali cifra II
 
-Cellule germinali 119
+**Cellule germinali** 119
 
-Censura 17
+**Censura** 17
 
-Cereali panificabili 196 n. 6
+**Cereali panificabili** 196 n. 6
 
-Chiesa 72
+**Chiesa** 72
 
 Chimica
 
 - – prodotti 104
 - – sostanze 118
 
-Ciclo idrologico 76
+**Ciclo idrologico** 76
 
-Cinematografia 71
+**Cinematografia** 71
 
 Circolazione
 
@@ -2818,19 +2840,19 @@ Circolazione stradale
 - – impiego delle tasse 86
 - – spese 85, 86, 196 n. 2
 
-Circondario elettorale 149
+**Circondario elettorale** 149
 
-Città 50
+**Città** 50
 
 - – infrastruttura dei trasporti 86
 
-Cittadinanza 37, 38
+**Cittadinanza** 37, 38
 
-Cittadini 2
+**Cittadini** 2
 
-Clonazione 119
+**Clonazione** 119
 
-Coesione interna del Paese 2
+**Coesione interna** del Paese 2
 
 Collaborazione
 
@@ -2838,7 +2860,7 @@ Collaborazione
 - – fra Confederazione e Cantoni 44–49, 172, 185
 - – fra Confederazione e Cantoni, nell’ambito della pianificazione del territorio 75
 
-Combustibili, trasporto in condotta 91
+**Combustibili**, trasporto in condotta 91
 
 Commercio
 
@@ -2846,13 +2868,13 @@ Commercio
 - – di patrimonio germinale umano e prodotti da embrioni 119
 - – estero 100
 
-Commissioni
+**Commissioni**
 
 - – di vigilanza 169
 - – diritto d’iniziativa 160
 - – parlamentari 153
 
-Compensazione della perdita di guadagno 114
+**Compensazione della perdita di guadagno** 114
 
 Competenze
 
@@ -2876,11 +2898,11 @@ Compiti
 - – regionali 48
 - – dell’Amministrazione federale 178
 
-Comune prosperità 2
+**Comune prosperità** 2
 
-Comuni 50
+**Comuni** 50
 
-Comunicazione 92–93
+**Comunicazione** 92–93
 
 Comunità
 
@@ -2892,9 +2914,9 @@ Concessione
 - – dei programmi 93
 - – per case da gioco 106
 
-Conciliazione, trattative di 28
+**Conciliazione**, trattative di 28
 
-Conclusione di trattati internazionali 166
+**Conclusione** di trattati internazionali 166
 
 Concorrenza
 
@@ -2903,9 +2925,9 @@ Concorrenza
 - – principio 94
 - – sleale 96, 97
 
-Condannati 121, 121*a*
+**Condannati** 121, 121*a*
 
-Condizioni quadro per l’economia privata 94
+**Condizioni quadro** per l’economia privata 94
 
 Confederazione
 
@@ -2916,7 +2938,7 @@ Confederazione
 - – relazioni svolte per il tramite della 56
 - – scopo 2
 
-Confederazione Svizzera 1, 2
+**Confederazione Svizzera** 1, 2
 
 Conferimento dell’obbligatorietà generale
 
@@ -2929,9 +2951,9 @@ Conflitti
 - – di competenza tra le autorità federali supreme 157, 173
 - – tra lavoratori e datori di lavoro 28
 
-Congiunti, avviso 31
+**Congiunti**, avviso 31
 
-Congiuntura 100, 126
+**Congiuntura** 100, 126
 
 Consiglio degli Stati
 
@@ -2961,30 +2983,31 @@ Consiglio nazionale
 - – rielezione in caso di revisione totale della Costituzione federale 193
 - – sistema bicamerale 148
 
-Consulenza, agricola 104
+**Consulenza**, agricola 104
 
-Consumatori 97
+**Consumatori** 97
 
-Consumo di alcol 105
+**Consumo di alcol** 105
 
-Consuntivo 167, 183
+**Consuntivo** 167, 183
 
-Contrassegno autostradale 86, cifra II
+**Contrassegno autostradale** 86, cifra II
 
 Contratti
 
 - – collettivi di lavoro 110
 - – contratti quadro di locazione 109
 
-Contributi d’investimento 104
+**Contributi d’investimento** 104
 
-Controprogetto 139, 139*b*
+**Controprogetto** 139, 139*b*
 
 Controversie
 
 - – di competenza del Tribunale federale 189
 - – procedura giudiziaria per 97
-- – tra Confederazione e Cantoni o tra <br>Cantoni 44, 189
+- – tra Confederazione e Cantoni o tra<br>
+  Cantoni 44, 189
 
 Convinzioni
 
@@ -2992,16 +3015,16 @@ Convinzioni
 - – politiche 8
 - – religiose 8, 15
 
-Convocazione delle Camere 151
+**Convocazione delle Camere** 151
 
 Coordinamento
 
 - – della ricerca 64
 - – di istituti di formazione 63
 
-Corporazioni 37
+**Corporazioni** 37
 
-Corrispondenza epistolare 13
+**Corrispondenza epistolare** 13
 
 Corte penale 191*a*
 
@@ -3015,33 +3038,34 @@ Costituzione federale
 
 - – attuazione 173
 - – entrata in vigore 195
-- – limitazione della sovranità – cantonale 3
+- – limitazione della sovranità –
+  cantonale 3
 - – revisione 192–194
 - – rielezione in caso di revisione totale 193
 - – scopo 2
 
-Costituzione federale del 29 maggio 1874, abrogazione cifra II
+**Costituzione federale del 29 maggio 1874**, abrogazione cifra II
 
-Costituzioni cantonali 51, 172, 186
+**Costituzioni cantonali** 51, 172, 186
 
-Costruzione d’abitazioni
+**Costruzione d’abitazioni**
 
 - – promozione 108
 - – permessi di 197 n. 9
 
-Costruzione di minareti 72
+**Costruzione di minareti** 72
 
-Creato (Preambolo)
+**Creato** (Preambolo)
 
-Creatura 120
+**Creatura** 120
 
-Creazione di occasioni di lavoro 100
+**Creazione di occasioni di lavoro** 100
 
-Criminale sessuomane o violento 123*a*
+**Criminale sessuomane o violento** 123*a*
 
-Cultura 69, 106
+**Cultura** 69, 106
 
-Cure 41
+**Cure** 41
 
 - – mediche di base 117*a*
 
@@ -3059,11 +3083,11 @@ Dati
 - – protezione dei 13
 - – statistici 65
 
-Datori di lavoro 28, 110, 111, 112, 113, 114
+**Datori di lavoro** 28, 110, 111, 112, 113, 114
 
-Dazi 133
+**Dazi** 133
 
-Debolezza mentale 136
+**Debolezza mentale** 136
 
 Decisioni
 
@@ -3075,13 +3099,13 @@ Decreto federale
 - – forma degli atti 163
 - – referendum facoltativo 141, 141*a*
 
-Deflussi 76
+**Deflussi** 76
 
-Delega delle competenze normative 164
+**Delega** delle competenze normative 164
 
-Delegazioni di commissioni di vigilanza 169
+**Delegazioni** di commissioni di vigilanza 169
 
-Deliberazioni
+**Deliberazioni**
 
 - – dei Consigli 156, 157
 - – quorum dei Consigli 159
@@ -3097,11 +3121,11 @@ Deputati
 - – dei Cantoni 150
 - – del Popolo 149
 
-Deroga al diritto cantonale 49
+**Deroga** al diritto cantonale 49
 
-Destinazione vincolata delle imposte 85, 86, 112, 196 n. 3
+**Destinazione vincolata** delle imposte 85, 86, 112, 196 n. 3
 
-Determinazione dell’imposta 128
+**Determinazione dell’imposta** 128
 
 Dichiarazione
 
@@ -3119,13 +3143,13 @@ Dignità
 - – della persona 7
 - – umana 7, 12, 118*b*, 119, 120
 
-Dimora 121
+**Dimora** 121
 
-Dio (Preambolo)
+**Dio** (Preambolo)
 
-Dipartimenti 177–178
+**Dipartimenti** 177–178
 
-Dipendenza, da sostanze 131
+**Dipendenza**, da sostanze 131
 
 Diritti
 
@@ -3169,19 +3193,19 @@ Diritto federale
 - – esecuzione e osservanza 186
 - – preminenza 49
 
-Disabili 8, 62, 108, 112*c*
+**Disabili** 8, 62, 108, 112*c*
 
-Disaccordo fra Camere 140
+**Disaccordo** fra Camere 140
 
-Disavanzo 126
+**Disavanzo** 126
 
-Discriminazione 8
+**Discriminazione** 8
 
-Disdette nel settore locativo 109
+**Disdette** nel settore locativo 109
 
-Disegni del Consiglio federale 181
+**Disegni** del Consiglio federale 181
 
-Disoccupazione 41, 100, 114
+**Disoccupazione** 41, 100, 114
 
 Disposizioni
 
@@ -3189,7 +3213,7 @@ Disposizioni
 - – in materia di sussidi 159
 - – transitorie 196, 197
 
-Distillati 105, 131
+**Distillati** 105, 131
 
 Divieto
 
@@ -3198,13 +3222,13 @@ Divieto
 - – d'entrata 121
 - – di ricevere istruzioni 161
 
-Domanda di grazia 157, 173
+**Domanda di grazia** 157, 173
 
-Domenica 110
+**Domenica** 110
 
-Domicilio 24, 30, 39, 115, 121
+**Domicilio** 24, 30, 39, 115, 121
 
-Donazione di embrioni 119
+**Donazione di embrioni** 119
 
 Donna
 
@@ -3212,21 +3236,23 @@ Donna
 - – servizio militare 59
 - – uguaglianza giuridica 8
 
-Doppia imposizione, intercantonale 127
+**Doppia imposizione**, intercantonale 127
 
 Doveri
 
 - – degli Svizzeri all’estero 40
 - – politici 136
 
-Drenaggio fiscale 128
+**Drenaggio fiscale** 128
 
 Durata del mandato
 
-- – dei membri del Consiglio nazionale, dei membri del Consiglio federale, del <br>cancelliere della Confederazione, dei <br>giudici del Tribunale federale 145
+- – dei membri del Consiglio nazionale, dei membri del Consiglio federale, del<br>
+  cancelliere della Confederazione, dei<br>
+  giudici del Tribunale federale 145
 - – dei presidenti delle Camere 152
 
-Durata di validità delle leggi federali 140, 141
+**Durata di validità** delle leggi federali 140, 141
 
 ### E
 
@@ -3237,19 +3263,19 @@ Economia
 - – privata, condizioni quadro 94
 - – statistica 65
 
-Edifici, consumo di energia negli 89
+**Edifici**, consumo di energia negli 89
 
-Educazione sportiva 68
+**Educazione sportiva** 68
 
-Educazione musicale 67*a*
+**Educazione musicale** 67*a*
 
-Effetti nocivi sull’uomo e sull’ambiente 74
+**Effetti nocivi** sull’uomo e sull’ambiente 74
 
-Effetto orizzontale dei diritti fondamentali 35
+**Effetto orizzontale** dei diritti fondamentali 35
 
-Efficacia dei provvedimenti 170
+**Efficacia** dei provvedimenti 170
 
-Eleggibilità nelle Autorità federali 143
+**Eleggibilità** nelle Autorità federali 143
 
 Elezione
 
@@ -3257,9 +3283,10 @@ Elezione
 - – da parte dell’Assemblea federale 157, 168
 - – del Consiglio degli Stati 150
 - – del Consiglio nazionale 149
-- – del Consiglio federale, del cancelliere della Confederazione, dei giudici del <br>Tribunale federale, del generale 168
+- – del Consiglio federale, del cancelliere della Confederazione, dei giudici del<br>
+  Tribunale federale, del generale 168
 
-Embrioni 119
+**Embrioni** 119
 
 Energia
 
@@ -3267,9 +3294,9 @@ Energia
 - – erogazione 91
 - – nucleare 90, 196 n. 4
 
-Enti dediti alla costruzione d’abitazioni a scopi d’utilità pubblica 108
+**Enti** dediti alla costruzione d’abitazioni a scopi d’utilità pubblica 108
 
-Entrata in Svizzera 24, 121
+**Entrata in Svizzera** 24, 121
 
 Entrata in vigore
 
@@ -3277,23 +3304,24 @@ Entrata in vigore
 - – di leggi dichiarate urgenti 165
 - – di revisioni della Costituzione 195
 
-Entrate 126
+**Entrate** 126
 
-Epidemie 118
+**Epidemie** 118
 
-Equilibrio delle uscite e delle entrate 126
+**Equilibrio** delle uscite e delle entrate 126
 
-Equipaggiamento dell’esercito 60
+**Equipaggiamento** dell’esercito 60
 
-Erogazione di energia 91
+**Erogazione di energia** 91
 
 Esecuzione
 
 - – del diritto federale 46, 164, 186
-- – disposizioni fondamentali in materia <br>di 164
+- – disposizioni fondamentali in materia <br>
+  di 164
 - – in generale 46, 182
 
-Esercito 58, 60, 173
+**Esercito** 58, 60, 173
 
 Esercizio
 
@@ -3306,43 +3334,43 @@ Esercizio
 - – delle strade nazionali 86
 - – libero esercizio di un’attività economica privata 27
 
-Esigenze ecologiche 104
+**Esigenze ecologiche** 104
 
 Esistenza
 
 - – dei Cantoni 53
 - – dignitosa 12
 
-Esportazione di materiale bellico 107
+**Esportazione** di materiale bellico 107
 
 Espressione
 
 - – del voto 34
 - – musicale 69
 
-Espropriazione volta a proteggere la natura e il paesaggio 78
+**Espropriazione** volta a proteggere la natura e il paesaggio 78
 
-Espulsione 25, 121
+**Espulsione** 25, 121
 
-Essenza dei diritti fondamentali 36
+**Essenza** dei diritti fondamentali 36
 
-Esteri, affari 54, 184
+**Esteri**, affari 54, 184
 
-Estero 54–56, 166, 184
+**Estero** 54–56, 166, 184
 
-Estinzione, protezione delle specie <br>minacciate di 78
+**Estinzione**, protezione delle specie<br>minacciate di 78
 
-Estradizione 25
+**Estradizione** 25
 
-Estrazione a sorte 106
+**Estrazione** **a sorte** 106
 
-Età 8, 41
+**Età** 8, 41
 
-Evoluzione dei prezzi, adattamento delle rendite alla 112
+**Evoluzione dei prezzi**, adattamento delle rendite alla 112
 
 ### F
 
-Fabbisogno 112, 108
+**Fabbisogno** 112, 108
 
 - – finanziario eccezionale 126, 159
 
@@ -3351,7 +3379,7 @@ Fabbricazione
 - – di distillati 105
 - – di materiale bellico 107
 
-Famiglia 8, 14, 41, 108, 116
+**Famiglia** 8, 14, 41, 108, 116
 
 Fanciulli
 
@@ -3363,13 +3391,13 @@ Fanciulli
 - – reati sessuali commessi su 123*b,* 123*c*
 - – disabili, istruzione speciale 62
 
-Farina panificabile 196 n. 6
+**Farina panificabile** 196 n. 6
 
-Farmaci 118
+**Farmaci** 118
 
-Fecondazione 119
+**Fecondazione** 119
 
-Ferrovia 2000 196 n. 3
+**Ferrovia 2000** 196 n. 3
 
 Ferrovie
 
@@ -3380,31 +3408,32 @@ Ferrovie
 - – traffico ferroviario 87, 196 n. 3
 - – trasporto di merci per 81*a*
 
-Fertilizzanti 104
+**Fertilizzanti** 104
 
-Festa nazionale, giorno della 110, 196 n. 9
+**Festa nazionale,** giorno della 110, 196 n. 9
 
-Filovie 87
+**Filovie** 87
 
-Finanze pubbliche 100, 167, 183
+**Finanze** pubbliche 100, 167, 183
 
-Finanziamento
+**Finanziamento**
 
 - – autonomia dei Cantoni 47
 - – dell’assicurazione vecchiaia, superstiti e invalidità 130
 - – dell’infrastruttura ferroviaria 87*a*
 - – sostegno alle scuole universitarie 63*a*
 
-Fondo
+**Fondo**
 
-- – compensazione dell’assicurazione <br>invalidità disp. trans.
+- – compensazione dell’assicurazione <br>
+  invalidità disp. trans.
 - – infrastruttura ferroviaria 87*a*, disp. trans.
 
-Fonti di finanziamento 46, 47
+**Fonti di finanziamento** 46, 47
 
-Foreste 77
+**Foreste** 77
 
-Formazione 61*a*–68
+**Formazione** 61*a*–68
 
 Formazione
 
@@ -3417,17 +3446,17 @@ Formazione
 - – professionale 63
 - – spazio formativo svizzero 61a
 
-Forme di produzione 104
+**Forme di produzione** 104
 
-Foro 30
+**Foro** 30
 
-Forze della natura 86
+**Forze della natura** 86
 
-Francese 4, 70
+**Francese** 4, 70
 
-Friburgo 1
+**Friburgo** 1
 
-Funzioni protettive delle foreste 77
+**Funzioni protettive** delle foreste 77
 
 ### G
 
@@ -3443,21 +3472,21 @@ Garanzie
 - – federali 51–53
 - – procedurali 29
 
-Gas naturale, imposte su 131
+**Gas naturale**, imposte su 131
 
-Generale, elezione del 168
+**Generale**, elezione del 168
 
-Generazione d’entrata 196 n. 11
+**Generazione d’entrata** 196 n. 11
 
-Generazioni future (Preambolo)
+**Generazioni** future (Preambolo)
 
-Gestione
+**Gestione**
 
 - – delle case da gioco 106
 - – finanziaria 126, 183
 - – delle strade nazionali 83
 
-Ginevra 1
+**Ginevra** 1
 
 Giochi
 
@@ -3465,7 +3494,7 @@ Giochi
 - – in denaro 106
 - – offerti attraverso reti elettroniche di telecomunicazione 106
 
-Giorno festivo 110, 196 n. 9
+**Giorno festivo** 110, 196 n. 9
 
 Giudici
 
@@ -3480,12 +3509,12 @@ Giudici federali
 - – elezione 168
 - – incompatibilità 144
 
-Giudizio
+**Giudizio**
 
 - – di un’autorità giudiziaria 29, 29a
 - – di un tribunale superiore 32
 
-Giura 1
+**Giura** 1
 
 Giurisdizione costituzionale
 
@@ -3498,26 +3527,26 @@ Giurisprudenza
 - – in materia civile 122
 - – in materia penale 123
 
-Glarona 1
+**Glarona** 1
 
-Gravi turbamenti, ordinanze e decisioni per far fronte a 185
+**Gravi turbamenti**, ordinanze e decisioni per far fronte a 185
 
-Grigioni 1, 70
+**Grigioni** 1, 70
 
 Gruppi parlamentari
 
 - – costituzione 154
 - – diritto di iniziativa 160
 
-Guerra, prevenzione 58
+**Guerra,** prevenzione58
 
 ### H
 
 ### I
 
-Immigrazione 121*a*, 197 n.11
+**Immigrazione** 121*a*, 197 n.11
 
-Immunità 162
+**Immunità** 162
 
 Impianti
 
@@ -3541,7 +3570,7 @@ Imposizione fiscale
 - – esclusione 134
 - – princìpi 127
 
-Imposizione secondo la capacità economica 127
+**Imposizione** secondo la capacità economica 127
 
 Imposta
 
@@ -3550,7 +3579,7 @@ Imposta
 - – sul reddito 128, 129, 196 n. 13
 - – sul tabacco 112, 131
 - – sul valore aggiunto 130, 134, 196 n. 14
-- – sulla birra 131, 196 n. 15
+- – sulla birra 131
 - – sulle automobili 131
 
 Imposte
@@ -3565,17 +3594,17 @@ Imposte
 
 Imprescrittibilità 123*b*
 
-Imprese dominanti sul mercato 96
+**Imprese** dominanti sul mercato 96
 
-Impugnabilità di disdette abusive 109
+**Impugnabilità** di disdette abusive 109
 
-Incompatibilità 144
+**Incompatibilità** 144
 
-Indebitamento freno all’- 126
+**Indebitamento** freno all’- 126
 
-Indennità di espropriazione 26
+**Indennità** di espropriazione 26
 
-Indigenti 108, 115
+**Indigenti** 108, 115
 
 Indipendenza
 
@@ -3584,11 +3613,11 @@ Indipendenza
 - – della radio e della televisione 93
 - – giudiziaria 30
 
-Industria alberghiera e della ristorazione 196 n. 7
+**Industria alberghiera e della ristorazione** 196 n. 7
 
-Infecondità 119
+**Infecondità** 119
 
-Infermità mentale 136
+**Infermità mentale** 136
 
 Informazione
 
@@ -3597,19 +3626,21 @@ Informazione
 - – della Confederazione da parte dei Cantoni 56
 - – tramite radio e televisione 93
 
-Infortunio 41
+**Infortunio** 41
 
-Infrastruttura
+**Infrastruttura**
 
 - – dei trasporti 86
 - – ferroviaria 87*a*, 130
 - – stradale 83
 
-Ingegneria genetica 119, 120, 197 n. 7
+**Ingegneria genetica** 119, 120, 197 n. 7
 
 Iniziativa
 
-- – da parte di membri del Parlamento, <br>gruppi, commissioni parlamentari e <br>Cantoni 160
+- – da parte di membri del Parlamento,<br>
+  gruppi, commissioni parlamentari e<br>
+  Cantoni 160
 - – del Consiglio federale 181
 - – privata 41
 - – popolare 138, 139, 139*b*, 142
@@ -3619,11 +3650,11 @@ Iniziativa popolare
 - – con controprogetto 139, 139*b*
 - – in generale 136, 138–139, 142, 156, 173
 
-Innocenza, presunzione di 32
+**Innocenza,** presunzione di32
 
-Inquinamento fonico, protezione contro 196 n. 3
+**Inquinamento fonico,** protezione contro 196 n. 3
 
-Insediamento 75
+**Insediamento** 75
 
 Insegnamento
 
@@ -3631,38 +3662,38 @@ Insegnamento
 - – religioso 15
 - – scientifico 20
 
-Installazioni militari 60
+**Installazioni militari** 60
 
 Integrazione
 
 - – degli invalidi 112, 112*b*
 - – obiettivi sociali 41
 
-Integrità 10, 11, 124
+**Integrità** 10, 11, 124
 
 - – sessuale 123*c*
 
-Interdizione 136
+**Interdizione** 136
 
-Interesse, pubblico 5, 36
+**Interesse**, pubblico 5, 36
 
-Interessi dei Cantoni 45, 54, 55
+**Interessi** dei Cantoni 45, 54, 55
 
-Internato a vita 123*a*
+**Internato a vita** 123*a*
 
-Interventi su animali vivi 80
+**Interventi** su animali vivi 80
 
-Intrattenimento 93
+**Intrattenimento** 93
 
-Invalidi, integrazione 112, 112*b*
+**Invalidi**, integrazione 112, 112*b*
 
-Invalidità 41
+**Invalidità** 41
 
-Istituti di formazione superiore 63
+**Istituti di formazione superiore** 63
 
-Istituto di previdenza 113
+**Istituto di previdenza** 113
 
-Istituzioni intercantonali 48
+**Istituzioni intercantonali** 48
 
 Istruzione
 
@@ -3681,19 +3712,19 @@ Istruzione
 - – scolastica speciale 62
 - – perfezionamento 64*a*
 
-Italiano 4, 70
+**Italiano** 4, 70
 
 ### J
 
-Jackpot 106
+**Jackpot** 106
 
 ### L
 
-Lavoratori, Lavoratrici 28, 110, 111, 112, 113, 114
+**Lavoratori**, Lavoratrici 28, 110, 111, 112, 113, 114
 
-Lavoro 8, 41, 110, 196 n. 9
+**Lavoro** 8, 41, 110, 196 n. 9
 
-Legami con gruppi d’interesse da parte dei parlamentari 161
+**Legami con gruppi d’interesse** da parte dei parlamentari 161
 
 Legge federale
 
@@ -3743,10 +3774,11 @@ Libertà
 
 Limite
 
-- – del valore litigioso nell’ambito della <br>protezione dei consumatori 97
+- – del valore litigioso nell’ambito della<br>
+  protezione dei consumatori 97
 - – dell’attività dello Stato 5
 
-Limiti dei diritti fondamentali 36
+**Limiti** dei diritti fondamentali 36
 
 Lingue
 
@@ -3761,13 +3793,13 @@ Lingue
 - – principio della territorialità 70
 - – ufficiali 70, 188
 
-Locazione, contratti quadro 109
+**Locazione,** contratti quadro109
 
-Lotterie
+**Lotterie**
 
-Lucerna 1
+**Lucerna** 1
 
-Luoghi storici 78
+**Luoghi storici** 78
 
 ### M
 
@@ -3780,7 +3812,7 @@ Maggioranze
 
 - – nelle votazione nelle Camere 159
 - – nelle votazione popolari 142
-- Maggiore uscita 126
+- **Maggiore uscita** 126
 
 Malattia
 
@@ -3788,23 +3820,23 @@ Malattia
 - – obiettivi sociali 41
 - – pericolo di trasmissione 119
 
-Mammiferi 79
+**Mammiferi** 79
 
-Mandati al Consiglio federale 171
+**Mandati** al Consiglio federale 171
 
-Mantenimento dell’ordine pubblico 52, 58
+**Mantenimento** dell’ordine pubblico 52, 58
 
-Manutenzione
+**Manutenzione**
 
 - – delle strade nazionali 83
 
-Materiale bellico 107
+**Materiale bellico** 107
 
-Maternità 41
+**Maternità** 41
 
-Maternità sostitutiva 119
+**Maternità sostitutiva** 119
 
-Matrimonio 14, 38
+**Matrimonio** 14, 38
 
 Medicina
 
@@ -3814,15 +3846,15 @@ Medicina
 - – ricerca sull’essere umano 118*b*
 - – riproduttiva 119
 
-Membri del Parlamento, diritto di iniziativa e di proposta 160
+**Membri del Parlamento**, diritto di iniziativa e di proposta 160
 
-Menomazione 8
+**Menomazione** 8
 
-Mercato agricolo 104
+**Mercato** agricolo 104
 
-Merci, traffico transfrontaliero di 133
+**Merci**, traffico transfrontaliero di 133
 
-Metrologia 125
+**Metrologia** 125
 
 Mezzi
 
@@ -3831,15 +3863,15 @@ Mezzi
 - – disponibili 41
 - – giuridici delle organizzazioni dei consumatori 97
 
-Militare, servizio 59
+**Militare,** servizio 59
 
-Milizia 58
+**Milizia** 58
 
-Minacce 58, 102
+**Minacce** 58, 102
 
-Minareti 72
+**Minareti** 72
 
-Minoranze linguistiche 70
+**Minoranze linguistiche** 70
 
 Minorenni 123*c*
 
@@ -3847,7 +3879,7 @@ Misure
 
 - – di solidarietà dal settore agricolo 104
 - – educative 123
-- Misurazione 75*a*
+- **Misurazione** 75*a*
 
 Mobilitazione
 
@@ -3864,71 +3896,72 @@ Modifiche
 - – del suolo in paludi 78
 - – territoriali tra Cantoni 53
 
-Modo di vita 8
+**Modo di vita** 8
 
-Molteplicità delle specie 79
+**Molteplicità delle specie** 79
 
-Moneta 99
+**Moneta** 99
 
-Monumenti naturali 78
+**Monumenti naturali** 78
 
-Munizioni 107
+**Munizioni** 107
 
 ### N
 
-Natura 73
+**Natura** 73
 
-Naturalizzazione
+**Naturalizzazione**
 
 - – dei fanciulli apolidi 38
 - – permesso 38
 - – degli stranieri 38
 - – agevolata degli stranieri della terza generazione 38
 
-Navigazione 87
+**Navigazione** 87
 
-Negoziati internazionali 55
+**Negoziati** internazionali 55
 
-Neodomiciliati 39
+**Neodomiciliati** 39
 
-Neuchâtel 1
+**Neuchâtel** 1
 
-Neutralità 173, 185
+**Neutralità** 173, 185
 
-NFTA (nuova ferrovia transalpina) 196 n. 3
+**NFTA** (nuova ferrovia transalpina) 196 n. 3
 
-Nidvaldo 1
+**Nidvaldo** 1
 
-Norme, di diritto 163, 164
+**Norme**, di diritto 163, 164
 
-Nullità di un’iniziativa 139, 156
+**Nullità** di un’iniziativa 139, 156
 
 ### O
 
-Obbligatorietà generale 48*a*
+**Obbligatorietà** generale 48*a*
 
-Obbligo (i)
+**Obbligo (i)**
 
 - – di partecipazione 48*a*
-- – dei Cantoni, disposizioni <br>fondamentali 164
+- – dei Cantoni, disposizioni<br>
+  fondamentali 164
 - – di mantenere il segreto 169
 
-Obiettivi sociali 41
+**Obiettivi sociali** 41
 
-Obvaldo 1
+**Obvaldo** 1
 
-Occupazione del territorio 104
+**Occupazione del territorio** 104
 
-Offerta
+**Offerta**
 
 - – cinematografica 71
 - – dei trasporti pubblici 81*a*
 - – formazione professionale 63
 - – giochi in denaro 106
 
-Ognuno 6, 9
+**Ognuno** 6, 9
 
-Oli minerali, imposte 131, 196 n. 3
+**Oli minerali**, imposte 131, 196 n. 3
 
 Oneri
 
@@ -3936,9 +3969,9 @@ Oneri
 
 ONU Adesione della Svizzera 197 n. 1
 
-Oociti 119
+**Oociti** 119
 
-Operazioni fondiarie e ipotecarie, <br>tassazione 132
+**Operazioni fondiarie e ipotecarie**,<br>tassazione 132
 
 Opere
 
@@ -3965,13 +3998,13 @@ Ordine
 - – internazionale 2
 - – interno di un Cantone 52
 
-Orfanità 41
+**Orfanità** 41
 
-Organi dello Stato 5, 9
+**Organi dello Stato** 5, 9
 
-Organismi 118, 120, 197 n. 7
+**Organismi** 118, 120, 197 n. 7
 
-Organizzazione
+**Organizzazione**
 
 - – dei Cantoni 48
 - – dei tribunali 122, 123
@@ -3979,7 +4012,8 @@ Organizzazione
 - – dell’esercito 60
 - – dell’Amministrazione federale 178
 - – dell’Assemblea federale 148–155
-- – delle autorità federali, disposizioni <br>fondamentali 164
+- – delle autorità federali, disposizioni<br>
+  fondamentali 164
 
 Organizzazioni
 
@@ -3989,9 +4023,9 @@ Organizzazioni
 - – dominanti sul mercato 96
 - – internazionali 141
 
-Origine 8, 38
+**Origine** 8, 38
 
-Oro 99
+**Oro** 99
 
 ### P
 
@@ -4001,9 +4035,9 @@ Pace
 - – in generale (Preambolo), 58
 - – pace pubblica fra comunità religiose 72
 
-Paesaggi 78
+**Paesaggi** 78
 
-Paesaggio rurale 104
+**Paesaggio rurale** 104
 
 Paese
 
@@ -4012,13 +4046,13 @@ Paese
 - – indipendenza 2
 - – sicurezza 2, 57
 
-Pagamenti diretti 104
+**Pagamenti diretti** 104
 
-Paludi 78
+**Paludi** 78
 
-Pari opportunità 2
+**Pari opportunità** 2
 
-Partecipazione dei Cantoni al processo <br>decisionale della Confederazione 45
+**Partecipazione** dei Cantoni al processo<br>decisionale della Confederazione 45
 
 Partiti
 
@@ -4035,15 +4069,15 @@ Patrimonio germinale
 - – umano 119
 - – di animali 120
 
-Patriziati 37
+**Patriziati** 37
 
-Pedofili 123*c*
+**Pedofili** 123*c*
 
-Pena di morte 10
+**Pena di morte** 10
 
-Percorsi pedonali 88
+**Percorsi pedonali** 88
 
-Perdita della cittadinanza 38
+**Perdita della cittadinanza** 38
 
 Perdita di guadagno
 
@@ -4055,13 +4089,13 @@ Perequazione finanziaria
 - – in generale 46, 128, 135, 196 n. 16
 - – nel settore stradale 86
 
-Pericoli
+**Pericoli**
 
 - – dei giochi in denaro 106
 
-Periodo di contribuzione nella previdenza professionale 196 n. 11
+**Periodo di contribuzione** nella previdenza professionale 196 n. 11
 
-Persone
+**Persone**
 
 – abili al lavoro, obiettivi sociali 41
 
@@ -4069,35 +4103,35 @@ Persone
 
 - – dipendenti 123*c*
 
-Pesca 79
+**Pesca** 79
 
-Pesci 79
+**Pesci** 79
 
-Peso complessivo 196 n. 2
+**Peso complessivo** 196 n. 2
 
-Petizioni 33
+**Petizioni** 33
 
-Petrolio, imposte su 131
+**Petrolio**, imposte su 131
 
-Pianificazione del territorio 75
+**Pianificazione del territorio** 75
 
-Pianificazioni dell’attività dello Stato 173
+**Pianificazioni** dell’attività dello Stato 173
 
-Piano
+**Piano**
 
 - – delle quote di abitazioni 75b
 - – finanziario 183
 
-Pigioni 109
+**Pigioni** 109
 
-Pilastri della previdenza 111-113
+**Pilastri** della previdenza 111-113
 
 Pluralità
 
 - – del Paese (Preambolo), 2
 - – culturale e linguistica 69
 
-Plurilinguismo 70
+**Plurilinguismo** 70
 
 Politica
 
@@ -4117,37 +4151,37 @@ Popolazione
 - – protezione della 57, 58
 - – statistica 65
 
-Popolo e Cantoni 136–142, 195
+**Popolo e Cantoni** 136–142, 195
 
-Popolo svizzero (Preambolo), 1
+**Popolo svizzero** (Preambolo), 1
 
-Popolo, approvazione del 51
+**Popolo,** approvazione del 51
 
-Pornografia 123*b*
+**Pornografia** 123*b*
 
-Posizione sociale 8
+**Posizione sociale** 8
 
-Poste 92
+**Poste** 92
 
-Potere
+**Potere**
 
 - – di disporre dell’esercito 58
 - – supremo 148
 
-Povertà nel mondo 54
+**Povertà** nel mondo 54
 
-Pratica musicale 67*a*
+**Pratica mus****i****cale** 67*a*
 
-Precipitazioni atmosferiche 76
+**Precipitazioni atmosferiche** 76
 
 Premi
 
 - – d’assicurazione, tasse su 132
 - – riduzioni di 130
 
-Preminenza del diritto federale 49
+**Preminenza** del diritto federale 49
 
-Prescrizioni
+**Prescrizioni**
 
 - – concernenti la formazione delle cure mediche di base 117*a*
 - – concernenti la remunerazione delle prestazioni della medicina di famiglia 117*a*
@@ -4155,7 +4189,7 @@ Prescrizioni
 - – in materia di ricerca sull’essere umano 118*a*
 - *–* sui giochi in denaro 106
 
-Presidente della Confederazione 176
+**Presidente della Confederazione** 176
 
 Presidenza
 
@@ -4172,11 +4206,11 @@ Prestazioni assicurative
 - – dell’assicurazione per la maternità 116
 - – imposta su 132
 
-Presunzione di innocenza 32
+**Presunzione di innocenza** 32
 
-Pretese volte a ottenere prestazioni dello Stato 41
+**Pretese** volte a ottenere prestazioni dello Stato 41
 
-Preventivo 126, 167, 183
+**Preventivo** 126, 167, 183
 
 Previdenza
 
@@ -4187,7 +4221,7 @@ Previdenza
 - – professionale 111, 113, 196 n. 11
 - – vecchiaia, superstiti e invalidità 111
 
-Prezzi, formazione dei 96
+**Prezzi**, formazione dei 96
 
 Principio
 
@@ -4197,11 +4231,11 @@ Principio
 - – di milizia 58
 - – dipartimentale 177
 
-Privati 5
+**Privati** 5
 
-Privazione della libertà 31
+**Privazione della libertà** 31
 
-Probabilità di successo 29
+**Probabilità di successo** 29
 
 Procedura
 
@@ -4213,11 +4247,11 @@ Procedura
 - – giudiziaria 30, 97, 123
 - – penale 32
 
-Processo decisionale della Confederazione 45
+**Processo decisionale** della Confederazione 45
 
-Procreazione assistita 119
+**Procreazione assistita** 119
 
-Produzione
+**Produzione**
 
 - – agricola 104, 104*a*
 - – cinematografica 71
@@ -4231,11 +4265,11 @@ Professioni
 - – promozione delle 103, 196 n. 7
 - – scelta delle 27
 
-Progetto
+**Progetto**
 
 - – elaborato 139*b*
 
-Progressione a freddo 128
+**Progressione a freddo** 128
 
 Promozione
 
@@ -4244,18 +4278,18 @@ Promozione
 - – professionale 63*a*
 - – dell’infanzia e della gioventù 67
 
-Proporzionalità, principio della 5, 36
+**Proporzionalità,** principio della5, 36
 
-Proposta
+**Proposta**
 
 - – generica 140
 - – diritto di 160
 
-Proprietà 26
+**Proprietà** 26
 
-Proprietà fondiaria rurale 104
+**Proprietà fondiaria rurale** 104
 
-Prosperità 2
+**Prosperità** 2
 
 Protezione
 
@@ -4274,30 +4308,30 @@ Protezione
 - – della salute 118
 - – delle acque 76, 78
 - – delle foreste 77
-- – delle paludi 78
+- – delle paludi78
 - – delle risorse idriche 76
 - – di persone e beni 61
 - – giuridica nell’amministrazione 177
-- – servizio di 61
+- – servizio di61
 
-Protrazione dei rapporti di locazione 109
+**Protrazione** dei rapporti di locazione 109
 
-Prova del bisogno nell’industria alberghiera e della ristorazione 196 n. 7
+**Prova del bisogno** nell’industria alberghiera e della ristorazione 196 n. 7
 
-Provvedimenti, efficacia dei 170
+**Provvedimenti,** efficacia dei 170
 
 Pubblicità
 
 - – dell’udienza 30
 - – della pronuncia della sentenza 30
 
-Punizione, crudele, inumana o degradante 10, 25
+**Punizione,** crudele, inumana o degradante 10, 25
 
 ### Q
 
-Quanto espresso nelle Camere 162
+**Quanto espresso** nelle Camere 162
 
-Quorum 159
+**Quorum** 159
 
 Quota
 
@@ -4305,19 +4339,20 @@ Quota
 
 Quota cantonale
 
-- – del prodotto della tassa sul traffico <br>pesante 85, 196 n. 2
+- – del prodotto della tassa sul traffico<br>
+  pesante 85, 196 n. 2
 - – del prodotto delle imposte federali dirette 128
 - – di partecipazione all’imposta preventiva 196 n. 16
 
 ### R
 
-Radiazioni ionizzanti 118
+**Radiazioni** ionizzanti 118
 
-Radio 17, 93
+**Radio** 17, 93
 
-Raffreddamento, acque per 76
+**Raffreddamento,** acque per 76
 
-Rami economici 103, 196 n. 7
+**Rami economici** 103, 196 n. 7
 
 Rapporti
 
@@ -4326,27 +4361,28 @@ Rapporti
 
 Rapporto
 
-- – del Consiglio federale all’Assemblea <br>federale 187
+- – del Consiglio federale all’Assemblea<br>
+  federale 187
 - – sulla gestione del Consiglio federale 187
 
-Rappresentanza della Svizzera nei confronti dell’estero 184
+**Rappresentanza** della Svizzera nei confronti dell’estero 184
 
-Ratifica 184
+**Ratifica** 184
 
-Razionalizzazione edilizia 108
+**Razionalizzazione edilizia** 108
 
-Razza 8
+**Razza** 8
 
-Realizzazione
+**Realizzazione**
 
 - – di opere pubbliche 81
 - – delle strade nazionali 83
 
-Reati sessuali 123*b,* 123*c*
+**Reati** sessuali 123*b,* 123*c*
 
-Reclamo contro i trattati intercantonali 172, 186
+**Reclamo** contro i trattati intercantonali 172, 186
 
-Reddito contadino 104
+**Reddito** contadino 104
 
 Referendum
 
@@ -4355,7 +4391,7 @@ Referendum
 - – maggioranze richieste 142
 - – obbligatorio 140, 141*a*
 
-Regalie cantonali 94
+**Regalie** cantonali 94
 
 Regioni
 
@@ -4363,20 +4399,20 @@ Regioni
 - – economicamente minacciate 103, 196 n. 7
 - – periferiche 85
 
-Registro fondiario 197 n. 9
+**Registro fondiario** 197 n. 9
 
-Registri ufficiali 65
+**Registri ufficiali** 65
 
-Reintegrazione della cittadinanza 38
+**Reintegrazione della cittadinanza** 38
 
 Relazioni
 
 - – con l’estero 54, 166
 - – tra Confederazione e Cantoni 44–49, 172, 186
 
-Religione 15
+**Religione** 15
 
-Rendite 112, 196 n. 14
+**Rendite** 112, 196 n. 14
 
 Responsabilità
 
@@ -4384,40 +4420,40 @@ Responsabilità
 - – in generale (Preambolo), 6
 - – privata 41
 
-Restrizione della proprietà 26
+**Restrizione della proprietà** 26
 
-Rete di strade nazionali 83
+**Rete** di strade nazionali 83
 
-Reti
+**Reti**
 
 - – elettroniche di telecomunicazione, giochi 106
 - – di percorsi pedonali 88
 - – vie ciclabili 88
 
-Retribuzioni 95
+**Retribuzioni** 95
 
-Rettificazione di distillati 105
+**Rettificazione di distillati** 105
 
-Rettifiche di confine tra Cantoni 53
+**Rettifiche di confine** tra Cantoni 53
 
 Revisione
 
 - – della Costituzione federale 140, 141*a* 192–195
 - – delle costituzioni cantonali 51
 
-Revisione parziale della Costituzione <br>federale
+**Revisione parziale** della Costituzione<br>federale
 
 - – iniziativa sulla 139
 - – procedura 194
 - – referendum obbligatorio 140
 
-Revisione totale della Costituzione federale
+**Revisione totale** della Costituzione federale
 
 - – iniziativa sulla 138
 - – procedura 156, 193
 - – referendum obbligatorio 140
 
-Ribassi per stabilizzare la congiuntura 100
+**Ribassi** per stabilizzare la congiuntura 100
 
 Ricerca
 
@@ -4429,7 +4465,7 @@ Ricerca
 - – nella medicina riproduttiva 119
 - – sull’essere umano 118*b*
 
-Riconoscimento di attestati di fine studi 95, 196 n. 5
+**Riconoscimento** di attestati di fine studi 95, 196 n. 5
 
 Ricorsi
 
@@ -4446,11 +4482,12 @@ Rielezione
 
 - – dei presidenti delle Camere 152
 - – del presidente della Confederazione 176
-- – in caso di revisione totale della <br>Costituzione 193
+- – in caso di revisione totale della<br>
+  Costituzione 193
 
-Rifugiati 25
+**Rifugiati** 25
 
-Rimorchi 196 n. 2, cifra II
+**Rimorchi** 196 n. 2, cifra II
 
 Rincaro
 
@@ -4463,9 +4500,9 @@ Rinnovo
 - – di leggi dichiarate urgenti 165
 - – integrale del Consiglio nazionale 149
 
-Rinvio forzato 25
+**Rinvio forzato** 25
 
-Ripartizione dei compiti tra Confederazione e Cantoni 3, 54–135
+**Ripartizione dei compiti** tra Confederazione e Cantoni 3, 54–135
 
 Riserve
 
@@ -4483,34 +4520,34 @@ Rispetto
 - – in generale (Preambolo)
 - – reciproco tra Confederazione e Cantoni 44
 
-Romancio 4, 70
+**Romancio** 4, 70
 
 ### S
 
-Salario 8
+**Salario** 8
 
-Salute 41, 118–119*a*
+**Salute** 41, 118–119*a*
 
-San Gallo 1
+**San Gallo** 1
 
-Sciaffusa 1
+**Sciaffusa** 1
 
-Sciopero 28
+**Sciopero** 28
 
-Scommesse sportive 106
+**Scommesse sportive** 106
 
-Scopo 2
+**Scopo** 2
 
-Scuola 62
+**Scuola** 62
 
 - – di sport 68
 - – universitaria 63a
 
-Sedute, pubblicità delle 158
+**Sedute**, pubblicità delle 158
 
-Segreto redazionale 17
+**Segreto redazionale** 17
 
-Semicantoni 1, 142, 150
+**Semicantoni** 1, 142, 150
 
 Sentenza
 
@@ -4521,13 +4558,13 @@ Sentenza
 - – pronuncia della 30
 - – pubblicità 30
 
-Sentieri 88
+**Sentieri** 88
 
-Separazione dei diversi modi di traffico 86
+**Separazione** dei diversi modi di traffico 86
 
-Serrata 28
+**Serrata** 28
 
-Servizi del Parlamento 155
+**Servizi del Parlamento** 155
 
 Servizi
 
@@ -4543,9 +4580,9 @@ Servizio
 - – di protezione 61
 - – militare 40, 59
 
-Sessioni 151
+**Sessioni** 151
 
-Sesso 8
+**Sesso** 8
 
 Settore
 
@@ -4555,9 +4592,9 @@ Settore
 - – monetario 99
 - – scolastico 62
 
-Sfera privata 13
+**Sfera privata** 13
 
-Sì, doppio 139*b*
+**Sì**, doppio 139*b*
 
 Sicurezza
 
@@ -4569,16 +4606,16 @@ Sicurezza
 - – interna 52, 57, 58, 173, 185
 - – sociale 41, 110-117
 
-Singoli atti 173
+**Singoli atti** 173
 
 Sistema
 
 - – bicamerale 148
 - – proporzionale 149
 
-Siti caratteristici 78
+**Siti caratteristici** 78
 
-Situazione economica 126
+**Situazione economica** 126
 
 Situazioni
 
@@ -4594,29 +4631,31 @@ Società
 - – in generale 6
 - – statistica 65
 
-Soletta 1
+**Soletta** 1
 
-Solidarietà (Preambolo)
+**Solidarietà** (Preambolo)
 
-Sorveglianza, sulle case da gioco 106
+**Sorveglianza,** sulle case da gioco 106
 
-Sostanze ausiliarie 104
+**Sostanze ausiliarie** 104
 
 Sostegno
 
 - – agli indigenti 115
 - – agli Svizzeri all’estero 40
-- – ai congiunti di chi perisce prestando <br>servizio civile 59, 61
-- – ai congiunti di chi perisce prestando <br>servizio militare 59
+- – ai congiunti di chi perisce prestando<br>
+  servizio civile 59, 61
+- – ai congiunti di chi perisce prestando<br>
+  servizio militare 59
 - – tra Confederazione e Cantoni 44
 
-Sostentamento 41
+**Sostentamento** 41
 
-Sovranità dei Cantoni 3
+**Sovranità** dei Cantoni 3
 
-Spazi vitali 78
+**Spazi vitali** 78
 
-Spazio
+**Spazio**
 
 - – economico 95
 - – formativo svizzero 61*a*
@@ -4636,13 +4675,13 @@ Spese
 - – per strade aperte a veicoli a motore 86
 - – per strade nazionali 83
 
-Sport 68, 106
+**Sport** 68, 106
 
-Stabilizzazione congiunturale 100
+**Stabilizzazione** congiunturale 100
 
-Stampa 17, 93
+**Stampa** 17, 93
 
-Statistica 65
+**Statistica** 65
 
 Stato
 
@@ -4661,21 +4700,21 @@ Strade
 - – principali 86
 - – pubbliche 82
 
-Stranieri 121, 121*a*
+**Stranieri** 121, 121*a*
 
 – naturalizzazione 38
 
-Stupefacenti 118
+**Stupefacenti** 118
 
-Suolo 75, 75a
+**Suolo** 75, 75a
 
-Supplemento sull’imposta di consumo sui carburanti 86, 131
+**Supplemento** sull’imposta di consumo sui carburanti 86, 131
 
-Sussidiarietà 5*a*
+**Sussidiarietà** 5*a*
 
-Sussidi
+**Sussidi**
 
-- – disposizioni in materia di 159
+- – disposizioni in materia di159
 - – svantaggi 8
 - – a studenti di scuole universitarie 66
 
@@ -4684,17 +4723,17 @@ Sviluppo
 - – dei fanciulli e degli adolescenti 11
 - – sostenibile 73
 
-Svitto 1
+**Svitto** 1
 
-Svizzeri all’estero 40
+**Svizzeri all’estero** 40
 
 ### T
 
-Tabacco, imposta sul 112, 131
+**Tabacco,** imposta sul112, 131
 
-Talenti musicali 67*a*
+**Talenti musicali** 67*a*
 
-Tariffe dei servizi postali e di telecomunicazione 92
+**Tariffe** dei servizi postali e di telecomunicazione 92
 
 Tassa
 
@@ -4708,15 +4747,15 @@ Tassa
 - – sulle case da gioco 106
 - – sulle strade nazionali 86, cifra II
 
-Tasse su premi d’assicurazione 132
+**Tasse** su premi d’assicurazione 132
 
-Tedesco 4, 70
+**Tedesco** 4, 70
 
-Telecomunicazioni 13, 92
+**Telecomunicazioni** 13, 92
 
-Telediffusione 17
+**Telediffusione** 17
 
-Televisione 17, 93
+**Televisione** 17, 93
 
 - – Tenore di vita abituale 113
 - – Termine d’attesa 39
@@ -4726,11 +4765,11 @@ Territorio
 - – dei Cantoni 53
 - – statistica 65
 
-Ticino 1, 70
+**Ticino** 1, 70
 
-Titoli 132
+**Titoli** 132
 
-Tortura 10, 25
+**Tortura** 10, 25
 
 Traffico
 
@@ -4770,7 +4809,7 @@ Trasporto
 - – spese connesse ai trasporti terrestri 85
 - – su strada 81*a*
 
-Trattamento, crudele, inumano o degradante 10, 25
+**Trattamento**, crudele, inumano o degradante 10, 25
 
 Trattati
 
@@ -4787,7 +4826,7 @@ Trattati internazionali
 - – referendum obbligatorio 140, 141*a*
 - – violazione di 189
 
-Trattative di conciliazione 28
+**Trattative di conciliazione** 28
 
 Tribunale
 
@@ -4796,7 +4835,7 @@ Tribunale
 
 Tribunale federale
 
-- – amministrazione del 188
+- – amministrazione del188
 - – come istanza unica 32
 - – Corte penale 191*a*
 - – in generale 188–191
@@ -4811,18 +4850,20 @@ Tribunali
 Tributi
 
 - – disposizioni fondamentali in materia di 164
-- – supplementi per stabilizzare la <br>congiuntura 100
+- – supplementi per stabilizzare la<br>
+  congiuntura 100
 - – alternativa al servizio militare e al servizio sostitutivo (tassa d’esenzione) 59
-- – utilizzazione delle strade nazionali 86, <br>cifra II
+- – utilizzazione delle strade nazionali 86,<br>
+  cifra II
 - – traffico pesante, 196 n. 2
 - – imposte 127–134
 - – utilizzazione delle acque 76
 
-Truppe, mobilitazione in casi urgenti 185
+**Truppe**, mobilitazione in casi urgenti 185
 
-Turgovia 1
+**Turgovia** 1
 
-Turismo
+**Turismo**
 
 Tutela
 
@@ -4846,15 +4887,15 @@ Tutela
 
 ### U
 
-Uccelli 79
+**Uccelli** 79
 
-Uccisione di animali 80
+**Uccisione di animali** 80
 
-Udienza 30
+**Udienza** 30
 
-Uguaglianza giuridica 8, 109
+**Uguaglianza giuridica** 8, 109
 
-Unificazione del diritto 141
+**Unificazione del diritto** 141
 
 Unità
 
@@ -4864,7 +4905,7 @@ Unità
 - – disciplinamento unitario 42
 - – in generale (Preambolo)
 
-Uri 1
+**Uri** 1
 
 Uscite
 
@@ -4872,30 +4913,31 @@ Uscite
 - – in generale 126, 167
 - – maggioranza richiesta per 159
 
-Utenti
+**Utenti**
 
 - – dei trasporti pubblici 81*a*
 
-Utilità pubblica,
+**Utilità pubblica**,
 
-- – enti e organizzazioni <br>dedite alla costruzione d’abitazioni a scopi di 108
+- – enti e organizzazioni<br>
+  dedite alla costruzione d’abitazioni a scopi di 108
 - – utili netti dei giochi utilizzati per scopi di 106
 
-Utilizzazione delle strade 85, 86, 196 n. 2, cifra II
+**Utilizzazione** delle strade 85, 86, 196 n. 2, cifra II
 
 ### V
 
-Validità delle iniziative popolari 156, 173
+**Validità** delle iniziative popolari 156, 173
 
-Vallese 1
+**Vallese** 1
 
-Valore litigioso 97
+**Valore litigioso** 97
 
-Varietà genetica 120
+**Varietà** genetica 120
 
-Vaud 1
+**Vaud** 1
 
-Vedovanza 41
+**Vedovanza** 41
 
 Veicoli
 
@@ -4903,26 +4945,26 @@ Veicoli
 - – articolati 196 n. 2
 - – consumo energetico di 89
 
-Vendita di distillati 105
+**Vendita di distillati** 105
 
-Verifica dell’efficacia 170
+**Verifica** dell’efficacia 170
 
-Vestiario dell’esercito 60
+**Vestiario** dell’esercito 60
 
-Via giudiziaria 29a
+**Via giudiziaria** 29a
 
-Viabilità delle strade nazionali 83
+**Viabilità** delle strade nazionali 83
 
-Vie ciclabili 88
+**Vie ciclabili** 88
 
 Vigilanza
 
 - – sull’amministrazione federale 187
 - – sulle scuole 62
 
-Vincite 132
+**Vincite** 132
 
-Violazione dei diritti
+**Violazione** dei diritti
 
 - – Controversie di competenza del Tribunale federale 189
 
@@ -4932,11 +4974,11 @@ Vita
 - – familiare 13
 - – privata 13
 
-Vittime
+**Vittime**
 
-Volontà, formazione della 34, 137
+**Volontà,** formazione della 34, 137
 
-Votazioni federali 136
+**Votazioni federali** 136
 
 - – referendum facoltativo 141, 141*a*
 - – referendum obbligatorio 140, 141*a*
@@ -4952,6 +4994,4 @@ Voto
 
 ### Z
 
-Zugo, Zurigo 1
-
-## Indice
+**Zugo, Zurigo** 1
