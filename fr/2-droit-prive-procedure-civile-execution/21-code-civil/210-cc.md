@@ -3,17 +3,17 @@ sr: "210"
 title: "Code civil suisse du 10 décembre 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20200701/fr"
-version_date: "2020-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20210101/fr"
+version_date: "2021-01-01"
 type: "Loi fédérale"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
-source_format: "doc"
+source_format: "xml"
 ---
 
 # Code civil suisse
 
-du 10 décembre 1907 (Etat le 1er juillet 2020)
+du 10 décembre 1907 (Etat le 1<sup>er</sup> janvier 2021)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -21,9 +21,9 @@ vu l’art. 64 de la constitution[^preamble-1],[^preamble-2] <br>vu le message d
 
 décrète:
 
-[^preamble-1]: [RS 1 3]. À la disp. mentionnée correspond actuellement l’art. 122 de la Cst. du 18 avr. 1999 (RS 101).
-[^preamble-2]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 24 mars 2000 sur les fors, en vigueur depuis le 1er janv. 2001 (RO 2000 2355; FF 1999 2591).
-[^preamble-3]: FF 1904 IV 1, 1907 VI 402
+[^preamble-1]: [RS **1** 3]. À la disp. mentionnée correspond actuellement l’art. 122 de la Cst. du 18 avr. 1999 ([RS **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)).
+[^preamble-2]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 24 mars 2000 sur les fors, en vigueur depuis le 1<sup>er</sup> janv. 2001 ([RO **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); FF **1999** 2591).
+[^preamble-3]: [FF **1904** IV 1](https://fedlex.data.admin.ch/eli/fga/1904/4_1_1_), [**1907** VI 402](https://fedlex.data.admin.ch/eli/fga/1907/6__402_)
 
 ## Titre préliminaire
 
@@ -101,15 +101,15 @@ Chaque partie doit, si la loi ne prescrit le contraire, prouver les faits qu’e
 
 <sup>2</sup> La preuve que ces faits sont inexacts n’est soumise à aucune forme particulière.
 
+##### Art. 10[^art_10-1]
+
+[^art_10-1]: Abrogé par l’annexe 1 ch. II 3 du CPC du 19 déc. 2008, avec effet au 1<sup>er</sup> janv. 2011 ([RO **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6841](https://fedlex.data.admin.ch/eli/fga/2006/914)).
+
 ## Livre premier: Droit des personnes
 
 ### Titre premier: Des personnes physiques
 
 #### Chapitre I: De la personnalité
-
-##### Art. 10[^art_10-1]
-
-[^art_10-1]: Abrogé par l’annexe 1 ch. II 3 du CPC du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
 
 ##### A. De la personnalité en général
 
@@ -143,13 +143,13 @@ Toute personne majeure et capable de discernement a l’exercice des droits civi
 
 La majorité est fixée à 18 ans révolus.
 
-[^art_14-1]: Nouvelle teneur selon le ch. I 1de la LF du 7 oct. 1994, en vigueur depuis le 1er janv. 1996 (RO 1995 1126; FF 1993 I 1093).
+[^art_14-1]: Nouvelle teneur selon le ch. I 1de la LF du 7 oct. 1994, en vigueur depuis le 1<sup>er</sup> janv. 1996 ([RO **1995** 1126](https://fedlex.data.admin.ch/eli/oc/1995/1126_1126_1126); [FF **1993** I 1093](https://fedlex.data.admin.ch/eli/fga/1993/1_1169_1093_921)).
 
-###### c. …
+###### c. ...
 
 ###### Art. 15[^art_15-1]
 
-[^art_15-1]: Abrogé par le ch. I 1de la LF du 7 oct. 1994, avec effet au 1er janv. 1996 (RO 1995 1126; FF 1993 I 1093).
+[^art_15-1]: Abrogé par le ch. I 1de la LF du 7 oct. 1994, avec effet au 1<sup>er</sup> janv. 1996 ([RO **1995** 1126](https://fedlex.data.admin.ch/eli/oc/1995/1126_1126_1126); [FF **1993** I 1093](https://fedlex.data.admin.ch/eli/fga/1993/1_1169_1093_921)).
 
 ###### d. Discernement
 
@@ -157,7 +157,7 @@ La majorité est fixée à 18 ans révolus.
 
 Toute personne qui n’est pas privée de la faculté d’agir raisonnablement en raison de son jeune âge, de déficience mentale, de troubles psychiques, d’ivresse ou d’autres causes semblables est capable de discernement au sens de la présente loi.
 
-[^art_16-1]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^art_16-1]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)).
 
 ###### III. Incapacité d’exercer les droits civils
 
@@ -167,7 +167,7 @@ Toute personne qui n’est pas privée de la faculté d’agir raisonnablement e
 
 Les personnes incapables de discernement, les mineurs et les personnes sous curatelle de portée générale n’ont pas l’exercice des droits civils.
 
-[^art_17-1]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^art_17-1]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)).
 
 ###### 2. Absence de discernement
 
@@ -177,7 +177,9 @@ Les actes de celui qui est incapable de discernement n’ont pas d’effet jurid
 
 ###### 3. Personnes capables de discernement qui n’ont pas l’exercice des droits civils
 
-###### a. Principe
+###### a. Principe[^a_principe-1]
+
+[^a_principe-1]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)).
 
 ###### Art. 19
 
@@ -187,8 +189,8 @@ Les actes de celui qui est incapable de discernement n’ont pas d’effet jurid
 
 <sup>3</sup> Ils sont responsables du dommage causé par leurs actes illicites.
 
-[^art_19-1]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
-[^art_19-2]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^art_19-1]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)).
+[^art_19-2]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)).
 
 ###### b. Consentement du représentant légal
 
@@ -198,7 +200,7 @@ Les actes de celui qui est incapable de discernement n’ont pas d’effet jurid
 
 <sup>2</sup> L’autre partie est libérée si la ratification n’a pas lieu dans un délai convenable, qu’elle a fixé ou fait fixer par le juge.
 
-[^art_19a-1]: Introduit par le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^art_19a-1]: Introduit par le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)).
 
 ###### c. Défaut de consentement
 
@@ -208,7 +210,7 @@ Les actes de celui qui est incapable de discernement n’ont pas d’effet jurid
 
 <sup>2</sup> La personne privée de l’exercice des droits civils qui s’est faussement donnée pour capable répond envers les tiers du dommage qu’elle leur a causé.
 
-[^art_19b-1]: Introduit par le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^art_19b-1]: Introduit par le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)).
 
 ###### 4. Droits strictement personnels
 
@@ -218,15 +220,15 @@ Les actes de celui qui est incapable de discernement n’ont pas d’effet jurid
 
 <sup>2</sup> Les personnes incapables de discernement sont représentées par leur représentant légal, sauf pour les droits qui ne souffrent aucune représentation en raison de leur lien étroit avec la personnalité.
 
-[^art_19c-1]: Introduit par le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^art_19c-1]: Introduit par le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)).
 
-###### IIIbis. Exercice restreint des droits civils
+###### III<sup>bis</sup>. Exercice restreint des droits civils
 
 ###### Art. 19*d*[^art_19d-1]
 
 L’exercice des droits civils peut être restreint par une mesure de protection de l’adulte.
 
-[^art_19d-1]: Introduit par le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^art_19d-1]: Introduit par le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)).
 
 ###### IV. Parenté et alliance
 
@@ -246,7 +248,7 @@ L’exercice des droits civils peut être restreint par une mesure de protection
 
 <sup>2</sup> La dissolution du mariage ou du partenariat enregistré ne fait pas cesser l’alliance.
 
-[^art_21-1]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+[^art_21-1]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1<sup>er</sup> janv. 2007 ([RO **2005** 5685](https://fedlex.data.admin.ch/eli/oc/2005/782); [FF **2003** 1192](https://fedlex.data.admin.ch/eli/fga/2003/194)).
 
 ###### V. Droit de cité et domicile
 
@@ -272,7 +274,7 @@ L’exercice des droits civils peut être restreint par une mesure de protection
 
 <sup>3</sup> Cette dernière disposition ne s’applique pas à l’établissement industriel ou commercial.
 
-[^art_23-1]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^art_23-1]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)).
 
 ###### b. Changement de domicile ou séjour
 
@@ -282,7 +284,9 @@ L’exercice des droits civils peut être restreint par une mesure de protection
 
 <sup>2</sup> Le lieu où elle réside est considéré comme son domicile, lorsque l’existence d’un domicile antérieur ne peut être établie ou lorsqu’elle a quitté son domicile à l’étranger et n’en a pas acquis un nouveau en Suisse.
 
-###### c. Domicile des mineurs
+###### c. Domicile des mineurs[^c_domicile_des_mineurs-1]
+
+[^c_domicile_des_mineurs-1]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)).
 
 ###### Art. 25[^art_25-1]
 
@@ -290,9 +294,9 @@ L’exercice des droits civils peut être restreint par une mesure de protection
 
 <sup>2</sup> Le domicile de l’enfant sous tutelle est au siège de l’autorité de protection de l’enfant.[^art_25-3]
 
-[^art_25-1]: Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
-[^art_25-2]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2014 357; FF 2011 8315).
-[^art_25-3]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^art_25-1]: Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1<sup>er</sup> janv. 1988 ([RO **1986** 122](https://fedlex.data.admin.ch/eli/oc/1986/122_122_122)[153](https://fedlex.data.admin.ch/eli/oc/1986/153_153_153)art. 1; [FF **1979** II 1179](https://fedlex.data.admin.ch/eli/fga/1979/2_1191_1179_1119)).
+[^art_25-2]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1<sup>er</sup> juil. 2014 ([RO **2014** 357](https://fedlex.data.admin.ch/eli/oc/2014/53); [FF **2011** 8315](https://fedlex.data.admin.ch/eli/fga/2011/1580)).
+[^art_25-3]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)).
 
 ###### d. Domicile des majeurs sous curatelle de portée générale
 
@@ -300,11 +304,13 @@ L’exercice des droits civils peut être restreint par une mesure de protection
 
 Le domicile des majeurs sous curatelle de portée générale est au siège de l’autorité de protection de l’adulte.
 
-[^art_26-1]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^art_26-1]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)).
 
 ##### B. Protection de la personnalité
 
-###### I. Contre des engagements excessifs
+###### I. Contre des engagements excessifs[^i_contre_des_engagements_excessifs-1]
+
+[^i_contre_des_engagements_excessifs-1]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1983, en vigueur depuis le 1<sup>er</sup> juil. 1985 ([RO **1984** 778](https://fedlex.data.admin.ch/eli/oc/1984/778_778_778); [FF **1982** II 661](https://fedlex.data.admin.ch/eli/fga/1982/2_636_661_628)).
 
 ###### Art. 27
 
@@ -322,11 +328,13 @@ Le domicile des majeurs sous curatelle de portée générale est au siège de l�
 
 <sup>2</sup> Une atteinte est illicite, à moins qu’elle ne soit justifiée par le consentement de la victime, par un intérêt prépondérant privé ou public, ou par la loi.
 
-[^art_28-1]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1983, en vigueur depuis le 1er juil. 1985 (RO 1984 778; FF 1982 II 661).
+[^art_28-1]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1983, en vigueur depuis le 1<sup>er</sup> juil. 1985 ([RO **1984** 778](https://fedlex.data.admin.ch/eli/oc/1984/778_778_778); [FF **1982** II 661](https://fedlex.data.admin.ch/eli/fga/1982/2_636_661_628)).
 
 ###### 2. Actions
 
-###### a. En général
+###### a. En général[^a_en_général-1]
+
+[^a_en_général-1]: Nouvelle teneur selon le ch. I de la LF du 23 juin 2006 (Protection de la personnalité en cas de violence, de menaces ou de harcèlement), en vigueur depuis le 1<sup>er</sup> juil. 2007 ([RO **2007** 137](https://fedlex.data.admin.ch/eli/oc/2007/32); [FF **2005** 6437](https://fedlex.data.admin.ch/eli/fga/2005/1074)[6461](https://fedlex.data.admin.ch/eli/fga/2005/1076)).
 
 ###### Art. 28*a*[^art_28a-1]
 
@@ -340,7 +348,7 @@ Le domicile des majeurs sous curatelle de portée générale est au siège de l�
 
 <sup>3</sup> Sont réservées les actions en dommages-intérêts et en réparation du tort moral, ainsi que la remise du gain selon les dispositions sur la gestion d’affaires.
 
-[^art_28a-1]: Introduit par le ch. I de la LF du 16 déc. 1983, en vigueur depuis le 1er juil. 1985 (RO 1984 778; FF 1982 II 661).
+[^art_28a-1]: Introduit par le ch. I de la LF du 16 déc. 1983, en vigueur depuis le 1<sup>er</sup> juil. 1985 ([RO **1984** 778](https://fedlex.data.admin.ch/eli/oc/1984/778_778_778); [FF **1982** II 661](https://fedlex.data.admin.ch/eli/fga/1982/2_636_661_628)).
 
 ###### b*.* Violence, menaces ou harcèlement
 
@@ -363,18 +371,20 @@ Le domicile des majeurs sous curatelle de portée générale est au siège de l�
 
 <sup>4</sup> Les cantons désignent un service qui peut prononcer l’expulsion immédiate du logement commun en cas de crise, et règlent la procédure.
 
-[^art_28b-1]: Introduit par le ch. I de la LF du 16 déc. 1983 (RO 1984 778; FF 1982 II 661). Nouvelle teneur selon le ch. I de la LF du 23 juin 2006 (Protection de la personnalité en cas de violence, de menaces ou de harcèlement), en vigueur depuis le 1er juil. 2007 (RO 2007 137; FF 2005 6437 6461).
-[^art_28b-2]: Introduit par le ch. I 1 de la LF du 14 déc. 2018 sur l’amélioration de la protection des victimes de violence, en vigueur depuis le 1er juil. 2020 (RO 2019 2273; FF 2017 6913).
+[^art_28b-1]: Introduit par le ch. I de la LF du 16 déc. 1983 ([RO **1984** 778](https://fedlex.data.admin.ch/eli/oc/1984/778_778_778); [FF **1982** II 661](https://fedlex.data.admin.ch/eli/fga/1982/2_636_661_628)). Nouvelle teneur selon le ch. I de la LF du 23 juin 2006 (Protection de la personnalité en cas de violence, de menaces ou de harcèlement), en vigueur depuis le 1<sup>er</sup> juil. 2007 ([RO **2007** 137](https://fedlex.data.admin.ch/eli/oc/2007/32); [FF **2005** 6437](https://fedlex.data.admin.ch/eli/fga/2005/1074)[6461](https://fedlex.data.admin.ch/eli/fga/2005/1076)).
+[^art_28b-2]: Introduit par le ch. I 1 de la LF du 14 déc. 2018 sur l’amélioration de la protection des victimes de violence, en vigueur depuis le 1<sup>er</sup> juil. 2020 ([RO **2019** 2273](https://fedlex.data.admin.ch/eli/oc/2019/432); [FF **2017** 6913](https://fedlex.data.admin.ch/eli/fga/2017/2095)).
 
-###### 3. …
+###### 3. ...
 
 ###### Art. 28*c* à 28*f*[^art_28c-1]
 
-[^art_28c-1]: Introduits par le ch. I de la LF du 16 déc. 1983 (RO 1984 778; FF 1982 II 661). Abrogés par l’annexe 1 ch. II 3 du CPC du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^art_28c-1]: Introduits par le ch. I de la LF du 16 déc. 1983 ([RO **1984** 778](https://fedlex.data.admin.ch/eli/oc/1984/778_778_778); [FF **1982** II 661](https://fedlex.data.admin.ch/eli/fga/1982/2_636_661_628)). Abrogés par l’annexe 1 ch. II 3 du CPC du 19 déc. 2008, avec effet au 1<sup>er</sup> janv. 2011 ([RO **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6841](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 
 ###### 4. Droit de réponse
 
-###### a. Principe
+###### a. Principe[^a_principe-2]
+
+[^a_principe-2]: Nouvelle teneur selon le ch. I de la LF du 23 juin 2006 (Protection de la personnalité en cas de violence, de menaces ou de harcèlement), en vigueur depuis le 1<sup>er</sup> juil. 2007 ([RO **2007** 137](https://fedlex.data.admin.ch/eli/oc/2007/32); [FF **2005** 6437](https://fedlex.data.admin.ch/eli/fga/2005/1074)[6461](https://fedlex.data.admin.ch/eli/fga/2005/1076)).
 
 ###### Art. 28*g*[^art_28g-1]
 
@@ -382,7 +392,7 @@ Le domicile des majeurs sous curatelle de portée générale est au siège de l�
 
 <sup>2</sup> Il n’y a pas de droit de réponse en cas de reproduction fidèle des débats publics d’une autorité auxquels la personne touchée a participé.
 
-[^art_28g-1]: Introduit par le ch. I de la LF du 16 déc. 1983, en vigueur depuis le 1er juil. 1985 (RO 1984 778; FF 1982 II 661).
+[^art_28g-1]: Introduit par le ch. I de la LF du 16 déc. 1983, en vigueur depuis le 1<sup>er</sup> juil. 1985 ([RO **1984** 778](https://fedlex.data.admin.ch/eli/oc/1984/778_778_778); [FF **1982** II 661](https://fedlex.data.admin.ch/eli/fga/1982/2_636_661_628)).
 
 ###### b. Forme et contenu
 
@@ -392,7 +402,7 @@ Le domicile des majeurs sous curatelle de portée générale est au siège de l�
 
 <sup>2</sup> La réponse peut être refusée si elle est manifestement inexacte ou si elle est contraire au droit ou aux mœurs.
 
-[^art_28h-1]: Introduit par le ch. I de la LF du 16 déc. 1983, en vigueur depuis le 1er juil. 1985 (RO 1984 778; FF 1982 II 661).
+[^art_28h-1]: Introduit par le ch. I de la LF du 16 déc. 1983, en vigueur depuis le 1<sup>er</sup> juil. 1985 ([RO **1984** 778](https://fedlex.data.admin.ch/eli/oc/1984/778_778_778); [FF **1982** II 661](https://fedlex.data.admin.ch/eli/fga/1982/2_636_661_628)).
 
 ###### c. Procédure
 
@@ -402,7 +412,7 @@ Le domicile des majeurs sous curatelle de portée générale est au siège de l�
 
 <sup>2</sup> L’entreprise fait savoir sans délai à l’auteur quand elle diffusera la réponse ou pourquoi elle la refuse.
 
-[^art_28i-1]: Introduit par le ch. I de la LF du 16 déc. 1983, en vigueur depuis le 1er juil. 1985 (RO 1984 778; FF 1982 II 661).
+[^art_28i-1]: Introduit par le ch. I de la LF du 16 déc. 1983, en vigueur depuis le 1<sup>er</sup> juil. 1985 ([RO **1984** 778](https://fedlex.data.admin.ch/eli/oc/1984/778_778_778); [FF **1982** II 661](https://fedlex.data.admin.ch/eli/fga/1982/2_636_661_628)).
 
 ###### d. Modalités de la diffusion
 
@@ -414,7 +424,7 @@ Le domicile des majeurs sous curatelle de portée générale est au siège de l�
 
 <sup>3</sup> La diffusion de la réponse est gratuite.
 
-[^art_28k-1]: Introduit par le ch. I de la LF du 16 déc. 1983, en vigueur depuis le 1er juil. 1985 (RO 1984 778; FF 1982 II 661).
+[^art_28k-1]: Introduit par le ch. I de la LF du 16 déc. 1983, en vigueur depuis le 1<sup>er</sup> juil. 1985 ([RO **1984** 778](https://fedlex.data.admin.ch/eli/oc/1984/778_778_778); [FF **1982** II 661](https://fedlex.data.admin.ch/eli/fga/1982/2_636_661_628)).
 
 ###### e. Recours au juge
 
@@ -422,13 +432,13 @@ Le domicile des majeurs sous curatelle de portée générale est au siège de l�
 
 <sup>1</sup> Si l’entreprise empêche l’exercice du droit, refuse la diffusion ou ne l’exécute pas correctement, l’auteur peut s’adresser au juge.
 
-<sup>2</sup> …[^art_28l-2]
+<sup>2</sup> ...[^art_28l-2]
 
-<sup>3</sup> et 4 …[^art_28l-3]
+<sup>3</sup> et <sup>4</sup> ...[^art_28l-3]
 
-[^art_28l-1]: Introduit par le ch. I de la LF du 16 déc. 1983, en vigueur depuis le 1er juil. 1985 (RO 1984 778; FF 1982 II 661).
-[^art_28l-2]: Abrogé par l’annexe ch. 2 de la LF du 24 mars 2000 sur les fors, avec effet au 1er janv. 2001 (RO 2000 2355; FF 1999 2591).
-[^art_28l-3]: Abrogés par l’annexe 1 ch. II 3 du CPC du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^art_28l-1]: Introduit par le ch. I de la LF du 16 déc. 1983, en vigueur depuis le 1<sup>er</sup> juil. 1985 ([RO **1984** 778](https://fedlex.data.admin.ch/eli/oc/1984/778_778_778); [FF **1982** II 661](https://fedlex.data.admin.ch/eli/fga/1982/2_636_661_628)).
+[^art_28l-2]: Abrogé par l’annexe ch. 2 de la LF du 24 mars 2000 sur les fors, avec effet au 1<sup>er</sup> janv. 2001 ([RO **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); FF **1999** 2591).
+[^art_28l-3]: Abrogés par l’annexe 1 ch. II 3 du CPC du 19 déc. 2008, avec effet au 1<sup>er</sup> janv. 2011 ([RO **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6841](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 
 ###### III. Relativement au nom
 
@@ -442,18 +452,20 @@ Le domicile des majeurs sous curatelle de portée générale est au siège de l�
 
 ###### 2. Changement de nom
 
-###### a. En général
+###### a. En général[^a_en_général-2]
+
+[^a_en_général-2]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2011 (Nom et droit de cité), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2012** 2569](https://fedlex.data.admin.ch/eli/oc/2012/309); [FF **2009** 6843](https://fedlex.data.admin.ch/eli/fga/2009/1347)[6851](https://fedlex.data.admin.ch/eli/fga/2009/1349)).
 
 ###### Art. 30
 
 <sup>1</sup> Le gouvernement du canton de domicile peut, s’il existe des motifs légitimes, autoriser une personne à changer de nom.[^art_30-1]
 
-<sup>2</sup> …[^art_30-2]
+<sup>2</sup> ...[^art_30-2]
 
 <sup>3</sup> Toute personne lésée par un changement de nom peut l’attaquer en justice dans l’année à compter du jour où elle en a eu connaissance.
 
-[^art_30-1]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2011 (Nom et droit de cité), en vigueur depuis le 1er janv. 2013 (RO 2012 2569; FF 2009 6843 6851).
-[^art_30-2]: Abrogé par le ch. I de la LF du 30 sept. 2011 (Nom et droit de cité), avec effet au 1er janv. 2013 (RO 2012 2569; FF 2009 6843 6851).
+[^art_30-1]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2011 (Nom et droit de cité), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2012** 2569](https://fedlex.data.admin.ch/eli/oc/2012/309); [FF **2009** 6843](https://fedlex.data.admin.ch/eli/fga/2009/1347)[6851](https://fedlex.data.admin.ch/eli/fga/2009/1349)).
+[^art_30-2]: Abrogé par le ch. I de la LF du 30 sept. 2011 (Nom et droit de cité), avec effet au 1<sup>er</sup> janv. 2013 ([RO **2012** 2569](https://fedlex.data.admin.ch/eli/oc/2012/309); [FF **2009** 6843](https://fedlex.data.admin.ch/eli/fga/2009/1347)[6851](https://fedlex.data.admin.ch/eli/fga/2009/1349)).
 
 ###### b. En cas de décès d’un des époux
 
@@ -461,7 +473,7 @@ Le domicile des majeurs sous curatelle de portée générale est au siège de l�
 
 En cas de décès d’un des époux, le conjoint qui a changé de nom lors de la conclusion du mariage peut déclarer en tout temps à l’officier de l’état civil vouloir reprendre son nom de célibataire.
 
-[^art_30a-1]: Introduit par le ch. I de la LF du 30 sept. 2011 (Nom et droit de cité), en vigueur depuis le 1er janv. 2013 (RO 2012 2569; FF 2009 6843 6851).
+[^art_30a-1]: Introduit par le ch. I de la LF du 30 sept. 2011 (Nom et droit de cité), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2012** 2569](https://fedlex.data.admin.ch/eli/oc/2012/309); [FF **2009** 6843](https://fedlex.data.admin.ch/eli/fga/2009/1347)[6851](https://fedlex.data.admin.ch/eli/fga/2009/1349)).
 
 ##### C. Commencement et fin de la personnalité
 
@@ -507,9 +519,9 @@ Le décès d’une personne dont le corps n’a pas été retrouvé est considé
 
 <sup>1</sup> Si le décès d’une personne disparue en danger de mort ou dont on n’a pas eu de nouvelles depuis longtemps paraît très probable, le juge peut déclarer l’absence à la requête de ceux qui ont des droits subordonnés au décès.
 
-<sup>2</sup> …[^art_35-1]
+<sup>2</sup> ...[^art_35-1]
 
-[^art_35-1]: Abrogé par l’annexe ch. 2 de la LF du 24 mars 2000 sur les fors, avec effet au 1er janv. 2001 (RO 2000 2355; FF 1999 2591).
+[^art_35-1]: Abrogé par l’annexe ch. 2 de la LF du 24 mars 2000 sur les fors, avec effet au 1<sup>er</sup> janv. 2001 ([RO **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); FF **1999** 2591).
 
 ###### 2. Procédure
 
@@ -537,11 +549,11 @@ Si l’absent reparaît avant l’expiration du délai, si l’on a de ses nouve
 
 <sup>3</sup> La déclaration d’absence entraîne la dissolution du mariage.[^art_38-1]
 
-[^art_38-1]: Introduit par le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000 (RO 1999 1118; FF 1996 I 1).
+[^art_38-1]: Introduit par le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1<sup>er</sup> janv. 2000 ([RO **1999** 1118](https://fedlex.data.admin.ch/eli/oc/1999/149); [FF **1996** I 1](https://fedlex.data.admin.ch/eli/fga/1996/1_1_1_1)).
 
-#### Chapitre II:[^chapitre_ii_des_actes_de_l_état_civil-1] Des actes de l’état civil
+#### Chapitre II:**[^chapitre_ii_des_actes_de_l_état_civil-1]** Des actes de l’état civil
 
-[^chapitre_ii_des_actes_de_l_état_civil-1]: Nouvelle teneur selon le ch. I 1 de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000 (RO 1999 1118; FF 1996 I 1).
+[^chapitre_ii_des_actes_de_l_état_civil-1]: Nouvelle teneur selon le ch. I 1 de la LF du 26 juin 1998, en vigueur depuis le 1<sup>er</sup> janv. 2000 ([RO **1999** 1118](https://fedlex.data.admin.ch/eli/oc/1999/149); [FF **1996** I 1](https://fedlex.data.admin.ch/eli/fga/1996/1_1_1_1)).
 
 ##### A. Registre
 
@@ -559,9 +571,11 @@ Si l’absent reparaît avant l’expiration du délai, si l’on a de ses nouve
 - 4. les droits de cité cantonal et communal;
 - 5. la nationalité.
 
-[^art_39-1]: Nouvelle teneur selon le ch. I 1 de la LF du 15 déc. 2017 (Enregistrement de l’état civil et registre foncier), en vigueur depuis le 1er janv. 2019 (RO 2018 4017; FF 2014 3395).
+[^art_39-1]: Nouvelle teneur selon le ch. I 1 de la LF du 15 déc. 2017 (Enregistrement de l’état civil et registre foncier), en vigueur depuis le 1<sup>er</sup> janv. 2019 ([RO **2018** 4017](https://fedlex.data.admin.ch/eli/oc/2018/649); [FF **2014** 3395](https://fedlex.data.admin.ch/eli/fga/2014/785)).
 
-###### II. Obligation de déclarer
+###### II. Obligation de déclarer[^ii_obligation_de_déclarer-1]
+
+[^ii_obligation_de_déclarer-1]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 2001 (Tenue informatisée des registres de l’état civil), en vigueur depuis le 1<sup>er</sup> juil. 2004 ([RO **2004** 2911](https://fedlex.data.admin.ch/eli/oc/2004/361); [FF **2001** 1537](https://fedlex.data.admin.ch/eli/fga/2001/407)).
 
 ###### Art. 40
 
@@ -569,9 +583,9 @@ Si l’absent reparaît avant l’expiration du délai, si l’on a de ses nouve
 
 <sup>2</sup> Il peut prévoir que la violation de l’obligation de déclarer est passible de l’amende.
 
-<sup>3</sup> …[^art_40-1]
+<sup>3</sup> ...[^art_40-1]
 
-[^art_40-1]: Abrogé par le ch. I de la LF du 5 oct. 2001 (Tenue informatisée des registres de l’état civil), avec effet au 1er juil. 2004 (RO 2004 2911; FF 2001 1537).
+[^art_40-1]: Abrogé par le ch. I de la LF du 5 oct. 2001 (Tenue informatisée des registres de l’état civil), avec effet au 1<sup>er</sup> juil. 2004 ([RO **2004** 2911](https://fedlex.data.admin.ch/eli/oc/2004/361); [FF **2001** 1537](https://fedlex.data.admin.ch/eli/fga/2001/407)).
 
 ###### III. Preuves de données non litigieuses
 
@@ -612,29 +626,29 @@ Les autorités de l’état civil rectifient d’office les inexactitudes résul
 <sup>4</sup> Les autorités suivantes peuvent accéder en ligne aux données nécessaires à la vérification de l’identité d’une personne:
 
 - 1. les autorités d’établissement au sens de la loi fédérale du 22 juin 2001 sur les documents d’identité des ressortissants suisses[^art_43a-3];
-- 2. [^art_43a-4] le service fédéral qui gère le système de recherche informatisé de police prévu à l’art. 15 de la loi fédérale du 13 juin 2008 sur les systèmes d’information de police de la Confédération[^art_43a-5] et les services de filtrage des corps de police cantonaux et municipaux raccordés à ce système de recherche;
+- 2.[^art_43a-4] le service fédéral qui gère le système de recherche informatisé de police prévu à l’art. 15 de la loi fédérale du 13 juin 2008 sur les systèmes d’information de police de la Confédération[^art_43a-5] et les services de filtrage des corps de police cantonaux et municipaux raccordés à ce système de recherche;
 - 3. le service fédéral qui tient le casier judiciaire informatisé prévu à l’art. 359 du code pénal[^art_43a-6];
 - 4. le service fédéral chargé de la recherche de personnes disparues[^art_43a-7];
-- 5. [^art_43a-8] le Service de renseignement de la Confédération en vue de déceler à temps et de prévenir des menaces pour la sûreté intérieure ou extérieure au sens de l’art. 6, al. 1, let. a, de la loi fédérale du 25 septembre 2015 sur le renseignement[^art_43a-9];
-- 6. [^art_43a-10] les autorités compétentes pour la tenue des registres cantonaux et communaux des habitants au sens de la loi du 23 juin 2006 sur l’harmonisation des registres[^art_43a-11];
-- 7. [^art_43a-12] le service fédéral compétent pour la tenue du registre central des assurés prévu à l’art. 71, al. 4, let. a, de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^art_43a-13];
-- 8. [^art_43a-14] les services fédéraux compétents pour la tenue du registre des Suisses de l’étranger prévu à l’art. 4, al. 1, de la loi fédérale du 24 mars 2000 sur le traitement des données personnelles au Département fédéral des affaires étrangères[^art_43a-15].
+- 5.[^art_43a-8] le Service de renseignement de la Confédération en vue de déceler à temps et de prévenir des menaces pour la sûreté intérieure ou extérieure au sens de l’art. 6, al. 1, let. a, de la loi fédérale du 25 septembre 2015 sur le renseignement[^art_43a-9];
+- 6.[^art_43a-10] les autorités compétentes pour la tenue des registres cantonaux et communaux des habitants au sens de la loi du 23 juin 2006 sur l’harmonisation des registres[^art_43a-11];
+- 7.[^art_43a-12] le service fédéral compétent pour la tenue du registre central des assurés prévu à l’art. 71, al. 4, let. a, de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^art_43a-13];
+- 8.[^art_43a-14] les services fédéraux compétents pour la tenue du registre des Suisses de l’étranger prévu à l’art. 4, al. 1, de la loi fédérale du 24 mars 2000 sur le traitement des données personnelles au Département fédéral des affaires étrangères[^art_43a-15].
 
-[^art_43a-1]: Introduit par le ch. I de la LF du 5 oct. 2001 (Tenue informatisée des registres de l’état civil), en vigueur depuis le 1er juil. 2004 (RO 2004 2911; FF 2001 1537).
-[^art_43a-2]: Introduit par le ch. I 3 de la LF du 15 juin 2012 concernant les mesures de lutte contre les mariages forcés, en vigueur depuis le 1er juil. 2013 (RO 2013 1035; FF 2011 2045).
-[^art_43a-3]: RS 143.1
-[^art_43a-4]: Nouvelle teneur selon l’annexe 1 ch. 4 de la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RO 2008 4989; FF 2006 4819).
-[^art_43a-5]: RS 361
-[^art_43a-6]: RS 311.0. Actuellement: art. 365.
+[^art_43a-1]: Introduit par le ch. I de la LF du 5 oct. 2001 (Tenue informatisée des registres de l’état civil), en vigueur depuis le 1<sup>er</sup> juil. 2004 ([RO **2004** 2911](https://fedlex.data.admin.ch/eli/oc/2004/361); [FF **2001** 1537](https://fedlex.data.admin.ch/eli/fga/2001/407)).
+[^art_43a-2]: Introduit par le ch. I 3 de la LF du 15 juin 2012 concernant les mesures de lutte contre les mariages forcés, en vigueur depuis le 1<sup>er</sup> juil. 2013 ([RO **2013** 1035](https://fedlex.data.admin.ch/eli/oc/2013/226); [FF **2011** 2045](https://fedlex.data.admin.ch/eli/fga/2011/292)).
+[^art_43a-3]: [RS **143.1**](https://fedlex.data.admin.ch/eli/cc/2002/441)
+[^art_43a-4]: Nouvelle teneur selon l’annexe 1 ch. 4 de la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 ([RO **2008** 4989](https://fedlex.data.admin.ch/eli/oc/2008/698); [FF **2006** 4819](https://fedlex.data.admin.ch/eli/fga/2006/611)).
+[^art_43a-5]: [RS **361**](https://fedlex.data.admin.ch/eli/cc/2008/698)
+[^art_43a-6]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799). Actuellement: art. 365.
 [^art_43a-7]: Office fédéral de la police
-[^art_43a-8]: Introduit par l’annexe ch. II 4 de la LF du 25 sept. 2015 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
-[^art_43a-9]: RS 121
-[^art_43a-10]: Introduit par le ch. I 1 de la LF du 15 déc. 2017 (Enregistrement de l’état civil et registre foncier), en vigueur depuis le 1er janv. 2019 (RO 2018 4017; FF 2014 3395).
-[^art_43a-11]: RS 431.02
-[^art_43a-12]: Introduit par le ch. I 1 de la LF du 15 déc. 2017 (Enregistrement de l’état civil et registre foncier), en vigueur depuis le 1er janv. 2019 (RO 2018 4017; FF 2014 3395).
-[^art_43a-13]: RS 831.10
-[^art_43a-14]: Introduit par le ch. I 1 de la LF du 15 déc. 2017 (Enregistrement de l’état civil et registre foncier), en vigueur depuis le 1er janv. 2019 (RO 2018 4017; FF 2014 3395).
-[^art_43a-15]: RS 235.2
+[^art_43a-8]: Introduit par l’annexe ch. II 4 de la LF du 25 sept. 2015 sur le renseignement, en vigueur depuis le 1<sup>er</sup> sept. 2017 ([RO **2017** 4095](https://fedlex.data.admin.ch/eli/oc/2017/494); [FF **2014** 2029](https://fedlex.data.admin.ch/eli/fga/2014/407)).
+[^art_43a-9]: [RS **121**](https://fedlex.data.admin.ch/eli/cc/2017/494)
+[^art_43a-10]: Introduit par le ch. I 1 de la LF du 15 déc. 2017 (Enregistrement de l’état civil et registre foncier), en vigueur depuis le 1<sup>er</sup> janv. 2019 ([RO **2018** 4017](https://fedlex.data.admin.ch/eli/oc/2018/649); [FF **2014** 3395](https://fedlex.data.admin.ch/eli/fga/2014/785)).
+[^art_43a-11]: [RS **431.02**](https://fedlex.data.admin.ch/eli/cc/2006/619)
+[^art_43a-12]: Introduit par le ch. I 1 de la LF du 15 déc. 2017 (Enregistrement de l’état civil et registre foncier), en vigueur depuis le 1<sup>er</sup> janv. 2019 ([RO **2018** 4017](https://fedlex.data.admin.ch/eli/oc/2018/649); [FF **2014** 3395](https://fedlex.data.admin.ch/eli/fga/2014/785)).
+[^art_43a-13]: [RS **831.10**](https://fedlex.data.admin.ch/eli/cc/63/837_843_843)
+[^art_43a-14]: Introduit par le ch. I 1 de la LF du 15 déc. 2017 (Enregistrement de l’état civil et registre foncier), en vigueur depuis le 1<sup>er</sup> janv. 2019 ([RO **2018** 4017](https://fedlex.data.admin.ch/eli/oc/2018/649); [FF **2014** 3395](https://fedlex.data.admin.ch/eli/fga/2014/785)).
+[^art_43a-15]: [RS **235.2**](https://fedlex.data.admin.ch/eli/cc/2021/650)
 
 ##### B. Organisation
 
@@ -665,12 +679,12 @@ Les autorités de l’état civil rectifient d’office les inexactitudes résul
 - 2. assister et conseiller les officiers de l’état civil;
 - 3. collaborer à la tenue des registres et à la procédure préparatoire du mariage;
 - 4. décider de la reconnaissance et de la transcription des faits d’état civil survenus à l’étranger et des décisions relatives à l’état civil prises par des autorités étrangères;
-- 5. [^art_45-1] assurer la formation et la formation continue des personnes qui travaillent dans le domaine de l’état civil.
+- 5.[^art_45-1] assurer la formation et la formation continue des personnes qui travaillent dans le domaine de l’état civil.
 
 <sup>3</sup> La Confédération exerce la haute surveillance. Elle peut saisir les voies de droit cantonales contre les décisions des officiers de l’état civil et celles des autorités de surveillance.[^art_45-2]
 
-[^art_45-1]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689; FF 2013 3265).
-[^art_45-2]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 2001 (Tenue informatisée des registres de l’état civil), en vigueur depuis le 1er juil. 2004 (RO 2004 2911; FF 2001 1537).
+[^art_45-1]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1<sup>er</sup> janv. 2017 ([RO **2016** 689](https://fedlex.data.admin.ch/eli/oc/2016/132);[FF **2013** 3265](https://fedlex.data.admin.ch/eli/fga/2013/823)).
+[^art_45-2]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 2001 (Tenue informatisée des registres de l’état civil), en vigueur depuis le 1<sup>er</sup> juil. 2004 ([RO **2004** 2911](https://fedlex.data.admin.ch/eli/oc/2004/361); [FF **2001** 1537](https://fedlex.data.admin.ch/eli/fga/2001/407)).
 
 ###### I*a*. Système d’information central de personnes
 
@@ -695,7 +709,7 @@ Les autorités de l’état civil rectifient d’office les inexactitudes résul
 
 <sup>6</sup> Il peut prévoir que les coûts engendrés par des prestations en faveur de tiers à des fins qui ne relèvent pas du domaine de l’état civil sont facturés aux bénéficiaires.
 
-[^art_45a-1]: Introduit par le ch. I de la LF du 5 oct. 2001 (Tenue informatisée des registres de l’état civil) (RO 2004 2911; FF 2001 1537). Nouvelle teneur selon le ch. I 1 de la LF du 15 déc. 2017 (Enregistrement de l’état civil et registre foncier), en vigueur depuis le 1er janv. 2019 (RO 2018 4017; FF 2014 3395).
+[^art_45a-1]: Introduit par le ch. I de la LF du 5 oct. 2001 (Tenue informatisée des registres de l’état civil) ([RO **2004** 2911](https://fedlex.data.admin.ch/eli/oc/2004/361); [FF **2001** 1537](https://fedlex.data.admin.ch/eli/fga/2001/407)). Nouvelle teneur selon le ch. I 1 de la LF du 15 déc. 2017 (Enregistrement de l’état civil et registre foncier), en vigueur depuis le 1<sup>er</sup> janv. 2019 ([RO **2018** 4017](https://fedlex.data.admin.ch/eli/oc/2018/649); [FF **2014** 3395](https://fedlex.data.admin.ch/eli/fga/2014/785)).
 
 ###### II. Responsabilité
 
@@ -707,7 +721,7 @@ Les autorités de l’état civil rectifient d’office les inexactitudes résul
 
 <sup>3</sup> La loi du 14 mars 1958 sur la responsabilité[^art_46-1] s’applique aux personnes engagées par la Confédération.
 
-[^art_46-1]: RS 170.32
+[^art_46-1]: [RS **170.32**](https://fedlex.data.admin.ch/eli/cc/1958/1413_1483_1489)
 
 ###### III. Mesures disciplinaires
 
@@ -732,9 +746,9 @@ Les autorités de l’état civil rectifient d’office les inexactitudes résul
 - 1. aux registres à tenir et aux données à enregistrer;
 - 2. à l’utilisation du numéro d’assuré au sens de l’art. 50*c* de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^art_48-1] pour permettre l’échange électronique de données entre les registres officiels de personnes;
 
-3\. à la tenue des registres;
+<sup>3.</sup> à la tenue des registres;
 
-4\. à la surveillance.[^art_48-2]
+<sup>4.</sup> à la surveillance.[^art_48-2]
 
 <sup>3</sup> Afin d’assurer une exacte exécution des tâches, le Conseil fédéral peut fixer des exigences minimales quant à la formation et à la formation continue des personnes qui travaillent dans le domaine de l’état civil et quant au degré d’occupation des officiers de l’état civil.[^art_48-3]
 
@@ -746,10 +760,10 @@ Les autorités de l’état civil rectifient d’office les inexactitudes résul
 - 2. les déclarations concernant l’état civil;
 - 3. les communications et l’établissement d’extraits des registres.[^art_48-4]
 
-[^art_48-1]: RS 831.10
-[^art_48-2]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 23 juin 2006 sur l’harmonisation de registres, en vigueur depuis le 1er janv. 2008 (RO 2006 4165; FF 2006 439).
-[^art_48-3]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689; FF 2013 3265).
-[^art_48-4]: Introduit par le ch. I de la LF du 5 oct. 2001 (Tenue informatisée des registres de l’état civil), en vigueur depuis le 1er juil. 2004 (RO 2004 2911; FF 2001 1537).
+[^art_48-1]: [RS **831.10**](https://fedlex.data.admin.ch/eli/cc/63/837_843_843)
+[^art_48-2]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 23 juin 2006 sur l’harmonisation de registres, en vigueur depuis le 1<sup>er</sup> janv. 2008 ([RO **2006** 4165](https://fedlex.data.admin.ch/eli/oc/2006/619); [FF **2006** 439](https://fedlex.data.admin.ch/eli/fga/2006/49)).
+[^art_48-3]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1<sup>er</sup> janv. 2017 ([RO **2016** 689](https://fedlex.data.admin.ch/eli/oc/2016/132);[FF **2013** 3265](https://fedlex.data.admin.ch/eli/fga/2013/823)).
+[^art_48-4]: Introduit par le ch. I de la LF du 5 oct. 2001 (Tenue informatisée des registres de l’état civil), en vigueur depuis le 1<sup>er</sup> juil. 2004 ([RO **2004** 2911](https://fedlex.data.admin.ch/eli/oc/2004/361); [FF **2001** 1537](https://fedlex.data.admin.ch/eli/fga/2001/407)).
 
 ###### II. Droit cantonal
 
@@ -779,7 +793,7 @@ Abrogés
 
 <sup>3</sup> Les sociétés et les établissements qui ont un but illicite ou contraire aux mœurs ne peuvent acquérir la personnalité.
 
-[^art_52-1]: Nouvelle teneur selon le ch. I 1 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er janv. 2016 (RO 2015 1389; FF 2014 585).
+[^art_52-1]: Nouvelle teneur selon le ch. I 1 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1<sup>er</sup> janv. 2016 ([RO **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 585](https://fedlex.data.admin.ch/eli/fga/2014/100)).
 
 ##### B. Jouissance des droits civils
 
@@ -811,7 +825,7 @@ Les personnes morales ont l’exercice des droits civils dès qu’elles possèd
 
 Le siège des personnes morales est, sauf disposition contraire des statuts, au siège de leur administration.
 
-[^art_56-1]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janvier 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+[^art_56-1]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1<sup>er</sup> janvier 2008 ([RO **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2949](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3745](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 ##### E. Suppression de la personnalité
 
@@ -825,7 +839,7 @@ Le siège des personnes morales est, sauf disposition contraire des statuts, au 
 
 <sup>3</sup> La dévolution au profit d’une corporation publique aura lieu, nonobstant toute autre disposition, si la personne morale est dissoute parce que son but était illicite ou contraire aux mœurs.[^art_57-1]
 
-[^art_57-1]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1er janv. 2006 (RO 2005 4545; FF 2003 7425 7463).
+[^art_57-1]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1<sup>er</sup> janv. 2006 ([RO **2005** 4545](https://fedlex.data.admin.ch/eli/oc/2005/591); [FF **2003** 7425](https://fedlex.data.admin.ch/eli/fga/2003/1402)[7463](https://fedlex.data.admin.ch/eli/fga/2003/1404)).
 
 ###### II. Liquidation
 
@@ -855,7 +869,9 @@ Les biens des personnes morales sont liquidés en conformité des règles applic
 
 <sup>2</sup> Les statuts sont rédigés par écrit et contiennent les dispositions nécessaires sur le but, les ressources et l’organisation de l’association.
 
-###### II. Inscription au registre du commerce
+###### II. Inscription au registre du commerce[^ii_inscription_au_registre_du_commerce-1]
+
+[^ii_inscription_au_registre_du_commerce-1]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1<sup>er</sup> janvier 2008 ([RO **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2949](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3745](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 ###### Art. 61
 
@@ -868,7 +884,7 @@ Les biens des personnes morales sont liquidés en conformité des règles applic
 
 <sup>3</sup> Les statuts et l’état des membres de la direction sont joints à la demande d’inscription.
 
-[^art_61-1]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janvier 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+[^art_61-1]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1<sup>er</sup> janvier 2008 ([RO **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2949](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3745](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 ###### III. Associations sans personnalité
 
@@ -936,7 +952,9 @@ Tout sociétaire est de par la loi privé de son droit de vote dans les décisio
 
 ###### II. Direction
 
-###### 1. Droits et devoirs en général
+###### 1. Droits et devoirs en général[^1_droits_et_devoirs_en_général-1]
+
+[^1_droits_et_devoirs_en_général-1]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1<sup>er</sup> janvier 2008 ([RO **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2949](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3745](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 ###### Art. 69
 
@@ -948,8 +966,8 @@ La direction a le droit et le devoir de gérer les affaires de l’association e
 
 La direction tient les livres de l’association. Les dispositions du code des obligations[^art_69a-2] relatives à la comptabilité commerciale et à la présentation des comptes sont applicables par analogie.
 
-[^art_69a-1]: Introduit par l’annexe ch. 1 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce; RO 2007 4791; FF 2002 2949, 2004 3745). Nouvelle teneur selon l’annexe ch. 1 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
-[^art_69a-2]: RS 220
+[^art_69a-1]: Introduit par l’annexe ch. 1 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce; [RO **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2949](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3745](https://fedlex.data.admin.ch/eli/fga/2004/680)). Nouvelle teneur selon l’annexe ch. 1 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [FF **2008** 1407](https://fedlex.data.admin.ch/eli/fga/2008/416)).
+[^art_69a-2]: [RS **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
 
 ###### III. Organe de révision
 
@@ -967,14 +985,14 @@ La direction tient les livres de l’association. Les dispositions du code des o
 
 <sup>4</sup> Dans les autres cas, les statuts et l’assemblée générale peuvent organiser le contrôle librement.
 
-[^art_69b-1]: Introduit par l’annexe ch. 1 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janvier 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-[^art_69b-2]: RS 220
+[^art_69b-1]: Introduit par l’annexe ch. 1 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1<sup>er</sup> janvier 2008 ([RO **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2949](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3745](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^art_69b-2]: [RS **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
 
 ###### IV. Carences dans l’organisation de l’association
 
 ###### Art. 69*c*[^art_69c-1]
 
-<sup>1</sup> Lorsque l’association ne possède pas l’un des organes prescrits, un membre ou un créancier peut requérir du juge qu’il prenne les mesures nécessaires.
+<sup>1</sup> Lorsque l’association ne possède pas l’un des organes prescrits ou n’a plus de domicile à son siège, un membre ou un créancier peut requérir du tribunal qu’il prenne les mesures nécessaires.[^art_69c-2]
 
 <sup>2</sup> Le juge peut notamment fixer à l’association un délai pour régulariser sa situation; si nécessaire, il nomme un commissaire.
 
@@ -982,7 +1000,8 @@ La direction tient les livres de l’association. Les dispositions du code des o
 
 <sup>4</sup> Pour de justes motifs, l’association peut demander au juge de révoquer une personne qu’il a nommée.
 
-[^art_69c-1]: Introduit par l’annexe ch. 1 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janvier 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+[^art_69c-1]: Introduit par l’annexe ch. 1 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1<sup>er</sup> janvier 2008 ([RO **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2949](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3745](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^art_69c-2]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 17 mars 2017 (Droit du registre du commerce), en vigueur depuis le 1<sup>er</sup> janv. 2021 ([RO **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [FF **2015** 3255](https://fedlex.data.admin.ch/eli/fga/2015/956)).
 
 ##### C. Sociétaires
 
@@ -1002,7 +1021,7 @@ La direction tient les livres de l’association. Les dispositions du code des o
 
 Les membres de l’association peuvent être tenus de verser des cotisations si les statuts le prévoient.
 
-[^art_71-1]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2004 (Fixation des cotisations des membres d’associations), en vigueur depuis le 1er juin 2005 (RO 2005 2117; FF 2004 4529 4537).
+[^art_71-1]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2004 (Fixation des cotisations des membres d’associations), en vigueur depuis le 1<sup>er</sup> juin 2005 ([RO **2005** 2117](https://fedlex.data.admin.ch/eli/oc/2005/344); [FF **2004** 4529](https://fedlex.data.admin.ch/eli/fga/2004/850)[4537](https://fedlex.data.admin.ch/eli/fga/2004/852)).
 
 ###### III. Exclusion
 
@@ -1034,13 +1053,13 @@ La transformation du but social ne peut être imposée à aucun sociétaire.
 
 Tout sociétaire est autorisé de par la loi à attaquer en justice, dans le mois à compter du jour où il en a eu connaissance, les décisions auxquelles il n’a pas adhéré et qui violent des dispositions légales ou statutaires.
 
-##### Cbis. Responsabilité
+##### C<sup>bis</sup>. Responsabilité
 
 ###### Art. 75*a*[^art_75a-1]
 
 Sauf disposition contraire des statuts, l’association répond seule de ses dettes, qui sont garanties par sa fortune sociale.
 
-[^art_75a-1]: Introduit par le ch. I de la LF du 17 déc. 2004 (Fixation des cotisations des membres d’associations), en vigueur depuis le 1er juin 2005 (RO 2005 2117; FF 2004 4529 4537).
+[^art_75a-1]: Introduit par le ch. I de la LF du 17 déc. 2004 (Fixation des cotisations des membres d’associations), en vigueur depuis le 1<sup>er</sup> juin 2005 ([RO **2005** 2117](https://fedlex.data.admin.ch/eli/oc/2005/344); [FF **2004** 4529](https://fedlex.data.admin.ch/eli/fga/2004/850)[4537](https://fedlex.data.admin.ch/eli/fga/2004/852)).
 
 ##### D. Dissolution
 
@@ -1090,8 +1109,8 @@ La fondation a pour objet l’affectation de biens en faveur d’un but spécial
 
 <sup>3</sup> L’autorité qui procède à l’ouverture de la disposition pour cause de mort avise le préposé au registre du commerce de la constitution de la fondation.[^art_81-2]
 
-[^art_81-1]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1er janv. 2006 (RO 2005 4545; FF 2003 7425 7463).
-[^art_81-2]: Introduit par le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1er janv. 2006 (RO 2005 4545; FF 2003 7425 7463).
+[^art_81-1]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1<sup>er</sup> janv. 2006 ([RO **2005** 4545](https://fedlex.data.admin.ch/eli/oc/2005/591); [FF **2003** 7425](https://fedlex.data.admin.ch/eli/fga/2003/1402)[7463](https://fedlex.data.admin.ch/eli/fga/2003/1404)).
+[^art_81-2]: Introduit par le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1<sup>er</sup> janv. 2006 ([RO **2005** 4545](https://fedlex.data.admin.ch/eli/oc/2005/591); [FF **2003** 7425](https://fedlex.data.admin.ch/eli/fga/2003/1402)[7463](https://fedlex.data.admin.ch/eli/fga/2003/1404)).
 
 ###### III. Action des héritiers et créanciers
 
@@ -1107,7 +1126,7 @@ La fondation peut être attaquée, comme une donation, par les héritiers ou par
 
 L’acte de fondation indique les organes de celle-ci et son mode d’administration.
 
-[^art_83-1]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+[^art_83-1]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1<sup>er</sup> janv. 2008 ([RO **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2949](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3745](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 ###### II. Tenue des comptes
 
@@ -1115,8 +1134,8 @@ L’acte de fondation indique les organes de celle-ci et son mode d’administra
 
 L’organe suprême de la fondation tient les livres de la fondation. Les dispositions du code des obligations[^art_83a-2] relatives à la comptabilité commerciale et à la présentation des comptes sont applicables par analogie.
 
-[^art_83a-1]: Introduit par le ch. I de la LF du 8 oct. 2004 (Droit des fondations; RO 2005 4545; FF 2003 7425 7463). Nouvelle teneur selon l’annexe ch. 1 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
-[^art_83a-2]: RS 220
+[^art_83a-1]: Introduit par le ch. I de la LF du 8 oct. 2004 (Droit des fondations; [RO **2005** 4545](https://fedlex.data.admin.ch/eli/oc/2005/591); [FF **2003** 7425](https://fedlex.data.admin.ch/eli/fga/2003/1402)[7463](https://fedlex.data.admin.ch/eli/fga/2003/1404)). Nouvelle teneur selon l’annexe ch. 1 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [FF **2008** 1407](https://fedlex.data.admin.ch/eli/fga/2008/416)).
+[^art_83a-2]: [RS **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
 
 ###### III. Organe de révision
 
@@ -1132,8 +1151,8 @@ L’organe suprême de la fondation tient les livres de la fondation. Les dispos
 
 <sup>4</sup> Lorsque la fondation est tenue à un contrôle restreint, l’autorité de surveillance peut exiger un contrôle ordinaire, si cela est nécessaire pour révéler l’état du patrimoine et les résultats de la fondation.
 
-[^art_83b-1]: Introduit par le ch. I de la LF du 8 oct. 2004 (Droit des fondations; RO 2005 4545; FF 2003 7425 7463). Nouvelle teneur selon l’annexe ch. 1 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janvier 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-[^art_83b-2]: RS 220
+[^art_83b-1]: Introduit par le ch. I de la LF du 8 oct. 2004 (Droit des fondations; [RO **2005** 4545](https://fedlex.data.admin.ch/eli/oc/2005/591); [FF **2003** 7425](https://fedlex.data.admin.ch/eli/fga/2003/1402)[7463](https://fedlex.data.admin.ch/eli/fga/2003/1404)). Nouvelle teneur selon l’annexe ch. 1 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1<sup>er</sup> janvier 2008 ([RO **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2949](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3745](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^art_83b-2]: [RS **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
 
 ###### 2. Rapports avec l’autorité de surveillance
 
@@ -1141,13 +1160,13 @@ L’organe suprême de la fondation tient les livres de la fondation. Les dispos
 
 L’organe de révision transmet à l’autorité de surveillance une copie du rapport de révision ainsi que de l’ensemble des communications importantes adressées à la fondation.
 
-[^art_83c-1]: Introduit par l’annexe ch. 1 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janvier 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+[^art_83c-1]: Introduit par l’annexe ch. 1 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1<sup>er</sup> janvier 2008 ([RO **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2949](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3745](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 ###### IV. Carences dans l’organisation de la fondation
 
 ###### Art. 83*d*[^art_83d-1]
 
-<sup>1</sup> Lorsque l’organisation prévue par l’acte de fondation n’est pas suffisante, que la fondation ne possède pas tous les organes prescrits ou qu’un de ces organes n’est pas composé conformément aux prescriptions, l’autorité de surveillance prend les mesures nécessaires. Elle peut notamment:
+<sup>1</sup> Lorsque l’organisation prévue par l’acte de fondation n’est pas suffisante, que la fondation ne possède pas tous les organes prescrits ou qu’un de ces organes n’est pas composé conformément aux prescriptions ou que la fondation ne possède plus de domicile à son siège, l’autorité de surveillance prend les mesures nécessaires. Elle peut notamment:[^art_83d-2]
 
 - 1. fixer un délai à la fondation pour régulariser sa situation;
 - 2. nommer l’organe qui fait défaut ou un commissaire.
@@ -1158,7 +1177,8 @@ L’organe de révision transmet à l’autorité de surveillance une copie du r
 
 <sup>4</sup> Pour de justes motifs, la fondation peut demander à l’autorité de surveillance de révoquer une personne qu’elle a nommée.
 
-[^art_83d-1]: Introduit par l’annexe ch. 1 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janvier 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+[^art_83d-1]: Introduit par l’annexe ch. 1 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1<sup>er</sup> janvier 2008 ([RO **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2949](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3745](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^art_83d-2]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 17 mars 2017 (Droit du registre du commerce), en vigueur depuis le 1<sup>er</sup> janv. 2021 ([RO **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [FF **2015** 3255](https://fedlex.data.admin.ch/eli/fga/2015/956)).
 
 ##### C. Surveillance
 
@@ -1170,9 +1190,9 @@ L’organe de révision transmet à l’autorité de surveillance une copie du r
 
 <sup>2</sup> L’autorité de surveillance pourvoit à ce que les biens des fondations soient employés conformément à leur destination.
 
-[^art_84-1]: Introduit par le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1er janv. 2006 (RO 2005 4545; FF 2003 7425 7463).
+[^art_84-1]: Introduit par le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1<sup>er</sup> janv. 2006 ([RO **2005** 4545](https://fedlex.data.admin.ch/eli/oc/2005/591); [FF **2003** 7425](https://fedlex.data.admin.ch/eli/fga/2003/1402)[7463](https://fedlex.data.admin.ch/eli/fga/2003/1404)).
 
-##### Cbis. Mesures en cas de surendettement et d’insolvabilité
+##### C<sup>bis</sup>. Mesures en cas de surendettement et d’insolvabilité
 
 ###### Art. 84*a*[^art_84a-1]
 
@@ -1184,11 +1204,11 @@ L’organe de révision transmet à l’autorité de surveillance une copie du r
 
 <sup>4</sup> Au besoin, l’autorité de surveillance demande que des mesures d’exécution forcée soient prises; les dispositions du droit des sociétés anonymes relatives à l’ouverture ou l’ajournement de la faillite sont applicables par analogie.
 
-[^art_84a-1]: Introduit par le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1er janv. 2006 (RO 2005 4545; FF 2003 7425 7463).
+[^art_84a-1]: Introduit par le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1<sup>er</sup> janv. 2006 ([RO **2005** 4545](https://fedlex.data.admin.ch/eli/oc/2005/591); [FF **2003** 7425](https://fedlex.data.admin.ch/eli/fga/2003/1402)[7463](https://fedlex.data.admin.ch/eli/fga/2003/1404)).
 
 ###### Art. 84*b*[^art_84b-1]
 
-[^art_84b-1]: Introduit par le ch. I de la LF du 8 oct. 2004 (Droit des fondations; RO 2005 4545; FF 2003 7425 7463). Abrogé par l’annexe ch.1 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), avec effet au 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+[^art_84b-1]: Introduit par le ch. I de la LF du 8 oct. 2004 (Droit des fondations; [RO **2005** 4545](https://fedlex.data.admin.ch/eli/oc/2005/591); [FF **2003** 7425](https://fedlex.data.admin.ch/eli/fga/2003/1402)[7463](https://fedlex.data.admin.ch/eli/fga/2003/1404)). Abrogé par l’annexe ch.1 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), avec effet au 1<sup>er</sup> janv. 2008 ([RO **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2949](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3745](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 ##### D. Modification
 
@@ -1198,11 +1218,13 @@ L’organe de révision transmet à l’autorité de surveillance une copie du r
 
 L’autorité fédérale ou cantonale compétente peut, sur la proposition de l’autorité de surveillance et après avoir entendu l’organe suprême de la fondation, modifier l’organisation de celle-ci, lorsque cette mesure est absolument nécessaire pour conserver les biens ou pour maintenir le but de la fondation.
 
-[^art_85-1]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1er janv. 2006 (RO 2005 4545; FF 2003 7425 7463).
+[^art_85-1]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1<sup>er</sup> janv. 2006 ([RO **2005** 4545](https://fedlex.data.admin.ch/eli/oc/2005/591); [FF **2003** 7425](https://fedlex.data.admin.ch/eli/fga/2003/1402)[7463](https://fedlex.data.admin.ch/eli/fga/2003/1404)).
 
 ###### II. Du but
 
-###### 1. Sur requête de l’autorité de surveillance ou de l’organe suprême de la fondation
+###### 1. Sur requête de l’autorité de surveillance ou de l’organe suprême de la fondation[^1_sur_requête_de_l_autorité_de_surveilla-1]
+
+[^1_sur_requête_de_l_autorité_de_surveilla-1]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1<sup>er</sup> janv. 2006 ([RO **2005** 4545](https://fedlex.data.admin.ch/eli/oc/2005/591); [FF **2003** 7425](https://fedlex.data.admin.ch/eli/fga/2003/1402)[7463](https://fedlex.data.admin.ch/eli/fga/2003/1404)).
 
 ###### Art. 86
 
@@ -1210,7 +1232,7 @@ L’autorité fédérale ou cantonale compétente peut, sur la proposition de l�
 
 <sup>2</sup> Peuvent être supprimées ou modifiées de la même manière et dans les mêmes circonstances les charges et conditions qui compromettent le but du fondateur.
 
-[^art_86-1]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1er janv. 2006 (RO 2005 4545; FF 2003 7425 7463).
+[^art_86-1]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1<sup>er</sup> janv. 2006 ([RO **2005** 4545](https://fedlex.data.admin.ch/eli/oc/2005/591); [FF **2003** 7425](https://fedlex.data.admin.ch/eli/fga/2003/1402)[7463](https://fedlex.data.admin.ch/eli/fga/2003/1404)).
 
 ###### 2. Sur requête ou en raison d’une disposition pour cause de mort du fondateur
 
@@ -1226,8 +1248,8 @@ L’autorité fédérale ou cantonale compétente peut, sur la proposition de l�
 
 <sup>5</sup> L’autorité qui procède à l’ouverture de la disposition pour cause de mort avise l’autorité de surveillance compétente de la disposition prévoyant la modification du but de la fondation.
 
-[^art_86a-1]: Introduit par le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1er janv. 2006 (RO 2005 4545; FF 2003 7425 7463).
-[^art_86a-2]: RS 642.11
+[^art_86a-1]: Introduit par le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1<sup>er</sup> janv. 2006 ([RO **2005** 4545](https://fedlex.data.admin.ch/eli/oc/2005/591); [FF **2003** 7425](https://fedlex.data.admin.ch/eli/fga/2003/1402)[7463](https://fedlex.data.admin.ch/eli/fga/2003/1404)).
+[^art_86a-2]: [RS **642.11**](https://fedlex.data.admin.ch/eli/cc/1991/1184_1184_1184)
 
 ###### III. Modifications accessoires de l’acte de fondation
 
@@ -1235,7 +1257,7 @@ L’autorité fédérale ou cantonale compétente peut, sur la proposition de l�
 
 L’autorité de surveillance peut, après avoir entendu l’organe suprême de la fondation, apporter des modifications accessoires à l’acte de fondation lorsque celles-ci sont commandées par des motifs objectivement justifiés et qu’elles ne lèsent pas les droits de tiers.
 
-[^art_86b-1]: Introduit par le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1er janv. 2006 (RO 2005 4545; FF 2003 7425 7463).
+[^art_86b-1]: Introduit par le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1<sup>er</sup> janv. 2006 ([RO **2005** 4545](https://fedlex.data.admin.ch/eli/oc/2005/591); [FF **2003** 7425](https://fedlex.data.admin.ch/eli/fga/2003/1402)[7463](https://fedlex.data.admin.ch/eli/fga/2003/1404)).
 
 ##### E. Fondations de famille et fondations ecclésiastiques
 
@@ -1247,7 +1269,7 @@ L’autorité de surveillance peut, après avoir entendu l’organe suprême de 
 
 <sup>2</sup> Les contestations de droit privé sont tranchées par le juge.
 
-[^art_87-1]: Introduit par le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1er janv. 2006 (RO 2005 4545; FF 2003 7425 7463).
+[^art_87-1]: Introduit par le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1<sup>er</sup> janv. 2006 ([RO **2005** 4545](https://fedlex.data.admin.ch/eli/oc/2005/591); [FF **2003** 7425](https://fedlex.data.admin.ch/eli/fga/2003/1402)[7463](https://fedlex.data.admin.ch/eli/fga/2003/1404)).
 
 ##### F. Dissolution et radiation
 
@@ -1262,7 +1284,7 @@ L’autorité de surveillance peut, après avoir entendu l’organe suprême de 
 
 <sup>2</sup> La dissolution de fondations de famille et de fondations ecclésiastiques est prononcée par le tribunal.
 
-[^art_88-1]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1er janv. 2006 (RO 2005 4545; FF 2003 7425 7463).
+[^art_88-1]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1<sup>er</sup> janv. 2006 ([RO **2005** 4545](https://fedlex.data.admin.ch/eli/oc/2005/591); [FF **2003** 7425](https://fedlex.data.admin.ch/eli/fga/2003/1402)[7463](https://fedlex.data.admin.ch/eli/fga/2003/1404)).
 
 ###### II. Requête et action en dissolution, radiation de l’inscription
 
@@ -1272,9 +1294,11 @@ L’autorité de surveillance peut, après avoir entendu l’organe suprême de 
 
 <sup>2</sup> La dissolution est communiquée au préposé au registre du commerce afin qu’il procède à la radiation de l’inscription.
 
-[^art_89-1]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1er janv. 2006 (RO 2005 4545; FF 2003 7425 7463).
+[^art_89-1]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1<sup>er</sup> janv. 2006 ([RO **2005** 4545](https://fedlex.data.admin.ch/eli/oc/2005/591); [FF **2003** 7425](https://fedlex.data.admin.ch/eli/fga/2003/1402)[7463](https://fedlex.data.admin.ch/eli/fga/2003/1404)).
 
-##### G. Institutions de prévoyance en faveur du personnel
+##### G. Institutions de prévoyance en faveur du personnel[^g_institutions_de_prévoyance_en_faveur_d-1]
+
+[^g_institutions_de_prévoyance_en_faveur_d-1]: Nouvelle teneur selon le ch. II art. 2 ch. 1 de la LF du 25 juin 1971, en vigueur depuis le 1<sup>er</sup> janv. 1972 ([RO **1971** 1461](https://fedlex.data.admin.ch/eli/oc/1971/1465_1461_1461); [FF **1967** II 249](https://fedlex.data.admin.ch/eli/fga/1967/2_241_249_177)).
 
 ###### Art. 89*a*[^art_89a-1]
 
@@ -1284,30 +1308,30 @@ L’autorité de surveillance peut, après avoir entendu l’organe suprême de 
 
 <sup>3</sup> Si les travailleurs versent des contributions à la fondation, ils participent à l’administration dans la mesure au moins de ces versements. Dans la mesure du possible, ils élisent eux-mêmes des représentants choisis dans le sein du personnel.[^art_89a-4]
 
-<sup>4</sup> …[^art_89a-5]
+<sup>4</sup> ...[^art_89a-5]
 
 <sup>5</sup> Les bénéficiaires peuvent exiger en justice des prestations de la fondation, lorsqu’ils lui ont versé des contributions ou que les dispositions régissant la fondation leur donnent un droit à des prestations.
 
 <sup>6</sup> Les fondations de prévoyance en faveur du personnel dont l’activité s’étend au domaine de la prévoyance vieillesse, survivants et invalidité et qui sont soumises à la loi du 17 décembre 1993 sur le libre passage (LFLP)[^art_89a-6] sont en outre régies par les dispositions suivantes de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (LPP)[^art_89a-7] sur:[^art_89a-8]
 
-- 1. [^art_89a-9] la définition et les principes de la prévoyance professionnelle et le salaire ou le revenu assuré (art. 1, 33*a* et 33*b*),
-- 2. [^art_89a-10] l’assujettissement des personnes à l’AVS (art. 5, al. 1),
+- 1.[^art_89a-9] la définition et les principes de la prévoyance professionnelle et le salaire ou le revenu assuré (art. 1, 33*a* et 33*b*),
+- 2.[^art_89a-10] l’assujettissement des personnes à l’AVS (art. 5, al. 1),
 - 3. les bénéficiaires de prestations de survivants (art. 20*a*),
-- 3*a*. [^art_89a-11] l’adaptation de la rente d’invalidité après le partage de la prévoyance professionnelle (art. 24, al. 5),
-- 3*b*. [^art_89a-12] le maintien provisoire de l’assurance et du droit aux prestations en cas de réduction ou de suppression de la rente de l’assurance-invalidité (art. 26*a*),
-- 4. [^art_89a-13] l’adaptation à l’évolution des prix des prestations réglementaires (art. 36, al. 2 à 4),
-- 4*a*. [^art_89a-14] le consentement au versement de la prestation en capital (art. 37*a*),
+- 3*a*.[^art_89a-11] l’adaptation de la rente d’invalidité après le partage de la prévoyance professionnelle (art. 24, al. 5),
+- 3*b*.[^art_89a-12] le maintien provisoire de l’assurance et du droit aux prestations en cas de réduction ou de suppression de la rente de l’assurance-invalidité (art. 26*a*),
+- 4.[^art_89a-13] l’adaptation à l’évolution des prix des prestations réglementaires (art. 36, al. 2 à 4),
+- 4*a*.[^art_89a-14] le consentement au versement de la prestation en capital (art. 37*a*),
 - 5. la prescription des droits et la conservation des pièces (art. 41),
-- 5*a*. [^art_89a-15] l’utilisation, le traitement et la communication du numéro d’assuré AVS (art. 48, al. 4, 85*a*, let. f, et 86*a*, al. 2, let. bbis),
+- 5*a*.[^art_89a-15] l’utilisation, le traitement et la communication du numéro d’assuré AVS (art. 48, al. 4, 85*a*, let. f, et 86*a*, al. 2, let. b<sup>bis</sup>),
 - 6. la responsabilité (art. 52),
-- 7. [^art_89a-16] l’agrément et les tâches des organes de contrôle (art. 52*a* à 52*e*),
-- 8*. *[^art_89a-17] l’intégrité et la loyauté des responsables, les actes juridiques passés avec des personnes proches et les conflits d’intérêts (art. 51*b*, 51*c* et 53*a*),
+- 7.[^art_89a-16] l’agrément et les tâches des organes de contrôle (art. 52*a* à 52*e*),
+- 8*.*[^art_89a-17] l’intégrité et la loyauté des responsables, les actes juridiques passés avec des personnes proches et les conflits d’intérêts (art. 51*b*, 51*c* et 53*a*),
 - 9. la liquidation partielle ou totale (art. 53*b* à 53*d*),
-- 10. [^art_89a-18] la résiliation de contrats (art. 53*e* et 53*f*),
+- 10.[^art_89a-18] la résiliation de contrats (art. 53*e* et 53*f*),
 - 11. le fonds de garantie (art. 56, al. 1, let. c, al. 2 à 5, art. 56*a*, 57 et 59),
-- 12. [^art_89a-19] la surveillance et la haute surveillance (art. 61 à 62*a* et 64 à 64*c*),
-- 13. [^art_89a-20] …
-- 14. [^art_89a-21] la sécurité financière (art. 65, al. 1, 3 et 4, 66, al. 4, 67 et 72*a* à 72*g*),
+- 12.[^art_89a-19] la surveillance et la haute surveillance (art. 61 à 62*a* et 64 à 64*c*),
+- 13.[^art_89a-20] ...
+- 14.[^art_89a-21] la sécurité financière (art. 65, al. 1, 3 et 4, 66, al. 4, 67 et 72*a* à 72*g*),
 - 15. la transparence (art. 65*a*),
 - 16. les réserves (art. 65*b*),
 - 17. les contrats d’assurance entre institutions de prévoyance et institutions d’assurance (art. 68, al. 3 et 4),
@@ -1321,7 +1345,7 @@ L’autorité de surveillance peut, après avoir entendu l’organe suprême de 
 <sup>7</sup> Les fondations de prévoyance en faveur du personnel dont l’activité s’étend au domaine de la prévoyance vieillesse, survivants et invalidité mais qui ne sont pas soumises à la LFLP, comme les fonds patronaux de prévoyance à prestations discrétionnaires et les fondations de financement, sont régies exclusivement par les dispositions suivantes de la LPP sur:
 
 - 1. l’assujettissement des personnes à l’AVS (art. 5, al. 1);
-- 2. l’utilisation, le traitement et la communication du numéro d’assuré AVS (art. 48, al. 4, 85*a*, let. f, et 86*a*, al. 2, let. bbis);
+- 2. l’utilisation, le traitement et la communication du numéro d’assuré AVS (art. 48, al. 4, 85*a*, let. f, et 86*a*, al. 2, let. b<sup>bis</sup>);
 - 3. la responsabilité (art. 52);
 - 4. l’agrément et les tâches de l’organe de révision (art. 52*a*, 52*b* et 52*c*, al. 1, let. a à d et g, 2 et 3);
 - 5. l’intégrité et la loyauté des responsables, les actes juridiques passés avec des personnes proches et les conflits d’intérêts (art. 51*b*, 51*c* et 53*a*);
@@ -1337,34 +1361,34 @@ L’autorité de surveillance peut, après avoir entendu l’organe suprême de 
 - 2. l’autorité de surveillance décide, sur demande du conseil de fondation, de la liquidation partielle des fonds patronaux de prévoyance à prestations discrétionnaires;
 - 3. elles tiennent compte, par analogie, des principes de l’égalité de traitement et de l’adéquation.[^art_89a-24]
 
-[^art_89a-1]: Introduit par le ch. II de la LF du 21 mars 1958, en vigueur depuis le 1er juil. 1958 (RO 1958 389; FF 1956 II 845). Jusqu’à l’entrée en vigueur de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation) le 1er janv. 2013 (RO 2011 725): art. 89bis.
-[^art_89a-2]: RS 220
-[^art_89a-3]: Nouvelle teneur selon le ch. II art. 2 ch. 1 de la LF du 25 juin 1971, en vigueur depuis le 1er janv. 1972 (RO 1971 1461; FF 1967 II 249).
-[^art_89a-4]: Nouvelle teneur selon le ch. II art. 2 ch. 1 de la LF du 25 juin 1971, en vigueur depuis le 1er janv. 1972 (RO 1971 1461; FF 1967 II 249).
-[^art_89a-5]: Abrogé par le ch. III de la LF du 21 juin 1996, avec effet au 1er janv. 1997 (RO 1996 3067; FF 1996 I 516 533).
-[^art_89a-6]: RS 831.42
-[^art_89a-7]: RS 831.40
-[^art_89a-8]: Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015 (Fondations de prévoyance en faveur du personnel), en vigueur depuis le 1er avr. 2016 (RO 2016 935; FF 2014 5929 6399).
-[^art_89a-9]: Nouvelle teneur selon le ch. II 1 de la LF du 11 déc. 2009 (Mesures destinées à faciliter la participation des travailleurs âgés au marché du travail), en vigueur depuis le 1er janv. 2011 (RO 2010 4427; FF 2007 5381).
-[^art_89a-10]: Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015 (Fondations de prévoyance en faveur du personnel), en vigueur depuis le 1er avr. 2016 (RO 2016 935; FF 2014 5929 6399).
-[^art_89a-11]: Introduit par l’annexe ch. 2 de la LF du 18 mars 2011 (6e révision AI, premier volet) (RO 2011 5659; FF 2010 1647). Nouvelle teneur selon le ch. I de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
-[^art_89a-12]: Introduit par le ch. I de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
-[^art_89a-13]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 18 juin 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4635; FF 2003 5835).
-[^art_89a-14]: Introduit par le ch. I de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
-[^art_89a-15]: Introduit par l’annexe ch. 1 de la LF du 23 juin 2006 (Nouveau numéro d’assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259; FF 2006 515).
-[^art_89a-16]: Nouvelle teneur selon le ch. II 1 de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
-[^art_89a-17]: Nouvelle teneur selon le ch. II 1 de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
-[^art_89a-18]: Nouvelle teneur selon le ch. II de la LF du 20 déc. 2006 (Changement d’institution de prévoyance), en vigueur depuis le 1er mai 2007 (RO 2007 1803; FF 2005 5571 5583).
-[^art_89a-19]: Nouvelle teneur selon le ch. II 1 de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
-[^art_89a-20]: Abrogé par le ch. II 1 de la LF du 19 mars 2010 (Réforme structurelle), avec effet au 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
-[^art_89a-21]: Nouvelle teneur selon le ch. II 1 de la LF du 17 déc. 2010 (Financement des institutions de prévoyance de corporations de droit public), en vigueur depuis le 1er janv. 2012 (RO 2011 3385; FF 2008 7619).
-[^art_89a-22]: Introduit par le 1 de la LF du 25 juin 1982 sur la prévoyance professionnelle, vieillesse, survivants et invalidité (RO 1983 797; FF 1976 I 117). Nouvelle teneur selon l’annexe ch. 1 de la LF du 3 oct. 2003 (1re révision LPP), ch. 6, 7, 10 à 12, 14 ( à l’exception de l’art. 66 al. 4), 15, 17 à 20 et 23 en vigueur depuis le 1er avr. 2004, ch. 3 à 5, 8 et 9 13 14 (art. 66 al. 4), 16 en vigueur depuis le 1er janv. 2005, ch. 1, 21 et 22 en vigueur depuis le 1er janv. 2006 (RO 2004 1677; FF 2000 2495).
-[^art_89a-23]: Introduit par le ch. I de la LF du 25 sept. 2015 (Fondations de prévoyance en faveur du personnel), en vigueur depuis le 1er avr. 2016 (RO 2016 935; FF 2014 5929 6399).
-[^art_89a-24]: Introduit par le ch. I de la LF du 25 sept. 2015 (Fondations de prévoyance en faveur du personnel), en vigueur depuis le 1er avr. 2016 (RO 2016 935; FF 2014 5929 6399).
+[^art_89a-1]: Introduit par le ch. II de la LF du 21 mars 1958, en vigueur depuis le 1<sup>er</sup> juil. 1958 ([RO **1958** 389](https://fedlex.data.admin.ch/eli/oc/1958/379_389_393); [FF **1956** II 845](https://fedlex.data.admin.ch/eli/fga/1956/2_825_845_)). Jusqu’à l’entrée en vigueur de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation) le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114)): art. 89<sup>bis</sup>.
+[^art_89a-2]: [RS **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
+[^art_89a-3]: Nouvelle teneur selon le ch. II art. 2 ch. 1 de la LF du 25 juin 1971, en vigueur depuis le 1<sup>er</sup> janv. 1972 ([RO **1971** 1461](https://fedlex.data.admin.ch/eli/oc/1971/1465_1461_1461); [FF **1967** II 249](https://fedlex.data.admin.ch/eli/fga/1967/2_241_249_177)).
+[^art_89a-4]: Nouvelle teneur selon le ch. II art. 2 ch. 1 de la LF du 25 juin 1971, en vigueur depuis le 1<sup>er</sup> janv. 1972 ([RO **1971** 1461](https://fedlex.data.admin.ch/eli/oc/1971/1465_1461_1461); [FF **1967** II 249](https://fedlex.data.admin.ch/eli/fga/1967/2_241_249_177)).
+[^art_89a-5]: Abrogé par le ch. III de la LF du 21 juin 1996, avec effet au 1<sup>er</sup> janv. 1997 ([RO **1996** 3067](https://fedlex.data.admin.ch/eli/oc/1996/3067_3067_3067); [FF **1996** I 516](https://fedlex.data.admin.ch/eli/fga/1996/1_564_516_493)533).
+[^art_89a-6]: [RS **831.42**](https://fedlex.data.admin.ch/eli/cc/1994/2386_2386_2386)
+[^art_89a-7]: [RS **831.40**](https://fedlex.data.admin.ch/eli/cc/1983/797_797_797)
+[^art_89a-8]: Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015 (Fondations de prévoyance en faveur du personnel), en vigueur depuis le 1<sup>er</sup> avr. 2016 ([RO **2016** 935](https://fedlex.data.admin.ch/eli/oc/2016/163); [FF **2014** 5929](https://fedlex.data.admin.ch/eli/fga/2014/1295)[6399](https://fedlex.data.admin.ch/eli/fga/2014/1500)).
+[^art_89a-9]: Nouvelle teneur selon le ch. II 1 de la LF du 11 déc. 2009 (Mesures destinées à faciliter la participation des travailleurs âgés au marché du travail), en vigueur depuis le 1<sup>er</sup> janv. 2011 ([RO **2010** 4427](https://fedlex.data.admin.ch/eli/oc/2010/622); [FF **2007** 5381](https://fedlex.data.admin.ch/eli/fga/2007/788)).
+[^art_89a-10]: Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015 (Fondations de prévoyance en faveur du personnel), en vigueur depuis le 1<sup>er</sup> avr. 2016 ([RO **2016** 935](https://fedlex.data.admin.ch/eli/oc/2016/163); [FF **2014** 5929](https://fedlex.data.admin.ch/eli/fga/2014/1295)[6399](https://fedlex.data.admin.ch/eli/fga/2014/1500)).
+[^art_89a-11]: Introduit par l’annexe ch. 2 de la LF du 18 mars 2011 (6<sup>e</sup> révision AI, premier volet) ([RO **2011** 5659](https://fedlex.data.admin.ch/eli/oc/2011/799); [FF **2010** 1647](https://fedlex.data.admin.ch/eli/fga/2010/340)). Nouvelle teneur selon le ch. I de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1<sup>er</sup> janv. 2017 ([RO **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [FF **2013** 4341](https://fedlex.data.admin.ch/eli/fga/2013/942)).
+[^art_89a-12]: Introduit par le ch. I de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1<sup>er</sup> janv. 2017 ([RO **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [FF **2013** 4341](https://fedlex.data.admin.ch/eli/fga/2013/942)).
+[^art_89a-13]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 18 juin 2004, en vigueur depuis le 1<sup>er</sup> janv. 2005 ([RO **2004** 4635](https://fedlex.data.admin.ch/eli/oc/2004/711); [FF **2003** 5835](https://fedlex.data.admin.ch/eli/fga/2003/1054)).
+[^art_89a-14]: Introduit par le ch. I de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1<sup>er</sup> janv. 2017 ([RO **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [FF **2013** 4341](https://fedlex.data.admin.ch/eli/fga/2013/942)).
+[^art_89a-15]: Introduit par l’annexe ch. 1 de la LF du 23 juin 2006 (Nouveau numéro d’assuré AVS), en vigueur depuis le 1<sup>er</sup> déc. 2007 ([RO **2007** 5259](https://fedlex.data.admin.ch/eli/oc/2007/747); [FF **2006** 515](https://fedlex.data.admin.ch/eli/fga/2006/52)).
+[^art_89a-16]: Nouvelle teneur selon le ch. II 1 de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 3393](https://fedlex.data.admin.ch/eli/oc/2011/458); [FF **2007** 5381](https://fedlex.data.admin.ch/eli/fga/2007/788)).
+[^art_89a-17]: Nouvelle teneur selon le ch. II 1 de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 3393](https://fedlex.data.admin.ch/eli/oc/2011/458); [FF **2007** 5381](https://fedlex.data.admin.ch/eli/fga/2007/788)).
+[^art_89a-18]: Nouvelle teneur selon le ch. II de la LF du 20 déc. 2006 (Changement d’institution de prévoyance), en vigueur depuis le 1<sup>er</sup> mai 2007 ([RO **2007** 1803](https://fedlex.data.admin.ch/eli/oc/2007/263); [FF **2005** 5571](https://fedlex.data.admin.ch/eli/fga/2005/954)[5583](https://fedlex.data.admin.ch/eli/fga/2005/956)).
+[^art_89a-19]: Nouvelle teneur selon le ch. II 1 de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 3393](https://fedlex.data.admin.ch/eli/oc/2011/458); [FF **2007** 5381](https://fedlex.data.admin.ch/eli/fga/2007/788)).
+[^art_89a-20]: Abrogé par le ch. II 1 de la LF du 19 mars 2010 (Réforme structurelle), avec effet au 1<sup>er</sup> janv. 2012 ([RO **2011** 3393](https://fedlex.data.admin.ch/eli/oc/2011/458); [FF **2007** 5381](https://fedlex.data.admin.ch/eli/fga/2007/788)).
+[^art_89a-21]: Nouvelle teneur selon le ch. II 1 de la LF du 17 déc. 2010 (Financement des institutions de prévoyance de corporations de droit public), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 3385](https://fedlex.data.admin.ch/eli/oc/2011/457); [FF **2008** 7619](https://fedlex.data.admin.ch/eli/fga/2008/1439)).
+[^art_89a-22]: Introduit par le 1 de la LF du 25 juin 1982 sur la prévoyance professionnelle, vieillesse, survivants et invalidité ([RO **1983** 797](https://fedlex.data.admin.ch/eli/oc/1983/797_797_797); [FF **1976** I 117](https://fedlex.data.admin.ch/eli/fga/1976/1_149_117_113)). Nouvelle teneur selon l’annexe ch. 1 de la LF du 3 oct. 2003 (1<sup>re</sup> révision LPP), ch. 6, 7, 10 à 12, 14 ( à l’exception de l’art. 66 al. 4), 15, 17 à 20 et 23 en vigueur depuis le 1<sup>er</sup> avr. 2004, ch. 3 à 5, 8 et 9 13 14 (art. 66 al. 4), 16 en vigueur depuis le 1<sup>er</sup> janv. 2005, ch. 1, 21 et 22 en vigueur depuis le 1<sup>er</sup> janv. 2006 ([RO **2004** 1677](https://fedlex.data.admin.ch/eli/oc/2004/207); [FF **2000** 2495](https://fedlex.data.admin.ch/eli/fga/2000/555)).
+[^art_89a-23]: Introduit par le ch. I de la LF du 25 sept. 2015 (Fondations de prévoyance en faveur du personnel), en vigueur depuis le 1<sup>er</sup> avr. 2016 ([RO **2016** 935](https://fedlex.data.admin.ch/eli/oc/2016/163); [FF **2014** 5929](https://fedlex.data.admin.ch/eli/fga/2014/1295)[6399](https://fedlex.data.admin.ch/eli/fga/2014/1500)).
+[^art_89a-24]: Introduit par le ch. I de la LF du 25 sept. 2015 (Fondations de prévoyance en faveur du personnel), en vigueur depuis le 1<sup>er</sup> avr. 2016 ([RO **2016** 935](https://fedlex.data.admin.ch/eli/oc/2016/163); [FF **2014** 5929](https://fedlex.data.admin.ch/eli/fga/2014/1295)[6399](https://fedlex.data.admin.ch/eli/fga/2014/1500)).
 
-### Titre deuxièmebis:[^titre_deuxièmebis_des_fonds_recueillis-1] Des fonds recueillis
+### Titre deuxième<sup>bis</sup>:**[^titre_deuxièmebis_des_fonds_recueillis-1]** Des fonds recueillis
 
-[^titre_deuxièmebis_des_fonds_recueillis-1]: Introduit par le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635). Rectifié par la CdR de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
+[^titre_deuxièmebis_des_fonds_recueillis-1]: Introduit par le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)). Rectifié par la CdR de l’Ass. féd. (art. 58, al. 1, LParl; [RS **171.10**](https://fedlex.data.admin.ch/eli/cc/2003/510)).
 
 #### A. Défaut d’administration
 
@@ -1388,13 +1412,13 @@ L’autorité de surveillance peut, après avoir entendu l’organe suprême de 
 
 ### Première partie: Des époux
 
-#### Titre troisième:[^titre_troisième_du_mariage-1] Du mariage
+#### Titre troisième:**[^titre_troisième_du_mariage-1]** Du mariage
 
-[^titre_troisième_du_mariage-1]: Nouvelle teneur selon le ch. I 2 de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000 (RO 1999 1118; FF 1996 I 1).
+[^titre_troisième_du_mariage-1]: Nouvelle teneur selon le ch. I 2 de la LF du 26 juin 1998, en vigueur depuis le 1<sup>er</sup> janv. 2000 ([RO **1999** 1118](https://fedlex.data.admin.ch/eli/oc/1999/149); [FF **1996** I 1](https://fedlex.data.admin.ch/eli/fga/1996/1_1_1_1)).
 
 ##### Chapitre I: Des fiançailles
 
-###### A. Contrat de fiançailles
+###### A**.** Contrat de fiançailles
 
 ###### Art. 90
 
@@ -1404,7 +1428,7 @@ L’autorité de surveillance peut, après avoir entendu l’organe suprême de 
 
 <sup>3</sup> La loi n’accorde pas d’action pour contraindre au mariage le fiancé qui s’y refuse.
 
-[^art_90-1]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^art_90-1]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)).
 
 ###### B. Rupture des fiançailles
 
@@ -1436,13 +1460,15 @@ Les actions découlant des fiançailles se prescrivent par un an à compter de l
 
 <sup>1</sup> Pour pouvoir contracter mariage, l’homme et la femme doivent être âgés de 18 ans révolus et capables de discernement.
 
-<sup>2</sup> …[^art_94-1]
+<sup>2</sup> ...[^art_94-1]
 
-[^art_94-1]: Abrogé par le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), avec effet au 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^art_94-1]: Abrogé par le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), avec effet au 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)).
 
 ###### B. Empêchements
 
-###### I. Lien de parenté
+###### I. Lien de parenté[^i_lien_de_parenté-1]
+
+[^i_lien_de_parenté-1]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1<sup>er</sup> janv. 2006 ([RO **2005** 5685](https://fedlex.data.admin.ch/eli/oc/2005/782); [FF **2003** 1192](https://fedlex.data.admin.ch/eli/fga/2003/194)).
 
 ###### Art. 95
 
@@ -1450,7 +1476,7 @@ Les actions découlant des fiançailles se prescrivent par un an à compter de l
 
 <sup>2</sup> L’adoption ne supprime pas l’empêchement résultant de la parenté qui existe entre l’adopté et ses descendants, d’une part, et sa famille naturelle, d’autre part.
 
-[^art_95-1]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2006 (RO 2005 5685; FF 2003 1192).
+[^art_95-1]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1<sup>er</sup> janv. 2006 ([RO **2005** 5685](https://fedlex.data.admin.ch/eli/oc/2005/782); [FF **2003** 1192](https://fedlex.data.admin.ch/eli/fga/2003/194)).
 
 ###### II. Mariage antérieur
 
@@ -1458,7 +1484,7 @@ Les actions découlant des fiançailles se prescrivent par un an à compter de l
 
 Toute personne qui veut se remarier doit établir que son précédent mariage a été annulé ou dissous.
 
-##### Chapitre III: <br>De la procédure préparatoire et de la célébration du mariage
+##### Chapitre III: De la procédure préparatoire et de la célébration du mariage
 
 ###### A. Principe
 
@@ -1470,7 +1496,7 @@ Toute personne qui veut se remarier doit établir que son précédent mariage a 
 
 <sup>3</sup> Le mariage religieux ne peut précéder le mariage civil.
 
-###### Abis. Abus lié à la législation sur les étrangers
+###### A<sup>bis</sup>. Abus lié à la législation sur les étrangers
 
 ###### Art. 97*a*[^art_97a-1]
 
@@ -1478,7 +1504,7 @@ Toute personne qui veut se remarier doit établir que son précédent mariage a 
 
 <sup>2</sup> L’officier de l’état civil entend les fiancés; il peut requérir des renseignements auprès d’autres autorités ou de tiers.
 
-[^art_97a-1]: Introduit par l’annexe ch. II 4 de la LF du 16 déc. 2005 sur les étrangers, en vigueur depuis le 1er janv. 2008 (RO 2007 5437; FF 2002 3469).
+[^art_97a-1]: Introduit par l’annexe ch. II 4 de la LF du 16 déc. 2005 sur les étrangers, en vigueur depuis le 1<sup>er</sup> janv. 2008 ([RO **2007** 5437](https://fedlex.data.admin.ch/eli/oc/2007/758); [FF **2002** 3469](https://fedlex.data.admin.ch/eli/fga/2002/541)).
 
 ###### B. Procédure préparatoire
 
@@ -1494,7 +1520,7 @@ Toute personne qui veut se remarier doit établir que son précédent mariage a 
 
 <sup>4</sup> Les fiancés qui ne sont pas citoyens suisses doivent établir la légalité de leur séjour en Suisse au cours de la procédure préparatoire.[^art_98-1]
 
-[^art_98-1]: Introduit par le ch. I de la LF du 12 juin 2009 (Empêcher les mariages en cas de séjour irrégulier), en vigueur depuis le 1er janv. 2011 (RO 2010 3057; FF 2008 2247 2261).
+[^art_98-1]: Introduit par le ch. I de la LF du 12 juin 2009 (Empêcher les mariages en cas de séjour irrégulier), en vigueur depuis le 1<sup>er</sup> janv. 2011 ([RO **2010** 3057](https://fedlex.data.admin.ch/eli/oc/2010/411); [FF **2008** 2247](https://fedlex.data.admin.ch/eli/fga/2008/517)[2261](https://fedlex.data.admin.ch/eli/fga/2008/519)).
 
 ###### II. Exécution et clôture de la procédure préparatoire
 
@@ -1512,9 +1538,9 @@ Toute personne qui veut se remarier doit établir que son précédent mariage a 
 
 <sup>4</sup> L’office de l’état civil communique à l’autorité compétente l’identité des fiancés qui n’ont pas établi la légalité de leur séjour en Suisse.[^art_99-3]
 
-[^art_99-1]: Nouvelle teneur selon le ch. I 3 de la LF du 15 juin 2012 concernant les mesures de lutte contre les mariages forcés, en vigueur depuis le 1er juil. 2013 (RO 2013 1035; FF 2011 2045).
-[^art_99-2]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2018, en vigueur depuis le 1er janv. 2020 (RO 2019 3813; FF 2017 6395).
-[^art_99-3]: Introduit par le ch. I de la LF du 12 juin 2009 (Empêcher les mariages en cas de séjour irrégulier), en vigueur depuis le 1er janv. 2011 (RO 2010 3057; FF 2008 2247 2261).
+[^art_99-1]: Nouvelle teneur selon le ch. I 3 de la LF du 15 juin 2012 concernant les mesures de lutte contre les mariages forcés, en vigueur depuis le 1<sup>er</sup> juil. 2013 ([RO **2013** 1035](https://fedlex.data.admin.ch/eli/oc/2013/226); [FF **2011** 2045](https://fedlex.data.admin.ch/eli/fga/2011/292)).
+[^art_99-2]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2018, en vigueur depuis le 1<sup>er</sup> janv. 2020 ([RO **2019** 3813](https://fedlex.data.admin.ch/eli/oc/2019/695); [FF **2017** 6395](https://fedlex.data.admin.ch/eli/fga/2017/1991)).
+[^art_99-3]: Introduit par le ch. I de la LF du 12 juin 2009 (Empêcher les mariages en cas de séjour irrégulier), en vigueur depuis le 1<sup>er</sup> janv. 2011 ([RO **2010** 3057](https://fedlex.data.admin.ch/eli/oc/2010/411); [FF **2008** 2247](https://fedlex.data.admin.ch/eli/fga/2008/517)[2261](https://fedlex.data.admin.ch/eli/fga/2008/519)).
 
 ###### III. Délais
 
@@ -1522,7 +1548,7 @@ Toute personne qui veut se remarier doit établir que son précédent mariage a 
 
 Le mariage peut être célébré dans les trois mois qui suivent la communication de la clôture de la procédure préparatoire.
 
-[^art_100-1]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2018, en vigueur depuis le 1er janv. 2020 (RO 2019 3813; FF 2017 6395).
+[^art_100-1]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2018, en vigueur depuis le 1<sup>er</sup> janv. 2020 ([RO **2019** 3813](https://fedlex.data.admin.ch/eli/oc/2019/695); [FF **2017** 6395](https://fedlex.data.admin.ch/eli/fga/2017/1991)).
 
 ###### C. Célébration du mariage
 
@@ -1570,15 +1596,15 @@ Le mariage doit être annulé:
 
 - 1. lorsqu’un des époux était déjà marié au moment de la célébration et que le précédent mariage n’a pas été dissous par le divorce ou par le décès de son conjoint;
 - 2. lorsqu’un des époux était incapable de discernement au moment de la célébration et qu’il n’a pas recouvré la capacité de discernement depuis lors;
-- 3. [^art_105-1] lorsque le mariage était prohibé en raison de la nature d’un lien de parenté;
-- 4. [^art_105-2] lorsque l’un des époux ne veut pas fonder une communauté conjugale mais éluder les dispositions sur l’admission et le séjour des étrangers;
-- 5. [^art_105-3] lorsque le mariage a été conclu en violation de la libre volonté d’un des époux;
-- 6. [^art_105-4] lorsque l’un des époux est mineur, à moins que son intérêt supérieur ne commande de maintenir le mariage.
+- 3.[^art_105-1] lorsque le mariage était prohibé en raison de la nature d’un lien de parenté;
+- 4.[^art_105-2] lorsque l’un des époux ne veut pas fonder une communauté conjugale mais éluder les dispositions sur l’admission et le séjour des étrangers;
+- 5.[^art_105-3] lorsque le mariage a été conclu en violation de la libre volonté d’un des époux;
+- 6.[^art_105-4] lorsque l’un des époux est mineur, à moins que son intérêt supérieur ne commande de maintenir le mariage.
 
-[^art_105-1]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2006 (RO 2005 5685; FF 2003 1192).
-[^art_105-2]: Introduit par l’annexe ch. II 4 de la LF du 16 déc. 2005 sur les étrangers, en vigueur depuis le 1er janv. 2008 (RO 2007 5437; FF 2002 3469).
-[^art_105-3]: Introduit par le ch. I 3 de la LF du 15 juin 2012 concernant les mesures de lutte contre les mariages forcés, en vigueur depuis le 1er juil. 2013 (RO 2013 1035; FF 2011 2045).
-[^art_105-4]: Introduit par le ch. I 3 de la LF du 15 juin 2012 concernant les mesures de lutte contre les mariages forcés, en vigueur depuis le 1er juil. 2013 (RO 2013 1035; FF 2011 2045).
+[^art_105-1]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1<sup>er</sup> janv. 2006 ([RO **2005** 5685](https://fedlex.data.admin.ch/eli/oc/2005/782); [FF **2003** 1192](https://fedlex.data.admin.ch/eli/fga/2003/194)).
+[^art_105-2]: Introduit par l’annexe ch. II 4 de la LF du 16 déc. 2005 sur les étrangers, en vigueur depuis le 1<sup>er</sup> janv. 2008 ([RO **2007** 5437](https://fedlex.data.admin.ch/eli/oc/2007/758); [FF **2002** 3469](https://fedlex.data.admin.ch/eli/fga/2002/541)).
+[^art_105-3]: Introduit par le ch. I 3 de la LF du 15 juin 2012 concernant les mesures de lutte contre les mariages forcés, en vigueur depuis le 1<sup>er</sup> juil. 2013 ([RO **2013** 1035](https://fedlex.data.admin.ch/eli/oc/2013/226); [FF **2011** 2045](https://fedlex.data.admin.ch/eli/fga/2011/292)).
+[^art_105-4]: Introduit par le ch. I 3 de la LF du 15 juin 2012 concernant les mesures de lutte contre les mariages forcés, en vigueur depuis le 1<sup>er</sup> juil. 2013 ([RO **2013** 1035](https://fedlex.data.admin.ch/eli/oc/2013/226); [FF **2011** 2045](https://fedlex.data.admin.ch/eli/fga/2011/292)).
 
 ###### II. Action
 
@@ -1590,7 +1616,7 @@ Le mariage doit être annulé:
 
 <sup>3</sup> L’action peut être intentée en tout temps.
 
-[^art_106-1]: Phrase introduite par le ch. I 3 de la LF du 15 juin 2012 concernant les mesures de lutte contre les mariages forcés, en vigueur depuis le 1er juil. 2013 (RO 2013 1035; FF 2011 2045).
+[^art_106-1]: Phrase introduite par le ch. I 3 de la LF du 15 juin 2012 concernant les mesures de lutte contre les mariages forcés, en vigueur depuis le 1<sup>er</sup> juil. 2013 ([RO **2013** 1035](https://fedlex.data.admin.ch/eli/oc/2013/226); [FF **2011** 2045](https://fedlex.data.admin.ch/eli/fga/2011/292)).
 
 ###### C. Causes relatives
 
@@ -1603,9 +1629,9 @@ Un époux peut demander l’annulation du mariage:
 - 1. lorsqu’il était incapable de discernement pour une cause passagère lors de la célébration;
 - 2. lorsqu’il a déclaré par erreur consentir à la célébration, soit qu’il n’ait pas voulu se marier, soit qu’il n’ait pas voulu épouser la personne qui est devenue son conjoint;
 - 3. lorsqu’il a contracté mariage en ayant été à dessein induit en erreur au sujet de qualités personnelles essentielles de son conjoint.
-- 4. [^art_107-1] …
+- 4.[^art_107-1] ...
 
-[^art_107-1]: Abrogé par le ch. I 3 de la LF du 15 juin 2012 concernant les mesures de lutte contre les mariages forcés, avec effet au 1er juil. 2013 (RO 2013 1035; FF 2011 2045).
+[^art_107-1]: Abrogé par le ch. I 3 de la LF du 15 juin 2012 concernant les mesures de lutte contre les mariages forcés, avec effet au 1<sup>er</sup> juil. 2013 ([RO **2013** 1035](https://fedlex.data.admin.ch/eli/oc/2013/226); [FF **2011** 2045](https://fedlex.data.admin.ch/eli/fga/2011/292)).
 
 ###### II. Action
 
@@ -1625,17 +1651,17 @@ Un époux peut demander l’annulation du mariage:
 
 <sup>3</sup> La présomption de paternité du mari cesse lorsque le mariage est annulé du fait qu’il a été contracté pour éluder les dispositions sur l’admission et le séjour des étrangers.[^art_109-1]
 
-[^art_109-1]: Introduit par l’annexe ch. II 4 de la LF du 16 déc. 2005 sur les étrangers, en vigueur depuis le 1er janv. 2008 (RO 2007 5437; FF 2002 3469).
-
-#### Titre quatrième:[^titre_quatrième_du_divorce_et_de_la_sépa-1] <br>Du divorce et de la séparation de corps
-
-[^titre_quatrième_du_divorce_et_de_la_sépa-1]: Nouvelle teneur selon le ch. I 3 de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000 (RO 1999 1118; FF 1996 I 1).
-
-##### Chapitre I: Des conditions du divorce
+[^art_109-1]: Introduit par l’annexe ch. II 4 de la LF du 16 déc. 2005 sur les étrangers, en vigueur depuis le 1<sup>er</sup> janv. 2008 ([RO **2007** 5437](https://fedlex.data.admin.ch/eli/oc/2007/758); [FF **2002** 3469](https://fedlex.data.admin.ch/eli/fga/2002/541)).
 
 ###### Art. 110[^art_110-1]
 
-[^art_110-1]: Abrogé par l’annexe ch. II 3 du CPC du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^art_110-1]: Abrogé par l’annexe ch. II 3 du CPC du 19 déc. 2008, avec effet au 1<sup>er</sup> janv. 2011 ([RO **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6841](https://fedlex.data.admin.ch/eli/fga/2006/914)).
+
+#### Titre quatrième:**[^titre_quatrième_du_divorce_et_de_la_sépa-1]** Du divorce et de la séparation de corps
+
+[^titre_quatrième_du_divorce_et_de_la_sépa-1]: Nouvelle teneur selon le ch. I 3 de la LF du 26 juin 1998, en vigueur depuis le 1<sup>er</sup> janv. 2000 ([RO **1999** 1118](https://fedlex.data.admin.ch/eli/oc/1999/149); [FF **1996** I 1](https://fedlex.data.admin.ch/eli/fga/1996/1_1_1_1)).
+
+##### Chapitre I: Des conditions du divorce
 
 ###### A. Divorce sur requête commune
 
@@ -1647,7 +1673,7 @@ Un époux peut demander l’annulation du mariage:
 
 <sup>2</sup> Le juge s’assure que les époux ont déposé leur requête en divorce et conclu leur convention après mûre réflexion et de leur plein gré et que la convention et les conclusions relatives aux enfants peuvent être ratifiées; il prononce alors le divorce.
 
-[^art_111-1]: Nouvelle teneur selon le ch. I de la LF du 25 sept. 2009 (Délai de réflexion dans la procédure de divorce sur requête commune), en vigueur depuis le 1er fév. 2010 (RO 2010 281; FF 2008 1767 1783).
+[^art_111-1]: Nouvelle teneur selon le ch. I de la LF du 25 sept. 2009 (Délai de réflexion dans la procédure de divorce sur requête commune), en vigueur depuis le 1<sup>er</sup> fév. 2010 ([RO **2010** 281](https://fedlex.data.admin.ch/eli/oc/2010/37); [FF **2008** 1767](https://fedlex.data.admin.ch/eli/fga/2008/445)[1783](https://fedlex.data.admin.ch/eli/fga/2008/447)).
 
 ###### II. Accord partiel
 
@@ -1657,13 +1683,13 @@ Un époux peut demander l’annulation du mariage:
 
 <sup>2</sup> Ils sont entendus, comme en cas d’accord complet, sur leur volonté de divorcer, sur les effets du divorce qui font l’objet d’un accord et sur leur décision de faire régler les autres effets par le juge.
 
-<sup>3</sup> …[^art_112-1]
+<sup>3</sup> ...[^art_112-1]
 
-[^art_112-1]: Abrogé par l’annexe 1 ch. II 3 du CPC du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^art_112-1]: Abrogé par l’annexe 1 ch. II 3 du CPC du 19 déc. 2008, avec effet au 1<sup>er</sup> janv. 2011 ([RO **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6841](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 
 ###### Art. 113[^art_113-1]
 
-[^art_113-1]: Abrogé par l’annexe 1 ch. II 3 du CPC du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^art_113-1]: Abrogé par l’annexe 1 ch. II 3 du CPC du 19 déc. 2008, avec effet au 1<sup>er</sup> janv. 2011 ([RO **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6841](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 
 ###### B. Divorce sur demande unilatérale
 
@@ -1673,7 +1699,7 @@ Un époux peut demander l’annulation du mariage:
 
 Un époux peut demander le divorce lorsque, au début de la litispendance ou au jour du remplacement de la requête par une demande unilatérale, les conjoints ont vécu séparés pendant deux ans au moins.
 
-[^art_114-1]: Nouvelle teneur selon le ch. I de la LF du 19 déc. 2003 (Délai de séparation en droit du divorce), en vigueur depuis le 1er juin 2004 (RO 2004 2161; FF 2003 3490 5310).
+[^art_114-1]: Nouvelle teneur selon le ch. I de la LF du 19 déc. 2003 (Délai de séparation en droit du divorce), en vigueur depuis le 1<sup>er</sup> juin 2004 ([RO **2004** 2161](https://fedlex.data.admin.ch/eli/oc/2004/254); [FF **2003** 3490](https://fedlex.data.admin.ch/eli/fga/2003/581)[5310](https://fedlex.data.admin.ch/eli/fga/2003/893)).
 
 ###### II. Rupture du lien conjugal
 
@@ -1681,13 +1707,13 @@ Un époux peut demander le divorce lorsque, au début de la litispendance ou au 
 
 Un époux peut demander le divorce avant l’expiration du délai de deux ans, lorsque des motifs sérieux qui ne lui sont pas imputables rendent la continuation du mariage insupportable.
 
-[^art_115-1]: Nouvelle teneur selon le ch. I de la LF du 19 déc. 2003 (Délai de séparation en droit du divorce), en vigueur depuis le 1er juin 2004 (RO 2004 2161; FF 2003 3490 5310).
-
-##### Chapitre II: De la séparation de corps
+[^art_115-1]: Nouvelle teneur selon le ch. I de la LF du 19 déc. 2003 (Délai de séparation en droit du divorce), en vigueur depuis le 1<sup>er</sup> juin 2004 ([RO **2004** 2161](https://fedlex.data.admin.ch/eli/oc/2004/254); [FF **2003** 3490](https://fedlex.data.admin.ch/eli/fga/2003/581)[5310](https://fedlex.data.admin.ch/eli/fga/2003/893)).
 
 ###### Art. 116[^art_116-1]
 
-[^art_116-1]: Abrogé par l’annexe 1 ch. II 3 du CPC du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^art_116-1]: Abrogé par l’annexe 1 ch. II 3 du CPC du 19 déc. 2008, avec effet au 1<sup>er</sup> janv. 2011 ([RO **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6841](https://fedlex.data.admin.ch/eli/fga/2006/914)).
+
+##### Chapitre II: De la séparation de corps
 
 ###### A. Conditions et procédure
 
@@ -1695,11 +1721,11 @@ Un époux peut demander le divorce avant l’expiration du délai de deux ans, l
 
 <sup>1</sup> La séparation de corps peut être demandée aux mêmes conditions que le divorce.
 
-<sup>2</sup> …[^art_117-1]
+<sup>2</sup> ...[^art_117-1]
 
 <sup>3</sup> Le jugement prononçant la séparation de corps n’a pas d’incidences sur le droit de demander le divorce.
 
-[^art_117-1]: Abrogé par l’annexe 1 ch. II 3 du CPC du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^art_117-1]: Abrogé par l’annexe 1 ch. II 3 du CPC du 19 déc. 2008, avec effet au 1<sup>er</sup> janv. 2011 ([RO **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6841](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 
 ###### B. Effets de la séparation
 
@@ -1717,7 +1743,7 @@ Un époux peut demander le divorce avant l’expiration du délai de deux ans, l
 
 L’époux qui a changé de nom lors de la conclusion du mariage conserve ce nom après le divorce; il peut toutefois déclarer en tout temps à l’officier de l’état civil vouloir reprendre son nom de célibataire.
 
-[^art_119-1]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2011 (Nom et droit de cité), en vigueur depuis le 1er janv. 2013 (RO 2012 2569; FF 2009 6843 6851).
+[^art_119-1]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2011 (Nom et droit de cité), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2012** 2569](https://fedlex.data.admin.ch/eli/oc/2012/309); [FF **2009** 6843](https://fedlex.data.admin.ch/eli/fga/2009/1347)[6851](https://fedlex.data.admin.ch/eli/fga/2009/1349)).
 
 ###### B. Régime matrimonial et succession
 
@@ -1745,7 +1771,7 @@ L’époux qui a changé de nom lors de la conclusion du mariage conserve ce nom
 
 Les prétentions de prévoyance professionnelle acquises durant le mariage et jusqu’à l’introduction de la procédure de divorce sont partagées entre les époux.
 
-[^art_122-1]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
+[^art_122-1]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1<sup>er</sup> janv. 2017 ([RO **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [FF **2013** 4341](https://fedlex.data.admin.ch/eli/fga/2013/942)).
 
 ###### II. Partage des prestations de sortie
 
@@ -1757,21 +1783,21 @@ Les prétentions de prévoyance professionnelle acquises durant le mariage et ju
 
 <sup>3</sup> Les prestations de sortie à partager se calculent conformément aux art. 15 à 17 et 22*a* ou 22*b* de la loi du 17 décembre 1993 sur le libre passage[^art_123-2].
 
-[^art_123-1]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
-[^art_123-2]: RS 831.42
+[^art_123-1]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1<sup>er</sup> janv. 2017 ([RO **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [FF **2013** 4341](https://fedlex.data.admin.ch/eli/fga/2013/942)).
+[^art_123-2]: RS 831**.****42**
 
 ###### III. Partage en cas de perception d’une rente d’invalidité avant l’âge réglementaire de la retraite
 
 ###### Art. 124[^art_124-1]
 
-<sup>1</sup> Si, au moment de l’introduction de la procédure de divorce, l’un des époux perçoit une rente d’invalidité et qu’il n’a pas encore atteint l’âge réglementaire de la retraite, le montant auquel il aurait droit en vertu de l’art. 2, al. 1ter, de la loi du 17 décembre 1993 sur le libre passage[^art_124-2] en cas de suppression de sa rente est considéré comme prestation de sortie.
+<sup>1</sup> Si, au moment de l’introduction de la procédure de divorce, l’un des époux perçoit une rente d’invalidité et qu’il n’a pas encore atteint l’âge réglementaire de la retraite, le montant auquel il aurait droit en vertu de l’art. 2, al. 1<sup>ter</sup>, de la loi du 17 décembre 1993 sur le libre passage[^art_124-2] en cas de suppression de sa rente est considéré comme prestation de sortie.
 
 <sup>2</sup> Les dispositions relatives au partage des prestations de sortie s’appliquent par analogie.
 
 <sup>3</sup> Le Conseil fédéral détermine quels sont les cas dans lesquels le montant visé à l’al. 1 ne peut pas être utilisé pour le partage parce que la rente d’invalidité est réduite pour cause de surindemnisation.
 
-[^art_124-1]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
-[^art_124-2]: RS 831.42
+[^art_124-1]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1<sup>er</sup> janv. 2017 ([RO **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [FF **2013** 4341](https://fedlex.data.admin.ch/eli/fga/2013/942)).
+[^art_124-2]: [RS **831.42**](https://fedlex.data.admin.ch/eli/cc/1994/2386_2386_2386)
 
 ###### IV. Partage en cas de perception d’une rente d’invalidité après l’âge réglementaire de la retraite ou d’une rente de vieillesse
 
@@ -1783,10 +1809,10 @@ Les prétentions de prévoyance professionnelle acquises durant le mariage et ju
 
 <sup>3</sup> Le Conseil fédéral règle:
 
-- 1. la conversion technique de la part de rente attribuée au conjoint créancier en une rente viagère;
+- 1\. la conversion technique de la part de rente attribuée au conjoint créancier en une rente viagère;
 - 2. la manière de procéder lorsque les prestations de vieillesse sont différées ou que la rente d’invalidité est réduite pour cause de surindemnisation.
 
-[^art_124a-1]: Introduit par le ch. I de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
+[^art_124a-1]: Introduit par le ch. I de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1<sup>er</sup> janv. 2017 ([RO **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [FF **2013** 4341](https://fedlex.data.admin.ch/eli/fga/2013/942)).
 
 ###### V. Exceptions
 
@@ -1801,7 +1827,7 @@ Les prétentions de prévoyance professionnelle acquises durant le mariage et ju
 
 <sup>3</sup> Le juge peut ordonner l’attribution de plus de la moitié de la prestation de sortie au conjoint créancier lorsque celui-ci prend en charge des enfants communs après le divorce et que le conjoint débiteur dispose encore d’une prévoyance vieillesse et invalidité adéquate.
 
-[^art_124b-1]: Introduit par le ch. I de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
+[^art_124b-1]: Introduit par le ch. I de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1<sup>er</sup> janv. 2017 ([RO **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [FF **2013** 4341](https://fedlex.data.admin.ch/eli/fga/2013/942)).
 
 ###### VI. Compensation des prétentions réciproques
 
@@ -1811,7 +1837,7 @@ Les prétentions de prévoyance professionnelle acquises durant le mariage et ju
 
 <sup>2</sup> Les prestations de sortie ne peuvent être compensées par des parts de rente que si les époux et leurs institutions de prévoyance respectives y consentent.
 
-[^art_124c-1]: Introduit par le ch. I de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
+[^art_124c-1]: Introduit par le ch. I de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1<sup>er</sup> janv. 2017 ([RO **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [FF **2013** 4341](https://fedlex.data.admin.ch/eli/fga/2013/942)).
 
 ###### VII. Exécution ne pouvant être raisonnablement exigée
 
@@ -1819,7 +1845,7 @@ Les prétentions de prévoyance professionnelle acquises durant le mariage et ju
 
 Si l’exécution du partage au moyen de la prévoyance professionnelle ne peut être raisonnablement exigée compte tenu des besoins de prévoyance de chacun des époux, le conjoint débiteur est redevable au conjoint créancier d’une prestation en capital.
 
-[^art_124d-1]: Introduit par le ch. I de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
+[^art_124d-1]: Introduit par le ch. I de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1<sup>er</sup> janv. 2017 ([RO **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [FF **2013** 4341](https://fedlex.data.admin.ch/eli/fga/2013/942)).
 
 ###### VIII. Exécution impossible
 
@@ -1829,7 +1855,7 @@ Si l’exécution du partage au moyen de la prévoyance professionnelle ne peut 
 
 <sup>2</sup> À la demande du conjoint débiteur, un jugement suisse peut être adapté lorsque des prétentions de prévoyance existant à l’étranger ont été compensées par une indemnité équitable au sens de l’al. 1 et que ces prétentions de prévoyance ont par la suite été partagées en vertu d’une décision étrangère contraignante pour le débiteur étranger des prestations de prévoyance.
 
-[^art_124e-1]: Introduit par le ch. I de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
+[^art_124e-1]: Introduit par le ch. I de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1<sup>er</sup> janv. 2017 ([RO **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [FF **2013** 4341](https://fedlex.data.admin.ch/eli/fga/2013/942)).
 
 ###### E. Entretien après le divorce
 
@@ -1908,7 +1934,7 @@ Le juge peut décider que la contribution d’entretien sera augmentée ou rédu
 
 <sup>2</sup> Le Conseil fédéral définit les prestations d’aide au recouvrement.
 
-[^art_131-1]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
+[^art_131-1]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1<sup>er</sup> janv. 2017 ([RO **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [FF **2014** 511](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
 ###### 2. Avances
 
@@ -1918,9 +1944,11 @@ Le juge peut décider que la contribution d’entretien sera augmentée ou rédu
 
 <sup>2</sup> La prétention à la contribution d’entretien passe avec tous les droits qui lui sont rattachés à la collectivité publique lorsque celle-ci assume l’entretien du créancier.
 
-[^art_131a-1]: Introduit par le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
+[^art_131a-1]: Introduit par le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1<sup>er</sup> janv. 2017 ([RO **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [FF **2014** 511](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
-###### 3. Avis aux débiteurs et fourniture de sûretés
+###### 3. Avis aux débiteurs et fourniture de sûretés[^3_avis_aux_débiteurs_et_fourniture_de_sû-1]
+
+[^3_avis_aux_débiteurs_et_fourniture_de_sû-1]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1<sup>er</sup> janv. 2017 ([RO **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [FF **2014** 511](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
 ###### Art. 132
 
@@ -1943,9 +1971,9 @@ Le juge peut décider que la contribution d’entretien sera augmentée ou rédu
 
 <sup>2</sup> Le juge tient compte de toutes les circonstances importantes pour le bien de l’enfant; il prend en considération une éventuelle requête commune des parents et, autant que possible, l’avis de l’enfant.
 
-<sup>3</sup> Il peut fixer la contribution d’entretien pour une période allant audelà de l’accès à la majorité.
+<sup>3</sup> Il peut fixer la contribution d’entretien pour une période allant au‑delà de l’accès à la majorité.
 
-[^art_133-1]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2014 357; FF 2011 8315).
+[^art_133-1]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1<sup>er</sup> juil. 2014 ([RO **2014** 357](https://fedlex.data.admin.ch/eli/oc/2014/53); [FF **2011** 8315](https://fedlex.data.admin.ch/eli/fga/2011/1580)).
 
 ###### II. Faits nouveaux
 
@@ -1959,21 +1987,21 @@ Le juge peut décider que la contribution d’entretien sera augmentée ou rédu
 
 <sup>4</sup> Lorsqu’il statue sur la modification de l’autorité parentale, de la garde ou de la contribution d’entretien d’un enfant mineur, le juge modifie au besoin la manière dont les relations personnelles ou la participation de chaque parent à sa prise en charge ont été réglées; dans les autres cas, l’autorité de protection de l’enfant est compétente en la matière.[^art_134-3]
 
-[^art_134-1]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2014 357; FF 2011 8315).
-[^art_134-2]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2014 357; FF 2011 8315).
-[^art_134-3]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2014 357; FF 2011 8315).
+[^art_134-1]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1<sup>er</sup> juil. 2014 ([RO **2014** 357](https://fedlex.data.admin.ch/eli/oc/2014/53); [FF **2011** 8315](https://fedlex.data.admin.ch/eli/fga/2011/1580)).
+[^art_134-2]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1<sup>er</sup> juil. 2014 ([RO **2014** 357](https://fedlex.data.admin.ch/eli/oc/2014/53); [FF **2011** 8315](https://fedlex.data.admin.ch/eli/fga/2011/1580)).
+[^art_134-3]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1<sup>er</sup> juil. 2014 ([RO **2014** 357](https://fedlex.data.admin.ch/eli/oc/2014/53); [FF **2011** 8315](https://fedlex.data.admin.ch/eli/fga/2011/1580)).
 
 ###### Art. 135 à 149[^art_135-1]
 
-[^art_135-1]: Abrogés par l’annexe 1 ch. II 3 du CPC du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^art_135-1]: Abrogés par l’annexe 1 ch. II 3 du CPC du 19 déc. 2008, avec effet au 1<sup>er</sup> janv. 2011 ([RO **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6841](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 
 ###### Art. 150 à 158
 
 Abrogés
 
-#### Titre cinquième:[^titre_cinquième_des_effets_généraux_du_m-1] Des effets généraux du mariage
+#### Titre cinquième:**[^titre_cinquième_des_effets_généraux_du_m-1]** Des effets généraux du mariage
 
-[^titre_cinquième_des_effets_généraux_du_m-1]: Nouvelle teneur selon le ch. I 1 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179). Voir aussi les art. 8 à 8*b* tit. fin.
+[^titre_cinquième_des_effets_généraux_du_m-1]: Nouvelle teneur selon le ch. I 1 de la LF du 5 oct. 1984, en vigueur depuis le 1<sup>er</sup> janv. 1988 ([RO **1986** 122](https://fedlex.data.admin.ch/eli/oc/1986/122_122_122)[153](https://fedlex.data.admin.ch/eli/oc/1986/153_153_153)art. 1; [FF **1979** II 1179](https://fedlex.data.admin.ch/eli/fga/1979/2_1191_1179_1119)). Voir aussi les art. 8 à 8*b* tit. fin.
 
 ##### A. Union conjugale; droits et devoirs des époux
 
@@ -1995,7 +2023,7 @@ Abrogés
 
 <sup>3</sup> Les fiancés qui conservent leur nom choisissent lequel de leurs deux noms de célibataire leurs enfants porteront. L’officier de l’état civil peut les libérer de cette obligation dans des cas dûment motivés.
 
-[^art_160-1]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2011 (Nom et droit de cité), en vigueur depuis le 1er janv. 2013 (RO 2012 2569; FF 2009 6843 6851).
+[^art_160-1]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2011 (Nom et droit de cité), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2012** 2569](https://fedlex.data.admin.ch/eli/oc/2012/309); [FF **2009** 6843](https://fedlex.data.admin.ch/eli/fga/2009/1347)[6851](https://fedlex.data.admin.ch/eli/fga/2009/1349)).
 
 ##### C. Droit de cité
 
@@ -2003,7 +2031,7 @@ Abrogés
 
 Chacun des époux conserve son droit de cité cantonal et communal.
 
-[^art_161-1]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2011 (Nom et droit de cité), en vigueur depuis le 1er janv. 2013 (RO 2012 2569; FF 2009 6843 6851).
+[^art_161-1]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2011 (Nom et droit de cité), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2012** 2569](https://fedlex.data.admin.ch/eli/oc/2012/309); [FF **2009** 6843](https://fedlex.data.admin.ch/eli/fga/2009/1347)[6851](https://fedlex.data.admin.ch/eli/fga/2009/1349)).
 
 ##### D. Demeure commune
 
@@ -2106,7 +2134,7 @@ Les cantons veillent à ce que les conjoints puissent dans les difficultés de l
 
 <sup>3</sup> Au besoin, le juge prend, à la requête d’un époux, les mesures prévues par la loi. La disposition relative à la protection de la personnalité en cas de violence, de menaces ou de harcèlement est applicable par analogie.[^art_172-1]
 
-[^art_172-1]: Phrase introduite par le ch. I de la LF du 23 juin 2006 (Protection de la personnalité en cas de violence, de menaces ou de harcèlement), en vigueur depuis le 1er juil. 2007 (RO 2007 137; FF 2005 6437 6461).
+[^art_172-1]: Phrase introduite par le ch. I de la LF du 23 juin 2006 (Protection de la personnalité en cas de violence, de menaces ou de harcèlement), en vigueur depuis le 1<sup>er</sup> juil. 2007 ([RO **2007** 137](https://fedlex.data.admin.ch/eli/oc/2007/32); [FF **2005** 6437](https://fedlex.data.admin.ch/eli/fga/2005/1074)[6461](https://fedlex.data.admin.ch/eli/fga/2005/1076)).
 
 ###### 2. Pendant la vie commune
 
@@ -2144,7 +2172,7 @@ Un époux est fondé à refuser la vie commune aussi longtemps que sa personnali
 
 <sup>1</sup> À la requête d’un époux et si la suspension de la vie commune est fondée, le juge:[^art_176-1]
 
-- 1. [^art_176-2] fixe les contributions d’entretien à verser respectivement aux enfants et à l’époux;
+- 1.[^art_176-2] fixe les contributions d’entretien à verser respectivement aux enfants et à l’époux;
 - 2. prend les mesures en ce qui concerne le logement et le mobilier de ménage;
 - 3. ordonne la séparation de biens si les circonstances le justifient.
 
@@ -2152,8 +2180,8 @@ Un époux est fondé à refuser la vie commune aussi longtemps que sa personnali
 
 <sup>3</sup> Lorsqu’il y a des enfants mineurs, le juge ordonne les mesures nécessaires, d’après les dispositions sur les effets de la filiation.
 
-[^art_176-1]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
-[^art_176-2]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
+[^art_176-1]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1<sup>er</sup> janv. 2017 ([RO **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [FF **2014** 511](https://fedlex.data.admin.ch/eli/fga/2014/98)).
+[^art_176-2]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1<sup>er</sup> janv. 2017 ([RO **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [FF **2014** 511](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
 ###### 4. Exécution
 
@@ -2163,9 +2191,11 @@ Un époux est fondé à refuser la vie commune aussi longtemps que sa personnali
 
 Les dispositions du droit du divorce et du droit des effets de la filiation relatives à l’aide au recouvrement et aux avances sont applicables.
 
-[^art_176a-1]: Introduit par le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
+[^art_176a-1]: Introduit par le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1<sup>er</sup> janv. 2017 ([RO **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [FF **2014** 511](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
-###### b. Avis aux débiteurs
+###### b. Avis aux débiteurs[^b_avis_aux_débiteurs-1]
+
+[^b_avis_aux_débiteurs-1]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1<sup>er</sup> janv. 2017 ([RO **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [FF **2014** 511](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
 ###### Art. 177
 
@@ -2189,18 +2219,18 @@ Lorsqu’un époux ne satisfait pas à son devoir d’entretien, le juge peut pr
 
 <sup>2</sup> Lorsque les époux reprennent la vie commune, les mesures ordonnées en vue de la vie séparée sont caduques, à l’exception de la séparation de biens et des mesures de protection de l’enfant.
 
-[^art_179-1]: Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000 (RO 1999 1118; FF 1996 I 1).
-[^art_179-2]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2014 357; FF 2011 8315).
-
-#### Titre sixième:[^titre_sixième_du_régime_matrimonial-1] Du régime matrimonial
-
-[^titre_sixième_du_régime_matrimonial-1]: Nouvelle teneur selon le ch. I 1 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179). Voir aussi les art. 9 à 11*a* tit. fin.
-
-##### Chapitre I: Dispositions générales
+[^art_179-1]: Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1<sup>er</sup> janv. 2000 ([RO **1999** 1118](https://fedlex.data.admin.ch/eli/oc/1999/149); [FF **1996** I 1](https://fedlex.data.admin.ch/eli/fga/1996/1_1_1_1)).
+[^art_179-2]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1<sup>er</sup> juil. 2014 ([RO **2014** 357](https://fedlex.data.admin.ch/eli/oc/2014/53); [FF **2011** 8315](https://fedlex.data.admin.ch/eli/fga/2011/1580)).
 
 ###### Art. 180[^art_180-1]
 
-[^art_180-1]: Abrogé par l’annexe ch. 2 de la LF du 24 mars 2000 sur les fors, avec effet au 1er janv. 2001 (RO 2000 2355; FF 1999 2591).
+[^art_180-1]: Abrogé par l’annexe ch. 2 de la LF du 24 mars 2000 sur les fors, avec effet au 1<sup>er</sup> janv. 2001 ([RO **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); FF **1999** 2591).
+
+#### Titre sixième:**[^titre_sixième_du_régime_matrimonial-1]** Du régime matrimonial
+
+[^titre_sixième_du_régime_matrimonial-1]: Nouvelle teneur selon le ch. I 1 de la LF du 5 oct. 1984, en vigueur depuis le 1<sup>er</sup> janv. 1988 ([RO **1986** 122](https://fedlex.data.admin.ch/eli/oc/1986/122_122_122)[153](https://fedlex.data.admin.ch/eli/oc/1986/153_153_153)art. 1; [FF **1979** II 1179](https://fedlex.data.admin.ch/eli/fga/1979/2_1191_1179_1119)). Voir aussi les art. 9 à 11*a* tit. fin.
+
+##### Chapitre I: Dispositions générales
 
 ###### A. Régime ordinaire
 
@@ -2226,7 +2256,7 @@ Les époux sont placés sous le régime de la participation aux acquêts, à moi
 
 <sup>2</sup> Les mineurs et les personnes majeures dont la curatelle s’étend à la conclusion d’un contrat de mariage doivent être autorisés par leur représentant légal.[^art_183-1]
 
-[^art_183-1]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^art_183-1]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)).
 
 ###### III. Forme du contrat de mariage
 
@@ -2254,11 +2284,11 @@ Le contrat de mariage est reçu en la forme authentique et il est signé par les
 
 <sup>3</sup> Lorsqu’un époux est incapable de discernement de manière durable, son représentant légal peut demander que la séparation de biens soit prononcée pour ce motif également.
 
-###### 2. …
+###### 2. ...
 
 ###### Art. 186[^art_186-1]
 
-[^art_186-1]: Abrogé par l’annexe ch. 2 de la LF du 24 mars 2000 sur les fors, avec effet au 1er janv. 2001 (RO 2000 2355; FF 1999 2591).
+[^art_186-1]: Abrogé par l’annexe ch. 2 de la LF du 24 mars 2000 sur les fors, avec effet au 1<sup>er</sup> janv. 2001 ([RO **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); FF **1999** 2591).
 
 ###### 3. Révocation
 
@@ -2284,15 +2314,17 @@ Les époux vivant sous un régime de communauté sont soumis de plein droit au r
 
 Lorsqu’un époux vit sous un régime de communauté et que sa part est saisie pour une dette propre, l’autorité de surveillance de la poursuite peut requérir le juge d’ordonner la séparation de biens.
 
-###### b. Demande
+###### b. Demande[^b_demande-1]
+
+[^b_demande-1]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 24 mars 2000 sur les fors, en vigueur depuis le 1<sup>er</sup> janv. 2001 ([RO **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); FF **1999** 2591).
 
 ###### Art. 190
 
 <sup>1</sup> La demande est dirigée contre les deux époux.
 
-<sup>2</sup> …[^art_190-1]
+<sup>2</sup> ...[^art_190-1]
 
-[^art_190-1]: Abrogé par l’annexe ch. 2 de la LF du 24 mars 2000 sur les fors, avec effet au 1er janv. 2001 (RO 2000 2355; FF 1999 2591).
+[^art_190-1]: Abrogé par l’annexe ch. 2 de la LF du 24 mars 2000 sur les fors, avec effet au 1<sup>er</sup> janv. 2001 ([RO **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); FF **1999** 2591).
 
 ###### 3. Révocation
 
@@ -2316,11 +2348,11 @@ Les époux procèdent à la liquidation consécutive à la séparation de biens 
 
 <sup>2</sup> L’époux auquel ces biens ont passé est personnellement tenu de payer lesdits créanciers, mais il peut se libérer de sa responsabilité dans la mesure où il établit que les biens reçus ne suffisent pas.
 
-###### E. …
+###### E. ...
 
 ###### Art. 194[^art_194-1]
 
-[^art_194-1]: Abrogé par l’annexe ch. 2 de la LF du 24 mars 2000 sur les fors, avec effet au 1er janv. 2001 (RO 2000 2355; FF 1999 2591).
+[^art_194-1]: Abrogé par l’annexe ch. 2 de la LF du 24 mars 2000 sur les fors, avec effet au 1<sup>er</sup> janv. 2001 ([RO **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); FF **1999** 2591).
 
 ###### F. Administration des biens d’un époux par l’autre
 
@@ -2338,7 +2370,7 @@ Les époux procèdent à la liquidation consécutive à la séparation de biens 
 
 <sup>2</sup> L’exactitude de cet inventaire est présumée lorsqu’il a été dressé dans l’année à compter du jour où les biens sont entrés dans une masse.
 
-##### Chapitre II: <br>Du régime ordinaire de la participation aux acquêts
+##### Chapitre II: Du régime ordinaire de la participation aux acquêts
 
 ###### A. Propriété
 
@@ -2437,7 +2469,7 @@ Chaque époux répond de ses dettes sur tous ses biens.
 
 <sup>3</sup> Les époux règlent leurs dettes réciproques.
 
-###### 2. Part à la plusvalue
+###### 2. Part à la plus‑value
 
 ###### Art. 206
 
@@ -2466,9 +2498,9 @@ Chaque époux répond de ses dettes sur tous ses biens.
 - 1. les biens qui en faisaient partie et dont l’époux a disposé par libéralités entre vifs sans le consentement de son conjoint dans les cinq années antérieures à la dissolution du régime, à l’exception des présents d’usage;
 - 2. les aliénations de biens d’acquêts qu’un époux a faites pendant le régime dans l’intention de compromettre la participation de son conjoint.
 
-<sup>2</sup> …[^art_208-1]
+<sup>2</sup> ...[^art_208-1]
 
-[^art_208-1]: Abrogé par l’annexe 1 ch. II 3 du CPC du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^art_208-1]: Abrogé par l’annexe 1 ch. II 3 du CPC du 19 déc. 2008, avec effet au 1<sup>er</sup> janv. 2011 ([RO **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6841](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 
 ###### 3. Récompenses entre acquêts et biens propres
 
@@ -2582,7 +2614,7 @@ En cas de dissolution du régime pour cause de divorce, de séparation de corps,
 
 <sup>3</sup> Pour le surplus, les dispositions sur l’action successorale en réduction sont applicables par analogie.[^art_220-1]
 
-[^art_220-1]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 24 mars 2000 sur les fors, en vigueur depuis le 1er janv. 2001 (RO 2000 2355; FF 1999 2591).
+[^art_220-1]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 24 mars 2000 sur les fors, en vigueur depuis le 1<sup>er</sup> janv. 2001 ([RO **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); FF **1999** 2591).
 
 ##### Chapitre III: De la communauté de biens
 
@@ -2676,7 +2708,7 @@ Lorsqu’un époux, avec le consentement de son conjoint et au moyen des biens c
 
 <sup>2</sup> S’il n’est pas possible de recueillir ce consentement ou s’il est refusé sans motif légitime, l’époux peut en appeler au juge.[^art_230-1]
 
-[^art_230-1]: Nouvelle teneur selon l’annexe 1 ch. II 3 du CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^art_230-1]: Nouvelle teneur selon l’annexe 1 ch. II 3 du CPC du 19 déc. 2008, en vigueur depuis le 1<sup>er</sup> janv. 2011 ([RO **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6841](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 
 ###### 5. Responsabilité et frais de gestion
 
@@ -2853,13 +2885,13 @@ Lorsqu’un bien est en copropriété, un époux peut, à la dissolution du rég
 
 ### Deuxième partie: Des parents
 
-#### Titre septième: De l’établissement de la filiation[^titre_septième_de_l_établissement_de_la_-1]
+#### Titre septième: De l’établissement de la filiation**[^titre_septième_de_l_établissement_de_la_-1]**
 
-[^titre_septième_de_l_établissement_de_la_-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
+[^titre_septième_de_l_établissement_de_la_-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
-##### Chapitre I: Dispositions générales[^chapitre_i_dispositions_générales-1]
+##### Chapitre I: Dispositions générales**[^chapitre_i_dispositions_générales-1]**
 
-[^chapitre_i_dispositions_générales-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
+[^chapitre_i_dispositions_générales-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
 ###### A. Établissement de la filiation en général
 
@@ -2871,21 +2903,21 @@ Lorsqu’un bien est en copropriété, un époux peut, à la dissolution du rég
 
 <sup>3</sup> La filiation résulte en outre de l’adoption.
 
-[^art_252-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
+[^art_252-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
-###### B. …
+###### B. ...
 
 ###### Art. 253[^art_253-1]
 
-[^art_253-1]: Abrogé par l’annexe ch. 2 de la LF du 24 mars 2000 sur les fors, avec effet au 1er janv. 2001 (RO 2000 2355; FF 1999 2591).
-
-##### Chapitre II: De la paternité du mari[^chapitre_ii_de_la_paternité_du_mari-1]
-
-[^chapitre_ii_de_la_paternité_du_mari-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
+[^art_253-1]: Abrogé par l’annexe ch. 2 de la LF du 24 mars 2000 sur les fors, avec effet au 1<sup>er</sup> janv. 2001 ([RO **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); FF **1999** 2591).
 
 ###### Art. 254[^art_254-1]
 
-[^art_254-1]: Abrogé par l’annexe 1 ch. II 3 du CPC du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^art_254-1]: Abrogé par l’annexe 1 ch. II 3 du CPC du 19 déc. 2008, avec effet au 1<sup>er</sup> janv. 2011 ([RO **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6841](https://fedlex.data.admin.ch/eli/fga/2006/914)).
+
+##### Chapitre II: De la paternité du mari**[^chapitre_ii_de_la_paternité_du_mari-1]**
+
+[^chapitre_ii_de_la_paternité_du_mari-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
 ###### A. Présomption
 
@@ -2897,7 +2929,7 @@ Lorsqu’un bien est en copropriété, un époux peut, à la dissolution du rég
 
 <sup>3</sup> Si le mari est déclaré absent, il est réputé être le père de l’enfant né dans les trois cents jours qui suivent le danger de mort ou les dernières nouvelles.
 
-[^art_255-1]: Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000 (RO 1999 1118; FF 1996 I 1).
+[^art_255-1]: Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1<sup>er</sup> janv. 2000 ([RO **1999** 1118](https://fedlex.data.admin.ch/eli/oc/1999/149); [FF **1996** I 1](https://fedlex.data.admin.ch/eli/fga/1996/1_1_1_1)).
 
 ###### B. Désaveu
 
@@ -2914,9 +2946,9 @@ Lorsqu’un bien est en copropriété, un époux peut, à la dissolution du rég
 
 <sup>3</sup> Le mari ne peut intenter l’action s’il a consenti à la conception par un tiers. La loi fédérale du 18 décembre 1998 sur la procréation médicalement assistée[^art_256-2] est réservée en ce qui concerne l’action en désaveu de l’enfant[^art_256-3]
 
-[^art_256-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
-[^art_256-2]: RS 810.11
-[^art_256-3]: Nouvelle teneur selon l’art. 39 de la LF du 18 déc. 1998 sur la procréation médicalement assistée, en vigueur depuis le 1er janv. 2001 (RO 2000 3055; FF 1996 III 197).
+[^art_256-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
+[^art_256-2]: [RS **810.11**](https://fedlex.data.admin.ch/eli/cc/2000/554)
+[^art_256-3]: Nouvelle teneur selon l’art. 39 de la LF du 18 déc. 1998 sur la procréation médicalement assistée, en vigueur depuis le 1<sup>er</sup> janv. 2001 ([RO **2000** 3055](https://fedlex.data.admin.ch/eli/oc/2000/554); [FF **1996** III 197](https://fedlex.data.admin.ch/eli/fga/1996/3_205_197_189)).
 
 ###### II. Moyen
 
@@ -2928,8 +2960,8 @@ Lorsqu’un bien est en copropriété, un époux peut, à la dissolution du rég
 
 <sup>2</sup> L’enfant né cent quatre-vingts jours au moins après la célébration du mariage ou trois cents jours au plus après sa dissolution par suite de décès est présumé avoir été conçu pendant le mariage.[^art_256a-2]
 
-[^art_256a-1]: Introduit par le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
-[^art_256a-2]: Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000 (RO 1999 1118; FF 1996 I 1).
+[^art_256a-1]: Introduit par le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
+[^art_256a-2]: Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1<sup>er</sup> janv. 2000 ([RO **1999** 1118](https://fedlex.data.admin.ch/eli/oc/1999/149); [FF **1996** I 1](https://fedlex.data.admin.ch/eli/fga/1996/1_1_1_1)).
 
 ###### 2. Enfant conçu avant le mariage ou pendant la suspension de la vie commune
 
@@ -2939,7 +2971,7 @@ Lorsqu’un bien est en copropriété, un époux peut, à la dissolution du rég
 
 <sup>2</sup> Toutefois, dans ce cas également, la paternité du mari est présumée lorsqu’il est rendu vraisemblable qu’il a cohabité avec sa femme à l’époque de la conception.
 
-[^art_256b-1]: Introduit par le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
+[^art_256b-1]: Introduit par le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
 ###### III. Délai
 
@@ -2951,7 +2983,7 @@ Lorsqu’un bien est en copropriété, un époux peut, à la dissolution du rég
 
 <sup>3</sup> L’action peut être intentée après l’expiration du délai lorsque de justes motifs rendent le retard excusable.
 
-[^art_256c-1]: Introduit par le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
+[^art_256c-1]: Introduit par le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
 ###### C. Conflit de présomptions
 
@@ -2961,8 +2993,8 @@ Lorsqu’un bien est en copropriété, un époux peut, à la dissolution du rég
 
 <sup>2</sup> Si cette présomption est écartée, le premier mari est réputé être le père.
 
-[^art_257-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
-[^art_257-2]: Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000 (RO 1999 1118; FF 1996 I 1).
+[^art_257-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
+[^art_257-2]: Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1<sup>er</sup> janv. 2000 ([RO **1999** 1118](https://fedlex.data.admin.ch/eli/oc/1999/149); [FF **1996** I 1](https://fedlex.data.admin.ch/eli/fga/1996/1_1_1_1)).
 
 ###### D. Action des père et mère
 
@@ -2974,7 +3006,7 @@ Lorsqu’un bien est en copropriété, un époux peut, à la dissolution du rég
 
 <sup>3</sup> Le délai d’une année pour intenter l’action commence à courir au plus tôt lorsque le père ou la mère a appris le décès ou l’incapacité de discernement du mari.
 
-[^art_258-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
+[^art_258-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
 ###### E. Mariage des père et mère
 
@@ -2991,11 +3023,11 @@ Lorsqu’un bien est en copropriété, un époux peut, à la dissolution du rég
 
 <sup>3</sup> Les dispositions sur la contestation de la reconnaissance sont applicables par analogie.
 
-[^art_259-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
+[^art_259-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
-##### Chapitre III: <br>De la reconnaissance et du jugement de paternité[^chapitre_iii_de_la_reconnaissance_et_du_-1]
+##### Chapitre III: De la reconnaissance et du jugement de paternité**[^chapitre_iii_de_la_reconnaissance_et_du_-1]**
 
-[^chapitre_iii_de_la_reconnaissance_et_du_-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
+[^chapitre_iii_de_la_reconnaissance_et_du_-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
 ###### A. Reconnaissance
 
@@ -3009,8 +3041,8 @@ Lorsqu’un bien est en copropriété, un époux peut, à la dissolution du rég
 
 <sup>3</sup> La reconnaissance a lieu par déclaration devant l’officier de l’état civil ou par testament ou, lorsqu’une action en constatation de paternité est pendante, devant le juge.
 
-[^art_260-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
-[^art_260-2]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^art_260-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
+[^art_260-2]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)).
 
 ###### II. Action en contestation
 
@@ -3024,7 +3056,7 @@ Lorsqu’un bien est en copropriété, un époux peut, à la dissolution du rég
 
 <sup>3</sup> L’action est intentée contre l’auteur de la reconnaissance et contre l’enfant lorsque ceux-ci ne l’intentent pas eux-mêmes.
 
-[^art_260a-1]: Introduit par le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
+[^art_260a-1]: Introduit par le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
 ###### 2. Moyen
 
@@ -3034,7 +3066,7 @@ Lorsqu’un bien est en copropriété, un époux peut, à la dissolution du rég
 
 <sup>2</sup> Toutefois, la mère et l’enfant n’ont à fournir cette preuve que si l’auteur de la reconnaissance rend vraisemblable qu’il a cohabité avec la mère à l’époque de la conception.
 
-[^art_260b-1]: Introduit par le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
+[^art_260b-1]: Introduit par le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
 ###### 3. Délai
 
@@ -3046,7 +3078,7 @@ Lorsqu’un bien est en copropriété, un époux peut, à la dissolution du rég
 
 <sup>3</sup> L’action peut être intentée après l’expiration du délai lorsque de justes motifs rendent le retard excusable.
 
-[^art_260c-1]: Introduit par le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
+[^art_260c-1]: Introduit par le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
 ###### B. Action en paternité
 
@@ -3060,7 +3092,7 @@ Lorsqu’un bien est en copropriété, un époux peut, à la dissolution du rég
 
 <sup>3</sup> Lorsque le père est décédé, le juge informe l’épouse que l’action a été intentée afin qu’elle puisse sauvegarder ses intérêts.
 
-[^art_261-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
+[^art_261-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
 ###### II. Présomption
 
@@ -3072,7 +3104,7 @@ Lorsqu’un bien est en copropriété, un époux peut, à la dissolution du rég
 
 <sup>3</sup> La présomption cesse lorsque le défendeur prouve que sa paternité est exclue ou moins vraisemblable que celle d’un tiers.
 
-[^art_262-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
+[^art_262-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
 ###### III. Délai
 
@@ -3087,9 +3119,9 @@ Lorsqu’un bien est en copropriété, un époux peut, à la dissolution du rég
 
 <sup>3</sup> L’action peut être intentée après l’expiration du délai lorsque de justes motifs rendent le retard excusable.
 
-[^art_263-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
+[^art_263-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
-##### Chapitre IV:[^chapitre_iv_de_l_adoption-1] De l’adoption
+##### Chapitre IV:**[^chapitre_iv_de_l_adoption-1]** De l’adoption
 
 [^chapitre_iv_de_l_adoption-1]: Anciennement chap. III.
 
@@ -3103,7 +3135,7 @@ Lorsqu’un bien est en copropriété, un époux peut, à la dissolution du rég
 
 <sup>2</sup> Une adoption n’est possible que si le ou les adoptants, vu leur âge et leur situation personnelle, paraissent à même de prendre l’enfant en charge jusqu’à sa majorité.
 
-[^art_264-1]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
+[^art_264-1]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1<sup>er</sup> janv. 2018 ([RO **2017** 3699](https://fedlex.data.admin.ch/eli/oc/2017/425); [FF **2015** 835](https://fedlex.data.admin.ch/eli/fga/2015/94)).
 
 ###### II. Adoption conjointe
 
@@ -3113,7 +3145,7 @@ Lorsqu’un bien est en copropriété, un époux peut, à la dissolution du rég
 
 <sup>2</sup> Des exceptions à la condition de l’âge minimal sont possibles si le bien de l’enfant le commande. Les époux doivent motiver la demande de dérogation.
 
-[^art_264a-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972 (RO 1972 2873; FF 1971 I 1222). Nouvelle teneur selon le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
+[^art_264a-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972 ([RO **1972** 2873](https://fedlex.data.admin.ch/eli/oc/1972/2819_2873_2653); [FF **1971** I 1222](https://fedlex.data.admin.ch/eli/fga/1971/1_1200_1222_85)). Nouvelle teneur selon le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1<sup>er</sup> janv. 2018 ([RO **2017** 3699](https://fedlex.data.admin.ch/eli/oc/2017/425); [FF **2015** 835](https://fedlex.data.admin.ch/eli/fga/2015/94)).
 
 ###### III. Adoption par une personne seule
 
@@ -3125,9 +3157,9 @@ Lorsqu’un bien est en copropriété, un époux peut, à la dissolution du rég
 
 <sup>3</sup> Une personne âgée de 28 ans révolus qui est liée à une autre par un partenariat enregistré peut adopter un enfant seule lorsque son partenaire est devenu incapable de discernement de manière durable ou qu’il est absent depuis plus de deux ans sans résidence connue.
 
-<sup>4</sup> Des exceptions à la condition de l’âge minimal sont possibles si le bien de l’enfant le commande. L’adoptant doit motiver la demande de dérogation.
+<sup>4</sup> Des exceptions à la condition de l’âge minimal sont possibles si le bien de l’enfant le commande.L’adoptant doit motiver la demande de dérogation.
 
-[^art_264b-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972 (RO 1972 2873; FF 1971 I 1222). Nouvelle teneur selon le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
+[^art_264b-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972 ([RO **1972** 2873](https://fedlex.data.admin.ch/eli/oc/1972/2819_2873_2653); [FF **1971** I 1222](https://fedlex.data.admin.ch/eli/fga/1971/1_1200_1222_85)). Nouvelle teneur selon le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1<sup>er</sup> janv. 2018 ([RO **2017** 3699](https://fedlex.data.admin.ch/eli/oc/2017/425); [FF **2015** 835](https://fedlex.data.admin.ch/eli/fga/2015/94)).
 
 ###### IV. Adoption de l’enfant du conjoint ou du partenaire
 
@@ -3143,7 +3175,7 @@ Lorsqu’un bien est en copropriété, un époux peut, à la dissolution du rég
 
 <sup>3</sup> Les personnes qui mènent de fait une vie de couple ne doivent être ni mariées ni liées par un partenariat enregistré.
 
-[^art_264c-1]: Introduit par le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
+[^art_264c-1]: Introduit par le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1<sup>er</sup> janv. 2018 ([RO **2017** 3699](https://fedlex.data.admin.ch/eli/oc/2017/425); [FF **2015** 835](https://fedlex.data.admin.ch/eli/fga/2015/94)).
 
 ###### V. Différence d’âge
 
@@ -3153,7 +3185,7 @@ Lorsqu’un bien est en copropriété, un époux peut, à la dissolution du rég
 
 <sup>2</sup> Des exceptions sont possibles si le bien de l’enfant le commande. Le ou les adoptants doivent motiver la demande de dérogation.
 
-[^art_264d-1]: Introduit par le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
+[^art_264d-1]: Introduit par le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1<sup>er</sup> janv. 2018 ([RO **2017** 3699](https://fedlex.data.admin.ch/eli/oc/2017/425); [FF **2015** 835](https://fedlex.data.admin.ch/eli/fga/2015/94)).
 
 ###### VI. Consentement de l’enfant et de l’autorité de protection de l’enfant
 
@@ -3163,9 +3195,11 @@ Lorsqu’un bien est en copropriété, un époux peut, à la dissolution du rég
 
 <sup>2</sup> Lorsque l’enfant est sous tutelle ou curatelle, le consentement de l’autorité de protection de l’enfant est requis, même s’il est capable de discernement.
 
-[^art_265-1]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
+[^art_265-1]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1<sup>er</sup> janv. 2018 ([RO **2017** 3699](https://fedlex.data.admin.ch/eli/oc/2017/425); [FF **2015** 835](https://fedlex.data.admin.ch/eli/fga/2015/94)).
 
-###### VII. Consentement des parents
+###### VII. Consentement des parents[^vii_consentement_des_parents-1]
+
+[^vii_consentement_des_parents-1]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1<sup>er</sup> janv. 2018 ([RO **2017** 3699](https://fedlex.data.admin.ch/eli/oc/2017/425); [FF **2015** 835](https://fedlex.data.admin.ch/eli/fga/2015/94)).
 
 ###### 1. Forme
 
@@ -3177,8 +3211,8 @@ Lorsqu’un bien est en copropriété, un époux peut, à la dissolution du rég
 
 <sup>3</sup> Il est valable, même s’il ne nomme pas le ou les adoptants ou si ces derniers ne sont pas encore désignés.[^art_265a-2]
 
-[^art_265a-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avr. 1973 (RO 1972 2873; FF 1971 I 1222).
-[^art_265a-2]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
+[^art_265a-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1<sup>er</sup> avr. 1973 ([RO **1972** 2873](https://fedlex.data.admin.ch/eli/oc/1972/2819_2873_2653); [FF **1971** I 1222](https://fedlex.data.admin.ch/eli/fga/1971/1_1200_1222_85)).
+[^art_265a-2]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1<sup>er</sup> janv. 2018 ([RO **2017** 3699](https://fedlex.data.admin.ch/eli/oc/2017/425); [FF **2015** 835](https://fedlex.data.admin.ch/eli/fga/2015/94)).
 
 ###### 2. Moment
 
@@ -3190,7 +3224,7 @@ Lorsqu’un bien est en copropriété, un époux peut, à la dissolution du rég
 
 <sup>3</sup> S’il est renouvelé après avoir été révoqué, il est définitif.
 
-[^art_265b-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avr. 1973 (RO 1972 2873; FF 1971 I 1222).
+[^art_265b-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1<sup>er</sup> avr. 1973 ([RO **1972** 2873](https://fedlex.data.admin.ch/eli/oc/1972/2819_2873_2653); [FF **1971** I 1222](https://fedlex.data.admin.ch/eli/fga/1971/1_1200_1222_85)).
 
 ###### 3. Renoncement au consentement
 
@@ -3200,7 +3234,7 @@ Lorsqu’un bien est en copropriété, un époux peut, à la dissolution du rég
 
 Il peut être fait abstraction du consentement d’un des parents lorsqu’il est inconnu, absent depuis longtemps sans résidence connue ou incapable de discernement de manière durable.
 
-[^art_265c-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972 (RO 1972 2873; FF 1971 I 1222). Nouvelle teneur selon le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
+[^art_265c-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972 ([RO **1972** 2873](https://fedlex.data.admin.ch/eli/oc/1972/2819_2873_2653); [FF **1971** I 1222](https://fedlex.data.admin.ch/eli/fga/1971/1_1200_1222_85)). Nouvelle teneur selon le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1<sup>er</sup> janv. 2018 ([RO **2017** 3699](https://fedlex.data.admin.ch/eli/oc/2017/425); [FF **2015** 835](https://fedlex.data.admin.ch/eli/fga/2015/94)).
 
 ###### b. Décision
 
@@ -3210,11 +3244,11 @@ Il peut être fait abstraction du consentement d’un des parents lorsqu’il es
 
 <sup>2</sup> Dans les autres cas, c’est au moment de l’adoption qu’une décision sera prise à ce sujet.
 
-<sup>3</sup> …[^art_265d-3]
+<sup>3</sup> ...[^art_265d-3]
 
-[^art_265d-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avr. 1973 (RO 1972 2873; FF 1971 I 1222).
-[^art_265d-2]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
-[^art_265d-3]: Abrogé par le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), avec effet au 1er janv. 2018 (RO 2017 3699; FF 2015 835).
+[^art_265d-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1<sup>er</sup> avr. 1973 ([RO **1972** 2873](https://fedlex.data.admin.ch/eli/oc/1972/2819_2873_2653); [FF **1971** I 1222](https://fedlex.data.admin.ch/eli/fga/1971/1_1200_1222_85)).
+[^art_265d-2]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1<sup>er</sup> janv. 2018 ([RO **2017** 3699](https://fedlex.data.admin.ch/eli/oc/2017/425); [FF **2015** 835](https://fedlex.data.admin.ch/eli/fga/2015/94)).
+[^art_265d-3]: Abrogé par le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), avec effet au 1<sup>er</sup> janv. 2018 ([RO **2017** 3699](https://fedlex.data.admin.ch/eli/oc/2017/425); [FF **2015** 835](https://fedlex.data.admin.ch/eli/fga/2015/94)).
 
 ###### B. Adoption de majeurs
 
@@ -3228,7 +3262,7 @@ Il peut être fait abstraction du consentement d’un des parents lorsqu’il es
 
 <sup>2</sup> Au surplus, les dispositions sur l’adoption de mineurs s’appliquent par analogie, à l’exception de celle sur le consentement des parents.
 
-[^art_266-1]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
+[^art_266-1]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1<sup>er</sup> janv. 2018 ([RO **2017** 3699](https://fedlex.data.admin.ch/eli/oc/2017/425); [FF **2015** 835](https://fedlex.data.admin.ch/eli/fga/2015/94)).
 
 ###### C. Effets
 
@@ -3246,7 +3280,7 @@ Il peut être fait abstraction du consentement d’un des parents lorsqu’il es
 - 2. est lié par un partenariat enregistré;
 - 3. mène de fait une vie de couple.
 
-[^art_267-1]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
+[^art_267-1]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1<sup>er</sup> janv. 2018 ([RO **2017** 3699](https://fedlex.data.admin.ch/eli/oc/2017/425); [FF **2015** 835](https://fedlex.data.admin.ch/eli/fga/2015/94)).
 
 ###### II. Nom
 
@@ -3260,7 +3294,7 @@ Il peut être fait abstraction du consentement d’un des parents lorsqu’il es
 
 <sup>4</sup> Le changement de nom d’une personne majeure qui fait l’objet d’une demande d’adoption n’affecte en rien le nom porté par des personnes tierces lorsque celui-ci dérive du nom précédemment porté par la personne majeure, sauf si lesdites personnes acceptent expressément un changement de nom.
 
-[^art_267a-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972 (RO 1972 2873; FF 1971 I 1222). Nouvelle teneur selon le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
+[^art_267a-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972 ([RO **1972** 2873](https://fedlex.data.admin.ch/eli/oc/1972/2819_2873_2653); [FF **1971** I 1222](https://fedlex.data.admin.ch/eli/fga/1971/1_1200_1222_85)). Nouvelle teneur selon le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1<sup>er</sup> janv. 2018 ([RO **2017** 3699](https://fedlex.data.admin.ch/eli/oc/2017/425); [FF **2015** 835](https://fedlex.data.admin.ch/eli/fga/2015/94)).
 
 ###### III. Droit de cité
 
@@ -3268,7 +3302,7 @@ Il peut être fait abstraction du consentement d’un des parents lorsqu’il es
 
 Le droit de cité de l’enfant mineur est déterminé par les dispositions relatives aux effets de la filiation.
 
-[^art_267b-1]: Introduit par le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
+[^art_267b-1]: Introduit par le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1<sup>er</sup> janv. 2018 ([RO **2017** 3699](https://fedlex.data.admin.ch/eli/oc/2017/425); [FF **2015** 835](https://fedlex.data.admin.ch/eli/fga/2015/94)).
 
 ###### D. Procédure
 
@@ -3286,11 +3320,11 @@ Le droit de cité de l’enfant mineur est déterminé par les dispositions rela
 
 <sup>5</sup> La décision d’adoption contient toutes les indications nécessaires à l’inscription au registre de l’état civil du prénom, du nom de famille et du droit de cité de la personne adoptée.[^art_268-5]
 
-[^art_268-1]: Nouvelle teneur selon le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avr. 1973 (RO 1972 2873; FF 1971 I 1222).
-[^art_268-2]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
-[^art_268-3]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
-[^art_268-4]: Introduit par le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
-[^art_268-5]: Introduit par le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
+[^art_268-1]: Nouvelle teneur selon le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1<sup>er</sup> avr. 1973 ([RO **1972** 2873](https://fedlex.data.admin.ch/eli/oc/1972/2819_2873_2653); [FF **1971** I 1222](https://fedlex.data.admin.ch/eli/fga/1971/1_1200_1222_85)).
+[^art_268-2]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1<sup>er</sup> janv. 2018 ([RO **2017** 3699](https://fedlex.data.admin.ch/eli/oc/2017/425); [FF **2015** 835](https://fedlex.data.admin.ch/eli/fga/2015/94)).
+[^art_268-3]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1<sup>er</sup> janv. 2018 ([RO **2017** 3699](https://fedlex.data.admin.ch/eli/oc/2017/425); [FF **2015** 835](https://fedlex.data.admin.ch/eli/fga/2015/94)).
+[^art_268-4]: Introduit par le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1<sup>er</sup> janv. 2018 ([RO **2017** 3699](https://fedlex.data.admin.ch/eli/oc/2017/425); [FF **2015** 835](https://fedlex.data.admin.ch/eli/fga/2015/94)).
+[^art_268-5]: Introduit par le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1<sup>er</sup> janv. 2018 ([RO **2017** 3699](https://fedlex.data.admin.ch/eli/oc/2017/425); [FF **2015** 835](https://fedlex.data.admin.ch/eli/fga/2015/94)).
 
 ###### II. Enquête
 
@@ -3300,15 +3334,15 @@ Le droit de cité de l’enfant mineur est déterminé par les dispositions rela
 
 <sup>2</sup> L’enquête doit porter notamment sur la personnalité et la santé du ou des adoptants et de l’enfant, leurs relations, l’aptitude du ou des adoptants à éduquer l’enfant, leur situation économique, leurs mobiles et les conditions familiales, ainsi que sur l’évolution du lien nourricier.[^art_268a-2]
 
-<sup>3</sup> …[^art_268a-3]
+<sup>3</sup> ...[^art_268a-3]
 
-[^art_268a-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avr. 1973 (RO 1972 2873; FF 1971 I 1222).
-[^art_268a-2]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
-[^art_268a-3]: Abrogé par le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), avec effet au 1er janv. 2018 (RO 2017 3699; FF 2015 835).
+[^art_268a-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1<sup>er</sup> avr. 1973 ([RO **1972** 2873](https://fedlex.data.admin.ch/eli/oc/1972/2819_2873_2653); [FF **1971** I 1222](https://fedlex.data.admin.ch/eli/fga/1971/1_1200_1222_85)).
+[^art_268a-2]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1<sup>er</sup> janv. 2018 ([RO **2017** 3699](https://fedlex.data.admin.ch/eli/oc/2017/425); [FF **2015** 835](https://fedlex.data.admin.ch/eli/fga/2015/94)).
+[^art_268a-3]: Abrogé par le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), avec effet au 1<sup>er</sup> janv. 2018 ([RO **2017** 3699](https://fedlex.data.admin.ch/eli/oc/2017/425); [FF **2015** 835](https://fedlex.data.admin.ch/eli/fga/2015/94)).
 
 ###### III. Droit de l’enfant d’être entendu
 
-###### Art. 268*a*bis[^art_268abis-1]
+###### Art. 268*a*<sup>bis </sup>[^art_268abis-1]
 
 <sup>1</sup> L’enfant est entendu personnellement et de manière appropriée par l’autorité cantonale compétente pour la procédure d’adoption ou par un tiers nommé à cet effet, pour autant que son âge ou d’autres justes motifs ne s’y opposent pas.
 
@@ -3316,11 +3350,11 @@ Le droit de cité de l’enfant mineur est déterminé par les dispositions rela
 
 <sup>3</sup> L’enfant capable de discernement peut recourir contre le refus de l’entendre.
 
-[^art_268abis-1]: Introduit par le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
+[^art_268abis-1]: Introduit par le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1<sup>er</sup> janv. 2018 ([RO **2017** 3699](https://fedlex.data.admin.ch/eli/oc/2017/425); [FF **2015** 835](https://fedlex.data.admin.ch/eli/fga/2015/94)).
 
 ###### IV. Représentation de l’enfant
 
-###### Art. 268*a*ter[^art_268ater-1]
+###### Art. 268*a*<sup>ter </sup>[^art_268ater-1]
 
 <sup>1</sup> L’autorité cantonale compétente pour la procédure d’adoption ordonne, si nécessaire, la représentation de l’enfant et désigne une personne expérimentée dans le domaine de l’assistance et en matière juridique.
 
@@ -3328,11 +3362,11 @@ Le droit de cité de l’enfant mineur est déterminé par les dispositions rela
 
 <sup>3</sup> L’enfant capable de discernement peut recourir contre le refus de désigner un représentant.
 
-[^art_268ater-1]: Introduit par le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
+[^art_268ater-1]: Introduit par le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1<sup>er</sup> janv. 2018 ([RO **2017** 3699](https://fedlex.data.admin.ch/eli/oc/2017/425); [FF **2015** 835](https://fedlex.data.admin.ch/eli/fga/2015/94)).
 
 ###### V. Prise en considération de l’opinion de membres de la parenté
 
-###### Art. 268*a*quater[^art_268aquater-1]
+###### Art. 268*a*<sup>quater </sup>[^art_268aquater-1]
 
 <sup>1</sup> Lorsque le ou les adoptants ont des descendants, leur opinion doit être prise en considération.
 
@@ -3344,9 +3378,9 @@ Le droit de cité de l’enfant mineur est déterminé par les dispositions rela
 
 <sup>3</sup> La décision d’adoption doit être autant que possible communiquée à ces personnes.
 
-[^art_268aquater-1]: Introduit par le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
+[^art_268aquater-1]: Introduit par le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1<sup>er</sup> janv. 2018 ([RO **2017** 3699](https://fedlex.data.admin.ch/eli/oc/2017/425); [FF **2015** 835](https://fedlex.data.admin.ch/eli/fga/2015/94)).
 
-###### Dbis. Secret de l’adoption
+###### D<sup>bis</sup>. Secret de l’adoption
 
 ###### Art. 268*b*[^art_268b-1]
 
@@ -3356,9 +3390,9 @@ Le droit de cité de l’enfant mineur est déterminé par les dispositions rela
 
 <sup>3</sup> Lorsque l’enfant adopté est devenu majeur, les informations permettant de l’identifier peuvent être révélées aux parents biologiques et à leurs descendants directs s’il y a consenti.
 
-[^art_268b-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972 (RO 1972 2873; FF 1971 I 1222). Nouvelle teneur selon le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
+[^art_268b-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972 ([RO **1972** 2873](https://fedlex.data.admin.ch/eli/oc/1972/2819_2873_2653); [FF **1971** I 1222](https://fedlex.data.admin.ch/eli/fga/1971/1_1200_1222_85)). Nouvelle teneur selon le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1<sup>er</sup> janv. 2018 ([RO **2017** 3699](https://fedlex.data.admin.ch/eli/oc/2017/425); [FF **2015** 835](https://fedlex.data.admin.ch/eli/fga/2015/94)).
 
-###### Dter. Informations sur l’adoption, les parents biologiques et leurs descendants
+###### D<sup>ter</sup>. Informations sur l’adoption, les parents biologiques et leurs descendants
 
 ###### Art. 268*c*[^art_268c-1]
 
@@ -3368,9 +3402,9 @@ Le droit de cité de l’enfant mineur est déterminé par les dispositions rela
 
 <sup>3</sup> L’enfant devenu majeur peut exiger en tout temps de connaître l’identité de ses parents biologiques et les autres informations les concernant. En outre, il peut demander des informations concernant les descendants directs des parents biologiques si lesdits descendants sont majeurs et y ont consenti.
 
-[^art_268c-1]: Introduit par l’annexe ch. 2 de la LF du 22 juin 2001 relative à la Conv. de La Haye sur l’adoption et aux mesures de protection de l’enfant en cas d’adoption internationale (RO 2002 3988; FF 1999 5129). Nouvelle teneur selon le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
+[^art_268c-1]: Introduit par l’annexe ch. 2 de la LF du 22 juin 2001 relative à la Conv. de La Haye sur l’adoption et aux mesures de protection de l’enfant en cas d’adoption internationale ([RO **2002** 3988](https://fedlex.data.admin.ch/eli/oc/2002/639); [FF **1999** 5129](https://fedlex.data.admin.ch/eli/fga/1999/1_5795_5129_4799)). Nouvelle teneur selon le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1<sup>er</sup> janv. 2018 ([RO **2017** 3699](https://fedlex.data.admin.ch/eli/oc/2017/425); [FF **2015** 835](https://fedlex.data.admin.ch/eli/fga/2015/94)).
 
-###### Dquater. Service cantonal d’information et services de recherche
+###### D<sup>quater</sup>. Service cantonal d’information et services de recherche
 
 ###### Art. 268*d*[^art_268d-1]
 
@@ -3382,9 +3416,9 @@ Le droit de cité de l’enfant mineur est déterminé par les dispositions rela
 
 <sup>4</sup> Les cantons désignent un service qui conseille, à leur demande, les parents biologiques, leurs descendants directs et l’enfant.
 
-[^art_268d-1]: Introduit par le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
+[^art_268d-1]: Introduit par le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1<sup>er</sup> janv. 2018 ([RO **2017** 3699](https://fedlex.data.admin.ch/eli/oc/2017/425); [FF **2015** 835](https://fedlex.data.admin.ch/eli/fga/2015/94)).
 
-###### Dquinquies. Relations personnelles avec les parents biologiques
+###### D<sup>quinquies</sup>. Relations personnelles avec les parents biologiques
 
 ###### Art. 268*e*[^art_268e-1]
 
@@ -3394,7 +3428,7 @@ Le droit de cité de l’enfant mineur est déterminé par les dispositions rela
 
 <sup>3</sup> L’enfant peut refuser en tout temps le contact avec ses parents biologiques. En outre, les parents adoptifs n’ont pas le droit de fournir des informations aux parents biologiques contre son gré.
 
-[^art_268e-1]: Introduit par le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
+[^art_268e-1]: Introduit par le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1<sup>er</sup> janv. 2018 ([RO **2017** 3699](https://fedlex.data.admin.ch/eli/oc/2017/425); [FF **2015** 835](https://fedlex.data.admin.ch/eli/fga/2015/94)).
 
 ###### E. Action en annulation
 
@@ -3408,7 +3442,7 @@ Le droit de cité de l’enfant mineur est déterminé par les dispositions rela
 
 <sup>2</sup> Ce droit n’appartient toutefois pas aux parents s’ils peuvent recourir au Tribunal fédéral contre la décision.
 
-[^art_269-1]: Nouvelle teneur selon le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avr. 1973 (RO 1972 2873; FF 1971 I 1222).
+[^art_269-1]: Nouvelle teneur selon le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1<sup>er</sup> avr. 1973 ([RO **1972** 2873](https://fedlex.data.admin.ch/eli/oc/1972/2819_2873_2653); [FF **1971** I 1222](https://fedlex.data.admin.ch/eli/fga/1971/1_1200_1222_85)).
 
 ###### 2. Autres vices
 
@@ -3418,7 +3452,7 @@ Le droit de cité de l’enfant mineur est déterminé par les dispositions rela
 
 <sup>2</sup> L’action est toutefois exclue, si le vice a entre-temps été écarté ou s’il ne concerne que des prescriptions de procédure.
 
-[^art_269a-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avr. 1973 (RO 1972 2873; FF 1971 I 1222).
+[^art_269a-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1<sup>er</sup> avr. 1973 ([RO **1972** 2873](https://fedlex.data.admin.ch/eli/oc/1972/2819_2873_2653); [FF **1971** I 1222](https://fedlex.data.admin.ch/eli/fga/1971/1_1200_1222_85)).
 
 ###### II. Délai
 
@@ -3426,7 +3460,7 @@ Le droit de cité de l’enfant mineur est déterminé par les dispositions rela
 
 L’action doit être intentée dans les six mois à compter du jour où le motif en a été découvert et, dans tous les cas, dans les deux ans depuis l’adoption.
 
-[^art_269b-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avr. 1973 (RO 1972 2873; FF 1971 I 1222).
+[^art_269b-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1<sup>er</sup> avr. 1973 ([RO **1972** 2873](https://fedlex.data.admin.ch/eli/oc/1972/2819_2873_2653); [FF **1971** I 1222](https://fedlex.data.admin.ch/eli/fga/1971/1_1200_1222_85)).
 
 ###### F. Activité d’intermédiaire en vue d’adoption
 
@@ -3438,19 +3472,19 @@ L’action doit être intentée dans les six mois à compter du jour où le moti
 
 <sup>3</sup> Le Conseil fédéral édicte les dispositions d’exécution; il règle en outre, s’agissant des conditions d’autorisation et de la surveillance, la collaboration avec les autorités cantonales compétentes en matière de placement d’enfants en vue d’adoption.
 
-<sup>4</sup> …[^art_269c-3]
+<sup>4</sup> ...[^art_269c-3]
 
-[^art_269c-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972 (RO 1972 2873; FF 1971 I 1222). Nouvelle teneur selon l’annexe ch. 2 de la LF du 22 juin 2001 relative à la Conv. de La Haye sur l’adoption et aux mesures de protection de l’enfant en cas d’adoption internationale, en vigueur depuis le 1er janv. 2003 (RO 2002 3988; FF 1999 5129).
-[^art_269c-2]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
-[^art_269c-3]: Abrogé par l’annexe ch. 15 de la LF du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+[^art_269c-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972 ([RO **1972** 2873](https://fedlex.data.admin.ch/eli/oc/1972/2819_2873_2653); [FF **1971** I 1222](https://fedlex.data.admin.ch/eli/fga/1971/1_1200_1222_85)). Nouvelle teneur selon l’annexe ch. 2 de la LF du 22 juin 2001 relative à la Conv. de La Haye sur l’adoption et aux mesures de protection de l’enfant en cas d’adoption internationale, en vigueur depuis le 1<sup>er</sup> janv. 2003 ([RO **2002** 3988](https://fedlex.data.admin.ch/eli/oc/2002/639); [FF **1999** 5129](https://fedlex.data.admin.ch/eli/fga/1999/1_5795_5129_4799)).
+[^art_269c-2]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)).
+[^art_269c-3]: Abrogé par l’annexe ch. 15 de la LF du 17 juin 2005 sur le TAF, avec effet au 1<sup>er</sup> janv. 2007 ([RO **2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352); [FF **2001** 4000](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
-#### Titre huitième: Des effets de la filiation[^titre_huitième_des_effets_de_la_filiatio-1]
+#### Titre huitième: Des effets de la filiation**[^titre_huitième_des_effets_de_la_filiatio-1]**
 
-[^titre_huitième_des_effets_de_la_filiatio-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
+[^titre_huitième_des_effets_de_la_filiatio-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
-##### Chapitre I: <br>De la communauté entre les père et mère et les enfants[^chapitre_i_de_la_communauté_entre_les_pè-1]
+##### Chapitre I: De la communauté entre les père et mère et les enfants**[^chapitre_i_de_la_communauté_entre_les_pè-1]**
 
-[^chapitre_i_de_la_communauté_entre_les_pè-1]: Introduit par le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
+[^chapitre_i_de_la_communauté_entre_les_pè-1]: Introduit par le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
 ###### A. Nom
 
@@ -3464,7 +3498,7 @@ L’action doit être intentée dans les six mois à compter du jour où le moti
 
 <sup>3</sup> L’enfant de conjoints qui portent un nom de famille commun acquiert ce nom.
 
-[^art_270-1]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2011 (Nom et droit de cité), en vigueur depuis le 1er janv. 2013 (RO 2012 2569; FF 2009 6843 6851).
+[^art_270-1]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2011 (Nom et droit de cité), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2012** 2569](https://fedlex.data.admin.ch/eli/oc/2012/309); [FF **2009** 6843](https://fedlex.data.admin.ch/eli/fga/2009/1347)[6851](https://fedlex.data.admin.ch/eli/fga/2009/1349)).
 
 ###### II. Enfant dont la mère n’est pas mariée avec le père
 
@@ -3478,7 +3512,7 @@ L’action doit être intentée dans les six mois à compter du jour où le moti
 
 <sup>4</sup> Les changements d’attribution de l’autorité parentale n’ont pas d’effet sur le nom. Les dispositions relatives au changement de nom sont réservées.
 
-[^art_270a-1]: Introduit par le ch. I de la LF du 30 sept. 2011 (Nom et droit de cité; RO 2012 2569; FF 2009 6843 6851). Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2014 357; FF 2011 8315).
+[^art_270a-1]: Introduit par le ch. I de la LF du 30 sept. 2011 (Nom et droit de cité; [RO **2012** 2569](https://fedlex.data.admin.ch/eli/oc/2012/309); [FF **2009** 6843](https://fedlex.data.admin.ch/eli/fga/2009/1347)[6851](https://fedlex.data.admin.ch/eli/fga/2009/1349)). Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1<sup>er</sup> juil. 2014 ([RO **2014** 357](https://fedlex.data.admin.ch/eli/oc/2014/53); [FF **2011** 8315](https://fedlex.data.admin.ch/eli/fga/2011/1580)).
 
 ###### III. Consentement de l’enfant
 
@@ -3486,7 +3520,7 @@ L’action doit être intentée dans les six mois à compter du jour où le moti
 
 Si l’enfant a douze ans révolus, il n’est plus possible de changer son nom sans son consentement.
 
-[^art_270b-1]: Introduit par le ch. I de la LF du 30 sept. 2011 (Nom et droit de cité), en vigueur depuis le 1er janv. 2013 (RO 2012 2569; FF 2009 6843 6851).
+[^art_270b-1]: Introduit par le ch. I de la LF du 30 sept. 2011 (Nom et droit de cité), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2012** 2569](https://fedlex.data.admin.ch/eli/oc/2012/309); [FF **2009** 6843](https://fedlex.data.admin.ch/eli/fga/2009/1347)[6851](https://fedlex.data.admin.ch/eli/fga/2009/1349)).
 
 ###### B. Droit de cité
 
@@ -3496,7 +3530,7 @@ Si l’enfant a douze ans révolus, il n’est plus possible de changer son nom 
 
 <sup>2</sup> L’enfant mineur qui prend le nom de l’autre parent acquiert en lieu et place de son droit de cité cantonal et communal antérieur celui de ce parent.
 
-[^art_271-1]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2011 (Nom et droit de cité), en vigueur depuis le 1er janv. 2013 (RO 2012 2569; FF 2009 6843 6851).
+[^art_271-1]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2011 (Nom et droit de cité), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2012** 2569](https://fedlex.data.admin.ch/eli/oc/2012/309); [FF **2009** 6843](https://fedlex.data.admin.ch/eli/fga/2009/1347)[6851](https://fedlex.data.admin.ch/eli/fga/2009/1349)).
 
 ###### C. Devoirs réciproques
 
@@ -3504,7 +3538,7 @@ Si l’enfant a douze ans révolus, il n’est plus possible de changer son nom 
 
 Les père et mère et l’enfant se doivent mutuellement l’aide, les égards et le respect qu’exige l’intérêt de la famille.
 
-[^art_272-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
+[^art_272-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
 ###### D. Relations personnelles
 
@@ -3520,7 +3554,7 @@ Les père et mère et l’enfant se doivent mutuellement l’aide, les égards e
 
 <sup>3</sup> Le père ou la mère peut exiger que son droit d’entretenir des relations personnelles avec l’enfant soit réglé.
 
-[^art_273-1]: Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000 (RO 1999 1118; FF 1996 I 1).
+[^art_273-1]: Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1<sup>er</sup> janv. 2000 ([RO **1999** 1118](https://fedlex.data.admin.ch/eli/oc/1999/149); [FF **1996** I 1](https://fedlex.data.admin.ch/eli/fga/1996/1_1_1_1)).
 
 ###### 2. Limites
 
@@ -3532,7 +3566,7 @@ Les père et mère et l’enfant se doivent mutuellement l’aide, les égards e
 
 <sup>3</sup> Si les père et mère ont consenti à l’adoption de leur enfant ou s’il peut être fait abstraction de leur consentement, le droit aux relations personnelles cesse lorsque l’enfant est placé en vue d’une adoption.
 
-[^art_274-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
+[^art_274-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
 ###### II. Tiers
 
@@ -3542,7 +3576,7 @@ Les père et mère et l’enfant se doivent mutuellement l’aide, les égards e
 
 <sup>2</sup> Les limites du droit aux relations personnelles des père et mère sont applicables par analogie.
 
-[^art_274a-1]: Introduit par le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
+[^art_274a-1]: Introduit par le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
 ###### III. For et compétence
 
@@ -3554,8 +3588,8 @@ Les père et mère et l’enfant se doivent mutuellement l’aide, les égards e
 
 <sup>3</sup> Si des mesures concernant le droit du père et de la mère n’ont pas encore été prises, les relations personnelles ne peuvent être entretenues contre la volonté de la personne qui a l’autorité parentale ou à qui la garde de l’enfant est confiée.
 
-[^art_275-1]: Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000 (RO 1999 1118; FF 1996 I 1).
-[^art_275-2]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2014 357; FF 2011 8315).
+[^art_275-1]: Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1<sup>er</sup> janv. 2000 ([RO **1999** 1118](https://fedlex.data.admin.ch/eli/oc/1999/149); [FF **1996** I 1](https://fedlex.data.admin.ch/eli/fga/1996/1_1_1_1)).
+[^art_275-2]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1<sup>er</sup> juil. 2014 ([RO **2014** 357](https://fedlex.data.admin.ch/eli/oc/2014/53); [FF **2011** 8315](https://fedlex.data.admin.ch/eli/fga/2011/1580)).
 
 ###### E. Information et renseignements
 
@@ -3567,15 +3601,17 @@ Les père et mère et l’enfant se doivent mutuellement l’aide, les égards e
 
 <sup>3</sup> Les dispositions limitant le droit aux relations personnelles avec l’enfant et la compétence en la matière s’appliquent par analogie.
 
-[^art_275a-1]: Introduit par le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000 (RO 1999 1118; FF 1996 I 1).
+[^art_275a-1]: Introduit par le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1<sup>er</sup> janv. 2000 ([RO **1999** 1118](https://fedlex.data.admin.ch/eli/oc/1999/149); [FF **1996** I 1](https://fedlex.data.admin.ch/eli/fga/1996/1_1_1_1)).
 
-##### Chapitre II: De l’obligation d’entretien des père et mère[^chapitre_ii_de_l_obligation_d_entretien_-1]
+##### Chapitre II: De l’obligation d’entretien des père et mère**[^chapitre_ii_de_l_obligation_d_entretien_-1]**
 
-[^chapitre_ii_de_l_obligation_d_entretien_-1]: Introduit par le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
+[^chapitre_ii_de_l_obligation_d_entretien_-1]: Introduit par le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
 ###### A. En général
 
-###### I. Objet et étendue
+###### I. Objet et étendue[^i_objet_et_étendue-1]
+
+[^i_objet_et_étendue-1]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1<sup>er</sup> janv. 2017 ([RO **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [FF **2014** 511](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
 ###### Art. 276[^art_276-1]
 
@@ -3585,9 +3621,9 @@ Les père et mère et l’enfant se doivent mutuellement l’aide, les égards e
 
 <sup>3</sup> Les père et mère sont déliés de leur obligation d’entretien dans la mesure où l’on peut attendre de l’enfant qu’il subvienne à son entretien par le produit de son travail ou par ses autres ressources.
 
-[^art_276-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
-[^art_276-2]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
-[^art_276-3]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
+[^art_276-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
+[^art_276-2]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1<sup>er</sup> janv. 2017 ([RO **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [FF **2014** 511](https://fedlex.data.admin.ch/eli/fga/2014/98)).
+[^art_276-3]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1<sup>er</sup> janv. 2017 ([RO **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [FF **2014** 511](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
 ###### II. Priorité de l’obligation d’entretien à l’égard de l’enfant mineur
 
@@ -3597,7 +3633,7 @@ Les père et mère et l’enfant se doivent mutuellement l’aide, les égards e
 
 <sup>2</sup> Dans des cas dûment motivés, le juge peut déroger à cette règle, en particulier pour éviter de porter préjudice à l’enfant majeur qui a droit à une contribution d’entretien.
 
-[^art_276a-1]: Introduit par le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
+[^art_276a-1]: Introduit par le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1<sup>er</sup> janv. 2017 ([RO **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [FF **2014** 511](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
 ###### B. Durée
 
@@ -3607,8 +3643,8 @@ Les père et mère et l’enfant se doivent mutuellement l’aide, les égards e
 
 <sup>2</sup> Si, à sa majorité, l’enfant n’a pas encore de formation appropriée, les père et mère doivent, dans la mesure où les circonstances permettent de l’exiger d’eux, subvenir à son entretien jusqu’à ce qu’il ait acquis une telle formation, pour autant qu’elle soit achevée dans les délais normaux.[^art_277-2]
 
-[^art_277-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
-[^art_277-2]: Nouvelle teneur selon le ch. I 1de la LF du 7 oct. 1994, en vigueur depuis le 1er janv. 1996 (RO 1995 1126; FF 1993 I 1093).
+[^art_277-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
+[^art_277-2]: Nouvelle teneur selon le ch. I 1de la LF du 7 oct. 1994, en vigueur depuis le 1<sup>er</sup> janv. 1996 ([RO **1995** 1126](https://fedlex.data.admin.ch/eli/oc/1995/1126_1126_1126); [FF **1993** I 1093](https://fedlex.data.admin.ch/eli/fga/1993/1_1169_1093_921)).
 
 ###### C. Parents mariés
 
@@ -3618,26 +3654,28 @@ Les père et mère et l’enfant se doivent mutuellement l’aide, les égards e
 
 <sup>2</sup> Chaque époux est tenu d’assister son conjoint de façon appropriée dans l’accomplissement de son obligation d’entretien envers les enfants nés avant le mariage.
 
-[^art_278-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
+[^art_278-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
 ###### D. Action
 
-###### I. Qualité pour agir
+###### I. Qualité pour agir[^i_qualité_pour_agir-1]
+
+[^i_qualité_pour_agir-1]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 24 mars 2000 sur les fors, en vigueur depuis le 1<sup>er</sup> janv. 2001 ([RO **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); FF **1999** 2591).
 
 ###### Art. 279[^art_279-1]
 
 <sup>1</sup> L’enfant peut agir contre son père et sa mère, ou contre les deux ensemble, afin de leur réclamer l’entretien pour l’avenir et pour l’année qui précède l’ouverture de l’action.
 
-<sup>2</sup> et 3 …[^art_279-2]
+<sup>2</sup> et <sup>3</sup> ...[^art_279-2]
 
-[^art_279-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
-[^art_279-2]: Abrogés par l’annexe ch. 2 de la LF du 24 mars 2000 sur les fors, avec effet au 1er janv. 2001 (RO 2000 2355; FF 1999 2591).
+[^art_279-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
+[^art_279-2]: Abrogés par l’annexe ch. 2 de la LF du 24 mars 2000 sur les fors, avec effet au 1<sup>er</sup> janv. 2001 ([RO **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); FF **1999** 2591).
 
-###### II. et III …
+###### II. et III ...
 
 ###### Art. 280 à 284[^art_280-1]
 
-[^art_280-1]: Abrogés par l’annexe 1 ch. II 3 du CPC du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^art_280-1]: Abrogés par l’annexe 1 ch. II 3 du CPC du 19 déc. 2008, avec effet au 1<sup>er</sup> janv. 2011 ([RO **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6841](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 
 ###### IV. Détermination de la contribution d’entretien
 
@@ -3651,7 +3689,7 @@ Les père et mère et l’enfant se doivent mutuellement l’aide, les égards e
 
 <sup>3</sup> Elle doit être versée d’avance. Le juge fixe les échéances de paiement.
 
-[^art_285-1]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
+[^art_285-1]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1<sup>er</sup> janv. 2017 ([RO **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [FF **2014** 511](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
 ###### 2. Autres prestations destinées à l’entretien de l’enfant
 
@@ -3663,11 +3701,13 @@ Les père et mère et l’enfant se doivent mutuellement l’aide, les égards e
 
 <sup>3</sup> Les rentes d’assurances sociales ou les autres prestations destinées à l’entretien de l’enfant qui reviennent par la suite au père ou à la mère en raison de son âge ou de son invalidité et en remplacement du revenu d’une activité doivent être versées à l’enfant; le montant de la contribution d’entretien versée jusqu’alors est réduit d’office en conséquence.
 
-[^art_285a-1]: Introduit par le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
+[^art_285a-1]: Introduit par le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1<sup>er</sup> janv. 2017 ([RO **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [FF **2014** 511](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
 ###### V. Faits nouveaux
 
-###### 1. En général
+###### 1. En général[^1_en_général-1]
+
+[^1_en_général-1]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1<sup>er</sup> janv. 2017 ([RO **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [FF **2014** 511](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
 ###### Art. 286[^art_286-1]
 
@@ -3677,8 +3717,8 @@ Les père et mère et l’enfant se doivent mutuellement l’aide, les égards e
 
 <sup>3</sup> Le juge peut contraindre les parents à verser une contribution spéciale lorsque des besoins extraordinaires imprévus de l’enfant le requièrent.[^art_286-2]
 
-[^art_286-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
-[^art_286-2]: Introduit par le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000 (RO 1999 1118; FF 1996 I 1).
+[^art_286-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
+[^art_286-2]: Introduit par le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1<sup>er</sup> janv. 2000 ([RO **1999** 1118](https://fedlex.data.admin.ch/eli/oc/1999/149); [FF **1996** I 1](https://fedlex.data.admin.ch/eli/fga/1996/1_1_1_1)).
 
 ###### 2. Situations de déficit
 
@@ -3690,7 +3730,7 @@ Les père et mère et l’enfant se doivent mutuellement l’aide, les égards e
 
 <sup>3</sup> Elle passe avec tous les droits qui lui sont rattachés à l’autre parent ou à la collectivité publique, lorsque ce parent ou la collectivité publique ont assumé la part manquante de l’entretien convenable.
 
-[^art_286a-1]: Introduit par le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
+[^art_286a-1]: Introduit par le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1<sup>er</sup> janv. 2017 ([RO **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [FF **2014** 511](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
 ###### E. Convention concernant l’obligation d’entretien
 
@@ -3704,7 +3744,7 @@ Les père et mère et l’enfant se doivent mutuellement l’aide, les égards e
 
 <sup>3</sup> Si la convention est conclue dans une procédure judiciaire, le juge est compétent pour l’approbation.
 
-[^art_287-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
+[^art_287-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
 ###### II. Contenu de la convention relative aux contributions d’entretien
 
@@ -3717,9 +3757,11 @@ La convention qui fixe les contributions d’entretien indique:
 - c. le montant nécessaire pour assurer l’entretien convenable de chaque enfant;
 - d. si et dans quelle mesure les contributions doivent être adaptées aux variations du coût de la vie.
 
-[^art_287a-1]: Introduit par le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
+[^art_287a-1]: Introduit par le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1<sup>er</sup> janv. 2017 ([RO **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [FF **2014** 511](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
-###### III. Indemnité unique
+###### III. Indemnité unique[^iii_indemnité_unique-1]
+
+[^iii_indemnité_unique-1]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1<sup>er</sup> janv. 2017 ([RO **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [FF **2014** 511](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
 ###### Art. 288[^art_288-1]
 
@@ -3730,7 +3772,7 @@ La convention qui fixe les contributions d’entretien indique:
 - 1. lorsqu’elle a été approuvée par l’autorité de protection de l’enfant ou, si elle a été conclue dans une procédure judiciaire, par le juge, et
 - 2. lorsque l’indemnité a été versée à l’office qu’ils ont désigné.
 
-[^art_288-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
+[^art_288-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
 ###### F. Paiement
 
@@ -3742,8 +3784,8 @@ La convention qui fixe les contributions d’entretien indique:
 
 <sup>2</sup> La prétention à la contribution d’entretien passe avec tous les droits qui lui sont rattachés à la collectivité publique lorsque celle-ci assume l’entretien de l’enfant.
 
-[^art_289-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
-[^art_289-2]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
+[^art_289-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
+[^art_289-2]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1<sup>er</sup> janv. 2017 ([RO **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [FF **2014** 511](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
 ###### II. Exécution
 
@@ -3755,7 +3797,7 @@ La convention qui fixe les contributions d’entretien indique:
 
 <sup>2</sup> Le Conseil fédéral définit les prestations d’aide au recouvrement.
 
-[^art_290-1]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
+[^art_290-1]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1<sup>er</sup> janv. 2017 ([RO **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [FF **2014** 511](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
 ###### 2. Avis aux débiteurs
 
@@ -3763,7 +3805,7 @@ La convention qui fixe les contributions d’entretien indique:
 
 Lorsque les père et mère négligent de prendre soin de l’enfant, le juge peut prescrire à leurs débiteurs d’opérer tout ou partie de leurs paiements entre les mains du représentant légal de l’enfant.
 
-[^art_291-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
+[^art_291-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
 ###### III. Sûretés
 
@@ -3771,7 +3813,7 @@ Lorsque les père et mère négligent de prendre soin de l’enfant, le juge peu
 
 Lorsque les père et mère persistent à négliger leur obligation d’entretien ou qu’il y a lieu d’admettre qu’ils se préparent à fuir, dilapident leur fortune ou la font disparaître, le juge peut les astreindre à fournir des sûretés appropriées pour les contributions d’entretien futures.
 
-[^art_292-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
+[^art_292-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
 ###### G. Droit public
 
@@ -3781,7 +3823,7 @@ Lorsque les père et mère persistent à négliger leur obligation d’entretien
 
 <sup>2</sup> Le droit public règle en outre le versement d’avances pour l’entretien de l’enfant lorsque les père et mère ne satisfont pas à leur obligation d’entretien.
 
-[^art_293-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
+[^art_293-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
 ###### H. Parents nourriciers
 
@@ -3791,7 +3833,7 @@ Lorsque les père et mère persistent à négliger leur obligation d’entretien
 
 <sup>2</sup> La gratuité est présumée lorsqu’il s’agit d’enfants de proches parents ou d’enfants accueillis en vue de leur adoption.
 
-[^art_294-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
+[^art_294-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
 ###### J. Droits de la mère non mariée
 
@@ -3807,12 +3849,12 @@ Lorsque les père et mère persistent à négliger leur obligation d’entretien
 
 <sup>3</sup> Dans la mesure où les circonstances le justifient, les prestations de tiers auxquelles la mère a droit en vertu de la loi ou d’un contrat sont imputées sur ces indemnités.
 
-[^art_295-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
-[^art_295-2]: Nouvelle teneur selon l’annexe 1 ch. II 3 du CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^art_295-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
+[^art_295-2]: Nouvelle teneur selon l’annexe 1 ch. II 3 du CPC du 19 déc. 2008, en vigueur depuis le 1<sup>er</sup> janv. 2011 ([RO **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6841](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 
-##### Chapitre III: De l’autorité parentale[^chapitre_iii_de_l_autorité_parentale-1]
+##### Chapitre III: De l’autorité parentale**[^chapitre_iii_de_l_autorité_parentale-1]**
 
-[^chapitre_iii_de_l_autorité_parentale-1]: Introduit par le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
+[^chapitre_iii_de_l_autorité_parentale-1]: Introduit par le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
 ###### A. En général
 
@@ -3824,9 +3866,9 @@ Lorsque les père et mère persistent à négliger leur obligation d’entretien
 
 <sup>3</sup> Les parents mineurs ou sous curatelle de portée générale n’ont pas l’autorité parentale. Celle-ci revient aux parents lorsqu’ils deviennent majeurs. Lorsque la curatelle de portée générale est levée, l’autorité de protection de l’enfant statue sur l’attribution de l’autorité parentale selon le bien de l’enfant.
 
-[^art_296-1]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2014 357; FF 2011 8315).
+[^art_296-1]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1<sup>er</sup> juil. 2014 ([RO **2014** 357](https://fedlex.data.admin.ch/eli/oc/2014/53); [FF **2011** 8315](https://fedlex.data.admin.ch/eli/fga/2011/1580)).
 
-###### Abis. Décès d’un parent
+###### A<sup>bis</sup>. Décès d’un parent
 
 ###### Art. 297[^art_297-1]
 
@@ -3834,9 +3876,9 @@ Lorsque les père et mère persistent à négliger leur obligation d’entretien
 
 <sup>2</sup> En cas de décès du parent qui a l’exercice exclusif de l’autorité parentale, l’autorité de protection de l’enfant attribue l’autorité parentale au parent survivant ou nomme un tuteur selon le bien de l’enfant.
 
-[^art_297-1]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2014 357; FF 2011 8315).
+[^art_297-1]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1<sup>er</sup> juil. 2014 ([RO **2014** 357](https://fedlex.data.admin.ch/eli/oc/2014/53); [FF **2011** 8315](https://fedlex.data.admin.ch/eli/fga/2011/1580)).
 
-###### Ater. Divorce et autres procédures matrimoniales
+###### A<sup>ter</sup>. Divorce et autres procédures matrimoniales
 
 ###### Art. 298[^art_298-1]
 
@@ -3850,11 +3892,11 @@ Lorsque les père et mère persistent à négliger leur obligation d’entretien
 
 <sup>3</sup> Il invite l’autorité de protection de l’enfant à nommer un tuteur si aucun des deux parents n’est apte à assumer l’exercice de l’autorité parentale.
 
-[^art_298-1]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2014 357; FF 2011 8315).
-[^art_298-2]: Introduit par le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
-[^art_298-3]: Introduit par le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
+[^art_298-1]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1<sup>er</sup> juil. 2014 ([RO **2014** 357](https://fedlex.data.admin.ch/eli/oc/2014/53); [FF **2011** 8315](https://fedlex.data.admin.ch/eli/fga/2011/1580)).
+[^art_298-2]: Introduit par le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1<sup>er</sup> janv. 2017 ([RO **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [FF **2014** 511](https://fedlex.data.admin.ch/eli/fga/2014/98)).
+[^art_298-3]: Introduit par le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1<sup>er</sup> janv. 2017 ([RO **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [FF **2014** 511](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
-###### Aquater. Reconnaissance et jugement de paternité
+###### A<sup>quater</sup>. Reconnaissance et jugement de paternité
 
 ###### I. Déclaration commune des parents
 
@@ -3873,7 +3915,7 @@ Lorsque les père et mère persistent à négliger leur obligation d’entretien
 
 <sup>5</sup> Jusqu’au dépôt de la déclaration, l’enfant est soumis à l’autorité parentale exclusive de la mère.
 
-[^art_298a-1]: Introduit par le ch. I 4 de la LF du 26 juin 1998 (RO 1999 1118; FF 1996 I 1). Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2014 357; FF 2011 8315).
+[^art_298a-1]: Introduit par le ch. I 4 de la LF du 26 juin 1998 ([RO **1999** 1118](https://fedlex.data.admin.ch/eli/oc/1999/149); [FF **1996** I 1](https://fedlex.data.admin.ch/eli/fga/1996/1_1_1_1)). Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1<sup>er</sup> juil. 2014 ([RO **2014** 357](https://fedlex.data.admin.ch/eli/oc/2014/53); [FF **2011** 8315](https://fedlex.data.admin.ch/eli/fga/2011/1580)).
 
 ###### II. Décision de l’autorité de protection de l’enfant
 
@@ -3891,10 +3933,10 @@ Lorsque les père et mère persistent à négliger leur obligation d’entretien
 
 <sup>4</sup> Si la mère est mineure ou sous curatelle de portée générale, l’autorité de protection de l’enfant attribue l’autorité parentale au père ou nomme un tuteur selon le bien de l’enfant.
 
-[^art_298b-1]: Introduit par le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2014 357; FF 2011 8315).
-[^art_298b-2]: Nouvelle teneur de la phrase selon le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
-[^art_298b-3]: Introduit par le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
-[^art_298b-4]: Introduit par le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
+[^art_298b-1]: Introduit par le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1<sup>er</sup> juil. 2014 ([RO **2014** 357](https://fedlex.data.admin.ch/eli/oc/2014/53); [FF **2011** 8315](https://fedlex.data.admin.ch/eli/fga/2011/1580)).
+[^art_298b-2]: Nouvelle teneur de la phrase selon le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1<sup>er</sup> janv. 2017 ([RO **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [FF **2014** 511](https://fedlex.data.admin.ch/eli/fga/2014/98)).
+[^art_298b-3]: Introduit par le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1<sup>er</sup> janv. 2017 ([RO **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [FF **2014** 511](https://fedlex.data.admin.ch/eli/fga/2014/98)).
+[^art_298b-4]: Introduit par le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1<sup>er</sup> janv. 2017 ([RO **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [FF **2014** 511](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
 ###### III. Action en paternité
 
@@ -3902,7 +3944,7 @@ Lorsque les père et mère persistent à négliger leur obligation d’entretien
 
 Lorsqu’un jugement constatant la paternité a été rendu, le juge prononce l’autorité parentale conjointe à moins que le bien de l’enfant ne commande que la mère reste seule détentrice de l’autorité parentale ou que celle-ci soit attribuée exclusivement au père.
 
-[^art_298c-1]: Introduit par le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2014 357; FF 2011 8315).
+[^art_298c-1]: Introduit par le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1<sup>er</sup> juil. 2014 ([RO **2014** 357](https://fedlex.data.admin.ch/eli/oc/2014/53); [FF **2011** 8315](https://fedlex.data.admin.ch/eli/fga/2011/1580)).
 
 ###### IV. Faits nouveaux
 
@@ -3914,26 +3956,30 @@ Lorsqu’un jugement constatant la paternité a été rendu, le juge prononce l�
 
 <sup>3</sup> L’action en modification de la contribution d’entretien, à intenter devant le juge compétent, est réservée; dans ce cas, le juge modifie au besoin la manière dont l’autorité parentale et les autres points concernant le sort des enfants ont été réglés.[^art_298d-2]
 
-[^art_298d-1]: Introduit par le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2014 357; FF 2011 8315).
-[^art_298d-2]: Introduit par le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
+[^art_298d-1]: Introduit par le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1<sup>er</sup> juil. 2014 ([RO **2014** 357](https://fedlex.data.admin.ch/eli/oc/2014/53); [FF **2011** 8315](https://fedlex.data.admin.ch/eli/fga/2011/1580)).
+[^art_298d-2]: Introduit par le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1<sup>er</sup> janv. 2017 ([RO **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [FF **2014** 511](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
-###### Aquinquies. Faits nouveaux après l’adoption de l’enfant du partenaire en cas de vie de couple de fait
+###### A<sup>quinquies</sup>. Faits nouveaux après l’adoption de l’enfant du partenaire en cas de vie de couple de fait
 
 ###### Art. 298*e*[^art_298e-1]
 
 Si une personne a adopté un enfant alors qu’elle mène de fait une vie de couple avec la mère ou le père de celui-ci et que des faits nouveaux importants surviennent, la disposition sur les faits nouveaux en cas de reconnaissance et de jugement de paternité s’applique par analogie.
 
-[^art_298e-1]: Introduit par le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
+[^art_298e-1]: Introduit par le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1<sup>er</sup> janv. 2018 ([RO **2017** 3699](https://fedlex.data.admin.ch/eli/oc/2017/425); [FF **2015** 835](https://fedlex.data.admin.ch/eli/fga/2015/94)).
 
-###### Asexies. Beaux-parents
+###### A<sup>sexies</sup>. Beaux-parents[^asexies_beaux_parents-1]
+
+[^asexies_beaux_parents-1]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1<sup>er</sup> janv. 2018 ([RO **2017** 3699](https://fedlex.data.admin.ch/eli/oc/2017/425); [FF **2015** 835](https://fedlex.data.admin.ch/eli/fga/2015/94)).
 
 ###### Art. 299[^art_299-1]
 
 Chaque époux est tenu d’assister son conjoint de façon appropriée dans l’exercice de l’autorité parentale à l’égard des enfants de l’autre et de le représenter lorsque les circonstances l’exigent.
 
-[^art_299-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
+[^art_299-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
-###### Asepties. Parents nourriciers
+###### A<sup>septies</sup>. Parents nourriciers[^asepties_parents_nourriciers-1]
+
+[^asepties_parents_nourriciers-1]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1<sup>er</sup> janv. 2018 ([RO **2017** 3699](https://fedlex.data.admin.ch/eli/oc/2017/425); [FF **2015** 835](https://fedlex.data.admin.ch/eli/fga/2015/94)).
 
 ###### Art. 300[^art_300-1]
 
@@ -3941,7 +3987,7 @@ Chaque époux est tenu d’assister son conjoint de façon appropriée dans l’
 
 <sup>2</sup> Les parents nourriciers seront entendus avant toute décision importante.
 
-[^art_300-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
+[^art_300-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
 ###### B. Contenu
 
@@ -3962,8 +4008,8 @@ Chaque époux est tenu d’assister son conjoint de façon appropriée dans l’
 
 <sup>4</sup> Les père et mère choisissent le prénom de l’enfant.
 
-[^art_301-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
-[^art_301-2]: Introduit par le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2014 357; FF 2011 8315).
+[^art_301-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
+[^art_301-2]: Introduit par le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1<sup>er</sup> juil. 2014 ([RO **2014** 357](https://fedlex.data.admin.ch/eli/oc/2014/53); [FF **2011** 8315](https://fedlex.data.admin.ch/eli/fga/2011/1580)).
 
 ###### II. Détermination du lieu de résidence
 
@@ -3982,9 +4028,11 @@ Chaque époux est tenu d’assister son conjoint de façon appropriée dans l’
 
 <sup>5</sup> Si besoin est, les parents s’entendent, dans le respect du bien de l’enfant, pour adapter le régime de l’autorité parentale, la garde, les relations personnelles et la contribution d’entretien. S’ils ne peuvent pas s’entendre, la décision appartient au juge ou à l’autorité de protection de l’enfant.
 
-[^art_301a-1]: Introduit par le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2014 357; FF 2011 8315).
+[^art_301a-1]: Introduit par le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1<sup>er</sup> juil. 2014 ([RO **2014** 357](https://fedlex.data.admin.ch/eli/oc/2014/53); [FF **2011** 8315](https://fedlex.data.admin.ch/eli/fga/2011/1580)).
 
-###### III. Éducation
+###### III. Éducation[^iii_éducation-1]
+
+[^iii_éducation-1]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1<sup>er</sup> juil. 2014 ([RO **2014** 357](https://fedlex.data.admin.ch/eli/oc/2014/53); [FF **2011** 8315](https://fedlex.data.admin.ch/eli/fga/2011/1580)).
 
 ###### Art. 302[^art_302-1]
 
@@ -3994,9 +4042,11 @@ Chaque époux est tenu d’assister son conjoint de façon appropriée dans l’
 
 <sup>3</sup> À cet effet, ils doivent collaborer de façon appropriée avec l’école et, lorsque les circonstances l’exigent, avec les institutions publiques et d’utilité publique de protection de la jeunesse.
 
-[^art_302-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
+[^art_302-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
-###### IV. Éducation religieuse
+###### IV. Éducation religieuse[^iv_éducation_religieuse-1]
+
+[^iv_éducation_religieuse-1]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1<sup>er</sup> juil. 2014 ([RO **2014** 357](https://fedlex.data.admin.ch/eli/oc/2014/53); [FF **2011** 8315](https://fedlex.data.admin.ch/eli/fga/2011/1580)).
 
 ###### Art. 303[^art_303-1]
 
@@ -4006,13 +4056,15 @@ Chaque époux est tenu d’assister son conjoint de façon appropriée dans l’
 
 <sup>3</sup> L’enfant âgé de 16 ans révolus a le droit de choisir lui-même sa confession.
 
-[^art_303-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
+[^art_303-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
 ###### V. Représentation
 
 ###### 1. À l’égard de tiers
 
-###### a. En général
+###### a. En général[^a_en_général-3]
+
+[^a_en_général-3]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1<sup>er</sup> juil. 2014 ([RO **2014** 357](https://fedlex.data.admin.ch/eli/oc/2014/53); [FF **2011** 8315](https://fedlex.data.admin.ch/eli/fga/2011/1580)).
 
 ###### Art. 304[^art_304-1]
 
@@ -4022,11 +4074,13 @@ Chaque époux est tenu d’assister son conjoint de façon appropriée dans l’
 
 <sup>3</sup> Les père et mère ne peuvent procéder à des cautionnements ni créer des fondations ou effectuer des donations au nom de l’enfant, à l’exception des présents d’usage.[^art_304-3]
 
-[^art_304-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
-[^art_304-2]: Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000 (RO 1999 1118; FF 1996 I 1).
-[^art_304-3]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^art_304-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
+[^art_304-2]: Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1<sup>er</sup> janv. 2000 ([RO **1999** 1118](https://fedlex.data.admin.ch/eli/oc/1999/149); [FF **1996** I 1](https://fedlex.data.admin.ch/eli/fga/1996/1_1_1_1)).
+[^art_304-3]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)).
 
-###### b. Statut juridique de l’enfant
+###### b. Statut juridique de l’enfant[^b_statut_juridique_de_l_enfant-1]
+
+[^b_statut_juridique_de_l_enfant-1]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)).
 
 ###### Art. 305[^art_305-1]
 
@@ -4034,8 +4088,8 @@ Chaque époux est tenu d’assister son conjoint de façon appropriée dans l’
 
 <sup>2</sup> L’enfant qui s’oblige est tenu sur ses propres biens, sans égard aux droits d’administration et de jouissance des père et mère.
 
-[^art_305-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
-[^art_305-2]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^art_305-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
+[^art_305-2]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)).
 
 ###### 2. À l’égard de la famille
 
@@ -4047,9 +4101,9 @@ Chaque époux est tenu d’assister son conjoint de façon appropriée dans l’
 
 <sup>3</sup> L’existence d’un conflit d’intérêts entraîne de plein droit la fin des pouvoirs des père et mère pour l’affaire en cause.[^art_306-3]
 
-[^art_306-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
-[^art_306-2]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
-[^art_306-3]: Introduit par le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^art_306-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
+[^art_306-2]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)).
+[^art_306-3]: Introduit par le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)).
 
 ###### C. Protection de l’enfant
 
@@ -4063,9 +4117,11 @@ Chaque époux est tenu d’assister son conjoint de façon appropriée dans l’
 
 <sup>3</sup> Elle peut, en particulier, rappeler les père et mère, les parents nourriciers ou l’enfant à leurs devoirs, donner des indications ou instructions relatives au soin, à l’éducation et à la formation de l’enfant, et désigner une personne ou un office qualifiés qui aura un droit de regard et d’information.
 
-[^art_307-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
+[^art_307-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
-###### II. Curatelle
+###### II. Curatelle[^ii_curatelle-1]
+
+[^ii_curatelle-1]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1<sup>er</sup> juil. 2014 ([RO **2014** 357](https://fedlex.data.admin.ch/eli/oc/2014/53); [FF **2011** 8315](https://fedlex.data.admin.ch/eli/fga/2011/1580)).
 
 ###### Art. 308[^art_308-1]
 
@@ -4075,15 +4131,17 @@ Chaque époux est tenu d’assister son conjoint de façon appropriée dans l’
 
 <sup>3</sup> L’autorité parentale peut être limitée en conséquence.
 
-[^art_308-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
-[^art_308-2]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2014 357; FF 2011 8315).
-[^art_308-3]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2014 357; FF 2011 8315).
+[^art_308-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
+[^art_308-2]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1<sup>er</sup> juil. 2014 ([RO **2014** 357](https://fedlex.data.admin.ch/eli/oc/2014/53); [FF **2011** 8315](https://fedlex.data.admin.ch/eli/fga/2011/1580)).
+[^art_308-3]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1<sup>er</sup> juil. 2014 ([RO **2014** 357](https://fedlex.data.admin.ch/eli/oc/2014/53); [FF **2011** 8315](https://fedlex.data.admin.ch/eli/fga/2011/1580)).
 
 ###### Art. 309[^art_309-1]
 
-[^art_309-1]: Abrogé par le ch. I de la LF du 21 juin 2013 (Autorité parentale), avec effet au 1er juil. 2014 (RO 2014 357; FF 2011 8315).
+[^art_309-1]: Abrogé par le ch. I de la LF du 21 juin 2013 (Autorité parentale), avec effet au 1<sup>er</sup> juil. 2014 ([RO **2014** 357](https://fedlex.data.admin.ch/eli/oc/2014/53); [FF **2011** 8315](https://fedlex.data.admin.ch/eli/fga/2011/1580)).
 
-###### III. Retrait du droit de déterminer le lieu de résidence
+###### III. Retrait du droit de déterminer le lieu de résidence[^iii_retrait_du_droit_de_déterminer_le_li-1]
+
+[^iii_retrait_du_droit_de_déterminer_le_li-1]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1<sup>er</sup> juil. 2014 ([RO **2014** 357](https://fedlex.data.admin.ch/eli/oc/2014/53); [FF **2011** 8315](https://fedlex.data.admin.ch/eli/fga/2011/1580)).
 
 ###### Art. 310[^art_310-1]
 
@@ -4093,28 +4151,32 @@ Chaque époux est tenu d’assister son conjoint de façon appropriée dans l’
 
 <sup>3</sup> Lorsqu’un enfant a vécu longtemps chez des parents nourriciers, l’autorité de protection de l’enfant peut interdire aux père et mère de le reprendre s’il existe une menace sérieuse que son développement soit ainsi compromis.
 
-[^art_310-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
+[^art_310-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
 ###### IV. Retrait de l’autorité parentale
 
-###### 1. D’office
+###### 1. D’office[^1_d_office-1]
+
+[^1_d_office-1]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)).
 
 ###### Art. 311[^art_311-1]
 
 <sup>1</sup> Si d’autres mesures de protection de l’enfant sont demeurées sans résultat ou paraissent d’emblée insuffisantes, l’autorité de protection de l’enfant prononce le retrait de l’autorité parentale:[^art_311-2]
 
-- 1. [^art_311-3] lorsque, pour cause d’inexpérience, de maladie, d’infirmité, d’absence, de violence ou d’autres motifs analogues, les père et mère ne sont pas en mesure d’exercer correctement l’autorité parentale;
+- 1.[^art_311-3] lorsque, pour cause d’inexpérience, de maladie, d’infirmité, d’absence, de violence ou d’autres motifs analogues, les père et mère ne sont pas en mesure d’exercer correctement l’autorité parentale;
 - 2. lorsque les père et mère ne se sont pas souciés sérieusement de l’enfant ou qu’ils ont manqué gravement à leurs devoirs envers lui.
 
 <sup>2</sup> Si le père et la mère sont déchus de l’autorité parentale, un tuteur est nommé à l’enfant.
 
 <sup>3</sup> Lorsque le contraire n’a pas été ordonné expressément, les effets du retrait s’étendent aux enfants nés après qu’il a été prononcé.
 
-[^art_311-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
-[^art_311-2]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
-[^art_311-3]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2014 357; FF 2011 8315).
+[^art_311-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
+[^art_311-2]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)).
+[^art_311-3]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1<sup>er</sup> juil. 2014 ([RO **2014** 357](https://fedlex.data.admin.ch/eli/oc/2014/53); [FF **2011** 8315](https://fedlex.data.admin.ch/eli/fga/2011/1580)).
 
-###### 2. Avec le consentement des parents
+###### 2. Avec le consentement des parents[^2_avec_le_consentement_des_parents-1]
+
+[^2_avec_le_consentement_des_parents-1]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)).
 
 ###### Art. 312[^art_312-1]
 
@@ -4123,8 +4185,8 @@ L’autorité de protection de l’enfant prononce le retrait de l’autorité p
 - 1. lorsque les père et mère le demandent pour de justes motifs;
 - 2. lorsqu’ils ont donné leur consentement à l’adoption future de l’enfant par des tiers anonymes.
 
-[^art_312-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
-[^art_312-2]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^art_312-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
+[^art_312-2]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)).
 
 ###### V. Faits nouveaux
 
@@ -4134,7 +4196,7 @@ L’autorité de protection de l’enfant prononce le retrait de l’autorité p
 
 <sup>2</sup> L’autorité parentale ne peut pas être rétablie avant un an à compter du retrait.
 
-[^art_313-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
+[^art_313-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
 ###### VI. Procédure
 
@@ -4148,7 +4210,7 @@ L’autorité de protection de l’enfant prononce le retrait de l’autorité p
 
 <sup>3</sup> Lorsque l’autorité de protection de l’enfant institue une curatelle, elle doit mentionner dans le dispositif de la décision les tâches du curateur et éventuellement les limites apportées à l’exercice de l’autorité parentale.
 
-[^art_314-1]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^art_314-1]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)).
 
 ###### 2. Audition de l’enfant
 
@@ -4160,11 +4222,11 @@ L’autorité de protection de l’enfant prononce le retrait de l’autorité p
 
 <sup>3</sup> L’enfant capable de discernement peut attaquer le refus d’être entendu par voie de recours.
 
-[^art_314a-1]: Introduit par le ch. II de la LF du 6 oct. 1978 (RO 1980 31; FF 1977 III 1). Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^art_314a-1]: Introduit par le ch. II de la LF du 6 oct. 1978 ([RO **1980** 31](https://fedlex.data.admin.ch/eli/oc/1980/31_31_31); [FF **1977** III 1](https://fedlex.data.admin.ch/eli/fga/1977/3_1_1_1)). Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)).
 
 ###### 3. Représentation de l’enfant
 
-###### Art. 314*a*bis[^art_314abis-1]
+###### Art. 314*a*<sup>bis </sup>[^art_314abis-1]
 
 <sup>1</sup> L’autorité de protection de l’enfant ordonne, si nécessaire, la représentation de l’enfant et désigne un curateur expérimenté en matière d’assistance et dans le domaine juridique.
 
@@ -4175,7 +4237,7 @@ L’autorité de protection de l’enfant prononce le retrait de l’autorité p
 
 <sup>3</sup> Le curateur peut faire des propositions et agir en justice.
 
-[^art_314abis-1]: Introduit par le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^art_314abis-1]: Introduit par le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)).
 
 ###### 4. Placement dans une institution fermée ou dans un établissement psychiatrique
 
@@ -4185,7 +4247,7 @@ L’autorité de protection de l’enfant prononce le retrait de l’autorité p
 
 <sup>2</sup> Si l’enfant est capable de discernement, il peut lui-même en appeler au juge contre la décision de placement.
 
-[^art_314b-1]: Introduit par le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^art_314b-1]: Introduit par le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)).
 
 ###### 5. Droit d’aviser l’autorité
 
@@ -4195,8 +4257,8 @@ L’autorité de protection de l’enfant prononce le retrait de l’autorité p
 
 <sup>2</sup> Les personnes soumises au secret professionnel en vertu du code pénal[^art_314c-2] ont elles aussi le droit d’aviser l’autorité lorsque l’intérêt de l’enfant le justifie. Cette disposition ne s’applique pas aux auxiliaires soumis au secret professionnel en vertu du code pénal.
 
-[^art_314c-1]: Introduit par le ch. I de la LF du 15 déc. 2017 (Protection de l’enfant), en vigueur depuis le 1er janv. 2019 (RO 2018 2947; FF 2015 3111).
-[^art_314c-2]: RS 311.0
+[^art_314c-1]: Introduit par le ch. I de la LF du 15 déc. 2017 (Protection de l’enfant), en vigueur depuis le 1<sup>er</sup> janv. 2019 ([RO **2018** 2947](https://fedlex.data.admin.ch/eli/oc/2018/450); [FF **2015** 3111](https://fedlex.data.admin.ch/eli/fga/2015/838)).
+[^art_314c-2]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
 
 ###### 6. Obligation d’aviser l’autorité
 
@@ -4211,8 +4273,8 @@ L’autorité de protection de l’enfant prononce le retrait de l’autorité p
 
 <sup>3</sup> Les cantons peuvent prévoir d’autres obligations d’aviser l’autorité.
 
-[^art_314d-1]: Introduit par le ch. I de la LF du 15 déc. 2017 (Protection de l’enfant), en vigueur depuis le 1er janv. 2019 (RO 2018 2947; FF 2015 3111).
-[^art_314d-2]: RS 311.0
+[^art_314d-1]: Introduit par le ch. I de la LF du 15 déc. 2017 (Protection de l’enfant), en vigueur depuis le 1<sup>er</sup> janv. 2019 ([RO **2018** 2947](https://fedlex.data.admin.ch/eli/oc/2018/450); [FF **2015** 3111](https://fedlex.data.admin.ch/eli/fga/2015/838)).
+[^art_314d-2]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
 
 ###### 7. Collaboration et assistance administrative
 
@@ -4226,13 +4288,15 @@ L’autorité de protection de l’enfant prononce le retrait de l’autorité p
 
 <sup>4</sup> Les autorités administratives et les tribunaux fournissent les documents nécessaires, établissent les rapports officiels et communiquent les informations requises, à moins que des intérêts dignes de protection ne s’y opposent.
 
-[^art_314e-1]: Introduit par le ch. I de la LF du 15 déc. 2017 (Protection de l’enfant), en vigueur depuis le 1er janv. 2019 (RO 2018 2947; FF 2015 3111).
-[^art_314e-2]: RS 311.0
-[^art_314e-3]: RS 935.61
+[^art_314e-1]: Introduit par le ch. I de la LF du 15 déc. 2017 (Protection de l’enfant), en vigueur depuis le 1<sup>er</sup> janv. 2019 ([RO **2018** 2947](https://fedlex.data.admin.ch/eli/oc/2018/450); [FF **2015** 3111](https://fedlex.data.admin.ch/eli/fga/2015/838)).
+[^art_314e-2]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^art_314e-3]: [RS **935.61**](https://fedlex.data.admin.ch/eli/cc/2002/153)
 
 ###### VII. For et compétence
 
-###### 1. En général
+###### 1. En général[^1_en_général-2]
+
+[^1_en_général-2]: Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1<sup>er</sup> janv. 2000 ([RO **1999** 1118](https://fedlex.data.admin.ch/eli/oc/1999/149); [FF **1996** I 1](https://fedlex.data.admin.ch/eli/fga/1996/1_1_1_1)).
 
 ###### Art. 315[^art_315-1]
 
@@ -4242,8 +4306,8 @@ L’autorité de protection de l’enfant prononce le retrait de l’autorité p
 
 <sup>3</sup> Lorsque cette autorité ordonne une mesure de protection de l’enfant, elle en avise l’autorité du domicile.
 
-[^art_315-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
-[^art_315-2]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^art_315-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
+[^art_315-2]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)).
 
 ###### 2. Dans une procédure matrimoniale
 
@@ -4260,9 +4324,9 @@ L’autorité de protection de l’enfant prononce le retrait de l’autorité p
 - 1. poursuivre une procédure de protection de l’enfant introduite avant la procédure judiciaire;
 - 2. prendre les mesures immédiatement nécessaires à la protection de l’enfant lorsqu’il est probable que le juge ne pourra pas les prendre à temps.
 
-[^art_315a-1]: Introduit par le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1). Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000 (RO 1999 1118; FF 1996 I 1).
-[^art_315a-2]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
-[^art_315a-3]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^art_315a-1]: Introduit par le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)). Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1<sup>er</sup> janv. 2000 ([RO **1999** 1118](https://fedlex.data.admin.ch/eli/oc/1999/149); [FF **1996** I 1](https://fedlex.data.admin.ch/eli/fga/1996/1_1_1_1)).
+[^art_315a-2]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)).
+[^art_315a-3]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)).
 
 ###### b. Modification des mesures judiciaires
 
@@ -4276,8 +4340,8 @@ L’autorité de protection de l’enfant prononce le retrait de l’autorité p
 
 <sup>2</sup> Dans les autres cas, l’autorité de protection de l’enfant est compétente.[^art_315b-2]
 
-[^art_315b-1]: Introduit par le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000 (RO 1999 1118; FF 1996 I 1).
-[^art_315b-2]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^art_315b-1]: Introduit par le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1<sup>er</sup> janv. 2000 ([RO **1999** 1118](https://fedlex.data.admin.ch/eli/oc/1999/149); [FF **1996** I 1](https://fedlex.data.admin.ch/eli/fga/1996/1_1_1_1)).
+[^art_315b-2]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)).
 
 ###### VIII. Surveillance des enfants placés chez des parents nourriciers
 
@@ -4289,8 +4353,8 @@ L’autorité de protection de l’enfant prononce le retrait de l’autorité p
 
 <sup>2</sup> Le Conseil fédéral édicte des prescriptions d’exécution.
 
-[^art_316-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
-[^art_316-2]: Introduit par l’annexe ch. 2 de la LF du 22 juin 2001 relative à la Conv. de La Haye sur l’adoption et aux mesures de protection de l’enfant en cas d’adoption internationale, en vigueur depuis le 1er janv. 2003 (RO 2002 3988; FF 1999 5129).
+[^art_316-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
+[^art_316-2]: Introduit par l’annexe ch. 2 de la LF du 22 juin 2001 relative à la Conv. de La Haye sur l’adoption et aux mesures de protection de l’enfant en cas d’adoption internationale, en vigueur depuis le 1<sup>er</sup> janv. 2003 ([RO **2002** 3988](https://fedlex.data.admin.ch/eli/oc/2002/639); [FF **1999** 5129](https://fedlex.data.admin.ch/eli/fga/1999/1_5795_5129_4799)).
 
 ###### IX. Collaboration dans la protection de la jeunesse
 
@@ -4298,11 +4362,11 @@ L’autorité de protection de l’enfant prononce le retrait de l’autorité p
 
 Les cantons assurent, par des dispositions appropriées, une collaboration efficace des autorités et services chargés des mesures de droit civil pour la protection de l’enfance, du droit pénal des mineurs et d’autres formes d’aide à la jeunesse.
 
-[^art_317-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
+[^art_317-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
-##### Chapitre IV: Des biens des enfants[^chapitre_iv_des_biens_des_enfants-1]
+##### Chapitre IV: Des biens des enfants**[^chapitre_iv_des_biens_des_enfants-1]**
 
-[^chapitre_iv_des_biens_des_enfants-1]: Introduit par le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
+[^chapitre_iv_des_biens_des_enfants-1]: Introduit par le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
 ###### A. Administration
 
@@ -4314,9 +4378,9 @@ Les cantons assurent, par des dispositions appropriées, une collaboration effic
 
 <sup>3</sup> Lorsque l’autorité de protection de l’enfant le juge opportun au vu du genre ou de l’importance des biens de l’enfant et de la situation personnelle des père et mère, elle ordonne l’établissement d’un inventaire ou la remise périodique de comptes et de rapports.[^art_318-3]
 
-[^art_318-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
-[^art_318-2]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
-[^art_318-3]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^art_318-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
+[^art_318-2]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)).
+[^art_318-3]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)).
 
 ###### B. Utilisation des revenus
 
@@ -4326,7 +4390,7 @@ Les cantons assurent, par des dispositions appropriées, une collaboration effic
 
 <sup>2</sup> Le surplus passe dans les biens de l’enfant.
 
-[^art_319-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
+[^art_319-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
 ###### C. Prélèvements sur les biens de l’enfant
 
@@ -4336,7 +4400,7 @@ Les cantons assurent, par des dispositions appropriées, une collaboration effic
 
 <sup>2</sup> Lorsque cela est nécessaire pour subvenir à l’entretien, à l’éducation ou à la formation de l’enfant, l’autorité de protection de l’enfant peut permettre aux père et mère de prélever sur les autres biens de l’enfant la contribution qu’elle fixera.
 
-[^art_320-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
+[^art_320-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
 ###### D. Biens libérés
 
@@ -4348,7 +4412,7 @@ Les cantons assurent, par des dispositions appropriées, une collaboration effic
 
 <sup>2</sup> Ces libéralités ne sont soustraites à l’administration des père et mère que si le disposant l’a expressément ordonné lorsqu’il les a faites.
 
-[^art_321-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
+[^art_321-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
 ###### II. Réserve héréditaire
 
@@ -4358,7 +4422,7 @@ Les cantons assurent, par des dispositions appropriées, une collaboration effic
 
 <sup>2</sup> Si le disposant remet l’administration à un tiers, l’autorité de protection de l’enfant peut astreindre celui-ci à présenter périodiquement un rapport et des comptes.
 
-[^art_322-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
+[^art_322-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
 ###### III. Produit du travail, fonds professionnel
 
@@ -4368,7 +4432,7 @@ Les cantons assurent, par des dispositions appropriées, une collaboration effic
 
 <sup>2</sup> Lorsque l’enfant vit en ménage commun avec ses père et mère, ceux-ci peuvent exiger qu’il contribue équitablement à son entretien.
 
-[^art_323-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
+[^art_323-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
 ###### E. Protection des biens de l’enfant
 
@@ -4382,7 +4446,7 @@ Les cantons assurent, par des dispositions appropriées, une collaboration effic
 
 <sup>3</sup> Pour la procédure, le for et la compétence, les dispositions sur la protection de l’enfant sont applicables par analogie.
 
-[^art_324-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
+[^art_324-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
 ###### II. Retrait de l’administration
 
@@ -4394,7 +4458,7 @@ Les cantons assurent, par des dispositions appropriées, une collaboration effic
 
 <sup>3</sup> S’il est à craindre que les revenus des biens de l’enfant ou les montants prélevés sur ces biens ne soient pas utilisés conformément à la loi, l’autorité de protection de l’enfant peut également en confier l’administration à un curateur.
 
-[^art_325-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
+[^art_325-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
 ###### F. Fin de l’administration
 
@@ -4404,7 +4468,7 @@ Les cantons assurent, par des dispositions appropriées, une collaboration effic
 
 Dès que l’autorité parentale ou l’administration des père et mère prend fin, les biens sont remis, selon un décompte final, à l’enfant majeur ou à son représentant légal.
 
-[^art_326-1]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^art_326-1]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)).
 
 ###### II. Responsabilité
 
@@ -4416,11 +4480,11 @@ Dès que l’autorité parentale ou l’administration des père et mère prend 
 
 <sup>3</sup> Ils ne sont tenus à aucune indemnité pour les prélèvements qu’ils étaient en droit de faire pour l’enfant ou pour le ménage.
 
-[^art_327-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
+[^art_327-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
-##### Chapitre V:[^chapitre_v_des_mineurs_sous_tutelle-1] Des mineurs sous tutelle
+##### Chapitre V:**[^chapitre_v_des_mineurs_sous_tutelle-1]** Des mineurs sous tutelle
 
-[^chapitre_v_des_mineurs_sous_tutelle-1]: Introduit par le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^chapitre_v_des_mineurs_sous_tutelle-1]: Introduit par le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)).
 
 ###### A. Principe
 
@@ -4458,8 +4522,8 @@ Le statut juridique de l’enfant sous tutelle est le même que celui de l’enf
 
 <sup>2</sup> L’obligation d’entretien des père et mère et du conjoint ou du partenaire enregistré est réservée.[^art_328-2]
 
-[^art_328-1]: Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000 (RO 1999 1118; FF 1996 I 1).
-[^art_328-2]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+[^art_328-1]: Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1<sup>er</sup> janv. 2000 ([RO **1999** 1118](https://fedlex.data.admin.ch/eli/oc/1999/149); [FF **1996** I 1](https://fedlex.data.admin.ch/eli/fga/1996/1_1_1_1)).
+[^art_328-2]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1<sup>er</sup> janv. 2007 ([RO **2005** 5685](https://fedlex.data.admin.ch/eli/oc/2005/782); [FF **2003** 1192](https://fedlex.data.admin.ch/eli/fga/2003/194)).
 
 ###### B. Demande d’aliments
 
@@ -4473,9 +4537,9 @@ Le statut juridique de l’enfant sous tutelle est le même que celui de l’enf
 
 <sup>3</sup> Les dispositions concernant l’action alimentaire de l’enfant et le transfert de son droit à l’entretien à la collectivité publique sont applicables par analogie.[^art_329-3]
 
-[^art_329-1]: Introduit par le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
-[^art_329-2]: Nouvelle teneur selon le ch. I 2 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
-[^art_329-3]: Nouvelle teneur selon le ch. I 2 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
+[^art_329-1]: Introduit par le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1<sup>er</sup> janv. 2017 ([RO **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [FF **2014** 511](https://fedlex.data.admin.ch/eli/fga/2014/98)).
+[^art_329-2]: Nouvelle teneur selon le ch. I 2 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
+[^art_329-3]: Nouvelle teneur selon le ch. I 2 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
 ###### C. Entretien des enfants trouvés
 
@@ -4495,11 +4559,13 @@ Le statut juridique de l’enfant sous tutelle est le même que celui de l’enf
 
 <sup>2</sup> Cette autorité s’étend sur tous ceux qui font ménage commun en qualité de parents ou d’alliés, ou aux termes d’un contrat individuel de travail en qualité de travailleurs ou dans une qualité analogue.[^art_331-1]
 
-[^art_331-1]: Nouvelle teneur selon le ch. II art. 2 ch. 2 de la LF du 25 juin 1971, en vigueur depuis le 1er janv. 1972 (RO 1971 1461; FF 1967 II 249).
+[^art_331-1]: Nouvelle teneur selon le ch. II art. 2 ch. 2 de la LF du 25 juin 1971, en vigueur depuis le 1<sup>er</sup> janv. 1972 ([RO **1971** 1461](https://fedlex.data.admin.ch/eli/oc/1971/1465_1461_1461); [FF **1967** II 249](https://fedlex.data.admin.ch/eli/fga/1967/2_241_249_177)).
 
 ###### B. Effets
 
-###### I. Ordre intérieur
+###### I. Ordre intérieur[^i_ordre_intérieur-1]
+
+[^i_ordre_intérieur-1]: Dans les textes allemand «Hausordnung und Fürsorge» et italien «ordine interno et cura».
 
 ###### Art. 332
 
@@ -4519,8 +4585,8 @@ Le statut juridique de l’enfant sous tutelle est le même que celui de l’enf
 
 <sup>3</sup> Il s’adresse au besoin à l’autorité compétente pour provoquer les mesures nécessaires.
 
-[^art_333-1]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
-[^art_333-2]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^art_333-1]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)).
+[^art_333-2]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)).
 
 ###### III. Créance des enfants et petits-enfants
 
@@ -4532,11 +4598,11 @@ Le statut juridique de l’enfant sous tutelle est le même que celui de l’enf
 
 <sup>2</sup> En cas de contestation, le juge décide du montant, de la garantie et des modalités du paiement de cette indemnité.
 
-[^art_334-1]: Nouvelle teneur selon le ch. I 1 de la LF du 6 oct. 1972, en vigueur depuis le 15 fév. 1973 (RO 1973 93; FF 1970 I 813, 1971 I 753).
+[^art_334-1]: Nouvelle teneur selon le ch. I 1 de la LF du 6 oct. 1972, en vigueur depuis le 15 fév. 1973 ([RO **1973** 93](https://fedlex.data.admin.ch/eli/oc/1973/93_93_99); [FF **1970** I 813](https://fedlex.data.admin.ch/eli/fga/1970/1_805_813_601), [**1971** I 753](https://fedlex.data.admin.ch/eli/fga/1971/1__753_)).
 
 ###### 2. Réclamation
 
-###### Art. 334bis[^art_334bis-1]
+###### Art. 334<sup>bis </sup>[^art_334bis-1]
 
 <sup>1</sup> L’indemnité équitable due aux enfants ou aux petits-enfants peut être réclamée dès le décès du bénéficiaire des prestations correspondantes.
 
@@ -4544,11 +4610,11 @@ Le statut juridique de l’enfant sous tutelle est le même que celui de l’enf
 
 <sup>3</sup> Elle est imprescriptible, mais elle doit être réclamée au plus tard lors du partage de la succession du débiteur.
 
-[^art_334bis-1]: Introduit par le ch. I 1 de la LF du 6 oct. 1972, en vigueur depuis le 15 fév. 1973 (RO 1973 93; FF 1970 I 813, 1971 I 753).
+[^art_334bis-1]: Introduit par le ch. I 1 de la LF du 6 oct. 1972, en vigueur depuis le 15 fév. 1973 ([RO **1973** 93](https://fedlex.data.admin.ch/eli/oc/1973/93_93_99); [FF **1970** I 813](https://fedlex.data.admin.ch/eli/fga/1970/1_805_813_601), [**1971** I 753](https://fedlex.data.admin.ch/eli/fga/1971/1__753_)).
 
 ##### Chapitre III: Des biens de famille
 
-###### A. Fondations de famille
+###### A**.** Fondations de famille
 
 ###### Art. 335
 
@@ -4684,21 +4750,21 @@ L’indivision cesse:
 
 ###### Art. 349 à 358[^art_349-1]
 
-[^art_349-1]: Abrogés par le ch. I 4 de la LF du 26 juin 1998, avec effet au 1er janv. 2000 (RO 1999 1118; FF 1996 I 1).
-
-### Troisième partie:[^troisième_partie_de_la_protection_de_l_a-1] De la protection de l’adulte
-
-[^troisième_partie_de_la_protection_de_l_a-1]: Nouvelle teneur selon le ch. I 1 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
-
-#### Titre dixième: <br>Des mesures personnelles anticipées et des mesures appliquées de plein droit
-
-##### Chapitre I: Des mesures personnelles anticipées
-
-##### Sous-chapitre I: <br>Du mandat pour cause d’inaptitude
+[^art_349-1]: Abrogés par le ch. I 4 de la LF du 26 juin 1998, avec effet au 1<sup>er</sup> janv. 2000 ([RO **1999** 1118](https://fedlex.data.admin.ch/eli/oc/1999/149); [FF **1996** I 1](https://fedlex.data.admin.ch/eli/fga/1996/1_1_1_1)).
 
 ###### Art. 359[^art_359-1]
 
-[^art_359-1]: Abrogé par le ch. II 21 de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs des cantons par la Confédération, avec effet au 1er fév. 1991 (RO 1991 362; FF 1988 II 1293).
+[^art_359-1]: Abrogé par le ch. II 21 de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs des cantons par la Confédération, avec effet au 1<sup>er</sup> fév. 1991 ([RO **1991** 362](https://fedlex.data.admin.ch/eli/oc/1991/362_362_362); [FF **1988** II 1293](https://fedlex.data.admin.ch/eli/fga/1988/2_1333_1293_1149)).
+
+### Troisième partie:**[^troisième_partie_de_la_protection_de_l_a-1]** De la protection de l’adulte
+
+[^troisième_partie_de_la_protection_de_l_a-1]: Nouvelle teneur selon le ch. I 1 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)).
+
+#### Titre dixième: Des mesures personnelles anticipées et des mesures appliquées de plein droit
+
+##### Chapitre I: Des mesures personnelles anticipées
+
+###### Sous-chapitre I: Du mandat pour cause d’inaptitude
 
 ###### A. Principe
 
@@ -4747,7 +4813,7 @@ L’indivision cesse:
 
 <sup>3</sup> Si le mandataire accepte le mandat, l’autorité de protection de l’adulte le rend attentif aux devoirs découlant des règles du code des obligations[^art_363-1] sur le mandat et lui remet un document qui fait état de ses compétences.
 
-[^art_363-1]: RS 220
+[^art_363-1]: [RS **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
 
 ###### D. Interprétation et complètement
 
@@ -4765,7 +4831,7 @@ Le mandataire peut demander à l’autorité de protection de l’adulte d’int
 
 <sup>3</sup> En cas de conflit d’intérêts, les pouvoirs du mandataire prennent fin de plein droit.
 
-[^art_365-1]: RS 220
+[^art_365-1]: [RS **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
 
 ###### F. Rémunération et frais
 
@@ -4801,7 +4867,7 @@ Le mandataire peut demander à l’autorité de protection de l’adulte d’int
 
 <sup>3</sup> Le mandant est lié par les opérations que le mandataire fait avant d’avoir connaissance de l’extinction de son mandat, comme si le mandat produisait encore ses effets.
 
-##### Sous-chapitre II: Des directives anticipées du patient
+###### Sous-chapitre II: Des directives anticipées du patient
 
 ###### A. Principe
 
@@ -4845,9 +4911,9 @@ Le mandataire peut demander à l’autorité de protection de l’adulte d’int
 
 <sup>2</sup> La disposition régissant l’intervention de l’autorité de protection de l’adulte dans le cadre du mandat pour cause d’inaptitude s’applique par analogie aux directives anticipées.
 
-##### Chapitre II: <br>Des mesures appliquées de plein droit aux personnes incapables de discernement
+##### Chapitre II: Des mesures appliquées de plein droit aux personnes incapables de discernement
 
-##### Sous-chapitre I: <br>De la représentation par le conjoint ou par le partenaire enregistré
+###### Sous-chapitre I: De la représentation par le conjoint ou par le partenaire enregistré
 
 ###### A. Conditions et étendue du pouvoir de représentation
 
@@ -4869,7 +4935,7 @@ Le mandataire peut demander à l’autorité de protection de l’adulte d’int
 
 Les dispositions du code des obligations[^art_375-1] sur le mandat sont applicables par analogie à l’exercice du pouvoir de représentation.
 
-[^art_375-1]: RS 220
+[^art_375-1]: [RS **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
 
 ###### C. Intervention de l’autorité de protection de l’adulte
 
@@ -4879,7 +4945,7 @@ Les dispositions du code des obligations[^art_375-1] sur le mandat sont applicab
 
 <sup>2</sup> Si les intérêts de la personne incapable de discernement sont compromis ou risquent de l’être, l’autorité de protection de l’adulte retire, en tout ou en partie, le pouvoir de représentation au conjoint ou au partenaire enregistré ou institue une curatelle, d’office ou sur requête d’un proche de la personne incapable de discernement.
 
-##### Sous-chapitre II: <br>De la représentation dans le domaine médical
+###### Sous-chapitre II: De la représentation dans le domaine médical
 
 ###### A. Plan de traitement
 
@@ -4937,7 +5003,7 @@ Le traitement des troubles psychiques d’une personne incapable de discernement
 
 <sup>3</sup> Elle agit d’office ou à la demande du médecin ou d’une autre personne proche de la personne incapable de discernement.
 
-##### Sous-chapitre III: <br>De la personne résidant dans un établissement médicosocial
+###### Sous-chapitre III: De la personne résidant dans un établissement médico‑social
 
 ###### A. Contrat d’assistance
 
@@ -5025,7 +5091,7 @@ Les cantons assujettissent les institutions qui accueillent des personnes incapa
 
 ##### Chapitre II: Des curatelles
 
-##### Sous-chapitre I: Dispositions générales
+###### Sous-chapitre I: Dispositions générales
 
 ###### A. Conditions
 
@@ -5060,7 +5126,7 @@ Lorsque l’institution d’une curatelle paraît manifestement disproportionné
 - 2. donner mandat à un tiers d’accomplir des tâches particulières;
 - 3. désigner une personne ou un office qualifiés qui auront un droit de regard et d’information dans certains domaines.
 
-##### Sous-chapitre II: Types de curatelle
+###### Sous-chapitre II: Types de curatelle
 
 ###### A. Curatelle d’accompagnement
 
@@ -5118,7 +5184,7 @@ Les curatelles d’accompagnement, de représentation et de coopération peuvent
 
 <sup>3</sup> La personne concernée est privée de plein droit de l’exercice des droits civils.
 
-##### Sous-chapitre III: De la fin de la curatelle
+###### Sous-chapitre III: De la fin de la curatelle
 
 ###### Art. 399
 
@@ -5126,7 +5192,7 @@ Les curatelles d’accompagnement, de représentation et de coopération peuvent
 
 <sup>2</sup> L’autorité de protection de l’adulte lève la curatelle si elle n’est plus justifiée, d’office ou à la requête de la personne concernée ou de l’un de ses proches.
 
-##### Sous-chapitre IV: Du curateur
+###### Sous-chapitre IV: Du curateur
 
 ###### A. Nomination
 
@@ -5140,7 +5206,7 @@ Les curatelles d’accompagnement, de représentation et de coopération peuvent
 
 <sup>3</sup> L’autorité de protection de l’adulte veille à ce que le curateur reçoive les instructions, les conseils et le soutien dont il a besoin pour accomplir ses tâches.
 
-[^art_400-1]: Nouvelle teneur selon le ch. I de la LF du 29 sept. 2017, en vigueur depuis le 1er janv. 2019 (RO 2018 2801; FF 2017 1661 3011).
+[^art_400-1]: Nouvelle teneur selon le ch. I de la LF du 29 sept. 2017, en vigueur depuis le 1<sup>er</sup> janv. 2019 ([RO **2018** 2801](https://fedlex.data.admin.ch/eli/oc/2018/423); [FF **2017** 1661](https://fedlex.data.admin.ch/eli/fga/2017/381)[3011](https://fedlex.data.admin.ch/eli/fga/2017/652)).
 
 ###### II. Souhaits de la personne concernée ou de ses proches
 
@@ -5178,7 +5244,7 @@ Les curatelles d’accompagnement, de représentation et de coopération peuvent
 
 <sup>3</sup> Les cantons édictent les dispositions d’exécution et règlent la rémunération et le remboursement des frais lorsque les sommes afférentes ne peuvent être prélevées sur les biens de la personne concernée.
 
-##### Sous-chapitre V: De l’exercice de la curatelle
+###### Sous-chapitre V: De l’exercice de la curatelle
 
 ###### A. Entrée en fonction du curateur
 
@@ -5262,7 +5328,7 @@ Le curateur met à la libre disposition de la personne concernée des montants a
 
 <sup>3</sup> Lorsque l’exécution des tâches qui lui sont confiées l’exige, il doit informer des tiers de l’existence d’une curatelle.
 
-[^art_413-1]: RS 220
+[^art_413-1]: [RS **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
 
 ###### H. Faits nouveaux
 
@@ -5270,7 +5336,7 @@ Le curateur met à la libre disposition de la personne concernée des montants a
 
 Le curateur informe sans délai l’autorité de protection de l’adulte des faits nouveaux qui justifient la modification ou la levée de la curatelle.
 
-##### Sous-chapitre VI: <br>Du concours de l’autorité de protection de l’adulte
+###### Sous-chapitre VI: Du concours de l’autorité de protection de l’adulte
 
 ###### A. Examen des comptes et des rapports
 
@@ -5316,19 +5382,19 @@ En cas de justes motifs, l’autorité de protection de l’adulte peut décider
 
 L’acte juridique accompli sans le consentement de l’autorité de protection de l’adulte n’a, à l’égard de la personne concernée, que les effets prévus par le droit des personnes en cas de défaut du consentement du représentant légal.
 
-##### Sous-chapitre VII: <br>De l’intervention de l’autorité de protection de l’adulte
+###### Sous-chapitre VII: De l’intervention de l’autorité de protection de l’adulte
 
 ###### Art. 419
 
 La personne concernée, l’un de ses proches ou toute personne qui a un intérêt juridique peut en appeler à l’autorité de protection de l’adulte contre les actes ou les omissions du curateur, ou ceux du tiers ou de l’office mandatés par l’autorité de protection de l’adulte.
 
-##### Sous-chapitre VIII: De la curatelle confiée à des proches
+###### Sous-chapitre VIII: De la curatelle confiée à des proches
 
 ###### Art. 420
 
 Lorsque la curatelle est confiée au conjoint, au partenaire enregistré, aux père et mère, à un descendant, à un frère ou à une sœur de la personne concernée ou à la personne menant de fait une vie de couple avec elle, l’autorité de protection de l’adulte peut, si les circonstances le justifient, les dispenser en totalité ou en partie de l’obligation de remettre un inventaire, d’établir des rapports et des comptes périodiques et de requérir son consentement pour certains actes.
 
-##### Sous-chapitre IX: De la fin des fonctions du curateur
+###### Sous-chapitre IX: De la fin des fonctions du curateur
 
 ###### A. De plein droit
 
@@ -5538,9 +5604,9 @@ Les règles sur les mesures limitant la liberté de mouvement d’une personne r
 
 <sup>4</sup> Toute requête d’un contrôle judiciaire doit être transmise immédiatement au juge compétent.
 
-#### Titre douzième: <br>De l’organisation de la protection de l’adulte
+#### Titre douzième: De l’organisation de la protection de l’adulte
 
-##### Chapitre I: <br>Des autorités et de la compétence à raison du lieu
+##### Chapitre I: Des autorités et de la compétence à raison du lieu
 
 ###### A. Autorité de protection de l’adulte
 
@@ -5576,7 +5642,7 @@ Les règles sur les mesures limitant la liberté de mouvement d’une personne r
 
 ##### Chapitre II: Procédure
 
-##### Sous-chapitre I: Devant l’autorité de protection de l’adulte
+###### Sous-chapitre I: Devant l’autorité de protection de l’adulte
 
 ###### A. Droit et obligation d’aviser l’autorité
 
@@ -5588,8 +5654,8 @@ Les règles sur les mesures limitant la liberté de mouvement d’une personne r
 
 <sup>3</sup> Les cantons peuvent prévoir d’autres obligations d’aviser l’autorité.[^art_443-2]
 
-[^art_443-1]: Nouvelle teneur selon le ch. I de la LF du 15 déc. 2017 (Protection de l’enfant), en vigueur depuis le 1er janv. 2019 (RO 2018 2947; FF 2015 3111).
-[^art_443-2]: Introduit par le ch. I de la LF du 15 déc. 2017 (Protection de l’enfant), en vigueur depuis le 1er janv. 2019 (RO 2018 2947; FF 2015 3111).
+[^art_443-1]: Nouvelle teneur selon le ch. I de la LF du 15 déc. 2017 (Protection de l’enfant), en vigueur depuis le 1<sup>er</sup> janv. 2019 ([RO **2018** 2947](https://fedlex.data.admin.ch/eli/oc/2018/450); [FF **2015** 3111](https://fedlex.data.admin.ch/eli/fga/2015/838)).
+[^art_443-2]: Introduit par le ch. I de la LF du 15 déc. 2017 (Protection de l’enfant), en vigueur depuis le 1<sup>er</sup> janv. 2019 ([RO **2018** 2947](https://fedlex.data.admin.ch/eli/oc/2018/450); [FF **2015** 3111](https://fedlex.data.admin.ch/eli/fga/2015/838)).
 
 ###### B. Examen de la compétence
 
@@ -5645,7 +5711,7 @@ Les règles sur les mesures limitant la liberté de mouvement d’une personne r
 
 <sup>4</sup> Les autorités administratives et les tribunaux sont tenus de fournir les documents nécessaires, d’établir les rapports officiels et de communiquer les informations requises, à moins que des intérêts dignes de protection ne s’y opposent.
 
-[^art_448-1]: Nouvelle teneur selon le ch. I de la LF du 15 déc. 2017 (Protection de l’enfant), en vigueur depuis le 1er janv. 2019 (RO 2018 2947; FF 2015 3111).
+[^art_448-1]: Nouvelle teneur selon le ch. I de la LF du 15 déc. 2017 (Protection de l’enfant), en vigueur depuis le 1<sup>er</sup> janv. 2019 ([RO **2018** 2947](https://fedlex.data.admin.ch/eli/oc/2018/450); [FF **2015** 3111](https://fedlex.data.admin.ch/eli/fga/2015/838)).
 
 ###### G. Expertise effectuée dans une institution
 
@@ -5678,7 +5744,7 @@ L’autorité de protection de l’adulte communique à l’office de l’état 
 - 1. tout placement d’une personne sous curatelle de portée générale en raison d’une incapacité durable de discernement;
 - 2. tout mandat pour cause d’inaptitude dont fait l’objet une personne devenue durablement incapable de discernement.
 
-##### Sous-chapitre II: Devant l’instance judiciaire de recours
+###### Sous-chapitre II: Devant l’instance judiciaire de recours
 
 ###### A. Objet du recours et qualité pour recourir
 
@@ -5744,13 +5810,13 @@ Le recours est suspensif, à moins que l’autorité de protection de l’adulte
 
 <sup>5</sup> L’instance judiciaire de recours statue en règle générale dans les cinq jours ouvrables suivant le dépôt du recours.
 
-##### Sous-chapitre III: Disposition commune
+###### Sous-chapitre III: Disposition commune
 
 ###### Art. 450*f*
 
 En outre, si les cantons n’en disposent pas autrement, les dispositions de la procédure civile s’appliquent par analogie.
 
-##### Sous-chapitre IV: Exécution
+###### Sous-chapitre IV: Exécution
 
 ###### Art. 450*g*
 
@@ -5760,7 +5826,7 @@ En outre, si les cantons n’en disposent pas autrement, les dispositions de la 
 
 <sup>3</sup> La personne chargée de l’exécution peut, en cas de nécessité, demander le concours de la police. Les mesures de contrainte directes doivent, en règle générale, faire l’objet d’un avertissement.
 
-##### Chapitre III: <br>Du rapport à l’égard des tiers et de l’obligation de collaborer
+##### Chapitre III: Du rapport à l’égard des tiers et de l’obligation de collaborer
 
 ###### A. Secret et information
 
@@ -5812,9 +5878,9 @@ En outre, si les cantons n’en disposent pas autrement, les dispositions de la 
 
 <sup>3</sup> Lorsque la personne a été lésée du fait qu’une mesure à caractère durable a été ordonnée ou exécutée, la prescription de l’action contre le canton ne court pas avant que la mesure n’ait pris fin ou qu’elle n’ait été transférée à un autre canton.
 
-[^art_455-1]: RS 220
-[^art_455-2]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
-[^art_455-3]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
+[^art_455-1]: [RS **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
+[^art_455-2]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1<sup>er</sup> janv. 2020 ([RO **2018** 5343](https://fedlex.data.admin.ch/eli/oc/2018/807); [FF **2014** 221](https://fedlex.data.admin.ch/eli/fga/2014/65)).
+[^art_455-3]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1<sup>er</sup> janv. 2020 ([RO **2018** 5343](https://fedlex.data.admin.ch/eli/oc/2018/807); [FF **2014** 221](https://fedlex.data.admin.ch/eli/fga/2014/65)).
 
 ###### C. Responsabilité selon les règles du mandat
 
@@ -5822,7 +5888,7 @@ En outre, si les cantons n’en disposent pas autrement, les dispositions de la 
 
 La responsabilité du mandataire pour cause d’inaptitude, de l’époux ou du partenaire enregistré de la personne incapable de discernement ou de la personne habilitée à la représenter dans le domaine médical, lorsqu’ils n’agissent pas en qualité de curateurs, se détermine selon les dispositions du code des obligations[^art_456-1] applicables au mandat.
 
-[^art_456-1]: RS 220
+[^art_456-1]: [RS **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
 
 ## Livre troisième: Des successions
 
@@ -5874,13 +5940,15 @@ La responsabilité du mandataire pour cause d’inaptitude, de l’époux ou du 
 
 Parmi les parents, les derniers héritiers sont les grands-parents et leur postérité.
 
-[^art_460-1]: Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
+[^art_460-1]: Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1<sup>er</sup> janv. 1988 ([RO **1986** 122](https://fedlex.data.admin.ch/eli/oc/1986/122_122_122)[153](https://fedlex.data.admin.ch/eli/oc/1986/153_153_153)art. 1; [FF **1979** II 1179](https://fedlex.data.admin.ch/eli/fga/1979/2_1191_1179_1119)).
 
 ###### Art. 461[^art_461-1]
 
-[^art_461-1]: Abrogé par le ch. I 2 de la LF du 25 juin 1976, avec effet au 1er janv. 1978 (RO 1977 237; FF 1974 II 1). Voir toutefois l’art. 12*a* du tit. fin.
+[^art_461-1]: Abrogé par le ch. I 2 de la LF du 25 juin 1976, avec effet au 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)). Voir toutefois l’art. 12*a* du tit. fin.
 
-##### B. Conjoint survivant, partenaire enregistré survivant
+##### B. Conjoint survivant, partenaire enregistré survivant[^b_conjoint_survivant_partenaire_enregist-1]
+
+[^b_conjoint_survivant_partenaire_enregist-1]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1<sup>er</sup> janv. 2007 ([RO **2005** 5685](https://fedlex.data.admin.ch/eli/oc/2005/782); [FF **2003** 1192](https://fedlex.data.admin.ch/eli/fga/2003/194)).
 
 ###### Art. 462[^art_462-1]
 
@@ -5890,18 +5958,18 @@ Le conjoint ou le partenaire enregistré survivant a droit:[^art_462-2]
 - 2. en concours avec le père, la mère ou leur postérité, aux trois quarts;
 - 3. à défaut du père, de la mère ou de leur postérité, à la succession tout entière.
 
-[^art_462-1]: Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
-[^art_462-2]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+[^art_462-1]: Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1<sup>er</sup> janv. 1988 ([RO **1986** 122](https://fedlex.data.admin.ch/eli/oc/1986/122_122_122)[153](https://fedlex.data.admin.ch/eli/oc/1986/153_153_153)art. 1; [FF **1979** II 1179](https://fedlex.data.admin.ch/eli/fga/1979/2_1191_1179_1119)).
+[^art_462-2]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1<sup>er</sup> janv. 2007 ([RO **2005** 5685](https://fedlex.data.admin.ch/eli/oc/2005/782); [FF **2003** 1192](https://fedlex.data.admin.ch/eli/fga/2003/194)).
 
 ###### Art. 463 et 464[^art_463-1]
 
-[^art_463-1]: Abrogés par le ch. I 2 de la LF du 5 oct. 1984, avec effet au 1er janv. 1988 (RO 1986 122; FF 1979 II 1179).
+[^art_463-1]: Abrogés par le ch. I 2 de la LF du 5 oct. 1984, avec effet au 1<sup>er</sup> janv. 1988 ([RO **1986** 122](https://fedlex.data.admin.ch/eli/oc/1986/122_122_122); [FF **1979** II 1179](https://fedlex.data.admin.ch/eli/fga/1979/2_1191_1179_1119)).
 
-##### C. …
+##### C. ...
 
 ###### Art. 465[^art_465-1]
 
-[^art_465-1]: Abrogé par le ch. I 3 de la LF du 30 juin 1972, avec effet au 1er avr. 1973 (RO 1972 2873; FF 1971 I 1222).
+[^art_465-1]: Abrogé par le ch. I 3 de la LF du 30 juin 1972, avec effet au 1<sup>er</sup> avr. 1973 ([RO **1972** 2873](https://fedlex.data.admin.ch/eli/oc/1972/2819_2873_2653); [FF **1971** I 1222](https://fedlex.data.admin.ch/eli/fga/1971/1_1200_1222_85)).
 
 ##### D. Canton et commune
 
@@ -5909,7 +5977,7 @@ Le conjoint ou le partenaire enregistré survivant a droit:[^art_462-2]
 
 À défaut d’héritiers, la succession est dévolue au canton du dernier domicile du défunt ou à la commune désignée par la législation de ce canton.
 
-[^art_466-1]: Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
+[^art_466-1]: Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1<sup>er</sup> janv. 1988 ([RO **1986** 122](https://fedlex.data.admin.ch/eli/oc/1986/122_122_122)[153](https://fedlex.data.admin.ch/eli/oc/1986/153_153_153)art. 1; [FF **1979** II 1179](https://fedlex.data.admin.ch/eli/fga/1979/2_1191_1179_1119)).
 
 #### Titre quatorzième: Des dispositions pour cause de mort
 
@@ -5929,7 +5997,7 @@ Toute personne capable de discernement et âgée de 18 ans révolus a la facult�
 
 <sup>2</sup> Les personnes dont la curatelle s’étend à la conclusion d’un pacte successoral doivent être autorisées par leur représentant légal.
 
-[^art_468-1]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^art_468-1]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)).
 
 ###### C. Dispositions nulles
 
@@ -5953,7 +6021,7 @@ Toute personne capable de discernement et âgée de 18 ans révolus a la facult�
 
 <sup>2</sup> En dehors de ces cas, il peut disposer de toute la succession.
 
-[^art_470-1]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+[^art_470-1]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1<sup>er</sup> janv. 2007 ([RO **2005** 5685](https://fedlex.data.admin.ch/eli/oc/2005/782); [FF **2003** 1192](https://fedlex.data.admin.ch/eli/fga/2003/194)).
 
 ###### II. Réserve
 
@@ -5963,16 +6031,16 @@ La réserve est:
 
 - 1. pour un descendant, des trois quarts de son droit de succession;
 - 2. pour le père ou la mère, de la moitié;
-- 3. [^art_471-2] pour le conjoint ou le partenaire enregistré survivant, de la moitié.
+- 3.[^art_471-2] pour le conjoint ou le partenaire enregistré survivant, de la moitié.
 
-[^art_471-1]: Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
-[^art_471-2]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+[^art_471-1]: Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1<sup>er</sup> janv. 1988 ([RO **1986** 122](https://fedlex.data.admin.ch/eli/oc/1986/122_122_122)[153](https://fedlex.data.admin.ch/eli/oc/1986/153_153_153)art. 1; [FF **1979** II 1179](https://fedlex.data.admin.ch/eli/fga/1979/2_1191_1179_1119)).
+[^art_471-2]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1<sup>er</sup> janv. 2007 ([RO **2005** 5685](https://fedlex.data.admin.ch/eli/oc/2005/782); [FF **2003** 1192](https://fedlex.data.admin.ch/eli/fga/2003/194)).
 
-###### III. …
+###### III. ...
 
 ###### Art. 472[^art_472-1]
 
-[^art_472-1]: Abrogé par le ch. I 2 de la LF du 5 oct. 1984, avec effet au 1er janv. 1988 (RO 1986 122; FF 1979 II 1179).
+[^art_472-1]: Abrogé par le ch. I 2 de la LF du 5 oct. 1984, avec effet au 1<sup>er</sup> janv. 1988 ([RO **1986** 122](https://fedlex.data.admin.ch/eli/oc/1986/122_122_122); [FF **1979** II 1179](https://fedlex.data.admin.ch/eli/fga/1979/2_1191_1179_1119)).
 
 ###### IV. Libéralités en faveur du conjoint survivant
 
@@ -5984,9 +6052,9 @@ La réserve est:
 
 <sup>3</sup> Si le conjoint survivant se remarie, son usufruit cesse de grever pour l’avenir la partie de la succession qui, au décès du testateur, n’aurait pas pu être l’objet du legs d’usufruit selon les règles ordinaires sur les réserves des descendants.[^art_473-3]
 
-[^art_473-1]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 2001, en vigueur depuis le 1er mars 2002 (RO 2002 269; FF 2001 1057 1901 1999).
-[^art_473-2]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 2001, en vigueur depuis le 1er mars 2002 (RO 2002 269; FF 2001 1057 1901 1999).
-[^art_473-3]: Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
+[^art_473-1]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 2001, en vigueur depuis le 1<sup>er</sup> mars 2002 ([RO **2002** 269](https://fedlex.data.admin.ch/eli/oc/2002/57); [FF **2001** 1057](https://fedlex.data.admin.ch/eli/fga/2001/194)[1901](https://fedlex.data.admin.ch/eli/fga/2001/443)[1999](https://fedlex.data.admin.ch/eli/fga/2001/463)).
+[^art_473-2]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 2001, en vigueur depuis le 1<sup>er</sup> mars 2002 ([RO **2002** 269](https://fedlex.data.admin.ch/eli/oc/2002/57); [FF **2001** 1057](https://fedlex.data.admin.ch/eli/fga/2001/194)[1901](https://fedlex.data.admin.ch/eli/fga/2001/443)[1999](https://fedlex.data.admin.ch/eli/fga/2001/463)).
+[^art_473-3]: Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1<sup>er</sup> janv. 1988 ([RO **1986** 122](https://fedlex.data.admin.ch/eli/oc/1986/122_122_122)[153](https://fedlex.data.admin.ch/eli/oc/1986/153_153_153)art. 1; [FF **1979** II 1179](https://fedlex.data.admin.ch/eli/fga/1979/2_1191_1179_1119)).
 
 ###### V. Calcul de la quotité disponible
 
@@ -6018,10 +6086,10 @@ Les assurances en cas de décès constituées sur la tête du défunt et qu’il
 
 L’héritier réservataire peut être déshérité par disposition pour cause de mort:
 
-- 1. [^art_477-1] lorsqu’il a commis une infraction pénale grave contre le défunt ou l’un de ses proches;
+- 1.[^art_477-1] lorsqu’il a commis une infraction pénale grave contre le défunt ou l’un de ses proches;
 - 2. lorsqu’il a gravement failli aux devoirs que la loi lui impose envers le défunt ou sa famille.
 
-[^art_477-1]: Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000 (RO 1999 1118; FF 1996 I 1).
+[^art_477-1]: Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1<sup>er</sup> janv. 2000 ([RO **1999** 1118](https://fedlex.data.admin.ch/eli/oc/1999/149); [FF **1996** I 1](https://fedlex.data.admin.ch/eli/fga/1996/1_1_1_1)).
 
 ###### II. Effets
 
@@ -6073,7 +6141,7 @@ L’héritier réservataire peut être déshérité par disposition pour cause d
 
 <sup>4</sup> La libéralité pour cause de mort faite à un animal est réputée charge de prendre soin de l’animal de manière appropriée.[^art_482-1]
 
-[^art_482-1]: Introduit par le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le 1er avr. 2003 (RO 2003 463; FF 2002 3885 5418).
+[^art_482-1]: Introduit par le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le 1<sup>er</sup> avr. 2003 ([RO **2003** 463](https://fedlex.data.admin.ch/eli/oc/2003/100); [FF **2002** 3885](https://fedlex.data.admin.ch/eli/fga/2002/591)[5418](https://fedlex.data.admin.ch/eli/fga/2002/895)).
 
 ###### C. Institution d’héritier
 
@@ -6179,7 +6247,7 @@ Le disposant peut désigner une ou plusieurs personnes qui recueilleront la succ
 
 <sup>2</sup> La substitution s’éteint de plein droit si le descendant, contre toute attente, devient capable de discernement.
 
-[^art_492a-1]: Introduit par le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^art_492a-1]: Introduit par le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)).
 
 ###### G. Fondations
 
@@ -6227,7 +6295,7 @@ Le disposant peut désigner une ou plusieurs personnes qui recueilleront la succ
 
 Le renonçant et ses héritiers peuvent, si la succession est insolvable au moment où elle s’ouvre et si les héritiers du défunt n’en acquittent pas les dettes, être recherchés par les créanciers héréditaires, jusqu’à concurrence des biens qu’ils ont reçus en vertu du pacte successoral au cours des cinq années antérieures à la mort du disposant et dont ils se trouvent encore enrichis lors de la dévolution.
 
-##### Chapitre IV: <br>De la forme des dispositions pour cause de mort
+##### Chapitre IV: De la forme des dispositions pour cause de mort
 
 ###### A. Testaments
 
@@ -6283,7 +6351,7 @@ Le testament public est reçu, avec le concours de deux témoins, par un notaire
 
 <sup>2</sup> L’officier public instrumentant et les témoins, de même que leurs descendants, ascendants, frères et sœurs ou conjoints, ne peuvent recevoir de libéralités dans le testament.
 
-[^art_503-1]: La privation des droits civiques en vertu d’un jugement pénal est abolie (voir RO 1971 777; FF 1965 I 569 et RO 1975 55; FF 1974 I 1397).
+[^art_503-1]: La privation des droits civiques en vertu d’un jugement pénal est abolie (voir [RO **1971** 777](https://fedlex.data.admin.ch/eli/oc/1971/777_777_777); [FF **1965** I 569](https://fedlex.data.admin.ch/eli/fga/1965/1_561_569_474)et [RO **1975** 55](https://fedlex.data.admin.ch/eli/oc/1975/55_55_55); [FF **1974** I 1397](https://fedlex.data.admin.ch/eli/fga/1974/1_1457_1397_1385)).
 
 ###### f. Dépôt de l’acte
 
@@ -6299,7 +6367,7 @@ Les cantons pourvoient à ce que les officiers publics conservent en original ou
 
 <sup>2</sup> Les cantons pourvoient à ce que l’acte, ouvert ou clos, puisse être remis à une autorité chargée d’en recevoir le dépôt.
 
-[^art_505-1]: Nouvelle teneur selon le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er janv. 1996 (RO 1995 4882; FF 1994 III 519, V 594).
+[^art_505-1]: Nouvelle teneur selon le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1<sup>er</sup> janv. 1996 ([RO **1995** 4882](https://fedlex.data.admin.ch/eli/oc/1995/4882_4882_4882); [FF **1994** III 519](https://fedlex.data.admin.ch/eli/fga/1994/3_516_519_472), [V 594](https://fedlex.data.admin.ch/eli/fga/1994/5__594_)).
 
 ###### 4. Forme orale
 
@@ -6421,7 +6489,7 @@ Les libéralités par testament ou pacte successoral ne sont point annulées si,
 
 <sup>3</sup> Lorsque plusieurs exécuteurs testamentaires ont été désignés, ils sont réputés avoir reçu un mandat collectif.
 
-##### Chapitre VI: <br>De la nullité et de la réduction des dispositions du défunt
+##### Chapitre VI: De la nullité et de la réduction des dispositions du défunt
 
 ###### A. De l’action en nullité
 
@@ -6439,7 +6507,9 @@ Les libéralités par testament ou pacte successoral ne sont point annulées si,
 
 ###### II. Vices de forme
 
-###### 1. En général
+###### 1. En général[^1_en_général-3]
+
+[^1_en_général-3]: Nouvelle teneur selon le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1<sup>er</sup> janv. 1996 ([RO **1995** 4882](https://fedlex.data.admin.ch/eli/oc/1995/4882_4882_4882); [FF **1994** III 519](https://fedlex.data.admin.ch/eli/fga/1994/3_516_519_472), [V 594](https://fedlex.data.admin.ch/eli/fga/1994/5__594_)).
 
 ###### Art. 520
 
@@ -6455,7 +6525,7 @@ Les libéralités par testament ou pacte successoral ne sont point annulées si,
 
 Lorsque l’indication de l’année, du mois ou du jour de l’établissement d’un testament olographe fait défaut ou est inexacte, le testament ne peut être annulé que s’il est impossible de déterminer d’une autre manière les données temporelles requises en l’espèce, et que la date est nécessaire pour juger de la capacité de tester de l’auteur de l’acte, de la priorité entre plusieurs dispositions successives ou de toute autre question relative à la validité du testament.
 
-[^art_520a-1]: Introduit par le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er janv. 1996 (RO 1995 4882; FF 1994 III 519, V 594).
+[^art_520a-1]: Introduit par le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1<sup>er</sup> janv. 1996 ([RO **1995** 4882](https://fedlex.data.admin.ch/eli/oc/1995/4882_4882_4882); [FF **1994** III 519](https://fedlex.data.admin.ch/eli/fga/1994/3_516_519_472), [V 594](https://fedlex.data.admin.ch/eli/fga/1994/5__594_)).
 
 ###### III. Prescription
 
@@ -6548,7 +6618,7 @@ Les héritiers de celui qui a grevé sa succession d’usufruits ou de rentes au
 
 Toutes clauses de substitution sont nulles à l’égard de l’héritier, dans la mesure où elles grèvent sa réserve; la disposition sur les descendants incapables de discernement est réservée.
 
-[^art_531-1]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^art_531-1]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)).
 
 ###### III. De l’ordre des réductions
 
@@ -6608,15 +6678,17 @@ Le renonçant obligé par la réduction à restituer tout ou partie des prestati
 
 <sup>2</sup> Les libéralités et les partages entre vifs sont appréciés, en tant qu’ils intéressent la succession, selon l’état de celle-ci au jour de son ouverture.
 
-##### B. Lieu de l’ouverture
+##### B. Lieu de l’ouverture[^b_lieu_de_l_ouverture-1]
+
+[^b_lieu_de_l_ouverture-1]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 24 mars 2000 sur les fors, en vigueur depuis le 1<sup>er</sup> janv. 2001 ([RO **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); FF **1999** 2591).
 
 ###### Art. 538
 
 <sup>1</sup> La succession s’ouvre au dernier domicile du défunt, pour l’ensemble des biens.
 
-<sup>2</sup> …[^art_538-1]
+<sup>2</sup> ...[^art_538-1]
 
-[^art_538-1]: Abrogé par l’annexe ch. 2 de la LF du 24 mars 2000 sur les fors, avec effet au 1er janv. 2001 (RO 2000 2355; FF 1999 2591).
+[^art_538-1]: Abrogé par l’annexe ch. 2 de la LF du 24 mars 2000 sur les fors, avec effet au 1<sup>er</sup> janv. 2001 ([RO **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); FF **1999** 2591).
 
 ##### C. Effets de l’ouverture
 
@@ -6681,7 +6753,7 @@ Le renonçant obligé par la réduction à restituer tout ou partie des prestati
 
 <sup>2</sup> L’enfant mort-né ne succède pas.
 
-[^art_544-1]: Introduit par le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^art_544-1]: Introduit par le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)).
 
 ###### 4. En cas de substitution
 
@@ -6753,10 +6825,10 @@ Le renonçant obligé par la réduction à restituer tout ou partie des prestati
 
 <sup>2</sup> Ces mesures sont notamment, dans les cas prévus par la loi, l’apposition des scellés, l’inventaire, l’administration d’office et l’ouverture des testaments.
 
-<sup>3</sup> …[^art_551-2]
+<sup>3</sup> ...[^art_551-2]
 
-[^art_551-1]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 24 mars 2000 sur les fors, en vigueur depuis le 1er janv. 2001 (RO 2000 2355; FF 1999 2591).
-[^art_551-2]: Abrogé par l’annexe ch. 2 de la LF du 24 mars 2000 sur les fors, avec effet au 1er janv. 2001 (RO 2000 2355; FF 1999 2591).
+[^art_551-1]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 24 mars 2000 sur les fors, en vigueur depuis le 1<sup>er</sup> janv. 2001 ([RO **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); FF **1999** 2591).
+[^art_551-2]: Abrogé par l’annexe ch. 2 de la LF du 24 mars 2000 sur les fors, avec effet au 1<sup>er</sup> janv. 2001 ([RO **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); FF **1999** 2591).
 
 ###### B. Apposition des scellés
 
@@ -6779,7 +6851,7 @@ Les scellés sont apposés dans les cas prévus par la législation cantonale.
 
 <sup>3</sup> La législation cantonale peut prescrire l’inventaire dans d’autres cas.
 
-[^art_553-1]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^art_553-1]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)).
 
 ###### D. Administration d’office de la succession
 
@@ -6798,7 +6870,7 @@ Les scellés sont apposés dans les cas prévus par la législation cantonale.
 
 <sup>3</sup> Si une personne placée sous une curatelle englobant la gestion du patrimoine décède, le curateur administre la succession, à moins qu’il n’en soit ordonné autrement.[^art_554-1]
 
-[^art_554-1]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^art_554-1]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)).
 
 ###### II. Quand les héritiers sont inconnus
 
@@ -6860,11 +6932,11 @@ Les scellés sont apposés dans les cas prévus par la législation cantonale.
 
 <sup>3</sup> L’effet de l’acquisition par les héritiers institués remonte au jour du décès du disposant et les héritiers légaux sont tenus de leur rendre la succession selon les règles applicables au possesseur.
 
-###### II …
+###### II ...
 
 ###### Art. 561[^art_561-1]
 
-[^art_561-1]: Abrogé par le ch. I 2 de la LF du 5 oct. 1984, avec effet au 1er janv. 1988 (RO 1986 122; FF 1979 II 1179).
+[^art_561-1]: Abrogé par le ch. I 2 de la LF du 5 oct. 1984, avec effet au 1<sup>er</sup> janv. 1988 ([RO **1986** 122](https://fedlex.data.admin.ch/eli/oc/1986/122_122_122); [FF **1979** II 1179](https://fedlex.data.admin.ch/eli/fga/1979/2_1191_1179_1119)).
 
 ###### III. Légataires
 
@@ -7088,11 +7160,11 @@ La répudiation du legs profite à celui qui le doit, si la disposition ne rév�
 
 <sup>1</sup> Pendant l’inventaire, les dettes de la succession ne peuvent faire l’objet d’aucune poursuite.
 
-<sup>2</sup> …[^art_586-1]
+<sup>2</sup> ...[^art_586-1]
 
 <sup>3</sup> Sauf les cas d’urgence, les procès en cours sont suspendus et il n’en peut être intenté de nouveaux.
 
-[^art_586-1]: Abrogé par l’annexe ch. 3 de la LF du 15 juin 2018 (Révision du droit de la prescription), avec effet au 1er janv. 2020 (RO 2018 5343; FF 2014 221).
+[^art_586-1]: Abrogé par l’annexe ch. 3 de la LF du 15 juin 2018 (Révision du droit de la prescription), avec effet au 1<sup>er</sup> janv. 2020 ([RO **2018** 5343](https://fedlex.data.admin.ch/eli/oc/2018/807); [FF **2014** 221](https://fedlex.data.admin.ch/eli/fga/2014/65)).
 
 ###### D. Effets
 
@@ -7204,9 +7276,9 @@ La liquidation des successions insolvables se fait par l’office selon les règ
 
 <sup>1</sup> L’action en pétition d’hérédité appartient à quiconque se croit autorisé à faire valoir, comme héritier légal ou institué, sur une succession ou sur des biens qui en dépendent, des droits préférables à ceux du possesseur.
 
-<sup>2</sup> …[^art_598-1]
+<sup>2</sup> ...[^art_598-1]
 
-[^art_598-1]: Abrogé par l’annexe 1 ch. II 3 du CPC du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^art_598-1]: Abrogé par l’annexe 1 ch. II 3 du CPC du 19 déc. 2008, avec effet au 1<sup>er</sup> janv. 2011 ([RO **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6841](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 
 ###### B. Effets
 
@@ -7254,7 +7326,7 @@ L’action du légataire se prescrit par dix ans à compter soit du jour où il 
 
 <sup>2</sup> Pour autant qu’elle n’excède pas les possibilités de la succession, l’indemnité équitable due aux enfants ou aux petits-enfants à raison de prestations fournies au ménage commun qu’ils formaient avec le défunt, est comprise dans les dettes de celui-ci.[^art_603-1]
 
-[^art_603-1]: Introduit par le ch. I 1 de la LF du 6 oct. 1972, en vigueur depuis le 15 fév. 1973 (RO 1973 93; FF 1970 I 813, 1971 I 753).
+[^art_603-1]: Introduit par le ch. I 1 de la LF du 6 oct. 1972, en vigueur depuis le 15 fév. 1973 ([RO **1973** 93](https://fedlex.data.admin.ch/eli/oc/1973/93_93_99); [FF **1970** I 813](https://fedlex.data.admin.ch/eli/fga/1970/1_805_813_601), [**1971** I 753](https://fedlex.data.admin.ch/eli/fga/1971/1__753_)).
 
 ###### B. Action en partage
 
@@ -7356,8 +7428,8 @@ Les héritiers qui, à l’époque du décès, étaient logés et nourris dans l
 
 <sup>4</sup> Le présent article s’applique par analogie aux partenaires enregistrés.[^art_612a-2]
 
-[^art_612a-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
-[^art_612a-2]: Introduit par l’annexe ch. 8 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+[^art_612a-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1<sup>er</sup> janv. 1988 ([RO **1986** 122](https://fedlex.data.admin.ch/eli/oc/1986/122_122_122)[153](https://fedlex.data.admin.ch/eli/oc/1986/153_153_153)art. 1<sup>;</sup> [FF **1979** II 1179](https://fedlex.data.admin.ch/eli/fga/1979/2_1191_1179_1119)).
+[^art_612a-2]: Introduit par l’annexe ch. 8 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1<sup>er</sup> janv. 2007 ([RO **2005** 5685](https://fedlex.data.admin.ch/eli/oc/2005/782); [FF **2003** 1192](https://fedlex.data.admin.ch/eli/fga/2003/194)).
 
 ###### D. Règles relatives à certains objets
 
@@ -7371,13 +7443,13 @@ Les héritiers qui, à l’époque du décès, étaient logés et nourris dans l
 
 <sup>3</sup> Si ces derniers ne peuvent s’entendre, l’autorité décide de la vente ou de l’attribution de ces objets avec ou sans imputation, en tenant compte des usages locaux et, à défaut d’usages, de la situation personnelle des héritiers.
 
-###### Ibis. Inventaire
+###### I<sup>bis</sup>. Inventaire
 
 ###### Art. 613*a*[^art_613a-1]
 
 Si, au décès du fermier d’une entreprise agricole, l’un de ses héritiers poursuit seul le bail, celui-ci peut demander que l’ensemble des biens meubles (bétail, matériel, provisions, etc.) lui soit attribué, en imputation sur sa part héréditaire, à la valeur qu’ils représentent pour l’exploitation.
 
-[^art_613a-1]: Introduit par l’art. 92 ch. 1. de la LF du 4 oct. 1991 sur le droit foncier rural, en vigueur depuis le 1er janv. 1994 (RO 1993 1410; FF 1988 III 889).
+[^art_613a-1]: Introduit par l’art. 92 ch. 1. de la LF du 4 oct. 1991 sur le droit foncier rural, en vigueur depuis le 1<sup>er</sup> janv. 1994 ([RO **1993** 1410](https://fedlex.data.admin.ch/eli/oc/1993/1410_1410_1410); [FF **1988** III 889](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
 
 ###### II. Créances du défunt contre l’héritier
 
@@ -7393,7 +7465,7 @@ L’héritier auquel sont attribués des biens grevés de gages pour des dettes 
 
 ###### Art. 616[^art_616-1]
 
-[^art_616-1]: Abrogés par l’art. 92 ch. 1 de la LF du 4 oct. 1991 sur le droit foncier rural, avec effet au 1er janv. 1994 (RO 1993 1410; FF 1988 III 889).
+[^art_616-1]: Abrogés par l’art. 92 ch. 1 de la LF du 4 oct. 1991 sur le droit foncier rural, avec effet au 1<sup>er</sup> janv. 1994 ([RO **1993** 1410](https://fedlex.data.admin.ch/eli/oc/1993/1410_1410_1410); [FF **1988** III 889](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
 
 ###### IV. Immeubles
 
@@ -7405,7 +7477,7 @@ L’héritier auquel sont attribués des biens grevés de gages pour des dettes 
 
 Les immeubles doivent être imputés sur les parts héréditaires à la valeur vénale qu’ils ont au moment du partage.
 
-[^art_617-1]: Nouvelle teneur selon l’art. 92 ch. 1 de la LF du 4 oct. 1991 sur le droit foncier rural, en vigueur depuis le 1er janv. 1994 (RO 1993 1410; FF 1988 III 889).
+[^art_617-1]: Nouvelle teneur selon l’art. 92 ch. 1 de la LF du 4 oct. 1991 sur le droit foncier rural, en vigueur depuis le 1<sup>er</sup> janv. 1994 ([RO **1993** 1410](https://fedlex.data.admin.ch/eli/oc/1993/1410_1410_1410); [FF **1988** III 889](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
 
 ###### b. Procédure
 
@@ -7413,10 +7485,10 @@ Les immeubles doivent être imputés sur les parts héréditaires à la valeur v
 
 <sup>1</sup> Lorsque les héritiers ne peuvent se mettre d’accord sur le prix d’attribution, il est fixé par des experts officiels.[^art_618-1]
 
-<sup>2</sup> …[^art_618-2]
+<sup>2</sup> ...[^art_618-2]
 
-[^art_618-1]: Nouvelle teneur selon l’annexe 1 ch. II 3 du CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
-[^art_618-2]: Abrogé par le ch. I 1 de la LF du 6 oct. 1972, avec effet au 15 fév. 1973 (RO 1973 93; FF 1970 I 813. 1971 I 753).
+[^art_618-1]: Nouvelle teneur selon l’annexe 1 ch. II 3 du CPC du 19 déc. 2008, en vigueur depuis le 1<sup>er</sup> janv. 2011 ([RO **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6841](https://fedlex.data.admin.ch/eli/fga/2006/914)).
+[^art_618-2]: Abrogé par le ch. I 1 de la LF du 6 oct. 1972, avec effet au 15 fév. 1973 ([RO **1973** 93](https://fedlex.data.admin.ch/eli/oc/1973/93_93_99); [FF **1970** I 813](https://fedlex.data.admin.ch/eli/fga/1970/1_805_813_601). [**1971** I 753](https://fedlex.data.admin.ch/eli/fga/1971/1__753_)).
 
 ###### V. Entreprises et immeubles agricoles
 
@@ -7424,14 +7496,14 @@ Les immeubles doivent être imputés sur les parts héréditaires à la valeur v
 
 La reprise et l’imputation des entreprises et des immeubles agricoles sont régies par la loi fédérale du 4 octobre 1991 sur le droit foncier rural[^art_619-2].
 
-[^art_619-1]: Nouvelle teneur selon l’art. 92 ch. 1 de la LF du 4 oct. 1991 sur le droit foncier rural, en vigueur depuis le 1er janv. 1994 (RO 1993 1410; FF 1988 III 889).
-[^art_619-2]: RS 211.412.11
-
-##### Chapitre III: Des rapports
+[^art_619-1]: Nouvelle teneur selon l’art. 92 ch. 1 de la LF du 4 oct. 1991 sur le droit foncier rural, en vigueur depuis le 1<sup>er</sup> janv. 1994 ([RO **1993** 1410](https://fedlex.data.admin.ch/eli/oc/1993/1410_1410_1410); [FF **1988** III 889](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
+[^art_619-2]: [RS **211.412.11**](https://fedlex.data.admin.ch/eli/cc/1993/1410_1410_1410)
 
 ###### Art. 620 à 625[^art_620-1]
 
-[^art_620-1]: Abrogés par l’art. 92 ch. 1 de la LF du 4 oct. 1991 sur le droit foncier rural, avec effet au 1er janv. 1994 (RO 1993 1410; FF 1988 III 889).
+[^art_620-1]: Abrogés par l’art. 92 ch. 1 de la LF du 4 oct. 1991 sur le droit foncier rural, avec effet au 1<sup>er</sup> janv. 1994 ([RO **1993** 1410](https://fedlex.data.admin.ch/eli/oc/1993/1410_1410_1410); [FF **1988** III 889](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
+
+##### Chapitre III: Des rapports
 
 ###### A. Obligation de rapporter
 
@@ -7489,11 +7561,11 @@ La reprise et l’imputation des entreprises et des immeubles agricoles sont ré
 
 Les présents d’usage ne sont pas sujets au rapport.
 
-##### Chapitre IV: De la clôture et des effets du partage
-
 ###### Art. 633[^art_633-1]
 
-[^art_633-1]: Abrogé par le ch. I 1 de la LF du 6 oct. 1972, avec effet au 15 fév. 1973 (RO 1973 93; FF 1970 I 813. 1971 I 753).
+[^art_633-1]: Abrogé par le ch. I 1 de la LF du 6 oct. 1972, avec effet au 15 fév. 1973 ([RO **1973** 93](https://fedlex.data.admin.ch/eli/oc/1973/93_93_99); [FF **1970** I 813](https://fedlex.data.admin.ch/eli/fga/1970/1_805_813_601). [**1971** I 753](https://fedlex.data.admin.ch/eli/fga/1971/1__753_)).
+
+##### Chapitre IV: De la clôture et des effets du partage
 
 ###### A. Clôture du partage
 
@@ -7513,7 +7585,7 @@ Les présents d’usage ne sont pas sujets au rapport.
 
 <sup>2</sup> Les conventions passées entre l’un des cohéritiers et un tiers ne donnent à celui-ci aucun droit d’intervenir dans le partage; le tiers ne peut prétendre qu’à la part attribuée à son cédant.
 
-[^art_635-1]: Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
+[^art_635-1]: Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1<sup>er</sup> janv. 1988 ([RO **1986** 122](https://fedlex.data.admin.ch/eli/oc/1986/122_122_122)[153](https://fedlex.data.admin.ch/eli/oc/1986/153_153_153)art. 1; [FF **1979** II 1179](https://fedlex.data.admin.ch/eli/fga/1979/2_1191_1179_1119)).
 
 ###### III. Pactes sur successions non ouvertes
 
@@ -7569,7 +7641,9 @@ Le partage peut être rescindé pour les mêmes causes que les autres contrats.
 
 ##### A. Éléments du droit de propriété
 
-###### I. En général
+###### I. En général[^i_en_général-1]
+
+[^i_en_général-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le 1<sup>er</sup> avr. 2003 ([RO **2003** 463](https://fedlex.data.admin.ch/eli/oc/2003/100); [FF **2002** 3885](https://fedlex.data.admin.ch/eli/fga/2002/591)[5418](https://fedlex.data.admin.ch/eli/fga/2002/895)).
 
 ###### Art. 641
 
@@ -7585,7 +7659,7 @@ Le partage peut être rescindé pour les mêmes causes que les autres contrats.
 
 <sup>2</sup> Sauf disposition contraire, les dispositions s’appliquant aux choses sont également valables pour les animaux.
 
-[^art_641a-1]: Introduit par le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le 1er avr. 2003 (RO 2003 463; FF 2002 3885 5418).
+[^art_641a-1]: Introduit par le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le 1<sup>er</sup> avr. 2003 ([RO **2003** 463](https://fedlex.data.admin.ch/eli/oc/2003/100); [FF **2002** 3885](https://fedlex.data.admin.ch/eli/fga/2002/591)[5418](https://fedlex.data.admin.ch/eli/fga/2002/895)).
 
 ##### B. Étendue du droit de propriété
 
@@ -7652,9 +7726,9 @@ Les effets mobiliers qui ne sont affectés que temporairement à l’usage du po
 - 1. de demander que les actes d’administration indispensables au maintien de la valeur et de l’utilité de la chose soient exécutés et, au besoin, ordonnés par le juge;
 - 2. de prendre lui-même, aux frais des copropriétaires, les mesures urgentes requises pour préserver la chose d’un dommage imminent ou s’aggravant.
 
-[^art_647-1]: Nouvelle teneur selon le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965 (RO 1964 989; FF 1962 II 1445).
-[^art_647-2]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
-[^art_647-3]: Introduit par le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
+[^art_647-1]: Nouvelle teneur selon le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1<sup>er</sup> janv. 1965 ([RO **1964** 989](https://fedlex.data.admin.ch/eli/oc/1964/993_989_1009); [FF **1962** II 1445](https://fedlex.data.admin.ch/eli/fga/1962/2_1461_1445_)).
+[^art_647-2]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
+[^art_647-3]: Introduit par le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ###### 3. Actes d’administration courante
 
@@ -7664,7 +7738,7 @@ Les effets mobiliers qui ne sont affectés que temporairement à l’usage du po
 
 <sup>2</sup> Par une décision prise à la majorité de tous les copropriétaires, la compétence de faire les actes d’administration courante peut être réglée autrement, sous réserve des dispositions de la loi relatives aux mesures nécessaires et urgentes.
 
-[^art_647a-1]: Introduit par le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965 (RO 1964 989; FF 1962 II 1445).
+[^art_647a-1]: Introduit par le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1<sup>er</sup> janv. 1965 ([RO **1964** 989](https://fedlex.data.admin.ch/eli/oc/1964/993_989_1009); [FF **1962** II 1445](https://fedlex.data.admin.ch/eli/fga/1962/2_1461_1445_)).
 
 ###### 4. Actes d’administration plus importants
 
@@ -7674,7 +7748,7 @@ Les effets mobiliers qui ne sont affectés que temporairement à l’usage du po
 
 <sup>2</sup> Sont réservées les dispositions sur les travaux de construction nécessaires.
 
-[^art_647b-1]: Introduit par le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965 (RO 1964 989; FF 1962 II 1445).
+[^art_647b-1]: Introduit par le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1<sup>er</sup> janv. 1965 ([RO **1964** 989](https://fedlex.data.admin.ch/eli/oc/1964/993_989_1009); [FF **1962** II 1445](https://fedlex.data.admin.ch/eli/fga/1962/2_1461_1445_)).
 
 ###### 5. Travaux de construction
 
@@ -7684,7 +7758,7 @@ Les effets mobiliers qui ne sont affectés que temporairement à l’usage du po
 
 Une décision prise à la majorité de tous les copropriétaires est nécessaire pour les travaux d’entretien, de réparation et de réfection qu’exige le maintien de la valeur et de l’utilité de la chose, sauf s’il s’agit d’actes d’administration courante que chacun d’eux peut faire.
 
-[^art_647c-1]: Introduit par le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965 (RO 1964 989; FF 1962 II 1445).
+[^art_647c-1]: Introduit par le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1<sup>er</sup> janv. 1965 ([RO **1964** 989](https://fedlex.data.admin.ch/eli/oc/1964/993_989_1009); [FF **1962** II 1445](https://fedlex.data.admin.ch/eli/fga/1962/2_1461_1445_)).
 
 ###### b. Utiles
 
@@ -7696,7 +7770,7 @@ Une décision prise à la majorité de tous les copropriétaires est nécessaire
 
 <sup>3</sup> Lorsque des modifications entraîneraient pour un copropriétaire des dépenses qui ne sauraient lui être imposées, notamment parce qu’elles sont disproportionnées à la valeur de sa part, elles ne peuvent être exécutées sans son consentement que si les autres copropriétaires se chargent de sa part des frais, en tant qu’elle dépasse le montant qui peut lui être demandé.
 
-[^art_647d-1]: Introduit par le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965 (RO 1964 989; FF 1962 II 1445).
+[^art_647d-1]: Introduit par le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1<sup>er</sup> janv. 1965 ([RO **1964** 989](https://fedlex.data.admin.ch/eli/oc/1964/993_989_1009); [FF **1962** II 1445](https://fedlex.data.admin.ch/eli/fga/1962/2_1461_1445_)).
 
 ###### c. Pour l’embellissement et la commodité
 
@@ -7706,7 +7780,7 @@ Une décision prise à la majorité de tous les copropriétaires est nécessaire
 
 <sup>2</sup> Si ces travaux sont décidés à la majorité de tous les copropriétaires représentant en outre, leurs parts réunies, plus de la moitié de la chose, ils peuvent aussi être exécutés malgré l’opposition d’un copropriétaire dont le droit d’usage et de jouissance n’est pas entravé durablement de ce fait, pourvu que les autres copropriétaires l’indemnisent de l’atteinte temporaire portée à son droit et se chargent de sa part de frais.
 
-[^art_647e-1]: Introduit par le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965 (RO 1964 989; FF 1962 II 1445).
+[^art_647e-1]: Introduit par le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1<sup>er</sup> janv. 1965 ([RO **1964** 989](https://fedlex.data.admin.ch/eli/oc/1964/993_989_1009); [FF **1962** II 1445](https://fedlex.data.admin.ch/eli/fga/1962/2_1461_1445_)).
 
 ###### 6. Actes de disposition
 
@@ -7718,7 +7792,7 @@ Une décision prise à la majorité de tous les copropriétaires est nécessaire
 
 <sup>3</sup> Si des parts de copropriété sont grevées de droits de gage ou de charges foncières, les copropriétaires ne peuvent plus grever la chose elle-même de tels droits.
 
-[^art_648-1]: Nouvelle teneur selon le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965 (RO 1964 989; FF 1962 II 1445).
+[^art_648-1]: Nouvelle teneur selon le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1<sup>er</sup> janv. 1965 ([RO **1964** 989](https://fedlex.data.admin.ch/eli/oc/1964/993_989_1009); [FF **1962** II 1445](https://fedlex.data.admin.ch/eli/fga/1962/2_1461_1445_)).
 
 ###### 7. Contribution aux frais et charges
 
@@ -7728,9 +7802,11 @@ Une décision prise à la majorité de tous les copropriétaires est nécessaire
 
 <sup>2</sup> Si l’un des copropriétaires paie au delà de sa part, il a recours contre les autres dans la même proportion.
 
-[^art_649-1]: Nouvelle teneur selon le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965 (RO 1964 989; FF 1962 II 1445).
+[^art_649-1]: Nouvelle teneur selon le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1<sup>er</sup> janv. 1965 ([RO **1964** 989](https://fedlex.data.admin.ch/eli/oc/1964/993_989_1009); [FF **1962** II 1445](https://fedlex.data.admin.ch/eli/fga/1962/2_1461_1445_)).
 
-###### 8. Opposabilité; mention au registre foncier
+###### 8. Opposabilité; mention au registre foncier[^8_opposabilité_mention_au_registre_fonci-1]
+
+[^8_opposabilité_mention_au_registre_fonci-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ###### Art. 649*a*[^art_649a-1]
 
@@ -7738,8 +7814,8 @@ Le règlement d’utilisation et d’administration convenu par les copropriéta
 
 <sup>2</sup> Ils peuvent être mentionnés au registre foncier en cas de copropriété d’un immeuble.[^art_649a-2]
 
-[^art_649a-1]: Introduit par le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965 (RO 1964 989; FF 1962 II 1445).
-[^art_649a-2]: Introduit par le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
+[^art_649a-1]: Introduit par le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1<sup>er</sup> janv. 1965 ([RO **1964** 989](https://fedlex.data.admin.ch/eli/oc/1964/993_989_1009); [FF **1962** II 1445](https://fedlex.data.admin.ch/eli/fga/1962/2_1461_1445_)).
+[^art_649a-2]: Introduit par le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ###### 9. Exclusion de la communauté
 
@@ -7753,7 +7829,7 @@ Le règlement d’utilisation et d’administration convenu par les copropriéta
 
 <sup>3</sup> Le juge qui prononce l’exclusion condamne le défendeur à aliéner sa part de copropriété et, à défaut d’exécution dans le délai fixé, ordonne la vente aux enchères publiques de la part, les dispositions relatives à la réalisation forcée des immeubles étant applicables, à l’exclusion de celles qui régissent la fin de la copropriété.
 
-[^art_649b-1]: Introduit par le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965 (RO 1964 989; FF 1962 II 1445).
+[^art_649b-1]: Introduit par le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1<sup>er</sup> janv. 1965 ([RO **1964** 989](https://fedlex.data.admin.ch/eli/oc/1964/993_989_1009); [FF **1962** II 1445](https://fedlex.data.admin.ch/eli/fga/1962/2_1461_1445_)).
 
 ###### b. Titulaires d’autres droits
 
@@ -7761,7 +7837,7 @@ Le règlement d’utilisation et d’administration convenu par les copropriéta
 
 Les dispositions relatives à l’exclusion d’un copropriétaire s’appliquent par analogie à l’usufruitier et au titulaire d’autres droits de jouissance sur une part de copropriété s’il s’agit de droits réels ou de droits personnels annotés au registre foncier.
 
-[^art_649c-1]: Introduit par le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965 (RO 1964 989; FF 1962 II 1445).
+[^art_649c-1]: Introduit par le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1<sup>er</sup> janv. 1965 ([RO **1964** 989](https://fedlex.data.admin.ch/eli/oc/1964/993_989_1009); [FF **1962** II 1445](https://fedlex.data.admin.ch/eli/fga/1962/2_1461_1445_)).
 
 ###### 10. Fin de la copropriété
 
@@ -7775,8 +7851,8 @@ Les dispositions relatives à l’exclusion d’un copropriétaire s’appliquen
 
 <sup>3</sup> Le partage ne doit pas être provoqué en temps inopportun.
 
-[^art_650-1]: Nouvelle teneur selon le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965 (RO 1964 989; FF 1962 II 1445).
-[^art_650-2]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
+[^art_650-1]: Nouvelle teneur selon le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1<sup>er</sup> janv. 1965 ([RO **1964** 989](https://fedlex.data.admin.ch/eli/oc/1964/993_989_1009); [FF **1962** II 1445](https://fedlex.data.admin.ch/eli/fga/1962/2_1461_1445_)).
+[^art_650-2]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ###### b. Mode de partage
 
@@ -7798,7 +7874,7 @@ Les dispositions relatives à l’exclusion d’un copropriétaire s’appliquen
 
 <sup>3</sup> Le juge prend les mesures provisionnelles nécessaires, en particulier pour le placement provisoire de l’animal.
 
-[^art_651a-1]: Introduit par le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le 1er avr. 2003 (RO 2003 463; FF 2002 3885 5418).
+[^art_651a-1]: Introduit par le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le 1<sup>er</sup> avr. 2003 ([RO **2003** 463](https://fedlex.data.admin.ch/eli/oc/2003/100); [FF **2002** 3885](https://fedlex.data.admin.ch/eli/fga/2002/591)[5418](https://fedlex.data.admin.ch/eli/fga/2002/895)).
 
 ###### II. Propriété commune
 
@@ -7832,16 +7908,18 @@ Lorsque plusieurs personnes formant une communauté en vertu de la loi ou d’un
 
 La dissolution de la propriété de plusieurs sur les entreprises et les immeubles agricoles est en outre régie par la loi fédérale du 4 octobre 1991 sur le droit foncier rural[^art_654a-2].
 
-[^art_654a-1]: Introduit par l’art. 92 ch. 1. de la LF du 4 oct. 1991 sur le droit foncier rural, en vigueur depuis le 1er janv. 1994 (RO 1993 1410; FF 1988 III 889).
-[^art_654a-2]: RS 211.412.11
+[^art_654a-1]: Introduit par l’art. 92 ch. 1. de la LF du 4 oct. 1991 sur le droit foncier rural, en vigueur depuis le 1<sup>er</sup> janv. 1994 ([RO **1993** 1410](https://fedlex.data.admin.ch/eli/oc/1993/1410_1410_1410); [FF **1988** III 889](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
+[^art_654a-2]: [RS **211.412.11**](https://fedlex.data.admin.ch/eli/cc/1993/1410_1410_1410)
 
 #### Titre dix-neuvième: De la propriété foncière
 
-##### Chapitre I: <br>De l’objet, de l’acquisition et de la perte de la propriété foncière
+##### Chapitre I: De l’objet, de l’acquisition et de la perte de la propriété foncière
 
 ###### A. Objet
 
-###### I. Immeuble
+###### I. Immeuble[^i_immeuble-1]
+
+[^i_immeuble-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ###### Art. 655[^art_655-1]
 
@@ -7859,8 +7937,8 @@ La dissolution de la propriété de plusieurs sur les entreprises et les immeubl
 - 1. elle n’est établie ni en faveur d’un fonds dominant ni exclusivement en faveur d’une personne déterminée;
 - 2. elle est établie pour 30 ans au moins ou pour une durée indéterminée.[^art_655-2]
 
-[^art_655-1]: Nouvelle teneur selon le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965 (RO 1964 989; FF 1962 II 1445).
-[^art_655-2]: Introduit par le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
+[^art_655-1]: Nouvelle teneur selon le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1<sup>er</sup> janv. 1965 ([RO **1964** 989](https://fedlex.data.admin.ch/eli/oc/1964/993_989_1009); [FF **1962** II 1445](https://fedlex.data.admin.ch/eli/fga/1962/2_1461_1445_)).
+[^art_655-2]: Introduit par le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ###### II. Propriété dépendante
 
@@ -7870,7 +7948,7 @@ La dissolution de la propriété de plusieurs sur les entreprises et les immeubl
 
 <sup>2</sup> Le droit de préemption légal des copropriétaires et le droit d’exiger le partage ne peuvent être invoqués lorsque la chose a été affectée à un but durable.
 
-[^art_655a-1]: Introduit par le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
+[^art_655a-1]: Introduit par le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ###### B. Acquisition de la propriété foncière
 
@@ -7912,7 +7990,9 @@ La dissolution de la propriété de plusieurs sur les entreprises et les immeubl
 
 ###### 4. Glissements de terrain
 
-###### a. En général
+###### a. En général[^a_en_général-4]
+
+[^a_en_général-4]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1<sup>er</sup> janv. 1994 ([RO **1993** 1404](https://fedlex.data.admin.ch/eli/oc/1993/1404_1404_1404); [FF **1988** III 889](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
 
 ###### Art. 660
 
@@ -7930,7 +8010,7 @@ La dissolution de la propriété de plusieurs sur les entreprises et les immeubl
 
 <sup>3</sup> L’indication qu’un immeuble appartient à un tel territoire doit être communiquée de manière appropriée aux intéressés et mentionnée au registre foncier.
 
-[^art_660a-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994 (RO 1993 1404; FF 1988 III 889).
+[^art_660a-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1<sup>er</sup> janv. 1994 ([RO **1993** 1404](https://fedlex.data.admin.ch/eli/oc/1993/1404_1404_1404); [FF **1988** III 889](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
 
 ###### c. Nouvelle fixation des limites
 
@@ -7940,7 +8020,7 @@ La dissolution de la propriété de plusieurs sur les entreprises et les immeubl
 
 <sup>2</sup> La plus-value ou la moins-value qui en résulte doit être compensée.
 
-[^art_660b-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994 (RO 1993 1404; FF 1988 III 889).
+[^art_660b-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1<sup>er</sup> janv. 1994 ([RO **1993** 1404](https://fedlex.data.admin.ch/eli/oc/1993/1404_1404_1404); [FF **1988** III 889](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
 
 ###### 5. Prescription
 
@@ -7986,7 +8066,7 @@ Les règles admises pour la prescription des créances s’appliquent à la comp
 
 <sup>3</sup> Les mutations qui résultent par l’effet de la loi d’une communauté de biens ou de sa dissolution sont inscrites au registre foncier à la réquisition d’un des époux.[^art_665-1]
 
-[^art_665-1]: Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
+[^art_665-1]: Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1<sup>er</sup> janv. 1988 ([RO **1986** 122](https://fedlex.data.admin.ch/eli/oc/1986/122_122_122)[153](https://fedlex.data.admin.ch/eli/oc/1986/153_153_153)art. 1; [FF **1979** II 1179](https://fedlex.data.admin.ch/eli/fga/1979/2_1191_1179_1119)).
 
 ###### C. Perte de la propriété foncière
 
@@ -8013,7 +8093,7 @@ Les règles admises pour la prescription des créances s’appliquent à la comp
 
 <sup>4</sup> Les mesures ordonnées n’interrompent pas le délai de prescription acquisitive extraordinaire.
 
-[^art_666a-1]: Introduit par le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
+[^art_666a-1]: Introduit par le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ###### II. Absence des organes prescrits
 
@@ -8021,7 +8101,7 @@ Les règles admises pour la prescription des créances s’appliquent à la comp
 
 Lorsqu’une personne morale ou une autre entité juridique inscrites au registre foncier en tant que propriétaire ne dispose plus des organes prescrits, toute personne ayant un intérêt digne de protection ou l’office du registre foncier du lieu de situation de l’immeuble sont habilités à requérir du juge qu’il ordonne les mesures nécessaires en relation avec l’immeuble.
 
-[^art_666b-1]: Introduit par le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
+[^art_666b-1]: Introduit par le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ##### Chapitre II: Des effets de la propriété foncière
 
@@ -8047,7 +8127,7 @@ Lorsqu’une personne morale ou une autre entité juridique inscrites au registr
 
 <sup>3</sup> La présomption ne s’applique pas aux territoires en mouvement permanent désignés comme tels par les cantons.[^art_668-1]
 
-[^art_668-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994 (RO 1993 1404; FF 1988 III 889).
+[^art_668-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1<sup>er</sup> janv. 1994 ([RO **1993** 1404](https://fedlex.data.admin.ch/eli/oc/1993/1404_1404_1404); [FF **1988** III 889](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
 
 ###### 2. Obligation de borner
 
@@ -8109,7 +8189,9 @@ Si la valeur des constructions excède évidemment celle du fonds, la partie qui
 
 <sup>2</sup> Les divers étages d’une maison ne peuvent être l’objet d’un droit de superficie.
 
-###### 4. Conduites
+###### 4. Conduites[^4_conduites-1]
+
+[^4_conduites-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ###### Art. 676
 
@@ -8119,8 +8201,8 @@ Si la valeur des constructions excède évidemment celle du fonds, la partie qui
 
 <sup>3</sup> La servitude est constituée dès l’établissement de la conduite si celle-ci est apparente. Dans le cas contraire, elle est constituée par son inscription au registre foncier.[^art_676-2]
 
-[^art_676-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
-[^art_676-2]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
+[^art_676-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
+[^art_676-2]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ###### 5. Constructions mobilières
 
@@ -8140,12 +8222,14 @@ Si la valeur des constructions excède évidemment celle du fonds, la partie qui
 
 <sup>3</sup> Le propriétaire grevé peut demander le rachat de la servitude avant l’expiration de la durée convenue s’il a conclu avec l’ayant droit un contrat de bail à ferme sur l’utilisation du sol et que ce contrat est résilié. Le juge décide des conséquences pécuniaires en tenant compte de toutes les circonstances.[^art_678-2]
 
-[^art_678-1]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4121; FF 2002 4395).
-[^art_678-2]: Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4121; FF 2002 4395).
+[^art_678-1]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1<sup>er</sup> janv. 2004 ([RO **2003** 4121](https://fedlex.data.admin.ch/eli/oc/2003/613); [FF **2002** 4395](https://fedlex.data.admin.ch/eli/fga/2002/775)).
+[^art_678-2]: Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1<sup>er</sup> janv. 2004 ([RO **2003** 4121](https://fedlex.data.admin.ch/eli/oc/2003/613); [FF **2002** 4395](https://fedlex.data.admin.ch/eli/fga/2002/775)).
 
 ###### V. Responsabilité du propriétaire
 
-###### 1. En cas d’excès du droit de propriété
+###### 1. En cas d’excès du droit de propriété[^1_en_cas_d_excès_du_droit_de_propriété-1]
+
+[^1_en_cas_d_excès_du_droit_de_propriété-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ###### Art. 679
 
@@ -8153,7 +8237,7 @@ Si la valeur des constructions excède évidemment celle du fonds, la partie qui
 
 <sup>2</sup> Lorsqu’une construction ou une installation prive l’immeuble voisin de certaines de ses qualités, le propriétaire ne peut être actionné que si les dispositions régissant la construction ou l’installation en vigueur lors de leur édification n’ont pas été respectées.[^art_679-1]
 
-[^art_679-1]: Introduit par le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
+[^art_679-1]: Introduit par le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ###### 2. En cas d’exploitation licite d’un fonds
 
@@ -8161,7 +8245,7 @@ Si la valeur des constructions excède évidemment celle du fonds, la partie qui
 
 Lorsque, par l’exploitation licite de son fonds, notamment par des travaux de construction, un propriétaire cause temporairement à un voisin des nuisances inévitables et excessives entraînant un dommage, le voisin ne peut exiger du propriétaire du fonds que le versement de dommages-intérêts.
 
-[^art_679a-1]: Introduit par le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
+[^art_679a-1]: Introduit par le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ###### B. Restriction de la propriété foncière
 
@@ -8187,7 +8271,7 @@ Lorsque, par l’exploitation licite de son fonds, notamment par des travaux de 
 
 <sup>3</sup> Les droits de préemption légaux ne sont ni transmissibles par succession ni cessibles. Ils priment les droits de préemption conventionnels.
 
-[^art_681-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994 (RO 1993 1404; FF 1988 III 889).
+[^art_681-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1<sup>er</sup> janv. 1994 ([RO **1993** 1404](https://fedlex.data.admin.ch/eli/oc/1993/1404_1404_1404); [FF **1988** III 889](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
 
 ###### 2. Exercice
 
@@ -8199,7 +8283,7 @@ Lorsque, par l’exploitation licite de son fonds, notamment par des travaux de 
 
 <sup>3</sup> Dans ces délais, le titulaire peut invoquer son droit contre tout propriétaire de l’immeuble.
 
-[^art_681a-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994 (RO 1993 1404; FF 1988 III 889).
+[^art_681a-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1<sup>er</sup> janv. 1994 ([RO **1993** 1404](https://fedlex.data.admin.ch/eli/oc/1993/1404_1404_1404); [FF **1988** III 889](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
 
 ###### 3. Modification, renonciation
 
@@ -8209,9 +8293,11 @@ Lorsque, par l’exploitation licite de son fonds, notamment par des travaux de 
 
 <sup>2</sup> Après la survenance du cas de préemption, le titulaire peut renoncer par écrit à exercer un droit de préemption légal.
 
-[^art_681b-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994 (RO 1993 1404; FF 1988 III 889).
+[^art_681b-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1<sup>er</sup> janv. 1994 ([RO **1993** 1404](https://fedlex.data.admin.ch/eli/oc/1993/1404_1404_1404); [FF **1988** III 889](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
 
-###### 4. En cas de copropriété et de droit de superficie
+###### 4. En cas de copropriété et de droit de superficie[^4_en_cas_de_copropriété_et_de_droit_de_s-1]
+
+[^4_en_cas_de_copropriété_et_de_droit_de_s-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1<sup>er</sup> janv. 1994 ([RO **1993** 1404](https://fedlex.data.admin.ch/eli/oc/1993/1404_1404_1404); [FF **1988** III 889](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
 
 ###### Art. 682[^art_682-1]
 
@@ -8219,11 +8305,11 @@ Lorsque, par l’exploitation licite de son fonds, notamment par des travaux de 
 
 <sup>2</sup> Le propriétaire d’un fonds grevé d’un droit de superficie distinct et permanent a également un droit de préemption légal contre tout acquéreur du droit de superficie; le superficiaire a le même droit de préemption contre tout acquéreur du fonds, dans la mesure où le fonds est mis à contribution par l’exercice du droit de superficie.
 
-<sup>3</sup> …[^art_682-3]
+<sup>3</sup> ...[^art_682-3]
 
-[^art_682-1]: Nouvelle teneur selon le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965 (RO 1964 989; FF 1962 II 1445).
-[^art_682-2]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994 (RO 1993 1404; FF 1988 III 889).
-[^art_682-3]: Abrogé par le ch. I de la LF du 4 oct. 1991, avec effet au 1er janv. 1994 (RO 1993 1404; FF 1988 III 889).
+[^art_682-1]: Nouvelle teneur selon le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1<sup>er</sup> janv. 1965 ([RO **1964** 989](https://fedlex.data.admin.ch/eli/oc/1964/993_989_1009); [FF **1962** II 1445](https://fedlex.data.admin.ch/eli/fga/1962/2_1461_1445_)).
+[^art_682-2]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1<sup>er</sup> janv. 1994 ([RO **1993** 1404](https://fedlex.data.admin.ch/eli/oc/1993/1404_1404_1404); [FF **1988** III 889](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
+[^art_682-3]: Abrogé par le ch. I de la LF du 4 oct. 1991, avec effet au 1<sup>er</sup> janv. 1994 ([RO **1993** 1404](https://fedlex.data.admin.ch/eli/oc/1993/1404_1404_1404); [FF **1988** III 889](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
 
 ###### 5. Droits de préemption sur les entreprises et les immeubles agricoles
 
@@ -8231,16 +8317,18 @@ Lorsque, par l’exploitation licite de son fonds, notamment par des travaux de 
 
 Les droits de préemption sur les entreprises et les immeubles agricoles sont en outre régis par la loi fédérale du 4 octobre 1991 sur le droit foncier rural[^art_682a-2].
 
-[^art_682a-1]: Introduit par l’art. 92 ch. 1. de la LF du 4 oct. 1991 sur le droit foncier rural, en vigueur depuis le 1er janv. 1994 (RO 1993 1410; FF 1988 III 889).
-[^art_682a-2]: RS 211.412.11
+[^art_682a-1]: Introduit par l’art. 92 ch. 1. de la LF du 4 oct. 1991 sur le droit foncier rural, en vigueur depuis le 1<sup>er</sup> janv. 1994 ([RO **1993** 1410](https://fedlex.data.admin.ch/eli/oc/1993/1410_1410_1410); [FF **1988** III 889](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
+[^art_682a-2]: [RS **211.412.11**](https://fedlex.data.admin.ch/eli/cc/1993/1410_1410_1410)
 
 ###### Art. 683[^art_683-1]
 
-[^art_683-1]: Abrogé par le ch. I de la LF du 4 oct. 1991, avec effet au 1er janv. 1994 (RO 1993 1404; FF 1988 III 889).
+[^art_683-1]: Abrogé par le ch. I de la LF du 4 oct. 1991, avec effet au 1<sup>er</sup> janv. 1994 ([RO **1993** 1404](https://fedlex.data.admin.ch/eli/oc/1993/1404_1404_1404); [FF **1988** III 889](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
 
 ###### III. Rapport de voisinage
 
-###### 1. Atteintes excessives
+###### 1. Atteintes excessives[^1_atteintes_excessives-1]
+
+[^1_atteintes_excessives-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ###### Art. 684
 
@@ -8248,7 +8336,7 @@ Les droits de préemption sur les entreprises et les immeubles agricoles sont en
 
 <sup>2</sup> Sont interdits en particulier la pollution de l’air, les mauvaises odeurs, le bruit, les vibrations, les rayonnements ou la privation de lumière ou d’ensoleillement qui ont un effet dommageable et qui excédent les limites de la tolérance que se doivent les voisins d’après l’usage local, la situation et la nature des immeubles.[^art_684-1]
 
-[^art_684-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
+[^art_684-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ###### 2. Fouilles et constructions
 
@@ -8306,7 +8394,9 @@ La législation cantonale peut déterminer la distance que les propriétaires so
 
 ###### 6. Lignes et conduites traversant un fonds
 
-###### a. Obligation de les tolérer
+###### a. Obligation de les tolérer[^a_obligation_de_les_tolérer-1]
+
+[^a_obligation_de_les_tolérer-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ###### Art. 691
 
@@ -8316,8 +8406,8 @@ La législation cantonale peut déterminer la distance que les propriétaires so
 
 <sup>3</sup> Ces raccordements sont inscrits comme servitudes au registre foncier aux frais de l’ayant droit, sur requête de l’ayant droit ou du propriétaire grevé. Le droit de conduite est opposable à un acquéreur de bonne foi, même en l’absence d’inscription.[^art_691-2]
 
-[^art_691-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
-[^art_691-2]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
+[^art_691-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
+[^art_691-2]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ###### b. Sauvegarde des intérêts du propriétaire grevé
 
@@ -8375,7 +8465,7 @@ La législation cantonale peut régler la faculté réciproque des propriétaire
 
 ###### Art. 698
 
-Les ouvrages nécessaires à l’exercice des droits de voisinage sont à la charge des propriétaires en raison de l’intérêt de chacun d’eux.
+Les ouvrages nécessaires à l’exercice des droits de voisinage sont <br>à la charge des propriétaires en raison de l’intérêt de chacun d’eux.
 
 ###### IV. Droit d’accès sur le fonds d’autrui
 
@@ -8421,8 +8511,8 @@ Est réservé le droit de la Confédération, des cantons et des communes d’ap
 
 <sup>3</sup> La législation cantonale peut alléger les conditions auxquelles le présent code soumet l’exécution de ces travaux et appliquer par analogie les mêmes règles aux terrains à bâtir et aux territoires en mouvement permanent.[^art_703-2]
 
-[^art_703-1]: Nouvelle teneur selon l’art. 121 de la LF du 3 oct. 1951 sur l’agriculture, en vigueur depuis le 1er janv. 1954 (RO 1953 1095; FF 1951 II 141).
-[^art_703-2]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994 (RO 1993 1404; FF 1988 III 889).
+[^art_703-1]: Nouvelle teneur selon l’art. 121 de la LF du 3 oct. 1951 sur l’agriculture, en vigueur depuis le 1<sup>er</sup> janv. 1954 ([RO **1953** 1095](https://fedlex.data.admin.ch/eli/oc/1953/1073_1095_1133); FF **1951** II 141).
+[^art_703-2]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1<sup>er</sup> janv. 1994 ([RO **1993** 1404](https://fedlex.data.admin.ch/eli/oc/1993/1404_1404_1404); [FF **1988** III 889](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
 
 ###### C. Sources
 
@@ -8504,9 +8594,9 @@ La législation cantonale peut accorder à des voisins ou à d’autres personne
 
 L’expropriation du terrain situé autour de sources qui dépendent d’un service d’alimentation peut être demandée dans la mesure où elle est nécessaire pour empêcher que ces sources ne soient souillées.
 
-##### Chapitre III: De la propriété par étages[^chapitre_iii_de_la_propriété_par_étages-1]
+##### Chapitre III: De la propriété par étages**[^chapitre_iii_de_la_propriété_par_étages-1]**
 
-[^chapitre_iii_de_la_propriété_par_étages-1]: Introduit par le ch. II de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965 (RO 1964 989; FF 1962 II 1445).
+[^chapitre_iii_de_la_propriété_par_étages-1]: Introduit par le ch. II de la LF du 19 déc. 1963, en vigueur depuis le 1<sup>er</sup> janv. 1965 ([RO **1964** 989](https://fedlex.data.admin.ch/eli/oc/1964/993_989_1009); [FF **1962** II 1445](https://fedlex.data.admin.ch/eli/fga/1962/2_1461_1445_)).
 
 ###### A. Éléments et objets
 
@@ -8544,7 +8634,7 @@ L’expropriation du terrain situé autour de sources qui dépendent d’un serv
 
 <sup>3</sup> L’opposition est sans effet si elle n’est pas fondée sur un juste motif.[^art_712c-1]
 
-[^art_712c-1]: Nouvelle teneur selon l’annexe 1 ch. II 3 du CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^art_712c-1]: Nouvelle teneur selon l’annexe 1 ch. II 3 du CPC du 19 déc. 2008, en vigueur depuis le 1<sup>er</sup> janv. 2011 ([RO **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6841](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 
 ###### B. Constitution et fin
 
@@ -8561,7 +8651,9 @@ L’expropriation du terrain situé autour de sources qui dépendent d’un serv
 
 <sup>3</sup> L’acte juridique n’est valable que s’il est passé en la forme authentique ou, s’il s’agit d’un testament ou d’un acte de partage successoral, en la forme prescrite par le droit des successions.
 
-###### II. Délimitation et quotes-parts
+###### II. Délimitation et quotes-parts[^ii_délimitation_et_quotes_parts-1]
+
+[^ii_délimitation_et_quotes_parts-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ###### Art. 712*e*
 
@@ -8569,7 +8661,7 @@ L’expropriation du terrain situé autour de sources qui dépendent d’un serv
 
 <sup>2</sup> Les parts ne peuvent être modifiées qu’avec le consentement de toutes les personnes directement intéressées et l’approbation de l’assemblée des copropriétaires; toutefois, chaque copropriétaire peut demander une rectification si sa part a été, par erreur, fixée inexactement ou devient inexacte par suite de modifications apportées au bâtiment ou à ses entours.
 
-[^art_712e-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
+[^art_712e-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ###### III. Fin
 
@@ -8586,8 +8678,8 @@ L’expropriation du terrain situé autour de sources qui dépendent d’un serv
 
 <sup>4</sup> Les copropriétaires qui entendent maintenir la communauté peuvent cependant éviter la dissolution en désintéressant les autres.[^art_712f-2]
 
-[^art_712f-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
-[^art_712f-2]: Introduit par le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
+[^art_712f-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
+[^art_712f-2]: Introduit par le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ###### C. Administration et utilisation
 
@@ -8603,7 +8695,7 @@ L’expropriation du terrain situé autour de sources qui dépendent d’un serv
 
 <sup>4</sup> Toute modification de l’attribution réglementaire des droits d’usage particulier doit en outre être approuvée par les propriétaires d’étages directement concernés.[^art_712g-1]
 
-[^art_712g-1]: Introduit par le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
+[^art_712g-1]: Introduit par le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ###### II. Frais et charges communs
 
@@ -8648,7 +8740,7 @@ Pour garantir son droit aux contributions des trois dernières années, la commu
 
 <sup>2</sup> Elle peut, en son nom, actionner ou être actionnée en justice, ainsi que poursuivre et être poursuivie.[^art_712l-1]
 
-[^art_712l-1]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 24 mars 2000 sur les fors, en vigueur depuis le 1er janv. 2001 (RO 2000 2355; FF 1999 2591).
+[^art_712l-1]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 24 mars 2000 sur les fors, en vigueur depuis le 1<sup>er</sup> janv. 2001 ([RO **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); FF **1999** 2591).
 
 ###### D. Organisation
 
@@ -8803,7 +8895,9 @@ Celui qui prend possession d’une chose sans maître, avec la volonté d’en d
 
 ###### 1. Publicité et recherches
 
-###### a. En général
+###### a. En général[^a_en_général-5]
+
+[^a_en_général-5]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le 1<sup>er</sup> avr. 2003 ([RO **2003** 463](https://fedlex.data.admin.ch/eli/oc/2003/100); [FF **2002** 3885](https://fedlex.data.admin.ch/eli/fga/2002/591)[5418](https://fedlex.data.admin.ch/eli/fga/2002/895)).
 
 ###### Art. 720
 
@@ -8821,8 +8915,8 @@ Celui qui prend possession d’une chose sans maître, avec la volonté d’en d
 
 <sup>2</sup> Les cantons désignent l’autorité au sens de l’al. 1.[^art_720a-2]
 
-[^art_720a-1]: Introduit par le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le 1er avr. 2003 (RO 2003 463; FF 2002 3885 5418).
-[^art_720a-2]: Cet al. entre en vigueur le 1er avr. 2004.
+[^art_720a-1]: Introduit par le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le 1<sup>er</sup> avr. 2003 ([RO **2003** 463](https://fedlex.data.admin.ch/eli/oc/2003/100); [FF **2002** 3885](https://fedlex.data.admin.ch/eli/fga/2002/591)[5418](https://fedlex.data.admin.ch/eli/fga/2002/895)).
+[^art_720a-2]: Cet al. entre en vigueur le 1<sup>er</sup> avr. 2004.
 
 ###### 2. Garde de la chose et vente aux enchères
 
@@ -8848,8 +8942,8 @@ Celui qui prend possession d’une chose sans maître, avec la volonté d’en d
 
 <sup>3</sup> Si la chose a été trouvée dans une maison habitée ou dans des locaux et installations affectés à un service public, le maître de la maison, le locataire ou l’établissement ont les obligations de celui qui a trouvé la chose, mais ne peuvent réclamer une gratification.
 
-[^art_722-1]: Introduit par le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le 1er avr. 2003 (RO 2003 463; FF 2002 3885 5418).
-[^art_722-2]: Introduit par le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le 1er avr. 2003 (RO 2003 463; FF 2002 3885 5418).
+[^art_722-1]: Introduit par le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le 1<sup>er</sup> avr. 2003 ([RO **2003** 463](https://fedlex.data.admin.ch/eli/oc/2003/100); [FF **2002** 3885](https://fedlex.data.admin.ch/eli/fga/2002/591)[5418](https://fedlex.data.admin.ch/eli/fga/2002/895)).
+[^art_722-2]: Introduit par le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le 1<sup>er</sup> avr. 2003 ([RO **2003** 463](https://fedlex.data.admin.ch/eli/oc/2003/100); [FF **2002** 3885](https://fedlex.data.admin.ch/eli/fga/2002/591)[5418](https://fedlex.data.admin.ch/eli/fga/2002/895)).
 
 ###### 4. Trésor
 
@@ -8873,8 +8967,8 @@ Celui qui prend possession d’une chose sans maître, avec la volonté d’en d
 
 <sup>3</sup> L’auteur de la découverte et de même, s’il s’agit d’un trésor, le propriétaire a droit à une indemnité équitable, qui n’excédera pas la valeur de la chose.
 
-[^art_724-1]: Nouvelle teneur selon l’art. 32 ch. 1 de la LF du 20 juin 2003 sur le transfert des biens culturels, en vigueur depuis le 1er juin 2005 (RO 2005 1869; FF 2002 505).
-[^art_724-2]: Introduit par l’art. 32 ch. 1 de la LF du 20 juin 2003 sur le transfert des biens culturels, en vigueur depuis le 1er juin 2005 (RO 2005 1869; FF 2002 505).
+[^art_724-1]: Nouvelle teneur selon l’art. 32 ch. 1 de la LF du 20 juin 2003 sur le transfert des biens culturels, en vigueur depuis le 1<sup>er</sup> juin 2005 ([RO **2005** 1869](https://fedlex.data.admin.ch/eli/oc/2005/317); [FF **2002** 505](https://fedlex.data.admin.ch/eli/fga/2002/93)).
+[^art_724-2]: Introduit par l’art. 32 ch. 1 de la LF du 20 juin 2003 sur le transfert des biens culturels, en vigueur depuis le 1<sup>er</sup> juin 2005 ([RO **2005** 1869](https://fedlex.data.admin.ch/eli/oc/2005/317); [FF **2002** 505](https://fedlex.data.admin.ch/eli/fga/2002/93)).
 
 ###### IV. Épaves
 
@@ -8918,9 +9012,9 @@ Celui qui prend possession d’une chose sans maître, avec la volonté d’en d
 
 <sup>3</sup> Les règles établies pour la prescription des créances s’appliquent à la computation des délais, à l’interruption et à la suspension de la prescription acquisitive.
 
-[^art_728-1]: Introduit par le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le 1er avr. 2003 (RO 2003 463; FF 2002 3885 5418).
-[^art_728-2]: RS 444.1
-[^art_728-3]: Introduit par l’art. 32 ch. 1 de la LF du 20 juin 2003 sur le transfert des biens culturels, en vigueur depuis le 1er juin 2005 (RO 2005 1869; FF 2002 505).
+[^art_728-1]: Introduit par le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le 1<sup>er</sup> avr. 2003 ([RO **2003** 463](https://fedlex.data.admin.ch/eli/oc/2003/100); [FF **2002** 3885](https://fedlex.data.admin.ch/eli/fga/2002/591)[5418](https://fedlex.data.admin.ch/eli/fga/2002/895)).
+[^art_728-2]: [RS **444.1**](https://fedlex.data.admin.ch/eli/cc/2005/317)
+[^art_728-3]: Introduit par l’art. 32 ch. 1 de la LF du 20 juin 2003 sur le transfert des biens culturels, en vigueur depuis le 1<sup>er</sup> juin 2005 ([RO **2005** 1869](https://fedlex.data.admin.ch/eli/oc/2005/317); [FF **2002** 505](https://fedlex.data.admin.ch/eli/fga/2002/93)).
 
 ##### C. Perte de la propriété mobilière
 
@@ -8930,7 +9024,7 @@ La propriété mobilière ne s’éteint point par la perte de la possession, ta
 
 ### Deuxième partie: Des autres droits réels
 
-#### Titre vingt et unième: <br>Des servitudes et des charges foncières
+#### Titre vingt et unième: Des servitudes et des charges foncières
 
 ##### Chapitre I: Des servitudes foncières
 
@@ -8942,7 +9036,7 @@ La propriété mobilière ne s’éteint point par la perte de la possession, ta
 
 <sup>2</sup> Une obligation de faire ne peut être rattachée qu’accessoirement à une servitude. Cette obligation ne lie l’acquéreur du fonds dominant ou du fonds servant que si elle résulte d’une inscription au registre foncier.[^art_730-1]
 
-[^art_730-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
+[^art_730-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ###### B. Constitution et extinction des servitudes
 
@@ -8966,7 +9060,7 @@ La propriété mobilière ne s’éteint point par la perte de la possession, ta
 
 <sup>2</sup> La servitude doit être dessinée sur un extrait de plan du registre foncier lorsque son exercice se limite à une partie de l’immeuble et que le lieu où elle s’exerce n’est pas décrit avec suffisamment de précision dans le titre.
 
-[^art_732-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
+[^art_732-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ###### 3. Servitude sur son propre fonds
 
@@ -9040,7 +9134,7 @@ Les droits de passage, tels que le passage à pied ou à char, ou en saison mort
 
 <sup>2</sup> Le droit de quitter la communauté par renonciation à la servitude peut être exclu pour 30 ans au plus par une convention passée dans la forme prescrite pour l’acte constitutif de la servitude. Cette convention peut être annotée au registre foncier.
 
-[^art_740a-1]: Introduit par le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
+[^art_740a-1]: Introduit par le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ###### II. Charge d’entretien
 
@@ -9050,9 +9144,11 @@ Les droits de passage, tels que le passage à pied ou à char, ou en saison mort
 
 <sup>2</sup> Si ces ouvrages sont également utiles au propriétaire grevé, la charge de l’entretien incombe aux deux parties, en proportion de leur intérêt. Une convention dérogeant à ce principe n’oblige l’acquéreur du fonds dominant ou du fonds servant que si elle résulte des pièces justificatives du registre foncier.[^art_741-1]
 
-[^art_741-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
+[^art_741-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
-###### III. Transport de la charge
+###### III. Transport de la charge[^iii_transport_de_la_charge-1]
+
+[^iii_transport_de_la_charge-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ###### Art. 742
 
@@ -9060,9 +9156,9 @@ Les droits de passage, tels que le passage à pied ou à char, ou en saison mort
 
 <sup>2</sup> Il a cette faculté, même si l’assiette primitive de la servitude figure au registre foncier.
 
-<sup>3</sup> …[^art_742-1]
+<sup>3</sup> ...[^art_742-1]
 
-[^art_742-1]: Abrogé par le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), avec effet au 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
+[^art_742-1]: Abrogé par le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), avec effet au 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ###### IV. Division d’un fonds
 
@@ -9074,13 +9170,13 @@ Les droits de passage, tels que le passage à pied ou à char, ou en saison mort
 
 <sup>3</sup> La procédure d’épuration obéit aux dispositions sur la radiation et la modification des inscriptions au registre foncier.
 
-[^art_743-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
-
-##### Chapitre II: <br>Des autres servitudes, en particulier de l’usufruit
+[^art_743-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ###### Art. 744[^art_744-1]
 
-[^art_744-1]: Abrogé par le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), avec effet au 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
+[^art_744-1]: Abrogé par le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), avec effet au 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
+
+##### Chapitre II: Des autres servitudes, en particulier de l’usufruit
 
 ###### A. De l’usufruit
 
@@ -9094,7 +9190,7 @@ Les droits de passage, tels que le passage à pied ou à char, ou en saison mort
 
 <sup>3</sup> L’usufruit d’un immeuble peut être limité à une partie définie d’un bâtiment ou de l’immeuble.[^art_745-1]
 
-[^art_745-1]: Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4121; FF 2002 4395).
+[^art_745-1]: Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1<sup>er</sup> janv. 2004 ([RO **2003** 4121](https://fedlex.data.admin.ch/eli/oc/2003/613); [FF **2002** 4395](https://fedlex.data.admin.ch/eli/fga/2002/775)).
 
 ###### II. Constitution de l’usufruit
 
@@ -9106,11 +9202,11 @@ Les droits de passage, tels que le passage à pied ou à char, ou en saison mort
 
 <sup>2</sup> Les règles concernant la propriété sont applicables, sauf dispositions contraires, à l’acquisition de l’usufruit tant mobilier qu’immobilier et à l’inscription.
 
-###### 2. …
+###### 2. ...
 
 ###### Art. 747[^art_747-1]
 
-[^art_747-1]: Abrogé par le ch. I 2 de la LF du 5 oct. 1984, avec effet au 1er janv. 1988 (RO 1986 122; FF 1979 II 1179).
+[^art_747-1]: Abrogé par le ch. I 2 de la LF du 5 oct. 1984, avec effet au 1<sup>er</sup> janv. 1988 ([RO **1986** 122](https://fedlex.data.admin.ch/eli/oc/1986/122_122_122); [FF **1979** II 1179](https://fedlex.data.admin.ch/eli/fga/1979/2_1191_1179_1119)).
 
 ###### III. Extinction de l’usufruit
 
@@ -9398,7 +9494,9 @@ L’usufruit des choses dont la jouissance consiste dans l’extraction de parti
 
 ###### C. Droit de superficie
 
-###### I. Objet et immatriculation au registre foncier
+###### I. Objet et immatriculation au registre foncier[^i_objet_et_immatriculation_au_registre_f-1]
+
+[^i_objet_et_immatriculation_au_registre_f-1]: Nouvelle teneur selon le ch. I de la LF du 19 mars 1965, en vigueur depuis le 1<sup>er</sup> juil. 1965 ([RO **1965** 449](https://fedlex.data.admin.ch/eli/oc/1965/445_449_443); [FF **1963** I 993](https://fedlex.data.admin.ch/eli/fga/1963/1_969_993_537)).
 
 ###### Art. 779
 
@@ -9416,9 +9514,11 @@ L’usufruit des choses dont la jouissance consiste dans l’extraction de parti
 
 <sup>2</sup> La rente du droit de superficie et les éventuelles autres dispositions contractuelles doivent être passées en la forme authentique lorsqu’il est prévu de les annoter au registre foncier.
 
-[^art_779a-1]: Introduit par le ch. I de la LF du 19 mars 1965 (RO 1965 449; FF 1963 I 993). Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
+[^art_779a-1]: Introduit par le ch. I de la LF du 19 mars 1965 ([RO **1965** 449](https://fedlex.data.admin.ch/eli/oc/1965/445_449_443); [FF **1963** I 993](https://fedlex.data.admin.ch/eli/fga/1963/1_969_993_537)). Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
-###### III. Contenu, étendue et annotation
+###### III. Contenu, étendue et annotation[^iii_contenu_étendue_et_annotation-1]
+
+[^iii_contenu_étendue_et_annotation-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ###### Art. 779*b*[^art_779b-1]
 
@@ -9426,8 +9526,8 @@ L’usufruit des choses dont la jouissance consiste dans l’extraction de parti
 
 <sup>2</sup> Si les parties en conviennent, d’autres dispositions contractuelles peuvent être annotées au registre foncier.[^art_779b-2]
 
-[^art_779b-1]: Introduit par le ch. I de la LF du 19 mars 1965, en vigueur depuis le 1er juil. 1965 (RO 1965 449; FF 1963 I 993).
-[^art_779b-2]: Introduit par le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
+[^art_779b-1]: Introduit par le ch. I de la LF du 19 mars 1965, en vigueur depuis le 1<sup>er</sup> juil. 1965 ([RO **1965** 449](https://fedlex.data.admin.ch/eli/oc/1965/445_449_443); [FF **1963** I 993](https://fedlex.data.admin.ch/eli/fga/1963/1_969_993_537)).
+[^art_779b-2]: Introduit par le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ###### IV. Effets à l’expiration de la durée
 
@@ -9437,7 +9537,7 @@ L’usufruit des choses dont la jouissance consiste dans l’extraction de parti
 
 À l’expiration du droit de superficie, les constructions font retour au propriétaire du fonds et deviennent partie intégrante de ce fonds.
 
-[^art_779c-1]: Introduit par le ch. I de la LF du 19 mars 1965, en vigueur depuis le 1er juil. 1965 (RO 1965 449; FF 1963 I 993).
+[^art_779c-1]: Introduit par le ch. I de la LF du 19 mars 1965, en vigueur depuis le 1<sup>er</sup> juil. 1965 ([RO **1965** 449](https://fedlex.data.admin.ch/eli/oc/1965/445_449_443); [FF **1963** I 993](https://fedlex.data.admin.ch/eli/fga/1963/1_969_993_537)).
 
 ###### 2. Indemnité
 
@@ -9449,11 +9549,11 @@ L’usufruit des choses dont la jouissance consiste dans l’extraction de parti
 
 <sup>3</sup> L’inscription doit se faire au plus tard trois mois après l’expiration du droit de superficie.
 
-[^art_779d-1]: Introduit par le ch. I de la LF du 19 mars 1965, en vigueur depuis le 1er juil. 1965 (RO 1965 449; FF 1963 I 993).
+[^art_779d-1]: Introduit par le ch. I de la LF du 19 mars 1965, en vigueur depuis le 1<sup>er</sup> juil. 1965 ([RO **1965** 449](https://fedlex.data.admin.ch/eli/oc/1965/445_449_443); [FF **1963** I 993](https://fedlex.data.admin.ch/eli/fga/1963/1_969_993_537)).
 
 ###### Art. 779*e*[^art_779e-1]
 
-[^art_779e-1]: Introduit par le ch. I de la LF du 19 mars 1965 (RO 1965 449; FF 1963 I 993). Abrogé par le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), avec effet au 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
+[^art_779e-1]: Introduit par le ch. I de la LF du 19 mars 1965 ([RO **1965** 449](https://fedlex.data.admin.ch/eli/oc/1965/445_449_443); [FF **1963** I 993](https://fedlex.data.admin.ch/eli/fga/1963/1_969_993_537)). Abrogé par le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), avec effet au 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ###### V. Retour anticipé
 
@@ -9463,7 +9563,7 @@ L’usufruit des choses dont la jouissance consiste dans l’extraction de parti
 
 Si le superficiaire excède gravement son droit réel ou viole gravement des obligations contractuelles, le propriétaire peut provoquer le retour anticipé en demandant le transfert à son nom du droit de superficie avec tous les droits et charges qui y sont attachés.
 
-[^art_779f-1]: Introduit par le ch. I de la LF du 19 mars 1965, en vigueur depuis le 1er juil. 1965 (RO 1965 449; FF 1963 I 993).
+[^art_779f-1]: Introduit par le ch. I de la LF du 19 mars 1965, en vigueur depuis le 1<sup>er</sup> juil. 1965 ([RO **1965** 449](https://fedlex.data.admin.ch/eli/oc/1965/445_449_443); [FF **1963** I 993](https://fedlex.data.admin.ch/eli/fga/1963/1_969_993_537)).
 
 ###### 2. Exercice du droit de retour
 
@@ -9473,7 +9573,7 @@ Si le superficiaire excède gravement son droit réel ou viole gravement des obl
 
 <sup>2</sup> Le droit de superficie n’est transféré au propriétaire que si l’indemnité a été versée ou garantie.
 
-[^art_779g-1]: Introduit par le ch. I de la LF du 19 mars 1965, en vigueur depuis le 1er juil. 1965 (RO 1965 449; FF 1963 I 993).
+[^art_779g-1]: Introduit par le ch. I de la LF du 19 mars 1965, en vigueur depuis le 1<sup>er</sup> juil. 1965 ([RO **1965** 449](https://fedlex.data.admin.ch/eli/oc/1965/445_449_443); [FF **1963** I 993](https://fedlex.data.admin.ch/eli/fga/1963/1_969_993_537)).
 
 ###### 3. Autres cas d’application
 
@@ -9481,7 +9581,7 @@ Si le superficiaire excède gravement son droit réel ou viole gravement des obl
 
 Les dispositions concernant l’exercice du droit de retour s’appliquent à tout moyen que le propriétaire s’est réservé de mettre fin prématurément au droit de superficie ou d’en demander la rétrocession en cas de violation de ses obligations par le superficiaire.
 
-[^art_779h-1]: Introduit par le ch. I de la LF du 19 mars 1965, en vigueur depuis le 1er juil. 1965 (RO 1965 449; FF 1963 I 993).
+[^art_779h-1]: Introduit par le ch. I de la LF du 19 mars 1965, en vigueur depuis le 1<sup>er</sup> juil. 1965 ([RO **1965** 449](https://fedlex.data.admin.ch/eli/oc/1965/445_449_443); [FF **1963** I 993](https://fedlex.data.admin.ch/eli/fga/1963/1_969_993_537)).
 
 ###### VI. Garantie de la rente du droit de superficie
 
@@ -9493,7 +9593,7 @@ Les dispositions concernant l’exercice du droit de retour s’appliquent à to
 
 <sup>2</sup> Si la rente ne consiste pas en annuités égales, l’inscription de l’hypothèque légale peut être requise pour le montant qui, la rente étant uniformément répartie, représente trois annuités.
 
-[^art_779i-1]: Introduit par le ch. I de la LF du 19 mars 1965, en vigueur depuis le 1er juil. 1965 (RO 1965 449; FF 1963 I 993).
+[^art_779i-1]: Introduit par le ch. I de la LF du 19 mars 1965, en vigueur depuis le 1<sup>er</sup> juil. 1965 ([RO **1965** 449](https://fedlex.data.admin.ch/eli/oc/1965/445_449_443); [FF **1963** I 993](https://fedlex.data.admin.ch/eli/fga/1963/1_969_993_537)).
 
 ###### 2. Inscription
 
@@ -9503,7 +9603,7 @@ Les dispositions concernant l’exercice du droit de retour s’appliquent à to
 
 <sup>2</sup> Les dispositions relatives à la constitution de l’hypothèque des artisans et entrepreneurs s’appliquent par analogie.
 
-[^art_779k-1]: Introduit par le ch. I de la LF du 19 mars 1965, en vigueur depuis le 1er juil. 1965 (RO 1965 449; FF 1963 I 993).
+[^art_779k-1]: Introduit par le ch. I de la LF du 19 mars 1965, en vigueur depuis le 1<sup>er</sup> juil. 1965 ([RO **1965** 449](https://fedlex.data.admin.ch/eli/oc/1965/445_449_443); [FF **1963** I 993](https://fedlex.data.admin.ch/eli/fga/1963/1_969_993_537)).
 
 ###### VII. Durée maximum
 
@@ -9513,7 +9613,7 @@ Les dispositions concernant l’exercice du droit de retour s’appliquent à to
 
 <sup>2</sup> Il peut en tout temps être prolongé, en la forme prescrite pour sa constitution, pour une nouvelle durée maximum de cent ans, mais tout engagement pris d’avance à ce sujet est nul.
 
-[^art_779l-1]: Introduit par le ch. I de la LF du 19 mars 1965, en vigueur depuis le 1er juil. 1965 (RO 1965 449; FF 1963 I 993).
+[^art_779l-1]: Introduit par le ch. I de la LF du 19 mars 1965, en vigueur depuis le 1<sup>er</sup> juil. 1965 ([RO **1965** 449](https://fedlex.data.admin.ch/eli/oc/1965/445_449_443); [FF **1963** I 993](https://fedlex.data.admin.ch/eli/fga/1963/1_969_993_537)).
 
 ###### D. Droit à une source sur fonds d’autrui
 
@@ -9541,7 +9641,7 @@ Les dispositions concernant l’exercice du droit de retour s’appliquent à to
 
 Si le propriétaire est introuvable ou que les organes prescrits d’une personne morale ou d’une autre entité juridique font défaut, les dispositions sur les mesures judiciaires sont applicables par analogie aux ayants droit d’une servitude inscrits au registre foncier.
 
-[^art_781a-1]: Introduit par le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
+[^art_781a-1]: Introduit par le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ##### Chapitre III: Des charges foncières
 
@@ -9555,7 +9655,7 @@ Si le propriétaire est introuvable ou que les organes prescrits d’une personn
 
 <sup>3</sup> Sous réserve des charges foncières de droit public, les prestations doivent être en corrélation avec l’économie du fonds grevé ou se rattacher aux besoins de l’exploitation du fonds dominant.[^art_782-1]
 
-[^art_782-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
+[^art_782-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ###### B. Constitution et extinction
 
@@ -9577,11 +9677,11 @@ Si le propriétaire est introuvable ou que les organes prescrits d’une personn
 
 Les dispositions sur les hypothèques légales du droit cantonal sont applicables par analogie à la constitution des charges foncières de droit public et à leurs effets à l’égard des tiers de bonne foi.
 
-[^art_784-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
+[^art_784-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ###### Art. 785[^art_785-1]
 
-[^art_785-1]: Abrogé par le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), avec effet au 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
+[^art_785-1]: Abrogé par le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), avec effet au 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ###### II. Extinction
 
@@ -9601,14 +9701,14 @@ Les dispositions sur les hypothèques légales du droit cantonal sont applicable
 
 <sup>1</sup> Le créancier peut demander le rachat de la charge foncière, lorsqu’une convention l’y autorise et, en outre:
 
-- 1. [^art_787-1] si l’immeuble grevé est divisé et que le créancier n’accepte pas le report de la dette sur les parcelles;
+- 1.[^art_787-1] si l’immeuble grevé est divisé et que le créancier n’accepte pas le report de la dette sur les parcelles;
 - 2. si le propriétaire diminue la valeur de l’immeuble sans offrir des sûretés en échange;
 - 3. s’il n’a pas acquitté ses prestations de trois années consécutives.
 
 <sup>2</sup> Si le créancier demande le rachat de la charge foncière à cause de la division de l’immeuble, il doit, dans le délai d’un mois à compter du jour où le report de la dette est devenu définitif, dénoncer la charge foncière avec effet après douze mois.[^art_787-2]
 
-[^art_787-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
-[^art_787-2]: Introduit par le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
+[^art_787-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
+[^art_787-2]: Introduit par le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ###### b. Droit du débiteur de l’opérer
 
@@ -9655,7 +9755,7 @@ Le rachat s’opère pour la somme inscrite au registre foncier comme valeur de 
 
 <sup>2</sup> Si l’immeuble grevé est divisé, les propriétaires des parcelles deviennent débiteurs de la charge foncière. Les dispositions sur la division des immeubles grevés d’hypothèques s’appliquent au report de la dette sur les parcelles.[^art_792-1]
 
-[^art_792-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
+[^art_792-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 #### Titre vingt-deuxième: Du gage immobilier
 
@@ -9671,7 +9771,7 @@ Le rachat s’opère pour la somme inscrite au registre foncier comme valeur de 
 
 <sup>2</sup> Toute autre forme est prohibée.
 
-[^art_793-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
+[^art_793-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ###### II. Créance garantie
 
@@ -9727,8 +9827,8 @@ Le rachat s’opère pour la somme inscrite au registre foncier comme valeur de 
 
 L’engagement des immeubles agricoles est en outre régi par la loi fédérale du 4 octobre 1991 sur le droit foncier rural[^art_798a-2].
 
-[^art_798a-1]: Introduit par l’art. 92 ch. 1. de la LF du 4 oct. 1991 sur le droit foncier rural, en vigueur depuis le 1er janv. 1994 (RO 1993 1410; FF 1988 III 889).
-[^art_798a-2]: RS 211.412.11
+[^art_798a-1]: Introduit par l’art. 92 ch. 1. de la LF du 4 oct. 1991 sur le droit foncier rural, en vigueur depuis le 1<sup>er</sup> janv. 1994 ([RO **1993** 1410](https://fedlex.data.admin.ch/eli/oc/1993/1410_1410_1410); [FF **1988** III 889](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
+[^art_798a-2]: [RS **211.412.11**](https://fedlex.data.admin.ch/eli/cc/1993/1410_1410_1410)
 
 ###### B. Constitution et extinction
 
@@ -9742,7 +9842,7 @@ L’engagement des immeubles agricoles est en outre régi par la loi fédérale 
 
 <sup>2</sup> L’acte constitutif du gage immobilier n’est valable que s’il est passé en la forme authentique.[^art_799-1]
 
-[^art_799-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
+[^art_799-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ###### 2. Si l’immeuble est propriété de plusieurs
 
@@ -9828,8 +9928,8 @@ L’inscription d’un gage immobilier rend la créance imprescriptible.
 
 <sup>4</sup> S’il dépasse 1000 francs et s’il n’a pas été inscrit dans les quatre mois à compter de la fin des mesures, le droit de gage ne peut être opposé aux tiers qui se sont fondés de bonne foi sur le registre foncier.[^art_808-2]
 
-[^art_808-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
-[^art_808-2]: Introduit par le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
+[^art_808-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
+[^art_808-2]: Introduit par le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ###### b. Sûretés et rétablissement de l’état antérieur
 
@@ -9851,8 +9951,8 @@ L’inscription d’un gage immobilier rend la créance imprescriptible.
 
 <sup>3</sup> S’il dépasse 1000 francs et qu’il n’a pas été inscrit au registre foncier dans les quatre mois à compter de la fin des mesures, le droit de gage ne peut être opposé aux tiers qui se sont fondés de bonne foi sur le registre foncier.[^art_810-2]
 
-[^art_810-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
-[^art_810-2]: Introduit par le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
+[^art_810-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
+[^art_810-2]: Introduit par le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ###### 3. Aliénation de petites parcelles
 
@@ -9924,11 +10024,11 @@ Lorsqu’un droit de gage a été constitué en rang postérieur et qu’il n’
 
 - 1. le capital;
 - 2. les frais de poursuite et les intérêts moratoires;
-- 3. [^art_818-1] les intérêts de trois années échus au moment de l’ouverture de la faillite ou de la réquisition de vente et ceux qui ont couru depuis la dernière échéance; la cédule hypothécaire ne garantit au créancier que les intérêts effectivement dus.
+- 3.[^art_818-1] les intérêts de trois années échus au moment de l’ouverture de la faillite ou de la réquisition de vente et ceux qui ont couru depuis la dernière échéance; la cédule hypothécaire ne garantit au créancier que les intérêts effectivement dus.
 
 <sup>2</sup> Le taux primitif de l’intérêt ne peut dans la suite être porté à plus du 5 % au préjudice des créanciers postérieurs.
 
-[^art_818-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
+[^art_818-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ###### 4. Garanties pour impenses nécessaires
 
@@ -9938,7 +10038,7 @@ Lorsqu’un droit de gage a été constitué en rang postérieur et qu’il n’
 
 <sup>2</sup> S’il dépasse 1000 francs et qu’il n’a pas été inscrit au registre foncier dans les quatre mois à compter de l’accomplissement de l’acte en question, le droit de gage ne peut être opposé aux tiers qui se sont fondés de bonne foi sur le registre foncier.
 
-[^art_819-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
+[^art_819-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ###### VIII. Droit de gage en cas d’améliorations du sol
 
@@ -9974,7 +10074,7 @@ Lorsqu’un droit de gage a été constitué en rang postérieur et qu’il n’
 
 Lorsque le créancier gagiste ne peut être identifié ou que son domicile est inconnu, le juge peut, sur requête du débiteur ou d’autres intéressés, ordonner les mesures nécessaires dans les cas où l’intervention personnelle du créancier est prévue par la loi et où il y a lieu de prendre d’urgence une décision.
 
-[^art_823-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
+[^art_823-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ##### Chapitre II: De l’hypothèque
 
@@ -10098,7 +10198,7 @@ L’inscription au registre foncier n’est pas nécessaire pour valider la cess
 
 <sup>3</sup> Les réglementations cantonales plus restrictives sont réservées.
 
-[^art_836-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
+[^art_836-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ###### II. De droit privé fédéral
 
@@ -10116,7 +10216,7 @@ L’inscription au registre foncier n’est pas nécessaire pour valider la cess
 
 <sup>3</sup> L’ayant droit ne peut renoncer d’avance à ces hypothèques légales.
 
-[^art_837-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
+[^art_837-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ###### 2. Vendeur, cohéritiers, indivis
 
@@ -10142,7 +10242,7 @@ L’hypothèque légale du vendeur, des cohéritiers ou des indivis sera inscrit
 
 <sup>6</sup> S’il est constaté sur la base d’un jugement que l’immeuble fait partie du patrimoine administratif, l’inscription provisoire du gage est radiée. Pour autant que les conditions prévues à l’al. 4 soient remplies, le cautionnement légal la remplace. Le délai est réputé sauvegardé par l’inscription provisoire du droit de gage.
 
-[^art_839-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
+[^art_839-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ###### b. Rang
 
@@ -10160,9 +10260,9 @@ Les artisans et entrepreneurs au bénéfice d’hypothèques légales séparéme
 
 <sup>3</sup> Dès que le début des travaux a été mentionné au registre foncier sur l’avis d’un ayant droit, et jusqu’à la fin du délai d’inscription, aucun gage immobilier ne peut être inscrit, si ce n’est sous forme d’hypothèque.
 
-##### Chapitre III:[^chapitre_iii_de_la_cédule_hypothécaire-1] De la cédule hypothécaire
+##### Chapitre III:**[^chapitre_iii_de_la_cédule_hypothécaire-1]** De la cédule hypothécaire
 
-[^chapitre_iii_de_la_cédule_hypothécaire-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
+[^chapitre_iii_de_la_cédule_hypothécaire-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ###### A. Dispositions générales
 
@@ -10376,11 +10476,11 @@ La cédule hypothécaire sur papier ne peut être radiée du registre avant la c
 
 ###### Art. 865
 
-<sup>1</sup> Lorsqu’un titre est perdu ou qu’il a été détruit sans intention d’éteindre la dette, le créancier peut requérir du juge qu’il en prononce l’annulation et en exige le paiement ou, si la créance n’est pas encore exigible, qu’il délivre un nouveau titre.
+1 Lorsqu’un titre est perdu ou qu’il a été détruit sans intention d’éteindre la dette, le créancier peut requérir du juge qu’il en prononce l’annulation et en exige le paiement ou, si la créance n’est pas encore exigible, qu’il délivre un nouveau titre.
 
-<sup>2</sup> L’annulation a lieu de la manière prescrite pour les titres au porteur; le délai d’opposition est de six mois.
+2 L’annulation a lieu de la manière prescrite pour les titres au porteur; le délai d’opposition est de six mois.
 
-<sup>3</sup> Le débiteur a pareillement le droit de faire prononcer l’annulation d’un titre acquitté qui ne peut être représenté.
+3 Le débiteur a pareillement le droit de faire prononcer l’annulation d’un titre acquitté qui ne peut être représenté.
 
 ###### Art. 866 à 874
 
@@ -10397,13 +10497,13 @@ Des obligations nominatives ou au porteur peuvent être garanties par un gage im
 - 1. en constituant une hypothèque ou une cédule hypothécaire pour la totalité de l’emprunt et en désignant un représentant des créanciers et du débiteur;
 - 2. en constituant un gage immobilier pour la totalité de l’emprunt au profit de l’établissement chargé de l’émission et en grevant la créance ainsi garantie d’un gage en faveur des obligataires.
 
-#### Titre vingt-troisième: Du gage mobilier
-
-##### Chapitre I: <br>Du nantissement et du droit de rétention
-
 ###### Art. 876 à 883[^art_876-1]
 
-[^art_876-1]: Abrogés par le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), avec effet au 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
+[^art_876-1]: Abrogés par le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), avec effet au 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
+
+#### Titre vingt-troisième: Du gage mobilier
+
+##### Chapitre I: Du nantissement et du droit de rétention
 
 ###### A. Nantissement
 
@@ -10429,8 +10529,8 @@ Des obligations nominatives ou au porteur peuvent être garanties par un gage im
 
 <sup>3</sup> Les cantons peuvent percevoir des émoluments pour les inscriptions au registre et les opérations qui leur sont liées; ils désignent les arrondissements et les fonctionnaires chargés de la tenue du registre.[^art_885-2]
 
-[^art_885-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994 (RO 1993 1404; FF 1988 III 889).
-[^art_885-2]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994 (RO 1993 1404; FF 1988 III 889).
+[^art_885-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1<sup>er</sup> janv. 1994 ([RO **1993** 1404](https://fedlex.data.admin.ch/eli/oc/1993/1404_1404_1404); [FF **1988** III 889](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
+[^art_885-2]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1<sup>er</sup> janv. 1994 ([RO **1993** 1404](https://fedlex.data.admin.ch/eli/oc/1993/1404_1404_1404); [FF **1988** III 889](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
 
 ###### 3. Droit de gage subséquent
 
@@ -10572,8 +10672,8 @@ Est nulle toute clause qui autoriserait le créancier à s’approprier le gage 
 
 <sup>3</sup> L’engagement des titres intermédiés est régi exclusivement par la loi du 3 octobre 2008 sur les titres intermédiés[^art_901-1].[^art_901-2]
 
-[^art_901-1]: RS 957.1
-[^art_901-2]: Introduit par l’annexe ch. 1 de la LF du 3 oct. 2008 sur les titres intermédiés, en vigueur depuis le 1er janv. 2010 (RO 2009 3577; FF 2006 8817).
+[^art_901-1]: [RS **957.1**](https://fedlex.data.admin.ch/eli/cc/2009/450)
+[^art_901-2]: Introduit par l’annexe ch. 1 de la LF du 3 oct. 2008 sur les titres intermédiés, en vigueur depuis le 1<sup>er</sup> janv. 2010 ([RO **2009** 3577](https://fedlex.data.admin.ch/eli/oc/2009/450); [FF **2006** 8817](https://fedlex.data.admin.ch/eli/fga/2006/1228)).
 
 ###### III. Titres représentatifs de marchandises et warrants
 
@@ -10599,7 +10699,9 @@ L’engagement subséquent d’une créance déjà grevée d’un droit de gage 
 
 <sup>2</sup> Lorsque ces prestations accessoires sont représentées par des titres particuliers, elles ne sont comprises dans le gage, sauf stipulation contraire, que si elles ont été engagées elles-mêmes conformément à la loi.
 
-###### II. Représentation d’actions et de parts sociales d’une société à responsabilité limitée données en gage
+###### II. Représentation d’actions et de parts sociales d’une société à responsabilité limitée données en gage[^ii_représentation_d_actions_et_de_parts_-1]
+
+[^ii_représentation_d_actions_et_de_parts_-1]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1<sup>er</sup> janvier 2008 ([RO **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2949](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3745](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 ###### Art. 905
 
@@ -10607,7 +10709,7 @@ L’engagement subséquent d’une créance déjà grevée d’un droit de gage 
 
 <sup>2</sup> Les parts sociales d’une société à responsabilité limitée données en gage sont représentées dans l’assemblée des associés par l’associé lui-même et non par le créancier gagiste.[^art_905-1]
 
-[^art_905-1]: Introduit par l’annexe ch. 1 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janvier 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+[^art_905-1]: Introduit par l’annexe ch. 1 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1<sup>er</sup> janvier 2008 ([RO **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2949](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3745](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 ###### III. Administration et remboursement
 
@@ -10701,19 +10803,19 @@ Ceux qui font métier d’acheter sous pacte de réméré sont assimilés aux pr
 
 <sup>1</sup> La législation cantonale peut établir d’autres règles pour l’exercice de la profession de prêteur sur gages.
 
-<sup>2</sup> …[^art_915-1]
+<sup>2</sup> ...[^art_915-1]
 
-[^art_915-1]: Abrogé par le ch. II 21 de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs des cantons par la Confédération, avec effet au 1er fév. 1991 (RO 1991 362; FF 1988 II 1293).
+[^art_915-1]: Abrogé par le ch. II 21 de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs des cantons par la Confédération, avec effet au 1<sup>er</sup> fév. 1991 ([RO **1991** 362](https://fedlex.data.admin.ch/eli/oc/1991/362_362_362); [FF **1988** II 1293](https://fedlex.data.admin.ch/eli/fga/1988/2_1333_1293_1149)).
 
-##### Chapitre IV …
+##### Chapitre IV ...
+
+###### Art. 916 à 918[^art_916-1]
+
+[^art_916-1]: Abrogés par l’art. 52 al. 2 de la LF du 25 juin 1930 sur l’émission de lettres de gage, avec effet au 1<sup>er</sup> fév. 1931 ([RO **47** 113](https://fedlex.data.admin.ch/eli/oc/47/109_113_57); [FF **1925** III 547](https://fedlex.data.admin.ch/eli/fga/1925/3_527_547_)).
 
 ### Troisième partie: De la possession et du registre foncier
 
 #### Titre vingt-quatrième: De la possession
-
-##### Art. 916 à 918[^art_916-1]
-
-[^art_916-1]: Abrogés par l’art. 52 al. 2 de la LF du 25 juin 1930 sur l’émission de lettres de gage, avec effet au 1er fév. 1931 (RO 47 113; FF 1925 III 547).
 
 ##### A. Définition et formes
 
@@ -10857,9 +10959,9 @@ L’acquéreur de bonne foi auquel une chose mobilière est transférée à titr
 
 <sup>3</sup> La restitution est soumise d’ailleurs aux règles concernant les droits du possesseur de bonne foi.
 
-[^art_934-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le 1er avr. 2003 (RO 2003 463 466; FF 2002 3885 5418).
-[^art_934-2]: RS 444.1
-[^art_934-3]: Introduit par l’art. 32 ch. 1 de la LF du 20 juin 2003 sur le transfert des biens culturels, en vigueur depuis le 1er juin 2005 (RO 2005 1869; FF 2002 505).
+[^art_934-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le 1<sup>er</sup> avr. 2003 ([RO **2003** 463](https://fedlex.data.admin.ch/eli/oc/2003/100)466; [FF **2002** 3885](https://fedlex.data.admin.ch/eli/fga/2002/591)[5418](https://fedlex.data.admin.ch/eli/fga/2002/895)).
+[^art_934-2]: [RS **444.1**](https://fedlex.data.admin.ch/eli/cc/2005/317)
+[^art_934-3]: Introduit par l’art. 32 ch. 1 de la LF du 20 juin 2003 sur le transfert des biens culturels, en vigueur depuis le 1<sup>er</sup> juin 2005 ([RO **2005** 1869](https://fedlex.data.admin.ch/eli/oc/2005/317); [FF **2002** 505](https://fedlex.data.admin.ch/eli/fga/2002/93)).
 
 ###### c. Monnaie et titres au porteur
 
@@ -10939,8 +11041,8 @@ Le possesseur qui est en droit de prescrire a la faculté de joindre à sa posse
 
 <sup>4</sup> En cas de tenue informatisée du registre foncier, les données inscrites produisent des effets juridiques si elles sont correctement enregistrées dans le système et si les appareils de l’office du registre foncier en permettent la lecture sous forme de chiffres et de lettres par des procédés techniques ou sous forme de plans.[^art_942-2]
 
-[^art_942-1]: Introduit par l’annexe ch. 1 de la LF du 19 déc. 2003 sur la signature électronique, en vigueur depuis le 1er janv. 2005 (RO 2004 5085; FF 2001 5423).
-[^art_942-2]: Introduit par l’annexe ch. 1 de la LF du 19 déc. 2003 sur la signature électronique, en vigueur depuis le 1er janv. 2005 (RO 2004 5085; FF 2001 5423).
+[^art_942-1]: Introduit par l’annexe ch. 1 de la LF du 19 déc. 2003 sur la signature électronique, en vigueur depuis le 1<sup>er</sup> janv. 2005 ([RO **2004** 5085](https://fedlex.data.admin.ch/eli/oc/2004/788); [FF **2001** 5423](https://fedlex.data.admin.ch/eli/fga/2001/889)).
+[^art_942-2]: Introduit par l’annexe ch. 1 de la LF du 19 déc. 2003 sur la signature électronique, en vigueur depuis le 1<sup>er</sup> janv. 2005 ([RO **2004** 5085](https://fedlex.data.admin.ch/eli/oc/2004/788); [FF **2001** 5423](https://fedlex.data.admin.ch/eli/fga/2001/889)).
 
 ###### 2. Immatriculation
 
@@ -10957,7 +11059,7 @@ Le possesseur qui est en droit de prescrire a la faculté de joindre à sa posse
 
 <sup>2</sup> Les conditions et le mode d’immatriculation des droits distincts et permanents, des mines et des parts de copropriété sur des immeubles sont déterminés par une ordonnance du Conseil fédéral.
 
-[^art_943-1]: Nouvelle teneur selon le ch. III de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965 (RO 1964 989 1001; FF 1962 II 1445).
+[^art_943-1]: Nouvelle teneur selon le ch. III de la LF du 19 déc. 1963, en vigueur depuis le 1<sup>er</sup> janv. 1965 ([RO **1964** 989](https://fedlex.data.admin.ch/eli/oc/1964/993_989_1009)1001; [FF **1962** II 1445](https://fedlex.data.admin.ch/eli/fga/1962/2_1461_1445_)).
 
 ###### b. Immeubles non immatriculés
 
@@ -10967,9 +11069,9 @@ Le possesseur qui est en droit de prescrire a la faculté de joindre à sa posse
 
 <sup>2</sup> Lorsqu’un immeuble immatriculé se transforme en immeuble non soumis à l’immatriculation, il est éliminé du registre foncier.
 
-<sup>3</sup> …[^art_944-1]
+<sup>3</sup> ...[^art_944-1]
 
-[^art_944-1]: Abrogé par le ch. I de la LF du 4 oct. 1991, avec effet au 1er janv. 1994 (RO 1993 1404; FF 1988 III 889).
+[^art_944-1]: Abrogé par le ch. I de la LF du 4 oct. 1991, avec effet au 1<sup>er</sup> janv. 1994 ([RO **1993** 1404](https://fedlex.data.admin.ch/eli/oc/1993/1404_1404_1404); [FF **1988** III 889](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
 
 ###### 3. Les registres
 
@@ -11015,7 +11117,9 @@ Le possesseur qui est en droit de prescrire a la faculté de joindre à sa posse
 
 ###### 4. Ordonnances
 
-###### a. En général
+###### a. En général[^a_en_général-6]
+
+[^a_en_général-6]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 19 déc. 2003 sur la signature électronique, en vigueur depuis le 1<sup>er</sup> janv. 2005 ([RO **2004** 5085](https://fedlex.data.admin.ch/eli/oc/2004/788); [FF **2001** 5423](https://fedlex.data.admin.ch/eli/fga/2001/889)).
 
 ###### Art. 949
 
@@ -11041,19 +11145,19 @@ Le possesseur qui est en droit de prescrire a la faculté de joindre à sa posse
 
 <sup>3</sup> Le Département fédéral de justice et police ainsi que le Département fédéral de la défense, de la protection de la population et des sports définissent des modèles de données et des interfaces uniformes pour le registre foncier et pour la mensuration cadastrale.
 
-[^art_949a-1]: Introduit par le ch. I de la LF du 4 oct. 1991 (RO 1993 1404; FF 1988 III 889). Nouvelle teneur selon l’annexe ch. 1 de la LF du 19 déc. 2003 sur la signature électronique, en vigueur depuis le 1er janv. 2005 (RO 2004 5085; FF 2001 5423).
+[^art_949a-1]: Introduit par le ch. I de la LF du 4 oct. 1991 ([RO **1993** 1404](https://fedlex.data.admin.ch/eli/oc/1993/1404_1404_1404); [FF **1988** III 889](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)). Nouvelle teneur selon l’annexe ch. 1 de la LF du 19 déc. 2003 sur la signature électronique, en vigueur depuis le 1<sup>er</sup> janv. 2005 ([RO **2004** 5085](https://fedlex.data.admin.ch/eli/oc/2004/788); [FF **2001** 5423](https://fedlex.data.admin.ch/eli/fga/2001/889)).
 
-###### 4*a*. …
+###### 4*a*. ...
 
 ###### Art. 949*b*[^art_949b-1]
 
-[^art_949b-1]: Pas encore en vigueur (RO 2018 4017).
+[^art_949b-1]: Pas encore en vigueur ([RO **2018** 4017](https://fedlex.data.admin.ch/eli/oc/2018/649)).
 
-###### 4*b*. …
+###### 4*b*. ...
 
 ###### Art. 949*c*[^art_949c-1]
 
-[^art_949c-1]: Pas encore en vigueur (RO 2018 4017).
+[^art_949c-1]: Pas encore en vigueur ([RO **2018** 4017](https://fedlex.data.admin.ch/eli/oc/2018/649)).
 
 ###### 4*c*. Recours à des délégataires privés dans l’exploitation du registre foncier informatisé
 
@@ -11067,7 +11171,7 @@ Le possesseur qui est en droit de prescrire a la faculté de joindre à sa posse
 
 <sup>2</sup> Les délégataires privés sont soumis à la surveillance des cantons et à la haute surveillance de la Confédération.
 
-[^art_949d-1]: Introduit par le ch. I 2 de la LF du 15 déc. 2017 (Enregistrement de l’état civil et registre foncier), en vigueur depuis le 1er janv. 2019 (RO 2018 4017; FF 2014 3395).
+[^art_949d-1]: Introduit par le ch. I 2 de la LF du 15 déc. 2017 (Enregistrement de l’état civil et registre foncier), en vigueur depuis le 1<sup>er</sup> janv. 2019 ([RO **2018** 4017](https://fedlex.data.admin.ch/eli/oc/2018/649); [FF **2014** 3395](https://fedlex.data.admin.ch/eli/fga/2014/785)).
 
 ###### 5. Mensuration officielle
 
@@ -11077,8 +11181,8 @@ Le possesseur qui est en droit de prescrire a la faculté de joindre à sa posse
 
 <sup>2</sup> La loi fédérale du 5 octobre 2007 sur la géoinformation[^art_950-2] fixe les exigences qualitatives et techniques applicables à la mensuration officielle.
 
-[^art_950-1]: Nouvelle teneur selon l’annexe ch. II de la LF du 5 oct. 2007 sur la géoinformation, en vigueur depuis le 1er juil. 2008 (RO 2008 2793; FF 2006 7407).
-[^art_950-2]: RS 510.62
+[^art_950-1]: Nouvelle teneur selon l’annexe ch. II de la LF du 5 oct. 2007 sur la géoinformation, en vigueur depuis le 1<sup>er</sup> juil. 2008 ([RO **2008** 2793](https://fedlex.data.admin.ch/eli/oc/2008/388); [FF **2006** 7407](https://fedlex.data.admin.ch/eli/fga/2006/982)).
+[^art_950-2]: [RS **510.62**](https://fedlex.data.admin.ch/eli/cc/2008/388)
 
 ###### II. Tenue du registre foncier
 
@@ -11110,7 +11214,7 @@ Le possesseur qui est en droit de prescrire a la faculté de joindre à sa posse
 
 <sup>2</sup> Les dispositions prises par les cantons, à l’exclusion de celles qui concernent la nomination et le traitement des fonctionnaires, sont soumises à l’approbation de la Confédération.[^art_953-1]
 
-[^art_953-1]: Nouvelle teneur selon le ch. II 21 de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362 369: FF 1988 II 1293).
+[^art_953-1]: Nouvelle teneur selon le ch. II 21 de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs des cantons par la Confédération, en vigueur depuis le 1<sup>er</sup> fév. 1991 ([RO **1991** 362](https://fedlex.data.admin.ch/eli/oc/1991/362_362_362)369: [FF **1988** II 1293](https://fedlex.data.admin.ch/eli/fga/1988/2_1333_1293_1149)).
 
 ###### 3. Émoluments
 
@@ -11120,7 +11224,9 @@ Le possesseur qui est en droit de prescrire a la faculté de joindre à sa posse
 
 <sup>2</sup> Aucun émolument n’est dû pour les inscriptions déterminées par des améliorations du sol ou par des échanges de terrains faits en vue d’arrondir une exploitation agricole.
 
-###### III. Responsabilité
+###### III. Responsabilité[^iii_responsabilité-1]
+
+[^iii_responsabilité-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ###### Art. 955
 
@@ -11138,7 +11244,7 @@ Le possesseur qui est en droit de prescrire a la faculté de joindre à sa posse
 
 <sup>2</sup> La Confédération exerce la haute surveillance.
 
-[^art_956-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
+[^art_956-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ###### V. Recours
 
@@ -11156,7 +11262,7 @@ Le possesseur qui est en droit de prescrire a la faculté de joindre à sa posse
 
 <sup>3</sup> Le recours est exclu lorsque l’inscription, la modification ou la radiation de droits réels ou d’annotations ont été portées au grand livre.
 
-[^art_956a-1]: Introduit par le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
+[^art_956a-1]: Introduit par le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ###### 2. Procédure de recours
 
@@ -11166,11 +11272,11 @@ Le possesseur qui est en droit de prescrire a la faculté de joindre à sa posse
 
 <sup>2</sup> Un recours peut être interjeté en tout temps pour déni de justice ou retard injustifié dans l’accomplissement d’un acte.
 
-[^art_956b-1]: Introduit par le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
+[^art_956b-1]: Introduit par le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ###### Art. 957[^art_957-1]
 
-[^art_957-1]: Abrogé par le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), avec effet au 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
+[^art_957-1]: Abrogé par le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), avec effet au 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ##### B. Inscription
 
@@ -11203,13 +11309,13 @@ Le registre foncier est destiné à l’inscription des droits immobiliers suiva
 <sup>1</sup> Les restrictions apportées au droit d’aliéner certains immeubles peuvent être annotées, lorsqu’elles résultent:
 
 - 1. d’une décision officielle, rendue pour la conservation de droits litigieux ou de prétentions exécutoires;
-- 2. [^art_960-1] d’une saisie;
-- 3. [^art_960-2] d’actes juridiques dont la loi autorise l’annotation, tels que la substitution fidéicommissaire.
+- 2.[^art_960-1] d’une saisie;
+- 3.[^art_960-2] d’actes juridiques dont la loi autorise l’annotation, tels que la substitution fidéicommissaire.
 
 <sup>2</sup> Ces restrictions deviennent, par l’effet de leur annotation, opposables à tout droit postérieurement acquis sur l’immeuble.
 
-[^art_960-1]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227 1309; FF 1991 III 1).
-[^art_960-2]: Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000 (RO 1999 1118; FF 1996 I 1).
+[^art_960-1]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 16 déc. 1994, en vigueur depuis le 1<sup>er</sup> janv. 1997 ([RO **1995** 1227](https://fedlex.data.admin.ch/eli/oc/1995/1227_1227_1227)1309; [FF **1991** III 1](https://fedlex.data.admin.ch/eli/fga/1991/3_1_1_1)).
+[^art_960-2]: Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1<sup>er</sup> janv. 2000 ([RO **1999** 1118](https://fedlex.data.admin.ch/eli/oc/1999/149); [FF **1996** I 1](https://fedlex.data.admin.ch/eli/fga/1996/1_1_1_1)).
 
 ###### c. Inscriptions provisoires
 
@@ -11224,7 +11330,7 @@ Le registre foncier est destiné à l’inscription des droits immobiliers suiva
 
 <sup>3</sup> Le juge statue sur la requête et autorise l’inscription provisoire si le droit allégué lui paraît exister; il détermine exactement la durée et les effets de l’inscription et fixe, le cas échéant, un délai dans lequel le requérant fera valoir son droit en justice.[^art_961-1]
 
-[^art_961-1]: Nouvelle teneur selon l’annexe 1 ch. II 3 du CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^art_961-1]: Nouvelle teneur selon l’annexe 1 ch. II 3 du CPC du 19 déc. 2008, en vigueur depuis le 1<sup>er</sup> janv. 2011 ([RO **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6841](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 
 ###### d. Inscription de droits de rang postérieur
 
@@ -11232,7 +11338,7 @@ Le registre foncier est destiné à l’inscription des droits immobiliers suiva
 
 L’annotation n’empêche pas l’inscription d’un droit de rang postérieur.
 
-[^art_961a-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994 (RO 1993 1404; FF 1988 III 889).
+[^art_961a-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1<sup>er</sup> janv. 1994 ([RO **1993** 1404](https://fedlex.data.admin.ch/eli/oc/1993/1404_1404_1404); [FF **1988** III 889](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
 
 ###### II. Mention
 
@@ -11246,7 +11352,7 @@ L’annotation n’empêche pas l’inscription d’un droit de rang postérieur
 
 <sup>3</sup> Le Conseil fédéral fixe les domaines du droit cantonal dans lesquels les restrictions de la propriété doivent être mentionnées au registre foncier. Les cantons peuvent prévoir d’autres mentions. Ils établissent une liste des catégories de mentions concernées et la communiquent à la Confédération.
 
-[^art_962-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
+[^art_962-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ###### 2. De représentants
 
@@ -11260,7 +11366,7 @@ Peut être mentionnée au registre foncier l’identité:
 - 4. du représentant d’une personne morale ou d’une autre entité en cas d’absence des organes prescrits, à sa requête ou à celle du juge;
 - 5. de l’administrateur de la communauté des propriétaires d’étages, à sa requête, à celle de l’assemblée des propriétaires d’étages ou à celle du juge.
 
-[^art_962a-1]: Introduit par le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
+[^art_962a-1]: Introduit par le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ###### III. Conditions de l’inscription
 
@@ -11330,7 +11436,7 @@ Les servitudes sont inscrites et radiées aux feuillets du fonds dominant et du 
 
 <sup>2</sup> Les délais pour attaquer ces opérations courent dès que les intéressés ont été avisés.
 
-[^art_969-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994 (RO 1993 1404; FF 1988 III 889).
+[^art_969-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1<sup>er</sup> janv. 1994 ([RO **1993** 1404](https://fedlex.data.admin.ch/eli/oc/1993/1404_1404_1404); [FF **1988** III 889](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
 
 ##### C. Publicité du registre foncier
 
@@ -11350,7 +11456,7 @@ Les servitudes sont inscrites et radiées aux feuillets du fonds dominant et du 
 
 <sup>4</sup> Nul ne peut se prévaloir de ce qu’il n’a pas connu une inscription portée au registre foncier.
 
-[^art_970-1]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 19 déc. 2003 sur la signature électronique, en vigueur depuis le 1er janv. 2005 (RO 2004 5085; FF 2001 5423).
+[^art_970-1]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 19 déc. 2003 sur la signature électronique, en vigueur depuis le 1<sup>er</sup> janv. 2005 ([RO **2004** 5085](https://fedlex.data.admin.ch/eli/oc/2004/788); [FF **2001** 5423](https://fedlex.data.admin.ch/eli/fga/2001/889)).
 
 ###### II. Publications
 
@@ -11360,7 +11466,7 @@ Les servitudes sont inscrites et radiées aux feuillets du fonds dominant et du 
 
 <sup>2</sup> En cas de partage successoral, d’avancement d’hoirie, de contrat de mariage ou de liquidation du régime, la contre-prestation n’est pas publiée.
 
-[^art_970a-1]: Introduit par le ch. I de la LF du 4 oct. 1991 (RO 1993 1404; FF 1988 III 889). Nouvelle teneur selon l’annexe ch. 1 de la LF du 19 déc. 2003 sur la signature électronique, en vigueur depuis le 1er janv. 2005 (RO 2004 5085; FF 2001 5423).
+[^art_970a-1]: Introduit par le ch. I de la LF du 4 oct. 1991 ([RO **1993** 1404](https://fedlex.data.admin.ch/eli/oc/1993/1404_1404_1404); [FF **1988** III 889](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)). Nouvelle teneur selon l’annexe ch. 1 de la LF du 19 déc. 2003 sur la signature électronique, en vigueur depuis le 1<sup>er</sup> janv. 2005 ([RO **2004** 5085](https://fedlex.data.admin.ch/eli/oc/2004/788); [FF **2001** 5423](https://fedlex.data.admin.ch/eli/fga/2001/889)).
 
 ##### D. Effets
 
@@ -11392,7 +11498,7 @@ Les servitudes sont inscrites et radiées aux feuillets du fonds dominant et du 
 
 <sup>2</sup> Cette disposition ne s’applique pas aux limites des immeubles compris dans les territoires en mouvement permanent désignés comme tels par les cantons.[^art_973-1]
 
-[^art_973-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994 (RO 1993 1404; FF 1988 III 889).
+[^art_973-1]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1<sup>er</sup> janv. 1994 ([RO **1993** 1404](https://fedlex.data.admin.ch/eli/oc/1993/1404_1404_1404); [FF **1988** III 889](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
 
 ###### 3. À l’égard des tiers de mauvaise foi
 
@@ -11418,7 +11524,7 @@ Les servitudes sont inscrites et radiées aux feuillets du fonds dominant et du 
 
 <sup>3</sup> Lorsqu’il ressort des pièces ou des circonstances qu’une inscription ne concerne pas certaines parcelles, elle doit être radiée. La procédure suit celle de la radiation des inscriptions.
 
-[^art_974a-1]: Introduit par le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
+[^art_974a-1]: Introduit par le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ###### 2. En cas de réunion d’immeubles
 
@@ -11432,9 +11538,11 @@ Les servitudes sont inscrites et radiées aux feuillets du fonds dominant et du 
 
 <sup>4</sup> Les dispositions relatives à l’épuration en cas de division de l’immeuble sont applicables par analogie.
 
-[^art_974b-1]: Introduit par le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
+[^art_974b-1]: Introduit par le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
-###### II. En cas d’inscription indue
+###### II. En cas d’inscription indue[^ii_en_cas_d_inscription_indue-1]
+
+[^ii_en_cas_d_inscription_indue-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ###### Art. 975
 
@@ -11455,7 +11563,7 @@ L’office du registre foncier peut radier une inscription d’office dans les c
 - 3. elle ne peut pas concerner le fonds en question, compte tenu de sa localisation;
 - 4. elle concerne un fonds qui a disparu.
 
-[^art_976-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
+[^art_976-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ###### 2. D’autres inscriptions
 
@@ -11467,7 +11575,7 @@ L’office du registre foncier peut radier une inscription d’office dans les c
 
 <sup>2</sup> Si l’office du registre foncier tient la requête pour justifiée, il communique à l’ayant droit qu’il procédera à la radiation sauf opposition de sa part dans les 30 jours.
 
-[^art_976a-1]: Introduit par le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
+[^art_976a-1]: Introduit par le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ###### b. En cas d’opposition
 
@@ -11477,7 +11585,7 @@ L’office du registre foncier peut radier une inscription d’office dans les c
 
 <sup>2</sup> Lorsque l’office du registre foncier conclut que, malgré l’opposition, la requête est fondée, il communique à l’ayant droit qu’il procédera à la radiation au grand livre si, dans un délai de trois mois à compter de la communication, ce dernier n’introduit pas une action judiciaire en vue de constater que l’inscription a une valeur juridique.
 
-[^art_976b-1]: Introduit par le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
+[^art_976b-1]: Introduit par le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ###### 3. Procédure d’épuration publique
 
@@ -11489,9 +11597,11 @@ L’office du registre foncier peut radier une inscription d’office dans les c
 
 <sup>3</sup> Les cantons règlent les modalités et la procédure. Ils peuvent faciliter davantage cette épuration des servitudes ou adopter des dispositions dérogeant au droit fédéral.
 
-[^art_976c-1]: Introduit par le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
+[^art_976c-1]: Introduit par le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
-###### IV. Rectifications
+###### IV. Rectifications[^iv_rectifications-1]
+
+[^iv_rectifications-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ###### Art. 977
 
@@ -11501,9 +11611,9 @@ L’office du registre foncier peut radier une inscription d’office dans les c
 
 <sup>3</sup> Les simples erreurs d’écriture sont rectifiées d’office, en conformité d’une ordonnance du Conseil fédéral.
 
-## Titre final: <br>De l’entrée en vigueur et de l’application du code civil
+## Titre final: De l’entrée en vigueur et de l’application du code civil
 
-### Chapitre I: <br>De l’application du droit ancien et du droit nouveau
+### Chapitre I: De l’application du droit ancien et du droit nouveau
 
 #### A. Principes généraux
 
@@ -11513,9 +11623,9 @@ L’office du registre foncier peut radier une inscription d’office dans les c
 
 <sup>1</sup> Les effets juridiques de faits antérieurs à l’entrée en vigueur du code civil continuent à être régis par les dispositions du droit fédéral ou cantonal sous l’empire duquel ces faits se sont passés.
 
-<sup>2</sup> En conséquence, la force obligatoire et les effets des actes accomplis avant le 1er janvier 1912 restent soumis, même après cette date, à la loi en vigueur à l’époque où ces actes ont eu lieu.
+<sup>2</sup> En conséquence, la force obligatoire et les effets des actes accomplis avant le 1<sup>er</sup> janvier 1912 restent soumis, même après cette date, à la loi en vigueur à l’époque où ces actes ont eu lieu.
 
-<sup>3</sup> Au contraire, les faits postérieurs au 1er janvier 1912 sont régis par le présent code, sous réserve des exceptions prévues par la loi.
+<sup>3</sup> Au contraire, les faits postérieurs au 1<sup>er</sup> janvier 1912 sont régis par le présent code, sous réserve des exceptions prévues par la loi.
 
 ##### II. Rétroactivité
 
@@ -11567,11 +11677,13 @@ Les effets juridiques de faits qui se sont passés sous l’empire de la loi anc
 
 <sup>2</sup> La Confédération prend en charge les frais d’investissement, jusqu’à concurrence de 5 millions de francs.
 
-[^art_6a-1]: Introduit par le ch. I de la LF du 5 oct. 2001 (Tenue informatisée des registres de l’état civil), en vigueur depuis le 1er juil. 2004 (RO 2004 2911; FF 2001 1537).
+[^art_6a-1]: Introduit par le ch. I de la LF du 5 oct. 2001 (Tenue informatisée des registres de l’état civil), en vigueur depuis le 1<sup>er</sup> juil. 2004 ([RO **2004** 2911](https://fedlex.data.admin.ch/eli/oc/2004/361); [FF **2001** 1537](https://fedlex.data.admin.ch/eli/fga/2001/407)).
 
 ##### III. Personnes morales
 
-###### 1. En général
+###### 1. En général[^1_en_général-4]
+
+[^1_en_général-4]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1<sup>er</sup> janvier 2008 ([RO **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2949](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3745](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 ###### Art. 6*b*[^art_6b-1]
 
@@ -11584,7 +11696,7 @@ Les effets juridiques de faits qui se sont passés sous l’empire de la loi anc
 <sup>3</sup> L’étendue de la personnalité est déterminée dans tous les cas par la loi nouvelle, aussitôt après l’entrée en vigueur du présent code.
 
 [^art_6b-1]: Anciennement art. 7, puis 6*a*.
-[^art_6b-2]: Introduit par le ch. I 1 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er janv. 2016 (RO 2015 1389; FF 2014 585).
+[^art_6b-2]: Introduit par le ch. I 1 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1<sup>er</sup> janv. 2016 ([RO **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 585](https://fedlex.data.admin.ch/eli/fga/2014/100)).
 
 ###### 2. Comptabilité et organe de révision
 
@@ -11592,8 +11704,8 @@ Les effets juridiques de faits qui se sont passés sous l’empire de la loi anc
 
 Les dispositions de la modification du 16 décembre 2005[^art_6c-2] concernant la comptabilité et l’organe de révision sont applicables dès l’exercice qui commence avec l’entrée en vigueur de la présente loi ou qui la suit.
 
-[^art_6c-1]: Introduit par l’annexe ch. 1 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janvier 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-[^art_6c-2]: RO 2007 4791; FF 2002 2949, 2004 3745
+[^art_6c-1]: Introduit par l’annexe ch. 1 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1<sup>er</sup> janvier 2008 ([RO **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2949](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3745](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^art_6c-2]: [RO **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2949](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3745](https://fedlex.data.admin.ch/eli/fga/2004/680)
 
 ##### IV. Protection de la personnalité contre la violence, les menaces et le harcèlement
 
@@ -11601,7 +11713,7 @@ Les dispositions de la modification du 16 décembre 2005[^art_6c-2] concernant l
 
 Les procédures pendantes sont soumises au nouveau droit dès l’entrée en vigueur de la modification du 14 décembre 2018.
 
-[^art_6d-1]: Introduit par le ch. I 1 de la LF du 14 déc. 2018 sur l’amélioration de la protection des victimes de violence, en vigueur depuis le 1er juil. 2020 (RO 2019 2273; FF 2017 6913).
+[^art_6d-1]: Introduit par le ch. I 1 de la LF du 14 déc. 2018 sur l’amélioration de la protection des victimes de violence, en vigueur depuis le 1<sup>er</sup> juil. 2020 ([RO **2019** 2273](https://fedlex.data.admin.ch/eli/oc/2019/432); [FF **2017** 6913](https://fedlex.data.admin.ch/eli/fga/2017/2095)).
 
 #### C. Droit de la famille
 
@@ -11613,10 +11725,10 @@ Les procédures pendantes sont soumises au nouveau droit dès l’entrée en vig
 
 <sup>2</sup> Dès l’entrée en vigueur du nouveau droit, les mariages entachés d’une cause de nullité selon l’ancien droit ne peuvent être annulés qu’en vertu du nouveau droit, le temps qui s’est écoulé avant cette date étant pris en compte pour le calcul des délais.
 
-[^art_7-1]: Introduit par le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000 (RO 1999 1118; FF 1996 I 1).
-[^art_7-2]: RO 1999 1118; FF 1996 I 1
+[^art_7-1]: Introduit par le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1<sup>er</sup> janv. 2000 ([RO **1999** 1118](https://fedlex.data.admin.ch/eli/oc/1999/149); [FF **1996** I 1](https://fedlex.data.admin.ch/eli/fga/1996/1_1_1_1)).
+[^art_7-2]: [RO **1999** 1118](https://fedlex.data.admin.ch/eli/oc/1999/149); [FF **1996** I 1](https://fedlex.data.admin.ch/eli/fga/1996/1_1_1_1)
 
-##### Ibis. Divorce
+##### I<sup>bis</sup>. Divorce
 
 ###### 1. Principe
 
@@ -11628,8 +11740,8 @@ Les procédures pendantes sont soumises au nouveau droit dès l’entrée en vig
 
 <sup>3</sup> La modification du jugement de divorce rendu selon l’ancien droit est régie par l’ancien droit, sous réserve des dispositions relatives aux enfants et à la procédure.
 
-[^art_7a-1]: Introduit par le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000 (RO 1999 1118; FF 1996 I 1).
-[^art_7a-2]: RO 1999 1118; FF 1996 I 1
+[^art_7a-1]: Introduit par le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1<sup>er</sup> janv. 2000 ([RO **1999** 1118](https://fedlex.data.admin.ch/eli/oc/1999/149); [FF **1996** I 1](https://fedlex.data.admin.ch/eli/fga/1996/1_1_1_1)).
+[^art_7a-2]: [RO **1999** 1118](https://fedlex.data.admin.ch/eli/oc/1999/149); [FF **1996** I 1](https://fedlex.data.admin.ch/eli/fga/1996/1_1_1_1)
 
 ###### 2. Procès en divorce pendants
 
@@ -11641,8 +11753,8 @@ Les procédures pendantes sont soumises au nouveau droit dès l’entrée en vig
 
 <sup>3</sup> Le Tribunal fédéral applique l’ancien droit, lorsque la décision attaquée a été prononcée avant l’entrée en vigueur de la loi fédérale du 26 juin 1998; il en va de même en cas de renvoi à l’autorité cantonale.
 
-[^art_7b-1]: Introduit par le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000 (RO 1999 1118; FF 1996 I 1).
-[^art_7b-2]: RO 1999 1118; FF 1996 I 1
+[^art_7b-1]: Introduit par le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1<sup>er</sup> janv. 2000 ([RO **1999** 1118](https://fedlex.data.admin.ch/eli/oc/1999/149); [FF **1996** I 1](https://fedlex.data.admin.ch/eli/fga/1996/1_1_1_1)).
+[^art_7b-2]: [RO **1999** 1118](https://fedlex.data.admin.ch/eli/oc/1999/149); [FF **1996** I 1](https://fedlex.data.admin.ch/eli/fga/1996/1_1_1_1)
 
 ###### 3. Délai de séparation dans les procès en divorce pendants
 
@@ -11650,8 +11762,8 @@ Les procédures pendantes sont soumises au nouveau droit dès l’entrée en vig
 
 Dans les procès en divorce pendants lors de l’entrée en vigueur de la modification du 19 décembre 2003[^art_7c-2] dont connaît une instance cantonale, le délai de séparation selon le nouveau droit est déterminant.
 
-[^art_7c-1]: Introduit par le ch. I de la LF du 19 déc. 2003 (Délai de séparation en droit du divorce), en vigueur depuis le 1er juin 2004 (RO 2004 2161 2162; FF 2003 3490 5310).
-[^art_7c-2]: RO 2004 2161
+[^art_7c-1]: Introduit par le ch. I de la LF du 19 déc. 2003 (Délai de séparation en droit du divorce), en vigueur depuis le 1<sup>er</sup> juin 2004 ([RO **2004** 2161](https://fedlex.data.admin.ch/eli/oc/2004/254)2162; [FF **2003** 3490](https://fedlex.data.admin.ch/eli/fga/2003/581)[5310](https://fedlex.data.admin.ch/eli/fga/2003/893)).
+[^art_7c-2]: [RO **2004** 2161](https://fedlex.data.admin.ch/eli/oc/2004/254)
 
 ###### 4. Prévoyance professionnelle
 
@@ -11663,7 +11775,7 @@ Dans les procès en divorce pendants lors de l’entrée en vigueur de la modifi
 
 <sup>3</sup> Lorsque la décision attaquée a été prononcée avant l’entrée en vigueur de la modification du 19 juin 2015, le Tribunal fédéral applique l’ancien droit; il en va de même en cas de renvoi à l’autorité cantonale.
 
-[^art_7d-1]: Introduit par le ch. I de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
+[^art_7d-1]: Introduit par le ch. I de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1<sup>er</sup> janv. 2017 ([RO **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [FF **2013** 4341](https://fedlex.data.admin.ch/eli/fga/2013/942)).
 
 ###### 5. Conversion de rentes existantes
 
@@ -11675,10 +11787,10 @@ Dans les procès en divorce pendants lors de l’entrée en vigueur de la modifi
 
 <sup>3</sup> La rente au sens de l’ancien droit vaut comme part de rente attribuée.
 
-[^art_7e-1]: Introduit par le ch. I de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
-[^art_7e-2]: RS 291
+[^art_7e-1]: Introduit par le ch. I de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1<sup>er</sup> janv. 2017 ([RO **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [FF **2013** 4341](https://fedlex.data.admin.ch/eli/fga/2013/942)).
+[^art_7e-2]: [RS **291**](https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776)
 
-##### Iter. Effets généraux du mariage
+##### I<sup>ter</sup>. Effets généraux du mariage
 
 ###### 1. Principe
 
@@ -11686,7 +11798,7 @@ Dans les procès en divorce pendants lors de l’entrée en vigueur de la modifi
 
 Les effets généraux du mariage sont régis par le nouveau droit dès l’entrée en vigueur de la loi fédérale du 5 octobre 1984.
 
-[^art_8-1]: Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000 (RO 1999 1118; FF 1996 I 1).
+[^art_8-1]: Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1<sup>er</sup> janv. 2000 ([RO **1999** 1118](https://fedlex.data.admin.ch/eli/oc/1999/149); [FF **1996** I 1](https://fedlex.data.admin.ch/eli/fga/1996/1_1_1_1)).
 
 ###### 2. Nom
 
@@ -11694,7 +11806,7 @@ Les effets généraux du mariage sont régis par le nouveau droit dès l’entr�
 
 Le conjoint qui, lors de la conclusion du mariage, a changé de nom avant l’entrée en vigueur de la modification du 30 septembre 2011 du présent code peut déclarer en tout temps à l’officier de l’état civil vouloir reprendre son nom de célibataire.
 
-[^art_8a-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984 (RO 1986 122 153 art. 1; FF 1979 II 1179). Nouvelle teneur selon le ch. I de la LF du 30 sept. 2011 (Nom et droit de cité), en vigueur depuis le 1er janv. 2013 (RO 2012 2569; FF 2009 6843 6851).
+[^art_8a-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984 ([RO **1986** 122](https://fedlex.data.admin.ch/eli/oc/1986/122_122_122)[153](https://fedlex.data.admin.ch/eli/oc/1986/153_153_153)art. 1<sup>;</sup> [FF **1979** II 1179](https://fedlex.data.admin.ch/eli/fga/1979/2_1191_1179_1119)). Nouvelle teneur selon le ch. I de la LF du 30 sept. 2011 (Nom et droit de cité), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2012** 2569](https://fedlex.data.admin.ch/eli/oc/2012/309); [FF **2009** 6843](https://fedlex.data.admin.ch/eli/fga/2009/1347)[6851](https://fedlex.data.admin.ch/eli/fga/2009/1349)).
 
 ###### 3. Droit de cité
 
@@ -11702,17 +11814,19 @@ Le conjoint qui, lors de la conclusion du mariage, a changé de nom avant l’en
 
 Dans le délai d’une année à compter de l’entrée en vigueur de la loi nouvelle, la femme suisse qui s’est mariée sous l’ancien droit peut déclarer à l’autorité compétente de son ancien canton d’origine vouloir reprendre le droit de cité qu’elle possédait lorsqu’elle était célibataire.
 
-[^art_8b-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
+[^art_8b-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1<sup>er</sup> janv. 1988 ([RO **1986** 122](https://fedlex.data.admin.ch/eli/oc/1986/122_122_122)[153](https://fedlex.data.admin.ch/eli/oc/1986/153_153_153)art. 1<sup>;</sup> [FF **1979** II 1179](https://fedlex.data.admin.ch/eli/fga/1979/2_1191_1179_1119)).
 
-##### II. Régime matrimonial des époux mariés avant le 1er janvier 1912
+##### II. Régime matrimonial des époux mariés avant le 1<sup>er</sup> janvier 1912
 
 ###### Art. 9[^art_9-1]
 
-Les effets pécuniaires des mariages célébrés avant le 1er janvier 1912 sont régis par les dispositions du code civil, entré en vigueur à cette date sur l’application du droit ancien et du droit nouveau.
+Les effets pécuniaires des mariages célébrés avant le 1<sup>er</sup> janvier 1912 sont régis par les dispositions du code civil, entré en vigueur à cette date sur l’application du droit ancien et du droit nouveau.
 
-[^art_9-1]: Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
+[^art_9-1]: Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1<sup>er</sup> janv. 1988 ([RO **1986** 122](https://fedlex.data.admin.ch/eli/oc/1986/122_122_122)[153](https://fedlex.data.admin.ch/eli/oc/1986/153_153_153)art. 1; [FF **1979** II 1179](https://fedlex.data.admin.ch/eli/fga/1979/2_1191_1179_1119)).
 
-##### IIbis. Régime matrimonial des époux mariés après le 1er janvier 1912
+##### II<sup>bis</sup>. Régime matrimonial des époux mariés après le 1<sup>er</sup> janvier 1912[^iibis_régime_matrimonial_des_époux_marié-1]
+
+[^iibis_régime_matrimonial_des_époux_marié-1]: Pour l’application du droit transitoire, voir aussi les anciennes disp. du tit. 6<sup>e</sup>, à la fin du code civil.
 
 ###### 1. En général
 
@@ -11722,7 +11836,7 @@ Les effets pécuniaires des mariages célébrés avant le 1er janvier 1912 sont 
 
 <sup>2</sup> Les effets pécuniaires des mariages qui ont été dissous avant l’entrée en vigueur de la loi fédérale du 5 octobre 1984 restent soumis à l’ancien droit.
 
-[^art_9a-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
+[^art_9a-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1<sup>er</sup> janv. 1988 ([RO **1986** 122](https://fedlex.data.admin.ch/eli/oc/1986/122_122_122)[153](https://fedlex.data.admin.ch/eli/oc/1986/153_153_153)art. 1<sup>;</sup> [FF **1979** II 1179](https://fedlex.data.admin.ch/eli/fga/1979/2_1191_1179_1119)).
 
 ###### 2. Passage de l’union des biens au régime de la participation aux acquêts
 
@@ -11736,7 +11850,7 @@ Les effets pécuniaires des mariages célébrés avant le 1er janvier 1912 sont 
 
 <sup>3</sup> La femme reprend la propriété de ses apports passés dans la propriété du mari ou, à défaut, exerce la récompense correspondante.
 
-[^art_9b-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
+[^art_9b-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1<sup>er</sup> janv. 1988 ([RO **1986** 122](https://fedlex.data.admin.ch/eli/oc/1986/122_122_122)[153](https://fedlex.data.admin.ch/eli/oc/1986/153_153_153)art. 1<sup>;</sup> [FF **1979** II 1179](https://fedlex.data.admin.ch/eli/fga/1979/2_1191_1179_1119)).
 
 ###### b. Privilèges
 
@@ -11744,7 +11858,7 @@ Les effets pécuniaires des mariages célébrés avant le 1er janvier 1912 sont 
 
 Les dispositions de l’ancienne loi sur la créance de la femme du chef de ses apports non représentés dans l’exécution forcée contre le mari demeurent applicables pendant dix ans dès l’entrée en vigueur de la loi nouvelle.
 
-[^art_9c-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
+[^art_9c-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1<sup>er</sup> janv. 1988 ([RO **1986** 122](https://fedlex.data.admin.ch/eli/oc/1986/122_122_122)[153](https://fedlex.data.admin.ch/eli/oc/1986/153_153_153)art. 1<sup>;</sup> [FF **1979** II 1179](https://fedlex.data.admin.ch/eli/fga/1979/2_1191_1179_1119)).
 
 ###### c. Liquidation du régime sous l’empire de la loi nouvelle
 
@@ -11756,7 +11870,7 @@ Les dispositions de l’ancienne loi sur la créance de la femme du chef de ses 
 
 <sup>3</sup> Si un régime matrimonial est dissous par suite de l’admission d’une demande formée avant l’entrée en vigueur de la loi nouvelle, la liquidation a aussi lieu conformément à la loi ancienne.
 
-[^art_9d-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
+[^art_9d-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1<sup>er</sup> janv. 1988 ([RO **1986** 122](https://fedlex.data.admin.ch/eli/oc/1986/122_122_122)[153](https://fedlex.data.admin.ch/eli/oc/1986/153_153_153)art. 1<sup>;</sup> [FF **1979** II 1179](https://fedlex.data.admin.ch/eli/fga/1979/2_1191_1179_1119)).
 
 ###### 3. Maintien de l’union des biens
 
@@ -11768,7 +11882,7 @@ Les dispositions de l’ancienne loi sur la créance de la femme du chef de ses 
 
 <sup>3</sup> Les biens réservés des époux sont désormais soumis aux dispositions sur la séparation de biens de la loi nouvelle.
 
-[^art_9e-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
+[^art_9e-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1<sup>er</sup> janv. 1988 ([RO **1986** 122](https://fedlex.data.admin.ch/eli/oc/1986/122_122_122)[153](https://fedlex.data.admin.ch/eli/oc/1986/153_153_153)art. 1<sup>;</sup> [FF **1979** II 1179](https://fedlex.data.admin.ch/eli/fga/1979/2_1191_1179_1119)).
 
 ###### 4. Maintien de la séparation de biens légale ou judiciaire
 
@@ -11776,7 +11890,7 @@ Les dispositions de l’ancienne loi sur la créance de la femme du chef de ses 
 
 Les époux qui étaient placés sous le régime de la séparation de biens légale ou judiciaire sont désormais soumis aux dispositions nouvelles sur la séparation de biens.
 
-[^art_9f-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
+[^art_9f-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1<sup>er</sup> janv. 1988 ([RO **1986** 122](https://fedlex.data.admin.ch/eli/oc/1986/122_122_122)[153](https://fedlex.data.admin.ch/eli/oc/1986/153_153_153)art. 1<sup>;</sup> [FF **1979** II 1179](https://fedlex.data.admin.ch/eli/fga/1979/2_1191_1179_1119)).
 
 ###### 5. Contrats de mariage
 
@@ -11790,7 +11904,7 @@ Les époux qui étaient placés sous le régime de la séparation de biens léga
 
 <sup>3</sup> Les conventions modifiant la répartition du bénéfice ou du déficit dans le régime de l’union des biens ne peuvent porter atteinte à la réserve des enfants non communs et de leurs descendants.
 
-[^art_10-2]: Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
+[^art_10-2]: Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1<sup>er</sup> janv. 1988 ([RO **1986** 122](https://fedlex.data.admin.ch/eli/oc/1986/122_122_122)[153](https://fedlex.data.admin.ch/eli/oc/1986/153_153_153)art. 1; [FF **1979** II 1179](https://fedlex.data.admin.ch/eli/fga/1979/2_1191_1179_1119)).
 
 ###### b. Effets à l’égard des tiers
 
@@ -11800,7 +11914,7 @@ Les époux qui étaient placés sous le régime de la séparation de biens léga
 
 <sup>2</sup> Si le contrat de mariage ne produisait pas d’effets à l’égard des tiers, les époux sont désormais soumis dans leurs rapports avec eux au régime de la participation aux acquêts.
 
-[^art_10a-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
+[^art_10a-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1<sup>er</sup> janv. 1988 ([RO **1986** 122](https://fedlex.data.admin.ch/eli/oc/1986/122_122_122)[153](https://fedlex.data.admin.ch/eli/oc/1986/153_153_153)art. 1<sup>;</sup> [FF **1979** II 1179](https://fedlex.data.admin.ch/eli/fga/1979/2_1191_1179_1119)).
 
 ###### c. Soumission au droit nouveau
 
@@ -11810,7 +11924,7 @@ Les époux qui étaient placés sous le régime de la séparation de biens léga
 
 <sup>2</sup> Dans ce cas, la répartition conventionnelle du bénéfice s’applique désormais à la somme des bénéfices des deux époux, sauf convention contraire dans un contrat de mariage.
 
-[^art_10b-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
+[^art_10b-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1<sup>er</sup> janv. 1988 ([RO **1986** 122](https://fedlex.data.admin.ch/eli/oc/1986/122_122_122)[153](https://fedlex.data.admin.ch/eli/oc/1986/153_153_153)art. 1<sup>;</sup> [FF **1979** II 1179](https://fedlex.data.admin.ch/eli/fga/1979/2_1191_1179_1119)).
 
 ###### d. Séparation de biens conventionnelle de l’ancien droit
 
@@ -11818,7 +11932,7 @@ Les époux qui étaient placés sous le régime de la séparation de biens léga
 
 Les époux qui avaient adopté par contrat de mariage le régime de la séparation de biens sont désormais soumis au régime de la séparation de la loi nouvelle.
 
-[^art_10c-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
+[^art_10c-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1<sup>er</sup> janv. 1988 ([RO **1986** 122](https://fedlex.data.admin.ch/eli/oc/1986/122_122_122)[153](https://fedlex.data.admin.ch/eli/oc/1986/153_153_153)art. 1<sup>;</sup> [FF **1979** II 1179](https://fedlex.data.admin.ch/eli/fga/1979/2_1191_1179_1119)).
 
 ###### e. Contrats de mariage conclus en vue de l’entrée en vigueur de la loi nouvelle
 
@@ -11826,7 +11940,7 @@ Les époux qui avaient adopté par contrat de mariage le régime de la séparati
 
 Les contrats de mariage conclus avant l’entrée en vigueur de la loi fédérale du 5 octobre 1984 et qui ne doivent produire effet que sous le nouveau droit ne sont pas soumis à l’approbation de l’autorité tutélaire[^art_10d-2].
 
-[^art_10d-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
+[^art_10d-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1<sup>er</sup> janv. 1988 ([RO **1986** 122](https://fedlex.data.admin.ch/eli/oc/1986/122_122_122)[153](https://fedlex.data.admin.ch/eli/oc/1986/153_153_153)art. 1<sup>;</sup> [FF **1979** II 1179](https://fedlex.data.admin.ch/eli/fga/1979/2_1191_1179_1119)).
 [^art_10d-2]: Actuellement : autorité de protection de l’adulte.
 
 ###### f. Registre des régimes matrimoniaux
@@ -11837,7 +11951,7 @@ Les contrats de mariage conclus avant l’entrée en vigueur de la loi fédéral
 
 <sup>2</sup> Le droit de consulter le registre demeure garanti.
 
-[^art_10e-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
+[^art_10e-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1<sup>er</sup> janv. 1988 ([RO **1986** 122](https://fedlex.data.admin.ch/eli/oc/1986/122_122_122)[153](https://fedlex.data.admin.ch/eli/oc/1986/153_153_153)art. 1<sup>;</sup> [FF **1979** II 1179](https://fedlex.data.admin.ch/eli/fga/1979/2_1191_1179_1119)).
 
 ###### 6. Règlement des dettes en cas de liquidation matrimoniale
 
@@ -11845,7 +11959,7 @@ Les contrats de mariage conclus avant l’entrée en vigueur de la loi fédéral
 
 Lorsque, dans une liquidation matrimoniale consécutive à l’entrée en vigueur de la loi nouvelle, le règlement d’une dette ou la restitution d’une chose exposent l’époux débiteur à des difficultés graves, celui-ci peut solliciter des délais de paiement, à charge de fournir des sûretés si les circonstances le justifient.
 
-[^art_11-1]: Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
+[^art_11-1]: Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1<sup>er</sup> janv. 1988 ([RO **1986** 122](https://fedlex.data.admin.ch/eli/oc/1986/122_122_122)[153](https://fedlex.data.admin.ch/eli/oc/1986/153_153_153)art. 1; [FF **1979** II 1179](https://fedlex.data.admin.ch/eli/fga/1979/2_1191_1179_1119)).
 
 ###### 7. Protection des créanciers
 
@@ -11853,7 +11967,7 @@ Lorsque, dans une liquidation matrimoniale consécutive à l’entrée en vigueu
 
 Les dispositions relatives au changement de régime matrimonial sont applicables, pour la protection des créanciers, aux modifications déterminées par l’entrée en vigueur de la loi fédérale du 5 octobre 1984.
 
-[^art_11a-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179).
+[^art_11a-1]: Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1<sup>er</sup> janv. 1988 ([RO **1986** 122](https://fedlex.data.admin.ch/eli/oc/1986/122_122_122)[153](https://fedlex.data.admin.ch/eli/oc/1986/153_153_153)art. 1<sup>;</sup> [FF **1979** II 1179](https://fedlex.data.admin.ch/eli/fga/1979/2_1191_1179_1119)).
 
 ##### III. La filiation en général
 
@@ -11869,24 +11983,24 @@ Les dispositions relatives au changement de régime matrimonial sont applicables
 
 <sup>5</sup> Le parent auquel l’autorité parentale a été retirée lors d’un divorce ne peut s’adresser seul au tribunal compétent que si le divorce a été prononcé dans les cinq ans précédant l’entrée en vigueur de la modification du 21 juin 2013.[^art_12-3][^art_12-4]
 
-[^art_12-1]: Nouvelle teneur selon le ch. I 2 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
-[^art_12-2]: Introduit par le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2014 357; FF 2011 8315).
-[^art_12-3]: Rectifié par la CdR de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
-[^art_12-4]: Introduit par le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2014 357; FF 2011 8315).
+[^art_12-1]: Nouvelle teneur selon le ch. I 2 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
+[^art_12-2]: Introduit par le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1<sup>er</sup> juil. 2014 ([RO **2014** 357](https://fedlex.data.admin.ch/eli/oc/2014/53); [FF **2011** 8315](https://fedlex.data.admin.ch/eli/fga/2011/1580)).
+[^art_12-3]: Rectifié par la CdR de l’Ass. féd. (art. 58, al. 1, LParl; [RS **171.10**](https://fedlex.data.admin.ch/eli/cc/2003/510)).
+[^art_12-4]: Introduit par le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1<sup>er</sup> juil. 2014 ([RO **2014** 357](https://fedlex.data.admin.ch/eli/oc/2014/53); [FF **2011** 8315](https://fedlex.data.admin.ch/eli/fga/2011/1580)).
 
-##### IIIbis. Adoption
+##### III<sup>bis</sup>. Adoption
 
 ###### 1. Maintien de l’ancien droit
 
 ###### Art. 12*a*[^art_12a-1]
 
-<sup>1</sup> L’adoption prononcée avant l’entrée en vigueur des nouvelles dispositions de la loi fédérale du 30 juin 1972 modifiant le code civil demeure soumise au droit entré en vigueur le 1er janvier 1912[^art_12a-2]; les consentements qui, selon ce droit, ont été donnés valablement restent valables dans tous les cas.
+<sup>1</sup> L’adoption prononcée avant l’entrée en vigueur des nouvelles dispositions de la loi fédérale du 30 juin 1972 modifiant le code civil demeure soumise au droit entré en vigueur le 1<sup>er</sup> janvier 1912[^art_12a-2]; les consentements qui, selon ce droit, ont été donnés valablement restent valables dans tous les cas.
 
 <sup>2</sup> Les personnes âgées de moins de 20 ans au moment de l’entrée en vigueur de la loi fédérale du 7 octobre 1994 peuvent encore, même si elles ont accédé à la majorité, être adoptées selon les dispositions applicables aux adoptions de mineurs, pour autant que la demande soit déposée dans les deux ans qui suivent l’entrée en vigueur de la loi fédérale et avant leur vingtième anniversaire.[^art_12a-3]
 
-[^art_12a-1]: Introduit par le ch. I 3 de la LF du 30 juin 1972, en vigueur depuis le 1er avr. 1973 (RO 1972 2873; FF 1971 I 1222).
-[^art_12a-2]: Art. 465 CC, dans la teneur du 1er janv. 1912: 1 L’adopté et ses descendants ont envers l’adoptant le même droit de succession que les descendants légitimes. 2 L’adoption ne confère à l’adoptant et à ses parents aucun droit sur la succession de l’adopté.
-[^art_12a-3]: Introduit par le ch. I 1 de la LF du 7 oct. 1994, en vigueur depuis le 1er janv. 1996 (RO 1995 1126; FF 1993 I 1093).
+[^art_12a-1]: Introduit par le ch. I 3 de la LF du 30 juin 1972, en vigueur depuis le 1<sup>er</sup> avr. 1973 ([RO **1972** 2873](https://fedlex.data.admin.ch/eli/oc/1972/2819_2873_2653); [FF **1971** I 1222](https://fedlex.data.admin.ch/eli/fga/1971/1_1200_1222_85)).
+[^art_12a-2]: Art. 465 CC, dans la teneur du 1<sup>er</sup> janv. 1912: <sup>1</sup> L’adopté et ses descendants ont envers l’adoptant le même droit de succession que les descendants légitimes. <sup>2</sup> L’adoption ne confère à l’adoptant et à ses parents aucun droit sur la succession de l’adopté.
+[^art_12a-3]: Introduit par le ch. I 1 de la LF du 7 oct. 1994, en vigueur depuis le 1<sup>er</sup> janv. 1996 ([RO **1995** 1126](https://fedlex.data.admin.ch/eli/oc/1995/1126_1126_1126); [FF **1993** I 1093](https://fedlex.data.admin.ch/eli/fga/1993/1_1169_1093_921)).
 
 ###### 2. Procédures pendantes
 
@@ -11894,7 +12008,7 @@ Les dispositions relatives au changement de régime matrimonial sont applicables
 
 Le nouveau droit est applicable aux procédures d’adoption pendantes au moment de l’entrée en vigueur de la modification du 17 juin 2016.
 
-[^art_12b-1]: Introduit par le ch. I 3 de la LF du 30 juin 1972 (RO 1972 2873; FF 1971 I 1222). Nouvelle teneur selon le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
+[^art_12b-1]: Introduit par le ch. I 3 de la LF du 30 juin 1972 ([RO **1972** 2873](https://fedlex.data.admin.ch/eli/oc/1972/2819_2873_2653); [FF **1971** I 1222](https://fedlex.data.admin.ch/eli/fga/1971/1_1200_1222_85)). Nouvelle teneur selon le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1<sup>er</sup> janv. 2018 ([RO **2017** 3699](https://fedlex.data.admin.ch/eli/oc/2017/425); [FF **2015** 835](https://fedlex.data.admin.ch/eli/fga/2015/94)).
 
 ###### 3. Soumission au nouveau droit
 
@@ -11902,19 +12016,19 @@ Le nouveau droit est applicable aux procédures d’adoption pendantes au moment
 
 Les dispositions de la modification du 17 juin 2016 relatives au secret de l’adoption, à la communication d’informations sur les parents biologiques et leurs descendants et à la possibilité de convenir de relations personnelles entre les parents biologiques et l’enfant s’appliquent également aux adoptions prononcées avant l’entrée en vigueur de cette modification et aux procédures pendantes au moment de son entrée en vigueur.
 
-[^art_12c-1]: Introduit par le ch. I 3 de la LF du 30 juin 1972 (RO 1972 2873; FF 1971 I 1222). Nouvelle teneur selon le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
+[^art_12c-1]: Introduit par le ch. I 3 de la LF du 30 juin 1972 ([RO **1972** 2873](https://fedlex.data.admin.ch/eli/oc/1972/2819_2873_2653); [FF **1971** I 1222](https://fedlex.data.admin.ch/eli/fga/1971/1_1200_1222_85)). Nouvelle teneur selon le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1<sup>er</sup> janv. 2018 ([RO **2017** 3699](https://fedlex.data.admin.ch/eli/oc/2017/425); [FF **2015** 835](https://fedlex.data.admin.ch/eli/fga/2015/94)).
 
-###### Art. 12*c*bis[^art_12cbis-1]
+###### Art. 12*c*<sup>bis </sup>[^art_12cbis-1]
 
-[^art_12cbis-1]: Introduit par l’annexe ch. 2 de la LF du 22 juin 2001 relative à la Conv. de La Haye sur l’adoption et aux mesures de protection de l’enfant en cas d’adoption internationale (RO 2002 3988; FF 1999 5129). Abrogé par le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), avec effet au 1er janv. 2018 (RO 2017 3699; FF 2015 835).
+[^art_12cbis-1]: Introduit par l’annexe ch. 2 de la LF du 22 juin 2001 relative à la Conv. de La Haye sur l’adoption et aux mesures de protection de l’enfant en cas d’adoption internationale ([RO **2002** 3988](https://fedlex.data.admin.ch/eli/oc/2002/639); [FF **1999** 5129](https://fedlex.data.admin.ch/eli/fga/1999/1_5795_5129_4799)). Abrogé par le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), avec effet au 1<sup>er</sup> janv. 2018 ([RO **2017** 3699](https://fedlex.data.admin.ch/eli/oc/2017/425); [FF **2015** 835](https://fedlex.data.admin.ch/eli/fga/2015/94)).
 
-##### IIIter. Contestation de la légitimation
+##### III<sup>ter</sup>. Contestation de la légitimation
 
 ###### Art. 12*d*[^art_12d-1]
 
 Les dispositions de la présente loi relatives à la contestation de la reconnaissance après mariage des père et mère s’appliquent par analogie à la contestation d’une légitimation intervenue selon le droit précédemment en vigueur.
 
-[^art_12d-1]: Introduit par le ch. I 2 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
+[^art_12d-1]: Introduit par le ch. I 2 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
 ##### IV. Action en paternité
 
@@ -11926,7 +12040,7 @@ Les dispositions de la présente loi relatives à la contestation de la reconnai
 
 <sup>2</sup> Les effets survenus jusqu’à l’entrée en vigueur de la loi nouvelle se déterminent d’après la loi ancienne.
 
-[^art_13-1]: Nouvelle teneur selon le ch. I 2 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
+[^art_13-1]: Nouvelle teneur selon le ch. I 2 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
 ###### 2. Nouvelles actions
 
@@ -11936,17 +12050,17 @@ Les dispositions de la présente loi relatives à la contestation de la reconnai
 
 <sup>2</sup> Si le défendeur prouve que sa paternité est exclue ou moins vraisemblable que celle d’un tiers, les prétentions futures de l’enfant à des contributions d’entretien s’éteignent.
 
-[^art_13a-1]: Introduit par le ch. I 2 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
+[^art_13a-1]: Introduit par le ch. I 2 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
-##### IVbis. Délai pour agir en constatation ou en contestation des rapports de filiation
+##### IV<sup>bis</sup>. Délai pour agir en constatation ou en contestation des rapports de filiation
 
 ###### Art. 13*b*[^art_13b-1]
 
 Celui qui accède à la majorité du fait de l’entrée en vigueur de la loi fédérale du 7 octobre 1994 peut, dans tous les cas, intenter pendant une année encore une action en constatation ou en contestation des rapports de filiation.
 
-[^art_13b-1]: Introduit par le ch. I 1 de la LF du 7 oct. 1994, en vigueur depuis le 1er janv. 1996 (RO 1995 1126; FF 1993 I 1093).
+[^art_13b-1]: Introduit par le ch. I 1 de la LF du 7 oct. 1994, en vigueur depuis le 1<sup>er</sup> janv. 1996 ([RO **1995** 1126](https://fedlex.data.admin.ch/eli/oc/1995/1126_1126_1126); [FF **1993** I 1093](https://fedlex.data.admin.ch/eli/fga/1993/1_1169_1093_921)).
 
-##### IVter. Contribution d’entretien
+##### IV<sup>ter</sup>. Contribution d’entretien
 
 ###### 1. Titres d’entretien existants
 
@@ -11954,19 +12068,19 @@ Celui qui accède à la majorité du fait de l’entrée en vigueur de la loi f�
 
 Les contributions d’entretien destinées à l’enfant qui ont été fixées dans une convention d’entretien approuvée ou dans une décision antérieure à l’entrée en vigueur de la modification du 20 mars 2015 sont modifiées à la demande de l’enfant. Lorsqu’elles ont été fixées en même temps que les contributions d’entretien dues au parent, les contributions d’entretien dues à l’enfant peuvent être modifiées seulement si la situation change notablement.
 
-[^art_13c-1]: Introduit par le ch. I 1 de la LF du 7 oct. 1994 (RO 1995 1126; FF 1993 I 1093). Nouvelle teneur selon le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
+[^art_13c-1]: Introduit par le ch. I 1 de la LF du 7 oct. 1994 ([RO **1995** 1126](https://fedlex.data.admin.ch/eli/oc/1995/1126_1126_1126); [FF **1993** I 1093](https://fedlex.data.admin.ch/eli/fga/1993/1_1169_1093_921)). Nouvelle teneur selon le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1<sup>er</sup> janv. 2017 ([RO **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [FF **2014** 511](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
 ###### 2. Procédures en cours
 
-###### Art. 13*c*bis[^art_13cbis-1]
+###### Art. 13*c*<sup>bis </sup>[^art_13cbis-1]
 
 <sup>1</sup> Les procédures en cours à l’entrée en vigueur de la modification du 20 mars 2015 sont soumises au nouveau droit.
 
 <sup>2</sup> Le Tribunal fédéral applique l’ancien droit lorsque la décision attaquée a été prononcée avant l’entrée en vigueur de la modification du 20 mars 2015; il en va de même en cas de renvoi à l’autorité cantonale.
 
-[^art_13cbis-1]: Introduit par le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1er janv. 2017 (RO 2015 4299; FF 2014 511).
+[^art_13cbis-1]: Introduit par le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1<sup>er</sup> janv. 2017 ([RO **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [FF **2014** 511](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
-##### IVquater. Nom de l’enfant
+##### IV<sup>quater</sup>. Nom de l’enfant
 
 ###### Art. 13*d*[^art_13d-1]
 
@@ -11976,7 +12090,7 @@ Les contributions d’entretien destinées à l’enfant qui ont été fixées d
 
 <sup>3</sup> L’accord de l’enfant selon l’art. 270*b* est réservé.
 
-[^art_13d-1]: Introduit par le ch. I de la LF du 30 sept. 2011 (Nom et droit de cité), en vigueur depuis le 1er janv. 2013 (RO 2012 2569; FF 2009 6843 6851).
+[^art_13d-1]: Introduit par le ch. I de la LF du 30 sept. 2011 (Nom et droit de cité), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2012** 2569](https://fedlex.data.admin.ch/eli/oc/2012/309); [FF **2009** 6843](https://fedlex.data.admin.ch/eli/fga/2009/1347)[6851](https://fedlex.data.admin.ch/eli/fga/2009/1349)).
 
 ##### V. Protection de l’adulte
 
@@ -11990,11 +12104,11 @@ Les contributions d’entretien destinées à l’enfant qui ont été fixées d
 
 <sup>3</sup> Les autres mesures ordonnées sous l’ancien droit sont caduques au plus tard trois ans après l’entrée en vigueur de la révision du 19 décembre 2008 si l’autorité de protection de l’adulte ne les a pas transformées en mesures relevant du nouveau droit.
 
-<sup>4</sup> Lorsqu’un médecin, sur la base de l’art. 397*b*, al. 2, dans la version du 1er janvier 1981[^art_14-4], a soumis une personne atteinte d’une maladie psychique à une privation de liberté à des fins d’assistance pour une durée illimitée, cette mesure subsiste. L’institution indique à l’autorité de protection de l’adulte six mois au plus après l’entrée en vigueur du nouveau droit si elle estime que les conditions du placement sont encore remplies. L’autorité de protection de l’adulte procède aux éclaircissements nécessaires selon les dispositions sur l’examen périodique et, le cas échéant, confirme la décision de placement.
+<sup>4</sup> Lorsqu’un médecin, sur la base de l’art. 397*b*, al. 2, dans la version du 1<sup>er</sup> janvier 1981[^art_14-4], a soumis une personne atteinte d’une maladie psychique à une privation de liberté à des fins d’assistance pour une durée illimitée, cette mesure subsiste. L’institution indique à l’autorité de protection de l’adulte six mois au plus après l’entrée en vigueur du nouveau droit si elle estime que les conditions du placement sont encore remplies. L’autorité de protection de l’adulte procède aux éclaircissements nécessaires selon les dispositions sur l’examen périodique et, le cas échéant, confirme la décision de placement.
 
-[^art_14-2]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
-[^art_14-3]: RO 2011 725
-[^art_14-4]: RO 1980 31
+[^art_14-2]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)).
+[^art_14-3]: [RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114)
+[^art_14-4]: [RO **1980** 31](https://fedlex.data.admin.ch/eli/oc/1980/31_31_31)
 
 ###### 2. Procédures pendantes
 
@@ -12006,8 +12120,8 @@ Les contributions d’entretien destinées à l’enfant qui ont été fixées d
 
 <sup>3</sup> L’autorité décide si la procédure doit être complétée.
 
-[^art_14a-1]: Introduit par le ch. II de la LF du 6 oct. 1978 (RO 1980 31; FF 1977 III 1). Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
-[^art_14a-2]: RO 2011 725
+[^art_14a-1]: Introduit par le ch. II de la LF du 6 oct. 1978 ([RO **1980** 31](https://fedlex.data.admin.ch/eli/oc/1980/31_31_31); [FF **1977** III 1](https://fedlex.data.admin.ch/eli/fga/1977/3_1_1_1)). Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)).
+[^art_14a-2]: [RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114)
 
 #### D. Succession
 
@@ -12069,35 +12183,35 @@ Les contributions d’entretien destinées à l’enfant qui ont été fixées d
 
 <sup>2</sup> Les cantons ont la faculté de restreindre ces droits ou de les supprimer.
 
-[^art_20-1]: Nouvelle teneur selon le ch. IV de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965 (RO 1964 989; FF 1962 II 1445).
+[^art_20-1]: Nouvelle teneur selon le ch. IV de la LF du 19 déc. 1963, en vigueur depuis le 1<sup>er</sup> janv. 1965 ([RO **1964** 989](https://fedlex.data.admin.ch/eli/oc/1964/993_989_1009); [FF **1962** II 1445](https://fedlex.data.admin.ch/eli/fga/1962/2_1461_1445_)).
 
 ###### 2. Propriété par étages
 
 ###### a. Originaire
 
-###### Art. 20bis[^art_20bis-1]
+###### Art. 20<sup>bis </sup>[^art_20bis-1]
 
 La propriété par étages régie par l’ancien droit cantonal est soumise aux dispositions nouvelles, même si les étages ou parties d’étages ne constituent pas des appartements ou des locaux commerciaux formant un tout.
 
-[^art_20bis-1]: Introduit par le ch. IV de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965 (RO 1964 989; FF 1962 II 1445).
+[^art_20bis-1]: Introduit par le ch. IV de la LF du 19 déc. 1963, en vigueur depuis le 1<sup>er</sup> janv. 1965 ([RO **1964** 989](https://fedlex.data.admin.ch/eli/oc/1964/993_989_1009); [FF **1962** II 1445](https://fedlex.data.admin.ch/eli/fga/1962/2_1461_1445_)).
 
 ###### b. Transformée
 
-###### Art. 20ter[^art_20ter-1]
+###### Art. 20<sup>ter </sup>[^art_20ter-1]
 
-<sup>1</sup> Les cantons peuvent aussi soumettre aux nouvelles dispositions la propriété par étages inscrite au registre foncier dans les formes prévues par la loi entrée en vigueur le 1er janvier 1912.
+<sup>1</sup> Les cantons peuvent aussi soumettre aux nouvelles dispositions la propriété par étages inscrite au registre foncier dans les formes prévues par la loi entrée en vigueur le 1<sup>er</sup> janvier 1912.
 
 <sup>2</sup> Cette mesure aura effet dès que les inscriptions au registre foncier auront été modifiées en conséquence.
 
-[^art_20ter-1]: Introduit par le ch. IV de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965 (RO 1964 989; FF 1962 II 1445).
+[^art_20ter-1]: Introduit par le ch. IV de la LF du 19 déc. 1963, en vigueur depuis le 1<sup>er</sup> janv. 1965 ([RO **1964** 989](https://fedlex.data.admin.ch/eli/oc/1964/993_989_1009); [FF **1962** II 1445](https://fedlex.data.admin.ch/eli/fga/1962/2_1461_1445_)).
 
 ###### c. Épuration des registres fonciers
 
-###### Art. 20quater[^art_20quater-1]
+###### Art. 20<sup>quater </sup>[^art_20quater-1]
 
 En vue de soumettre à la loi nouvelle les propriétés par étages transformées et d’inscrire les propriétés par étages originaires, les cantons peuvent prescrire l’épuration des registres fonciers et édicter à cet effet des dispositions de procédure spéciales.
 
-[^art_20quater-1]: Introduit par le ch. IV de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965 (RO 1964 989; FF 1962 II 1445).
+[^art_20quater-1]: Introduit par le ch. IV de la LF du 19 déc. 1963, en vigueur depuis le 1<sup>er</sup> janv. 1965 ([RO **1964** 989](https://fedlex.data.admin.ch/eli/oc/1964/993_989_1009); [FF **1962** II 1445](https://fedlex.data.admin.ch/eli/fga/1962/2_1461_1445_)).
 
 ##### V. Servitudes foncières
 
@@ -12107,8 +12221,8 @@ En vue de soumettre à la loi nouvelle les propriétés par étages transformée
 
 <sup>2</sup> Les obligations liées accessoirement à des servitudes qui ont été créées avant l’entrée en vigueur de la modification du 11 décembre 2009[^art_21-2] et qui n’apparaissent que dans les pièces justificatives au registre foncier restent opposables aux tiers de bonne foi.[^art_21-3]
 
-[^art_21-2]: RO 2011 4637
-[^art_21-3]: Introduit par le ch. I 2 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
+[^art_21-2]: [RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666)
+[^art_21-3]: Introduit par le ch. I 2 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ##### VI. Gage immobilier
 
@@ -12184,13 +12298,13 @@ La dénonciation des créances garanties par des gages immobiliers et le transfe
 
 <sup>2</sup> Les cantons peuvent établir des dispositions transitoires complémentaires.[^art_30-3]
 
-[^art_30-3]: Nouvelle teneur selon le ch. II 21 de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362; FF 1988 II 1293).
+[^art_30-3]: Nouvelle teneur selon le ch. II 21 de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs des cantons par la Confédération, en vigueur depuis le 1<sup>er</sup> fév. 1991 ([RO **1991** 362](https://fedlex.data.admin.ch/eli/oc/1991/362_362_362); [FF **1988** II 1293](https://fedlex.data.admin.ch/eli/fga/1988/2_1333_1293_1149)).
 
-###### 8. …
+###### 8. ...
 
 ###### Art. 31 et 32[^art_31-1]
 
-[^art_31-1]: Abrogés par le ch. I 2 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), avec effet au 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
+[^art_31-1]: Abrogés par le ch. I 2 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), avec effet au 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ###### 9. Assimilation entre droits de gage de l’ancienne et de la nouvelle loi
 
@@ -12200,9 +12314,9 @@ La dénonciation des créances garanties par des gages immobiliers et le transfe
 
 <sup>2</sup> Le présent code s’applique dès son entrée en vigueur aux gages immobiliers pour lesquels l’assimilation a été prévue.
 
-<sup>3</sup> …[^art_33-1]
+<sup>3</sup> ...[^art_33-1]
 
-[^art_33-1]: Abrogé par le ch. II 21 de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs des cantons par la Confédération, avec effet au 1er fév. 1991 (RO 1991 362; FF 1988 II 1293).
+[^art_33-1]: Abrogé par le ch. II 21 de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs des cantons par la Confédération, avec effet au 1<sup>er</sup> fév. 1991 ([RO **1991** 362](https://fedlex.data.admin.ch/eli/oc/1991/362_362_362); [FF **1988** II 1293](https://fedlex.data.admin.ch/eli/fga/1988/2_1333_1293_1149)).
 
 ###### 10. Persistance de l’ancienne loi pour les anciens types de droits de gage
 
@@ -12214,7 +12328,7 @@ La dénonciation des créances garanties par des gages immobiliers et le transfe
 
 <sup>3</sup> Le droit cantonal peut prévoir la conversion des lettres de rente créées sous l’empire du droit fédéral ou du droit antérieur en types de gage connus du droit en vigueur. Cette transformation peut justifier la création, pour des montants de peu d’importance, d’une dette personnelle du propriétaire de l’immeuble engagé.
 
-[^art_33a-1]: Introduit par le ch. I 2 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
+[^art_33a-1]: Introduit par le ch. I 2 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ###### 11. Transformation du type de cédule hypothécaire
 
@@ -12222,8 +12336,8 @@ La dénonciation des créances garanties par des gages immobiliers et le transfe
 
 Le propriétaire foncier et les ayants droit d’une cédule hypothécaire peuvent demander en commun par écrit qu’une cédule hypothécaire sur papier émise avant l’entrée en vigueur de la modification du 11 décembre 2009[^art_33b-2] soit transformée en une cédule hypothécaire de registre.
 
-[^art_33b-1]: Introduit par le ch. I 2 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
-[^art_33b-2]: RO 2011 4637
+[^art_33b-1]: Introduit par le ch. I 2 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
+[^art_33b-2]: [RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666)
 
 ##### VII. Gage mobilier
 
@@ -12267,18 +12381,18 @@ La possession est régie par le présent code dès l’entrée en vigueur de cel
 
 <sup>1</sup> Le Conseil fédéral fixe le calendrier de l’introduction du registre foncier après consultation des cantons. Il peut déléguer cette compétence au département ou à l’office compétent.[^art_38-2]
 
-<sup>2</sup> …[^art_38-3]
+<sup>2</sup> ...[^art_38-3]
 
-[^art_38-2]: Nouvelle teneur selon l’annexe ch. II de la LF du 5 oct. 2007 sur la géoinformation, en vigueur depuis le 1er juil. 2008 (RO 2008 2793; FF 2006 7407).
-[^art_38-3]: Abrogé par l’annexe ch. II de la LF du 5 oct. 2007 sur la géoinformation, avec effet au 1er juil. 2008 (RO 2008 2793; FF 2006 7407).
+[^art_38-2]: Nouvelle teneur selon l’annexe ch. II de la LF du 5 oct. 2007 sur la géoinformation, en vigueur depuis le 1<sup>er</sup> juil. 2008 ([RO **2008** 2793](https://fedlex.data.admin.ch/eli/oc/2008/388); [FF **2006** 7407](https://fedlex.data.admin.ch/eli/fga/2006/982)).
+[^art_38-3]: Abrogé par l’annexe ch. II de la LF du 5 oct. 2007 sur la géoinformation, avec effet au 1<sup>er</sup> juil. 2008 ([RO **2008** 2793](https://fedlex.data.admin.ch/eli/oc/2008/388); [FF **2006** 7407](https://fedlex.data.admin.ch/eli/fga/2006/982)).
 
 ###### 2. Mensuration officielle
 
-###### a. …
+###### a. ...
 
 ###### Art. 39[^art_39-2]
 
-[^art_39-2]: Abrogé par l’annexe ch. II de la LF du 5 oct. 2007 sur la géoinformation, avec effet au 1er juil. 2008 (RO 2008 2793; FF 2006 7407).
+[^art_39-2]: Abrogé par l’annexe ch. II de la LF du 5 oct. 2007 sur la géoinformation, avec effet au 1<sup>er</sup> juil. 2008 ([RO **2008** 2793](https://fedlex.data.admin.ch/eli/oc/2008/388); [FF **2006** 7407](https://fedlex.data.admin.ch/eli/fga/2006/982)).
 
 ###### b. Introduction du registre foncier avant la mensuration
 
@@ -12292,15 +12406,15 @@ La possession est régie par le présent code dès l’entrée en vigueur de cel
 
 ###### Art. 41
 
-<sup>1</sup> …[^art_41-1]
+<sup>1</sup> ...[^art_41-1]
 
 <sup>2</sup> La mensuration du sol et l’introduction du registre foncier pourront avoir lieu successivement dans les différentes parties du canton.
 
-[^art_41-1]: Abrogé par l’annexe ch. II de la LF du 5 oct. 2007 sur la géoinformation, avec effet au 1er juil. 2008 (RO 2008 2793; FF 2006 7407).
+[^art_41-1]: Abrogé par l’annexe ch. II de la LF du 5 oct. 2007 sur la géoinformation, avec effet au 1<sup>er</sup> juil. 2008 ([RO **2008** 2793](https://fedlex.data.admin.ch/eli/oc/2008/388); [FF **2006** 7407](https://fedlex.data.admin.ch/eli/fga/2006/982)).
 
 ###### Art. 42[^art_42-1]
 
-[^art_42-1]: Abrogé par l’annexe ch. II de la LF du 5 oct. 2007 sur la géoinformation, avec effet au 1er juil. 2008 (RO 2008 2793; FF 2006 7407).
+[^art_42-1]: Abrogé par l’annexe ch. II de la LF du 5 oct. 2007 sur la géoinformation, avec effet au 1<sup>er</sup> juil. 2008 ([RO **2008** 2793](https://fedlex.data.admin.ch/eli/oc/2008/388); [FF **2006** 7407](https://fedlex.data.admin.ch/eli/fga/2006/982)).
 
 ###### 3. Inscription des droits réels
 
@@ -12324,8 +12438,8 @@ La possession est régie par le présent code dès l’entrée en vigueur de cel
 
 <sup>3</sup> Les charges foncières de droit public et les hypothèques légales de droit cantonal non inscrites qui existaient avant l’entrée en vigueur de la modification du 11 décembre 2009[^art_44-1] sont encore opposables aux tiers qui se sont fondés de bonne foi sur le registre foncier pendant les dix ans qui suivent l’entrée en vigueur de cette modification.[^art_44-2]
 
-[^art_44-1]: RO 2011 4637
-[^art_44-2]: Introduit par le ch. I 2 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
+[^art_44-1]: [RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666)
+[^art_44-2]: Introduit par le ch. I 2 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ###### 4. Droits réels abolis
 
@@ -12335,7 +12449,7 @@ La possession est régie par le présent code dès l’entrée en vigueur de cel
 
 <sup>2</sup> Lorsque ces droits s’éteignent pour une cause quelconque, ils ne peuvent plus être rétablis.
 
-[^art_45-3]: Nouvelle teneur selon le ch. IV de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1965 (RO 1964 989; FF 1962 II 1445).
+[^art_45-3]: Nouvelle teneur selon le ch. IV de la LF du 19 déc. 1963, en vigueur depuis le 1<sup>er</sup> janv. 1965 ([RO **1964** 989](https://fedlex.data.admin.ch/eli/oc/1964/993_989_1009); [FF **1962** II 1445](https://fedlex.data.admin.ch/eli/fga/1962/2_1461_1445_)).
 
 ###### 5. Ajournement de l’introduction du registre foncier
 
@@ -12373,7 +12487,7 @@ Les règles du présent code concernant les droits réels sont applicables, d’
 
 <sup>4</sup> Au surplus, la prescription est régie par le nouveau droit dès son entrée en vigueur.
 
-[^art_49-1]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
+[^art_49-1]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1<sup>er</sup> janv. 2020 ([RO **2018** 5343](https://fedlex.data.admin.ch/eli/oc/2018/807); [FF **2014** 221](https://fedlex.data.admin.ch/eli/fga/2014/65)).
 
 #### G. Forme des contrats
 
@@ -12404,9 +12518,9 @@ Sauf disposition contraire du droit fédéral, toutes les lois civiles des canto
 <sup>4</sup> Les autres règles cantonales doivent être portées à la connaissance de l’Office fédéral de la justice.[^art_52-5]
 
 [^art_52-2]: Actuellement «les autorités de protection de l’adulte» (voir art. 440).
-[^art_52-3]: Nouvelle teneur selon le ch. II 21 de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362; FF 1988 II 1293).
-[^art_52-4]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
-[^art_52-5]: Introduit par le ch. II 21 de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs des cantons par la Confédération (RO 1991 362; FF 1988 II 1293). Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^art_52-3]: Nouvelle teneur selon le ch. II 21 de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs des cantons par la Confédération, en vigueur depuis le 1<sup>er</sup> fév. 1991 ([RO **1991** 362](https://fedlex.data.admin.ch/eli/oc/1991/362_362_362); [FF **1988** II 1293](https://fedlex.data.admin.ch/eli/fga/1988/2_1333_1293_1149)).
+[^art_52-4]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)).
+[^art_52-5]: Introduit par le ch. II 21 de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs des cantons par la Confédération ([RO **1991** 362](https://fedlex.data.admin.ch/eli/oc/1991/362_362_362); [FF **1988** II 1293](https://fedlex.data.admin.ch/eli/fga/1988/2_1333_1293_1149)). Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)).
 
 ##### II. Règles établies par le pouvoir fédéral à défaut des cantons
 
@@ -12426,12 +12540,14 @@ Sauf disposition contraire du droit fédéral, toutes les lois civiles des canto
 
 <sup>3</sup> Les cantons règlent la procédure, à moins que le code de procédure civile du 19 décembre 2008[^art_54-1] ne soit applicable.[^art_54-2]
 
-[^art_54-1]: RS 272
-[^art_54-2]: Nouvelle teneur selon l’annexe 1 ch. II 3 du CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^art_54-1]: [RS **272**](https://fedlex.data.admin.ch/eli/cc/2010/262)
+[^art_54-2]: Nouvelle teneur selon l’annexe 1 ch. II 3 du CPC du 19 déc. 2008, en vigueur depuis le 1<sup>er</sup> janv. 2011 ([RO **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6841](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 
 #### D. Forme authentique
 
-##### I. En général
+##### I. En général[^i_en_général-2]
+
+[^i_en_général-2]: Nouvelle teneur selon le ch. I 2 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ###### Art. 55
 
@@ -12451,9 +12567,9 @@ Sauf disposition contraire du droit fédéral, toutes les lois civiles des canto
 
 <sup>4</sup> Le Conseil fédéral édicte des dispositions d’exécution en vue d’assurer l’interopérabilité des systèmes informatiques et l’intégrité, l’authenticité et la sécurité des données.
 
-[^art_55a-1]: Introduit par le ch. I 2 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
-[^art_55a-2]: RS 943.03
-[^art_55a-3]: Nouvelle teneur selon le ch. II 3 de la L du 18 mars 2016 sur la signature électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4651; FF 2014 957).
+[^art_55a-1]: Introduit par le ch. I 2 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
+[^art_55a-2]: [RS **943.03**](https://fedlex.data.admin.ch/eli/cc/2016/752)
+[^art_55a-3]: Nouvelle teneur selon le ch. II 3 de la L du 18 mars 2016 sur la signature électronique, en vigueur depuis le 1<sup>er</sup> janv. 2017 ([RO **2016** 4651](https://fedlex.data.admin.ch/eli/oc/2016/752); [FF **2014** 957](https://fedlex.data.admin.ch/eli/fga/2014/171)).
 
 #### E. Concessions hydrauliques
 
@@ -12463,13 +12579,13 @@ Les règles suivantes sont applicables en matière de concessions hydrauliques, 
 
 Les concessions octroyées sur des eaux publiques pour trente ans au moins ou pour une durée indéterminée, sans être constituées en servitudes au profit d’un fonds, peuvent être immatriculées au registre foncier à titre de droits distincts et permanents.
 
-[^art_56-2]: Voir actuellement l’art. 59 de la LF du 22 déc. 1916 sur l’utilisation des forces hydrauliques (RS 721.80).
+[^art_56-2]: Voir actuellement l’art. 59 de la LF du 22 déc. 1916 sur l’utilisation des forces hydrauliques ([RS **721.80**](https://fedlex.data.admin.ch/eli/cc/33/189_191_191)).
 
-#### F. à H. …
+#### F. à H. ...
 
 ##### Art. 57[^art_57-2]
 
-[^art_57-2]: Abrogé par l’art. 53 al. 1 let. b de la LF du 8 nov. 1934 sur les banques et les caisses d’épargne, avec effet au 1er mars 1935 (RO 51 121 et RS 10 325; FF 1934 I 172).
+[^art_57-2]: Abrogé par l’art. 53 al. 1 let. b de la LF du 8 nov. 1934 sur les banques et les caisses d’épargne, avec effet au 1<sup>er</sup> mars 1935 ([RO **51** 121](https://fedlex.data.admin.ch/eli/oc/51/117_121_129)et RS **10** 325; [FF **1934** I 172](https://fedlex.data.admin.ch/eli/fga/1934/1_171_172_)).
 
 #### J. Poursuite pour dettes et faillite
 
@@ -12477,11 +12593,11 @@ Les concessions octroyées sur des eaux publiques pour trente ans au moins ou po
 
 La loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^art_58-2] est modifiée comme suit à partir de l’entrée en vigueur du présent code:
 
-…[^art_58-3]
+...[^art_58-3]
 
-[^art_58-1]: Nouvelle numérotation des quatre derniers articles, par suite de l’abrogation des art. 58 et 59 du texte original, selon le ch. I des disp. trans. CO, en vigueur depuis le 1er janv. 1912 (RO 27 321; RS 2 189; FF 1905 II 1, 1909 III 747, 1911 I 695).
-[^art_58-2]: RS 281.1
-[^art_58-3]: Les mod. peuvent être consultées au RO 24 245. Pour la teneur des art. 132bis, 141 al. 3 et 258 al. 4, voir RO 24 245 tit. fin. art. 60.
+[^art_58-1]: Nouvelle numérotation des quatre derniers articles, par suite de l’abrogation des art. 58 et 59 du texte original, selon le ch. I des disp. trans. CO, en vigueur depuis le 1<sup>er</sup> janv. 1912 ([RO **27** 321](https://fedlex.data.admin.ch/eli/oc/27/317_321_377); RS **2** 189; [FF **1905** II 1](https://fedlex.data.admin.ch/eli/fga/1905/2_1_1_), [**1909** III 747](https://fedlex.data.admin.ch/eli/fga/1909/3__747_), [**1911** I 695](https://fedlex.data.admin.ch/eli/fga/1911/1__695_)).
+[^art_58-2]: [RS **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_58-3]: Les mod. peuvent être consultées au [RO **24** 245](https://fedlex.data.admin.ch/eli/oc/24/233_245_233). Pour la teneur des art. 132<sup>bis</sup>, 141 al. 3 et 258 al. 4, voir [RO **24** 245](https://fedlex.data.admin.ch/eli/oc/24/233_245_233)tit. fin. art. 60.
 
 #### K. Application du droit suisse et du droit étranger
 
@@ -12489,17 +12605,17 @@ La loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^
 
 <sup>1</sup> La loi fédérale du 25 juin 1891 sur les rapports de droit civil des citoyens établis ou en séjour[^art_59-2] continue à régir les Suisses à l’étranger et les étrangers en Suisse, ainsi que les conflits de lois cantonales.
 
-<sup>2</sup> …[^art_59-3]
+<sup>2</sup> ...[^art_59-3]
 
 <sup>3</sup> La loi fédérale du 25 juin 1891[^art_59-4] est complétée comme suit:
 
-…[^art_59-5]
+...[^art_59-5]
 
-[^art_59-1]: Nouvelle numérotation des quatre derniers articles, par suite de l’abrogation des art. 58 et 59 du texte original, selon le ch. I des disp. trans. CO, en vigueur depuis le 1er janv. 1912 (RO 27 321; RS 2 189; FF 1905 II 1, 1909 III 747, 1911 I 695).
-[^art_59-2]: [RS 2 727; RO 1972 2873 ch. II 1, 1977 237 ch. II 1, 1986 122 ch. II 1. RO 1988 1776 annexe ch. I let. a]. Voir actuellement la LF du 18 déc. 1987 sur le droit international privé (RS 291).
-[^art_59-3]: Abrogé par le ch. I 2 de la LF du 5 oct. 1984, avec effet au 1er janv. 1988 (RO 1986 122; FF 1979 II 1179).
-[^art_59-4]: [RS 2 727; RO 1972 2873 ch. II 1, 1977 237 ch. II 1, 1986 122 ch. II 1. RO 1988 1776 annexe ch. I let. a]. Voir actuellement la LF du 18 déc. 1987 sur le droit international privé (RS 291).
-[^art_59-5]: Les mod. peuvent être consultées au RO 24 245.
+[^art_59-1]: Nouvelle numérotation des quatre derniers articles, par suite de l’abrogation des art. 58 et 59 du texte original, selon le ch. I des disp. trans. CO, en vigueur depuis le 1<sup>er</sup> janv. 1912 ([RO **27** 321](https://fedlex.data.admin.ch/eli/oc/27/317_321_377); RS **2** 189; [FF **1905** II 1](https://fedlex.data.admin.ch/eli/fga/1905/2_1_1_), [**1909** III 747](https://fedlex.data.admin.ch/eli/fga/1909/3__747_), [**1911** I 695](https://fedlex.data.admin.ch/eli/fga/1911/1__695_)).
+[^art_59-2]: [RS **2** 727; [RO **1972** 2873](https://fedlex.data.admin.ch/eli/oc/1972/2819_2873_2653)ch. II 1, [**1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237)ch. II 1, [**1986** 122](https://fedlex.data.admin.ch/eli/oc/1986/122_122_122)ch. II 1. [RO **1988** 1776](https://fedlex.data.admin.ch/eli/oc/1988/1776_1776_1776)annexe ch. I let. a]. Voir actuellement la LF du 18 déc. 1987 sur le droit international privé ([RS **291**](https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776)).
+[^art_59-3]: Abrogé par le ch. I 2 de la LF du 5 oct. 1984, avec effet au 1<sup>er</sup> janv. 1988 ([RO **1986** 122](https://fedlex.data.admin.ch/eli/oc/1986/122_122_122); [FF **1979** II 1179](https://fedlex.data.admin.ch/eli/fga/1979/2_1191_1179_1119)).
+[^art_59-4]: [RS **2** 727; [RO **1972** 2873](https://fedlex.data.admin.ch/eli/oc/1972/2819_2873_2653)ch. II 1, [**1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237)ch. II 1, [**1986** 122](https://fedlex.data.admin.ch/eli/oc/1986/122_122_122)ch. II 1. [RO **1988** 1776](https://fedlex.data.admin.ch/eli/oc/1988/1776_1776_1776)annexe ch. I let. a]. Voir actuellement la LF du 18 déc. 1987 sur le droit international privé ([RS **291**](https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776)).
+[^art_59-5]: Les mod. peuvent être consultées au [RO **24** 245](https://fedlex.data.admin.ch/eli/oc/24/233_245_233).
 
 #### L. Droit civil fédéral abrogé
 
@@ -12517,25 +12633,25 @@ Le code fédéral des obligations du 14 juin 1881[^art_60-5].
 
 <sup>3</sup> Demeurent en vigueur les lois spéciales concernant les chemins de fer, les postes, les télégraphes et téléphones, l’hypothèque et la liquidation forcée des chemins de fer, le travail dans les fabriques, la responsabilité civile des fabricants et autres chefs d’industrie, de même que toutes les lois se rapportant au droit des obligations et aux transactions mobilières et qui ont été promulguées en complément du code fédéral du 14 juin 1881.
 
-[^art_60-1]: Nouvelle numérotation des quatre derniers articles, par suite de l’abrogation des art. 58 et 59 du texte original, selon le ch. I des disp. trans. CO, en vigueur depuis le 1er janv. 1912 (RO 27 321; RS 2 189; FF 1905 II 1, 1909 III 747, 1911 I 695).
-[^art_60-2]: Nouvelle teneur selon le ch. I des disp. trans. CO, en vigueur depuis le 1er janv. 1912 (RO 27 321; RS 2 189; FF 1905 II 1, 1909 III 747, 1911 I 695).
-[^art_60-3]: [RO 1 471]
-[^art_60-4]: [RO 5 504]
-[^art_60-5]: [RO 5 577, 11 449; RS 2 776 art. 103 al. 1]
+[^art_60-1]: Nouvelle numérotation des quatre derniers articles, par suite de l’abrogation des art. 58 et 59 du texte original, selon le ch. I des disp. trans. CO, en vigueur depuis le 1<sup>er</sup> janv. 1912 ([RO **27** 321](https://fedlex.data.admin.ch/eli/oc/27/317_321_377); RS **2** 189; [FF **1905** II 1](https://fedlex.data.admin.ch/eli/fga/1905/2_1_1_), [**1909** III 747](https://fedlex.data.admin.ch/eli/fga/1909/3__747_), [**1911** I 695](https://fedlex.data.admin.ch/eli/fga/1911/1__695_)).
+[^art_60-2]: Nouvelle teneur selon le ch. I des disp. trans. CO, en vigueur depuis le 1<sup>er</sup> janv. 1912 ([RO **27** 321](https://fedlex.data.admin.ch/eli/oc/27/317_321_377); RS **2** 189; [FF **1905** II 1](https://fedlex.data.admin.ch/eli/fga/1905/2_1_1_), [**1909** III 747](https://fedlex.data.admin.ch/eli/fga/1909/3__747_), [**1911** I 695](https://fedlex.data.admin.ch/eli/fga/1911/1__695_)).
+[^art_60-3]: [RO **1** 471]
+[^art_60-4]: [RO **5** 504]
+[^art_60-5]: [[RO **5** 577](https://fedlex.data.admin.ch/eli/oc/5/635_577_577), **11** 449; RS **2** 776 art. 103 al. 1]
 
 #### M. Dispositions finales
 
 ##### Art. 61[^art_61-2]
 
-<sup>1</sup> Le code civil entrera en vigueur le 1er janvier 1912.
+<sup>1</sup> Le code civil entrera en vigueur le 1<sup>er</sup> janvier 1912.
 
 <sup>2</sup> Le Conseil fédéral peut, avec l’autorisation de l’Assemblée fédérale, mettre en vigueur avant cette date l’une ou l’autre des dispositions du présent code.
 
-[^art_61-2]: Nouvelle numérotation des quatre derniers articles, par suite de l’abrogation des art. 58 et 59 du texte original, selon le ch. I des disp. trans. CO, en vigueur depuis le 1er janv. 1912 (RO 27 321; RS 2 189; FF 1905 II 1, 1909 III 747, 1911 I 695).
+[^art_61-2]: Nouvelle numérotation des quatre derniers articles, par suite de l’abrogation des art. 58 et 59 du texte original, selon le ch. I des disp. trans. CO, en vigueur depuis le 1<sup>er</sup> janv. 1912 ([RO **27** 321](https://fedlex.data.admin.ch/eli/oc/27/317_321_377); RS **2** 189; [FF **1905** II 1](https://fedlex.data.admin.ch/eli/fga/1905/2_1_1_), [**1909** III 747](https://fedlex.data.admin.ch/eli/fga/1909/3__747_), [**1911** I 695](https://fedlex.data.admin.ch/eli/fga/1911/1__695_)).
 
-## Teneur des anciennes dispositions du titre sixième[^teneur_des_anciennes_dispositions_du_tit-1]
+## Teneur des anciennes dispositions du titre sixième**[^teneur_des_anciennes_dispositions_du_tit-1]**
 
-[^teneur_des_anciennes_dispositions_du_tit-1]: RS 2 3. Encore applicables comme droit transitoire, dans la mesure où les art. 9*a* et s. du tit. fin. (révision du droit matrimonial, du 5 oct. 1984) le prévoient.
+[^teneur_des_anciennes_dispositions_du_tit-1]: RS **2** 3. Encore applicables comme droit transitoire, dans la mesure où les art. 9*a* et s. du tit. fin. (révision du droit matrimonial, du 5 oct. 1984) le prévoient.
 
 ### Titre sixième: Du régime matrimonial
 
@@ -12809,7 +12925,7 @@ La femme peut disposer des biens matrimoniaux dans la mesure où elle a qualité
 
 <sup>3</sup> L’action révocatoire de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^art_205-1] demeure réservée.
 
-[^art_205-1]: RS 281.1
+[^art_205-1]: [RS **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
 
 ##### D. Dettes
 
@@ -12883,7 +12999,7 @@ Le mari est tenu:
 
 <sup>2</sup> Sont nulles la cession de ce privilège et la renonciation qui pourrait y être faite au profit de certains créanciers.
 
-[^art_211-1]: RS 281.1
+[^art_211-1]: [RS **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
 
 ##### F. Dissolution de l’union des biens
 
@@ -13025,7 +13141,7 @@ Pendant la durée de la communauté, toutes poursuites fondées sur des dettes c
 
 <sup>2</sup> Sont nulles la cession de ce privilège et la renonciation qui pourrait y être faite au profit de certains créanciers.
 
-[^art_224-1]: RS 281.1
+[^art_224-1]: [RS **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
 
 ###### V. Dissolution de la communauté
 
@@ -13292,6 +13408,4 @@ Chaque époux a droit aux revenus de ses biens et au produit de son travail.
 
 <sup>2</sup> Le registre est public; des extraits sont délivrés à quiconque en fait la demande.
 
-<sup>3</sup> La publication du contrat de mariage mentionne simplement le régime matrimonial adopté par les époux. <br>
-
-## Table des matières
+<sup>3</sup> La publication du contrat de mariage mentionne simplement le régime matrimonial adopté par les époux.
