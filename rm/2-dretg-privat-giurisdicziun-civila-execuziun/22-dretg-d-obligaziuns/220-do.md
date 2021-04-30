@@ -3,8 +3,8 @@ sr: "220"
 title: "Lescha federala dals 30 da mars 1911 davart la cumplettaziun dal cudesch civil svizzer (Tschintgavla part: Dretg d'obligaziuns)"
 short: "DO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20210201/rm"
-version_date: "2021-02-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20210501/rm"
+version_date: "2021-05-01"
 type: "Lescha federala"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Confederaziun, numnadamain en la correspundenza cun persunas da lingua rumantscha. La translaziun d’in decret federal serva a l’infurmaziun, n’ha dentant nagina validitad legala.
 
-dals 30 da mars 1911 (versiun dal 1. da favrer 2021)
+dals 30 da mars 1911 (versiun dal 1. da matg 2021)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -516,7 +516,7 @@ Il client n’ha nagin dretg da revocaziun, sch’el:
 
 ###### Art. 40*g*[^art_40g-1]
 
-[^art_40g-1]: Integrà tras la cifra I da la LF dals 5 d’oct. 1990 ([AS **1991** 846](https://fedlex.data.admin.ch/eli/oc/1991/846_846_846); [BBl **1986** II 354](https://fedlex.data.admin.ch/eli/fga/1986/2_354_360_231)). Abolì tras la cifra 5 da l’agiunta da la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas, cun effect dapi il 1. da schan. 2001 ([AS **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374), BBl **1999** 2829).
+[^art_40g-1]: Integrà tras la cifra I da la LF dals 5 d’oct. 1990 ([AS **1991** 846](https://fedlex.data.admin.ch/eli/oc/1991/846_846_846); [BBl **1986** II 354](https://fedlex.data.admin.ch/eli/fga/1986/2_354_360_231)). Abolì tras la cifra 5 da l’agiunta da la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas, cun effect dapi il 1. da schan. 2001 ([AS **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374), [BBl **1999** III 2829](https://fedlex.data.admin.ch/eli/fga/1999/1_2829_2591_2427)).
 
 #### Segund chapitel: Obligaziuns che resultan tras acts illegals
 
@@ -1035,7 +1035,7 @@ Il creditur vegn en retard, sch’el refusa en moda nungiustifitgada d’accepta
 
 <sup>2</sup> Il lieu dal deposit sto vegnir fixà dal derschader. Rauba po dentant er vegnir depositada en in magasin senza ina disposiziun giudiziala.[^art_92-1]
 
-[^art_92-1]: Versiun tenor la cifra 5 da l’agiunta da la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas, en vigur dapi il 1. da schan. 2001 ([AS **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); BBl **1999** 2829).
+[^art_92-1]: Versiun tenor la cifra 5 da l’agiunta da la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas, en vigur dapi il 1. da schan. 2001 ([AS **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); [BBl **1999** III 2829](https://fedlex.data.admin.ch/eli/fga/1999/1_2829_2591_2427)).
 
 ###### b. Dretg da vender
 
@@ -1727,7 +1727,7 @@ Sch’ina cundiziun vegn fixada cun l’intenziun da promover in act illegal u i
 
 <sup>2</sup> ...[^art_162-1]
 
-[^art_162-1]: Abolì tras la cifra II 1 da l’agiunta 2 da la LF dals 23 da mars 2001 davart credits da consum, cun effect dapi il 1. da schan. 2003 ([AS **2002** 3846](https://fedlex.data.admin.ch/eli/oc/2002/593); BBl **1999** 3155).
+[^art_162-1]: Abolì tras la cifra II 1 da l’agiunta 2 da la LF dals 23 da mars 2001 davart credits da consum, cun effect dapi il 1. da schan. 2003 ([AS **2002** 3846](https://fedlex.data.admin.ch/eli/oc/2002/593); [BBl **1999** III 3155](https://fedlex.data.admin.ch/eli/fga/1999/1_3155_2879_2697)).
 
 ###### II. Autezza, nunvalaivladad e reducziun dal chasti
 
@@ -2419,7 +2419,7 @@ Per la cumpra d’in bain immobigliar vegnan dal rest applitgadas correspundenta
 
 ###### Art. 226*a*<sup>–</sup>226*d*[^art_226a-1]
 
-[^art_226a-1]: Integrà tras la cifra I da la LF dals 23 da mars 1962 ([AS **1962** 1047](https://fedlex.data.admin.ch/eli/oc/1962/1047_1082_1085); [BBl **1960** I 523](https://fedlex.data.admin.ch/eli/fga/1960/1_523_537_282)). Abolì tras la cifra II 1 da l’agiunta 2 da la LF dals 23 da mars 2001 davart credits da consum, cun effect dapi il 1. da schan. 2003 ([AS **2002** 3846](https://fedlex.data.admin.ch/eli/oc/2002/593); BBl **1999** 3155).
+[^art_226a-1]: Integrà tras la cifra I da la LF dals 23 da mars 1962 ([AS **1962** 1047](https://fedlex.data.admin.ch/eli/oc/1962/1047_1082_1085); [BBl **1960** I 523](https://fedlex.data.admin.ch/eli/fga/1960/1_523_537_282)). Abolì tras la cifra II 1 da l’agiunta 2 da la LF dals 23 da mars 2001 davart credits da consum, cun effect dapi il 1. da schan. 2003 ([AS **2002** 3846](https://fedlex.data.admin.ch/eli/oc/2002/593); [BBl **1999** III 3155](https://fedlex.data.admin.ch/eli/fga/1999/1_3155_2879_2697)).
 
 ###### Art. 226*e*[^art_226e-1]
 
@@ -2427,15 +2427,15 @@ Per la cumpra d’in bain immobigliar vegnan dal rest applitgadas correspundenta
 
 ###### Art. 226*f* <sup>–</sup>226*k*[^art_226f-1]
 
-[^art_226f-1]: Integrà tras la cifra I da la LF dals 23 da mars 1962 ([AS **1962** 1047](https://fedlex.data.admin.ch/eli/oc/1962/1047_1082_1085); [BBl **1960** I 523](https://fedlex.data.admin.ch/eli/fga/1960/1_523_537_282)). Abolì tras la cifra II 1 da l’agiunta 2 da la LF dals 23 da mars 2001 davart credits da consum, cun effect dapi il 1. da schan. 2003 ([AS **2002** 3846](https://fedlex.data.admin.ch/eli/oc/2002/593); BBl **1999** 3155).
+[^art_226f-1]: Integrà tras la cifra I da la LF dals 23 da mars 1962 ([AS **1962** 1047](https://fedlex.data.admin.ch/eli/oc/1962/1047_1082_1085); [BBl **1960** I 523](https://fedlex.data.admin.ch/eli/fga/1960/1_523_537_282)). Abolì tras la cifra II 1 da l’agiunta 2 da la LF dals 23 da mars 2001 davart credits da consum, cun effect dapi il 1. da schan. 2003 ([AS **2002** 3846](https://fedlex.data.admin.ch/eli/oc/2002/593); [BBl **1999** III 3155](https://fedlex.data.admin.ch/eli/fga/1999/1_3155_2879_2697)).
 
 ###### Art. 226*l*[^art_226l-1]
 
-[^art_226l-1]: Integrà tras la cifra I da la LF dals 23 da mars 1962 ([AS **1962** 1047](https://fedlex.data.admin.ch/eli/oc/1962/1047_1082_1085); [BBl **1960** I 523](https://fedlex.data.admin.ch/eli/fga/1960/1_523_537_282)). Abolì tras la cifra 5 da l’agiunta da la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas, cun effect dapi il 1. da schan. 2003 ([AS **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); BBl **1999** 2829).
+[^art_226l-1]: Integrà tras la cifra I da la LF dals 23 da mars 1962 ([AS **1962** 1047](https://fedlex.data.admin.ch/eli/oc/1962/1047_1082_1085); [BBl **1960** I 523](https://fedlex.data.admin.ch/eli/fga/1960/1_523_537_282)). Abolì tras la cifra 5 da l’agiunta da la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas, cun effect dapi il 1. da schan. 2003 ([AS **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); [BBl **1999** III 2829](https://fedlex.data.admin.ch/eli/fga/1999/1_2829_2591_2427)).
 
 ###### Art. 226*m*[^art_226m-1]
 
-[^art_226m-1]: Integrà tras la cifra I da la LF dals 23 da mars 1962 ([AS **1962** 1047](https://fedlex.data.admin.ch/eli/oc/1962/1047_1082_1085); [BBl **1960** I 523](https://fedlex.data.admin.ch/eli/fga/1960/1_523_537_282)). Abolì tras la cifra II 1 da l’agiunta 2 da la LF dals 23 da mars 2001 davart credits da consum, cun effect dapi il 1. da schan. 2003 ([AS **2002** 3846](https://fedlex.data.admin.ch/eli/oc/2002/593); BBl **1999** 3155).
+[^art_226m-1]: Integrà tras la cifra I da la LF dals 23 da mars 1962 ([AS **1962** 1047](https://fedlex.data.admin.ch/eli/oc/1962/1047_1082_1085); [BBl **1960** I 523](https://fedlex.data.admin.ch/eli/fga/1960/1_523_537_282)). Abolì tras la cifra II 1 da l’agiunta 2 da la LF dals 23 da mars 2001 davart credits da consum, cun effect dapi il 1. da schan. 2003 ([AS **2002** 3846](https://fedlex.data.admin.ch/eli/oc/2002/593); [BBl **1999** III 3155](https://fedlex.data.admin.ch/eli/fga/1999/1_3155_2879_2697)).
 
 ###### Art. 227[^art_227-1]
 
@@ -4416,7 +4416,7 @@ Il lavurant ha il dretg d’in congedi pajà per il temp ch’è necessari per a
 [^art_331-1]: Expressiun tenor la cifra 2 da l’agiunta da la LF dals 17 da dec. 1993 davart la libra circulaziun, en vigur dapi il 1. da schan. 1995 ([AS **1994** 2386](https://fedlex.data.admin.ch/eli/oc/1994/2386_2386_2386); [BBl **1992** III 533](https://fedlex.data.admin.ch/eli/fga/1992/3_533_529_477)).
 [^art_331-2]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), en vigur dapi il 1. da schan. 2005 ([AS **2004** 1677](https://fedlex.data.admin.ch/eli/oc/2004/207); [BBl **2000** 2637](https://fedlex.data.admin.ch/eli/fga/2000/555)).
 [^art_331-3]: Expressiun tenor la cifra 2 da l’agiunta da la LF dals 17 da dec. 1993 davart la libra circulaziun, en vigur dapi il 1. da schan. 1995 ([AS **1994** 2386](https://fedlex.data.admin.ch/eli/oc/1994/2386_2386_2386); [BBl **1992** III 533](https://fedlex.data.admin.ch/eli/fga/1992/3_533_529_477)).
-[^art_331-4]: Integrà tras la cifra II 2 da la LF dals 18 da dec. 1998, en vigur dapi il 1. da matg 1999 ([AS **1999** 1384](https://fedlex.data.admin.ch/eli/oc/1999/199); BBl **1998** 5569).
+[^art_331-4]: Integrà tras la cifra II 2 da la LF dals 18 da dec. 1998, en vigur dapi il 1. da matg 1999 ([AS **1999** 1384](https://fedlex.data.admin.ch/eli/oc/1999/199); [BBl **1998** V 5569](https://fedlex.data.admin.ch/eli/fga/1998/5_5569__)).
 
 ###### II. Cumenzament e fin da la prevenziun
 
@@ -5019,7 +5019,7 @@ Sch’il patrun daventa insolvent, po il lavurant schliar immediatamain la relaz
 
 <sup>2</sup> Sche las prescripziuns da la Confederaziun u dals chantuns davart la lavur e davart la furmaziun professiunala imponan al patrun u al lavurant in’obligaziun da dretg public, ha l’autra partida contrahenta il dretg da pretender l’adempliment sin via civila, sche l’obligaziun pudess esser ina part d’in contract individual da lavur.
 
-[^art_342-1]: Versiun tenor la cifra II 2 da la LF dals 18 da dec. 1998, en vigur dapi il 1. da matg 1999 ([AS **1999** 1384](https://fedlex.data.admin.ch/eli/oc/1999/199); BBl **1998** 5569).
+[^art_342-1]: Versiun tenor la cifra II 2 da la LF dals 18 da dec. 1998, en vigur dapi il 1. da matg 1999 ([AS **1999** 1384](https://fedlex.data.admin.ch/eli/oc/1999/199); [BBl **1998** V 5569](https://fedlex.data.admin.ch/eli/fga/1998/5_5569__)).
 
 ###### Art. 343[^art_343-1]
 
@@ -5547,7 +5547,7 @@ Sch’in chantun decretescha in contract normal da lavur en applicaziun da l’a
 [^art_361-1]: Integrà tras la cifra 2 da l’agiunta da la LF dals 17 da dec. 1993 davart la libra circulaziun, en vigur dapi il 1. da schan. 1995 ([AS **1994** 2386](https://fedlex.data.admin.ch/eli/oc/1994/2386_2386_2386); [BBl **1992** III 533](https://fedlex.data.admin.ch/eli/fga/1992/3_533_529_477)).
 [^art_361-2]: Abolì tras la cifra 2 da l’agiunta da la LF dals 17 da dec. 1993 davart la libra circulaziun, cun effect dapi il 1. da schan. 1995 ([AS **1994** 2386](https://fedlex.data.admin.ch/eli/oc/1994/2386_2386_2386); [BBl **1992** III 533](https://fedlex.data.admin.ch/eli/fga/1992/3_533_529_477)).
 [^art_361-3]: Integrà tras l’agiunta da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 ([AS **2013** 4111](https://fedlex.data.admin.ch/eli/oc/2013/757); [BBl **2010** 6455](https://fedlex.data.admin.ch/eli/fga/2010/1144)).
-[^art_361-4]: Abolì tras la cifra 5 da l’agiunta da la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas, cun effect dapi il 1. da schan. 2001 ([AS **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); BBl **1999** 2829).
+[^art_361-4]: Abolì tras la cifra 5 da l’agiunta da la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas, cun effect dapi il 1. da schan. 2001 ([AS **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); [BBl **1999** III 2829](https://fedlex.data.admin.ch/eli/fga/1999/1_2829_2591_2427)).
 [^art_361-5]: Versiun tenor la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schan. 1989 ([AS **1988** 1472](https://fedlex.data.admin.ch/eli/oc/1988/1472_1472_1472); [BBl **1984** II 551](https://fedlex.data.admin.ch/eli/fga/1984/2_551_574_494)).
 
 ##### B. Nunpussaivladad da midar las disposiziuns a disfavur dal lavurant
@@ -9912,28 +9912,13 @@ Il dretg da votar cumenza, uschespert che l’import che vegn fixà da la lescha
 
 [^art_697h-1]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991 ([AS **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [BBl **1983** II 745](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Abolì tras la cifra I 1 da la LF dals 23 da dec. 2011 (dretg da rendaquint), cun effect dapi il 1. da schan. 2013 ([AS **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [BBl **2008** 1589](https://fedlex.data.admin.ch/eli/fga/2008/416)).
 
-##### K. Obligaziun d’annunzia da l’acziunari
-
-###### I. Annunzia da l’acquist d’aczias al possessur
-
 ###### Art. 697*i*[^art_697i-1]
 
-<sup>1</sup> Tgi ch’acquista aczias al possessur d’ina societad, da la quala las aczias n’èn betg quotadas a la bursa, sto annunziar a la societad entaifer 1 mais l’acquist, ses prenum e ses num u sia firma sco er sia adressa.
+[^art_697i-1]: Integrà tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012 ([AS **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [BBl **2014** 605](https://fedlex.data.admin.ch/eli/fga/2014/100)). Abolì tras la cifra I 1 da la LF dals 21 da zer. 2019 davart la realisaziun da las recumandaziuns dal Forum global per la transparenza ed il barat d’infurmaziuns per intents fiscals, cun effect dapi il 1. da matg 2021 ([AS **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [BBl **2019** 279](https://fedlex.data.admin.ch/eli/fga/2019/18)).
 
-<sup>2</sup> L’acziunari sto cumprovar ch’el posseda l’aczia al possessur e sto s’identifitgar sco suonda:
+##### K. Obligaziun d’annunzia da l’acziunari
 
-- a. sco persuna natirala: tras in document d’identitad uffizial cun fotografia, en spezial tras l’original u tras ina copia dal passaport, da la carta d’identitad u dal permiss da manischar;
-- b. sco persuna giuridica svizra: tras in extract dal register da commerzi;
-- c. sco persuna giuridica estra: tras in extract actual legalisà uffizialmain dal register da commerzi ester u tras in document equivalent.
-
-<sup>3</sup> L’acziunari sto annunziar a la societad mintga midada da ses prenum u da ses num u da sia firma sco er da sia adressa.
-
-<sup>4</sup> Betg suttamessas a l’obligaziun d’annunzia n’èn las aczias al possessur ch’èn concepidas sco titels contabels tenor la Lescha federala dals 3 d’october 2008[^art_697i-2] davart las vaglias contabilisadas. La societad designescha il lieu da deposit, nua che las aczias al possessur vegnan depositadas u inscrittas en il register principal; il lieu da deposit sto esser en Svizra.
-
-[^art_697i-1]: Integrà tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il 1. da fan. 2015 ([AS **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [BBl **2014** 605](https://fedlex.data.admin.ch/eli/fga/2014/100)).
-[^art_697i-2]: [SR **957.1**](https://fedlex.data.admin.ch/eli/cc/2009/450)
-
-###### II. Annunzia da la persuna che ha il dretg economic da las aczias
+###### I. Annunzia da la persuna che ha il dretg economic da las aczias
 
 ###### Art. 697*j*[^art_697j-1]
 
@@ -9947,38 +9932,29 @@ Il dretg da votar cumenza, uschespert che l’import che vegn fixà da la lescha
 
 <sup>5</sup> L’obligaziun d’annunzia n’exista betg, sche las aczias èn concepidas sco vaglias contabilisadas ed èn deponidas en in lieu da deposit en Svizra u èn inscrittas en il register principal. La societad designescha il lieu da deposit.
 
-[^art_697j-1]: Integrà tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns da la Groupe d’action financière, revedidas l’onn 2012 ([AS **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [BBl **2014** 605](https://fedlex.data.admin.ch/eli/fga/2014/100)). Versiun tenor la cifra I 1 da la LF dals 21 da zer. 2019 davart la realisaziun da las recumandaziuns dal Forum global per la transparenza ed il barat d’infurmaziuns per intents fiscals, en vigur dapi il 1. da nov. 2019 ([AS **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [BBl **2019** 279](https://fedlex.data.admin.ch/eli/fga/2019/18)).
-
-###### III. Annunzia ad in intermediari finanzial ed obligaziun da l’intermediari finanzial da dar infurmaziuns
+[^art_697j-1]: Integrà tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012 ([AS **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [BBl **2014** 605](https://fedlex.data.admin.ch/eli/fga/2014/100)). Versiun tenor la cifra I 1 da la LF dals 21 da zer. 2019 davart la realisaziun da las recumandaziuns dal Forum global per la transparenza ed il barat d’infurmaziuns per intents fiscals, en vigur dapi il 1. da nov. 2019 ([AS **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [BBl **2019** 279](https://fedlex.data.admin.ch/eli/fga/2019/18)).
 
 ###### Art. 697*k*[^art_697k-1]
 
-<sup>1</sup> La radunanza generala po prevair che las annunzias tenor ils artitgels 697*i* e 697*j* che concernan aczias al possessur, na stoppian betg vegnir fatgas a la societad, mabain ad in intermediari finanzial en il senn da la Lescha dals 10 d’october 1997[^art_697k-2] davart la lavada da daners suspectus.
+[^art_697k-1]: Integrà tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012 ([AS **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [BBl **2014** 605](https://fedlex.data.admin.ch/eli/fga/2014/100)). Abolì tras la cifra I 1 da la LF dals 21 da zer. 2019 davart la realisaziun da las recumandaziuns dal Forum global per la transparenza ed il barat d’infurmaziuns per intents fiscals, cun effect dapi il 1. da matg 2021 ([AS **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [BBl **2019** 279](https://fedlex.data.admin.ch/eli/fga/2019/18)).
 
-<sup>2</sup> Il cussegl d’administraziun designescha l’intermediari finanzial e communitgescha als acziunaris l’identitad da tal.
-
-<sup>3</sup> L’intermediari finanzial sto infurmar da tut temp la societad, per tge aczias al possessur che las annunzias prescrittas èn vegnidas fatgas e ch’il possess è vegnì cumprovà.
-
-[^art_697k-1]: Integrà tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il 1. da fan. 2015 ([AS **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [BBl **2014** 605](https://fedlex.data.admin.ch/eli/fga/2014/100)).
-[^art_697k-2]: [SR **955.0**](https://fedlex.data.admin.ch/eli/cc/1998/892_892_892)
-
-###### IV. Glista
+###### II. Glista da las persunas che han il dretg economic
 
 ###### Art. 697*l*[^art_697l-1]
 
-<sup>1</sup> La societad maina ina glista davart ils possessurs d’aczias al possessur sco er davart las persunas che han il dretg economic e ch’èn vegnidas annunziadas a la societad.
+<sup>1</sup> La societad maina ina glista davart las persunas che han il dretg economic e ch’èn vegnidas annunziadas ad ella.
 
-<sup>2</sup> Questa glista cuntegna il prenum ed il num u la firma sco er l’adressa dals possessurs d’aczias al possessur e da las persunas che han il dretg economic. Ella cuntegna la naziunalitad e la data da naschientscha dals possessurs d’aczias al possessur.
+<sup>2</sup> Questa glista cuntegna il prenum ed il num sco er l’adressa da las persunas che han il dretg economic.
 
-<sup>3</sup> Ils mussaments che resultan d’ina annunzia tenor ils artitgels 697*i* e 697*j* ston vegnir conservads durant 10 onns suenter che la persuna è vegnida stritgada da la glista.
+<sup>3</sup> Ils mussaments che resultan d’ina annunzia tenor l’artitgel 697*j* ston vegnir conservads durant 10 onns suenter che la persuna è vegnida stritgada da la glista.
 
-<sup>4</sup> Sche la societad ha designà in intermediari finanzial tenor l’artitgel 697*k*, ha quel l’incumbensa da manar la glista e da conservar ils mussaments.
+<sup>4</sup> La glista sto vegnir manada uschia, ch’igl è pussaivel d’acceder da tut temp a tala en Svizra.
 
-<sup>5</sup> La glista sto vegnir manada uschia, ch’igl è pussaivel d’acceder da tut temp a tala en Svizra.
+[^art_697l-1]: Integrà tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012 ([AS **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [BBl **2014** 605](https://fedlex.data.admin.ch/eli/fga/2014/100)). Versiun tenor la cifra I 1 da la LF dals 21 da zer. 2019 davart la realisaziun da las recumandaziuns dal Forum global per la transparenza ed il barat d’infurmaziuns per intents fiscals, en vigur dapi il 1. da matg 2021 ([AS **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [BBl **2019** 279](https://fedlex.data.admin.ch/eli/fga/2019/18)).
 
-[^art_697l-1]: Integrà tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il 1. da fan. 2015 ([AS **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [BBl **2014** 605](https://fedlex.data.admin.ch/eli/fga/2014/100)).
+###### III. Inobservanza da las obligaziuns d’annunzia[^iii_inobservanza_da_las_obligaziuns_d_an-1]
 
-###### V. Inobservanza da las obligaziuns d’annunzia
+[^iii_inobservanza_da_las_obligaziuns_d_an-1]: Versiun tenor la cifra I 1 da la LF dals 21 da zer. 2019 davart la realisaziun da las recumandaziuns dal Forum global per la transparenza ed il barat d’infurmaziuns per intents fiscals, en vigur dapi il 1. da matg 2021 ([AS **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [BBl **2019** 279](https://fedlex.data.admin.ch/eli/fga/2019/18)).
 
 ###### Art. 697*m*[^art_697m-1]
 
@@ -10714,7 +10690,7 @@ Sche la societad è evidentamain indebitada e sch’il cussegl d’administraziu
 - 1. a la societad manca in dals organs prescrits;
 - 2. in dals organs da la societad prescrits n’è betg cumponì correctamain;
 - 3. la societad na maina betg tenor las prescripziuns il register da las aczias u la glista davart las persunas che han il dretg economic e ch’èn vegnidas annunziadas ad ella;
-- 4. ...
+- 4. la societad ha emess aczias al possessur senza avair quotà titels da participaziun a la bursa u senza avair concepì las aczias al possessur sco vaglias contabilisadas;
 - 5. la societad n’ha pli nagin domicil legal a sia sedia.[^art_731b-1]
 
 <sup>1bis</sup> La dretgira po en spezial:
@@ -10729,7 +10705,7 @@ Sche la societad è evidentamain indebitada e sch’il cussegl d’administraziu
 
 <sup>4</sup> Uschespert ch’ils liquidaturs incumbensads da liquidar la societad tenor las prescripziuns davart il concurs constateschan ina surdebitaziun, ston els infurmar la dretgira; quella declera il concurs.[^art_731b-3]
 
-[^art_731b-1]: Versiun tenor la cifra II da la LF dals 21 da zer. 2019 davart la realisaziun da las recumandaziuns dal Forum global per la transparenza ed il barat d’infurmaziuns per intents fiscals, en vigur dapi il 1. da schan. 2021, cifra 4 en vigur a partir dal 1. da matg 2021 ([AS **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583), [**2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [BBl **2019** 279](https://fedlex.data.admin.ch/eli/fga/2019/18)).
+[^art_731b-1]: Versiun tenor la cifra II da la LF dals 21 da zer. 2019 davart la realisaziun da las recumandaziuns dal Forum global per la transparenza ed il barat d’infurmaziuns per intents fiscals, en vigur dapi il 1. da schan. 2021, cifra 4 en vigur dapi il 1. da matg 2021 ([AS **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583), [**2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [BBl **2019** 279](https://fedlex.data.admin.ch/eli/fga/2019/18)).
 [^art_731b-2]: Integrà tras la cifra I 1 da la LF dals 21 da zer. 2019 davart la realisaziun da las recumandaziuns dal Forum global per la transparenza ed il barat d’infurmaziuns per intents fiscals, en vigur dapi il 1. da nov. 2019 ([AS **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [BBl **2019** 279](https://fedlex.data.admin.ch/eli/fga/2019/18)).
 [^art_731b-3]: Integrà tras la cifra I 2 da la LF dals 17 da mars 2017 (dretg dal register da commerzi), en vigur dapi il 1. da schan. 2021 ([AS **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [BBl **2015** 3617](https://fedlex.data.admin.ch/eli/fga/2015/956)).
 
@@ -11063,7 +11039,7 @@ Ils fundaturs, ils commembers dal cussegl d’administraziun e tut las persunas 
 
 ###### Art. 761[^art_761-1]
 
-[^art_761-1]: Abolì tras la cifra 5 da l’agiunta da la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas, cun effect dapi il 1. da schan. 2001 ([AS **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); BBl **1999** 2829).
+[^art_761-1]: Abolì tras la cifra 5 da l’agiunta da la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas, cun effect dapi il 1. da schan. 2001 ([AS **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); [BBl **1999** III 2829](https://fedlex.data.admin.ch/eli/fga/1999/1_2829_2591_2427)).
 
 #### Settavel chapitel: Participaziun da corporaziuns da dretg public
 
@@ -11530,7 +11506,7 @@ Mintga conclus da la radunanza dals associads davart ina midada dals statuts sto
 
 <sup>5</sup> Las disposiziuns dal dretg d’aczias concernent la glista da las persunas che han il dretg economic (art. 697*l*) e las consequenzas da l’inobservanza da las obligaziuns d’annunzia (art. 697*m*) èn applitgablas tenor il senn.
 
-[^art_790a-1]: Integrà tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns da la Groupe d’action financière, revedidas l’onn 2012 ([AS **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [BBl **2014** 605](https://fedlex.data.admin.ch/eli/fga/2014/100)). Versiun tenor la cifra I 1 da la LF dals 21 da zer. 2019 davart la realisaziun da las recumandaziuns dal Forum global per la transparenza ed il barat d’infurmaziuns per intents fiscals, en vigur dapi il 1. da nov. 2019 ([AS **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [BBl **2019** 279](https://fedlex.data.admin.ch/eli/fga/2019/18)).
+[^art_790a-1]: Integrà tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012 ([AS **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [BBl **2014** 605](https://fedlex.data.admin.ch/eli/fga/2014/100)). Versiun tenor la cifra I 1 da la LF dals 21 da zer. 2019 davart la realisaziun da las recumandaziuns dal Forum global per la transparenza ed il barat d’infurmaziuns per intents fiscals, en vigur dapi il 1. da nov. 2019 ([AS **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [BBl **2019** 279](https://fedlex.data.admin.ch/eli/fga/2019/18)).
 
 ###### IV. Inscripziun en il register da commerzi
 
@@ -15231,7 +15207,7 @@ La surannaziun vegn interrutta cun l’inoltraziun dal plant, cun l’inoltraziu
 
 <sup>2</sup> Cun il scumond da pajar dat il derschader al trassà il dretg da depositar la summa da la cambiala il di che quella scada, ed el fixescha il lieu dal deposit.
 
-[^art_1072-1]: Versiun tenor la cifra 5 da l’agiunta da la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas, en vigur dapi il 1. da schan. 2001 ([AS **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); BBl **1999** 2829).
+[^art_1072-1]: Versiun tenor la cifra 5 da l’agiunta da la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas, en vigur dapi il 1. da schan. 2001 ([AS **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); [BBl **1999** III 2829](https://fedlex.data.admin.ch/eli/fga/1999/1_2829_2591_2427)).
 
 ###### 2. Possessur enconuschent
 

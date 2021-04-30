@@ -3,8 +3,8 @@ sr: "220"
 title: "Legge federale del 30 marzo 1911 di complemento del Codice civile svizzero (Libro quinto: Diritto delle obbligazioni)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20210201/it"
-version_date: "2021-02-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20210501/it"
+version_date: "2021-05-01"
 type: "Legge federale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (Libro quinto: Diritto delle obbligazioni)
 
-del 30 marzo 1911 (Stato 1° febbraio 2021)
+del 30 marzo 1911 (Stato 1° maggio 2021)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -515,7 +515,7 @@ Il cliente non ha diritto di revoca se:
 
 ###### Art. 40*g*[^art_40g-1]
 
-[^art_40g-1]: Introdotto dal n. I della LF del 5 ott. 1990 ([RU **1991** 846](https://fedlex.data.admin.ch/eli/oc/1991/846_846_846); [FF **1986** II 231](https://fedlex.data.admin.ch/eli/fga/1986/2_354_360_231)). Abrogato dall’all. n. 5 della LF del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 ([RU **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); FF **1999** 2427).
+[^art_40g-1]: Introdotto dal n. I della LF del 5 ott. 1990 ([RU **1991** 846](https://fedlex.data.admin.ch/eli/oc/1991/846_846_846); [FF **1986** II 231](https://fedlex.data.admin.ch/eli/fga/1986/2_354_360_231)). Abrogato dall’all. n. 5 della LF del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 ([RU **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); FF **1999** III 2427).
 
 #### Capo secondo: Delle obbligazioni derivanti da atti illeciti
 
@@ -1036,7 +1036,7 @@ Il creditore è in mora quando, senza legittimo motivo, ricusi di ricevere la pr
 
 <sup>2</sup> Il luogo del deposito viene designato dal giudice; le merci possono tuttavia essere depositate in un magazzino di deposito anche senza designazione del giudice.[^art_92-1]
 
-[^art_92-1]: Nuovo testo giusta dall’all. n. 5 della LF del 24 mar. 2000 sul foro, in vigore dal 1° gen. 2001 ([RU **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); FF **1999** 2427).
+[^art_92-1]: Nuovo testo giusta dall’all. n. 5 della LF del 24 mar. 2000 sul foro, in vigore dal 1° gen. 2001 ([RU **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); FF **1999** III 2427).
 
 ###### b. Diritto alla vendita
 
@@ -1730,7 +1730,7 @@ La condizione diretta allo scopo di promuovere un atto od una omissione illecita
 
 <sup>2</sup> ...[^art_162-1]
 
-[^art_162-1]: Abrogato dall’all. 2 n. II 2 della LF del 23 mar. 2001 sul credito al consumo, con effetto dal 1° gen. 2003 ([RU **2002** 3846](https://fedlex.data.admin.ch/eli/oc/2002/593); FF **1999** 2697).
+[^art_162-1]: Abrogato dall’all. 2 n. II 2 della LF del 23 mar. 2001 sul credito al consumo, con effetto dal 1° gen. 2003 ([RU **2002** 3846](https://fedlex.data.admin.ch/eli/oc/2002/593); [FF **1999** III 2697](https://fedlex.data.admin.ch/eli/fga/1999/1_3155_2879_2697)).
 
 ###### II. Ammontare, nullità e riduzione della pena
 
@@ -2422,7 +2422,7 @@ Nel rimanente, alla vendita dei fondi si applicano per analogia le disposizioni 
 
 ###### Art. 226*a* a 226*d*[^art_226a-1]
 
-[^art_226a-1]: Introdotti dal n. I della LF del 23 mar. 1962 ([RU **1962** 1085](https://fedlex.data.admin.ch/eli/oc/1962/1047_1082_1085); FF **1962** 593). Abrogati all’all. 2 n. II 2 della LF del 23 mar. 2001 sul credito al consumo, con effetto dal 1° gen. 2003 ([RU **2002** 3846](https://fedlex.data.admin.ch/eli/oc/2002/593); FF **1999** 2697).
+[^art_226a-1]: Introdotti dal n. I della LF del 23 mar. 1962 ([RU **1962** 1085](https://fedlex.data.admin.ch/eli/oc/1962/1047_1082_1085); FF **1962** 593). Abrogati all’all. 2 n. II 2 della LF del 23 mar. 2001 sul credito al consumo, con effetto dal 1° gen. 2003 ([RU **2002** 3846](https://fedlex.data.admin.ch/eli/oc/2002/593); [FF **1999** III 2697](https://fedlex.data.admin.ch/eli/fga/1999/1_3155_2879_2697)).
 
 ###### Art. 226*e*[^art_226e-1]
 
@@ -2430,15 +2430,15 @@ Nel rimanente, alla vendita dei fondi si applicano per analogia le disposizioni 
 
 ###### Art. 226*f* a 226*k*[^art_226f-1]
 
-[^art_226f-1]: Introdotti dal n. I della LF del 23 mar. 1962 ([RU **1962** 1085](https://fedlex.data.admin.ch/eli/oc/1962/1047_1082_1085); FF **1962** 593). Abrogati dall’all. 2 n. II 2 della LF del 23 mar. 2001 sul credito al consumo, con effetto dal 1° gen. 2003 ([RU **2002** 3846](https://fedlex.data.admin.ch/eli/oc/2002/593); FF **1999** 2697).
+[^art_226f-1]: Introdotti dal n. I della LF del 23 mar. 1962 ([RU **1962** 1085](https://fedlex.data.admin.ch/eli/oc/1962/1047_1082_1085); FF **1962** 593). Abrogati dall’all. 2 n. II 2 della LF del 23 mar. 2001 sul credito al consumo, con effetto dal 1° gen. 2003 ([RU **2002** 3846](https://fedlex.data.admin.ch/eli/oc/2002/593); [FF **1999** III 2697](https://fedlex.data.admin.ch/eli/fga/1999/1_3155_2879_2697)).
 
 ###### Art. 226*l*[^art_226l-1]
 
-[^art_226l-1]: Introdotto dal n. I della LF del 23 mar. 1962 ([RU **1962** 1085](https://fedlex.data.admin.ch/eli/oc/1962/1047_1082_1085); FF **1962** 593). Abrogato dall’all. n. 5 della LF del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 ([RU **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); FF **1999** 2427).
+[^art_226l-1]: Introdotto dal n. I della LF del 23 mar. 1962 ([RU **1962** 1085](https://fedlex.data.admin.ch/eli/oc/1962/1047_1082_1085); FF **1962** 593). Abrogato dall’all. n. 5 della LF del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 ([RU **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); FF **1999** III 2427).
 
 ###### Art. 226*m*[^art_226m-1]
 
-[^art_226m-1]: Introdotto dal n. I della LF del 23 mar. 1962 ([RU **1962** 1085](https://fedlex.data.admin.ch/eli/oc/1962/1047_1082_1085); FF **1962** 593). Per gli art. 226*f* a 226*k* vedi l’art. 3 disp. fin. mod. 23 mar. 1962, alla fine del presente Codice. Abrogato dall’all. 2 n. II 2 della LF del 23 mar. 2001, con effetto dal 1° gen. 2003 ([RU **2002** 3846](https://fedlex.data.admin.ch/eli/oc/2002/593); FF **1999** 2697).
+[^art_226m-1]: Introdotto dal n. I della LF del 23 mar. 1962 ([RU **1962** 1085](https://fedlex.data.admin.ch/eli/oc/1962/1047_1082_1085); FF **1962** 593). Per gli art. 226*f* a 226*k* vedi l’art. 3 disp. fin. mod. 23 mar. 1962, alla fine del presente Codice. Abrogato dall’all. 2 n. II 2 della LF del 23 mar. 2001, con effetto dal 1° gen. 2003 ([RU **2002** 3846](https://fedlex.data.admin.ch/eli/oc/2002/593); [FF **1999** III 2697](https://fedlex.data.admin.ch/eli/fga/1999/1_3155_2879_2697)).
 
 ###### Art. 227[^art_227-1]
 
@@ -2677,7 +2677,7 @@ Trattandosi di donazione manuale o di promessa già eseguita il donante può rev
 
 Quando il donatore si sia obbligato ad una prestazione periodica, l’obbligazione si estingue con la sua morte, salvo convenzione contraria.
 
-### Titolo ottavo:**[^titolo_ottavo_della_locazione-1]** Della locazione
+### Titolo ottavo:[^titolo_ottavo_della_locazione-1] Della locazione
 
 [^titolo_ottavo_della_locazione-1]: Nuovo testo giusta il n. I della LF del 15 dic. 1989, in vigore dal 1° lug. 1990 ([RU **1990** 802](https://fedlex.data.admin.ch/eli/oc/1990/802_802_802); FF **1985** I 1202). Vedi anche le disp. fin. dei tit. VIII e VIII<sup>bis</sup> art. 5, alla fine del presente Codice.
 
@@ -3461,7 +3461,7 @@ Se la decisione di protrazione o le parti non dispongono altrimenti, il condutto
 
 [^art_274-1]: Abrogati dall’all. 1 n. II 5 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 ([RU **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6593](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 
-### Titolo ottavo<sup>bis</sup>:**[^titolo_ottavobis_dell_affitto-1]** Dell’affitto
+### Titolo ottavo<sup>bis</sup>:[^titolo_ottavobis_dell_affitto-1] Dell’affitto
 
 [^titolo_ottavobis_dell_affitto-1]: Introdotto dal n. I della LF del 15 dic. 1989, in vigore dal 1° lug. 1990 ([RU **1990** 802](https://fedlex.data.admin.ch/eli/oc/1990/802_802_802); FF **1985** I 1202). Vedi anche le disp. fin. dei tit. VIII e VIII<sup>bis</sup> art. 5, alla fine del presente Codice.
 
@@ -3932,7 +3932,7 @@ L’azione del mutuatario per la consegna del mutuo e quella del mutuante per l�
 
 Un mutuo la cui restituzione non sia stata pattuita entro un dato termine, né dietro un determinato preavviso, né al verificarsi della richiesta a gradimento del mutuante, deve restituirsi entro sei settimane dalla prima richiesta.
 
-### Titolo decimo:**[^titolo_decimo_del_contratto_di_lavoro-1]** Del contratto di lavoro
+### Titolo decimo:[^titolo_decimo_del_contratto_di_lavoro-1] Del contratto di lavoro
 
 [^titolo_decimo_del_contratto_di_lavoro-1]: Nuovo testo giusta il n. I della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 ([RU **1971** 1461](https://fedlex.data.admin.ch/eli/oc/1971/1465_1461_1461); [FF **1968** II 177](https://fedlex.data.admin.ch/eli/fga/1968/2___177)). Vedi le disp. fin. e trans. tit. X art. 7, alla fine del presente Codice.
 
@@ -4244,13 +4244,13 @@ Il datore di lavoro può trattare dati concernenti il lavoratore soltanto in qua
 [^art_328b-2]: Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC – [RU **1974** 1051](https://fedlex.data.admin.ch/eli/oc/1974/1051_1051_1051)).
 [^art_328b-3]: [RS **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
 
+###### VIII. Tempo libero, vacanze, congedo per attività giovanili, congedo di maternità e congedo di paternità
+
 ###### 1. Tempo libero[^1_tempo_libero-1]
 
 [^1_tempo_libero-1]: Nuovo testo giusta l’all. n. 1 della LF del 27 set. 2019, in vigore dal 1° gen. 2021 ([RU **2020** 4689](https://fedlex.data.admin.ch/eli/oc/2020/844); [FF **2019** 2815](https://fedlex.data.admin.ch/eli/fga/2019/1215)[3191](https://fedlex.data.admin.ch/eli/fga/2019/1398)).
 
 ###### Art. 329
-
-VIII. Tempo libero, vacanze, congedo per attività giovanili, congedo di maternità e congedo di paternità
 
 <sup>1</sup> Il datore di lavoro deve concedere al lavoratore un giorno di libero alla settimana, di regola la domenica o se le circostanze non lo permettono, un giorno feriale intero.
 
@@ -4286,7 +4286,7 @@ VIII. Tempo libero, vacanze, congedo per attività giovanili, congedo di materni
 <sup>3</sup> Il datore di lavoro non può neppure ridurre le vacanze:
 
 - a. di una lavoratrice che, causa gravidanza, è impedita di lavorare per due mesi al massimo;
-- b. di una lavoratrice che ha fruito di un congedo di maternità ai sensi dell’articolo 329*f*; o
+- b. di una lavoratrice che ha fruito di un congedo di maternità ai sensi dell’articolo 329f; o
 - c. di un lavoratore che ha fruito di un congedo di paternità ai sensi dell’articolo 329*g*.[^art_329b-3]
 
 <sup>4</sup> Alle disposizioni dei capoversi 2 e 3 può essere derogato mediante contratto normale o collettivo di lavoro a condizione tuttavia che tale ordinamento costituisca, nell’insieme, una soluzione almeno equivalente per i lavoratori.[^art_329b-4]
@@ -4414,7 +4414,7 @@ Il lavoratore ha diritto a un congedo pagato per il tempo necessario all’assis
 <sup>5</sup> Su richiesta, il datore di lavoro deve fornire all’Ufficio centrale del 2° pilastro i dati di cui dispone adatti a reperire gli aventi diritto di averi dimenticati o gli istituti che gestiscono simili averi.[^art_331-2]
 
 [^art_331-1]: Nuovo testo giusta l’all. n. 2 della LF del 3 ott. 2003 (1**<sup>a</sup>** revisione della LPP), in vigore dal 1° gen. 2005 ([RU **2004** 1677](https://fedlex.data.admin.ch/eli/oc/2004/207); [FF **2000** 2416](https://fedlex.data.admin.ch/eli/fga/2000/556)).
-[^art_331-2]: Introdotto giusta il n. II 2 della LF del 18 dic. 1998, in vigore dal 1° mag. 1999 ([RU **1999** 1384](https://fedlex.data.admin.ch/eli/oc/1999/199); FF **1998** 4409)
+[^art_331-2]: Introdotto giusta il n. II 2 della LF del 18 dic. 1998, in vigore dal 1° mag. 1999 ([RU **1999** 1384](https://fedlex.data.admin.ch/eli/oc/1999/199); FF **1998** V 4409)
 
 ###### II. Inizio e fine della previdenza
 
@@ -5015,7 +5015,7 @@ In caso d’insolvenza del datore di lavoro, il lavoratore può recedere immedia
 
 <sup>2</sup> Se le prescrizioni federali o cantonali concernenti il lavoro e la formazione professionale impongono al datore di lavoro o al lavoratore un obbligo di diritto pubblico, l’altra parte ha una azione di diritto civile per ottenere l’adempimento, in quanto l’obbligo possa essere oggetto di un contratto individuale di lavoro.
 
-[^art_342-1]: Introdotto giusta il n. II 2 della LF del 18 dic. 1998, in vigore dal 1° mag. 1999 ([RU **1999** 1384](https://fedlex.data.admin.ch/eli/oc/1999/199); FF **1998** 4409)
+[^art_342-1]: Introdotto giusta il n. II 2 della LF del 18 dic. 1998, in vigore dal 1° mag. 1999 ([RU **1999** 1384](https://fedlex.data.admin.ch/eli/oc/1999/199); FF **1998** V 4409)
 
 ###### Art. 343[^art_343-1]
 
@@ -5023,7 +5023,7 @@ In caso d’insolvenza del datore di lavoro, il lavoratore può recedere immedia
 
 #### Capo secondo: Dei contratti individuali speciali di lavoro
 
-##### A.**[^a_del_contratto_di_tirocinio-1]** Del contratto di tirocinio
+##### A.[^a_del_contratto_di_tirocinio-1] Del contratto di tirocinio
 
 [^a_del_contratto_di_tirocinio-1]: Nuovo testo giusta l’all. n. II 3 della LF del 13 dic. 2002 sulla formazione professionale, in vigore dal 1° gen. 2004 ([RU **2003** 4557](https://fedlex.data.admin.ch/eli/oc/2003/674); [FF **2000** 4957](https://fedlex.data.admin.ch/eli/fga/2000/1232)).
 
@@ -5529,7 +5529,7 @@ articolo 334 capoverso 3 (disdetta del rapporto di lavoro dilunga durata);
 
 articolo 335 (disdetta del rapporto di lavoro);
 
-articolo 335*i* (obbligo di negoziazione);
+articolo 335*i* (obbligo di negoziazione)
 
 articolo 335*k* (piano sociale durante un fallimento o una procedura concordataria);[^art_361-2]
 
@@ -5569,7 +5569,7 @@ articolo 350*a* capoverso 2 (obbligo di restituzione).[^art_361-4]
 
 [^art_361-1]: Abrogato dall’all. n. 2 della LF del 17 dic. 1993 sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità, con effetto dal 1° gen. 1995 ([RU **1994** 2386](https://fedlex.data.admin.ch/eli/oc/1994/2386_2386_2386); [FF **1992** III 477](https://fedlex.data.admin.ch/eli/fga/1992/3_533_529_477)).
 [^art_361-2]: Introdotto dall’all. della LF del 21 giu. 2013, in vigore dal 1° gen. 2014 ([RU **2013** 4111](https://fedlex.data.admin.ch/eli/oc/2013/757); [FF **2010** 5667](https://fedlex.data.admin.ch/eli/fga/2010/1144)).
-[^art_361-3]: Rinvio stralciato giusta l’all. n. 5 della LF del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 ([RU **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); FF **1999** 2427).
+[^art_361-3]: Rinvio stralciato giusta l’all. n. 5 della LF del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 ([RU **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); FF **1999** III 2427).
 [^art_361-4]: Nuovo testo giusta il n. I della LF del 18 mar 1988, in vigore dal 1° gen. 1989 ([RU **1988** 1472](https://fedlex.data.admin.ch/eli/oc/1988/1472_1472_1472); [FF **1984** II 494](https://fedlex.data.admin.ch/eli/fga/1984/2_551_574_494)).
 
 ##### B. Disposizioni inderogabili a svantaggio del lavoratore
@@ -7856,7 +7856,7 @@ Nessun socio può fare per proprio conto affari, che possano frustrare o pregiud
 
 Lo scioglimento della società non altera le obbligazioni assunte verso i terzi.
 
-## Parte terza: Delle società commerciali e della società cooperativa**[^parte_terza_delle_società_commerciali_e_-1]**
+## Parte terza: Delle società commerciali e della società cooperativa[^parte_terza_delle_società_commerciali_e_-1]
 
 [^parte_terza_delle_società_commerciali_e_-1]: Nuovo testo giusta la LF del 18 dic. 1936, in vigore dal 1° lug. 1937 ([RU **53** 189](https://fedlex.data.admin.ch/eli/oc/53/185_185_189); FF **1931** 539, **1932** 201). Vedi le disp. fin. e trans. tit. XXIV–XXXIII, alla fine del presente Codice.
 
@@ -8456,7 +8456,7 @@ Nel fallimento dell’accomandante non spetta né ai creditori della società n�
 
 [^art_619-1]: Nuovo testo del per. giusta l’all. n. 10 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 ([RU **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6391](https://fedlex.data.admin.ch/eli/fga/2006/899)).
 
-### Titolo ventesimosesto: Della società anonima**[^titolo_ventesimosesto_della_società_anon-1]**
+### Titolo ventesimosesto: Della società anonima[^titolo_ventesimosesto_della_società_anon-1]
 
 [^titolo_ventesimosesto_della_società_anon-1]: Vedi le disp. fin. di detto Titolo alla fine del presente testo.
 
@@ -9987,28 +9987,13 @@ Il diritto di voto nasce non appena sia versato sull’azione l’importo determ
 
 [^art_697h-1]: Introdotto dal n. I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Abrogato dal n. I 1 della LF del 23 dic. 2011 (Diritto contabile), con effetto dal 1° gen. 2013 ([RU **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [FF **2008** 1321](https://fedlex.data.admin.ch/eli/fga/2008/416)).
 
-##### K. Obbligo di annunciare dell’azionista
-
-###### I. Annuncio dell’acquisto di azioni al portatore
-
 ###### Art. 697*i*[^art_697i-1]
 
-<sup>1</sup> Chi acquista azioni al portatore di una società le cui azioni non sono quotate in borsa deve annunciare entro un mese alla società tale acquisto, il proprio nome e cognome o la ditta, nonché il proprio indirizzo.
+[^art_697i-1]: Introdotto dal n. I 2 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012 ([RU **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 563](https://fedlex.data.admin.ch/eli/fga/2014/100)). Abrogato n. I 1 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, con effetto dal 1° mag. 2021 ([RU **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [FF **2019** 275](https://fedlex.data.admin.ch/eli/fga/2019/18)).
 
-<sup>2</sup> L’azionista deve provare di essere in possesso dell’azione al portatore e identificarsi come segue:
+##### K. Obbligo di annunciare dell’azionista
 
-- a. se è una persona fisica: mediante un documento d’identità ufficiale provvisto di fotografia, segnatamente mediante l’originale o la copia del passaporto, della carta d’identità o della licenza di condurre;
-- b. se è una persona giuridica svizzera: mediante un estratto del registro di commercio;
-- c. se è una persona giuridica straniera: mediante un estratto attuale autenticato del registro di commercio estero o mediante un documento equivalente.
-
-<sup>3</sup> L’azionista deve annunciare alla società ogni modifica del proprio nome e cognome o della ditta, nonché del proprio indirizzo.
-
-<sup>4</sup> L’obbligo di annunciare non sussiste se le azioni al portatore rivestono la forma di azioni emesse quali titoli contabili ai sensi della legge del 3 ottobre 2008[^art_697i-2] sui titoli contabili. La società designa l’ente di custodia presso il quale le azioni al portatore sono depositate o nel cui registro principale sono iscritte; tale ente di custodia deve essere in Svizzera.
-
-[^art_697i-1]: Introdotto dal n. I 2 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 ([RU **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 563](https://fedlex.data.admin.ch/eli/fga/2014/100)). Vedi anche la disp. trans. di detta mod. alla fine del presente testo.
-[^art_697i-2]: [RS **957.1**](https://fedlex.data.admin.ch/eli/cc/2009/450)
-
-###### II. Annuncio dell’avente economicamente diritto alle azioni
+###### I. Annuncio dell’avente economicamente diritto alle azioni
 
 ###### Art. 697*j*[^art_697j-1]
 
@@ -10024,36 +10009,27 @@ Il diritto di voto nasce non appena sia versato sull’azione l’importo determ
 
 [^art_697j-1]: Introdotto dal n. I 2 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, ([RU **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 563](https://fedlex.data.admin.ch/eli/fga/2014/100)). Nuovo testo giusta il n. dal n. I 1 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° nov. 2019 ([RU **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [FF **2019** 275](https://fedlex.data.admin.ch/eli/fga/2019/18)).
 
-###### III. Annuncio a un intermediario finanziario e obbligo di informare dell’intermediario finanziario
-
 ###### Art. 697*k*[^art_697k-1]
 
-<sup>1</sup> L’assemblea generale può prevedere che gli annunci di cui agli articoli 697*i* e 697*j* concernenti le azioni al portatore non siano fatti alla società, ma a un intermediario finanziario ai sensi della legge del 10 ottobre 1997[^art_697k-2] sul riciclaggio di denaro.
+[^art_697k-1]: Introdotto dal n. I 2 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012 ([RU **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 563](https://fedlex.data.admin.ch/eli/fga/2014/100)). Abrogato n. I 1 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, con effetto dal 1° mag. 2021 ([RU **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [FF **2019** 275](https://fedlex.data.admin.ch/eli/fga/2019/18)).
 
-<sup>2</sup> Il consiglio d’amministrazione designa l’intermediario finanziario e ne comunica l’identità agli azionisti.
-
-<sup>3</sup> L’intermediario finanziario deve informare in ogni momento la società sulle azioni al portatore per le quali è stato fatto l’annuncio prescritto e di cui è stato provato il possesso.
-
-[^art_697k-1]: Introdotto dal n. I 2 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 ([RU **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 563](https://fedlex.data.admin.ch/eli/fga/2014/100)).
-[^art_697k-2]: [RS **955.0**](https://fedlex.data.admin.ch/eli/cc/1998/892_892_892)
-
-###### IV. Elenco
+###### II. Elenco degli aventi economicamente diritto
 
 ###### Art. 697*l*[^art_697l-1]
 
-<sup>1</sup> La società tiene un elenco dei titolari di azioni al portatore e degli aventi economicamente diritto annunciati alla società.
+<sup>1</sup> La società tiene un elenco degli aventi economicamente diritto ad essa annunciati.
 
-<sup>2</sup> L’elenco menziona il nome e il cognome o la ditta, nonché l’indirizzo dei titolari di azioni al portatore e degli aventi economicamente diritto. Esso indica altresì la cittadinanza e la data di nascita dei titolari di azioni al portatore.
+<sup>2</sup> L’elenco menziona il nome e il cognome nonché l’indirizzo degli aventi economicamente diritto.
 
-<sup>3</sup> I documenti giustificativi su cui si fonda un annuncio di cui agli articoli 697*i* e 697*j* devono essere conservati per dieci anni dopo la cancellazione della persona dall’elenco
+<sup>3</sup> I documenti giustificativi su cui si fonda un annuncio di cui all’articolo 697*j* devono essere conservati per dieci anni dopo la cancellazione della persona dall’elenco.
 
-<sup>4</sup> Se la società ha designato un intermediario finanziario conformemente all’articolo 697*k*, incombe a questi la responsabilità di tenere l’elenco e di conservare i documenti giustificativi.
+<sup>4</sup> L’elenco deve essere tenuto in modo che sia possibile accedervi in ogni momento in Svizzera.
 
-<sup>5</sup> L’elenco deve essere tenuto in modo che sia possibile accedervi in ogni momento in Svizzera.
+[^art_697l-1]: Introdotto dal n. I 2 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012 ([RU **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 563](https://fedlex.data.admin.ch/eli/fga/2014/100)). Nuovo testo giusta il n. I 1 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° mag. 2021 ([RU **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [FF **2019** 275](https://fedlex.data.admin.ch/eli/fga/2019/18)).
 
-[^art_697l-1]: Introdotto dal n. I 2 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 ([RU **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 563](https://fedlex.data.admin.ch/eli/fga/2014/100)).
+###### III. Inosservanza degli obblighi di annunciare[^iii_inosservanza_degli_obblighi_di_annun-1]
 
-###### V. Inosservanza degli obblighi di annunciare
+[^iii_inosservanza_degli_obblighi_di_annun-1]: Nuovo testo giusta il n. I 1 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° mag. 2021 ([RU **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [FF **2019** 275](https://fedlex.data.admin.ch/eli/fga/2019/18)).
 
 ###### Art. 697*m*[^art_697m-1]
 
@@ -10260,7 +10236,7 @@ Sono nulle in particolare le deliberazioni dell’assemblea generale che:
 
 [^art_706b-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 
-##### B. Il consiglio d’amministrazione**[^b_il_consiglio_d_amministrazione-1]**
+##### B. Il consiglio d’amministrazione[^b_il_consiglio_d_amministrazione-1]
 
 [^b_il_consiglio_d_amministrazione-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 
@@ -10790,7 +10766,7 @@ Se la società è manifestamente oberata di debiti, l’ufficio di revisione ne 
 - 1. la società è priva di uno degli organi prescritti;
 - 2. uno degli organi prescritti della società non è composto correttamente;
 - 3. la società non tiene conformemente alle prescrizioni il libro delle azioni o l’elenco degli aventi economicamente diritto ad essa annunciati;
-- 4. ...
+- 4. la società ha emesso azioni al portatore senza avere titoli di partecipazione quotati in borsa o senza che le azioni al portatore rivestano la forma di titoli contabili;
 - 5. la società non ha più domicilio legale presso la sua sede.[^art_731b-1]
 
 <sup>1bis</sup> Il giudice può segnatamente:
@@ -10805,7 +10781,7 @@ Se la società è manifestamente oberata di debiti, l’ufficio di revisione ne 
 
 <sup>4</sup> Tosto che si accorgano che l’attivo non è sufficiente a coprire i debiti della società, i liquidatori incaricati di liquidare la società conformemente alle disposizioni sul fallimento devono darne notizia al giudice; questi pronuncerà il fallimento.[^art_731b-3]
 
-[^art_731b-1]: Nuovo testo giusta il n. II della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° gen. 2021, il n. 4 entra in vigore il 1° mag. 2021 ([RU **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583), [**2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [FF **2019** 275](https://fedlex.data.admin.ch/eli/fga/2019/18)
+[^art_731b-1]: Nuovo testo giusta il n. II della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° gen. 2021, il n. 4 è in vigore dal 1° mag. 2021 ([RU **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583), [**2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [FF **2019** 275](https://fedlex.data.admin.ch/eli/fga/2019/18)
 [^art_731b-2]: Introdotto dal n. I della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° nov. 2019 ([RU **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [FF **2019** 275](https://fedlex.data.admin.ch/eli/fga/2019/18)).
 [^art_731b-3]: Introdotto dal n. I 2 della LF del 17 mar. 2017 (Diritto del registro di commercio), in vigore dal 1° gen. 2021 ([RU **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [FF **2015** 2849](https://fedlex.data.admin.ch/eli/fga/2015/956)).
 
@@ -11141,7 +11117,7 @@ I promotori, gli amministratori e tutti coloro che cooperano alla costituzione d
 
 ###### Art. 761[^art_761-1]
 
-[^art_761-1]: Abrogato dall’all. n. 5 della LF del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 ([RU **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); FF **1999** 2427).
+[^art_761-1]: Abrogato dall’all. n. 5 della LF del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 ([RU **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); FF **1999** III 2427).
 
 #### Capo settimo: Partecipazione di corporazioni di diritto pubblico
 
@@ -11350,7 +11326,7 @@ Lo statuto deve contenere disposizioni su:
 - 2. i conferimenti corrispondono al prezzo totale di emissione;
 - 3. i conferimenti sono stati effettuati conformemente a quanto richiesto dalla legge e dallo statuto;
 - 4. accettano l’obbligo statutario di effettuare versamenti suppletivi o di fornire prestazioni accessorie;
-- 5.[^art_777-1] non vi sono altri conferimenti in natura, assunzioni di beni e previste assunzioni di beni, compensazioni di crediti o vantaggi speciali oltre a quelli menzionati nei documenti giustificativi.
+- 5.[^art_777-1] non vi sono altri conferimenti in natura, assunzioni di beni e previste assunzioni di beni, compensazioni di crediti o vantaggi speciali oltre a quelli menzionati nei documenti giustifica
 
 [^art_777-1]: Introdotto dal n. I 2 della LF del 17 mar. 2017 (Diritto del registro di commercio), in vigore dal 1° gen. 2021 ([RU **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [FF **2015** 2849](https://fedlex.data.admin.ch/eli/fga/2015/956)).
 
@@ -13154,7 +13130,7 @@ L’ingresso d’una società cooperativa in una federazione non può avere per 
 
 [^parte_quarta_del_registro_di_commercio_d-1]: Nuovo testo giusta la LF del 18 dic. 1936, in vigore dal 1° lug. 1937 ([RU **53** 189](https://fedlex.data.admin.ch/eli/oc/53/185_185_189); FF **1931** 539, **1932** 201). Vedi le disp. fin. e trans. tit. XXIV–XXXIII, alla fine del presente Codice.
 
-### Titolo trentesimo:**[^titolo_trentesimo_del_registro_di_commer-1]** Del registro di commercio
+### Titolo trentesimo:[^titolo_trentesimo_del_registro_di_commer-1] Del registro di commercio
 
 [^titolo_trentesimo_del_registro_di_commer-1]: Nuovo testo giusta il n. I 1 della LF del 17 mar. 2017 (Diritto del registro di commercio), in vigore dal 1° gen. 2021, gli art. 928*b* e 928*c* sono entrati in vigore il 1° apr. 2020 ([RU **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [FF **2015** 2849](https://fedlex.data.admin.ch/eli/fga/2015/956)).
 
@@ -14391,7 +14367,7 @@ Qualora il debitore si sia riservato nel titolo nominativo il diritto di pagare 
 
 ###### 1. Domanda[^1_domanda-1]
 
-[^1_domanda-1]: Nuovo testo giusta l’all. n. 5 della LF del 24 mar. 2000 sul foro, in vigore dal 1° gen. 2001 ([RU **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); FF **1999** 2427).
+[^1_domanda-1]: Nuovo testo giusta l’all. n. 5 della LF del 24 mar. 2000 sul foro, in vigore dal 1° gen. 2001 ([RU **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); FF **1999** III 2427).
 
 ###### Art. 981
 
@@ -14403,7 +14379,7 @@ Qualora il debitore si sia riservato nel titolo nominativo il diritto di pagare 
 
 <sup>4</sup> Qualora l’istante abbia smarrito soltanto il foglio di cedole o il tallone di cui era munito il titolo principale, basterà, per giustificare l’istanza, la produzione di questo.
 
-[^art_981-1]: Abrogato dall’all. n. 5 della LF del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 ([RU **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); FF **1999** 2427).
+[^art_981-1]: Abrogato dall’all. n. 5 della LF del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 ([RU **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); FF **1999** III 2427).
 
 ###### 2. Divieto di pagamento
 
@@ -15311,7 +15287,7 @@ La prescrizione è interrotta mediante promovimento dell’azione, presentazione
 
 <sup>2</sup> Pronunciando questo divieto, il giudice autorizza il trattario a depositare alla scadenza la somma della cambiale e designa il luogo del deposito.
 
-[^art_1072-1]: Nuovo testo giusta dall’all. n. 5 della LF del 24 mar. 2000 sul foro, in vigore dal 1° gen. 2001 ([RU **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); FF **1999** 2427).
+[^art_1072-1]: Nuovo testo giusta dall’all. n. 5 della LF del 24 mar. 2000 sul foro, in vigore dal 1° gen. 2001 ([RU **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); FF **1999** III 2427).
 
 ###### 2. Portatore conosciuto
 
@@ -16108,7 +16084,7 @@ Le disposizioni della legge federale dell’11 aprile 1889[^art_1150-1] sulla es
 
 ##### A. Requisiti
 
-###### I. In generale[^i_in_generale-1]
+##### I. In generale[^i_in_generale-1]
 
 [^i_in_generale-1]: Nuovo testo giusta il n. I 1 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 ([RU **2021** 33](https://fedlex.data.admin.ch/eli/oc/2021/33); [FF **2020** 221](https://fedlex.data.admin.ch/eli/fga/2020/16)).
 
@@ -16159,7 +16135,7 @@ I titoli rappresentanti merci, emessi come titoli di credito da un magazziniere 
 
 [^art_1156-1]: Abrogato dall’all. n. 1 della L del 15 giu. 2018 sui servizi finanziari, con effetto dal 1° gen. 2020 ([RU **2019** 4417](https://fedlex.data.admin.ch/eli/oc/2019/758); [FF **2015** 7293](https://fedlex.data.admin.ch/eli/fga/2015/2141)).
 
-#### Capo secondo: Della comunione degli obbligazionisti**[^capo_secondo_della_comunione_degli_obbli-1]**
+#### Capo secondo: Della comunione degli obbligazionisti[^capo_secondo_della_comunione_degli_obbli-1]
 
 [^capo_secondo_della_comunione_degli_obbli-1]: Nuovo testo giusta il n. I della LF del 1° apr. 1949, in vigore dal 1° gen. 1950 (RU **1949** I 822 832). Vedi le disp. fin. di questo capo (cap. II tit. XXXIV), alla fine del presente Codice.
 
@@ -16489,7 +16465,7 @@ I. Il titolo finale del Codice civile svizzero del 10 dicembre 1907[^disposizion
 
 II. La presente legge entrerà in vigore col 1° gennaio 1912. Conforme alla legge federale del 17 giugno 1874[^disposizioni_transitorie_della_legge_fed-3] concernente le votazioni popolari su leggi e risoluzioni federali, il Consiglio federale è incaricato di pubblicare la presente legge.
 
-## Disposizioni finali della modificazione del 23 marzo 1962**[^disposizioni_finali_della_modificazione_-1]**
+## Disposizioni finali della modificazione del 23 marzo 1962[^disposizioni_finali_della_modificazione_-1]
 
 [^disposizioni_transitorie_della_legge_fed-1]: [RS **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
 [^disposizioni_transitorie_della_legge_fed-2]: Le mod. possono essere consultate alla [RU **27** 377](https://fedlex.data.admin.ch/eli/oc/27/317_321_377).
@@ -16716,7 +16692,7 @@ Il diritto esclusivo di usare la ditta di una società in nome collettivo, in ac
 
 ## Disposizioni transitorie della modifica del 17 marzo 2017**[^disposizioni_transitorie_della_modifica_-4]**
 
-[^disposizioni_transitorie_della_modifica_-4]: [RU **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [FF **2015** 2849](https://fedlex.data.admin.ch/eli/fga/2015/956).
+[^disposizioni_transitorie_della_modifica_-4]: [RU **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [FF **2015** 2849](https://fedlex.data.admin.ch/eli/fga/2015/956)
 
 ### A. Regole generali
 
@@ -16815,15 +16791,35 @@ Gli articoli 4–8 si applicano a società che non hanno titoli di partecipazion
 
 <sup>2</sup> Gli azionisti le cui azioni sono state annullate per motivi a loro non imputabili possono, entro dieci anni dall’annullamento delle azioni, far valere nei confronti della società un diritto a un’indennità, purché siano in grado di dimostrare la loro qualità di azionisti al momento dell’annullamento delle azioni. L’indennità corrisponde al valore reale delle azioni al momento della loro conversione secondo l’articolo 4. Se al momento in cui è fatto valere il diritto all’indennità il valore reale delle azioni è inferiore rispetto al loro valore reale al momento della conversione, la società deve agli azionisti questo valore più basso. Il versamento di un’indennità è escluso se la società non dispone del capitale proprio disponibile necessario.
 
-## Disposizioni transitorie della modifica del 19 giugno 2020**[^disposizioni_transitorie_della_modifica_-6]**
+## Disposizioni transitorie della modifica del 17 marzo 2017**[^disposizioni_transitorie_della_modifica_-6]**
 
-[^disposizioni_transitorie_della_modifica_-6]: Introdotte dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2021 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^disposizioni_transitorie_della_modifica_-6]: [RU **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [FF **2015** 2849](https://fedlex.data.admin.ch/eli/fga/2015/956).
+
+### A. Regole generali
+
+#### Art. 1
+
+<sup>1</sup> Gli articoli 1−4 del titolo finale del Codice civile[^art_1-8] si applicano alla modifica del 17 marzo 2017, in quanto le disposizioni seguenti non prevedano altrimenti.
+
+<sup>2</sup> Dalla sua entrata in vigore il nuovo diritto si applica agli enti giuridici esistenti.
+
+[^art_1-8]: [RS **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+
+### B. Obbligo d’iscrizione degli istituti di diritto pubblico
+
+#### Art. 2
+
+Gli istituti di diritto pubblico costituiti prima dell’entrata in vigore del nuovo diritto e che esercitano principalmente un’attività economica privata devono farsi iscrivere nel registro di commercio entro due anni.
+
+## Disposizioni transitorie della modifica del 19 giugno 2020**[^disposizioni_transitorie_della_modifica_-7]**
+
+[^disposizioni_transitorie_della_modifica_-7]: Introdotte dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2021 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ### A. a C. ...
 
-#### Art. 1 a 3[^art_1-8]
+#### Art. 1 a 3[^art_1-9]
 
-[^art_1-8]: Entrano in vigore in un secondo tempo ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_1-9]: Entrano in vigore in un secondo tempo ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ### D. Rappresentanza dei sessi
 
@@ -16851,9 +16847,9 @@ Gli articoli 964*a*–964*e* si applicano a decorrere dall’esercizio che ha in
 
 ### Art. 1
 
-Il decreto federale del 30 giugno 1972[^art_1-9] concernente provvedimenti contro gli abusi in materia di locazione è abrogato.
+Il decreto federale del 30 giugno 1972[^art_1-10] concernente provvedimenti contro gli abusi in materia di locazione è abrogato.
 
-[^art_1-9]: [[RU **1972** 1703](https://fedlex.data.admin.ch/eli/oc/1972/1502_1531_1703), [**1977** 1269](https://fedlex.data.admin.ch/eli/oc/1977/1269_1269_1269), [**1982** 1234](https://fedlex.data.admin.ch/eli/oc/1982/1234_1234_1234), [**1987** 1189](https://fedlex.data.admin.ch/eli/oc/1987/1189_1189_1189)]
+[^art_1-10]: [[RU **1972** 1703](https://fedlex.data.admin.ch/eli/oc/1972/1502_1531_1703), [**1977** 1269](https://fedlex.data.admin.ch/eli/oc/1977/1269_1269_1269), [**1982** 1234](https://fedlex.data.admin.ch/eli/oc/1982/1234_1234_1234), [**1987** 1189](https://fedlex.data.admin.ch/eli/oc/1987/1189_1189_1189)]
 
 ### Art. 2 a 4
 
@@ -16884,9 +16880,9 @@ La legge federale del 4 ottobre 1985[^art_2-3] sull’affitto agricolo è modifi
 
 #### Art. 1
 
-...[^art_1-10]
+...[^art_1-11]
 
-[^art_1-10]: Le mod. possono essere consultate alla [RU **1971** 1461](https://fedlex.data.admin.ch/eli/oc/1971/1465_1461_1461); [FF **1968** II 177](https://fedlex.data.admin.ch/eli/fga/1968/2___177).
+[^art_1-11]: Le mod. possono essere consultate alla [RU **1971** 1461](https://fedlex.data.admin.ch/eli/oc/1971/1465_1461_1461); [FF **1968** II 177](https://fedlex.data.admin.ch/eli/fga/1968/2___177).
 
 ### Modificazione del CC
 
@@ -17026,9 +17022,9 @@ Il Consiglio federale fissa la data dell’entrata in vigore della presente legg
 
 #### Art. 1
 
-Le disposizioni del titolo finale del Codice civile svizzero del 10 dicembre 1907[^art_1-11] valgono anche per la presente legge.
+Le disposizioni del titolo finale del Codice civile svizzero del 10 dicembre 1907[^art_1-12] valgono anche per la presente legge.
 
-[^art_1-11]: [RS **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_1-12]: [RS **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
 
 ### B. Adattamento al nuovo diritto delle società anteriori
 
@@ -17198,9 +17194,9 @@ Con l’attuazione della presente legge rimangono abrogate le disposizioni del d
 
 #### Art. 1
 
-Il titolo finale del Codice civile[^art_1-12] è applicabile parimenti alla presente legge.
+Il titolo finale del Codice civile[^art_1-13] è applicabile parimenti alla presente legge.
 
-[^art_1-12]: [RS **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_1-13]: [RS **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
 
 ### B. Adeguamento alla nuova disciplina legale
 

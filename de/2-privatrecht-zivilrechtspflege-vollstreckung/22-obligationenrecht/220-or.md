@@ -3,8 +3,8 @@ sr: "220"
 title: "Bundesgesetz vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht)"
 short: "OR"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20210201/de"
-version_date: "2021-02-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20210501/de"
+version_date: "2021-05-01"
 type: "Bundesgesetz"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -13,7 +13,7 @@ source_format: "xml"
 
 # Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht)
 
-vom 30. März 1911 (Stand am 1. Februar 2021)
+vom 30. März 1911 (Stand am 1. Mai 2021)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -9913,28 +9913,13 @@ Das Stimmrecht entsteht, sobald auf die Aktie der gesetzlich oder statutarisch f
 
 [^art_697h-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 ([AS **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [BBl **1983** II 745](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Aufgehoben durch Ziff. I 1 des BG vom 23. Dez. 2011 (Rechnungslegungsrecht), mit Wirkung seit 1. Jan. 2013 ([AS **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [BBl **2008** 1589](https://fedlex.data.admin.ch/eli/fga/2008/416)).
 
-##### K. Meldepflicht des Aktionärs
-
-###### I. Meldung des Erwerbs von Inhaberaktien
-
 ###### Art. 697*i*[^art_697i-1]
 
-<sup>1</sup> Wer Inhaberaktien einer Gesellschaft erwirbt, deren Aktien nicht an einer Börse kotiert sind, muss den Erwerb, seinen Vor- und seinen Nachnamen oder seine Firma sowie seine Adresse innert Monatsfrist der Gesellschaft melden.
+[^art_697i-1]: Eingefügt durch Ziff. I 2 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière ([AS **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [BBl **2014** 605](https://fedlex.data.admin.ch/eli/fga/2014/100)). Aufgehoben durch Ziff. I 1 des BG vom 21. Juni 2019 zur Umsetzung von Empfehlungen des Globalen Forums über Transparenz und Informationsaustausch für Steuerzwecke, mit Wirkung seit 1. Mai 2021 ([AS **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [BBl **2019** 279](https://fedlex.data.admin.ch/eli/fga/2019/18)).
 
-<sup>2</sup> Der Aktionär hat den Besitz der Inhaberaktie nachzuweisen und sich wie folgt zu identifizieren:
+##### K. Meldepflicht des Aktionärs
 
-- a. als natürliche Person: durch einen amtlichen Ausweis mit Fotografie, namentlich durch den Pass, die Identitätskarte oder den Führerausweis, im Original oder in Kopie;
-- b. als schweizerische juristische Person: durch einen Handelsregisterauszug;
-- c. als ausländische juristische Person: durch einen aktuellen beglaubigten Auszug aus dem ausländischen Handelsregister oder durch eine gleichwertige Urkunde.
-
-<sup>3</sup> Der Aktionär muss der Gesellschaft jede Änderung seines Vor- oder seines Nachnamens oder seiner Firma sowie seiner Adresse melden.
-
-<sup>4</sup> Die Meldepflicht besteht nicht, wenn die Inhaberaktien nach dem Bucheffektengesetz vom 3. Oktober 2008[^art_697i-2] als Bucheffekten ausgestaltet sind. Die Gesellschaft bezeichnet die Verwahrungsstelle, bei der die Inhaberaktien hinterlegt oder ins Hauptregister eingetragen werden; die Verwahrungsstelle muss in der Schweiz sein.
-
-[^art_697i-1]: Eingefügt durch Ziff. I 2 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Juli 2015 ([AS **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [BBl **2014** 605](https://fedlex.data.admin.ch/eli/fga/2014/100)).
-[^art_697i-2]: [SR **957.1**](https://fedlex.data.admin.ch/eli/cc/2009/450)
-
-###### II. Meldung der an Aktien wirtschaftlich berechtigten Person
+###### I. Meldung der an Aktien wirtschaftlich berechtigten Person
 
 ###### Art. 697*j*[^art_697j-1]
 
@@ -9950,36 +9935,27 @@ Das Stimmrecht entsteht, sobald auf die Aktie der gesetzlich oder statutarisch f
 
 [^art_697j-1]: Eingefügt durch Ziff. I 2 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière ([AS **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [BBl **2014** 605](https://fedlex.data.admin.ch/eli/fga/2014/100)). Fassung gemäss Ziff. I 1 des BG vom 21. Juni 2019 zur Umsetzung von Empfehlungen des Globalen Forums über Transparenz und Informationsaustausch für Steuerzwecke, in Kraft seit 1. Nov. 2019 ([AS **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [BBl **2019** 279](https://fedlex.data.admin.ch/eli/fga/2019/18)).
 
-###### III. Meldung an einen Finanzintermediär und Auskunftspflicht des Finanzintermediärs
-
 ###### Art. 697*k*[^art_697k-1]
 
-<sup>1</sup> Die Generalversammlung kann vorsehen, dass die Meldungen nach den Artikeln 697*i* und 697*j*, die Inhaberaktien betreffen, nicht der Gesellschaft zu erstatten sind, sondern einem Finanzintermediär im Sinne des Geldwäschereigesetzes vom 10. Oktober 1997[^art_697k-2].
+[^art_697k-1]: Eingefügt durch Ziff. I 2 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière ([AS **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [BBl **2014** 605](https://fedlex.data.admin.ch/eli/fga/2014/100)). Aufgehoben durch Ziff. I 1 des BG vom 21. Juni 2019 zur Umsetzung von Empfehlungen des Globalen Forums über Transparenz und Informationsaustausch für Steuerzwecke, mit Wirkung seit 1. Mai 2021 ([AS **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [BBl **2019** 279](https://fedlex.data.admin.ch/eli/fga/2019/18)).
 
-<sup>2</sup> Der Verwaltungsrat bezeichnet den Finanzintermediär und macht den Aktionären bekannt, wen er bezeichnet hat.
-
-<sup>3</sup> Der Finanzintermediär hat der Gesellschaft jederzeit darüber Auskunft zu geben, für welche Inhaberaktien die vorgeschriebenen Meldungen erstattet und der Besitz nachgewiesen wurden.
-
-[^art_697k-1]: Eingefügt durch Ziff. I 2 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Juli 2015 ([AS **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [BBl **2014** 605](https://fedlex.data.admin.ch/eli/fga/2014/100)).
-[^art_697k-2]: [SR **955.0**](https://fedlex.data.admin.ch/eli/cc/1998/892_892_892)
-
-###### IV. Verzeichnis
+###### II. Verzeichnis der wirtschaftlich berechtigten Personen
 
 ###### Art. 697*l*[^art_697l-1]
 
-<sup>1</sup> Die Gesellschaft führt ein Verzeichnis über die Inhaberaktionäre sowie über die der Gesellschaft gemeldeten wirtschaftlich berechtigten Personen.
+<sup>1</sup> Die Gesellschaft führt ein Verzeichnis über die ihr gemeldeten wirtschaftlich berechtigten Personen.
 
-<sup>2</sup> Dieses Verzeichnis enthält den Vor- und den Nachnamen oder die Firma sowie die Adresse der Inhaberaktionäre und der wirtschaftlich berechtigten Personen. Es enthält die Staatsangehörigkeit und das Geburtsdatum der Inhaberaktionäre.
+<sup>2</sup> Dieses Verzeichnis enthält den Vor- und den Nachnamen sowie die Adresse der wirtschaftlich berechtigten Personen.
 
-<sup>3</sup> Die Belege, die einer Meldung nach den Artikeln 697*i* und 697*j* zugrunde liegen, müssen während zehn Jahren nach der Streichung der Person aus dem Verzeichnis aufbewahrt werden.
+<sup>3</sup> Die Belege, die einer Meldung nach Artikel 697*j* zugrunde liegen, müssen nach der Streichung der Person aus dem Verzeichnis während zehn Jahren aufbewahrt werden.
 
-<sup>4</sup> Hat die Gesellschaft nach Artikel 697*k* einen Finanzintermediär bezeichnet, so ist dieser für die Führung des Verzeichnisses und die Aufbewahrung der Belege zuständig.
+<sup>4</sup> Das Verzeichnis muss so geführt werden, dass in der Schweiz jederzeit darauf zugegriffen werden kann.
 
-<sup>5</sup> Das Verzeichnis muss so geführt werden, dass in der Schweiz jederzeit darauf zugegriffen werden kann.
+[^art_697l-1]: Eingefügt durch Ziff. I 2 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière ([AS **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [BBl **2014** 605](https://fedlex.data.admin.ch/eli/fga/2014/100)). Fassung gemäss Ziff. I 1 des BG vom 21. Juni 2019 zur Umsetzung von Empfehlungen des Globalen Forums über Transparenz und Informationsaustausch für Steuerzwecke, in Kraft seit 1. Mai 2021 ([AS **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [BBl **2019** 279](https://fedlex.data.admin.ch/eli/fga/2019/18)).
 
-[^art_697l-1]: Eingefügt durch Ziff. I 2 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Juli 2015 ([AS **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [BBl **2014** 605](https://fedlex.data.admin.ch/eli/fga/2014/100)).
+###### III. Nichteinhaltung der Meldepflichten[^iii_nichteinhaltung_der_meldepflichten-1]
 
-###### V. Nicht-einhaltung der Meldepflichten
+[^iii_nichteinhaltung_der_meldepflichten-1]: Fassung gemäss Ziff. I 1 des BG vom 21. Juni 2019 zur Umsetzung von Empfehlungen des Globalen Forums über Transparenz und Informationsaustausch für Steuerzwecke, in Kraft seit 1. Mai 2021 ([AS **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [BBl **2019** 279](https://fedlex.data.admin.ch/eli/fga/2019/18)).
 
 ###### Art. 697*m*[^art_697m-1]
 
@@ -10715,7 +10691,7 @@ Ist die Gesellschaft offensichtlich überschuldet und unterlässt der Verwaltung
 - 1. Der Gesellschaft fehlt eines der vorgeschriebenen Organe.
 - 2. Ein vorgeschriebenes Organ der Gesellschaft ist nicht richtig zusammengesetzt.
 - 3. Die Gesellschaft führt das Aktienbuch oder das Verzeichnis über die ihr gemeldeten wirtschaftlich berechtigten Personen nicht vorschriftsgemäss.
-- 4. ...
+- 4. Die Gesellschaft hat Inhaberaktien ausgegeben, ohne dass sie Beteiligungspapiere an einer Börse kotiert hat oder die Inhaberaktien als Bucheffekten ausgestaltet sind.
 - 5. Die Gesellschaft hat an ihrem Sitz kein Rechtsdomizil mehr.[^art_731b-1]
 
 <sup>1bis</sup> Das Gericht kann insbesondere:
@@ -10730,7 +10706,7 @@ Ist die Gesellschaft offensichtlich überschuldet und unterlässt der Verwaltung
 
 <sup>4</sup> Die zur Liquidation der Gesellschaft nach den Vorschriften über den Konkurs eingesetzten Liquidatoren haben, sobald sie eine Überschuldung feststellen, das Gericht zu benachrichtigen; es eröffnet den Konkurs.[^art_731b-3]
 
-[^art_731b-1]: Fassung gemäss Ziff. II des BG vom 21. Juni 2019 zur Umsetzung von Empfehlungen des Globalen Forums über Transparenz und Informationsaustausch für Steuerzwecke, in Kraft seit 1. Jan. 2021, Ziff. 4 in Kraft ab 1. Mai 2021 ([AS **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583), [**2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [BBl **2019** 279](https://fedlex.data.admin.ch/eli/fga/2019/18)).
+[^art_731b-1]: Fassung gemäss Ziff. II des BG vom 21. Juni 2019 zur Umsetzung von Empfehlungen des Globalen Forums über Transparenz und Informationsaustausch für Steuerzwecke, in Kraft seit 1. Jan. 2021, Ziff. 4 in Kraft seit 1. Mai 2021 ([AS **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583), [**2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [BBl **2019** 279](https://fedlex.data.admin.ch/eli/fga/2019/18)).
 [^art_731b-2]: Eingefügt durch Ziff. I 1 des BG vom 21. Juni 2019 zur Umsetzung von Empfehlungen des Globalen Forums über Transparenz und Informationsaustausch für Steuerzwecke, in Kraft seit 1. Nov. 2019 ([AS **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [BBl **2019** 279](https://fedlex.data.admin.ch/eli/fga/2019/18)).
 [^art_731b-3]: Eingefügt durch Ziff. I 2 des BG vom 17. März 2017 (Handelsregisterrecht), in Kraft seit 1. Jan. 2021 ([AS **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [BBl **2015** 3617](https://fedlex.data.admin.ch/eli/fga/2015/956)).
 
@@ -13213,7 +13189,7 @@ Die im Handelsregister eingetragenen Rechtseinheiten erhalten eine Unternehmens-
 
 <sup>3</sup> Machen weitere Betroffene ein Interesse an der Aufrechterhaltung des Eintrags geltend, so überweist das Handelsregisteramt die Angelegenheit dem Gericht zum Entscheid.
 
-###### 2. Bei fehlendem Rechtsdomizil von Einzelunternehmen und Zweigniederlassungen
+###### 2. Bei fehlendem Rechtsdomizil von Einzel-unternehmen und Zweigniederlassungen
 
 ###### Art. 934*a*
 
