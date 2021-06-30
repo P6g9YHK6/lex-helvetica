@@ -3,8 +3,8 @@ sr: "220"
 title: "Lescha federala dals 30 da mars 1911 davart la cumplettaziun dal cudesch civil svizzer (Tschintgavla part: Dretg d'obligaziuns)"
 short: "DO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20210501/rm"
-version_date: "2021-05-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20210701/rm"
+version_date: "2021-07-01"
 type: "Lescha federala"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Confederaziun, numnadamain en la correspundenza cun persunas da lingua rumantscha. La translaziun d’in decret federal serva a l’infurmaziun, n’ha dentant nagina validitad legala.
 
-dals 30 da mars 1911 (versiun dal 1. da matg 2021)
+dals 30 da mars 1911 (versiun dal 1. da fanadur 2021)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -4243,11 +4243,11 @@ Il patrun dastga mo elavurar datas davart il lavurant, sche questas datas concer
 [^art_328b-1]: Integrà tras la cifra 2 da l’agiunta da la LF dals 19 da zer. 1992 davart la protecziun da datas, en vigur dapi il 1. da fan. 1993 ([AS **1993** 1945](https://fedlex.data.admin.ch/eli/oc/1993/1945_1945_1945); [BBl **1988** II 413](https://fedlex.data.admin.ch/eli/fga/1988/2_413_421_353)).
 [^art_328b-2]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
 
-###### VIII. Temp liber, vacanzas, congedi per lavur cun giuvenils, congedi da maternitad e da paternitad
+###### VIII. Temp liber, vacanzas e congedi
 
 ###### 1. Temp liber[^1_temp_liber-1]
 
-[^1_temp_liber-1]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 27 da sett. 2019, en vigur dapi il 1. da schan. 2021 ([AS **2020** 4689](https://fedlex.data.admin.ch/eli/oc/2020/844); [BBl **2019** 3405](https://fedlex.data.admin.ch/eli/fga/2019/1215)[3851](https://fedlex.data.admin.ch/eli/fga/2019/1398)).
+[^1_temp_liber-1]: Versiun tenor la cifra II 1 da la LF dals 20 da dec. 2019 davart la meglieraziun da la cumpatibilitad da l’activitad da gudogn cun la tgira da confamigliars, en vigur dapi il 1. da fan. 2021 ([AS **2020** 4525](https://fedlex.data.admin.ch/eli/oc/2020/799); [BBl **2019** 4103](https://fedlex.data.admin.ch/eli/fga/2019/1504)).
 
 ###### Art. 329
 
@@ -4285,14 +4285,15 @@ Il patrun dastga mo elavurar datas davart il lavurant, sche questas datas concer
 <sup>3</sup> Il patrun na dastga er betg reducir las vacanzas, sche:
 
 - a. ina lavuranta è impedida da lavurar fin 2 mais pervia da gravidanza;
-- b. ina lavuranta ha retratg in congedi da maternitad tenor l’artitgel 329*f*; u
-- c. in lavurant ha retratg in congedi da paternitad tenor l’artitgel 329*g*.[^art_329b-3]
+- b. ina lavuranta ha retratg in congedi da maternitad tenor l’artitgel 329*f*;
+- c. in lavurant ha retratg in congedi da paternitad tenor l’artitgel 329*g*; u
+- d. ina lavuranta u in lavurant ha retratg in congedi d’assistenza tenor l’artitgel 329*i*.[^art_329b-3]
 
 <sup>4</sup> Tras in contract normal u tras in contract collectiv da lavur poi vegnir concludida ina regulaziun che divergescha dals alineas 2 e 3, sche quella è tut en tut almain equivalenta per il lavurant.[^art_329b-4]
 
 [^art_329b-1]: Versiun tenor l’art. 117 da la LF davart l’assicuranza cunter la dischoccupaziun, en vigur dapi il 1. da schan. 1984 ([AS **1982** 2184](https://fedlex.data.admin.ch/eli/oc/1982/2184_2184_2184); [BBl **1980** III 489](https://fedlex.data.admin.ch/eli/fga/1980/3_489_485_469)).
 [^art_329b-2]: Versiun tenor l’art. 13 da la LF dals 6 d’oct. 1989 davart la lavur cun giuvenils, en vigur dapi il 1. da schan. 1991 ([AS **1990** 2007](https://fedlex.data.admin.ch/eli/oc/1990/2007_2007_2007); [BBl **1988** I 825](https://fedlex.data.admin.ch/eli/fga/1988/1_825_777_641)).
-[^art_329b-3]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 27 da sett. 2019, en vigur dapi il 1. da schan. 2021 ([AS **2020** 4689](https://fedlex.data.admin.ch/eli/oc/2020/844); [BBl **2019** 3405](https://fedlex.data.admin.ch/eli/fga/2019/1215)[3851](https://fedlex.data.admin.ch/eli/fga/2019/1398)).
+[^art_329b-3]: Versiun tenor la cifra II 1 da la LF dals 20 da dec. 2019 davart la meglieraziun da la cumpatibilitad da l’activitad da gudogn cun la tgira da confamigliars, en vigur dapi il 1. da fan. 2021 ([AS **2020** 4525](https://fedlex.data.admin.ch/eli/oc/2020/799); [BBl **2019** 4103](https://fedlex.data.admin.ch/eli/fga/2019/1504)).
 [^art_329b-4]: Integrà tras la cifra I da la LF dals 16 da dec. 1983, en vigur dapi il 1. da fan. 1984 ([AS **1984** 580](https://fedlex.data.admin.ch/eli/oc/1984/580_580_580); BBl **1982** III201).
 
 ###### c. Coerenza e data
@@ -4333,9 +4334,12 @@ Il patrun dastga mo elavurar datas davart il lavurant, sche questas datas concer
 
 ###### Art. 329*f*[^art_329f-1]
 
-Suenter la pagliola ha la lavuranta il dretg d’in congedi da maternitad d’almain 14 emnas.
+<sup>1</sup> Suenter la pagliola ha la lavuranta il dretg d’in congedi da maternitad d’almain 14 emnas.
+
+<sup>2</sup> Sche l’uffant novnaschì vegn ospitalisà, sa prolunghescha il congedi da maternitad per la durada prolungada dal pajament da l’indemnisaziun da maternitad.[^art_329f-2]
 
 [^art_329f-1]: Integrà tras la cifra 1 da l’agiunta da la LF dals 3 d’oct. 2003, en vigur dapi il 1. da fan. 2005 ([AS **2005** 1429](https://fedlex.data.admin.ch/eli/oc/2005/217); [BBl **2002** 7522](https://fedlex.data.admin.ch/eli/fga/2002/1197), [**2003** 1112](https://fedlex.data.admin.ch/eli/fga/2003/169)[2923](https://fedlex.data.admin.ch/eli/fga/2003/381)).
+[^art_329f-2]: Integrà tras la cifra II da la LF dals 18 da dec. 2020, en vigur dapi il 1. da fan. 2021 ([AS **2021** 288](https://fedlex.data.admin.ch/eli/oc/2021/288); [BBl **2019** 141](https://fedlex.data.admin.ch/eli/fga/2019/9)).
 
 ###### 5. Congedi da paternitad
 
@@ -4356,6 +4360,23 @@ Suenter la pagliola ha la lavuranta il dretg d’in congedi da maternitad d’al
 Il lavurant ha il dretg d’in congedi pajà per il temp ch’è necessari per assister in commember da la famiglia u il partenari da vita che ha ina restricziun da la sanadad; il congedi importa dentant maximalmain 3 dis per eveniment e maximalmain 10 dis per onn.
 
 [^art_329h-1]: Integrà tras la cifra II 1 da la LF dals 20 da dec. 2019 davart la meglieraziun da la cumpatibilitad da l’activitad da gudogn cun la tgira da confamigliars, en vigur dapi il 1. da schan. 2021 ([AS **2020** 4525](https://fedlex.data.admin.ch/eli/oc/2020/799); [BBl **2019** 4103](https://fedlex.data.admin.ch/eli/fga/2019/1504)).
+
+###### 7. Congedi per tgirar in uffant cun grevs problems da la sanadad pervia da malsogna u d’accident
+
+###### Art. 329*i*[^art_329i-1]
+
+<sup>1</sup> Sch’il lavurant ha il dretg d’ina indemnisaziun d’assistenza tenor ils artitgels 16*n*–16*s* LCG[^art_329i-2], perquai che ses uffant ha grevs problems da la sanadad pervia da malsogna u d’accident, ha el il dretg d’in congedi d’assistenza da maximalmain 14 emnas.
+
+<sup>2</sup> Il congedi d’assistenza sto vegnir retratg entaifer in termin general da 18 mais. Il termin general cumenza quel di, per il qual l’emprima diaria vegn retratga.
+
+<sup>3</sup> Sche tuts dus geniturs èn lavurants, ha mintga genitur il dretg d’in congedi d’assistenza da maximalmain 7 emnas. Els pon sa cunvegnir da reparter autramain il congedi.
+
+<sup>4</sup> Il congedi po vegnir retratg en ina giada u durant singuls dis.
+
+<sup>5</sup> Il patrun sto vegnir infurmà immediatamain davart las modalitads da la retratga dal congedi sco er davart eventualas midadas.
+
+[^art_329i-1]: Integrà tras la cifra II 1 da la LF dals 20 da dec. 2019 davart la meglieraziun da la cumpatibilitad da l’activitad da gudogn cun la tgira da confamigliars, en vigur dapi il 1. da fan. 2021 ([AS **2020** 4525](https://fedlex.data.admin.ch/eli/oc/2020/799); [BBl **2019** 4103](https://fedlex.data.admin.ch/eli/fga/2019/1504)).
+[^art_329i-2]: [SR **834.1**](https://fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050)
 
 ###### IX. Ulteriuras obligaziuns
 
@@ -4809,6 +4830,8 @@ Las disposiziuns davart il plan social (art. 335*h*–335*j*) na valan betg per 
 - a.[^art_336c-2] durant che l’autra partida presta obligatoricamain servetsch militar u servetsch da protecziun civila svizzer u servetsch civil svizzer e – sch’il servetsch dura passa 11[^art_336c-3] dis – durant las 4 emnas avant e suenter;
 - b. durant ch’il lavurant è – senza sia culpa – impedì cumplettamain u parzialmain da lavurar pervia da malsogna u d’accident, e quai l’emprim onn da servetsch durant 30 dis, a partir dal segund fin e cun il 5avel onn da servetsch durant 90 dis ed a partir dal 6avel onn da servetsch durant 180 dis;
 - c. durant la gravidanza e durant las 16 emnas suenter la pagliola;
+- c<sup>bis</sup>.[^art_336c-4] avant la fin dal congedi da maternitad prolungà tenor l’artitgel 329*f* alinea 2;
+- c<sup>ter</sup>.[^art_336c-5] uschè ditg ch’il dretg d’in congedi d’assistenza tenor l’artitgel 329*i* exista, maximalmain dentant durant 6 mais a partir dal di ch’il termin general cumenzà;
 - d. durant ch’il lavurant sa participescha – cun il consentiment dal patrun – ad in servetsch che l’autoritad federala cumpetenta ha ordinà en il rom d’ina acziun d’agid a l’exteriur.
 
 <sup>2</sup> La disditga che vegn pronunziada durant in temp da bloccada tenor l’alinea 1 è nunvalaivla; sche la disditga è dentant vegnida pronunziada avant il cumenzament d’in tal temp da bloccada e sch’il termin da disditga n’è betg anc scadì fin alura, vegn la scadenza dal termin interrutta e cuntinuada pir suenter la fin dal temp da bloccada.
@@ -4818,6 +4841,8 @@ Las disposiziuns davart il plan social (art. 335*h*–335*j*) na valan betg per 
 [^art_336c-1]: Versiun tenor la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schan. 1989 ([AS **1988** 1472](https://fedlex.data.admin.ch/eli/oc/1988/1472_1472_1472); [BBl **1984** II 551](https://fedlex.data.admin.ch/eli/fga/1984/2_551_574_494)).
 [^art_336c-2]: Versiun tenor la cifra 3 da l’agiunta da la LF dals 6 d’oct. 1995 davart il servetsch civil, en vigur dapi il 1. d’oct. 1996 (AS **1996** 1455; [BBl **1994** III 1609](https://fedlex.data.admin.ch/eli/fga/1994/3_1609_1579_1445)).
 [^art_336c-3]: Rectifitgà da la Cumissiun da redacziun da l’AF (art. 33 LRC – [AS **1974** 1051](https://fedlex.data.admin.ch/eli/oc/1974/1051_1051_1051)).
+[^art_336c-4]: Integrà tras la cifra II da la LF dals 18 da dec. 2020, en vigur dapi il 1. da fan. 2021 ([AS **2021** 288](https://fedlex.data.admin.ch/eli/oc/2021/288); [BBl **2019** 141](https://fedlex.data.admin.ch/eli/fga/2019/9)).
+[^art_336c-5]: Oriundamain: lit. c<sup>bis</sup>. Integrà tras la cifra II 1 da la LF dals 20 da dec. 2019 davart la meglieraziun da la cumpatibilitad da l’activitad da gudogn cun la tgira da confamigliars, en vigur dapi il 1. da fan. 2021 ([AS **2020** 4525](https://fedlex.data.admin.ch/eli/oc/2020/799); [BBl **2019** 4103](https://fedlex.data.admin.ch/eli/fga/2019/1504)).
 
 ###### b. Tras il lavurant
 
@@ -5513,34 +5538,35 @@ Sch’in chantun decretescha in contract normal da lavur en applicaziun da l’a
 
 <sup>1</sup> Tras ina cunvegna, tras in contract normal u tras in contract collectiv da lavur na dastgi vegnir divergià da las suandantas disposiziuns ni a disfavur dal lavurant ni a disfavur dal patrun:
 
-- artitgel 321*c*: alinea 1 (lavur supplementara)
-- artitgel 323: alinea 4 (pajament anticipà)
-- artitgel 323*b*: alinea 2 (scuntrada cun cuntrapretensiuns)
-- artitgel 325: alinea 2 (cessiun ed impegnaziun da pretensiuns da salari)
-- artitgel 326: alinea 2 (assegnaziun da lavur)
-- artitgel 329*d*: alineas 2 e 3 (salari da vacanzas)
-- artitgel 331: alineas 1 e 2 (prestaziuns a la prevenziun dal persunal)
-- artitgel 331*b:* (cessiun ed impegnaziun da pretensiuns da prestaziuns da prevenziun)[^art_361-1]
-- ...[^art_361-2]
-- artitgel 334: alinea 3 (disditga d’ina relaziun da lavur da blers onns)
-- artitgel 335: (disditga da la relaziun da lavur)
-- artitgel 335*k*: (plan social durant ina procedura da concurs u d’accumodament)[^art_361-3]
-- artitgel 336: alinea 1 (disditga abusiva)
-- artitgel 336*a*: (indemnisaziun en cas d’ina disditga abusiva u nungiustifitgada)
-- artitgel 336*b*: (far valair l’indemnisaziun)
-- artitgel 336*d*: (disditga da temp maladattà tras il lavurant)
-- artitgel 337: alineas 1 e 2 (schliaziun immediata per motivs impurtants)
-- artitgel 337*b*: alinea 1 (consequenzas en cas da schliaziun giustifitgada)
-- artitgel 337*d*: (consequenzas, sch’il lavurant na cumpara betg a la lavur u banduna la lavur senza motivs giustifitgads)
-- artitgel 339: alinea 1 (pajament da las pretensiuns)
-- artitgel 339*a*: (restituziun)
-- artitgel 340*b*: alineas 1 e 2 (consequenzas dal surpassament dal scumond da concurrenza)
-- artitgel 342: alinea 2 (effects dal dretg public sin il dretg civil)
-- ...[^art_361-4]
-- artitgel 346: (schliaziun anticipada dal contract d’emprendissadi)
-- artitgel 349*c*: alinea 3 (impediment da viagiar)
-- artitgel 350: (disditga speziala)
-- artitgel 350*a*: alinea 2 (restituziun).[^art_361-5]
+| - artitgel 321*c*: | - alinea 1 (lavur supplementara) |
+|---|---|
+| - artitgel 323: | - alinea 4 (pajament anticipà) |
+| - artitgel 323*b*: | - alinea 2 (scuntrada cun cuntrapretensiuns) |
+| - artitgel 325: | - alinea 2 (cessiun ed impegnaziun da pretensiuns da salari) |
+| - artitgel 326: | - alinea 2 (assegnaziun da lavur) |
+| - artitgel 329*d*: | - alineas 2 e 3 (salari da vacanzas) |
+| - artitgel 331: | - alineas 1 e 2 (prestaziuns a la prevenziun dal persunal) |
+| - artitgel 331*b:* | - (cessiun ed impegnaziun da pretensiuns da prestaziuns da prevenziun)[^art_361-1] |
+| - ...[^art_361-2] |  |
+| - artitgel 334: | - alinea 3 (disditga d’ina relaziun da lavur da blers onns) |
+| - artitgel 335: | - (disditga da la relaziun da lavur) |
+| - artitgel 335*k*: | - (plan social durant ina procedura da concurs u d’accumodament)[^art_361-3] |
+| - artitgel 336: | - alinea 1 (disditga abusiva) |
+| - artitgel 336*a*: | - (indemnisaziun en cas d’ina disditga abusiva u nungiustifitgada) |
+| - artitgel 336*b*: | - (far valair l’indemnisaziun) |
+| - artitgel 336*d*: | - (disditga da temp maladattà tras il lavurant) |
+| - artitgel 337: | - alineas 1 e 2 (schliaziun immediata per motivs impurtants) |
+| - artitgel 337*b*: | - alinea 1 (consequenzas en cas da schliaziun giustifitgada) |
+| - artitgel 337*d*: | - (consequenzas, sch’il lavurant na cumpara betg a la lavur u banduna la lavur senza motivs giustifitgads) |
+| - artitgel 339: | - alinea 1 (pajament da las pretensiuns) |
+| - artitgel 339*a*: | - (restituziun) |
+| - artitgel 340*b*: | - alineas 1 e 2 (consequenzas dal surpassament dal scumond da concurrenza) |
+| - artitgel 342: | - alinea 2 (effects dal dretg public sin il dretg civil) |
+| - ...[^art_361-4] |  |
+| - artitgel 346: | - (schliaziun anticipada dal contract d’emprendissadi) |
+| - artitgel 349*c*: | - alinea 3 (impediment da viagiar) |
+| - artitgel 350: | - (disditga speziala) |
+| - artitgel 350*a*: | - alinea 2 (restituziun).[^art_361-5] |
 
 <sup>2</sup> Cunvegnas e disposiziuns da contracts collectivs e da contracts normals da lavur che divergeschan da las prescripziuns numnadas qua survart a disfavur dal patrun u dal lavurant, èn nunvalaivlas.
 
@@ -5556,66 +5582,66 @@ Sch’in chantun decretescha in contract normal da lavur en applicaziun da l’a
 
 <sup>1</sup> Tras ina cunvegna, tras in contract normal da lavur u tras in contract collectiv da lavur na dastgi betg vegnir divergià da las suandantas disposiziuns a disfavur dal lavurant:[^art_362-1]
 
-- artitgel 321*e*: (responsabladad dal lavurant)
-- artitgel 322*a*: alineas 2 e 3 (participaziun al resultat da la fatschenta)
-- artitgel 322*b*: alineas 1 e 2 (cumenzament dal dretg da survegnir ina provisiun)
-- artitgel 322*c*: (rendaquint da la provisiun)
-- artitgel 323*b*: alinea 1 segunda frasa (rendaquint dal salari)
-- artitgel 324: (salari en cas da retard dal patrun)
-- artitgel 324*a*: alineas 1 e 3 (salari en cas da retard dal lavurant)
-- artitgel 324*b*: (salari en cas d’ina assicuranza obligatorica dal lavurant)
-- artitgel 326: alineas 1, 3 e 4 (lavur en accord)
-- artitgel 326*a*: (salari per la lavur en accord)
-- artitgel 327*a*: alinea 1 (indemnisaziun da las expensas en general)
-- artitgel 327*b*: alinea 1 (indemnisaziun da las expensas per l’utilisaziun d’in vehichel a motor)
-- artitgel 327*c*: alinea 2 (pajament anticipà per expensas)
-- artitgel 328: (protecziun da la persunalitad dal lavurant en general)
-- artitgel 328*a*: (protecziun da la persunalitad dal lavurant en la chasada dal patrun)
-- artitgel 328*b*: (protecziun da la persunalitad a chaschun da l’elavuraziun da datas da persunas)[^art_362-2]
-- artitgel 329: alineas 1, 2 e 3 (temp liber)
-- artitgel 329*a*: alineas 1 e 3 (durada da las vacanzas)
-- artitgel 329*b*: alineas 2 e 3 (reducziun da las vacanzas)
-- artitgel 329*c*: (coerenza e data da las vacanzas)
-- artitgel 329*d*: alinea 1 (salari da vacanzas)
-- artitgel 329*e*: alineas 1 e 3 (congedi per giuvenils)[^art_362-3]
-- artitgel 329*f*: (congedi da maternitad)[^art_362-4]
-- artitgel 329*g*: (congedi da paternitad)[^art_362-5]
-- artitgel 329*h*: (congedi per l’assistenza da confamigliars)[^art_362-6]
-- artitgel 330: alineas 1, 3 e 4 (cauziun)
-- artitgel 330*a*: (attestat)
-- artitgel 331: alineas 3 e 4 (contribuziun ed obligaziun da dar infurmaziuns en connex cun la prevenziun dal persunal)
-- artitgel 331*a*: (cumenzament e fin da la prevenziun)[^art_362-7]
-- ...[^art_362-8]
-- artitgel 332: alinea 4 (indemnisaziun en cas d’invenziuns)
-- artitgel 333: alinea 3 (responsabladad en cas d’in transferiment da la relaziun da lavur)
-- artitgel 335*c*: alinea 3 (termins da disditga)[^art_362-9]
-- artitgel 335*i*: (obligaziun da manar tractativas per concluder in plan social)[^art_362-10]
-- artitgel 335*j*: (fixaziun dal plan social tras ina dretgira da cumpromiss)[^art_362-11]
-- artitgel 336: alinea 2 (disditga abusiva tras il patrun)
-- artitgel 336*c*: (disditga da temp maladattà tras il patrun)
-- artitgel 337*a*: (schliaziun immediata pervia d’insolvenza dal patrun)
-- artitgel 337*c*: alinea 1 (consequenzas en cas da relaschada nungiustifitgada)
-- artitgel 338: (mort dal lavurant)
-- artitgel 338*a*: (mort dal patrun)
-- artitgel 339*b*: (premissas da l’indemnisaziun da partenza)
-- artitgel 339*d*: (prestaziuns da cumpensaziun)
-- artitgel 340: alinea 1 (premissas dal scumond da concurrenza)
-- artitgel 340*a*: alinea 1 (restricziun dal scumond da concurrenza)
-- artitgel 340*c*: (scrudada dal scumond da concurrenza)
-- artitgel 341: alinea 1 (nunpussaivladad da renunziar a la surannaziun)
-- artitgel 345*a*: (obligaziuns dal patrun d’emprendissadi[^art_362-12])
-- artitgel 346*a*: (attestat d’emprendissadi)
-- artitgel 349*a*: alinea 1 (salari dal viagiatur da commerzi)
-- artitgel 349*b*: alinea 3 (pajament da la provisiun)
-- artitgel 349*c*: alinea 1 (salari en cas d’impediment da viagiar)
-- artitgel 349*e*: alinea 1 (dretg da retenziun dal viagiatur da commerzi)
-- artitgel 350*a*: alinea 1 (provisiun a la fin da la relaziun da lavur)
-- artitgel 352*a*: alinea 3 (responsabladad dal lavurant a chasa)
-- artitgel 353: (collaudaziun dal product)
-
-artitgel 353*a*: (pajament dal salari)
-
-artitgel 353*b*: alinea 1 (salari en cas d’impediment da lavurar).[^art_362-13]
+| - artitgel 321*e*: | - (responsabladad dal lavurant) |
+|---|---|
+| - artitgel 322*a*: | - alineas 2 e 3 (participaziun al resultat da la fatschenta) |
+| - artitgel 322*b*: | - alineas 1 e 2 (cumenzament dal dretg da survegnir ina provisiun) |
+| - artitgel 322*c*: | - (rendaquint da la provisiun) |
+| - artitgel 323*b*: | - alinea 1 segunda frasa (rendaquint dal salari) |
+| - artitgel 324: | - (salari en cas da retard dal patrun) |
+| - artitgel 324*a*: | - alineas 1 e 3 (salari en cas da retard dal lavurant) |
+| - artitgel 324*b*: | - (salari en cas d’ina assicuranza obligatorica dal lavurant) |
+| - artitgel 326: | - alineas 1, 3 e 4 (lavur en accord) |
+| - artitgel 326*a*: | - (salari per la lavur en accord) |
+| - artitgel 327*a*: | - alinea 1 (indemnisaziun da las expensas en general) |
+| - artitgel 327*b*: | - alinea 1 (indemnisaziun da las expensas per l’utilisaziun d’in vehichel a motor) |
+| - artitgel 327*c*: | - alinea 2 (pajament anticipà per expensas) |
+| - artitgel 328: | - (protecziun da la persunalitad dal lavurant en general) |
+| - artitgel 328*a*: | - (protecziun da la persunalitad dal lavurant en la chasada dal patrun) |
+| - artitgel 328*b*: | - (protecziun da la persunalitad a chaschun da l’elavuraziun da datas da persunas)[^art_362-2] |
+| - artitgel 329: | - alineas 1, 2 e 3 (temp liber) |
+| - artitgel 329*a*: | - alineas 1 e 3 (durada da las vacanzas) |
+| - artitgel 329*b*: | - alineas 2 e 3 (reducziun da las vacanzas) |
+| - artitgel 329*c*: | - (coerenza e data da las vacanzas) |
+| - artitgel 329*d*: | - alinea 1 (salari da vacanzas) |
+| - artitgel 329*e*: | - alineas 1 e 3 (congedi per giuvenils)[^art_362-3] |
+| - artitgel 329*f*: | - (congedi da maternitad)[^art_362-4] |
+| - artitgel 329*g*: | - (congedi da paternitad)[^art_362-5] |
+| - artitgel 329*h*: | - (congedi per l’assistenza da confamigliars)[^art_362-6] |
+| - artitgel 329*i*: | - (congedi per tgirar in uffant cun grevs problems da la sanadad pervia da malsogna u d’accident)[^art_362-7] |
+| - artitgel 330: | - alineas 1, 3 e 4 (cauziun) |
+| - artitgel 330*a*: | - (attestat) |
+| - artitgel 331: | - alineas 3 e 4 (contribuziun ed obligaziun da dar infurmaziuns en connex cun la prevenziun dal persunal) |
+| - artitgel 331*a*: | - (cumenzament e fin da la prevenziun)[^art_362-8] |
+| - ...[^art_362-9] |  |
+| - artitgel 332: | - alinea 4 (indemnisaziun en cas d’invenziuns) |
+| - artitgel 333: | - alinea 3 (responsabladad en cas d’in transferiment da la relaziun da lavur) |
+| - artitgel 335*c*: | - alinea 3 (termins da disditga)[^art_362-10] |
+| - artitgel 335*i*: | - (obligaziun da manar tractativas per concluder in plan social)[^art_362-11] |
+| - artitgel 335*j*: | - (fixaziun dal plan social tras ina dretgira da cumpromiss)[^art_362-12] |
+| - artitgel 336: | - alinea 2 (disditga abusiva tras il patrun) |
+| - artitgel 336*c*: | - (disditga da temp maladattà tras il patrun) |
+| - artitgel 337*a*: | - (schliaziun immediata pervia d’insolvenza dal patrun) |
+| - artitgel 337*c*: | - alinea 1 (consequenzas en cas da relaschada nungiustifitgada) |
+| - artitgel 338: | - (mort dal lavurant) |
+| - artitgel 338*a*: | - (mort dal patrun) |
+| - artitgel 339*b*: | - (premissas da l’indemnisaziun da partenza) |
+| - artitgel 339*d*: | - (prestaziuns da cumpensaziun) |
+| - artitgel 340: | - alinea 1 (premissas dal scumond da concurrenza) |
+| - artitgel 340*a*: | - alinea 1 (restricziun dal scumond da concurrenza) |
+| - artitgel 340*c*: | - (scrudada dal scumond da concurrenza) |
+| - artitgel 341: | - alinea 1 (nunpussaivladad da renunziar a la surannaziun) |
+| - artitgel 345*a*: | - (obligaziuns dal patrun d’emprendissadi[^art_362-13]) |
+| - artitgel 346*a*: | - (attestat d’emprendissadi) |
+| - artitgel 349*a*: | - alinea 1 (salari dal viagiatur da commerzi) |
+| - artitgel 349*b*: | - alinea 3 (pajament da la provisiun) |
+| - artitgel 349*c*: | - alinea 1 (salari en cas d’impediment da viagiar) |
+| - artitgel 349*e*: | - alinea 1 (dretg da retenziun dal viagiatur da commerzi) |
+| - artitgel 350*a*: | - alinea 1 (provisiun a la fin da la relaziun da lavur) |
+| - artitgel 352*a*: | - alinea 3 (responsabladad dal lavurant a chasa) |
+| - artitgel 353: | - (collaudaziun dal product) |
+| artitgel 353*a*: | (pajament dal salari) |
+| artitgel 353*b*: | alinea 1 (salari en cas d’impediment da lavurar).[^art_362-14] |
 
 <sup>2</sup> Cunvegnas e disposiziuns da contracts collectivs e da contracts normals da lavur che divergeschan da las prescripziuns numnadas qua survart a disfavur dal lavurant, èn nunvalaivlas.
 
@@ -5625,13 +5651,14 @@ artitgel 353*b*: alinea 1 (salari en cas d’impediment da lavurar).[^art_362-13
 [^art_362-4]: Integrà tras la cifra 1 da l’agiunta da la LF dals 3 d’oct. 2003, en vigur dapi il 1. da fan. 2005 ([AS **2005** 1429](https://fedlex.data.admin.ch/eli/oc/2005/217); [BBl **2002** 7522](https://fedlex.data.admin.ch/eli/fga/2002/1197), [**2003** 1112](https://fedlex.data.admin.ch/eli/fga/2003/169)[2923](https://fedlex.data.admin.ch/eli/fga/2003/381)).
 [^art_362-5]: Integrà tras la cifra II 1 da la LF dals 20 da dec. 2019 davart la meglieraziun da la cumpatibilitad da l’activitad da gudogn cun la tgira da confamigliars, en vigur dapi il 1. da schan. 2021 ([AS **2020** 4525](https://fedlex.data.admin.ch/eli/oc/2020/799); [BBl **2019** 4103](https://fedlex.data.admin.ch/eli/fga/2019/1504)).
 [^art_362-6]: Integrà tras la cifra II 1 da la LF dals 20 da dec. 2019 davart la meglieraziun da la cumpatibilitad da l’activitad da gudogn cun la tgira da confamigliars, en vigur dapi il 1. da schan. 2021 ([AS **2020** 4525](https://fedlex.data.admin.ch/eli/oc/2020/799); [BBl **2019** 4103](https://fedlex.data.admin.ch/eli/fga/2019/1504)).
-[^art_362-7]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 17 da dec. 1993 davart la libra circulaziun, en vigur dapi il 1. da schan. 1995 ([AS **1994** 2386](https://fedlex.data.admin.ch/eli/oc/1994/2386_2386_2386); [BBl **1992** III 533](https://fedlex.data.admin.ch/eli/fga/1992/3_533_529_477)).
-[^art_362-8]: Abolì tras la cifra 2 da l’agiunta da la LF dals 17 da dec. 1993 davart la libra circulaziun, cun effect dapi il 1. da schan. 1995 ([AS **1994** 2386](https://fedlex.data.admin.ch/eli/oc/1994/2386_2386_2386); [BBl **1992** III 533](https://fedlex.data.admin.ch/eli/fga/1992/3_533_529_477)).
-[^art_362-9]: Integrà tras la cifra II 1 da la LF dals 20 da dec. 2019 davart la meglieraziun da la cumpatibilitad da l’activitad da gudogn cun la tgira da confamigliars, en vigur dapi il 1. da schan. 2021 ([AS **2020** 4525](https://fedlex.data.admin.ch/eli/oc/2020/799); [BBl **2019** 4103](https://fedlex.data.admin.ch/eli/fga/2019/1504)).
-[^art_362-10]: Integrà tras l’agiunta da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 ([AS **2013** 4111](https://fedlex.data.admin.ch/eli/oc/2013/757); [BBl **2010** 6455](https://fedlex.data.admin.ch/eli/fga/2010/1144)).
+[^art_362-7]: Integrà tras la cifra II 1 da la LF dals 20 da dec. 2019 davart la meglieraziun da la cumpatibilitad da l’activitad da gudogn cun la tgira da confamigliars, en vigur dapi il 1. da fan. 2021 ([AS **2020** 4525](https://fedlex.data.admin.ch/eli/oc/2020/799); [BBl **2019** 4103](https://fedlex.data.admin.ch/eli/fga/2019/1504)).
+[^art_362-8]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 17 da dec. 1993 davart la libra circulaziun, en vigur dapi il 1. da schan. 1995 ([AS **1994** 2386](https://fedlex.data.admin.ch/eli/oc/1994/2386_2386_2386); [BBl **1992** III 533](https://fedlex.data.admin.ch/eli/fga/1992/3_533_529_477)).
+[^art_362-9]: Abolì tras la cifra 2 da l’agiunta da la LF dals 17 da dec. 1993 davart la libra circulaziun, cun effect dapi il 1. da schan. 1995 ([AS **1994** 2386](https://fedlex.data.admin.ch/eli/oc/1994/2386_2386_2386); [BBl **1992** III 533](https://fedlex.data.admin.ch/eli/fga/1992/3_533_529_477)).
+[^art_362-10]: Integrà tras la cifra II 1 da la LF dals 20 da dec. 2019 davart la meglieraziun da la cumpatibilitad da l’activitad da gudogn cun la tgira da confamigliars, en vigur dapi il 1. da schan. 2021 ([AS **2020** 4525](https://fedlex.data.admin.ch/eli/oc/2020/799); [BBl **2019** 4103](https://fedlex.data.admin.ch/eli/fga/2019/1504)).
 [^art_362-11]: Integrà tras l’agiunta da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 ([AS **2013** 4111](https://fedlex.data.admin.ch/eli/oc/2013/757); [BBl **2010** 6455](https://fedlex.data.admin.ch/eli/fga/2010/1144)).
-[^art_362-12]: Ussa: dal patrun.
-[^art_362-13]: Versiun tenor la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schan. 1989 ([AS **1988** 1472](https://fedlex.data.admin.ch/eli/oc/1988/1472_1472_1472); [BBl **1984** II 551](https://fedlex.data.admin.ch/eli/fga/1984/2_551_574_494)).
+[^art_362-12]: Integrà tras l’agiunta da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 ([AS **2013** 4111](https://fedlex.data.admin.ch/eli/oc/2013/757); [BBl **2010** 6455](https://fedlex.data.admin.ch/eli/fga/2010/1144)).
+[^art_362-13]: Ussa: dal patrun.
+[^art_362-14]: Versiun tenor la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schan. 1989 ([AS **1988** 1472](https://fedlex.data.admin.ch/eli/oc/1988/1472_1472_1472); [BBl **1984** II 551](https://fedlex.data.admin.ch/eli/fga/1984/2_551_574_494)).
 
 ### Indeschavel titel: Il contract d’execuziun da lavurs
 
@@ -14297,7 +14324,7 @@ Sch’il debitur ha resalvà en il titel nominal il dretg da dastgar pajar a min
 
 ###### 1. Dumonda[^1_dumonda-1]
 
-[^1_dumonda-1]: Versiun tenor la cifra 5 da l’agiunta da la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas, en vigur dapi il 1. da schan. 2001 ([AS **2009** 3577](https://fedlex.data.admin.ch/eli/oc/2009/450); [BBl **2006** 9315](https://fedlex.data.admin.ch/eli/fga/2006/1228)).
+[^1_dumonda-1]: Versiun tenor la cifra 5 da l’agiunta da la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas, en vigur dapi il 1. da schan. 2001 ([AS **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); [BBl **1999** III 2829](https://fedlex.data.admin.ch/eli/fga/1999/1_2829_2591_2427)).
 
 ###### Art. 981
 
@@ -14309,7 +14336,7 @@ Sch’il debitur ha resalvà en il titel nominal il dretg da dastgar pajar a min
 
 <sup>4</sup> Sch’il possessur dal titel ch’è munì cun in fegl da cupons u cun in talun per retrair tals cupons ha pers sulettamain quest fegl u quest talun, basti da preschentar il titel principal per giustifitgar la dumonda.
 
-[^art_981-1]: Abolì tras la cifra 5 da l’agiunta da la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas, cun effect dapi il 1. da schan. 2001 ([AS **2009** 3577](https://fedlex.data.admin.ch/eli/oc/2009/450); [BBl **2006** 9315](https://fedlex.data.admin.ch/eli/fga/2006/1228)).
+[^art_981-1]: Abolì tras la cifra 5 da l’agiunta da la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas, cun effect dapi il 1. da schan. 2001 ([AS **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); [BBl **1999** III 2829](https://fedlex.data.admin.ch/eli/fga/1999/1_2829_2591_2427)).
 
 ###### 2. Scumond da pajar
 

@@ -3,8 +3,8 @@ sr: "220"
 title: "Bundesgesetz vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht)"
 short: "OR"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20210501/de"
-version_date: "2021-05-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20210701/de"
+version_date: "2021-07-01"
 type: "Bundesgesetz"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -13,7 +13,7 @@ source_format: "xml"
 
 # Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht)
 
-vom 30. März 1911 (Stand am 1. Mai 2021)
+vom 30. März 1911 (Stand am 1. Juli 2021)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -433,7 +433,7 @@ In Bezug auf die Vollmacht der Vertreter und Organe von Gesellschaften, der Prok
 <sup>3</sup> Bei wesentlicher Veränderung der Kaufkraft des Geldes passt der Bundesrat den in Absatz 1 Buchstabe b genannten Betrag entsprechend an.
 
 [^art_40a-1]: Eingefügt durch Ziff. I des BG vom 5. Okt. 1990, in Kraft seit 1. Juli 1991 ([AS **1991** 846](https://fedlex.data.admin.ch/eli/oc/1991/846_846_846); [BBl **1986** II 354](https://fedlex.data.admin.ch/eli/fga/1986/2_354_360_231)).
-[^art_40a-2]: [SR **950.1**](https://fedlex.data.admin.ch/eli/cc/2019/758)
+[^art_40a-2]: SR **9****50.1**
 [^art_40a-3]: Fassung gemäss Anhang Ziff. 1 des Finanzdienstleistungsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 ([AS **2019** 4417](https://fedlex.data.admin.ch/eli/oc/2019/758); [BBl **2015** 8901](https://fedlex.data.admin.ch/eli/fga/2015/2141)).
 
 ###### II. Grundsatz
@@ -496,7 +496,7 @@ Der Kunde hat kein Widerrufsrecht, wenn er:
 [^art_40e-1]: Eingefügt durch Ziff. I des BG vom 5. Okt. 1990 ([AS **1991** 846](https://fedlex.data.admin.ch/eli/oc/1991/846_846_846); [BBl **1986** II 354](https://fedlex.data.admin.ch/eli/fga/1986/2_354_360_231)). Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1994 ([AS **1993** 3120](https://fedlex.data.admin.ch/eli/oc/1993/3120_3120_3120); [BBl **1993** I 805](https://fedlex.data.admin.ch/eli/fga/1993/1_805_757_609)).
 [^art_40e-2]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015 (Revision des Widerrufsrechts), in Kraft seit 1. Jan. 2016 ([AS **2015** 4107](https://fedlex.data.admin.ch/eli/oc/2015/689); [BBl **2014** 921](https://fedlex.data.admin.ch/eli/fga/2014/139)[2993](https://fedlex.data.admin.ch/eli/fga/2014/549)).
 [^art_40e-3]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015 (Revision des Widerrufsrechts), in Kraft seit 1. Jan. 2016 ([AS **2015** 4107](https://fedlex.data.admin.ch/eli/oc/2015/689); [BBl **2014** 921](https://fedlex.data.admin.ch/eli/fga/2014/139)[2993](https://fedlex.data.admin.ch/eli/fga/2014/549)).
-[^art_40e-4]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015 (Revision des Widerrufsrechts), in Kraft seit 1. Jan. 2016 ([AS **2015** 4107](https://fedlex.data.admin.ch/eli/oc/2015/689); [BBl **2014** 921](https://fedlex.data.admin.ch/eli/fga/2014/139)[2993](https://fedlex.data.admin.ch/eli/fga/2014/549)).
+[^art_40e-4]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015 (Revision des Widerrufsrechts), in Kraft seit 1. Jan. 2016 ([AS **2015** 4107](https://fedlex.data.admin.ch/eli/oc/2015/689); BBl **2****014** 921 2993).
 
 ###### 2. Folgen
 
@@ -514,7 +514,7 @@ Der Kunde hat kein Widerrufsrecht, wenn er:
 
 ###### Art. 40*g*[^art_40g-1]
 
-[^art_40g-1]: Eingefügt durch Ziff. I des BG vom 5. Okt. 1990 ([AS **1991** 846](https://fedlex.data.admin.ch/eli/oc/1991/846_846_846); [BBl **1986** II 354](https://fedlex.data.admin.ch/eli/fga/1986/2_354_360_231)). Aufgehoben durch Anhang Ziff. 5 des Gerichtsstandsgesetzes vom 24. März 2000, mit Wirkung seit 1. Jan. 2001 ([AS **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); BBl **1999** 2829).
+[^art_40g-1]: Eingefügt durch Ziff. I des BG vom 5. Okt. 1990 ([AS **1991** 846](https://fedlex.data.admin.ch/eli/oc/1991/846_846_846); [BBl **1986** II 354](https://fedlex.data.admin.ch/eli/fga/1986/2_354_360_231)). Aufgehoben durch Anhang Ziff. 5 des Gerichtsstandsgesetzes vom 24. März 2000, mit Wirkung seit 1. Jan. 2001 ([AS **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); [BBl **1999** III 2829](https://fedlex.data.admin.ch/eli/fga/1999/1_2829_2591_2427)).
 
 #### Zweiter Abschnitt: Die Entstehung durch unerlaubte Handlungen
 
@@ -710,7 +710,7 @@ Bei Tötung eines Menschen oder Körperverletzung kann der Richter unter Würdig
 
 <sup>3</sup> Der Bundesrat umschreibt die Sicherheitsvorkehrungen im Sinne von Absatz 2.
 
-[^art_59a-1]: Eingefügt durch Anhang Ziff. 2 des BG vom 19. Dez. 2003 über die elektronische Signatur ([AS **2004** 5085](https://fedlex.data.admin.ch/eli/oc/2004/788); [BBl **2001** 5679](https://fedlex.data.admin.ch/eli/fga/2001/889)). Fassung gemäss Anhang Ziff. II 4 des BG vom 18. März 2016 über die elektronische Signatur, in Kraft seit 1. Jan. 2017 ([AS **2016** 4651](https://fedlex.data.admin.ch/eli/oc/2016/752); [BBl **2014** 1001](https://fedlex.data.admin.ch/eli/fga/2014/171)).
+[^art_59a-1]: Eingefügt durch Anhang Ziff. 2 des BG vom 19. Dez. 2003 über die elektronische Signatur (AS **2****004** 5085; [BBl **2001** 5679](https://fedlex.data.admin.ch/eli/fga/2001/889)). Fassung gemäss Anhang Ziff. II 4 des BG vom 18. März 2016 über die elektronische Signatur, in Kraft seit 1. Jan. 2017 ([AS **2016** 4651](https://fedlex.data.admin.ch/eli/oc/2016/752); [BBl **2014** 1001](https://fedlex.data.admin.ch/eli/fga/2014/171)).
 [^art_59a-2]: [SR **943.03**](https://fedlex.data.admin.ch/eli/cc/2016/752)
 
 ##### G. Verjährung[^g_verjährung-1]
@@ -1033,7 +1033,7 @@ Der Gläubiger kommt in Verzug, wenn er die Annahme der gehörig angebotenen Lei
 
 <sup>2</sup> Den Ort der Hinterlegung hat der Richter zu bestimmen, jedoch können Waren auch ohne richterliche Bestimmung in einem Lagerhause hinterlegt werden.[^art_92-1]
 
-[^art_92-1]: Fassung gemäss Anhang Ziff. 5 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft seit 1. Jan. 2001 ([AS **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); BBl **1999** 2829).
+[^art_92-1]: Fassung gemäss Anhang Ziff. 5 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft seit 1. Jan. 2001 ([AS **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); [BBl **1999** III 2829](https://fedlex.data.admin.ch/eli/fga/1999/1_2829_2591_2427)).
 
 ###### b. Recht zum Verkauf
 
@@ -1531,7 +1531,7 @@ Durch das Bestehen eines Fahrnispfandrechtes wird die Verjährung einer Forderun
 
 <sup>4</sup> Der Verzicht durch den Schuldner kann dem Versicherer entgegengehalten werden und umgekehrt, sofern ein direktes Forderungsrecht gegenüber dem Versicherer besteht.[^art_141-3]
 
-[^art_141-1]: Fassung gemäss Ziff. I des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 ([AS **2018** 5343](https://fedlex.data.admin.ch/eli/oc/2018/807); [BBl **2014** 235](https://fedlex.data.admin.ch/eli/fga/2014/65)).
+[^art_141-1]: Fassung gemäss Ziff. I des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS **2****018** 5343; [BBl **2014** 235](https://fedlex.data.admin.ch/eli/fga/2014/65)).
 [^art_141-2]: Eingefügt durch Ziff. I des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 ([AS **2018** 5343](https://fedlex.data.admin.ch/eli/oc/2018/807); [BBl **2014** 235](https://fedlex.data.admin.ch/eli/fga/2014/65)).
 [^art_141-3]: Eingefügt durch Ziff. I des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 ([AS **2018** 5343](https://fedlex.data.admin.ch/eli/oc/2018/807); [BBl **2014** 235](https://fedlex.data.admin.ch/eli/fga/2014/65)).
 
@@ -1725,7 +1725,7 @@ Wird eine Bedingung in der Absicht beigefügt, eine widerrechtliche oder unsittl
 
 <sup>2</sup> *...*[^art_162-1]
 
-[^art_162-1]: Aufgehoben durch Anhang 2 Ziff. II 1 des BG vom 23. März 2001 über den Konsumkredit, mit Wirkung seit 1. Jan. 2003 ([AS **2002** 3846](https://fedlex.data.admin.ch/eli/oc/2002/593); BBl **1999** 3155).
+[^art_162-1]: Aufgehoben durch Anhang 2 Ziff. II 1 des BG vom 23. März 2001 über den Konsumkredit, mit Wirkung seit 1. Jan. 2003 ([AS **2002** 3846](https://fedlex.data.admin.ch/eli/oc/2002/593); [BBl **1999** III 3155](https://fedlex.data.admin.ch/eli/fga/1999/1_3155_2879_2697)).
 
 ###### II. Höhe, Ungültigkeit und Herabsetzung der Strafe
 
@@ -2411,13 +2411,13 @@ Im Übrigen finden auf den Grundstückkauf die Bestimmungen über den Fahrniskau
 
 ###### Art. 226[^art_226-1]
 
-[^art_226-1]: Aufgehoben durch Ziff. I des BG vom 23. März 1962, mit Wirkung seit 1. Jan. 1963 ([AS **1962** 1047](https://fedlex.data.admin.ch/eli/oc/1962/1047_1082_1085); [BBl **1960** I 523](https://fedlex.data.admin.ch/eli/fga/1960/1_523_537_282)).
+[^art_226-1]: Aufgehoben durch Ziff. I des BG vom 23. März 1962, mit Wirkung seit 1. Jan. 1963 ([AS **1962** 1047](https://fedlex.data.admin.ch/eli/oc/1962/1047_1082_1085); BBl **19****60** I 523).
 
 ##### C. *...*
 
 ###### Art. 226*a*<sup>–</sup>226*d*[^art_226a-1]
 
-[^art_226a-1]: Eingefügt durch Ziff. I des BG vom 23. März 1962 ([AS **1962** 1047](https://fedlex.data.admin.ch/eli/oc/1962/1047_1082_1085); [BBl **1960** I 523](https://fedlex.data.admin.ch/eli/fga/1960/1_523_537_282)). Aufgehoben durch Anhang 2 Ziff. II 1 des BG vom 23. März 2001 über den Konsumkredit, mit Wirkung seit 1. Jan. 2003 ([AS **2002** 3846](https://fedlex.data.admin.ch/eli/oc/2002/593); BBl **1999** 3155).
+[^art_226a-1]: Eingefügt durch Ziff. I des BG vom 23. März 1962 ([AS **1962** 1047](https://fedlex.data.admin.ch/eli/oc/1962/1047_1082_1085); [BBl **1960** I 523](https://fedlex.data.admin.ch/eli/fga/1960/1_523_537_282)). Aufgehoben durch Anhang 2 Ziff. II 1 des BG vom 23. März 2001 über den Konsumkredit, mit Wirkung seit 1. Jan. 2003 ([AS **2002** 3846](https://fedlex.data.admin.ch/eli/oc/2002/593); [BBl **1999** III 3155](https://fedlex.data.admin.ch/eli/fga/1999/1_3155_2879_2697)).
 
 ###### Art. 226*e*[^art_226e-1]
 
@@ -2425,15 +2425,15 @@ Im Übrigen finden auf den Grundstückkauf die Bestimmungen über den Fahrniskau
 
 ###### Art. 226*f* <sup>–</sup>226*k*[^art_226f-1]
 
-[^art_226f-1]: Eingefügt durch Ziff. I des BG vom 23. März 1962 ([AS **1962** 1047](https://fedlex.data.admin.ch/eli/oc/1962/1047_1082_1085); [BBl **1960** I 523](https://fedlex.data.admin.ch/eli/fga/1960/1_523_537_282)). Aufgehoben durch Anhang 2 Ziff. II 1 des BG vom 23. März 2001 über den Konsumkredit, mit Wirkung seit 1. Jan. 2003 ([AS **2002** 3846](https://fedlex.data.admin.ch/eli/oc/2002/593); BBl **1999** 3155).
+[^art_226f-1]: Eingefügt durch Ziff. I des BG vom 23. März 1962 ([AS **1962** 1047](https://fedlex.data.admin.ch/eli/oc/1962/1047_1082_1085); [BBl **1960** I 523](https://fedlex.data.admin.ch/eli/fga/1960/1_523_537_282)). Aufgehoben durch Anhang 2 Ziff. II 1 des BG vom 23. März 2001 über den Konsumkredit, mit Wirkung seit 1. Jan. 2003 ([AS **2002** 3846](https://fedlex.data.admin.ch/eli/oc/2002/593); [BBl **1999** III 3155](https://fedlex.data.admin.ch/eli/fga/1999/1_3155_2879_2697)).
 
 ###### Art. 226*l*[^art_226l-1]
 
-[^art_226l-1]: Eingefügt durch Ziff. I des BG vom 23. März 1962 ([AS **1962** 1047](https://fedlex.data.admin.ch/eli/oc/1962/1047_1082_1085); [BBl **1960** I 523](https://fedlex.data.admin.ch/eli/fga/1960/1_523_537_282)). Aufgehoben durch Anhang Ziff. 5 des Gerichtsstandsgesetzes vom 24. März 2000, mit Wirkung seit 1. Jan. 2001 ([AS **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); BBl **1999** 2829).
+[^art_226l-1]: Eingefügt durch Ziff. I des BG vom 23. März 1962 ([AS **1962** 1047](https://fedlex.data.admin.ch/eli/oc/1962/1047_1082_1085); [BBl **1960** I 523](https://fedlex.data.admin.ch/eli/fga/1960/1_523_537_282)). Aufgehoben durch Anhang Ziff. 5 des Gerichtsstandsgesetzes vom 24. März 2000, mit Wirkung seit 1. Jan. 2001 ([AS **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); [BBl **1999** III 2829](https://fedlex.data.admin.ch/eli/fga/1999/1_2829_2591_2427)).
 
 ###### Art. 226*m*[^art_226m-1]
 
-[^art_226m-1]: Eingefügt durch Ziff. I des BG vom 23. März 1962, in Kraft seit 1. Jan. 1963 ([AS **1962** 1047](https://fedlex.data.admin.ch/eli/oc/1962/1047_1082_1085); [BBl **1960** I 523](https://fedlex.data.admin.ch/eli/fga/1960/1_523_537_282)). Aufgehoben durch Anhang 2 Ziff. II 1 des BG vom 23. März 2001 über den Konsumkredit, mit Wirkung seit 1. Jan. 2003 ([AS **2002** 3846](https://fedlex.data.admin.ch/eli/oc/2002/593); BBl **1999** 3155).
+[^art_226m-1]: Eingefügt durch Ziff. I des BG vom 23. März 1962, in Kraft seit 1. Jan. 1963 ([AS **1962** 1047](https://fedlex.data.admin.ch/eli/oc/1962/1047_1082_1085); [BBl **1960** I 523](https://fedlex.data.admin.ch/eli/fga/1960/1_523_537_282)). Aufgehoben durch Anhang 2 Ziff. II 1 des BG vom 23. März 2001 über den Konsumkredit, mit Wirkung seit 1. Jan. 2003 ([AS **2002** 3846](https://fedlex.data.admin.ch/eli/oc/2002/593); [BBl **1999** III 3155](https://fedlex.data.admin.ch/eli/fga/1999/1_3155_2879_2697)).
 
 ###### Art. 227[^art_227-1]
 
@@ -2558,7 +2558,7 @@ Wird die eingetauschte Sache entwehrt oder wegen ihrer Mängel zurückgegeben, s
 <sup>3</sup> *...*[^art_240-2]
 
 [^art_240-1]: Fassung gemäss Anhang Ziff. 10 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 ([AS **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [BBl **2006** 7001](https://fedlex.data.admin.ch/eli/fga/2006/899)).
-[^art_240-2]: Aufgehoben durch Anhang Ziff. 10 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), mit Wirkung seit 1. Jan. 2013 ([AS **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [BBl **2006** 7001](https://fedlex.data.admin.ch/eli/fga/2006/899)).
+[^art_240-2]: Aufgehoben durch Anhang Ziff. 10 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), mit Wirkung seit 1. Jan. 2013 (AS **20****11** 725; [BBl **2006** 7001](https://fedlex.data.admin.ch/eli/fga/2006/899)).
 
 ##### II. Des Beschenkten
 
@@ -2674,7 +2674,7 @@ Bei der Schenkung von Hand zu Hand und bei vollzogenen Schenkungsversprechen kan
 
 Hat sich der Schenker zu wiederkehrenden Leistungen verpflichtet, so erlischt die Verbindlichkeit mit seinem Tode, sofern es nicht anders bestimmt ist.
 
-### Achter Titel:**[^achter_titel_die_miete-1]** Die Miete
+### Achter Titel:[^achter_titel_die_miete-1] Die Miete
 
 [^achter_titel_die_miete-1]: Fassung gemäss Ziff. I des BG vom 15. Dez. 1989, in Kraft seit 1. Juli 1990 ([AS **1990** 802](https://fedlex.data.admin.ch/eli/oc/1990/802_802_802); [BBl **1985** I 1389](https://fedlex.data.admin.ch/eli/fga/1985/1_1389_1369_1201)). Siehe auch Art. 5 der SchlB zu den Tit. VIII und VIII<sup>bis</sup> am Schluss des OR.
 
@@ -3421,7 +3421,7 @@ Legt der Erstreckungsentscheid oder die Erstreckungsvereinbarung nichts anderes 
 <sup>5</sup> Weist die zuständige Behörde ein Begehren des Mieters betreffend Anfechtung der Kündigung ab, so prüft sie von Amtes wegen, ob das Mietverhältnis erstreckt werden kann.[^art_273-3]
 
 [^art_273-1]: [SR **272**](https://fedlex.data.admin.ch/eli/cc/2010/262)
-[^art_273-2]: Fassung gemäss Anhang 1 Ziff. II 5 der Zivilprozessordnung vom 19. Dez. 2008, in Kraft seit 1. Jan. 2011 ([AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914)).
+[^art_273-2]: Fassung gemäss Anhang 1 Ziff. II 5 der Zivilprozessordnung vom 19. Dez. 2008, in Kraft seit 1. Jan. 2011 ([AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); BBl **2****006** 7221).
 [^art_273-3]: Fassung gemäss Anhang 1 Ziff. II 5 der Zivilprozessordnung vom 19. Dez. 2008, in Kraft seit 1. Jan. 2011 ([AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 
 ##### D. Wohnung der Familie
@@ -3458,7 +3458,7 @@ Legt der Erstreckungsentscheid oder die Erstreckungsvereinbarung nichts anderes 
 
 [^art_274-1]: Aufgehoben durch Anhang 1 Ziff. II 5 der Zivilprozessordnung vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 ([AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 
-### Achter Titel<sup>bis</sup>:**[^achter_titelbis_die_pacht-1]** Die Pacht
+### Achter Titel<sup>bis</sup>:[^achter_titelbis_die_pacht-1] Die Pacht
 
 [^achter_titelbis_die_pacht-1]: Eingefügt durch Ziff. I des BG vom 15. Dez. 1989, in Kraft seit 1. Juli 1990 ([AS **1990** 802](https://fedlex.data.admin.ch/eli/oc/1990/802_802_802); [BBl **1985** I 1389](https://fedlex.data.admin.ch/eli/fga/1985/1_1389_1369_1201)). Siehe auch Art. 5 der SchlB zu den Tit. VIII und VIII<sup>bis</sup> am Schluss des OR.
 
@@ -3929,7 +3929,7 @@ Der Anspruch des Borgers auf Aushändigung und der Anspruch des Darleihers auf A
 
 Ein Darlehen, für dessen Rückzahlung weder ein bestimmter Termin noch eine Kündigungsfrist noch der Verfall auf beliebige Aufforderung hin vereinbart wurde, ist innerhalb sechs Wochen von der ersten Aufforderung an zurückzubezahlen.
 
-### Zehnter Titel:**[^zehnter_titel_der_arbeitsvertrag-1]** Der Arbeitsvertrag
+### Zehnter Titel:[^zehnter_titel_der_arbeitsvertrag-1] Der Arbeitsvertrag
 
 [^zehnter_titel_der_arbeitsvertrag-1]: Fassung gemäss Ziff. I des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 ([AS **1971** 1465](https://fedlex.data.admin.ch/eli/oc/1971/1465_1461_1461); [BBl **1967** II 241](https://fedlex.data.admin.ch/eli/fga/1967/2_241_249_177)). Siehe auch Art. 7 Schl- und UeB des X. Tit. am Schluss des OR.
 
@@ -4241,11 +4241,11 @@ Der Arbeitgeber darf Daten über den Arbeitnehmer nur bearbeiten, soweit sie des
 [^art_328b-1]: Eingefügt durch Anhang Ziff. 2 des BG vom 19. Juni 1992 über den Datenschutz, in Kraft seit 1. Juli 1993 ([AS **1993** 1945](https://fedlex.data.admin.ch/eli/oc/1993/1945_1945_1945); [BBl **1988** II 413](https://fedlex.data.admin.ch/eli/fga/1988/2_413_421_353)).
 [^art_328b-2]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
 
-###### VIII. Freizeit, Ferien, Urlaub für Jugendarbeit, Mutterschafts- und Vaterschaftsurlaub
+###### VIII. Freizeit, Ferien und Urlaub
 
 ###### 1. Freizeit[^1_freizeit-1]
 
-[^1_freizeit-1]: Fassung gemäss Anhang Ziff. 1 des BG vom 27. Sept. 2019, in Kraft seit 1. Jan. 2021 ([AS **2020** 4689](https://fedlex.data.admin.ch/eli/oc/2020/844); [BBl **2019** 3405](https://fedlex.data.admin.ch/eli/fga/2019/1215)[3851](https://fedlex.data.admin.ch/eli/fga/2019/1398)).
+[^1_freizeit-1]: Fassung gemäss Ziff. II 1 des BG vom 20. Dez. 2019 über die Verbesserung der Vereinbarkeit von Erwerbstätigkeit und Angehörigenbetreuung, in Kraft seit 1. Juli 2021 ([AS **2020** 4525](https://fedlex.data.admin.ch/eli/oc/2020/799); [BBl **2019** 4103](https://fedlex.data.admin.ch/eli/fga/2019/1504)).
 
 ###### Art. 329
 
@@ -4283,14 +4283,15 @@ Der Arbeitgeber darf Daten über den Arbeitnehmer nur bearbeiten, soweit sie des
 <sup>3</sup> Die Ferien dürfen vom Arbeitgeber auch nicht gekürzt werden, wenn:
 
 - a. eine Arbeitnehmerin wegen Schwangerschaft bis zu zwei Monate an der Arbeitsleistung verhindert ist;
-- b. eine Arbeitnehmerin einen Mutterschaftsurlaub nach Artikel 329*f* bezogen hat; oder
-- c. ein Arbeitnehmer einen Vaterschaftsurlaub nach Artikel 329*g* bezogen hat.[^art_329b-3]
+- b. eine Arbeitnehmerin einen Mutterschaftsurlaub nach Artikel 329*f* bezogen hat;
+- c. ein Arbeitnehmer einen Vaterschaftsurlaub nach Artikel 329*g* bezogen hat; oder
+- d. eine Arbeitnehmerin oder ein Arbeitnehmer einen Betreuungsurlaub nach Artikel 329*i* bezogen hat.[^art_329b-3]
 
 <sup>4</sup> Durch Normalarbeitsvertrag oder Gesamtarbeitsvertrag kann eine von den Absätzen 2 und 3 abweichende Regelung getroffen werden, wenn sie für den Arbeitnehmer im Ganzen mindestens gleichwertig ist.[^art_329b-4]
 
 [^art_329b-1]: Fassung gemäss Art. 117 des Arbeitslosenversicherungsgesetzes, in Kraft seit 1. Jan. 1984 ([AS **1982** 2184](https://fedlex.data.admin.ch/eli/oc/1982/2184_2184_2184), [**1983** 1204](https://fedlex.data.admin.ch/eli/oc/1983/1204_1204_1204); [BBl **1980** III 489](https://fedlex.data.admin.ch/eli/fga/1980/3_489_485_469)).
 [^art_329b-2]: Fassung gemäss Art. 13 des JFG vom 6. Okt. 1989, in Kraft seit 1. Jan. 1991 ([AS **1990** 2007](https://fedlex.data.admin.ch/eli/oc/1990/2007_2007_2007); [BBl **1988** I 825](https://fedlex.data.admin.ch/eli/fga/1988/1_825_777_641)).
-[^art_329b-3]: Fassung gemäss Anhang Ziff. 1 des BG vom 27. Sept. 2019, in Kraft seit 1. Jan. 2021 ([AS **2020** 4689](https://fedlex.data.admin.ch/eli/oc/2020/844); [BBl **2019** 3405](https://fedlex.data.admin.ch/eli/fga/2019/1215)[3851](https://fedlex.data.admin.ch/eli/fga/2019/1398)).
+[^art_329b-3]: Fassung gemäss Ziff. II 1 des BG vom 20. Dez. 2019 über die Verbesserung der Vereinbarkeit von Erwerbstätigkeit und Angehörigenbetreuung, in Kraft seit 1. Juli 2021 ([AS **2020** 4525](https://fedlex.data.admin.ch/eli/oc/2020/799); [BBl **2019** 4103](https://fedlex.data.admin.ch/eli/fga/2019/1504)).
 [^art_329b-4]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1983, in Kraft seit 1. Juli 1984 ([AS **1984** 580](https://fedlex.data.admin.ch/eli/oc/1984/580_580_580); [BBl **1982** III 201](https://fedlex.data.admin.ch/eli/fga/1982/3_201_177_161)).
 
 ###### c. Zusammenhang und Zeitpunkt
@@ -4331,9 +4332,12 @@ Der Arbeitgeber darf Daten über den Arbeitnehmer nur bearbeiten, soweit sie des
 
 ###### Art. 329*f*[^art_329f-1]
 
-Nach der Niederkunft hat die Arbeitnehmerin Anspruch auf einen Mutterschaftsurlaub von mindestens 14 Wochen.
+<sup>1</sup> Nach der Niederkunft hat die Arbeitnehmerin Anspruch auf einen Mutterschaftsurlaub von mindestens 14 Wochen.
+
+<sup>2</sup> Bei Hospitalisierung des Neugeborenen verlängert sich der Mutterschaftsurlaub um die verlängerte Dauer der Ausrichtung der Mutterschaftsentschädigung.[^art_329f-2]
 
 [^art_329f-1]: Eingefügt durch Anhang Ziff. 1 des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2005 ([AS **2005** 1429](https://fedlex.data.admin.ch/eli/oc/2005/217); [BBl **2002** 7522](https://fedlex.data.admin.ch/eli/fga/2002/1197), [**2003** 1112](https://fedlex.data.admin.ch/eli/fga/2003/169)[2923](https://fedlex.data.admin.ch/eli/fga/2003/381)).
+[^art_329f-2]: Eingefügt durch Ziff. II des BG vom 18. Dez. 2020, in Kraft seit 1. Juli 2021 ([AS **2021** 288](https://fedlex.data.admin.ch/eli/oc/2021/288); [BBl **2019** 141](https://fedlex.data.admin.ch/eli/fga/2019/9)).
 
 ###### 5. Vaterschaftsurlaub
 
@@ -4354,6 +4358,23 @@ Nach der Niederkunft hat die Arbeitnehmerin Anspruch auf einen Mutterschaftsurla
 Die Arbeitnehmerin oder der Arbeitnehmer hat Anspruch auf bezahlten Urlaub für die Zeit, die zur Betreuung eines Familienmitglieds, der Lebenspartnerin oder des Lebenspartners mit gesundheitlicher Beeinträchtigung notwendig ist; der Urlaub beträgt jedoch höchstens drei Tage pro Ereignis und höchstens zehn Tage pro Jahr.
 
 [^art_329h-1]: Eingefügt durch Ziff. II 1 des BG vom 20. Dez. 2019 über die Verbesserung der Vereinbarkeit von Erwerbstätigkeit und Angehörigenbetreuung, in Kraft seit 1. Jan. 2021 ([AS **2020** 4525](https://fedlex.data.admin.ch/eli/oc/2020/799); [BBl **2019** 4103](https://fedlex.data.admin.ch/eli/fga/2019/1504)).
+
+###### 7. Urlaub für die Betreuung eines wegen Krankheit oder Unfall gesundheitlich schwer beeinträchtigten Kindes
+
+###### Art. 329*i*[^art_329i-1]
+
+<sup>1</sup> Hat die Arbeitnehmerin oder der Arbeitnehmer Anspruch auf eine Betreuungsentschädigung nach den Artikeln 16*n*–16*s* EOG[^art_329i-2], weil ihr oder sein Kind wegen Krankheit oder Unfall gesundheitlich schwer beeinträchtigt ist, so hat sie oder er Anspruch auf einen Betreuungsurlaub von höchstens 14 Wochen.
+
+<sup>2</sup> Der Betreuungsurlaub ist innerhalb einer Rahmenfrist von 18 Monaten zu beziehen. Die Rahmenfrist beginnt mit dem Tag, für den das erste Taggeld bezogen wird.
+
+<sup>3</sup> Sind beide Eltern Arbeitnehmende, so hat jeder Elternteil Anspruch auf einen Betreuungsurlaub von höchstens sieben Wochen. Sie können eine abweichende Aufteilung des Urlaubs wählen.
+
+<sup>4</sup> Der Urlaub kann am Stück oder tageweise bezogen werden.
+
+<sup>5</sup> Der Arbeitgeber ist über die Modalitäten des Urlaubsbezugs sowie über Änderungen unverzüglich zu informieren.
+
+[^art_329i-1]: Eingefügt durch Ziff. II 1 des BG vom 20. Dez. 2019 über die Verbesserung der Vereinbarkeit von Erwerbstätigkeit und Angehörigenbetreuung, in Kraft seit 1. Juli 2021 ([AS **2020** 4525](https://fedlex.data.admin.ch/eli/oc/2020/799); [BBl **2019** 4103](https://fedlex.data.admin.ch/eli/fga/2019/1504)).
+[^art_329i-2]: [SR **834.1**](https://fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050)
 
 ###### IX. Übrige Pflichten
 
@@ -4414,7 +4435,7 @@ Die Arbeitnehmerin oder der Arbeitnehmer hat Anspruch auf bezahlten Urlaub für 
 [^art_331-1]: Ausdruck gemäss Anhang Ziff. 2 des Freizügigkeitsgesetzes vom 17. Dez. 1993, in Kraft seit 1. Jan. 1995 ([AS **1994** 2386](https://fedlex.data.admin.ch/eli/oc/1994/2386_2386_2386); [BBl **1992** III 533](https://fedlex.data.admin.ch/eli/fga/1992/3_533_529_477)).
 [^art_331-2]: Fassung gemäss Anhang Ziff. 2 des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft seit 1. Jan. 2005 ([AS **2004** 1677](https://fedlex.data.admin.ch/eli/oc/2004/207)1700; [BBl **2000** 2637](https://fedlex.data.admin.ch/eli/fga/2000/555)).
 [^art_331-3]: Ausdruck gemäss Anhang Ziff. 2 des Freizügigkeitsgesetzes vom 17. Dez. 1993, in Kraft seit 1. Jan. 1995 ([AS **1994** 2386](https://fedlex.data.admin.ch/eli/oc/1994/2386_2386_2386); [BBl **1992** III 533](https://fedlex.data.admin.ch/eli/fga/1992/3_533_529_477)).
-[^art_331-4]: Eingefügt durch Ziff. II 2 des BG vom 18. Dez. 1998, in Kraft seit 1. Mai 1999 ([AS **1999** 1384](https://fedlex.data.admin.ch/eli/oc/1999/199); BBl **1998** 5569).
+[^art_331-4]: Eingefügt durch Ziff. II 2 des BG vom 18. Dez. 1998, in Kraft seit 1. Mai 1999 ([AS **1999** 1384](https://fedlex.data.admin.ch/eli/oc/1999/199); [BBl **1998** V 5569](https://fedlex.data.admin.ch/eli/fga/1998/5_5569__)).
 
 ###### II. Beginn und Ende des Vorsorgeschutzes
 
@@ -4807,6 +4828,8 @@ Die Bestimmungen über den Sozialplan (Art. 335*h*–335*j*) gelten nicht bei Ma
 - a.[^art_336c-2] während die andere Partei schweizerischen obligatorischen Militär- oder Schutzdienst oder schweizerischen Zivildienst leistet, sowie, sofern die Dienstleistung mehr als elf[^art_336c-3] Tage dauert, während vier Wochen vorher und nachher;
 - b. während der Arbeitnehmer ohne eigenes Verschulden durch Krankheit oder durch Unfall ganz oder teilweise an der Arbeitsleistung verhindert ist, und zwar im ersten Dienstjahr während 30 Tagen, ab zweitem bis und mit fünftem Dienstjahr während 90 Tagen und ab sechstem Dienstjahr während 180 Tagen;
 - c. während der Schwangerschaft und in den 16 Wochen nach der Niederkunft einer Arbeitnehmerin;
+- c<sup>bis</sup>.[^art_336c-4] vor dem Ende des verlängerten Mutterschaftsurlaubs nach Artikel 329*f* Absatz 2;
+- c<sup>ter</sup>.[^art_336c-5] solange der Anspruch auf Betreuungsurlaub nach Artikel 329*i* besteht, längstens aber während sechs Monaten ab dem Tag, an dem die Rahmenfrist zu laufen beginnt;
 - d. während der Arbeitnehmer mit Zustimmung des Arbeitgebers an einer von der zuständigen Bundesbehörde angeordneten Dienstleistung für eine Hilfsaktion im Ausland teilnimmt.
 
 <sup>2</sup> Die Kündigung, die während einer der in Absatz 1 festgesetzten Sperrfristen erklärt wird, ist nichtig; ist dagegen die Kündigung vor Beginn einer solchen Frist erfolgt, aber die Kündigungsfrist bis dahin noch nicht abgelaufen, so wird deren Ablauf unterbrochen und erst nach Beendigung der Sperrfrist fortgesetzt.
@@ -4816,6 +4839,8 @@ Die Bestimmungen über den Sozialplan (Art. 335*h*–335*j*) gelten nicht bei Ma
 [^art_336c-1]: Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989 ([AS **1988** 1472](https://fedlex.data.admin.ch/eli/oc/1988/1472_1472_1472); [BBl **1984** II 551](https://fedlex.data.admin.ch/eli/fga/1984/2_551_574_494)).
 [^art_336c-2]: Fassung gemäss Anhang Ziff. 3 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Okt. 1996 ([AS **1996** 1445](https://fedlex.data.admin.ch/eli/oc/1996/1445_1445_1445); [BBl **1994** III 1609](https://fedlex.data.admin.ch/eli/fga/1994/3_1609_1579_1445)).
 [^art_336c-3]: Berichtigt von der Redaktionskommission der BVers (Art. 33 GVG – [AS **1974** 1051](https://fedlex.data.admin.ch/eli/oc/1974/1051_1051_1051)).
+[^art_336c-4]: Eingefügt durch Ziff. II des BG vom 18. Dez. 2020, in Kraft seit 1. Juli 2021 ([AS **2021** 288](https://fedlex.data.admin.ch/eli/oc/2021/288); [BBl **2019** 141](https://fedlex.data.admin.ch/eli/fga/2019/9)).
+[^art_336c-5]: Ursprünglich: Bst. c<sup>bis</sup>. Eingefügt durch Ziff. II 1 des BG vom 20. Dez. 2019 über die Verbesserung der Vereinbarkeit von Erwerbstätigkeit und Angehörigenbetreuung, in Kraft seit 1. Juli 2021 ([AS **2020** 4525](https://fedlex.data.admin.ch/eli/oc/2020/799); [BBl **2019** 4103](https://fedlex.data.admin.ch/eli/fga/2019/1504)).
 
 ###### b. durch den Arbeitnehmer
 
@@ -5017,7 +5042,7 @@ Wird der Arbeitgeber zahlungsunfähig, so kann der Arbeitnehmer das Arbeitsverh�
 
 <sup>2</sup> Wird durch Vorschriften des Bundes oder der Kantone über die Arbeit und die Berufsbildung dem Arbeitgeber oder dem Arbeitnehmer eine öffentlich-rechtliche Verpflichtung auferlegt, so steht der andern Vertragspartei ein zivilrechtlicher Anspruch auf Erfüllung zu, wenn die Verpflichtung Inhalt des Einzelarbeitsvertrages sein könnte.
 
-[^art_342-1]: Fassung gemäss Ziff. II 2 des BG vom 18. Dez. 1998, in Kraft seit 1. Mai 1999 ([AS **1999** 1384](https://fedlex.data.admin.ch/eli/oc/1999/199); BBl **1998** 5569).
+[^art_342-1]: Fassung gemäss Ziff. II 2 des BG vom 18. Dez. 1998, in Kraft seit 1. Mai 1999 ([AS **1999** 1384](https://fedlex.data.admin.ch/eli/oc/1999/199); [BBl **1998** V 5569](https://fedlex.data.admin.ch/eli/fga/1998/5_5569__)).
 
 ###### Art. 343[^art_343-1]
 
@@ -5025,7 +5050,7 @@ Wird der Arbeitgeber zahlungsunfähig, so kann der Arbeitnehmer das Arbeitsverh�
 
 #### Zweiter Abschnitt: Besondere Einzelarbeitsverträge
 
-##### A.**[^a_der_lehrvertrag-1]** Der Lehrvertrag
+##### A.[^a_der_lehrvertrag-1] Der Lehrvertrag
 
 [^a_der_lehrvertrag-1]: Fassung gemäss Anhang Ziff. II 3 des Berufsbildungsgesetzes vom 13. Dez. 2002, in Kraft seit 1. Jan. 2004 ([AS **2003** 4557](https://fedlex.data.admin.ch/eli/oc/2003/674); [BBl **2000** 5686](https://fedlex.data.admin.ch/eli/fga/2000/1232)).
 
@@ -5522,6 +5547,7 @@ Erlässt ein Kanton in Anwendung von Artikel 360*a* einen Normalarbeitsvertrag, 
 | Artikel 331: | Absätze 1 und 2 (Zuwendungen für die Personalfürsorge) |
 | Artikel 331*b:* | (Abtretung und Verpfändung von Forderungen auf Vorsorgeleistungen)[^art_361-1] |
 | *...*[^art_361-2] |  |
+|  |  |
 | Artikel 334: | Absatz 3 (Kündigung beim langjährigen Arbeitsverhältnis) |
 | Artikel 335: | (Kündigung des Arbeitsverhältnisses) |
 | Artikel 335*k*: | (Sozialplan während eines Konkurs- oder eines Nachlassverfahrens)[^art_361-3] |
@@ -5540,8 +5566,6 @@ Erlässt ein Kanton in Anwendung von Artikel 360*a* einen Normalarbeitsvertrag, 
 | Artikel 346: | (Vorzeitige Auflösung des Lehrvertrages) |
 | Artikel 349*c*: | Absatz 3 (Verhinderung an der Reisetätigkeit) |
 | Artikel 350: | (Besondere Kündigung) |
-|  |  |
-|  |  |
 | Artikel 350*a*: | Absatz 2 (Rückgabepflichten).[^art_361-5] |
 
 <sup>2</sup> Abreden sowie Bestimmungen von Normalarbeitsverträgen und Gesamtarbeitsverträgen, die von den vorstehend angeführten Vorschriften zuungunsten des Arbeitgebers oder des Arbeitnehmers abweichen, sind nichtig.
@@ -5549,7 +5573,7 @@ Erlässt ein Kanton in Anwendung von Artikel 360*a* einen Normalarbeitsvertrag, 
 [^art_361-1]: Eingefügt durch Anhang Ziff. 2 des Freizügigkeitsgesetzes vom 17. Dez. 1993, in Kraft seit 1. Jan. 1995 ([AS **1994** 2386](https://fedlex.data.admin.ch/eli/oc/1994/2386_2386_2386); [BBl **1992** III 533](https://fedlex.data.admin.ch/eli/fga/1992/3_533_529_477)).
 [^art_361-2]: Aufgehoben durch Anhang Ziff. 2 des Freizügigkeitsgesetzes vom 17. Dez. 1993, mit Wirkung seit 1. Jan. 1995 ([AS **1994** 2386](https://fedlex.data.admin.ch/eli/oc/1994/2386_2386_2386); [BBl **1992** III 533](https://fedlex.data.admin.ch/eli/fga/1992/3_533_529_477)).
 [^art_361-3]: Eingefügt durch Anhang des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 ([AS **2013** 4111](https://fedlex.data.admin.ch/eli/oc/2013/757); [BBl **2010** 6455](https://fedlex.data.admin.ch/eli/fga/2010/1144)).
-[^art_361-4]: Aufgehoben durch Anhang Ziff. 5 des Gerichtsstandsgesetzes vom 24. März 2000, mit Wirkung seit 1. Jan. 2001 ([AS **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); BBl **1999** 2829).
+[^art_361-4]: Aufgehoben durch Anhang Ziff. 5 des Gerichtsstandsgesetzes vom 24. März 2000, mit Wirkung seit 1. Jan. 2001 ([AS **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); [BBl **1999** III 2829](https://fedlex.data.admin.ch/eli/fga/1999/1_2829_2591_2427)).
 [^art_361-5]: Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989 ([AS **1988** 1472](https://fedlex.data.admin.ch/eli/oc/1988/1472_1472_1472); [BBl **1984** II 551](https://fedlex.data.admin.ch/eli/fga/1984/2_551_574_494)).
 
 ##### B. Unabänderlichkeit zuungunsten des Arbeitnehmers
@@ -5584,16 +5608,17 @@ Erlässt ein Kanton in Anwendung von Artikel 360*a* einen Normalarbeitsvertrag, 
 | Artikel 329*f*: | (Mutterschaftsurlaub)[^art_362-4] |
 | Artikel 329*g*: | (Vaterschaftsurlaub)[^art_362-5] |
 | Artikel 329*h*: | (Urlaub für die Betreuung von Angehörigen)[^art_362-6] |
+| Artikel 329*i*: | (Urlaub für die Betreuung eines wegen Krankheit oder Unfall gesundheitlich schwer beeinträchtigten Kindes)[^art_362-7] |
 | Artikel 330: | Absätze 1, 3 und 4 (Kaution) |
 | Artikel 330*a*: | (Zeugnis) |
 | Artikel 331: | Absätze 3 und 4 (Beitragsleistung und Auskunftspflicht bei Personalfürsorge) |
-| Artikel 331*a*: | (Beginn und Ende des Vorsorgeschutzes)[^art_362-7] |
-| *...*[^art_362-8] |  |
+| Artikel 331*a*: | (Beginn und Ende des Vorsorgeschutzes)[^art_362-8] |
+| *...*[^art_362-9] |  |
 | Artikel 332: | Absatz 4 (Vergütung bei Erfindungen) |
 | Artikel 333: | Absatz 3 (Haftung bei Übergang des Arbeitsverhältnisses) |
-| Artikel 335*c*: | Absatz 3 (Kündigungsfristen)[^art_362-9] |
-| Artikel 335*i*: | (Verhandlungspflicht zwecks Abschlusses eines <br>Sozialplans)[^art_362-10] |
-| Artikel 335*j*: | (Aufstellung des Sozialplans durch ein Schiedsgericht)[^art_362-11] |
+| Artikel 335*c*: | Absatz 3 (Kündigungsfristen)[^art_362-10] |
+| Artikel 335*i*: | (Verhandlungspflicht zwecks Abschlusses eines <br>Sozialplans)[^art_362-11] |
+| Artikel 335*j*: | (Aufstellung des Sozialplans durch ein Schiedsgericht)[^art_362-12] |
 | Artikel 336: | Absatz 2 (Missbräuchliche Kündigung durch den Arbeitgeber) |
 | Artikel 336*c*: | (Kündigung zur Unzeit durch den Arbeitgeber) |
 | Artikel 337*a*: | (Fristlose Auflösung wegen Lohngefährdung) |
@@ -5606,7 +5631,7 @@ Erlässt ein Kanton in Anwendung von Artikel 360*a* einen Normalarbeitsvertrag, 
 | Artikel 340*a*: | Absatz 1 (Beschränkung des Konkurrenzverbotes) |
 | Artikel 340*c*: | (Wegfall des Konkurrenzverbotes) |
 | Artikel 341: | Absatz 1 (Unverzichtbarkeit) |
-| Artikel 345*a*: | (Pflichten des Lehrmeisters[^art_362-12]) |
+| Artikel 345*a*: | (Pflichten des Lehrmeisters[^art_362-13]) |
 | Artikel 346*a*: | (Lehrzeugnis) |
 | Artikel 349*a*: | Absatz 1 (Lohn des Handelsreisenden) |
 | Artikel 349*b*: | Absatz 3 (Ausrichtung der Provision) |
@@ -5616,7 +5641,7 @@ Erlässt ein Kanton in Anwendung von Artikel 360*a* einen Normalarbeitsvertrag, 
 | Artikel 352*a*: | Absatz 3 (Haftung des Heimarbeitnehmers) |
 | Artikel 353: | (Abnahme des Arbeitserzeugnisses) |
 | Artikel 353*a*: | (Ausrichtung des Lohnes) |
-| Artikel 353*b*: | Absatz 1 (Lohn bei Verhinderung an der Arbeitsleistung).[^art_362-13] |
+| Artikel 353*b*: | Absatz 1 (Lohn bei Verhinderung an der Arbeitsleistung).[^art_362-14] |
 
 <sup>2</sup> Abreden sowie Bestimmungen von Normalarbeitsverträgen und Gesamtarbeitsverträgen, die von den vorstehend angeführten Vorschriften zuungunsten des Arbeitnehmers abweichen, sind nichtig.
 
@@ -5626,13 +5651,14 @@ Erlässt ein Kanton in Anwendung von Artikel 360*a* einen Normalarbeitsvertrag, 
 [^art_362-4]: Eingefügt durch Anhang Ziff. 1 des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2005 ([AS **2005** 1429](https://fedlex.data.admin.ch/eli/oc/2005/217); [BBl **2002** 7522](https://fedlex.data.admin.ch/eli/fga/2002/1197), [**2003** 1112](https://fedlex.data.admin.ch/eli/fga/2003/169)[2923](https://fedlex.data.admin.ch/eli/fga/2003/381)).
 [^art_362-5]: Eingefügt durch Ziff. II 1 des BG vom 20. Dez. 2019 über die Verbesserung der Vereinbarkeit von Erwerbstätigkeit und Angehörigenbetreuung, in Kraft seit 1. Jan. 2021 ([AS **2020** 4525](https://fedlex.data.admin.ch/eli/oc/2020/799); [BBl **2019** 4103](https://fedlex.data.admin.ch/eli/fga/2019/1504)).
 [^art_362-6]: Eingefügt durch Ziff. II 1 des BG vom 20. Dez. 2019 über die Verbesserung der Vereinbarkeit von Erwerbstätigkeit und Angehörigenbetreuung, in Kraft seit 1. Jan. 2021 ([AS **2020** 4525](https://fedlex.data.admin.ch/eli/oc/2020/799); [BBl **2019** 4103](https://fedlex.data.admin.ch/eli/fga/2019/1504)).
-[^art_362-7]: Fassung gemäss Anhang Ziff. 2 des Freizügigkeitsgesetzes vom 17. Dez. 1993, in Kraft seit 1. Jan. 1995 ([AS **1994** 2386](https://fedlex.data.admin.ch/eli/oc/1994/2386_2386_2386); [BBl **1992** III 533](https://fedlex.data.admin.ch/eli/fga/1992/3_533_529_477)).
-[^art_362-8]: Aufgehoben durch Anhang Ziff. 2 des Freizügigkeitsgesetzes vom 17. Dez. 1993, mit Wirkung seit 1. Jan. 1995 ([AS **1994** 2386](https://fedlex.data.admin.ch/eli/oc/1994/2386_2386_2386); [BBl **1992** III 533](https://fedlex.data.admin.ch/eli/fga/1992/3_533_529_477)).
-[^art_362-9]: Eingefügt durch Ziff. II 1 des BG vom 20. Dez. 2019 über die Verbesserung der Vereinbarkeit von Erwerbstätigkeit und Angehörigenbetreuung, in Kraft seit 1. Jan. 2021 ([AS **2020** 4525](https://fedlex.data.admin.ch/eli/oc/2020/799); [BBl **2019** 4103](https://fedlex.data.admin.ch/eli/fga/2019/1504)).
-[^art_362-10]: Eingefügt durch Anhang des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 ([AS **2013** 4111](https://fedlex.data.admin.ch/eli/oc/2013/757); [BBl **2010** 6455](https://fedlex.data.admin.ch/eli/fga/2010/1144)).
+[^art_362-7]: Eingefügt durch Ziff. II 1 des BG vom 20. Dez. 2019 über die Verbesserung der Vereinbarkeit von Erwerbstätigkeit und Angehörigenbetreuung, in Kraft seit 1. Juli 2021 ([AS **2020** 4525](https://fedlex.data.admin.ch/eli/oc/2020/799); [BBl **2019** 4103](https://fedlex.data.admin.ch/eli/fga/2019/1504)).
+[^art_362-8]: Fassung gemäss Anhang Ziff. 2 des Freizügigkeitsgesetzes vom 17. Dez. 1993, in Kraft seit 1. Jan. 1995 ([AS **1994** 2386](https://fedlex.data.admin.ch/eli/oc/1994/2386_2386_2386); [BBl **1992** III 533](https://fedlex.data.admin.ch/eli/fga/1992/3_533_529_477)).
+[^art_362-9]: Aufgehoben durch Anhang Ziff. 2 des Freizügigkeitsgesetzes vom 17. Dez. 1993, mit Wirkung seit 1. Jan. 1995 ([AS **1994** 2386](https://fedlex.data.admin.ch/eli/oc/1994/2386_2386_2386); [BBl **1992** III 533](https://fedlex.data.admin.ch/eli/fga/1992/3_533_529_477)).
+[^art_362-10]: Eingefügt durch Ziff. II 1 des BG vom 20. Dez. 2019 über die Verbesserung der Vereinbarkeit von Erwerbstätigkeit und Angehörigenbetreuung, in Kraft seit 1. Jan. 2021 ([AS **2020** 4525](https://fedlex.data.admin.ch/eli/oc/2020/799); [BBl **2019** 4103](https://fedlex.data.admin.ch/eli/fga/2019/1504)).
 [^art_362-11]: Eingefügt durch Anhang des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 ([AS **2013** 4111](https://fedlex.data.admin.ch/eli/oc/2013/757); [BBl **2010** 6455](https://fedlex.data.admin.ch/eli/fga/2010/1144)).
-[^art_362-12]: Heute: des Arbeitgebers.
-[^art_362-13]: Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989 ([AS **1988** 1472](https://fedlex.data.admin.ch/eli/oc/1988/1472_1472_1472); [BBl **1984** II 551](https://fedlex.data.admin.ch/eli/fga/1984/2_551_574_494)).
+[^art_362-12]: Eingefügt durch Anhang des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 ([AS **2013** 4111](https://fedlex.data.admin.ch/eli/oc/2013/757); [BBl **2010** 6455](https://fedlex.data.admin.ch/eli/fga/2010/1144)).
+[^art_362-13]: Heute: des Arbeitgebers.
+[^art_362-14]: Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989 ([AS **1988** 1472](https://fedlex.data.admin.ch/eli/oc/1988/1472_1472_1472); [BBl **1984** II 551](https://fedlex.data.admin.ch/eli/fga/1984/2_551_574_494)).
 
 ### Elfter Titel: Der Werkvertrag
 
@@ -5988,7 +6014,7 @@ Wird der Auftraggeber voraussichtlich dauernd urteilsunfähig, so muss der Beauf
 
 <sup>3</sup> Er hat das Geschäft persönlich zu besorgen, ausgenommen, wenn er zur Übertragung an einen Dritten ermächtigt oder durch die Umstände genötigt ist, oder wenn eine Vertretung übungsgemäss als zulässig betrachtet wird.
 
-[^art_398-1]: Fassung gemäss Ziff. II Art. 1 Ziff. 7 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 ([AS **1971** 1465](https://fedlex.data.admin.ch/eli/oc/1971/1465_1461_1461); [BBl **1967** II 241](https://fedlex.data.admin.ch/eli/fga/1967/2_241_249_177)). Siehe auch die Schl- und UeB des X. Tit.
+[^art_398-1]: Fassung gemäss Ziff. II Art. 1 Ziff. 7 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 ([AS **1971** 1465](https://fedlex.data.admin.ch/eli/oc/1971/1465_1461_1461); BBl **19****67** II 241). Siehe auch die Schl- und UeB des X. Tit.
 
 ###### b. Bei Übertragung der Besorgung auf einen Dritten
 
@@ -6062,7 +6088,7 @@ Wird der Auftraggeber voraussichtlich dauernd urteilsunfähig, so muss der Beauf
 
 Aus den Geschäften, die der Beauftragte führt, bevor er von dem Erlöschen des Auftrages Kenntnis erhalten hat, wird der Auftraggeber oder dessen Erbe verpflichtet, wie wenn der Auftrag noch bestanden hätte.
 
-#### Erster Abschnitt<sup>bis</sup>:**[^erster_abschnittbis_auftrag_zur_ehe_oder-1]** Auftrag zur Ehe- oder zur Partnerschaftsvermittlung
+#### Erster Abschnitt<sup>bis</sup>:[^erster_abschnittbis_auftrag_zur_ehe_oder-1] Auftrag zur Ehe- oder zur Partnerschaftsvermittlung
 
 [^erster_abschnittbis_auftrag_zur_ehe_oder-1]: Eingefügt durch Anhang Ziff. 2 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 ([AS **1999** 1118](https://fedlex.data.admin.ch/eli/oc/1999/149); [BBl **1996** I 1](https://fedlex.data.admin.ch/eli/fga/1996/1_1_1_1)).
 
@@ -6243,7 +6269,7 @@ Ist für den Nachweis der Gelegenheit zum Abschluss oder für die Vermittlung ei
 
 Es bleibt den Kantonen vorbehalten, über die Verrichtungen der Börsenmäkler, Sensale und Stellenvermittler besondere Vorschriften aufzustellen.
 
-#### Vierter Abschnitt:**[^vierter_abschnitt_der_agenturvertrag-1]** Der Agenturvertrag
+#### Vierter Abschnitt:[^vierter_abschnitt_der_agenturvertrag-1] Der Agenturvertrag
 
 [^vierter_abschnitt_der_agenturvertrag-1]: Eingefügt durch Ziff. I des BG vom 4. Febr. 1949, in Kraft seit 1. Jan. 1950 (AS **1949** I 802; [BBl **1947** III 661](https://fedlex.data.admin.ch/eli/fga/1947/3_661_681_)). Siehe die SchlB zu diesem Abschn. (vierter Abschn. des XIII. Tit.) am Schluss des OR.
 
@@ -6257,7 +6283,7 @@ Es bleibt den Kantonen vorbehalten, über die Verrichtungen der Börsenmäkler, 
 
 <sup>2</sup> Auf Agenten, die als solche bloss im Nebenberuf tätig sind, finden die Vorschriften dieses Abschnittes insoweit Anwendung, als die Parteien nicht schriftlich etwas anderes vereinbart haben. Die Vorschriften über das Delcredere, das Konkurrenzverbot und die Auflösung des Vertrages aus wichtigen Gründen dürfen nicht zum Nachteil des Agenten wegbedungen werden.
 
-[^art_418a-1]: Fassung gemäss Ziff. II Art. 1 Ziff. 8 bzw. 9 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 ([AS **1971** 1465](https://fedlex.data.admin.ch/eli/oc/1971/1465_1461_1461); [BBl **1967** II 241](https://fedlex.data.admin.ch/eli/fga/1967/2_241_249_177)). Siehe auch die Schl- und UeB des X. Tit.
+[^art_418a-1]: Fassung gemäss Ziff. II Art. 1 Ziff. 8 bzw. 9 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (AS **1****971** 1465; [BBl **1967** II 241](https://fedlex.data.admin.ch/eli/fga/1967/2_241_249_177)). Siehe auch die Schl- und UeB des X. Tit.
 
 ###### II. Anwendbares Recht
 
@@ -7114,7 +7140,7 @@ Haben mehrere eine Sache, deren Rechtsverhältnisse streitig oder unklar sind, z
 
 <sup>2</sup> Die Bestimmungen über das Retentionsrecht des Vermieters finden entsprechende Anwendung.
 
-### Zwanzigster Titel:**[^zwanzigster_titel_die_bürgschaft-1]** Die Bürgschaft
+### Zwanzigster Titel:[^zwanzigster_titel_die_bürgschaft-1] Die Bürgschaft
 
 [^zwanzigster_titel_die_bürgschaft-1]: Fassung gemäss Ziff. I des BG vom 10. Dez. 1941, in Kraft seit 1. Juli 1942 ([AS **58** 279](https://fedlex.data.admin.ch/eli/oc/58/279_279_303)[644](https://fedlex.data.admin.ch/eli/oc/58/644_646_748); [BBl **1939** II 841](https://fedlex.data.admin.ch/eli/fga/1939/2_841_857_149)). Die UeB zu diesem Tit. siehe am Schluss des OR.
 
@@ -7473,7 +7499,7 @@ Der Leibrentenvertrag bedarf zu seiner Gültigkeit der schriftlichen Form.
 
 Die Bestimmungen dieses Gesetzes über den Leibrentenvertrag finden keine Anwendung auf Leibrentenverträge, die unter dem Bundesgesetz vom 2. April 1908[^art_520-1] über den Versicherungsvertrag stehen, vorbehältlich der Vorschrift betreffend die Entziehbarkeit des Rentenanspruchs.
 
-[^art_520-1]: [SR **221.229.1**](https://fedlex.data.admin.ch/eli/cc/24/719_735_717)
+[^art_520-1]: SR **221****.****229.1**
 
 #### B. Verpfründung
 
@@ -7782,7 +7808,7 @@ Kein Gesellschafter darf zu seinem besonderen Vorteile Geschäfte betreiben, dur
 
 An den Verbindlichkeiten gegenüber Dritten wird durch die Auflösung der Gesellschaft nichts geändert.
 
-## Dritte Abteilung:**[^dritte_abteilung_die_handelsgesellschaft-1]** Die Handelsgesellschaften und die Genossenschaft
+## Dritte Abteilung:[^dritte_abteilung_die_handelsgesellschaft-1] Die Handelsgesellschaften und die Genossenschaft
 
 [^dritte_abteilung_die_handelsgesellschaft-1]: Fassung gemäss BG vom 18. Dez. 1936, in Kraft seit 1. Juli 1937 ([AS **53** 185](https://fedlex.data.admin.ch/eli/oc/53/185_185_189); [BBl **1928** I 205](https://fedlex.data.admin.ch/eli/fga/1928/1_205_233_253), [**1932** I 217](https://fedlex.data.admin.ch/eli/fga/1932/1_217__)). Siehe die Schl- und UeB zu den Tit. XXIV–XXXIII am Schluss des OR.
 
@@ -8382,7 +8408,7 @@ Im Konkurse des Kommanditärs haben weder die Gesellschaftsgläubiger noch die G
 
 [^art_619-1]: Fassung des zweiten Satzes gemäss Anhang Ziff. 10 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 ([AS **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [BBl **2006** 7001](https://fedlex.data.admin.ch/eli/fga/2006/899)).
 
-### Sechsundzwanzigster Titel:**[^sechsundzwanzigster_titel_die_aktiengese-1]** Die Aktiengesellschaft
+### Sechsundzwanzigster Titel:[^sechsundzwanzigster_titel_die_aktiengese-1] Die Aktiengesellschaft
 
 [^sechsundzwanzigster_titel_die_aktiengese-1]: Siehe auch die SchlB. zu diesem Tit. am Ende des OR.
 
@@ -8902,7 +8928,7 @@ Der Verwaltungsrat gibt in einem schriftlichen Bericht Rechenschaft über:
 <sup>3</sup> Vorbehalten bleiben die Vorschriften des Bankengesetzes vom 8. November 1934[^art_653-2] über das Wandlungskapital.[^art_653-3]
 
 [^art_653-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 ([AS **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [BBl **1983** II 745](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
-[^art_653-2]: [SR **952.0**](https://fedlex.data.admin.ch/eli/cc/51/117_121_129)
+[^art_653-2]: SR **95****2.0**
 [^art_653-3]: Eingefügt durch Anhang Ziff. 1 des BG vom 30. Sept. 2011 (Stärkung der Stabilität im Finanzsektor), in Kraft seit 1. März 2012 ([AS **2012** 811](https://fedlex.data.admin.ch/eli/oc/2012/126); [BBl **2011** 4717](https://fedlex.data.admin.ch/eli/fga/2011/762)).
 
 ###### 2. Schranken
@@ -9199,7 +9225,7 @@ Die Statuten können den Partizipanten einen Anspruch auf einen Vertreter im Ver
 
 <sup>3</sup> Vorbehalten bleiben die in den Statuten für einzelne Kategorien von Aktien festgesetzten Vorrechte.
 
-[^art_660-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 ([AS **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [BBl **1983** II 745](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_660-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS **1****992** 733; [BBl **1983** II 745](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 
 ###### II. Berechnungsart
 
@@ -9566,7 +9592,7 @@ Gewinnanteile an Mitglieder des Verwaltungsrates dürfen nur dem Bilanzgewinn en
 
 <sup>3</sup> Lehnt die Gesellschaft das Gesuch um Zustimmung innert dreier Monate nach Erhalt nicht oder zu Unrecht ab, so gilt die Zustimmung als erteilt.
 
-[^art_685c-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 ([AS **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [BBl **1983** II 745](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_685c-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 ([AS **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); BBl **1****983** II 745).
 
 ###### 3. Börsenkotierte Namenaktien
 
@@ -9611,7 +9637,7 @@ Werden börsenkotierte Namenaktien börsenmässig verkauft, so meldet die Veräu
 
 Lehnt die Gesellschaft das Gesuch des Erwerbers um Anerkennung innert 20 Tagen nicht ab, so ist dieser als Aktionär anerkannt.
 
-[^art_685g-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 ([AS **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [BBl **1983** II 745](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_685g-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS **1****992** 733; [BBl **1983** II 745](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 
 ###### 4. Aktienbuch
 
@@ -9719,7 +9745,7 @@ Schlägt die Gesellschaft den Aktionären ein Mitglied ihrer Organe oder eine an
 
 <sup>3</sup> Als Depotvertreter gelten die dem Bankengesetz vom 8. November 1934[^art_689d-2] unterstellten Institute und die Finanzinstitute nach dem Finanzinstitutsgesetz vom 15. Juni 2018[^art_689d-3].[^art_689d-4]
 
-[^art_689d-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 ([AS **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [BBl **1983** II 745](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_689d-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS **1****992** 733; [BBl **1983** II 745](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 [^art_689d-2]: [SR **952.0**](https://fedlex.data.admin.ch/eli/cc/51/117_121_129)
 [^art_689d-3]: [SR **954.1**](https://fedlex.data.admin.ch/eli/cc/2018/801)
 [^art_689d-4]: Fassung gemäss Anhang Ziff. II 1 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 ([AS **2018** 5247](https://fedlex.data.admin.ch/eli/oc/2018/801), [**2019** 4631](https://fedlex.data.admin.ch/eli/oc/2019/762); [BBl **2015** 8901](https://fedlex.data.admin.ch/eli/fga/2015/2141)).
@@ -10282,7 +10308,7 @@ Jedes Mitglied des Verwaltungsrates kann unter Angabe der Gründe vom Präsident
 
 <sup>2</sup> Der Verwaltungsrat führt die Geschäfte der Gesellschaft, soweit er die Geschäftsführung nicht übertragen hat.
 
-[^art_716-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 ([AS **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [BBl **1983** II 745](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_716-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS **199****2** 733; [BBl **1983** II 745](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 
 ###### 2. Unübertragbare Aufgaben
 
@@ -10350,7 +10376,7 @@ Jedes Mitglied des Verwaltungsrates kann unter Angabe der Gründe vom Präsident
 
 <sup>2</sup> Eine Beschränkung dieser Vertretungsbefugnis hat gegenüber gutgläubigen Dritten keine Wirkung; ausgenommen sind die im Handelsregister eingetragenen Bestimmungen über die ausschliessliche Vertretung der Hauptniederlassung oder einer Zweigniederlassung oder über die gemeinsame Vertretung der Gesellschaft.
 
-[^art_718a-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 ([AS **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733), [BBl **1983** II 745](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_718a-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 ([AS **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733), BBl **1****983** II 745).
 
 ###### 3. Verträge zwischen der Gesellschaft und ihrem Vertreter
 
@@ -10414,7 +10440,7 @@ Die Gesellschaft haftet für den Schaden aus unerlaubten Handlungen, die eine zu
 
 [^art_725-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 ([AS **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [BBl **1983** II 745](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 [^art_725-2]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 ([AS **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [BBl **2002** 3148](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3969](https://fedlex.data.admin.ch/eli/fga/2004/680)).
-[^art_725-3]: Eingefügt durch Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 ([AS **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [BBl **2002** 3148](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3969](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^art_725-3]: Eingefügt durch Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 ([AS **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [BBl **2002** 3148](https://fedlex.data.admin.ch/eli/fga/2002/443), **20****04** 3969).
 
 ###### 2. Eröffnung oder Aufschub des Konkurses
 
@@ -10440,7 +10466,7 @@ Die Gesellschaft haftet für den Schaden aus unerlaubten Handlungen, die eine zu
 
 <sup>3</sup> Entschädigungsansprüche der Abberufenen oder in ihren Funktionen Eingestellten bleiben vorbehalten.
 
-##### C.**[^c_revisionsstelle-1]** Revisionsstelle
+##### C.[^c_revisionsstelle-1] Revisionsstelle
 
 [^c_revisionsstelle-1]: Fassung gemäss Ziff. I 1 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 ([AS **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [BBl **2002** 3148](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3969](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
@@ -10742,7 +10768,7 @@ Ist die Gesellschaft offensichtlich überschuldet und unterlässt der Verwaltung
 
 ##### C. Aufforderung an die Gläubiger[^c_aufforderung_an_die_gläubiger-1]
 
-[^c_aufforderung_an_die_gläubiger-1]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 ([AS **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [BBl **2002** 3148](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3969](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^c_aufforderung_an_die_gläubiger-1]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 ([AS **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [BBl **2002** 3148](https://fedlex.data.admin.ch/eli/fga/2002/443), **200****4** 3969).
 
 ###### Art. 733
 
@@ -11040,7 +11066,7 @@ Gründer, Mitglieder des Verwaltungsrates und alle Personen, die bei der Gründu
 
 ###### Art. 761[^art_761-1]
 
-[^art_761-1]: Aufgehoben durch Anhang Ziff. 5 des Gerichtsstandsgesetzes vom 24. März 2000, mit Wirkung seit seit 1. Jan. 2001 ([AS **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); BBl **1999** 2829).
+[^art_761-1]: Aufgehoben durch Anhang Ziff. 5 des Gerichtsstandsgesetzes vom 24. März 2000, mit Wirkung seit seit 1. Jan. 2001 ([AS **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); [BBl **1999** III 2829](https://fedlex.data.admin.ch/eli/fga/1999/1_2829_2591_2427)).
 
 #### Siebenter Abschnitt: Beteiligung von Körperschaften des öffentlichen Rechts
 
@@ -11145,7 +11171,7 @@ Beschlüsse der Generalversammlung über Umwandlung des Gesellschaftszweckes, Er
 
 <sup>2</sup> Macht einer von mehreren unbeschränkt haftenden Gesellschaftern von seinem Kündigungsrechte Gebrauch, so wird die Gesellschaft, sofern die Statuten es nicht anders bestimmen, von den übrigen fortgesetzt.
 
-### Achtundzwanzigster Titel:**[^achtundzwanzigster_titel_die_gesellschaf-1]** Die Gesellschaft mit beschränkter Haftung
+### Achtundzwanzigster Titel:[^achtundzwanzigster_titel_die_gesellschaf-1] Die Gesellschaft mit beschränkter Haftung
 
 [^achtundzwanzigster_titel_die_gesellschaf-1]: Fassung gemäss Ziff. I 2 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 ([AS **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [BBl **2002** 3148](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3969](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
@@ -13056,11 +13082,11 @@ Der Eintritt in einen Genossenschaftsverband darf für die Mitglieder der eintre
 [^art_926-1]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 ([AS **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [BBl **2002** 3148](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3969](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 [^art_926-2]: Fassung erster Satz gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 ([AS **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [BBl **2002** 3148](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3969](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
-## Vierte Abteilung:**[^vierte_abteilung_handelsregister_geschäf-1]** Handelsregister, Geschäftsfirmen und kaufmännische Buchführung
+## Vierte Abteilung:[^vierte_abteilung_handelsregister_geschäf-1] Handelsregister, Geschäftsfirmen und kaufmännische Buchführung
 
 [^vierte_abteilung_handelsregister_geschäf-1]: Fassung gemäss BG vom 18. Dez. 1936, in Kraft seit 1. Juli 1937 ([AS **53** 185](https://fedlex.data.admin.ch/eli/oc/53/185_185_189); [BBl **1928** I 205](https://fedlex.data.admin.ch/eli/fga/1928/1_205_233_253), [**1932** I 217](https://fedlex.data.admin.ch/eli/fga/1932/1_217__)). Siehe die Schl- und UeB zu den Tit. XXIV–XXXIII am Schluss des OR.
 
-### Dreissigster Titel:**[^dreissigster_titel_das_handelsregister-1]** Das Handelsregister
+### Dreissigster Titel:[^dreissigster_titel_das_handelsregister-1] Das Handelsregister
 
 [^dreissigster_titel_das_handelsregister-1]: Fassung gemäss Ziff. I 1 des BG vom 17. März 2017 (Handelsregisterrecht), in Kraft seit 1. Jan. 2021, Art. 928*b* und 928*c* in Kraft seit 1. April 2020 ([AS **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [BBl **2015** 3617](https://fedlex.data.admin.ch/eli/fga/2015/956)).
 
@@ -13189,7 +13215,7 @@ Die im Handelsregister eingetragenen Rechtseinheiten erhalten eine Unternehmens-
 
 <sup>3</sup> Machen weitere Betroffene ein Interesse an der Aufrechterhaltung des Eintrags geltend, so überweist das Handelsregisteramt die Angelegenheit dem Gericht zum Entscheid.
 
-###### 2. Bei fehlendem Rechtsdomizil von Einzel-unternehmen und Zweigniederlassungen
+###### 2. Bei fehlendem Rechtsdomizil von Einzelunternehmen und Zweigniederlassungen
 
 ###### Art. 934*a*
 
@@ -13448,7 +13474,7 @@ Die Eintragung einer Firma entbindet den Berechtigten nicht von der Einhaltung a
 
 <sup>2</sup> Wer durch den unbefugten Gebrauch einer Firma beeinträchtigt wird, kann auf Unterlassung der weitern Führung der Firma und bei Verschulden auf Schadenersatz klagen.
 
-### Zweiunddreissigster Titel:**[^zweiunddreissigster_titel_kaufmännische_-1]** Kaufmännische Buchführung und Rechnungslegung
+### Zweiunddreissigster Titel:[^zweiunddreissigster_titel_kaufmännische_-1] Kaufmännische Buchführung und Rechnungslegung
 
 [^zweiunddreissigster_titel_kaufmännische_-1]: Fassung gemäss Ziff. I 2 des BG vom 23. Dez. 2011 (Rechnungslegungsrecht), in Kraft seit 1. Jan. 2013 ([AS **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [BBl **2008** 1589](https://fedlex.data.admin.ch/eli/fga/2008/416)). Siehe auch die UeB dieser Änd. am Schluss des Textes.
 
@@ -13939,7 +13965,7 @@ Die Geldflussrechnung stellt die Veränderung der flüssigen Mittel aus der Gesc
 
 [^art_964-1]: Aufgehoben durch Ziff. I des BG vom 22. Dez. 1999, mit Wirkung seit 1. Juni 2002 ([AS **2002** 949](https://fedlex.data.admin.ch/eli/oc/2002/170); [BBl **1999** 5149](https://fedlex.data.admin.ch/eli/fga/1999/1_5149_4753_4457)).
 
-#### Sechster Abschnitt:**[^sechster_abschnitt_transparenz_bei_rohst-1]** Transparenz bei Rohstoffunternehmen
+#### Sechster Abschnitt:[^sechster_abschnitt_transparenz_bei_rohst-1] Transparenz bei Rohstoffunternehmen
 
 [^sechster_abschnitt_transparenz_bei_rohst-1]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020 (Aktienrecht), in Kraft seit 1. Jan. 2021 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)). Siehe auch Art. 7 der UeB dieser Änd. am Schluss des Textes.
 
@@ -14007,7 +14033,7 @@ Für die Führung und die Aufbewahrung des Berichts über Zahlungen an staatlich
 
 Der Bundesrat kann im Rahmen eines international abgestimmten Vorgehens festlegen, dass die Verpflichtungen nach den Artikeln 964*a*–964*e* auch auf Unternehmen Anwendung finden, die mit Rohstoffen handeln.
 
-## Fünfte Abteilung:**[^fünfte_abteilung_die_wertpapiere-1]** Die Wertpapiere
+## Fünfte Abteilung:[^fünfte_abteilung_die_wertpapiere-1] Die Wertpapiere
 
 [^fünfte_abteilung_die_wertpapiere-1]: Fassung gemäss BG vom 18. Dez. 1936, in Kraft seit 1. Juli 1937 ([AS **53** 185](https://fedlex.data.admin.ch/eli/oc/53/185_185_189); [BBl **1928** I 205](https://fedlex.data.admin.ch/eli/fga/1928/1_205_233_253), [**1932** I 217](https://fedlex.data.admin.ch/eli/fga/1932/1_217__)). Siehe die Schl- und UeB zu den Tit. XXIV-XXXIII am Schluss des OR.
 
@@ -14298,7 +14324,7 @@ Hat sich der Schuldner im Namenpapier das Recht vorbehalten, jedem Inhaber der U
 
 ###### 1. Begehren[^1_begehren-1]
 
-[^1_begehren-1]: Fassung gemäss Anhang Ziff. 5 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft seit 1. Jan. 2001 ([AS **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); BBl **1999** 2829).
+[^1_begehren-1]: Fassung gemäss Anhang Ziff. 5 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft seit 1. Jan. 2001 ([AS **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); [BBl **1999** III 2829](https://fedlex.data.admin.ch/eli/fga/1999/1_2829_2591_2427)).
 
 ###### Art. 981
 
@@ -14310,7 +14336,7 @@ Hat sich der Schuldner im Namenpapier das Recht vorbehalten, jedem Inhaber der U
 
 <sup>4</sup> Ist dem Inhaber eines mit Couponsbogen oder Bezugsschein versehenen Papiers bloss der Couponsbogen oder Bezugsschein abhanden gekommen, so genügt zur Begründung des Begehrens die Vorzeigung des Haupttitels.
 
-[^art_981-1]: Aufgehoben durch Anhang Ziff. 5 des Gerichtsstandsgesetzes vom 24. März 2000, mit Wirkung seit 1. Jan. 2001 ([AS **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); BBl **1999** 2829).
+[^art_981-1]: Aufgehoben durch Anhang Ziff. 5 des Gerichtsstandsgesetzes vom 24. März 2000, mit Wirkung seit 1. Jan. 2001 ([AS **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); [BBl **1999** III 2829](https://fedlex.data.admin.ch/eli/fga/1999/1_2829_2591_2427)).
 
 ###### 2. Zahlungsverbot
 
@@ -15208,7 +15234,7 @@ Die Verjährung wird durch Anhebung der Klage, durch Einreichung des Betreibungs
 
 <sup>2</sup> Der Richter ermächtigt mit dem Zahlungsverbot den Bezogenen, am Verfalltage den Wechselbetrag zu hinterlegen, und bestimmt den Ort der Hinterlegung.
 
-[^art_1072-1]: Fassung gemäss Anhang Ziff. 5 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft seit 1. Jan. 2001 ([AS **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); BBl **1999** 2829).
+[^art_1072-1]: Fassung gemäss Anhang Ziff. 5 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft seit 1. Jan. 2001 ([AS **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); [BBl **1999** III 2829](https://fedlex.data.admin.ch/eli/fga/1999/1_2829_2591_2427)).
 
 ###### 2. Bekannter Inhaber
 
@@ -15960,7 +15986,7 @@ Die Bestimmungen des Schuldbetreibungs- und Konkursgesetzes vom 11. April 1889[^
 
 <sup>3</sup> Die Bestimmungen des Schuldbetreibungs- und Konkursgesetzes vom 11. April 1889[^art_1151-1] betreffend die Wechselbetreibung finden auf das Zahlungsversprechen an Ordre keine Anwendung.
 
-[^art_1151-1]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_1151-1]: SR **28****1.1**
 
 ##### C. Andere indossierbare Papiere
 
@@ -16027,7 +16053,7 @@ Warenpapiere, die von einem Lagerhalter oder Frachtführer als Wertpapier ausges
 
 [^art_1156-1]: Aufgehoben durch Anhang Ziff. 1 des Finanzdienstleistungsgesetzes vom 15. Juni 2018, mit Wirkung seit 1. Jan. 2020 ([AS **2019** 4417](https://fedlex.data.admin.ch/eli/oc/2019/758); [BBl **2015** 8901](https://fedlex.data.admin.ch/eli/fga/2015/2141)).
 
-#### Zweiter Abschnitt:**[^zweiter_abschnitt_gläubigergemeinschaft_-1]** Gläubigergemeinschaft bei Anleihensobligationen
+#### Zweiter Abschnitt:[^zweiter_abschnitt_gläubigergemeinschaft_-1] Gläubigergemeinschaft bei Anleihensobligationen
 
 [^zweiter_abschnitt_gläubigergemeinschaft_-1]: Fassung gemäss Ziff. I des BG vom 1. April 1949, in Kraft seit 1. Jan. 1950 (AS **1949** I 791; [BBl **1947** III 869](https://fedlex.data.admin.ch/eli/fga/1947/3_869_905_)). Siehe die SchlB zu diesem Abschn. (zweiter Abschn. des XXXIV. Tit.) am Schluss des OR.
 
@@ -16327,7 +16353,7 @@ Beschlüsse im Sinne der Artikel 1180 und 1181, die das Gesetz oder vertragliche
 
 <sup>2</sup> Auf die pfandversicherten Anleihensgläubiger kommen, soweit eine über die Wirkungen des Nachlassverfahrens hinausgehende Einschränkung ihrer Gläubigerrechte stattfinden soll, die Bestimmungen über die Gläubigergemeinschaft zur Anwendung.
 
-[^art_1184-1]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_1184-1]: SR **281****.****1**
 
 ###### III. Anleihen von Eisenbahn- oder Schiffahrtsunternehmungen
 
@@ -16359,7 +16385,7 @@ II. Dieses Gesetz tritt mit dem 1. Januar 1912 in Kraft.
 
 Der Bundesrat ist beauftragt, auf Grundlage der Bestimmungen des Bundesgesetzes vom 17. Juni 1874[^übergangsbestimmungen_des_bundesgesetzes-3] betreffend die Volksabstimmung über Bundesgesetze und Bundesbeschlüsse die Bekanntmachung dieses Gesetzes zu veranstalten.
 
-## Schlussbestimmungen der Änderung vom 23. März 1962**[^schlussbestimmungen_der_änderung_vom_23_-1]**
+## Schlussbestimmungen der Änderung vom 23. März 1962[^schlussbestimmungen_der_änderung_vom_23_-1]
 
 [^übergangsbestimmungen_des_bundesgesetzes-1]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233).
 [^übergangsbestimmungen_des_bundesgesetzes-2]: Die Änderungen können unter [AS **27** 317](https://fedlex.data.admin.ch/eli/oc/27/317_321_377)konsultiert werden.
@@ -16398,7 +16424,7 @@ Der Bundesrat ist beauftragt, auf Grundlage der Bestimmungen des Bundesgesetzes 
 
 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
-## Übergangsbestimmungen der Änderung vom 16. Dezember 2005**[^übergangsbestimmungen_der_änderung_vom_1-1]**
+## Übergangsbestimmungen der Änderung vom 16. Dezember 2005[^übergangsbestimmungen_der_änderung_vom_1-1]
 
 [^übergangsbestimmungen_der_änderung_vom_1-1]: Eingefügt durch Ziff. III des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 ([AS **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [BBl **2002** 3148](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3969](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
@@ -16490,13 +16516,13 @@ Die Ausschliesslichkeit von Firmen, die vor dem Inkrafttreten dieses Gesetzes im
 
 [^art_11-1]: [AS **53** 185](https://fedlex.data.admin.ch/eli/oc/53/185_185_189)
 
-## Übergangsbestimmung zur Änderung vom 17. Juni 2011**[^übergangsbestimmung_zur_änderung_vom_17_-1]**
+## Übergangsbestimmung zur Änderung vom 17. Juni 2011[^übergangsbestimmung_zur_änderung_vom_17_-1]
 
 [^übergangsbestimmung_zur_änderung_vom_17_-1]: [AS **2011** 5863](https://fedlex.data.admin.ch/eli/oc/2011/808); [BBl **2008** 1589](https://fedlex.data.admin.ch/eli/fga/2008/416)
 
 Die Bestimmung dieser Änderung gilt vom ersten Geschäftsjahr an, das mit dem Inkrafttreten dieser Änderung oder danach beginnt.
 
-## Übergangsbestimmungen der Änderung vom 23. Dezember 2011**[^übergangsbestimmungen_der_änderung_vom_2-1]**
+## Übergangsbestimmungen der Änderung vom 23. Dezember 2011[^übergangsbestimmungen_der_änderung_vom_2-1]
 
 [^übergangsbestimmungen_der_änderung_vom_2-1]: [AS **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [BBl **2008** 1589](https://fedlex.data.admin.ch/eli/fga/2008/416)
 
@@ -16522,7 +16548,7 @@ Die Bestimmung dieser Änderung gilt vom ersten Geschäftsjahr an, das mit dem I
 
 <sup>4</sup> Bei erstmaliger Anwendung der Vorschriften zur Rechnungslegung kann auf die Nennung der Zahlen der Vorjahre verzichtet werden. Bei der zweiten Anwendung müssen nur die Zahlen des Vorjahres angegeben werden. Werden Zahlen der vorgängigen Geschäftsjahre genannt, so kann auf die Stetigkeit der Darstellung und die Gliederung verzichtet werden. Im Anhang ist auf diesen Umstand hinzuweisen.
 
-## Übergangsbestimmungen der Änderung vom 12. Dezember 2014**[^übergangsbestimmungen_der_änderung_vom_1-2]**
+## Übergangsbestimmungen der Änderung vom 12. Dezember 2014[^übergangsbestimmungen_der_änderung_vom_1-2]
 
 [^übergangsbestimmungen_der_änderung_vom_1-2]: [AS **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [BBl **2014** 605](https://fedlex.data.admin.ch/eli/fga/2014/100)
 
@@ -16552,9 +16578,9 @@ Die Bestimmung dieser Änderung gilt vom ersten Geschäftsjahr an, das mit dem I
 
 <sup>2</sup> Die Frist für die Verwirkung der Vermögensrechte (Art. 697*m* Abs. 3) läuft in diesem Fall sechs Monate nach Inkrafttreten der Änderung vom 12. Dezember 2014 ab.
 
-## Übergangsbestimmungen der Änderung vom 25. September 2015**[^übergangsbestimmungen_der_änderung_vom_2-2]**
+## Übergangsbestimmungen der Änderung vom 25. September 2015[^übergangsbestimmungen_der_änderung_vom_2-2]
 
-[^übergangsbestimmungen_der_änderung_vom_2-2]: [AS **2016** 1507](https://fedlex.data.admin.ch/eli/oc/2016/289); [BBl **2014** 9305](https://fedlex.data.admin.ch/eli/fga/2014/2039)
+[^übergangsbestimmungen_der_änderung_vom_2-2]: AS **2****016** 1507; [BBl **2014** 9305](https://fedlex.data.admin.ch/eli/fga/2014/2039)
 
 ### A. Allgemeine Regel
 
@@ -16578,7 +16604,7 @@ Kollektiv-, Kommandit- und Kommanditaktiengesellschaften, die im Zeitpunkt des I
 
 Wurde die Firma einer Kollektiv-, Kommandit- oder Kommanditaktiengesellschaft vor dem Inkrafttreten der Änderung vom 25. September 2015 ins Handelsregister eingetragen, so beurteilt sich ihre Ausschliesslichkeit nach Artikel 946 des geltenden und nach Artikel 951 des bisherigen Rechts.
 
-## Übergangsbestimmungen zur Änderung vom 17. März 2017**[^übergangsbestimmungen_zur_änderung_vom_1-1]**
+## Übergangsbestimmungen zur Änderung vom 17. März 2017[^übergangsbestimmungen_zur_änderung_vom_1-1]
 
 [^übergangsbestimmungen_zur_änderung_vom_1-1]: [AS **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [BBl **2015** 3617](https://fedlex.data.admin.ch/eli/fga/2015/956)
 
@@ -16598,7 +16624,7 @@ Wurde die Firma einer Kollektiv-, Kommandit- oder Kommanditaktiengesellschaft vo
 
 Institute des öffentlichen Rechts, die vor Inkrafttreten des neuen Rechts errichtet wurden und die eine überwiegend privatwirtschaftliche Erwerbstätigkeit ausüben, müssen sich innert zwei Jahren ins Handelsregister eintragen lassen.
 
-## Übergangsbestimmungen zur Änderung vom 21. Juni 2019**[^übergangsbestimmungen_zur_änderung_vom_2-1]**
+## Übergangsbestimmungen zur Änderung vom 21. Juni 2019[^übergangsbestimmungen_zur_änderung_vom_2-1]
 
 [^übergangsbestimmungen_zur_änderung_vom_2-1]: [AS **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [BBl **2019** 279](https://fedlex.data.admin.ch/eli/fga/2019/18)
 
@@ -16679,7 +16705,7 @@ Die Artikel 4–8 gelten für Gesellschaften, die keine Beteiligungspapiere an e
 
 <sup>2</sup> Aktionäre, deren Aktien ohne eigenes Verschulden nichtig geworden sind, können unter Nachweis ihrer Aktionärseigenschaft zum Zeitpunkt des Nichtigwerdens der Aktien innerhalb von zehn Jahren nach diesem Zeitpunkt gegenüber der Gesellschaft einen Anspruch auf Entschädigung geltend machen. Die Entschädigung entspricht dem wirklichen Wert der Aktien zum Zeitpunkt ihrer Umwandlung nach Artikel 4. Ist der wirkliche Wert der Aktien zum Zeitpunkt der Geltendmachung des Anspruchs tiefer als zum Zeitpunkt ihrer Umwandlung, so schuldet die Gesellschaft diesen tieferen Wert. Eine Entschädigung ist ausgeschlossen, wenn die Gesellschaft nicht über das erforderliche frei verwendbare Eigenkapital verfügt.
 
-## Übergangsbestimmungen zur Änderung vom 19. Juni 2020**[^übergangsbestimmungen_zur_änderung_vom_1-2]**
+## Übergangsbestimmungen zur Änderung vom 19. Juni 2020[^übergangsbestimmungen_zur_änderung_vom_1-2]
 
 [^übergangsbestimmungen_zur_änderung_vom_1-2]: [AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)
 
@@ -16709,7 +16735,7 @@ Die Artikel 4–8 gelten für Gesellschaften, die keine Beteiligungspapiere an e
 
 Die Artikel 964*a*–964*e* finden erstmals Anwendung auf das Geschäftsjahr, das ein Jahr nach Inkrafttreten des neuen Rechts beginnt.
 
-## Schlussbestimmungen zum VIII. Titel und zum VIII<sup>bis</sup>. Titel**[^schlussbestimmungen_zum_viii_titel_und_z-1]**
+## Schlussbestimmungen zum VIII. Titel und zum VIII<sup>bis</sup>. Titel[^schlussbestimmungen_zum_viii_titel_und_z-1]
 
 [^schlussbestimmungen_zum_viii_titel_und_z-1]: Eingefügt durch Ziff. II des BG vom 15. Dez. 1989, in Kraft seit 1. Juli 1990 ([AS **1990** 802](https://fedlex.data.admin.ch/eli/oc/1990/802_802_802); [BBl **1985** I 1389](https://fedlex.data.admin.ch/eli/fga/1985/1_1389_1369_1201)).
 
@@ -16737,7 +16763,7 @@ Der Bundesbeschluss vom 30. Juni 1972[^art_1-8] über Massnahmen gegen Missbräu
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-## Schluss- und Übergangsbestimmungen zum X. Titel**[^schluss_und_übergangsbestimmungen_zum_x_-1]**
+## Schluss- und Übergangsbestimmungen zum X. Titel[^schluss_und_übergangsbestimmungen_zum_x_-1]
 
 [^schluss_und_übergangsbestimmungen_zum_x_-1]: Eingefügt durch Ziff. II des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 ([AS **1971** 1465](https://fedlex.data.admin.ch/eli/oc/1971/1465_1461_1461); [BBl **1967** II 241](https://fedlex.data.admin.ch/eli/fga/1967/2_241_249_177)).
 
@@ -16745,7 +16771,7 @@ Der Bundesbeschluss vom 30. Juni 1972[^art_1-8] über Massnahmen gegen Missbräu
 
 #### Art. 1
 
-...*[^art_1-9]*
+...[^art_1-9]
 
 [^art_1-9]: Die Änderungen können unter [AS **1971** 1465](https://fedlex.data.admin.ch/eli/oc/1971/1465_1461_1461)konsultiert werden.
 
@@ -16753,7 +16779,7 @@ Der Bundesbeschluss vom 30. Juni 1972[^art_1-8] über Massnahmen gegen Missbräu
 
 #### Art. 2
 
-...*[^art_2-3]*
+...[^art_2-3]
 
 [^art_2-3]: Die Änderungen können unter [AS **1971** 1465](https://fedlex.data.admin.ch/eli/oc/1971/1465_1461_1461)konsultiert werden.
 
@@ -16761,7 +16787,7 @@ Der Bundesbeschluss vom 30. Juni 1972[^art_1-8] über Massnahmen gegen Missbräu
 
 #### Art. 3
 
-...*[^art_3-3]*
+...[^art_3-3]
 
 [^art_3-3]: Die Änderungen können unter [AS **1971** 1465](https://fedlex.data.admin.ch/eli/oc/1971/1465_1461_1461)konsultiert werden.
 
@@ -16769,7 +16795,7 @@ Der Bundesbeschluss vom 30. Juni 1972[^art_1-8] über Massnahmen gegen Missbräu
 
 #### Art. 4
 
-...*[^art_4-1]*
+...[^art_4-1]
 
 [^art_4-1]: Die Änderungen können unter [AS **1971** 1465](https://fedlex.data.admin.ch/eli/oc/1971/1465_1461_1461)konsultiert werden.
 
@@ -16777,7 +16803,7 @@ Der Bundesbeschluss vom 30. Juni 1972[^art_1-8] über Massnahmen gegen Missbräu
 
 #### Art. 5
 
-...*[^art_5-2]*
+...[^art_5-2]
 
 [^art_5-2]: Die Änderungen können unter [AS **1971** 1465](https://fedlex.data.admin.ch/eli/oc/1971/1465_1461_1461)konsultiert werden.
 
@@ -16830,7 +16856,7 @@ Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 
 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
-## Schlussbestimmungen zum vierten Abschnitt des XIII. Titels**[^schlussbestimmungen_zum_vierten_abschnit-1]**
+## Schlussbestimmungen zum vierten Abschnitt des XIII. Titels[^schlussbestimmungen_zum_vierten_abschnit-1]
 
 [^schlussbestimmungen_zum_vierten_abschnit-1]: Eingefügt durch Ziff. II des BG vom 4. Febr. 1949, in Kraft seit 1. Jan. 1950 (AS **1949** I 802; [BBl **1947** III 661](https://fedlex.data.admin.ch/eli/fga/1947/3_661_681_)).
 
@@ -16858,7 +16884,7 @@ Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
-## Übergangsbestimmungen zum XX. Titel**[^übergangsbestimmungen_zum_xx_titel-1]**
+## Übergangsbestimmungen zum XX. Titel[^übergangsbestimmungen_zum_xx_titel-1]
 
 [^übergangsbestimmungen_zum_xx_titel-1]: Eingefügt durch Ziff. II des BG vom 10. Dez. 1941, in Kraft seit 1. Juli 1942 ([AS **58** 279](https://fedlex.data.admin.ch/eli/oc/58/279_279_303)[644](https://fedlex.data.admin.ch/eli/oc/58/644_646_748); [BBl **1939** II 841](https://fedlex.data.admin.ch/eli/fga/1939/2_841_857_149)).
 
@@ -16877,7 +16903,7 @@ Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
 <sup>4</sup> Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
-## Schluss- und Übergangsbestimmungen zu den Titeln XXIV–XXXIII**[^schluss_und_übergangsbestimmungen_zu_den-1]**
+## Schluss- und Übergangsbestimmungen zu den Titeln XXIV–XXXIII[^schluss_und_übergangsbestimmungen_zu_den-1]
 
 [^übergangsbestimmungen_zum_xx_titel-2]: [SR **631.0**](https://fedlex.data.admin.ch/eli/cc/2007/249)
 [^übergangsbestimmungen_zum_xx_titel-3]: Fassung gemäss Anhang Ziff. 2 des Zollgesetzes vom 18. März 2005, in Kraft seit 1. Mai 2007 ([AS **2007** 1411](https://fedlex.data.admin.ch/eli/oc/2007/249); [BBl **2004** 567](https://fedlex.data.admin.ch/eli/fga/2004/129)).
@@ -17048,7 +17074,7 @@ Mit dem Inkrafttreten dieses Gesetzes sind die damit im Widerspruch stehenden zi
 
 [^art_19-1]: Dieser Abschnitt ist in der Fassung des BG vom 1. April 1949 in Kraft gesetzt worden. Für den Text in der ursprünglichen Fassung siehe [AS **53** 185](https://fedlex.data.admin.ch/eli/oc/53/185_185_189).
 
-## Schlussbestimmungen zum XXVI. Titel**[^schlussbestimmungen_zum_xxvi_titel-1]**
+## Schlussbestimmungen zum XXVI. Titel[^schlussbestimmungen_zum_xxvi_titel-1]
 
 [^schlussbestimmungen_zum_xxvi_titel-1]: Eingefügt durch Ziff. III des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 ([AS **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [BBl **1983** II 745](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 
@@ -17124,7 +17150,7 @@ Dieses Gesetz untersteht dem fakultativen Referendum.
 
 Der Bundesrat bestimmt das Inkrafttreten.
 
-## Schlussbestimmungen zum zweiten Abschnitt des XXXIV. Titels**[^schlussbestimmungen_zum_zweiten_abschnit-1]**
+## Schlussbestimmungen zum zweiten Abschnitt des XXXIV. Titels[^schlussbestimmungen_zum_zweiten_abschnit-1]
 
 [^schlussbestimmungen_zum_zweiten_abschnit-1]: Eingefügt durch Ziff. II des BG vom 1. April 1949, in Kraft seit 1. Jan. 1950 (AS **1949** I 791; [BBl **1947** III 869](https://fedlex.data.admin.ch/eli/fga/1947/3_869_905_)).
 
