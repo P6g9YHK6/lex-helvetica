@@ -3,8 +3,8 @@ sr: "220"
 title: "Federal Act of 30 March 1911 on the Amendment of the Swiss Civil Code (Part Five: The Code of Obligations)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20210701/en"
-version_date: "2021-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20220101/en"
+version_date: "2022-01-01"
 type: "Federal act"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -17,7 +17,7 @@ English is not an official language of the Swiss Confederation. This translation
 
 (Part Five: The Code of Obligations)
 
-of 30 March 1911 (Status as of 1 July 2021)
+of 30 March 1911 (Status as of 1 January 2022)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -432,13 +432,17 @@ The special provisions governing the authority of agents and governing bodies of
 - a. the supplier of the goods or services acted in a professional or commercial capacity; and
 - b. the consideration from the buyer exceeds 100 francs.
 
-<sup>2</sup> These provisions do not apply to insurance policies and to legal transactions that are entered into by financial institutions and banks within the framework of existing financial services contracts in accordance with the Federal Act of 15 June 2018[^art_40a-2].[^art_40a-3]
+<sup>2</sup> These provisions do not apply to legal transactions that are entered into by financial institutions and banks within the framework of existing financial services contracts in accordance with the Financial Services Act of 15 June 2018[^art_40a-2].[^art_40a-3]
+
+<sup>2bis</sup> For insurance policies, the provisions of the Insurance Policies Act of 2 April 1908[^art_40a-4] apply.[^art_40a-5]
 
 <sup>3</sup> In the event of significant change to the purchasing power of the national currency, the Federal Council shall adjust the sum indicated in para. 1 let. b accordingly.
 
 [^art_40a-1]: Inserted by No I of the FA of 5 Oct. 1990, in force since 1 July 1991 ([AS **1991** 846](https://fedlex.data.admin.ch/eli/oc/1991/846_846_846); [BBl **1986** II 354](https://fedlex.data.admin.ch/eli/fga/1986/2_354_360_231)).
 [^art_40a-2]: [SR **950.1**](https://fedlex.data.admin.ch/eli/cc/2019/758)
-[^art_40a-3]: Amended by Annex No 1 of the Financial Services Act of 15 June 2018, in force since 1 Jan. 2020 ([AS **2019** 4417](https://fedlex.data.admin.ch/eli/oc/2019/758); [BBl **2015** 8901](https://fedlex.data.admin.ch/eli/fga/2015/2141)).
+[^art_40a-3]: Amended by No II of the FA of 19 June 2020, in force since 1 Jan. 2022 ([AS **2020** 4969](https://fedlex.data.admin.ch/eli/oc/2020/884); [BBl **2017** 5089](https://fedlex.data.admin.ch/eli/fga/2017/1303)).
+[^art_40a-4]: [SR **221.229.1**](https://fedlex.data.admin.ch/eli/cc/24/719_735_717)
+[^art_40a-5]: Inserted by No II of the FA of 19 June 2020, in force since 1 Jan. 2022 ([AS **2020** 4969](https://fedlex.data.admin.ch/eli/oc/2020/884); [BBl **2017** 5089](https://fedlex.data.admin.ch/eli/fga/2017/1303)).
 
 ###### II. General principle
 
@@ -10378,7 +10382,7 @@ Any member of the board of directors may request that the chairman convene a mee
 
 <sup>1</sup> The persons with authority to represent the company may carry out any legal acts on behalf of the company that are consistent with the company’s objects.
 
-<sup>2</sup> A restriction of such authority has no effect as against bona fide third parties; any provisions governing exclusive representation of the head office or a branch office or governing joint representation of the company that are entered in the commercial register are exceptions to this rule.
+<sup>2</sup> A restriction of such authority has no effect as against bona fide third parties; any provisions governing exclusive representation of the principal place of business or a branch office or governing joint representation of the company that are entered in the commercial register are exceptions to this rule.
 
 [^art_718a-1]: Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 ([AS **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [BBl **1983** II 745](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 
@@ -10386,7 +10390,7 @@ Any member of the board of directors may request that the chairman convene a mee
 
 ###### Art. 718*b*[^art_718b-1]
 
-If the company is represented in the conclusion of a contract by the person with whom it is concluding the contract, the contract must be done in writing. This requirement does not apply to contract relating to everyday business where the value of the company's goods or services does not exceed 1,000 francs.
+If the company is represented in the conclusion of a contract by the person with whom it is concluding the contract, the contract must be done in writing. This requirement does not apply to contracts relating to everyday business where the value of the company's goods or services does not exceed 1,000 francs.
 
 [^art_718b-1]: Inserted by No I of the FA of 4 Oct. 1991 ([AS **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [BBl **1983** II 745](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Amended by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 ([AS **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [BBl **2002** 3148](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3969](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
@@ -12823,7 +12827,7 @@ The articles of association may delegate some of the duties and powers of the bo
 
 <sup>1</sup> The persons with authority to represent the cooperative may carry out in its name any transactions conducive to the achievement of the cooperative’s objects.
 
-<sup>2</sup> Any restriction of such authority has no effect in relation to bona fide third parties, subject to any provisions entered in the commercial register that govern exclusive representation of the head office or a branch office or joint management of the society.
+<sup>2</sup> Any restriction of such authority has no effect in relation to bona fide third parties, subject to any provisions entered in the commercial register that govern exclusive representation of the principal place of business or a branch office or joint management of the society.
 
 <sup>3</sup> The cooperative is liable for any damage resulting from unauthorised acts carried out in the exercise of his function by a person authorised to manage the cooperative’s business or to represent it.
 
@@ -13149,7 +13153,9 @@ Accession to a cooperative union may not bring with it any obligations for the m
 
 <sup>4</sup> The Confederationis responsible for the security of the information systems and the legality of the data processing.
 
-#### D. OASI number and personal number
+#### D. OASI number[^d_oasi_number_and_personal_number-1] and personal number
+
+[^d_oasi_number_and_personal_number-1]: Term in accordance with Annex No 3 of the FA of 18 Dec. 2020 (Systematic Use of the OASI Number by Authorities), in force since 1 Jan. 2022 ([AS **2021** 758](https://fedlex.data.admin.ch/eli/oc/2021/758); [BBl **2019** 7359](https://fedlex.data.admin.ch/eli/fga/2019/2681)). This modification has been made in the provisions specified in the AS.
 
 ##### Art. 928*c*
 
@@ -13225,7 +13231,7 @@ The legal entities recorded in the commercial register registered are assigned a
 
 <sup>1</sup> If a sole proprietorship no longer has a domicile, then if there is no response to a request published three times in the Swiss Official Commercial Gazette, it shall be deleted from the commercial register.
 
-<sup>2</sup> If a branch office with a head office in Switzerland no longer has a domicile, the branch office shall be deleted by the commercial register office if there is no response to a request made to the head office.
+<sup>2</sup> If a branch office with a principal place of business in Switzerland no longer has a domicile, the branch office shall be deleted by the commercial register office if there is no response to a request made to the principal place of business.
 
 ##### VI. Reinstatement
 
@@ -13294,7 +13300,7 @@ The commercial register authorities shall verify whether the legal requirements 
 
 ###### Art. 939
 
-<sup>1</sup> If the commercial register office identifies defects in the organisational aspects required by law of trading companies, cooperatives, associations, foundations not subject to supervision or branch offices with head office abroad that are recorded in the commercial register, it shall request the legal entity concerned to rectify the defect, and fix a deadline for doing so.
+<sup>1</sup> If the commercial register office identifies defects in the organisational aspects required by law of trading companies, cooperatives, associations, foundations not subject to supervision or branch offices with principal place of business abroad that are recorded in the commercial register, it shall request the legal entity concerned to rectify the defect, and fix a deadline for doing so.
 
 <sup>2</sup> If the defect is not rectified not within the deadline, the office shall refer the matter to the court. The court shall take the required measures.
 
@@ -13426,9 +13432,9 @@ The business names of a commercial enterprise or a cooperatives must be clearly 
 
 ###### Art. 952
 
-<sup>1</sup> A branch office must have the same business name as the head office; however, it may append a special addition to its business name providing this applies only to that particular branch office.
+<sup>1</sup> A branch office must have the same business name as the principal place of business; however, it may append a special addition to its business name providing this applies only to that particular branch office.
 
-<sup>2</sup> The business name of the branch office of a company whose seat is outside Switzerland must also indicate the location of the head office, the location of the branch office and the express designation of branch office.
+<sup>2</sup> The business name of the branch office of a company whose seat is outside Switzerland must also indicate the location of the principal place of business, the location of the branch office and the express designation of branch office.
 
 ##### V. ...
 
@@ -13478,9 +13484,10 @@ The registration of a business name does not relieve the persons entitled to use
 
 <sup>2</sup> A party whose interests are injured by the unauthorised use of a business name may apply for an injunction banning further abuse of the business name and sue for damages if the unauthorised user is at fault.
 
-### Title Thirty-Two:**[^title_thirty_two_commercial_accounting_a-1]** Commercial Accounting and Financial Reporting
+### Title Thirty-Two:**[^title_thirty_two_commercial_accounting_f-1]** Commercial Accounting, Financial Reporting, other Transparency and Due Diligence Obligations**[^title_thirty_two_commercial_accounting_f-2]**
 
-[^title_thirty_two_commercial_accounting_a-1]: Amended by No I 2 of the FA of 23 Dec. 2011 (Financial Reporting Law), in force since 1 Jan. 2013 ([AS **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [BBl **2008** 1589](https://fedlex.data.admin.ch/eli/fga/2008/416)). See also the Transitional Provision to this Amendment, at the end of this Code.
+[^title_thirty_two_commercial_accounting_f-1]: Amended by No I 2 of the FA of 23 Dec. 2011 (Financial Reporting Law), in force since 1 Jan. 2013 ([AS **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [BBl **2008** 1589](https://fedlex.data.admin.ch/eli/fga/2008/416)). See also the Transitional Provision to this Amendment, at the end of this Code.
+[^title_thirty_two_commercial_accounting_f-2]: Amended by No I of the FA of 19 June 2020 (Indirect Counter-Proposal to the Popular Initiative "For responsible businesses – protecting human rights and the environment"), in force since 1 Jan. 2022 ([AS **2021** 846](https://fedlex.data.admin.ch/eli/oc/2021/846); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 #### Section One: General Provisions
 
@@ -13969,13 +13976,75 @@ The cash flow statement presents separately changes in cash and cash equivalents
 
 [^art_964-1]: Repealed by No I of the FA of 22 Dec. 1999, with effect from 1 June 2002 ([AS **2002** 949](https://fedlex.data.admin.ch/eli/oc/2002/170); [BBl **1999** 5149](https://fedlex.data.admin.ch/eli/fga/1999/1_5149_4753_4457)).
 
-#### Section Six**[^section_six_transparency_in_raw_material-1]** Transparency in Raw Material Companies
+#### Section Six**[^section_six_transparency_on_non_financia-1]**: Transparency on Non-Financial Matters
 
-[^section_six_transparency_in_raw_material-1]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2021 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)). See also Art. 7 of the Transitional Provision to this Amendment at the end of the text.
+[^section_six_transparency_on_non_financia-1]: Inserted by No I und III 1 of the FA of 19 June 2020 (Indirect Counter-Proposal to the Popular Initiative "For responsible businesses – protecting human rights and the environment"), in force since 1 Jan. 2022 ([AS **2021** 846](https://fedlex.data.admin.ch/eli/oc/2021/846); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)). See also the transitional provision to this Amendment at the end of the text.
 
 ##### A. Principle
 
 ###### Art. 964*a*
+
+<sup>1</sup> Undertakings shall prepare a report on non-financial matters each year if:
+
+- 1. they are companies of public interest as defined in Article 2 letter c of the Auditor Oversight Act of 16 December 2005[^art_964a-1];
+- 2. together with the Swiss or foreign undertakings that they control, they have at least 500 full-time equivalent positions on annual average in two successive financial years; and
+  together with the Swiss or foreign undertakings that they control, they exceed at least one of the following amounts in two successive financial years:
+  - a. a balance sheet total of 20 million francs,
+  - b. sales revenue of 40 million francs.
+- 3.
+
+<sup>2</sup> The foregoing requirement does not apply to undertakings that are controlled by another undertaking:
+
+- 1. to which paragraph 1 applies; or
+- 2. that must prepare an equivalent report under foreign law.
+
+[^art_964a-1]: [SR **221.302**](https://fedlex.data.admin.ch/eli/cc/2007/533)
+
+##### B. Purpose and content of the report
+
+###### Art. 964*b*
+
+<sup>1</sup> The report on non-financial matters shall cover environmental matters, in particular the CO<sub>2 </sub>goals, social issues, employee-related issues, respect for human rights and combating corruption. The report shall contain the information required to understand the business performance, the business result, the state of the undertaking and the effects of its activity on these non-financial matters.
+
+<sup>2</sup> The report shall include in particular:
+
+- 1. a description of the business model;
+- 2. a description of the policies adopted in relation to the matters referred to in paragraph 1, including the due diligence applied;
+- 3. a presentation of the measures taken to implement these policies and an assessment of the effectiveness of these measures;
+  a description of the main risks related to the matters referred to in paragraph 1 and how the undertaking is dealing with these risks; in particular it shall cover risks:
+  - a. that arise from the undertaking's own business operations, and
+  - b. provided this is relevant and proportionate, that arise from its business relationships, products or services;
+- 4.
+- 5. the main performance indicators for the undertaking's activities in relation to the matters referred to in paragraph 1.
+
+<sup>3</sup> If the report is based on national, European or international regulations, such as the principles laid down by the Organisation for Economic Cooperation and Development (OECD) in particular, the regulations applied must be mentioned in the report. In applying such regulations, it must be ensured that all the requirements of this Article are met. If necessary, a supplementary report must be prepared.
+
+<sup>4</sup> If an undertaking has sole control or joint control with other company of one or more other Swiss or foreign undertakings, the report shall cover all these undertakings.
+
+<sup>5</sup> If the undertaking does not follow a policy with respect to one or more of the matters referred to in paragraph 1, it shall explain this clearly in the report, stating the reasons therefor.
+
+<sup>6</sup> The report shall be prepared in a national language or in English.
+
+##### C. Approval, publication, keeping and retaining
+
+###### Art. 964*c*
+
+<sup>1</sup> The report on non-financial matters requires the approval and signature of the supreme management or governing body and the approval of the governing body responsible for approving the annual accounts.
+
+<sup>2</sup> The supreme management or governing body shall ensure that the report:
+
+- 1. is published online immediately following approval;
+- 2. remains publicly accessible for at least ten years.
+
+<sup>3</sup> Article 958*f* applies by analogy to keeping and retaining the reports.
+
+#### Section Seven:**[^section_seven_transparency_in_raw_materi-1]** Transparency in Raw Material Companies
+
+[^section_seven_transparency_in_raw_materi-1]: Originally: Section Six and Art. 964*a*–964*f*. Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2021 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)). See also Art. 7 of the transitional provision to this Amendment at the end of the text.
+
+##### A. Principle
+
+###### Art. 964*d*
 
 <sup>1</sup> Companies that are required by law to undergo an ordinary audit and which and which are either themselves or through a company that they control involved in the extraction of minerals, oil or natural gas or in the harvesting of timber in primary forests must produce a report each year on the payments they have made to state bodies.
 
@@ -13989,7 +14058,7 @@ The cash flow statement presents separately changes in cash and cash equivalents
 
 ##### B. Forms of payment
 
-###### Art. 964*b*
+###### Art. 964*e*
 
 <sup>1</sup> The payments made to state bodies may comprise payments in cash or kind. They include in particular the following forms of payment:
 
@@ -14005,7 +14074,7 @@ The cash flow statement presents separately changes in cash and cash equivalents
 
 ##### C. Form and content of the report
 
-###### Art. 964*c*
+###### Art. 964*f*
 
 <sup>1</sup> The report on payments made to state bodies shall only cover payments related to business operations in the mineral, petroleum or natural gas extraction industry or to the harvesting of timber in primary forests.
 
@@ -14017,7 +14086,7 @@ The cash flow statement presents separately changes in cash and cash equivalents
 
 ##### D. Publication
 
-###### Art. 964*d*
+###### Art. 964*g*
 
 <sup>1</sup> The report on payments made to state bodies must be published online within six months of the end of the financial year.
 
@@ -14027,15 +14096,67 @@ The cash flow statement presents separately changes in cash and cash equivalents
 
 ##### E. Keeping and retaining the report
 
-###### Art. 964*e*
+###### Art. 964*h*
 
 Article 958*f* applies to keeping and retaining the report on payments made to state bodies.
 
 ##### F. Extending the scope of application
 
-###### Art. 964*f*
+###### Art. 964*i*
 
 The Federal Council may stipulate as part of an internationally coordinated procedure that that the obligations in Articles 964*a*–964*e* shall also apply to companies trading in raw materials.
+
+#### Section Eight:**[^section_eight_due_diligence_and_transpar-1]** Due Diligence and Transparency in relation to Minerals and Metals from Conflict-Affected Areas and Child Labour
+
+[^section_eight_due_diligence_and_transpar-1]: Inserted by No I und III 1 of the FA of 19 June 2020 (Indirect Counter-Proposal to the Popular Initiative "For responsible businesses – protecting human rights and the environment"), in force since 1 Jan. 2022 ([AS **2021** 846](https://fedlex.data.admin.ch/eli/oc/2021/846); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)). See also the transitional provision to this Amendment at the end of the text.
+
+##### A. Principle
+
+###### Art. 964*j*
+
+<sup>1</sup> Undertakings whose seat, head office or principal place of business is located in Switzerland must comply with obligations of due diligence in the supply chain and report thereon if:
+
+- 1. they place in free circulation or process in Switzerland minerals containing tin, tantalum, tungsten or gold or metals from conflict-affected and high-risk areas; or
+- 2. they offer products or services in relation to which there is a reasonable suspicion that they have been manufactured or provided using child labour.
+
+<sup>2</sup> The Federal Council shall specify annual import quantities of minerals and metals below which an undertaking is exempt from the due diligence and reporting obligation.
+
+<sup>3</sup> It shall specify the requirements by which small and medium-sized undertakings and undertakings with low child labour risks are not obliged to verify whether there is a reasonable suspicion of child labour.
+
+<sup>4</sup> It shall specify the requirements by which undertakings are exempt from the due diligence and reporting obligations if they comply with equivalent internationally recognised regulations, such as the principles laid down by the OECD in particular.
+
+##### B. Due diligence
+
+###### Art. 964*k*
+
+<sup>1</sup> Undertakings shall maintain a management system and stipulate the following therein:
+
+- 1. the supply chain policy for minerals and metals that potentially originate from conflict-affected and high-risk areas;
+- 2. the supply chain policy for products or services in relation to which there is a reasonable suspicion of child labour;
+- 3. a system by which the supply chain can be traced.
+
+<sup>2</sup> They shall identify and assess the risks of harmful impacts in their supply chain. They shall draw up a risk management plan and take measures to minimise the risks identified.
+
+<sup>3</sup> They shall have their compliance with the due diligence obligations in relation to the minerals and metals audited by an independent specialist.
+
+<sup>4</sup> The Federal Council shall issue the detailed regulations; it shall base them on internationally recognised regulations, such as the OECD principles in particular.
+
+##### C. Reporting
+
+###### Art. 964*l*
+
+<sup>1</sup> The supreme management or governing body shall prepare a report each year on compliance with the due diligence obligations.
+
+<sup>2</sup> The report shall be prepared in a national language or in English.
+
+<sup>3</sup> The supreme management or governing body shall ensure that the report:
+
+- 1. is published online within six months of the end of the financial year;
+- 2. remains publicly accessible for at least ten years.
+
+<sup>4</sup> Article 958*f* applies by analogy to keeping and retaining the reports.
+
+<sup>5</sup> Undertakings that offer products and services from undertakings that have prepared a report are not themselves required to prepare a report for those products and services.
 
 ## Division Five:**[^division_five_negotiable_securities-1]** Negotiable Securities
 
@@ -14119,11 +14240,13 @@ In the case of all transferable securities, unless the content or nature of the 
 
 The special provisions governing negotiable securities, such as bills of exchange, cheques and mortgage bonds, are reserved.
 
+##### G. Collective custody, global certificate and uncertificated securities[^g_collective_custody_global_certificate_-1]
+
+[^g_collective_custody_global_certificate_-1]: Amended by No I 1 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Feb. 2021 ([AS **2021** 33](https://fedlex.data.admin.ch/eli/oc/2021/33); [BBl **2020** 233](https://fedlex.data.admin.ch/eli/fga/2020/16)).
+
 ###### I. Collective custody of negotiable securities
 
 ###### Art. 973*a*[^art_973a-1]
-
-G. Collective custody, global certificate and uncertificated securities[^art_973a-2]
 
 <sup>1</sup> A bailee has the power to hold fungible negotiable securities from two or more bailors together in safe custody unless a bailor expressly requests that his securities be held separately.
 
@@ -14132,7 +14255,6 @@ G. Collective custody, global certificate and uncertificated securities[^art_973
 <sup>3</sup> A bailor has the right at any time, irrespective of the involvement or consent of the other bailors to withdraw negotiable securities from the collective holding to the extent of his share.
 
 [^art_973a-1]: Inserted by Annex No 3 of the Uncertificated Securities Act of 3 Oct. 2008, in force since 1 Jan. 2010 ([AS **2009** 3577](https://fedlex.data.admin.ch/eli/oc/2009/450); [BBl **2006** 9315](https://fedlex.data.admin.ch/eli/fga/2006/1228)).
-[^art_973a-2]: Amended by No I 1 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Feb. 2021 ([AS **2021** 33](https://fedlex.data.admin.ch/eli/oc/2021/33); [BBl **2020** 233](https://fedlex.data.admin.ch/eli/fga/2020/16)).
 
 ###### II. Global certificate
 
@@ -14205,7 +14327,7 @@ H. Ledger-based securities
 
 ###### Art. 973*f*[^art_973f-1]
 
-<sup>The transfer of the ledger-based security is subject to the provisions of the registration agreement.</sup>
+<sup>1</sup> The transfer of the ledger-based security is subject to the provisions of the registration agreement.
 
 <sup>2</sup> If the creditor of a ledger-based security is declared bankrupt, if his or her property is distrained or if a debt restructuring moratorium is authorised, the creditor's decisions regarding ledger-based securities are legally binding and effective against third parties, provided that they
 
@@ -15526,7 +15648,7 @@ A cheque contains:
 
 <sup>2</sup> Where no other specific place is mentioned, the place indicated together with the name of the drawee is deemed the place of payment. Where several places are indicated together with the name of the drawee, the cheque is payable at the place mentioned first.
 
-<sup>3</sup> A cheque containing no indication of place of issue is deemed payable at the place where the drawee has his head office.
+<sup>3</sup> A cheque containing no indication of place of issue is deemed payable at the place where the drawee has its principal place of business.
 
 <sup>4</sup> A cheque containing no indication of the place of issue is deemed issued at the place indicated together with the name of the issuer.
 
@@ -16744,7 +16866,7 @@ Articles 4–8 apply to companies that have no equity securities listed on a sto
 
 ## Transitional Provision to the Amendment of 19 June 2020**[^transitional_provision_to_the_amendment_-3]**
 
-[^transitional_provision_to_the_amendment_-3]: [AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)
+[^transitional_provision_to_the_amendment_-3]: [AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2021** 846](https://fedlex.data.admin.ch/eli/oc/2021/846)No III 1; [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)
 
 ### A.–C. ...
 
@@ -16770,7 +16892,13 @@ Articles 4–8 apply to companies that have no equity securities listed on a sto
 
 #### Art. 7
 
-Articles 964*a*–964*e* apply for the first time to the financial year that begins one year after the new law comes into force.
+Articles 964*d*–964*h* apply for the first time to the financial year that begins one year after the new law comes into force.
+
+## Transitional provision to the Amendment of 19 June 2020**[^transitional_provision_to_the_amendment_-4]**
+
+[^transitional_provision_to_the_amendment_-4]: [AS **2021** 846](https://fedlex.data.admin.ch/eli/oc/2021/846)No I; [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)
+
+The provisions of Section 6 and Section 8 of Title 32 apply for the first time to the financial year that begins one year after the Amendment of 19 June 2020 comes into force.
 
 ## Final Provisions on Title Eight and Title Eight<sup>bis </sup>**[^final_provisions_on_title_eight_and_titl-1]**
 

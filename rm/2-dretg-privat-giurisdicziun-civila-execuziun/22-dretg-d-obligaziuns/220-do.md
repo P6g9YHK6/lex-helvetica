@@ -3,8 +3,8 @@ sr: "220"
 title: "Lescha federala dals 30 da mars 1911 davart la cumplettaziun dal cudesch civil svizzer (Tschintgavla part: Dretg d'obligaziuns)"
 short: "DO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20210701/rm"
-version_date: "2021-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20220101/rm"
+version_date: "2022-01-01"
 type: "Lescha federala"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Confederaziun, numnadamain en la correspundenza cun persunas da lingua rumantscha. La translaziun d’in decret federal serva a l’infurmaziun, n’ha dentant nagina validitad legala.
 
-dals 30 da mars 1911 (versiun dal 1. da fanadur 2021)
+dals 30 da mars 1911 (versiun dal 1. da schaner 2022)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -430,13 +430,17 @@ En quai che concerna il plainpudair da represchentants sco er d’organs da soci
 - a. l’offerent da la rauba u da las prestaziuns da servetsch ha agì en il rom d’ina activitad professiunala u commerziala; e
 - b. la prestaziun dal client surpassa 100 francs.
 
-<sup>2</sup> Questas disposiziuns na valan betg per contracts d’assicuranza e per acts giuridics che vegnan concludids tras instituts da finanzas e tras bancas en il rom da contracts da servetschs finanziars existents tenor la Lescha federala dals 15 da zercladur 2018[^art_40a-2] davart ils servetschs finanziars.[^art_40a-3]
+<sup>2</sup> Las disposiziuns na valan betg per acts giuridics che vegnan concludids tras instituts da finanzas e tras bancas en il rom da contracts da servetschs finanziars existents tenor la Lescha federala dals 15 da zercladur 2018[^art_40a-2] davart ils servetschs finanziars.[^art_40a-3]
+
+<sup>2bis</sup> Per ils contracts d’assicuranza valan las disposiziuns da la Lescha dals 2 d’avrigl 1908[^art_40a-4] davart il contract d’assicuranza.[^art_40a-5]
 
 <sup>3</sup> Sche la capacitad da cumpra dals daners sa mida en moda essenziala, adatta il Cussegl federal correspundentamain l’import che vegn numnà en l’alinea 1 litera b.
 
 [^art_40a-1]: Integrà tras la cifra I da la LF dals 5 d’oct. 1990, en vigur dapi il 1. da fan. 1991 ([AS **1991** 846](https://fedlex.data.admin.ch/eli/oc/1991/846_846_846); BBl **1986** II354).
 [^art_40a-2]: [SR **950.1**](https://fedlex.data.admin.ch/eli/cc/2019/758)
-[^art_40a-3]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 15 da zer. 2018 davart ils servetschs finanziars, en vigur dapi il 1. da schan. 2020 ([AS **2019** 4417](https://fedlex.data.admin.ch/eli/oc/2019/758); [BBl **2015** 8901](https://fedlex.data.admin.ch/eli/fga/2015/2141)).
+[^art_40a-3]: Versiun tenor la cifra II da la LF dals 19 da zer. 2020, en vigur dapi il 1. da schan. 2022 ([AS **2020** 4969](https://fedlex.data.admin.ch/eli/oc/2020/884); [BBl **2017** 5089](https://fedlex.data.admin.ch/eli/fga/2017/1303)).
+[^art_40a-4]: [SR **221.229.1**](https://fedlex.data.admin.ch/eli/cc/24/719_735_717)
+[^art_40a-5]: Integrà tras la cifra II da la LF dals 19 da zer. 2020, en vigur dapi il 1. da schan. 2022 ([AS **2020** 4969](https://fedlex.data.admin.ch/eli/oc/2020/884); [BBl **2017** 5089](https://fedlex.data.admin.ch/eli/fga/2017/1303)).
 
 ###### II. Princip
 
@@ -2678,7 +2682,7 @@ Sch’il donatur è s’obligà a prestaziuns periodicas, extingua questa obliga
 
 ### Otgavel titel:**[^otgavel_titel_la_locaziun-1]** La locaziun
 
-[^otgavel_titel_la_locaziun-1]: Versiun tenor la cifra I da la LF dals 15 da dec. 1989, en vigur dapi il 1. da fan. 1990 ([AS **1990** 802](https://fedlex.data.admin.ch/eli/oc/1990/802_802_802); BBl **1985** I1389). Guardar er l’art. 5 da las disposiziuns finalas dals titels VIII ed VIII<sup>bis</sup> a la fin dal DO.
+[^otgavel_titel_la_locaziun-1]: Versiun tenor la cifra I da la LF dals 15 da dec. 1989, en vigur dapi il 1. da fan. 1990 ([AS **1990** 802](https://fedlex.data.admin.ch/eli/oc/1990/802_802_802); BBl **1985** I1389). Guardar er art. 5 da las disp. fin. dals titels VIII ed VIII<sup>bis</sup> a la fin dal DO.
 
 #### Emprim chapitel: Disposiziuns generalas
 
@@ -3462,7 +3466,7 @@ Sche la decisiun da prolungaziun u sche la cunvegna da prolungaziun na fixescha 
 
 ### Otgavel titel<sup>bis</sup>:**[^otgavel_titelbis_la_fittanza-1]** La fittanza
 
-[^otgavel_titelbis_la_fittanza-1]: Integrà tras la cifra I da la LF dals 15 da dec. 1989, en vigur dapi il 1. da fan. 1990 ([AS **1990** 802](https://fedlex.data.admin.ch/eli/oc/1990/802_802_802); BBl **1985** I1389). Guardar er l’art. 5 da las disposiziuns finalas dals titels VIII ed VIII<sup>bis</sup> a la fin dal DO.
+[^otgavel_titelbis_la_fittanza-1]: Integrà tras la cifra I da la LF dals 15 da dec. 1989, en vigur dapi il 1. da fan. 1990 ([AS **1990** 802](https://fedlex.data.admin.ch/eli/oc/1990/802_802_802); BBl **1985** I1389). Guardar er art. 5 da las disp. fin. dals titels VIII ed VIII<sup>bis</sup> a la fin dal DO.
 
 #### A. Noziun e champ d’applicaziun
 
@@ -3933,7 +3937,7 @@ Sch’il contract na fixescha ni ina tscherta data ni in termin da disditga e sc
 
 ### Dieschavel titel:**[^dieschavel_titel_il_contract_da_lavur-1]** Il contract da lavur
 
-[^dieschavel_titel_il_contract_da_lavur-1]: Versiun tenor la cifra I da la LF dals 25 da zer. 1971, en vigur dapi il 1. da schan. 1972 ([AS **1971** 1465](https://fedlex.data.admin.ch/eli/oc/1971/1465_1461_1461); [BBl **1967** II 241](https://fedlex.data.admin.ch/eli/fga/1967/2_241_249_177)). Guardar er l’art. 7 da las disposiziuns finalas e transitoricas dal titel X a la fin dal DO.
+[^dieschavel_titel_il_contract_da_lavur-1]: Versiun tenor la cifra I da la LF dals 25 da zer. 1971, en vigur dapi il 1. da schan. 1972 ([AS **1971** 1465](https://fedlex.data.admin.ch/eli/oc/1971/1465_1461_1461); [BBl **1967** II 241](https://fedlex.data.admin.ch/eli/fga/1967/2_241_249_177)). Guardar er art. 7 da las disp. fin. e trans. dal titel X a la fin dal DO.
 
 #### Emprim chapitel: Il contract individual da lavur
 
@@ -6271,7 +6275,7 @@ I resta resalvà als chantuns da far prescripziuns spezialas davart las activita
 
 #### Quart chapitel:**[^quart_chapitel_il_contract_d_agentura-1]** Il contract d’agentura
 
-[^quart_chapitel_il_contract_d_agentura-1]: Integrà tras la cifra I da la LF dals 4 da favr. 1949, en vigur dapi il 1. da schan. 1950 (AS **1949** I 802 808; BBl **1947** III661). Guardar las disposiziuns finalas da quest chapitel (quart chapitel dal titel XIII) a la fin dal DO.
+[^quart_chapitel_il_contract_d_agentura-1]: Integrà tras la cifra I da la LF dals 4 da favr. 1949, en vigur dapi il 1. da schan. 1950 (AS **1949** I 802 808; BBl **1947** III661). Guardar disp. fin. da quest chapitel (quart chapitel dal titel XIII) a la fin dal DO.
 
 ##### A. En general
 
@@ -7142,7 +7146,7 @@ Sche pliras persunas han deposità ina chaussa, da la quala las relaziuns giurid
 
 ### Ventgavel titel:**[^ventgavel_titel_la_garanzia-1]** La garanzia
 
-[^ventgavel_titel_la_garanzia-1]: Versiun tenor la cifra I da la LF dals 10 da dec. 1941, en vigur dapi il 1. da fan. 1942 ([AS **58** 279](https://fedlex.data.admin.ch/eli/oc/58/279_279_303)290 [644](https://fedlex.data.admin.ch/eli/oc/58/644_646_748); [BBl **1939** II 841](https://fedlex.data.admin.ch/eli/fga/1939/2_841_857_149)). Guardar las disposiziuns transitoricas da quest titel a la fin dal DO.
+[^ventgavel_titel_la_garanzia-1]: Versiun tenor la cifra I da la LF dals 10 da dec. 1941, en vigur dapi il 1. da fan. 1942 ([AS **58** 279](https://fedlex.data.admin.ch/eli/oc/58/279_279_303)290 [644](https://fedlex.data.admin.ch/eli/oc/58/644_646_748); [BBl **1939** II 841](https://fedlex.data.admin.ch/eli/fga/1939/2_841_857_149)). Guardar disp. trans. da quest titel a la fin dal DO.
 
 #### A. Premissas
 
@@ -7810,7 +7814,7 @@ La dissoluziun da la societad na mida nagut vi da las obligaziuns ch’èn vegni
 
 ## Terza partiziun:**[^terza_partiziun_las_societads_commerzial-1]** Las societads commerzialas e l’associaziun
 
-[^terza_partiziun_las_societads_commerzial-1]: Versiun tenor la LF dals 18 da dec. 1936, en vigur dapi il 1. da fan. 1937 ([AS **53** 185](https://fedlex.data.admin.ch/eli/oc/53/185_185_189); [BBl **1928** I 205](https://fedlex.data.admin.ch/eli/fga/1928/1_205_233_253), **1932** I217). Guardar las disposiziuns finalas e transitoricas dals titels XXIV–XXXIII a la fin dal DO.
+[^terza_partiziun_las_societads_commerzial-1]: Versiun tenor la LF dals 18 da dec. 1936, en vigur dapi il 1. da fan. 1937 ([AS **53** 185](https://fedlex.data.admin.ch/eli/oc/53/185_185_189); [BBl **1928** I 205](https://fedlex.data.admin.ch/eli/fga/1928/1_205_233_253), **1932** I217). Guardar disp. fin. e trans. dals titels XXIV–XXXIII a la fin dal DO.
 
 ### Ventgaquatteravel titel: La societad collectiva
 
@@ -8410,7 +8414,7 @@ En il concurs dal commanditari n’han ni ils crediturs da la societad ni la soc
 
 ### Ventgasisavel titel:**[^ventgasisavel_titel_la_societad_anonima-1]** La societad anonima
 
-[^ventgasisavel_titel_la_societad_anonima-1]: Guardar er las disposiziuns finalas da quest titel a la fin dal DO.
+[^ventgasisavel_titel_la_societad_anonima-1]: Guardar er disp. fin. da quest titel a la fin dal DO.
 
 #### Emprim chapitel: Disposiziuns generalas
 
@@ -10494,7 +10498,7 @@ La societad è responsabla per il donn ch’ina persuna, ch’è incumbensada cu
 
 <sup>3</sup> Sche la lescha na pretenda betg ina revisiun ordinaria dal quint annual, pon ils statuts prevair u po la radunanza generala concluder ch’il quint annual vegnia suttamess ad ina controlla ordinaria.
 
-[^art_727-1]: Versiun tenor la cifra 1 da la LF dals 17 da zer. 2011 (dretg da revisiun), en vigur dapi il 1. da schan. 2012 ([AS **2011** 5863](https://fedlex.data.admin.ch/eli/oc/2011/808); [BBl **2008** 159](https://fedlex.data.admin.ch/eli/fga/2008/55)). Guardar er las disposiziuns transitoricas da questa midada.
+[^art_727-1]: Versiun tenor la cifra 1 da la LF dals 17 da zer. 2011 (dretg da revisiun), en vigur dapi il 1. da schan. 2012 ([AS **2011** 5863](https://fedlex.data.admin.ch/eli/oc/2011/808); [BBl **2008** 159](https://fedlex.data.admin.ch/eli/fga/2008/55)). Guardar er disp. trans. da questa midada.
 
 ###### 2. Revisiun limitada
 
@@ -10797,7 +10801,7 @@ Sch’ina schlattaina n’è betg represchentada cun almain 30 pertschient en il
 - 1. ils motivs, pertge che las schlattainas n’èn betg represchentadas sco previs; e
 - 2. las mesiras per promover la schlattaina che n’è betg represchentada uschè bain.
 
-[^art_734f-1]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2021 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)). Guardar er l’art. 4 da las disposiziuns transitoricas da questa midada a la fin dal text.
+[^art_734f-1]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2021 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)). Guardar er art. 4 da las disp. trans. da questa midada a la fin dal text.
 
 ##### E. Reducziun en cas d’ina bilantscha deficitara[^e_reducziun_en_cas_d_ina_bilantscha_defi-1]
 
@@ -13084,7 +13088,7 @@ Per ils commembers da l’associaziun participanta na dastga la participaziun ad
 
 ## Quarta partiziun:**[^quarta_partiziun_il_register_da_commerzi-1]** Il register da commerzi, las firmas commerzialas e la contabilitad commerziala
 
-[^quarta_partiziun_il_register_da_commerzi-1]: Versiun tenor la LF dals 18 da dec. 1936, en vigur dapi il 1. da fan. 1937 ([AS **53** 185](https://fedlex.data.admin.ch/eli/oc/53/185_185_189); [BBl **1928** I 205](https://fedlex.data.admin.ch/eli/fga/1928/1_205_233_253), **1932** I217). Guardar las disposiziuns finalas e transitoricas dals titels XXIV–XXXIII a la fin dal DO.
+[^quarta_partiziun_il_register_da_commerzi-1]: Versiun tenor la LF dals 18 da dec. 1936, en vigur dapi il 1. da fan. 1937 ([AS **53** 185](https://fedlex.data.admin.ch/eli/oc/53/185_185_189); [BBl **1928** I 205](https://fedlex.data.admin.ch/eli/fga/1928/1_205_233_253), **1932** I217). Guardar disp. fin. e trans. dals titels XXIV–XXXIII a la fin dal DO.
 
 ### Trentavel titel:**[^trentavel_titel_il_register_da_commerzi-1]** Il register da commerzi
 
@@ -13145,13 +13149,15 @@ Per ils commembers da l’associaziun participanta na dastga la participaziun ad
 
 <sup>4</sup> La Confederaziun è responsabla per la segirezza dals sistems d’infurmaziun e per la legalitad da l’elavuraziun da las datas.
 
-#### D. Numer d’assicuranza da la AVS e numer persunal
+#### D. Numer da la AVS[^d_numer_da_la_avs_e_numer_persunal-1] e numer persunal
+
+[^d_numer_da_la_avs_e_numer_persunal-1]: Expressiun tenor la cifra 3 da l’agiunta da la LF dals 18 da dec. 2020 (diever sistematic dal numer da la AVS tras las autoritads), en vigur dapi il 1. da schan. 2022 ([AS **2021** 758](https://fedlex.data.admin.ch/eli/oc/2021/758); [BBl **2019** 7359](https://fedlex.data.admin.ch/eli/fga/2019/2681)). Questa midada è vegnida fatga en las disposiziuns numnadas en la AS.
 
 ##### Art. 928*c*
 
-<sup>1</sup> Las autoritads dal register da commerzi utiliseschan sistematicamain il numer d’assicuranza da la AVS per identifitgar persunas natiralas.
+<sup>1</sup> Las autoritads dal register da commerzi utiliseschan sistematicamain il numer da la AVS per identifitgar persunas natiralas.
 
-<sup>2</sup> Ellas communitgeschan il numer d’assicuranza da la AVS mo a posts ed ad instituziuns che basegnan quest numer per ademplir lur incumbensas legalas en connex cun il register da commerzi e ch’èn autorisads d’utilisar sistematicamain quest numer.
+<sup>2</sup> Ellas communitgeschan il numer da la AVS mo a posts ed ad instituziuns che basegnan quest numer per ademplir lur incumbensas legalas en connex cun il register da commerzi e ch’èn autorisads d’utilisar sistematicamain quest numer.
 
 <sup>3</sup> A las persunas natiralas registradas en la banca da datas centrala da las persunas vegn ultra da quai attribuì in numer persunal betg signifitgant.
 
@@ -13392,7 +13398,7 @@ Il Cussegl federal decretescha prescripziuns davart:
 
 ###### Art. 947 e 948[^art_947-1]
 
-[^art_947-1]: Abolì tras la cifra I da la LF dals 25 da sett. 2015 (dretg da firmas), cun effect dapi il 1. da fan. 2016 ([AS **2016** 1507](https://fedlex.data.admin.ch/eli/oc/2016/289); [BBl **2014** 9305](https://fedlex.data.admin.ch/eli/fga/2014/2039)). Guardar dentant la disposiziun transitorica da questa midada a la fin dal text.
+[^art_947-1]: Abolì tras la cifra I da la LF dals 25 da sett. 2015 (dretg da firmas), cun effect dapi il 1. da fan. 2016 ([AS **2016** 1507](https://fedlex.data.admin.ch/eli/oc/2016/289); [BBl **2014** 9305](https://fedlex.data.admin.ch/eli/fga/2014/2039)). Guardar dentant disp. trans. da questa midada a la fin dal text.
 
 ###### Art. 949[^art_949-1]
 
@@ -13416,7 +13422,7 @@ Il Cussegl federal decretescha prescripziuns davart:
 
 La firma d’ina societad commerziala u d’ina associaziun sto sa distinguer cleramain da tut las firmas da societads commerzialas u d’associaziuns ch’èn gia inscrittas en Svizra.
 
-[^art_951-1]: Versiun tenor la cifra I da la LF dals 25 da sett. 2015 (dretg da firmas), en vigur dapi il 1. da fan. 2016 ([AS **2016** 1507](https://fedlex.data.admin.ch/eli/oc/2016/289); [BBl **2014** 9305](https://fedlex.data.admin.ch/eli/fga/2014/2039)). Guardar dentant la disposiziun transitorica da questa midada a la fin dal text.
+[^art_951-1]: Versiun tenor la cifra I da la LF dals 25 da sett. 2015 (dretg da firmas), en vigur dapi il 1. da fan. 2016 ([AS **2016** 1507](https://fedlex.data.admin.ch/eli/oc/2016/289); [BBl **2014** 9305](https://fedlex.data.admin.ch/eli/fga/2014/2039)). Guardar dentant disp. trans. da questa midada a la fin dal text.
 
 ##### IV. Filialas
 
@@ -13474,9 +13480,10 @@ Tras l’inscripziun d’ina firma na vegn la persuna autorisada betg deliberada
 
 <sup>2</sup> Tgi che vegn pregiuditgà tras l’utilisaziun nunautorisada d’ina firma, po dumandar dal derschader da metter ina fin a quest abus; en cas da culpa po el purtar plant per pretender ina indemnisaziun.
 
-### Trentadusavel titel:**[^trentadusavel_titel_contabilitad_commerz-1]** Contabilitad commerziala e rendaquint
+### Trentadusavel titel:**[^trentadusavel_titel_contabilitad_commerz-1]** Contabilitad commerziala, rendaquint, ulteriuras obligaziuns da transparenza e da diligenza**[^trentadusavel_titel_contabilitad_commerz-2]**
 
-[^trentadusavel_titel_contabilitad_commerz-1]: Versiun tenor la cifra I 2 da la LF dals 23 da dec. 2011 (dretg da rendaquint), en vigur dapi il 1. da schan. 2013 ([AS **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [BBl **2008** 1589](https://fedlex.data.admin.ch/eli/fga/2008/416)). Guardar er las disposiziuns transitoricas da questa midada a la fin dal text.
+[^trentadusavel_titel_contabilitad_commerz-1]: Versiun tenor la cifra I 2 da la LF dals 23 da dec. 2011 (dretg da rendaquint), en vigur dapi il 1. da schan. 2013 ([AS **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [BBl **2008** 1589](https://fedlex.data.admin.ch/eli/fga/2008/416)). Guardar er disp. trans. da questa midada a la fin dal text.
+[^trentadusavel_titel_contabilitad_commerz-2]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (cuntraproposta indirecta a l’iniziativa dal pievel «Per interpresas responsablas – per proteger ils umans e l’ambient»), en vigur dapi il 1. da schan. 2022 ([AS **2021** 846](https://fedlex.data.admin.ch/eli/oc/2021/846); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 #### Emprim chapitel: Disposiziuns generalas
 
@@ -13965,13 +13972,75 @@ Il quint da la circulaziun dals daners preschenta mintgamai separadamain la mida
 
 [^art_964-1]: Abolì tras la cifra I da la LF dals 22 da dec. 1999, cun effect dapi il 1. da zer. 2002 ([AS **2002** 949](https://fedlex.data.admin.ch/eli/oc/2002/170); [BBl **1999** 5149](https://fedlex.data.admin.ch/eli/fga/1999/1_5149_4753_4457)).
 
-#### Sisavel chapitel:**[^sisavel_chapitel_transparenza_d_interpre-1]** Transparenza d’interpresas dal sectur da materias primas
+#### Sisavel chapitel:**[^sisavel_chapitel_transparenza_davart_dum-1]** Transparenza davart dumondas betg finanzialas
 
-[^sisavel_chapitel_transparenza_d_interpre-1]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2021 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)). Guardar er l’art. 7 da las disposiziuns transitoricas da questa midada a la fin dal text.
+[^sisavel_chapitel_transparenza_davart_dum-1]: Integrà tras las cifras I e III 1 da la LF dals 19 da zer. 2020 (cuntraproposta indirecta a l’iniziativa dal pievel «Per interpresas responsablas – per proteger ils umans e l’ambient»), en vigur dapi il 1. da schan. 2022 ([AS **2021** 846](https://fedlex.data.admin.ch/eli/oc/2021/846); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)). Guardar er disp. trans. da questa midada a la fin dal text.
 
 ##### A. Princip
 
 ###### Art. 964*a*
+
+<sup>1</sup> Las interpresas suttamettan mintga onn in rapport davart las dumondas betg finanzialas, sch’ellas:
+
+- 1. èn societads d’interess public en il senn da l’artitgel 2 litera c da la Lescha dals 16 da december 2005[^art_964a-1] davart la surveglianza da la revisiun;
+- 2. han durant dus onns da gestiun consecutivs – ensemen cun las interpresas svizras u estras ch’ellas controlleschan – almain 500 plazzas a temp cumplain en la media annuala; e
+  surpassan durant dus onns da gestiun consecutivs – ensemen cun las interpresas svizras u estras ch’ellas controlleschan – almain ina da las suandantas grondezzas:
+  - a. ina summa da bilantscha da 20 milliuns francs,
+  - b. in retgav da la svieuta da 40 milliuns francs.
+- 3.
+
+<sup>2</sup> Deliberadas da questa obligaziun èn interpresas che vegnan controlladas d’ina autra interpresa:
+
+- 1. per la quala l’alinea 1 è applitgabel; u
+- 2. che sto far in rapport equivalent tenor il dretg ester.
+
+[^art_964a-1]: [SR **221.302**](https://fedlex.data.admin.ch/eli/cc/2007/533)
+
+##### B. Intent e cuntegn dal rapport
+
+###### Art. 964*b*
+
+<sup>1</sup> Il rapport davart las dumondas betg finanzialas infurmescha davart dumondas da l’ambient, en spezial davart las finamiras da CO<sub>2</sub>, davart dumondas socialas, davart dumondas da persunal, davart il respect dals dretgs umans sco er davart il cumbat cunter la corrupziun. Il rapport cuntegna quellas indicaziuns ch’èn necessarias per chapir l’andament ed il resultat da las fatschentas, la situaziun da l’interpresa sco er las consequenzas da sia activitad sin quests aspects.
+
+<sup>2</sup> Il rapport cuntegna en spezial:
+
+- 1. ina descripziun dal model da fatschenta;
+- 2. ina descripziun dals concepts persequitads areguard las dumondas tenor l’alinea 1, inclusiv l’examinaziun da la diligenza che vegn applitgada;
+- 3. ina preschentaziun da las mesiras prendidas per realisar quests concepts sco er ina valitaziun da l’efficacitad da questas mesiras;
+  ina descripziun da las ristgas essenzialas en connex cun las dumondas tenor l’alinea 1 sco er dal management da questas ristgas tras l’interpresa; decisivas èn las ristgas:
+  - a. che resultan tras l’atgna activitad commerziala da l’interpresa, e
+  - b. che resultan – en cas che quai è relevant e commensurà – tras sias relaziuns commerzialas, tras ses products u tras ses servetschs;
+- 4.
+- 5. ils indicaturs da prestaziuns ch’èn essenzials per las activitads da l’interpresa areguard las dumondas tenor l’alinea 1.
+
+<sup>3</sup> Sch’il rapport sa basa sin ovras reglamentaras naziunalas, europeicas u internaziunalas, sco en spezial las Directivas da l’Organisaziun da cooperaziun e svilup economic (OECD), sto l’ovra reglamentara applitgada vegnir numnada en il rapport. Sche talas ovras reglamentaras vegnan applitgadas, stoi vegnir garantì che tut las prescripziuns da quest artitgel èn ademplidas. En cas da basegn sto vegnir redigì in rapport cumplementar.
+
+<sup>4</sup> Sch’ina interpresa controllescha, suletta u ensemen cun autras interpresas, ina u pliras interpresas svizras u estras, cumpiglia il rapport tut questas interpresas.
+
+<sup>5</sup> Sche l’interpresa na persequitescha betg in concept areguard ina u pliras dumondas tenor l’alinea 1, sto ella explitgar e motivar quai cleramain en il rapport.
+
+<sup>6</sup> Il rapport sto vegnir redigì en ina lingua naziunala u en englais.
+
+##### C. Approvaziun, publicaziun, gestiun e conservaziun
+
+###### Art. 964*c*
+
+<sup>1</sup> Il rapport davart las dumondas betg finanzialas sto vegnir approvà e suttascrit tras l’organ directiv u administrativ suprem sco er approvà tras l’organ ch’è responsabel per l’approvaziun dal quint annual.
+
+<sup>2</sup> L’organ directiv u administrativ suprem procura ch’il rapport:
+
+- 1. vegnia publitgà sin via electronica immediatamain suenter l’approvaziun;
+- 2. restia accessibel a la publicitad durant almain 10 onns.
+
+<sup>3</sup> Per manar e per conservar ils rapports vala l’artitgel 958*f* tenor il senn.
+
+#### Settavel chapitel:**[^settavel_chapitel_transparenza_d_interpr-1]** Transparenza d’interpresas dal sectur da materias primas
+
+[^settavel_chapitel_transparenza_d_interpr-1]: Oriundamain: sisavel chapitel ed art. 964*a*–964*f*. Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2021 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)). Guardar er art. 7 da las disp. trans. da questa midada a la fin dal text.
+
+##### A. Princip
+
+###### Art. 964*d*
 
 <sup>1</sup> Interpresas ch’èn obligadas tras lescha da far ina revisiun ordinaria e ch’èn – sezzas u tras ina interpresa controllada dad ellas – activas en il sectur da l’explotaziun da minerals, da petroli u da gas natiral ubain dal tagl da laina en guauds primars, ston rediger mintga onn in rapport davart ils pajaments a posts statals.
 
@@ -13985,7 +14054,7 @@ Il quint da la circulaziun dals daners preschenta mintgamai separadamain la mida
 
 ##### B. Tips da prestaziuns
 
-###### Art. 964*b*
+###### Art. 964*e*
 
 <sup>1</sup> Ils pajaments a posts statals pon consister da prestaziuns en daners u da prestaziuns materialas. Els cumpiglian en spezial ils suandants tips da prestaziuns:
 
@@ -14001,7 +14070,7 @@ Il quint da la circulaziun dals daners preschenta mintgamai separadamain la mida
 
 ##### C. Furma e cuntegn dal rapport
 
-###### Art. 964*c*
+###### Art. 964*f*
 
 <sup>1</sup> Il rapport davart ils pajaments a posts statals cumpiglia mo pajaments che resultan da l’activitad commerziala en l’industria ch’explotescha minerals, petroli u gas natiral u en il sectur dal tagl da laina en guauds primars.
 
@@ -14013,7 +14082,7 @@ Il quint da la circulaziun dals daners preschenta mintgamai separadamain la mida
 
 ##### D. Publicaziun
 
-###### Art. 964*d*
+###### Art. 964*g*
 
 <sup>1</sup> Il rapport davart ils pajaments a posts statals sto vegnir publitgà en furma electronica entaifer 6 mais suenter la fin da l’onn da gestiun.
 
@@ -14023,19 +14092,71 @@ Il quint da la circulaziun dals daners preschenta mintgamai separadamain la mida
 
 ##### E. Gestiun e conservaziun
 
-###### Art. 964*e*
+###### Art. 964*h*
 
 Per manar e per conservar il rapport davart ils pajaments a posts statals vala analogamain l’artitgel 958*f*.
 
 ##### F. Extensiun dal champ d’applicaziun
 
-###### Art. 964*f*
+###### Art. 964*i*
 
-En il rom d’in proceder coordinà sin plaun internaziunal po il Cussegl federal fixar che las obligaziuns tenor ils artitgels 964*a*–964*e* valian er per interpresas che fan commerzi cun materias primas.
+En il rom d’in proceder coordinà sin plaun internaziunal po il Cussegl federal fixar che las obligaziuns tenor ils artitgels 964*d*–964*h* valian er per interpresas che fan commerzi cun materias primas.
+
+#### Otgavel chapitel:**[^otgavel_chapitel_obligaziuns_da_diligenz-1]** Obligaziuns da diligenza e transparenza areguard minerals e metals che derivan da territoris da conflict ed areguard la lavur d’uffants
+
+[^otgavel_chapitel_obligaziuns_da_diligenz-1]: Integrà tras las cifras I e III 1 da la LF dals 19 da zer. 2020 (cuntraproposta indirecta a l’iniziativa dal pievel «Per interpresas responsablas – per proteger ils umans e l’ambient»), en vigur dapi il 1. da schan. 2022 ([AS **2021** 846](https://fedlex.data.admin.ch/eli/oc/2021/846); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)). Guardar er disp. trans. da questa midada a la fin dal text.
+
+##### A. Princip
+
+###### Art. 964*j*
+
+<sup>1</sup> Interpresas che han la sedia, l’administraziun principala u il domicil principal en Svizra ston observar obligaziuns da diligenza en la chadaina da furniziun e suttametter in rapport en chaussa, sch’ellas:
+
+- 1. mettan en libra circulaziun en Svizra u elavuran en Svizra minerals u metals che cuntegnan zin, tantal, volfram u aur e che derivan da territoris da conflict u d’auta ristga; u
+- 2. offran products u servetschs, per ils quals igl exista in suspect motivà ch’els sajan vegnids producids u furnids cun agid da lavur d’uffants.
+
+<sup>2</sup> Il Cussegl federal fixescha quantitads d’import annualas per minerals e per metals, fin a las qualas ina interpresa è deliberada da l’obligaziun da diligenza e da rapport.
+
+<sup>3</sup> El fixescha, sut tge premissas che interpresas pitschnas e mesaunas sco er interpresas cun pitschnas ristgas en il sectur da la lavur d’uffants èn deliberadas d’examinar, sch’igl exista in suspect motivà da lavur d’uffants.
+
+<sup>4</sup> El fixescha, sut tge premissas che las interpresas che observan in’ovra reglamentara equivalenta renconuschida sin plaun internaziunal, sco en spezial las Directivas da la OECD, èn deliberadas da las obligaziuns da diligenza e da rapport.
+
+##### B. Obligaziuns da diligenza
+
+###### Art. 964*k*
+
+<sup>1</sup> Las interpresas mainan in sistem da management e fixeschan per quest intent il suandant:
+
+- 1. la politica concernent la chadaina da furniziun per minerals e per metals che derivan eventualmain da territoris da conflict u d’auta ristga;
+- 2. la politica concernent la chadaina da furniziun per products u per servetschs, per ils quals igl exista in suspect motivà da lavur d’uffants;
+- 3. in sistem che permetta da repersequitar la chadaina da furniziun.
+
+<sup>2</sup> Las interpresas erueschan e giuditgeschan las ristgas da consequenzas nuschaivlas en lur chadaina da furniziun. Ellas elavuran in plan da management da las ristgas e prendan mesiras per minimar las ristgas constatadas.
+
+<sup>3</sup> Las interpresas laschan examinar ina persuna spezialisada independenta, sche las obligaziuns da diligenza areguard ils minerals ed ils metals vegnan observadas.
+
+<sup>4</sup> Il Cussegl federal decretescha las prescripziuns pli detagliadas; per quest intent resguarda el ovras reglamentaras renconuschidas sin plaun internaziunal, sco en spezial las Directivas da la OECD.
+
+##### C. Rapport
+
+###### Art. 964*l*
+
+<sup>1</sup> L’organ directiv u administrativ suprem suttametta mintga onn in rapport davart l’adempliment da las obligaziuns da diligenza.
+
+<sup>2</sup> Il rapport sto vegnir redigì en ina lingua naziunala u en englais.
+
+<sup>3</sup> L’organ directiv u administrativ suprem procura ch’il rapport:
+
+- 1. vegnia publitgà sin via electronica entaifer 6 mais suenter la fin da l’onn da gestiun;
+- 2. restia accessibel a la publicitad durant almain 10 onns.
+
+<sup>4</sup> Per manar e per conservar ils rapports vala l’artitgel 958*f* tenor il senn.
+
+<sup>5</sup> Interpresas che offran products e servetschs d’interpresas che han fatg in rapport, na ston betg far in agen rapport per quests products e servetschs.
 
 ## Tschintgavla partiziun:**[^tschintgavla_partiziun_las_vaglias-1]** Las vaglias
 
-[^tschintgavla_partiziun_las_vaglias-1]: Versiun tenor la LF dals 18 da dec. 1936, en vigur dapi il 1. da fan. 1937 ([AS **53** 185](https://fedlex.data.admin.ch/eli/oc/53/185_185_189); [BBl **1928** I 205](https://fedlex.data.admin.ch/eli/fga/1928/1_205_233_253), [**1932** I 217](https://fedlex.data.admin.ch/eli/fga/1932/1_217__)). Guardar las disposiziuns finalas e transitoricas dals titels XXIV–XXXIII a la fin dal DO.
+[^tschintgavla_partiziun_las_vaglias-1]: Versiun tenor la LF dals 18 da dec. 1936, en vigur dapi il 1. da fan. 1937 ([AS **53** 185](https://fedlex.data.admin.ch/eli/oc/53/185_185_189); [BBl **1928** I 205](https://fedlex.data.admin.ch/eli/fga/1928/1_205_233_253), [**1932** I 217](https://fedlex.data.admin.ch/eli/fga/1932/1_217__)). Guardar disp. fin. e trans. dals titels XXIV–XXXIII a la fin dal DO.
 
 ### Trentatraisavel titel: Ils titels nominals, ils titels al possessur ed ils titels a l’ordra
 
@@ -16055,7 +16176,7 @@ Ils titels da martganzia che vegnan emess d’in possessur d’in magasin u d’
 
 #### Segund chapitel:**[^segund_chapitel_la_cuminanza_dals_credit-1]** La cuminanza dals crediturs en cas d’obligaziuns d’emprest
 
-[^segund_chapitel_la_cuminanza_dals_credit-1]: Versiun tenor la cifra I da la LF dal 1. d’avr. 1949, en vigur dapi il 1. da schan. 1950 (AS **1949** I 791 801; [BBl **1947** III 869](https://fedlex.data.admin.ch/eli/fga/1947/3_869_905_)). Guardar las disposiziuns finalas da quest chapitel (segund chapitel dal titel XXXIV) a la fin dal DO.
+[^segund_chapitel_la_cuminanza_dals_credit-1]: Versiun tenor la cifra I da la LF dal 1. d’avr. 1949, en vigur dapi il 1. da schan. 1950 (AS **1949** I 791 801; [BBl **1947** III 869](https://fedlex.data.admin.ch/eli/fga/1947/3_869_905_)). Guardar disp. fin. da quest chapitel (segund chapitel dal titel XXXIV) a la fin dal DO.
 
 ##### A. Premissas
 
@@ -16709,9 +16830,11 @@ Ils artitgels 4–8 valan per societads che n’han betg quotà titels da partic
 
 [^disposiziuns_transitoricas_da_la_midada_-7]: [AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)
 
-### A.–C. ...
+### A.–C.
 
 #### Art. 1–3[^art_1-7]
+
+...
 
 [^art_1-7]: Entran en vigur pli tard ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
@@ -16733,7 +16856,13 @@ Ils artitgels 4–8 valan per societads che n’han betg quotà titels da partic
 
 #### Art. 7
 
-Ils artitgels 964*a*–964*e* vegnan applitgads per l’emprima giada per l’onn da gestiun che cumenza 1 onn suenter l’entrada en vigur dal dretg nov.
+Ils artitgels 964*d*–964*h* vegnan applitgads per l’emprima giada per l’onn da gestiun che cumenza 1 onn suenter l’entrada en vigur dal dretg nov.
+
+## Disposiziun transitorica da la midada dals 19 da zercladur 2020**[^disposiziun_transitorica_da_la_midada_da-2]**
+
+[^disposiziun_transitorica_da_la_midada_da-2]: [AS **2021** 846](https://fedlex.data.admin.ch/eli/oc/2021/846); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)
+
+Las prescripziuns dal 6. chapitel e dal 8. chapitel dal 32. titel vegnan applitgadas per l’emprima giada per l’onn da gestiun che cumenza 1 onn suenter l’entrada en vigur da la midada dals 19 da zercladur 2020.
 
 ## Disposiziuns finalas da l’otgavel titel e da l’otgavel titel<sup>bis</sup>**[^disposiziuns_finalas_da_l_otgavel_titel_-1]**
 
@@ -16826,16 +16955,16 @@ Cun l’entrada en vigur da questa lescha vegnan abolids:
 - 11. ils artitgels 20 alinea 2 e 59 da la Lescha federala dals 20 da settember 1963[^art_6-10] davart la furmaziun professiunala;
 - 12. ils artitgels 64[^art_6-11] e 72 alinea 2 litera *a* da la Lescha federala dals 13 da mars 1964[^art_6-12] davart la lavur en l’industria, en il mastergn ed en il commerzi.
 
-[^art_6-1]: [BS **8** 281; [AS **1959** 858](https://fedlex.data.admin.ch/eli/oc/1959/858_888_876), [**1964** 965](https://fedlex.data.admin.ch/eli/oc/1964/965_961_981)cifras I–III, **1968** 64, **1977** 2249 cifra I 611, **1978** 1836 agiunta cifra 4, **1982** 196 1676 agiunta cifra 1 2184 art. 114, **1990** 1091,**1991** 362 cifra II 412, **1992** 288 agiunta cifra 37 2350, **1995** 511. [AS **1995** 1328](https://fedlex.data.admin.ch/eli/oc/1995/1328_1328_1328)agiunta cifra 1]
+[^art_6-1]: [BS **8** 281; [AS **1959** 858](https://fedlex.data.admin.ch/eli/oc/1959/858_888_876); [**1964** 965](https://fedlex.data.admin.ch/eli/oc/1964/965_961_981)cifras I–II; **1968** 6; **1977** 2249 cifra I, 611; **1978** 1836 agiunta cifra 4; **1982** 196, 1676 agiunta cifra 1, 2184 art. 114; **1990** 1091; **1991** 362 cifra II 412; **1992** 288 agiunta cifra 37, 2350; **1995** 511. [AS **1995** 1328](https://fedlex.data.admin.ch/eli/oc/1995/1328_1328_1328)agiunta cifra 1]
 [^art_6-2]: [SR **821.41**](https://fedlex.data.admin.ch/eli/cc/30/535_539_517)
-[^art_6-3]: [BS **8** 229; [AS **1951** 1231](https://fedlex.data.admin.ch/eli/oc/1951/1231_1239_1273)art. 14 al. 2, [**1966** 57](https://fedlex.data.admin.ch/eli/oc/1966/57_57_57)art. 68. [AS **1983** 108](https://fedlex.data.admin.ch/eli/oc/1983/108_108_108)art. 21 cifra 3]
+[^art_6-3]: [BS **8** 229; [AS **1951** 1231](https://fedlex.data.admin.ch/eli/oc/1951/1231_1239_1273)art. 14 al. 2; [**1966** 57](https://fedlex.data.admin.ch/eli/oc/1966/57_57_57)art. 68. [AS **1983** 108](https://fedlex.data.admin.ch/eli/oc/1983/108_108_108)art. 21 cifra 3]
 [^art_6-4]: [BS **2** 776; [AS **1966** 57](https://fedlex.data.admin.ch/eli/oc/1966/57_57_57)art. 69]
 [^art_6-5]: [AS **1949** II 1293]
-[^art_6-6]: [[AS **1953** 1073](https://fedlex.data.admin.ch/eli/oc/1953/1073_1095_1133), [**1954** 1364](https://fedlex.data.admin.ch/eli/oc/1954/1364_1399_1426)art. 1, [**1958** 659](https://fedlex.data.admin.ch/eli/oc/1958/659_688_688), [**1959** 588](https://fedlex.data.admin.ch/eli/oc/1959/588_610_590), [**1960** 1279](https://fedlex.data.admin.ch/eli/oc/1960/1279_1334_1335), [**1962** 203](https://fedlex.data.admin.ch/eli/oc/1962/203_205_207)[1144](https://fedlex.data.admin.ch/eli/oc/1962/1144_1185_1191)art. 14 [1412](https://fedlex.data.admin.ch/eli/oc/1962/1412_1463_1472), [**1967** 722](https://fedlex.data.admin.ch/eli/oc/1967/722_766_760), [**1968** 92](https://fedlex.data.admin.ch/eli/oc/1968/92_92_95), [**1974** 763](https://fedlex.data.admin.ch/eli/oc/1974/763_763_763), [**1975** 1088](https://fedlex.data.admin.ch/eli/oc/1975/1088_1088_1088), [**1977** 2249](https://fedlex.data.admin.ch/eli/oc/1977/2249_2249_2249)cifra I 921 942 [931](https://fedlex.data.admin.ch/eli/oc/1977/931_931_931),[**1979** 2058](https://fedlex.data.admin.ch/eli/oc/1979/2058_2060_2060), [**1982** 1676](https://fedlex.data.admin.ch/eli/oc/1982/1676_1676_1676)agiunta cifra 6, [**1988** 640](https://fedlex.data.admin.ch/eli/oc/1988/640_640_640), [**1989** 504](https://fedlex.data.admin.ch/eli/oc/1989/504_504_504)art. 33 lit. c, [**1991** 362](https://fedlex.data.admin.ch/eli/oc/1991/362_362_362)cifra II 51 [857](https://fedlex.data.admin.ch/eli/oc/1991/857_857_857)agiunta cifra 25 [2611](https://fedlex.data.admin.ch/eli/oc/1991/2611_2611_2611), [**1992** 1860](https://fedlex.data.admin.ch/eli/oc/1992/1860_1860_1860)art. 75 cifra 5 [1986](https://fedlex.data.admin.ch/eli/oc/1992/1986_1986_1986)art. 36 al. 1, [**1993** 1410](https://fedlex.data.admin.ch/eli/oc/1993/1410_1410_1410)art. 92 cifra 4 [1571](https://fedlex.data.admin.ch/eli/oc/1993/1571_1571_1571)[2080](https://fedlex.data.admin.ch/eli/oc/1993/2080_2080_2080)agiunta cifra 11, [**1994** 28](https://fedlex.data.admin.ch/eli/oc/1994/28_28_28), [**1995** 1469](https://fedlex.data.admin.ch/eli/oc/1995/1469_1469_1469)art. 59 cifra 3 [1837](https://fedlex.data.admin.ch/eli/oc/1995/1837_1837_1837)[3517](https://fedlex.data.admin.ch/eli/oc/1995/3517_3517_3517)cifra I 2, [**1996** 2588](https://fedlex.data.admin.ch/eli/oc/1996/2588_2588_2588)agiunta cifra 2 [2783](https://fedlex.data.admin.ch/eli/oc/1996/2783_2783_2783), [**1997** 1187](https://fedlex.data.admin.ch/eli/oc/1997/1187_1187_1187)[1190](https://fedlex.data.admin.ch/eli/oc/1997/1190_1190_1190), [**1998** 1822](https://fedlex.data.admin.ch/eli/oc/1998/1822_1822_1822). [AS **1998** 3033](https://fedlex.data.admin.ch/eli/oc/1998/3033_3033_3033)agiunta lit. c]
+[^art_6-6]: [[AS **1953** 1073](https://fedlex.data.admin.ch/eli/oc/1953/1073_1095_1133); [**1954** 1364](https://fedlex.data.admin.ch/eli/oc/1954/1364_1399_1426)art. 1; [**1958** 659](https://fedlex.data.admin.ch/eli/oc/1958/659_688_688); [**1959** 588](https://fedlex.data.admin.ch/eli/oc/1959/588_610_590); [**1960** 1279](https://fedlex.data.admin.ch/eli/oc/1960/1279_1334_1335); [**1962** 203](https://fedlex.data.admin.ch/eli/oc/1962/203_205_207), [1144](https://fedlex.data.admin.ch/eli/oc/1962/1144_1185_1191)art. 14, [1412](https://fedlex.data.admin.ch/eli/oc/1962/1412_1463_1472); [**1967** 722](https://fedlex.data.admin.ch/eli/oc/1967/722_766_760); [**1968** 92](https://fedlex.data.admin.ch/eli/oc/1968/92_92_95); [**1974** 763](https://fedlex.data.admin.ch/eli/oc/1974/763_763_763); [**1975** 1088](https://fedlex.data.admin.ch/eli/oc/1975/1088_1088_1088); [**1977** 2249](https://fedlex.data.admin.ch/eli/oc/1977/2249_2249_2249)cifra I, 921, 942, [931](https://fedlex.data.admin.ch/eli/oc/1977/931_931_931); [**1979** 2058](https://fedlex.data.admin.ch/eli/oc/1979/2058_2060_2060); [**1982** 1676](https://fedlex.data.admin.ch/eli/oc/1982/1676_1676_1676)agiunta cifra 6; [**1988** 640](https://fedlex.data.admin.ch/eli/oc/1988/640_640_640); [**1989** 504](https://fedlex.data.admin.ch/eli/oc/1989/504_504_504)art. 33 lit. c; [**1991** 362](https://fedlex.data.admin.ch/eli/oc/1991/362_362_362)cifra II 51; [857](https://fedlex.data.admin.ch/eli/oc/1991/857_857_857)agiunta cifra 25; [2611](https://fedlex.data.admin.ch/eli/oc/1991/2611_2611_2611); [**1992** 1860](https://fedlex.data.admin.ch/eli/oc/1992/1860_1860_1860)art. 75 cifra 5, [1986](https://fedlex.data.admin.ch/eli/oc/1992/1986_1986_1986)art. 36 al. 1; [**1993** 1410](https://fedlex.data.admin.ch/eli/oc/1993/1410_1410_1410)art. 92 cifra 4, [1571](https://fedlex.data.admin.ch/eli/oc/1993/1571_1571_1571), [2080](https://fedlex.data.admin.ch/eli/oc/1993/2080_2080_2080)agiunta cifra 11; [**1994** 28](https://fedlex.data.admin.ch/eli/oc/1994/28_28_28); [**1995** 1469](https://fedlex.data.admin.ch/eli/oc/1995/1469_1469_1469)art. 59 cifra 3, [1837](https://fedlex.data.admin.ch/eli/oc/1995/1837_1837_1837), [3517](https://fedlex.data.admin.ch/eli/oc/1995/3517_3517_3517)cifra I 2; [**1996** 2588](https://fedlex.data.admin.ch/eli/oc/1996/2588_2588_2588)agiunta cifra 2, [2783](https://fedlex.data.admin.ch/eli/oc/1996/2783_2783_2783); [**1997** 1187](https://fedlex.data.admin.ch/eli/oc/1997/1187_1187_1187), [1190](https://fedlex.data.admin.ch/eli/oc/1997/1190_1190_1190); [**1998** 1822](https://fedlex.data.admin.ch/eli/oc/1998/1822_1822_1822). [AS **1998** 3033](https://fedlex.data.admin.ch/eli/oc/1998/3033_3033_3033)agiunta lit. c]
 [^art_6-7]: [SR **834.1**](https://fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050). Ussa: LF davart l’urden da cumpensaziun dal gudogn per persunas che prestan servetsch ed en cas d’ina maternitad (L davart l’urden da cumpensaziun dal gudogn, LCG).
 [^art_6-8]: [SR **221.215.311**](https://fedlex.data.admin.ch/eli/cc/1956/1543_1645_1658)
-[^art_6-9]: [[AS **1962** 1089](https://fedlex.data.admin.ch/eli/oc/1962/1089_1127_1131), [**1964** 487](https://fedlex.data.admin.ch/eli/oc/1964/487_483_485)art. 22 al. 2 lit. b,[**1968** 1025](https://fedlex.data.admin.ch/eli/oc/1968/1025_1065_981)art. 35, [**1969** 310](https://fedlex.data.admin.ch/eli/oc/1969/310_318_319)cifra III, **1971** 751, [**1978** 50](https://fedlex.data.admin.ch/eli/oc/1978/50_50_50)[570](https://fedlex.data.admin.ch/eli/oc/1978/570_570_), [**1985** 1649](https://fedlex.data.admin.ch/eli/oc/1985/1649_1649_1649), [**1990** 1882](https://fedlex.data.admin.ch/eli/oc/1990/1882_1882_1882)agiunta cifra 7, [**1992** 288](https://fedlex.data.admin.ch/eli/oc/1992/288_288_288)agiunta cifra 22, **1993** 2043 agiunta cifra 3, [**1994** 2626](https://fedlex.data.admin.ch/eli/oc/1994/2626_2626_2626)art. 71]
-[^art_6-10]: [[AS **1965** 321](https://fedlex.data.admin.ch/eli/oc/1965/321_325_321), [**1968** 86](https://fedlex.data.admin.ch/eli/oc/1968/86_87_89), [**1972** 1681](https://fedlex.data.admin.ch/eli/oc/1972/1681_1709_1885), [**1975** 1078](https://fedlex.data.admin.ch/eli/oc/1975/1078_1078_1078)cifra III, [**1977** 2249](https://fedlex.data.admin.ch/eli/oc/1977/2249_2249_2249)cifra I 331. [AS **1979** 1687](https://fedlex.data.admin.ch/eli/oc/1979/1687_1687_1687)art. 75]
+[^art_6-9]: [[AS **1962** 1089](https://fedlex.data.admin.ch/eli/oc/1962/1089_1127_1131); [**1964** 487](https://fedlex.data.admin.ch/eli/oc/1964/487_483_485)art. 22 al. 2 lit. b;[**1968** 1025](https://fedlex.data.admin.ch/eli/oc/1968/1025_1065_981)art. 35; [**1969** 310](https://fedlex.data.admin.ch/eli/oc/1969/310_318_319)cifra III; **1971** 751; [**1978** 50](https://fedlex.data.admin.ch/eli/oc/1978/50_50_50), [570](https://fedlex.data.admin.ch/eli/oc/1978/570_570_); [**1985** 1649](https://fedlex.data.admin.ch/eli/oc/1985/1649_1649_1649); [**1990** 1882](https://fedlex.data.admin.ch/eli/oc/1990/1882_1882_1882)agiunta cifra 7; [**1992** 288](https://fedlex.data.admin.ch/eli/oc/1992/288_288_288)agiunta cifra 22; **1993** 2043 agiunta cifra 3; [**1994** 2626](https://fedlex.data.admin.ch/eli/oc/1994/2626_2626_2626)art. 71]
+[^art_6-10]: [[AS **1965** 321](https://fedlex.data.admin.ch/eli/oc/1965/321_325_321), [428](https://fedlex.data.admin.ch/eli/oc/1965/428__); [**1968** 86](https://fedlex.data.admin.ch/eli/oc/1968/86_87_89); [**1972** 1681](https://fedlex.data.admin.ch/eli/oc/1972/1681_1709_1885); [**1975** 1078](https://fedlex.data.admin.ch/eli/oc/1975/1078_1078_1078)cifra III; [**1977** 2249](https://fedlex.data.admin.ch/eli/oc/1977/2249_2249_2249)cifra I 331. [AS **1979** 1687](https://fedlex.data.admin.ch/eli/oc/1979/1687_1687_1687)art. 75]
 [^art_6-11]: Quest artitgel è ussa abolì.
 [^art_6-12]: [SR **822.11**](https://fedlex.data.admin.ch/eli/cc/1966/57_57_57)
 
@@ -17019,8 +17148,8 @@ Cambialas e schecs ch’èn vegnids emess avant l’entrada en vigur da questa l
 
 Las disposiziuns da l’Ordinaziun dals 20 da favrer 1918[^art_13-2] davart la cuminanza da crediturs en cas d’obligaziuns d’emprest e dals conclus cumplettants dal Cussegl federal[^art_13-3] restan vinavant en vigur per ils cas, per ils quals ellas vegnissan applitgadas.
 
-[^art_13-2]: [[AS **34** 231](https://fedlex.data.admin.ch/eli/oc/34/231_231_249), [**35** 297](https://fedlex.data.admin.ch/eli/oc/35/297_301_396), [**36** 623](https://fedlex.data.admin.ch/eli/oc/36/623_637_599)[893](https://fedlex.data.admin.ch/eli/oc/36/893_913_933)]
-[^art_13-3]: [[AS **51** 673](https://fedlex.data.admin.ch/eli/oc/51/673_684_779), [**53** 454](https://fedlex.data.admin.ch/eli/oc/53/454_454_459), [**57** 1514](https://fedlex.data.admin.ch/eli/oc/57/1514_1549_1595), [**58** 934](https://fedlex.data.admin.ch/eli/oc/58/934_936_978), **62** 1088, [**63** 1342](https://fedlex.data.admin.ch/eli/oc/63/1342_1343_1348)]
+[^art_13-2]: [[AS **34** 231](https://fedlex.data.admin.ch/eli/oc/34/231_231_249); [**35** 297](https://fedlex.data.admin.ch/eli/oc/35/297_301_396); [**36** 623](https://fedlex.data.admin.ch/eli/oc/36/623_637_599), [893](https://fedlex.data.admin.ch/eli/oc/36/893_913_933)]
+[^art_13-3]: [[AS **51** 673](https://fedlex.data.admin.ch/eli/oc/51/673_684_779); [**53** 454](https://fedlex.data.admin.ch/eli/oc/53/454_454_459); [**57** 1514](https://fedlex.data.admin.ch/eli/oc/57/1514_1549_1595); [**58** 934](https://fedlex.data.admin.ch/eli/oc/58/934_936_978); **62** 1088; [**63** 1342](https://fedlex.data.admin.ch/eli/oc/63/1342_1343_1348)]
 
 ### H. ...
 
@@ -17122,7 +17251,7 @@ En cumplettaziun da l’artitgel 685*d* alinea 1 po la societad – sin basa da 
 
 Societads che han – applitgond l’artitgel 10 da las disposiziuns finalas e transitoricas da la Lescha federala dals 18 da december 1936 davart la revisiun dals titels 24–33 dal Dretg d’obligaziuns[^art_5-3] – mantegnì aczias cun dretg da votar che han ina valur nominala sut 10 francs, sco er societads, tar las qualas la valur nominala da las aczias pli grondas importa dapli che diesch giadas la valur nominala da las aczias pli pitschnas, na ston betg adattar lur statuts a l’artitgel 693 alinea 2 segunda frasa. Ellas na dastgan dentant emetter naginas aczias novas pli, da las qualas la valur nominala importa dapli che diesch giadas la valur nominala da las aczias pli pitschnas u main che 10 pertschient da la valur nominala da las aczias pli grondas.
 
-[^art_5-3]: Guardar l’annotaziun numnada survart.
+[^art_5-3]: Guardar annotaziun numnada survart.
 
 ##### 4. Maioritads qualifitgadas
 
@@ -17165,4 +17294,4 @@ Il Cussegl federal fixescha l’entrada en vigur.
 
 [^disposiziuns_finalas_dal_segund_chapitel-2]: Las modificaziuns pon vegnir consultadas en la AS **1949** I 791.
 [^disposiziuns_finalas_dal_segund_chapitel-3]: Las modificaziuns pon vegnir consultadas en la AS **1949** I 791.
-[^disposiziuns_finalas_dal_segund_chapitel-4]: [[AS **34** 231](https://fedlex.data.admin.ch/eli/oc/34/231_231_249), [**35** 297](https://fedlex.data.admin.ch/eli/oc/35/297_301_396), [**36** 623](https://fedlex.data.admin.ch/eli/oc/36/623_637_599)[893](https://fedlex.data.admin.ch/eli/oc/36/893_913_933)]
+[^disposiziuns_finalas_dal_segund_chapitel-4]: [[AS **34** 231](https://fedlex.data.admin.ch/eli/oc/34/231_231_249); [**35** 297](https://fedlex.data.admin.ch/eli/oc/35/297_301_396); [**36** 623](https://fedlex.data.admin.ch/eli/oc/36/623_637_599), [893](https://fedlex.data.admin.ch/eli/oc/36/893_913_933)]

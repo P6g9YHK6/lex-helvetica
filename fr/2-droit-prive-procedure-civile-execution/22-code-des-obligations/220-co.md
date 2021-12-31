@@ -3,8 +3,8 @@ sr: "220"
 title: "Loi fédérale du 30 mars 1911 complétant le Code civil suisse (Livre cinquième: Droit des obligations)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20210701/fr"
-version_date: "2021-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20220101/fr"
+version_date: "2022-01-01"
 type: "Loi fédérale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (Livre cinquième: Droit des obligations)
 
-du 30 mars 1911 (Etat le 1<sup>er</sup> juillet 2021)
+du 30 mars 1911 (Etat le 1<sup>er</sup> janvier 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -430,13 +430,17 @@ Sont réservées les dispositions spéciales sur les pouvoirs des représentants
 - a. le fournisseur de biens ou de services a agi dans le cadre d’une activité professionnelle ou commerciale et que
 - b. la prestation de l’acquéreur dépasse 100 francs.
 
-<sup>2</sup> Ces dispositions ne sont applicables ni aux contrats d’assurance ni aux actes juridiques conclus par des établissements financiers ou par des banques dans le cadre de contrats de prestations financières existants au sens de la loi fédérale du 15 juin 2018 sur les services financiers[^art_40a-2].[^art_40a-3]
+<sup>2</sup> Ces dispositions ne sont pas applicables aux actes juridiques conclus par des établissements financiers ou par des banques dans le cadre de contrats de prestations financières existants au sens de la loi fédérale du 15 juin 2018 sur les services financiers[^art_40a-2].[^art_40a-3]
+
+<sup>2bis</sup> Pour les contrats d’assurance, les dispositions de la loi du 2 avril 1908 sur le contrat d’assurance[^art_40a-4] sont applicables.[^art_40a-5]
 
 <sup>3</sup> En cas de modification importante du pouvoir d’achat de la monnaie, le Conseil fédéral adapte en conséquence le montant indiqué à l’al. 1, let. b.
 
 [^art_40a-1]: Introduit par le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1<sup>er</sup> juil. 1991 ([RO **1991** 846](https://fedlex.data.admin.ch/eli/oc/1991/846_846_846); [FF **1986** II 360](https://fedlex.data.admin.ch/eli/fga/1986/2_354_360_231)).
 [^art_40a-2]: [RS **950.1**](https://fedlex.data.admin.ch/eli/cc/2019/758)
-[^art_40a-3]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 15 juin 2018 sur les services financiers, en vigueur depuis le 1<sup>er</sup> janv. 2020 ([RO **2019** 4417](https://fedlex.data.admin.ch/eli/oc/2019/758); [FF **2015** 8101](https://fedlex.data.admin.ch/eli/fga/2015/2141)).
+[^art_40a-3]: Nouvelle teneur selon le ch. II de la LF du 19 juin 2020, en vigueur depuis le 1<sup>er</sup> janv. 2022 ([RO **2020** 4969](https://fedlex.data.admin.ch/eli/oc/2020/884); FF **20****1****7** 4767).
+[^art_40a-4]: RS **2****2****1.229.1**
+[^art_40a-5]: Introduit par le ch. II de la LF du 19 juin 2020, en vigueur depuis le 1<sup>er</sup> janv. 2022 ([RO **2020** 4969](https://fedlex.data.admin.ch/eli/oc/2020/884); [FF **2017** 4767](https://fedlex.data.admin.ch/eli/fga/2017/1303)).
 
 ###### II. Principe
 
@@ -13485,11 +13489,12 @@ L’inscription d’une raison de commerce au registre ne libère pas l’ayant 
 
 <sup>2</sup> Celui qui subit un préjudice du fait de l’usage indu d’une raison de commerce peut demander au juge d’y mettre fin et, s’il y a faute, réclamer des dommages-intérêts.
 
-### Titre trente-deuxième:**[^titre_trente_deuxième_de_la_comptabilité-1]** De la comptabilité commerciale et de la présentation des comptes
+### Titre trente-deuxième:**[^titre_trente_deuxième_de_la_comptabilité-1]** De la comptabilité commerciale, de la présentation des comptes, des autres devoirs de transparence et de diligence**[^titre_trente_deuxième_de_la_comptabilité-2]**
 
 [^titre_trente_deuxième_de_la_comptabilité-1]: Nouvelle teneur selon le ch. I 2 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [FF **2008** 1407](https://fedlex.data.admin.ch/eli/fga/2008/416)). Voir aussi les disp. trans. à la fin du texte.
+[^titre_trente_deuxième_de_la_comptabilité-2]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Contre-projet indirect à l’initiative populaire «Entreprises responsables – pour protéger l’être humain et l’environnement»), en vigueur depuis le 1<sup>er</sup> janv. 2022 ([RO **2021** 846](https://fedlex.data.admin.ch/eli/oc/2021/846); [FF **2017** 353](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
-#### Chapitre I: Dispositions générales
+#### Chapitre 1: Dispositions générales
 
 ##### A. Obligation de tenir une comptabilité et de présenter des comptes
 
@@ -13978,13 +13983,75 @@ Le tableau des flux de trésorerie présente séparément les flux de trésoreri
 
 [^art_964-1]: Abrogé par le ch. I de la LF du 22 déc. 1999, avec effet au 1<sup>er</sup> juin 2002 ([RO **2002** 949](https://fedlex.data.admin.ch/eli/oc/2002/170); [FF **1999** 4753](https://fedlex.data.admin.ch/eli/fga/1999/1_5149_4753_4457)).
 
-#### Chapitre VI:**[^chapitre_vi_transparence_dans_les_entrep-1]** Transparence dans les entreprises de matières premières
+#### Chapitre VI:**[^chapitre_vi_transparence_sur_les_questio-1]** Transparence sur les questions non financières
 
-[^chapitre_vi_transparence_dans_les_entrep-1]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1<sup>er</sup> janv. 2021 ([RO **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [FF **2017** 353](https://fedlex.data.admin.ch/eli/fga/2017/112)). Voir l’art. 7 des disp. trans. de cette mod. à la fin du texte.
+[^chapitre_vi_transparence_sur_les_questio-1]: Introduit par les ch. I et III 1 de la LF du 19 juin 2020 (Contre-projet indirect à l’initiative populaire «Entreprises responsables – pour protéger l’être humain et l’environnement»), en vigueur depuis le 1<sup>er</sup> janv. 2022 ([RO **2021** 846](https://fedlex.data.admin.ch/eli/oc/2021/846); [FF **2017** 353](https://fedlex.data.admin.ch/eli/fga/2017/112)). Voir aussi les disp. trans. de cette mod. à la fin du texte.
 
 ##### A. Principe
 
 ###### Art. 964*a*
+
+<sup>1</sup> Les entreprises rédigent annuellement un rapport sur les questions non financières lorsqu’elles:
+
+- 1. sont des sociétés d’intérêt public au sens de l’art. 2, let. c, de la loi du 16 décembre 2005 sur la surveillance de la révision[^art_964a-1];
+- 2. atteignent au cours de deux exercices consécutifs, conjointement avec une ou plusieurs entreprises suisses ou étrangères qu’elles contrôlent, un effectif de 500 emplois à plein temps au moins en moyenne annuelle, et
+  dépassent au cours de deux exercices consécutifs, conjointement avec une ou plusieurs entreprises suisses ou étrangères qu’elles contrôlent, au moins une des valeurs suivantes:
+  - a. total du bilan: 20 millions de francs,
+  - b. chiffre d’affaires: 40 millions de francs.
+- 3.
+
+<sup>2</sup> Sont libérées de cette obligation, les entreprises qui sont contrôlées par une autre entreprise:
+
+- 1. à laquelle l’al. 1 est applicable, ou
+- 2. qui doit établir un rapport équivalent en vertu du droit étranger.
+
+[^art_964a-1]: [RS **221.302**](https://fedlex.data.admin.ch/eli/cc/2007/533)
+
+##### B. But et contenu du rapport
+
+###### Art. 964*b*
+
+<sup>1</sup> Le rapport sur les questions non financières rend compte des questions environnementales, notamment des objectifs en matière de CO<sub>2</sub>, des questions sociales, des questions de personnel, du respect des droits de l’homme et de la lutte contre la corruption. Le rapport contient les informations qui sont nécessaires pour comprendre l’évolution des affaires, la performance et la situation de l’entreprise ainsi que les incidences de son activité sur ces questions.
+
+<sup>2</sup> Ce rapport comprend notamment:
+
+- 1. une description du modèle commercial de l’entreprise;
+- 2. une description des concepts appliqués en ce qui concerne les questions mentionnées à l’al. 1, y compris les procédures de diligence mises en œuvre;
+- 3. une description des mesures prises en application de ces concepts ainsi qu’une évaluation de l’efficacité de ces mesures;
+  une description des principaux risques liés aux questions mentionnées à l’al. 1 et la manière dont l’entreprise gère ces risques; les risques déterminants sont:
+  - a. ceux qui découlent de l’activité propre de l’entreprise, et
+  - b. lorsque cela s’avère pertinent et proportionné, ceux qui découlent de ses relations d’affaires, de ses produits ou de ses services;
+- 4.
+- 5. les indicateurs clés de performance dans les domaines mentionnés à l’al. 1, qui sont déterminants pour l’activité de l’entreprise.
+
+<sup>3</sup> Si le rapport se base sur des réglementations nationales, européennes ou internationales, comme les principes directeurs de l’Organisation de coopération et de développement économiques (OCDE), la réglementation applicable doit être mentionnée dans le rapport. En cas d’application d’une de ces réglementations, l’entreprise doit veiller à ce que les exigences du présent article soient remplies. Le cas échéant, elle doit rédiger un rapport supplémentaire.
+
+<sup>4</sup> Lorsqu’une entreprise contrôle, seule ou conjointement avec d’autres entreprises, une ou plusieurs entreprises suisses ou étrangères, le rapport s’étend à l’ensemble de ces entreprises.
+
+<sup>5</sup> Lorsque l’entreprise n’applique pas de concept en ce qui concerne une ou plusieurs des questions mentionnées à l’al. 1, elle intègre dans le rapport une explication claire et motivée des raisons le justifiant.
+
+<sup>6</sup> Le rapport est rédigé dans une langue nationale ou en anglais.
+
+##### C. Approbation, publication, tenue et conservation
+
+###### Art. 964*c*
+
+<sup>1</sup> Le rapport sur les questions non financières doit être approuvé et signé par l’organe suprême de direction ou d’administration, et approuvé par l’organe compétent pour l’approbation des comptes annuels.
+
+<sup>2</sup> L’organe suprême de direction ou d’administration veille à ce que le rapport:
+
+- 1. soit publié par voie électronique immédiatement après son approbation;
+- 2. reste accessible au public pendant au moins dix ans.
+
+<sup>3</sup> L’art. 958*f* s’applique par analogie à la tenue et à la conservation des rapports.
+
+#### Chapitre VII:**[^chapitre_vii_devoirs_de_diligence_et_de_-1]** Devoirs de diligence et de transparence en matière de minerais et de métaux provenant de zones de conflit et en matière de travail des enfants
+
+[^chapitre_vii_devoirs_de_diligence_et_de_-1]: Anciennement chap. VI, art. 964*a* à 964*f*. Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1<sup>er</sup> janv. 2021 ([RO **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [FF **2017** 353](https://fedlex.data.admin.ch/eli/fga/2017/112)). Voir l’art. 7 des disp. trans. de cette mod. à la fin du texte.
+
+##### A. Principe
+
+###### Art. 964*d*
 
 <sup>1</sup> Les entreprises que la loi soumet au contrôle ordinaire et qui sont, directement ou indirectement, actives dans la production de minerais, de pétrole ou de gaz naturel ou dans l’exploitation de forêts primaires, doivent établir chaque année un rapport sur les paiements effectués au profit de gouvernements.
 
@@ -13998,7 +14065,7 @@ Le tableau des flux de trésorerie présente séparément les flux de trésoreri
 
 ##### B. Types de prestations
 
-###### Art. 964*b*
+###### Art. 964*e*
 
 <sup>1</sup> Les paiements effectués au profit de gouvernements peuvent l’être en espèces ou en nature. Ils comprennent notamment les types de prestations suivants:
 
@@ -14014,7 +14081,7 @@ Le tableau des flux de trésorerie présente séparément les flux de trésoreri
 
 ##### C. Forme et contenu du rapport
 
-###### Art. 964*c*
+###### Art. 964*f*
 
 <sup>1</sup> Le rapport sur les paiements effectués au profit de gouvernements ne rend compte que des paiements provenant des activités de production de minerais, de pétrole ou de gaz naturel ou d’exploitation de forêts primaires.
 
@@ -14026,7 +14093,7 @@ Le tableau des flux de trésorerie présente séparément les flux de trésoreri
 
 ##### D. Publication
 
-###### Art. 964*d*
+###### Art. 964*g*
 
 <sup>1</sup> Le rapport sur les paiements effectués au profit de gouvernements est publié par voie électronique dans un délai de six mois à compter de la fin de l’exercice.
 
@@ -14036,15 +14103,67 @@ Le tableau des flux de trésorerie présente séparément les flux de trésoreri
 
 ##### E. Tenue et conservation
 
-###### Art. 964*e*
+###### Art. 964*h*
 
 L’art. 958*f* s’applique par analogie à la tenue et à la conservation du rapport sur les paiements effectués au profit de gouvernements.
 
 ##### F. Extension du champ d’application
 
-###### Art. 964*f*
+###### Art. 964*i*
 
-Le Conseil fédéral peut, dans le cadre d’une procédure harmonisée à l’échelle internationale, décider que les obligations visées aux art. 964*a* à 964*e* s’appliquent également aux entreprises actives dans le négoce de matières premières.
+Le Conseil fédéral peut, dans le cadre d’une procédure harmonisée à l’échelle internationale, décider que les obligations visées aux art. 964*d* à 964*h* s’appliquent également aux entreprises actives dans le négoce de matières premières.
+
+#### Chapitre VIII:**[^chapitre_viii_devoirs_de_diligence_et_de-1]** Devoirs de diligence et de transparence en matière de minerais et de métaux provenant de zones de conflit et en matière de travail des enfants
+
+[^chapitre_viii_devoirs_de_diligence_et_de-1]: Introduit par les ch. I et III 1 de la LF du 19 juin 2020 (Contre-projet indirect à l’initiative populaire «Entreprises responsables – pour protéger l’être humain et l’environnement»), en vigueur depuis le 1<sup>er</sup> janv. 2022 ([RO **2021** 846](https://fedlex.data.admin.ch/eli/oc/2021/846); [FF **2017** 353](https://fedlex.data.admin.ch/eli/fga/2017/112)). Voir aussi les disp. trans. de cette mod. à la fin du texte.
+
+##### A. Principe
+
+###### Art. 964*j*
+
+<sup>1</sup> Les entreprises, dont le siège, l’administration centrale ou l’établissement principal se trouve en Suisse, doivent respecter les devoirs de diligence dans la chaîne d’approvisionnement et en rendre compte dans un rapport, lorsqu’elles:
+
+- 1. mettent en libre circulation en Suisse ou traitent en Suisse des minerais ou des métaux contenant de l’étain, du tantale, du tungstène ou de l’or, provenant de zones de conflit ou de zones à haut risque, ou
+- 2. offrent des biens ou des services pour lesquels il existe un soupçon fondé de recours au travail des enfants.
+
+<sup>2</sup> Le Conseil fédéral détermine les volumes annuels d’importation de minerais et de métaux jusqu’auxquels les entreprises sont libérées des devoirs de diligence et de rapport.
+
+<sup>3</sup> Il détermine les conditions auxquelles les petites et moyennes entreprises et les entreprises qui présentent de faibles risques dans le domaine du travail des enfants ne sont pas tenues d’examiner s’il existe un soupçon fondé de recours au travail des enfants.
+
+<sup>4</sup> Il détermine les conditions auxquelles les entreprises sont exemptées des devoirs de diligence et de rapport pour autant qu’elles respectent une réglementation internationalement reconnue et équivalente, comme les principes directeurs de l’OCDE.
+
+##### B. Devoirs de diligence
+
+###### Art. 964*k*
+
+<sup>1</sup> Les entreprises mettent en place un système de gestion et définissent les éléments suivants:
+
+- 1. leur politique relative à la chaîne d’approvisionnement en minerais et en métaux provenant potentiellement de zones de conflit ou de zones à haut risque;
+- 2. leur politique relative à la chaîne d’approvisionnement pour les produits ou services pour lesquels il existe un soupçon fondé de recours au travail des enfants;
+- 3. un système qui permet d’établir une traçabilité de la chaîne d’approvisionnement.
+
+<sup>2</sup> Elles identifient et évaluent les risques d’effets néfastes dans leur chaîne d’approvisionnement. Elles élaborent un plan de gestion des risques et prennent des mesures en vue de réduire au minimum les risques constatés.
+
+<sup>3</sup> Le respect des devoirs de diligence en matière de minerais et de métaux fait l’objet d’une vérification par un expert indépendant.
+
+<sup>4</sup> Le Conseil fédéral édicte les prescriptions nécessaires; il tient compte des réglementations internationalement reconnues, comme les principes directeurs de l’OCDE.
+
+##### C. Obligation de faire rapport
+
+###### Art. 964*l*
+
+<sup>1</sup> L’organe suprême de direction ou d’administration rapporte annuellement sur la mise en œuvre des devoirs de diligence.
+
+<sup>2</sup> Le rapport est rédigé dans une langue nationale ou en anglais.
+
+<sup>3</sup> L’organe suprême de direction ou d’administration veille à ce que le rapport:
+
+- 1. soit publié par voie électronique dans les six mois suivant la fin de l’exercice;
+- 2. reste accessible au public pendant au moins dix ans.
+
+<sup>4</sup> L’art. 958*f* s’applique par analogie à la tenue et à la conservation des rapports.
+
+<sup>5</sup> Les entreprises qui offrent des biens ou des services d’entreprises ayant établi un rapport ne sont pas tenues d’établir un rapport pour ces produits ou services.
 
 ## Cinquième partie: Des papiers-valeurs**[^cinquième_partie_des_papiers_valeurs-1]**
 
@@ -16654,7 +16773,7 @@ Le droit exclusif à la raison de commerce d’une société en nom collectif, d
 
 ## Dispositions transitoires relatives à la modification du 17 mars 2017**[^dispositions_transitoires_relatives_à_la-1]**
 
-[^dispositions_transitoires_relatives_à_la-1]: Introduites par le ch. I 2 de la LF du 17 mars 2017 (Droit du registre du commerce), en vigueur depuis le 1<sup>er</sup> janv. 2021 ([RO **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [FF **2015** 3255](https://fedlex.data.admin.ch/eli/fga/2015/956)).
+[^dispositions_transitoires_relatives_à_la-1]: [RO **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [FF **2015** 3255](https://fedlex.data.admin.ch/eli/fga/2015/956)
 
 ### A. Règles générales
 
@@ -16755,7 +16874,7 @@ Les art. 4 à 8 s’appliquent aux sociétés qui n’ont pas de titres de parti
 
 ## Dispositions transitoires de la modification du 19 juin 2020**[^dispositions_transitoires_de_la_modifica-6]**
 
-[^dispositions_transitoires_de_la_modifica-6]: Introduites par le ch. III de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1<sup>er</sup> janv. 2021 ([RO **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [FF **2017** 353](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^dispositions_transitoires_de_la_modifica-6]: [RO **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2021** 846](https://fedlex.data.admin.ch/eli/oc/2021/846)ch. III 1; [FF **2017** 353](https://fedlex.data.admin.ch/eli/fga/2017/112)
 
 ### A. à C. ...
 
@@ -16781,7 +16900,13 @@ Les art. 4 à 8 s’appliquent aux sociétés qui n’ont pas de titres de parti
 
 #### Art. 7
 
-Les art. 964*a* à 964*e* sont applicables à compter de l’exercice qui commence une année après l’entrée en vigueur du nouveau droit.
+Les art. 964*d* à 964*h* sont applicables à compter de l’exercice qui commence une année après l’entrée en vigueur du nouveau droit.
+
+## Disposition transitoire de la modification du 19 juin 2020**[^disposition_transitoire_de_la_modificati-2]**
+
+[^disposition_transitoire_de_la_modificati-2]: [RO **2021** 846](https://fedlex.data.admin.ch/eli/oc/2021/846); [FF **2017** 353](https://fedlex.data.admin.ch/eli/fga/2017/112)
+
+Les dispositions des chapitres VI et VIII du titre trente-deuxième sont applicables à compter de l’exercice qui commence une année après l’entrée en vigueur de la modification du 19 juin 2020.
 
 ## Dispositions finales des titres huitième et huitième<sup>bis</sup> **[^dispositions_finales_des_titres_huitième-1]**
 
