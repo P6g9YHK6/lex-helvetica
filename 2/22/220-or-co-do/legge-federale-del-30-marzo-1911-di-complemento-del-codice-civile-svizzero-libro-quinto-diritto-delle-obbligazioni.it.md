@@ -3,8 +3,8 @@ sr: "220"
 title: "Legge federale del 30 marzo 1911 di complemento del Codice civile svizzero (Libro quinto: Diritto delle obbligazioni)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20210701/it"
-version_date: "2021-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20220101/it"
+version_date: "2022-01-01"
 type: "Legge federale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (Libro quinto: Diritto delle obbligazioni)
 
-del 30 marzo 1911 (Stato 1° luglio 2021) (Stato 1° luglio 2021)
+del 30 marzo 1911 (Stato 1° gennaio 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -428,13 +428,17 @@ Rimangono ferme le disposizioni speciali per ciò che riguarda il mandato dei ra
 - a. l’offerente dei beni o dei servizi ha agito nell’ambito di un’attività professionale o commerciale e
 - b. la prestazione del cliente supera 100 franchi.
 
-<sup>2</sup> Le disposizioni non si applicano ai contratti d’assicurazione e ai negozi giuridici conclusi da istituti finanziari o da banche nell’ambito di contratti esistenti per prestazioni finanziarie ai sensi della legge del 15 giugno 2018[^art_40a-2] sui servizi finanziari.[^art_40a-3]
+<sup>2</sup> Le disposizioni non si applicano ai negozi giuridici conclusi da istituti finanziari o da banche nell’ambito di contratti esistenti per prestazioni finanziarie ai sensi della legge del 15 giugno 2018[^art_40a-2] sui servizi finanziari.[^art_40a-3]
+
+<sup>2bis</sup> Ai contratti d’assicurazione si applicano le disposizioni della legge del 2 aprile 1908[^art_40a-4] sul contratto d’assicurazione.[^art_40a-5]
 
 <sup>3</sup> Nel caso di modificazione importante del potere d’acquisto della moneta, il Consiglio federale adegua in modo corrispondente l’importo indicato nel capoverso 1 lettera b.
 
 [^art_40a-1]: Introdotto dal n. I della LF del 5 ott. 1990, in vigore dal 1° lug. 1991 ([RU **1991** 846](https://fedlex.data.admin.ch/eli/oc/1991/846_846_846); [FF **1986** II 231](https://fedlex.data.admin.ch/eli/fga/1986/2_354_360_231)).
 [^art_40a-2]: [RS **950.1**](https://fedlex.data.admin.ch/eli/cc/2019/758)
-[^art_40a-3]: Nuovo testo giusta l’all. n. 1 della L del 15 giu. 2018 sui servizi finanziari, in vigore dal 1° gen. 2020 ([RU **2019** 4417](https://fedlex.data.admin.ch/eli/oc/2019/758); [FF **2015** 7293](https://fedlex.data.admin.ch/eli/fga/2015/2141)).
+[^art_40a-3]: Nuovo testo giusta il n. II della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 ([RU **2020** 4969](https://fedlex.data.admin.ch/eli/oc/2020/884); [FF **2017** 4401](https://fedlex.data.admin.ch/eli/fga/2017/1303)).
+[^art_40a-4]: [RS **221.229.1**](https://fedlex.data.admin.ch/eli/cc/24/719_735_717)
+[^art_40a-5]: Introdotto dal n. II della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 ([RU **2020** 4969](https://fedlex.data.admin.ch/eli/oc/2020/884); [FF **2017** 4401](https://fedlex.data.admin.ch/eli/fga/2017/1303)).
 
 ###### II. Principio
 
@@ -2677,7 +2681,7 @@ Trattandosi di donazione manuale o di promessa già eseguita il donante può rev
 
 Quando il donatore si sia obbligato ad una prestazione periodica, l’obbligazione si estingue con la sua morte, salvo convenzione contraria.
 
-### Titolo ottavo:[^titolo_ottavo_della_locazione-1] Della locazione
+### Titolo ottavo:**[^titolo_ottavo_della_locazione-1]** Della locazione
 
 [^titolo_ottavo_della_locazione-1]: Nuovo testo giusta il n. I della LF del 15 dic. 1989, in vigore dal 1° lug. 1990 ([RU **1990** 802](https://fedlex.data.admin.ch/eli/oc/1990/802_802_802); FF **1985** I 1202). Vedi anche le disp. fin. dei tit. VIII e VIII<sup>bis</sup> art. 5, alla fine del presente Codice.
 
@@ -4838,7 +4842,7 @@ Le disposizioni sul piano sociale (art. 335*h*–335*j*) non si applicano ai lic
 [^art_336c-2]: Nuovo testo giusta l’all. n. 3 della LF del 6 ott. 1995 sul servizio civile sostitutivo, in vigore dal 1° ott. 1996 ([RU **1996** 1445](https://fedlex.data.admin.ch/eli/oc/1996/1445_1445_1445); [FF **1994** III 1445](https://fedlex.data.admin.ch/eli/fga/1994/3_1609_1579_1445)).
 [^art_336c-3]: Rettificato dalla Commissione di redazione dell’AF (art. 33 LRC – [RU **1974** 1051](https://fedlex.data.admin.ch/eli/oc/1974/1051_1051_1051)).
 [^art_336c-4]: Introdotta dal n. II della LF del 18 dic. 2020, in vigore dal 1° lug. 2021 ([RU **2021** 288](https://fedlex.data.admin.ch/eli/oc/2021/288); [FF **2019** 137](https://fedlex.data.admin.ch/eli/fga/2019/9)).
-[^art_336c-5]: Originaria lett. c.<sup>bis</sup> . Introdotta dal n. II 1 della LF del 20 dic. 2019 concernente il miglioramento della conciliabilità tra attività lucrativa e assistenza ai familiari, in vigore dal 1° lug. 2021 ([RU **2020** 4525](https://fedlex.data.admin.ch/eli/oc/2020/799); [FF **2019** 3381](https://fedlex.data.admin.ch/eli/fga/2019/1504)).
+[^art_336c-5]: Originaria lett. c.<sup>bis</sup>. Introdotta dal n. II 1 della LF del 20 dic. 2019 concernente il miglioramento della conciliabilità tra attività lucrativa e assistenza ai familiari, in vigore dal 1° lug. 2021 ([RU **2020** 4525](https://fedlex.data.admin.ch/eli/oc/2020/799); [FF **2019** 3381](https://fedlex.data.admin.ch/eli/fga/2019/1504)).
 
 ###### b. da parte del lavoratore
 
@@ -5040,7 +5044,7 @@ In caso d’insolvenza del datore di lavoro, il lavoratore può recedere immedia
 
 <sup>2</sup> Se le prescrizioni federali o cantonali concernenti il lavoro e la formazione professionale impongono al datore di lavoro o al lavoratore un obbligo di diritto pubblico, l’altra parte ha una azione di diritto civile per ottenere l’adempimento, in quanto l’obbligo possa essere oggetto di un contratto individuale di lavoro.
 
-[^art_342-1]: Introdotto giusta il n. II 2 della LF del 18 dic. 1998, in vigore dal 1° mag. 1999 ([RU **1999** 1384](https://fedlex.data.admin.ch/eli/oc/1999/199); FF **1998** V 4409)
+[^art_342-1]: Introdotto giusta il n. II 2 della LF del 18 dic. 1998, in vigore dal 1° mag. 1999 ([RU **1999** 1384](https://fedlex.data.admin.ch/eli/oc/1999/199); FF **1998** V 4409).
 
 ###### Art. 343[^art_343-1]
 
@@ -5367,6 +5371,8 @@ Al contratto di tirocinio, al contratto d’impiego del commesso viaggiatore ed 
 
 ###### 3. Partecipazione
 
+###### 4. Forma e durata
+
 ###### Art. 356*b*
 
 <sup>1</sup> Singoli datori di lavoro o singoli lavoratori al servizio di un datore di lavoro vincolato possono, con il consenso delle parti contraenti, partecipare al contratto collettivo; essi divengono allora datori di lavoro o lavoratori vincolati.
@@ -5375,9 +5381,7 @@ Al contratto di tirocinio, al contratto d’impiego del commesso viaggiatore ed 
 
 <sup>3</sup> Le disposizioni del contratto collettivo e gli accordi fra le parti intesi a costringere membri d’altre associazioni a partecipare al contratto collettivo sono nulli se queste associazioni non possono aderire al contratto o concluderne uno analogo.
 
-###### 4. Forma e durata
-
-###### Art. 356*c*
+**Art. 356***c*
 
 <sup>1</sup> La conclusione, la modificazione, lo scioglimento del contratto per accordo delle parti, l’adesione di una nuova parte e la disdetta richiedono per la loro validità la forma scritta; questa forma è parimente richiesta per la dichiarazione di partecipazione individuale del datore di lavoro o del lavoratore, per il consenso delle parti secondo l’articolo 356*b* capoverso 1, come pure per la disdetta della partecipazione.
 
@@ -13226,13 +13230,15 @@ L’ingresso d’una società cooperativa in una federazione non può avere per 
 
 <sup>4</sup> La Confederazione è responsabile della sicurezza dei sistemi d’informazione e della legalità del trattamento dei dati.
 
-#### D. Numero d’assicurato AVS e numero personale
+#### D. Numero AVS[^d_numero_avs-1]
+
+[^d_numero_avs-1]: Nuova espr. giusta l’all. n. 3 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), in vigore dal 1° gen. 2022 ([RU **2021** 758](https://fedlex.data.admin.ch/eli/oc/2021/758); [FF **2019** 6043](https://fedlex.data.admin.ch/eli/fga/2019/2681)). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
 
 ##### Art. 928*c*
 
-<sup>1</sup> Per identificare le persone fisiche le autorità del registro di commercio utilizzano sistematicamente il numero d’assicurato AVS.
+<sup>1</sup> Per identificare le persone fisiche le autorità del registro di commercio utilizzano sistematicamente il numero AVS
 
-<sup>2</sup> Comunicano il numero d’assicurato AVS soltanto ai servizi e alle istituzioni che ne necessitano per adempiere i loro compiti legali relativi al registro di commercio e sono autorizzati a utilizzarlo sistematicamente.
+<sup>2</sup> Comunicano il numero AVS soltanto ai servizi e alle istituzioni che ne necessitano per adempiere i loro compiti legali relativi al registro di commercio e sono autorizzati a utilizzarlo sistematicamente.
 
 <sup>3</sup> Alle persone fisiche iscritte nella banca dati centrale delle persone è inoltre attribuito un numero personale non significante.
 
@@ -13546,7 +13552,7 @@ L’iscrizione di una ditta nel registro di commercio non esenta l’avente diri
 
 #### E. Protezione della ditta[^e_protezione_della_ditta-1]
 
-[^e_protezione_della_ditta-1]: Nuovo testo giusta l’all. n. 2 della. LF del 21 giu. 2013, in vigore dal 1° gen. 2017 ([RU **2015** 3631](https://fedlex.data.admin.ch/eli/oc/2015/609); [FF **2009** 7425](https://fedlex.data.admin.ch/eli/fga/2009/1471)).
+[^e_protezione_della_ditta-1]: Nuovo testo giusta l’all. n. 2 della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 ([RU **2015** 3631](https://fedlex.data.admin.ch/eli/oc/2015/609); [FF **2009** 7425](https://fedlex.data.admin.ch/eli/fga/2009/1471)).
 
 ##### Art. 956
 
@@ -13554,9 +13560,10 @@ L’iscrizione di una ditta nel registro di commercio non esenta l’avente diri
 
 <sup>2</sup> Chiunque risenta pregiudizio per l’indebito uso d’una ditta può procedere affinché cessi l’abuso e si faccia luogo, in caso di colpa, al risarcimento dei danni.
 
-### Titolo trentesimosecondo:**[^titolo_trentesimosecondo_della_contabili-1]** Della contabilità commerciale e della presentazione dei conti
+### Titolo trentesimosecondo:**[^titolo_trentesimosecondo_della_contabili-1]** Della contabilità commerciale, della presentazione dei conti nonché degli altri obblighi di trasparenza e di diligenza**[^titolo_trentesimosecondo_della_contabili-2]**
 
 [^titolo_trentesimosecondo_della_contabili-1]: Nuovo testo giusta il n. I 2 della LF del 23 dic. 2011 (Diritto contabile), in vigore dal 1° gen. 2013 ([RU **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [FF **2008** 1321](https://fedlex.data.admin.ch/eli/fga/2008/416)). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
+[^titolo_trentesimosecondo_della_contabili-2]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (controprogetto indiretto all’iniziativa popolare «Per imprese responsabili – a tutela dell’essere umano e dell’ambiente»), in vigore dal 1° gen. 2022 ([RU **2021** 846](https://fedlex.data.admin.ch/eli/oc/2021/846); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 #### Capo primo: Disposizioni generali
 
@@ -14043,15 +14050,77 @@ Il conto dei flussi di tesoreria espone separatamente le variazioni di liquidit�
 
 ###### Art. 964[^art_964-1]
 
-[^art_964-1]: Abrogato dal n. I delIa LF del 22 dic. 1999, con effetto dal 1° giu. 2002 ([RU **2002** 949](https://fedlex.data.admin.ch/eli/oc/2002/170); [FF **1999** 4457](https://fedlex.data.admin.ch/eli/fga/1999/1_5149_4753_4457)).
+[^art_964-1]: Abrogato dal n. I della LF del 22 dic. 1999, con effetto dal 1° giu. 2002 ([RU **2002** 949](https://fedlex.data.admin.ch/eli/oc/2002/170); [FF **1999** 4457](https://fedlex.data.admin.ch/eli/fga/1999/1_5149_4753_4457)).
 
-#### Capo sesto:**[^capo_sesto_trasparenza_nelle_imprese_del-1]** Trasparenza nelle imprese del settore delle materie prime
+#### Capo sesto:**[^capo_sesto_trasparenza_concernente_aspet-1]** Trasparenza concernente aspetti extrafinanziari
 
-[^capo_sesto_trasparenza_nelle_imprese_del-1]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2021 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)). Vedi anche l’art. 7 delle disp. trans. di detta mod. alla fine del presente testo.
+[^capo_sesto_trasparenza_concernente_aspet-1]: Introdotto dai n I e III 1 della LF del 19 giu. 2020 (controprogetto indiretto all’iniziativa popolare «Per imprese responsabili – a tutela dell’essere umano e dell’ambiente»), in vigore dal 1° gen. 2022 ([RU **2021** 846](https://fedlex.data.admin.ch/eli/oc/2021/846); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)). Vedi anche la disp. trans. alla fine del presente testo.
 
 ##### A. Principio
 
 ###### Art. 964*a*
+
+<sup>1</sup> Le imprese presentano una relazione annuale sugli aspetti extrafinanziari se:
+
+- 1. sono società di interesse pubblico ai sensi dell’articolo 2 lettera c della legge del 16 dicembre 2005[^art_964a-1] sui revisori;
+- 2. unitamente alle imprese da esse controllate, siano queste svizzere o estere, contano per due esercizi consecutivi almeno 500 posti di lavoro a tempo pieno in media annua; e
+  unitamente alle imprese da esse controllate, siano queste svizzere o estere, oltrepassano per due esercizi consecutivi uno dei valori seguenti:
+  - a. somma di bilancio di 20 milioni di franchi,
+  - b. cifra d’affari di 40 milioni di franchi.
+- 3.
+
+<sup>2</sup> Sono dispensate da tale obbligo le imprese controllate da un’impresa:
+
+- 1. cui è applicabile il capoverso 1; o
+- 2. tenuta in forza del diritto estero a presentare una relazione equivalente.
+
+[^art_964a-1]: [RS **221.302**](https://fedlex.data.admin.ch/eli/cc/2007/533)
+
+##### B. Scopo e contenuto della relazione
+
+###### Art. 964*b*
+
+<sup>1</sup> La relazione sugli aspetti extrafinanziari fornisce ragguagli sulle questioni ambientali, in particolare sugli obiettivi in materia di emissioni di CO<sub>2</sub>, sugli aspetti sociali e quelli inerenti al personale, sul rispetto dei diritti dell’uomo e sulla lotta alla corruzione. Contiene inoltre le informazioni necessarie alla comprensione dell’andamento dell’impresa, dei suoi risultati, della sua situazione e dell’impatto della sua attività sugli aspetti summenzionati.
+
+<sup>2</sup> La relazione contiene in particolare:
+
+- 1. una descrizione del modello aziendale;
+- 2. una descrizione delle politiche applicate dall’impresa in merito agli aspetti di cui al capoverso 1, comprese le procedure di dovuta diligenza applicate;
+- 3. una presentazione delle misure adottate per attuare tali politiche e una valutazione dell’impatto di tali misure;
+  una descrizione dei principali rischi connessi agli aspetti di cui al capoverso 1, nonché le relative modalità di gestione adottate dall’impresa; sono determinanti i rischi:
+  - a. legati all’attività dell’impresa,
+  - b. legati ai suoi rapporti, prodotti e servizi commerciali, ove opportuno e proporzionato;
+- 4.
+- 5. gli indicatori fondamentali di prestazione pertinenti per l’attività del gruppo con riferimento agli aspetti di cui al capoverso 1.
+
+<sup>3</sup> Se la relazione si basa su standard nazionali, unionali o internazionali, quali in particolare le Linee guida dell’Organizzazione per la cooperazione e lo sviluppo economici (OCSE), lo standard applicato dev’esservi specificato. Nell’applicare tali standard occorre garantire il pieno rispetto del presente articolo. Se necessario è presentata una relazione aggiuntiva.
+
+<sup>4</sup> Se l’impresa controlla, da sola o unitamente ad altre imprese, una o più imprese svizzere o estere, la relazione informa in merito a tutte le imprese.
+
+<sup>5</sup> L’impresa che non applica politiche riguardo a uno o più degli aspetti di cui al capoverso 1 fornisce nell’ambito della relazione una spiegazione chiara e articolata del perché di questa scelta.
+
+<sup>6</sup> La relazione è redatta in una delle lingue nazionali o in inglese.
+
+##### C. Approvazione, pubblicazione, tenuta e conservazione
+
+###### Art. 964*c*
+
+<sup>1</sup> La relazione sugli aspetti extrafinanziari necessita dell’approvazione e della firma dell’organo superiore di direzione o di amministrazione nonché dell’approvazione dell’organo cui compete l’approvazione del conto annuale.
+
+<sup>2</sup> L’organo superiore di direzione o di amministrazione provvede affinché la relazione:
+
+- 1. sia pubblicata per via elettronica subito dopo la sua approvazione;
+- 2. sia accessibile al pubblico per dieci anni almeno.
+
+<sup>3</sup> L’articolo 958*f* si applica per analogia alla tenuta e alla conservazione delle relazioni.
+
+#### Capo settimo:**[^capo_settimo_trasparenza_nelle_imprese_d-1]** Trasparenza nelle imprese del settore delle materie prime
+
+[^capo_settimo_trasparenza_nelle_imprese_d-1]: Originario Capo sesto, art. 964*a*–964*f*. Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2021 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)). Vedi anche l’art. 7 delle disp. trans. di detta mod. alla fine del presente testo.
+
+##### A. Principio
+
+###### Art. 964*d*
 
 <sup>1</sup> Le imprese soggette per legge alla revisione ordinaria e attive, direttamente o per il tramite di un’impresa da loro controllata, nell’industria estrattiva di minerali, petrolio o gas naturale o nello sfruttamento di foreste primarie devono presentare ogni anno una relazione sui pagamenti a favore di enti statali.
 
@@ -14065,7 +14134,7 @@ Il conto dei flussi di tesoreria espone separatamente le variazioni di liquidit�
 
 ##### B. Tipi di prestazioni
 
-###### Art. 964*b*
+###### Art. 964*e*
 
 <sup>1</sup> Il pagamento a favore di enti statali può consistere in una prestazione in denaro o in natura. Si tratta in particolare dei seguenti tipi di prestazioni:
 
@@ -14081,7 +14150,7 @@ Il conto dei flussi di tesoreria espone separatamente le variazioni di liquidit�
 
 ##### C. Forma e contenuto della relazione
 
-###### Art. 964*c*
+###### Art. 964*f*
 
 <sup>1</sup> La relazione sui pagamenti a favore di enti statali indica soltanto i pagamenti relativi alle attività nell’industria estrattiva di minerali, di petrolio o di gas naturale o allo sfruttamento di foreste primarie.
 
@@ -14093,7 +14162,7 @@ Il conto dei flussi di tesoreria espone separatamente le variazioni di liquidit�
 
 ##### D. Pubblicazione
 
-###### Art. 964*d*
+###### Art. 964*g*
 
 <sup>1</sup> La relazione sui pagamenti a favore di enti statali deve essere pubblicata per via elettronica entro sei mesi dalla fine dell’esercizio.
 
@@ -14103,15 +14172,67 @@ Il conto dei flussi di tesoreria espone separatamente le variazioni di liquidit�
 
 ##### E. Tenuta e conservazione
 
-###### Art. 964*e*
+###### Art. 964*h*
 
 Alla tenuta e alla conservazione della relazione sui pagamenti a favore degli enti statali si applica per analogia l’articolo 958*f*.
 
 ##### F. Ampliamento del campo d’applicazione
 
-###### Art. 964*f*
+###### Art. 964*i*
 
-Nell’ambito di un processo coordinato sul piano internazionale, il Consiglio federale può prevedere che gli obblighi di cui agli articoli 964*a*–964*e* si applichino anche alle imprese che commerciano in materie prime.
+Nell’ambito di un processo coordinato sul piano internazionale, il Consiglio federale può prevedere che gli obblighi di cui agli articoli 964*d*–964*h* si applichino anche alle imprese che commerciano in materie prime.
+
+#### Capo ottavo:**[^capo_ottavo_obblighi_di_diligenza_e_tras-1]** Obblighi di diligenza e trasparenza in relazione a minerali e metalli originari di zone di conflitto e al lavoro minorile
+
+[^capo_ottavo_obblighi_di_diligenza_e_tras-1]: Introdotto dai n. I e III 1 della LF del 19 giu. 2020 (controprogetto indiretto all’iniziativa popolare «Per imprese responsabili – a tutela dell’essere umano e dell’ambiente»), in vigore dal 1° gen. 2022 ([RU **2021** 846](https://fedlex.data.admin.ch/eli/oc/2021/846); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)). Vedi anche la disp. trans. alla fine del presente testo.
+
+##### A. Principio
+
+###### Art. 964*j*
+
+<sup>1</sup> Le imprese con sede, amministrazione principale o stabilimento principale in Svizzera devono osservare obblighi di diligenza nella catena di approvvigionamento e presentare una relazione al riguardo se:
+
+- 1. immettono in libera pratica in Svizzera o lavorano in Svizzera minerali o metalli contenenti stagno, tantalio, tungsteno od oro originari di zone di conflitto o ad alto rischio; o
+- 2. offrono prodotti o servizi riguardo ai quali vi sono indizi fondati che siano stati fabbricati o forniti ricorrendo al lavoro minorile.
+
+<sup>2</sup> Il Consiglio federale stabilisce i volumi annui delle importazioni di minerali e metalli al di sotto dei quali un’impresa è dispensata dall’obbligo di diligenza e di riferire.
+
+<sup>3</sup> Stabilisce le condizioni alle quali le piccole e medie imprese nonché le imprese per le quali vi è un rischio modesto del ricorso al lavoro minorile non sono tenute a verificare se sussistano indizi fondati di un ricorso al lavoro minorile.
+
+<sup>4</sup> Stabilisce le condizioni alle quali le imprese che si attengono a standard internazionali riconosciuti ed equivalenti, quali in particolare le Linee guida dell’OCSE, sono dispensate dagli obblighi di diligenza e di riferire.
+
+##### B. Obblighi di diligenza
+
+###### Art. 964*k*
+
+<sup>1</sup> Le imprese istituiscono un sistema di gestione che definisce gli aspetti seguenti:
+
+- 1. la strategia relativa alla catena di approvvigionamento di minerali e metalli potenzialmente originari di zone di conflitto o ad alto rischio;
+- 2. la strategia relativa alla catena di approvvigionamento di prodotti e servizi per i quali sussistono indizi fondati di un ricorso al lavoro minorile;
+- 3. un sistema che consenta la tracciabilità nella catena di approvvigionamento.
+
+<sup>2</sup> Le imprese individuano e valutano i rischi di effetti negativi nella loro catena di approvvigionamento. Predispongono un piano di gestione dei rischi e adottano misure per far fronte ai rischi rilevati.
+
+<sup>3</sup> L’osservanza degli obblighi di diligenza relativi a minerali e metalli è verificata da un perito indipendente.
+
+<sup>4</sup> Il Consiglio federale disciplina i dettagli ispirandosi a standard internazionali riconosciuti, quali in particolare le Linee guida dell’OCSE.
+
+##### C. Relazione
+
+###### Art. 964*l*
+
+<sup>1</sup> L’organo superiore di direzione o di amministrazione presenta una relazione annuale sull’osservanza degli obblighi di diligenza.
+
+<sup>2</sup> La relazione è redatta in una lingua nazionale o in inglese.
+
+<sup>3</sup> L’organo superiore di direzione o di amministrazione provvede affinché la relazione:
+
+- 1. sia pubblicata per via elettronica entro sei mesi dalla chiusura dell’esercizio;
+- 2. sia accessibile al pubblico per dieci anni almeno.
+
+<sup>4</sup> L’articolo 958*f* si applica per analogia alla tenuta e alla conserva-zione delle relazioni.
+
+<sup>5</sup> Le imprese che offrono prodotti e servizi di imprese che hanno redatto una siffatta relazione non sono tenute a presentarne una propria concernente tali prodotti e servizi.
 
 ## Parte quinta: Dei titoli di credito (cartevalori)**[^parte_quinta_dei_titoli_di_credito_carte-1]**
 
@@ -16172,7 +16293,7 @@ I titoli rappresentanti merci, emessi come titoli di credito da un magazziniere 
 
 [^art_1156-1]: Abrogato dall’all. n. 1 della L del 15 giu. 2018 sui servizi finanziari, con effetto dal 1° gen. 2020 ([RU **2019** 4417](https://fedlex.data.admin.ch/eli/oc/2019/758); [FF **2015** 7293](https://fedlex.data.admin.ch/eli/fga/2015/2141)).
 
-#### Capo secondo: Della comunione degli obbligazionisti[^capo_secondo_della_comunione_degli_obbli-1]
+#### Capo secondo: Della comunione degli obbligazionisti**[^capo_secondo_della_comunione_degli_obbli-1]**
 
 [^capo_secondo_della_comunione_degli_obbli-1]: Nuovo testo giusta il n. I della LF del 1° apr. 1949, in vigore dal 1° gen. 1950 (RU **1949** I 822 832). Vedi le disp. fin. di questo capo (cap. II tit. XXXIV), alla fine del presente Codice.
 
@@ -16502,7 +16623,7 @@ I. Il titolo finale del Codice civile svizzero del 10 dicembre 1907[^disposizion
 
 II. La presente legge entrerà in vigore col 1° gennaio 1912. Conforme alla legge federale del 17 giugno 1874[^disposizioni_transitorie_della_legge_fed-3] concernente le votazioni popolari su leggi e risoluzioni federali, il Consiglio federale è incaricato di pubblicare la presente legge.
 
-## Disposizioni finali della modificazione del 23 marzo 1962[^disposizioni_finali_della_modificazione_-1]
+## Disposizioni finali della modificazione del 23 marzo 1962**[^disposizioni_finali_della_modificazione_-1]**
 
 [^disposizioni_transitorie_della_legge_fed-1]: [RS **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
 [^disposizioni_transitorie_della_legge_fed-2]: Le mod. possono essere consultate alla [RU **27** 377](https://fedlex.data.admin.ch/eli/oc/27/317_321_377).
@@ -16547,7 +16668,7 @@ Negli articoli 1 e 13 della legge federale del 30 settembre 1943[^art_2-1] sulla
 
 Il Consiglio federale stabilisce il giorno in cui la presente legge entra in vigore.
 
-## Disposizioni transitorie della modifica del 16 dicembre 2005[^disposizioni_transitorie_della_modifica_-1]
+## Disposizioni transitorie della modifica del 16 dicembre 2005**[^disposizioni_transitorie_della_modifica_-1]**
 
 [^disposizioni_transitorie_della_modifica_-1]: Introdotte dal n. III della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
@@ -16639,13 +16760,13 @@ Il diritto esclusivo di valersi delle ditte iscritte nel registro di commercio p
 
 [^art_11-1]: [RU **53** 189](https://fedlex.data.admin.ch/eli/oc/53/185_185_189)
 
-## Disposizione transitoria della modifica del 17 giugno 2011[^disposizione_transitoria_della_modifica_-1]
+## Disposizione transitoria della modifica del 17 giugno 2011**[^disposizione_transitoria_della_modifica_-1]**
 
 [^disposizione_transitoria_della_modifica_-1]: [RU **2011** 5863](https://fedlex.data.admin.ch/eli/oc/2011/808); [FF **2008** 1321](https://fedlex.data.admin.ch/eli/fga/2008/416)
 
 Le disposizioni della presente modifica si applicano a partire dal primo esercizio che comincia con l’entrata in vigore della presente legge o successivamente.
 
-## Disposizione transitoria della modifica del 23 dicembre 2011[^disposizione_transitoria_della_modifica_-2]
+## Disposizione transitoria della modifica del 23 dicembre 2011**[^disposizione_transitoria_della_modifica_-2]**
 
 [^disposizione_transitoria_della_modifica_-2]: [RU **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [FF **2008** 1321](https://fedlex.data.admin.ch/eli/fga/2008/416)
 
@@ -16671,7 +16792,7 @@ Le disposizioni della presente modifica si applicano a partire dal primo eserciz
 
 <sup>4</sup> All’atto della prima applicazione delle disposizioni relative alla presentazione dei conti, l’impresa può rinunciare a indicare le cifre degli esercizi precedenti. All’atto della seconda applicazione vanno indicate soltanto le cifre dell’esercizio precedente. Qualora indichi le cifre degli esercizi anteriori, l’impresa può derogare al principio della continuità nella presentazione e nell’articolazione. Tale scelta va segnalata nell’allegato.
 
-## Disposizioni transitorie della modifica del 12 dicembre 2014[^disposizioni_transitorie_della_modifica_-2]
+## Disposizioni transitorie della modifica del 12 dicembre 2014**[^disposizioni_transitorie_della_modifica_-2]**
 
 [^disposizioni_transitorie_della_modifica_-2]: [RU **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 563](https://fedlex.data.admin.ch/eli/fga/2014/100)
 
@@ -16701,7 +16822,7 @@ Le disposizioni della presente modifica si applicano a partire dal primo eserciz
 
 <sup>2</sup> Il termine di decadenza dei diritti patrimoniali (art. 697*m* cpv. 3) scade in questo caso sei mesi dopo l’entrata in vigore della modifica del 12 dicembre 2014.
 
-## Disposizioni transitorie della modifica del 25 settembre 2015[^disposizioni_transitorie_della_modifica_-3]
+## Disposizioni transitorie della modifica del 25 settembre 2015**[^disposizioni_transitorie_della_modifica_-3]**
 
 [^disposizioni_transitorie_della_modifica_-3]: [RU **2016** 1507](https://fedlex.data.admin.ch/eli/oc/2016/289); [FF **2014** 8039](https://fedlex.data.admin.ch/eli/fga/2014/2039)
 
@@ -16727,7 +16848,7 @@ Le società in nome collettivo, in accomandita o in accomandita per azioni iscri
 
 Il diritto esclusivo di usare la ditta di una società in nome collettivo, in accomandita o in accomandita per azioni iscritta nel registro di commercio prima dell’entrata in vigore della modifica del 25 settembre 2015 è retto dagli articoli 946 del diritto vigente e 951 del diritto anteriore.
 
-## Disposizioni transitorie della modifica del 17 marzo 2017[^disposizioni_transitorie_della_modifica_-4]
+## Disposizioni transitorie della modifica del 17 marzo 2017**[^disposizioni_transitorie_della_modifica_-4]**
 
 [^disposizioni_transitorie_della_modifica_-4]: [RU **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [FF **2015** 2849](https://fedlex.data.admin.ch/eli/fga/2015/956)
 
@@ -16747,7 +16868,7 @@ Il diritto esclusivo di usare la ditta di una società in nome collettivo, in ac
 
 Gli istituti di diritto pubblico costituiti prima dell’entrata in vigore del nuovo diritto e che esercitano principalmente un’attività economica privata devono farsi iscrivere nel registro di commercio entro due anni.
 
-## Disposizioni transitorie della modifica del 21 giugno 2019[^disposizioni_transitorie_della_modifica_-5]
+## Disposizioni transitorie della modifica del 21 giugno 2019**[^disposizioni_transitorie_della_modifica_-5]**
 
 [^disposizioni_transitorie_della_modifica_-5]: [RU **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [FF **2019** 275](https://fedlex.data.admin.ch/eli/fga/2019/18)
 
@@ -16828,7 +16949,7 @@ Gli articoli 4–8 si applicano a società che non hanno titoli di partecipazion
 
 <sup>2</sup> Gli azionisti le cui azioni sono state annullate per motivi a loro non imputabili possono, entro dieci anni dall’annullamento delle azioni, far valere nei confronti della società un diritto a un’indennità, purché siano in grado di dimostrare la loro qualità di azionisti al momento dell’annullamento delle azioni. L’indennità corrisponde al valore reale delle azioni al momento della loro conversione secondo l’articolo 4. Se al momento in cui è fatto valere il diritto all’indennità il valore reale delle azioni è inferiore rispetto al loro valore reale al momento della conversione, la società deve agli azionisti questo valore più basso. Il versamento di un’indennità è escluso se la società non dispone del capitale proprio disponibile necessario.
 
-## Disposizioni transitorie della modifica del 17 marzo 2017[^disposizioni_transitorie_della_modifica_-6]
+## Disposizioni transitorie della modifica del 17 marzo 2017**[^disposizioni_transitorie_della_modifica_-6]**
 
 [^disposizioni_transitorie_della_modifica_-6]: [RU **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [FF **2015** 2849](https://fedlex.data.admin.ch/eli/fga/2015/956).
 
@@ -16848,9 +16969,9 @@ Gli articoli 4–8 si applicano a società che non hanno titoli di partecipazion
 
 Gli istituti di diritto pubblico costituiti prima dell’entrata in vigore del nuovo diritto e che esercitano principalmente un’attività economica privata devono farsi iscrivere nel registro di commercio entro due anni.
 
-## Disposizioni transitorie della modifica del 19 giugno 2020[^disposizioni_transitorie_della_modifica_-7]
+## Disposizioni transitorie della modifica del 19 giugno 2020**[^disposizioni_transitorie_della_modifica_-7]**
 
-[^disposizioni_transitorie_della_modifica_-7]: Introdotte dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2021 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^disposizioni_transitorie_della_modifica_-7]: [RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2021** 846](https://fedlex.data.admin.ch/eli/oc/2021/846)n. III 1; [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)
 
 ### A. a C. ...
 
@@ -16876,9 +16997,15 @@ Gli istituti di diritto pubblico costituiti prima dell’entrata in vigore del n
 
 #### Art. 7
 
-Gli articoli 964*a*–964*e* si applicano a decorrere dall’esercizio che ha inizio un anno dopo l’entrata in vigore della nuova legge.
+Gli articoli 964*d*–964*h* si applicano a decorrere dall’esercizio che ha inizio un anno dopo l’entrata in vigore della nuova legge.
 
-## Disposizioni finali dei titoli VIII e VIII<sup>bis</sup>[^disposizioni_finali_dei_titoli_viii_e_vi-1]
+## Disposizione transitoria della modifica del 19 giugno 2020**[^disposizione_transitoria_della_modifica_-3]**
+
+[^disposizione_transitoria_della_modifica_-3]: [RU **2021** 846](https://fedlex.data.admin.ch/eli/oc/2021/846); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)
+
+Le disposizioni dei capi sesto e ottavo del titolo trentesimosecondo si applicano a decorrere dall’esercizio che comincia un anno dopo l’entrata in vigore della modifica del 19 giugno 2020.
+
+## Disposizioni finali dei titoli VIII e VIII<sup>bis</sup> **[^disposizioni_finali_dei_titoli_viii_e_vi-1]**
 
 [^disposizioni_finali_dei_titoli_viii_e_vi-1]: Introdotte dal n. II della LF del 15 dic. 1989, in vigore dal 1° lug. 1990 ([RU **1990** 802](https://fedlex.data.admin.ch/eli/oc/1990/802_802_802); FF **1985** I 1202).
 
@@ -16909,7 +17036,7 @@ La legge federale del 4 ottobre 1985[^art_2-3] sull’affitto agricolo è modifi
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-## Disposizioni finali e transitorie del titolo X[^disposizioni_finali_e_transitorie_del_ti-1]
+## Disposizioni finali e transitorie del titolo X**[^disposizioni_finali_e_transitorie_del_ti-1]**
 
 [^disposizioni_finali_e_transitorie_del_ti-1]: Introdotte dal n. II della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 ([RU **1971** 1461](https://fedlex.data.admin.ch/eli/oc/1971/1465_1461_1461); [FF **1968** II 177](https://fedlex.data.admin.ch/eli/fga/1968/2___177)).
 
@@ -17002,7 +17129,7 @@ All’entrata in vigore della presente legge sono abrogati:
 
 Il Consiglio federale fissa la data dell’entrata in vigore della presente legge.
 
-## Disposizioni finali del capo quarto del titolo XIII[^disposizioni_finali_del_capo_quarto_del_-1]
+## Disposizioni finali del capo quarto del titolo XIII**[^disposizioni_finali_del_capo_quarto_del_-1]**
 
 [^disposizioni_finali_del_capo_quarto_del_-1]: Introdotte dal n. II della LF del 4 feb. 1949, in vigore dal 1° gen. 1950 (RU **1949** I 815).
 
@@ -17030,7 +17157,7 @@ Il Consiglio federale fissa la data dell’entrata in vigore della presente legg
 
 Il Consiglio federale fissa la data dell’entrata in vigore della presente legge.
 
-## Disposizioni transitorie del titolo XX[^disposizioni_transitorie_del_titolo_xx-1]
+## Disposizioni transitorie del titolo XX**[^disposizioni_transitorie_del_titolo_xx-1]**
 
 [^disposizioni_transitorie_del_titolo_xx-1]: Introdotte dal n. II della LF del 10 dic. 1941, in vigore dal 1° lug. 1942 ([RU **58** 303](https://fedlex.data.admin.ch/eli/oc/58/279_279_303); FF **1940** 149).
 
@@ -17049,7 +17176,7 @@ Il Consiglio federale fissa la data dell’entrata in vigore della presente legg
 
 <sup>4</sup> Il Consiglio federale fissa il giorno in cui la presente legge entra in vigore.
 
-## Disposizioni finali e transitorie dei titoli XXIV a XXXIII[^disposizioni_finali_e_transitorie_dei_ti-1]
+## Disposizioni finali e transitorie dei titoli XXIV a XXXIII**[^disposizioni_finali_e_transitorie_dei_ti-1]**
 
 [^disposizioni_transitorie_del_titolo_xx-2]: [RS **631.0**](https://fedlex.data.admin.ch/eli/cc/2007/249)
 [^disposizioni_transitorie_del_titolo_xx-3]: Nuovo testo giusta l’all. n. 2 della L del 18 mar. 2005 sulle dogane, in vigore dal 1° mag. 2007 ([RU **2007** 1411](https://fedlex.data.admin.ch/eli/oc/2007/249); [FF **2004** 485](https://fedlex.data.admin.ch/eli/fga/2004/129)).
@@ -17223,7 +17350,7 @@ Con l’attuazione della presente legge rimangono abrogate le disposizioni del d
 
 [^art_19-1]: Questo capo è stato messo in vigore nel testo del 1° apr. 1949. Per il testo originario vedi [RU **53** 189](https://fedlex.data.admin.ch/eli/oc/53/185_185_189).
 
-## Disposizioni finali del titolo XXVI[^disposizioni_finali_del_titolo_xxvi-1]
+## Disposizioni finali del titolo XXVI**[^disposizioni_finali_del_titolo_xxvi-1]**
 
 [^disposizioni_finali_del_titolo_xxvi-1]: Introdotte dal n. III della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 
@@ -17301,7 +17428,7 @@ La presente legge sottostà al referendum facoltativo.
 
 Il Consiglio federale determina l’entrata in vigore.
 
-## Disposizioni finali del capo secondo del titolo XXXIV[^disposizioni_finali_del_capo_secondo_del-1]
+## Disposizioni finali del capo secondo del titolo XXXIV**[^disposizioni_finali_del_capo_secondo_del-1]**
 
 [^disposizioni_finali_del_capo_secondo_del-1]: Introdotte dal n. II della LF del 1° apr. 1949, in vigore dal 1° gen. 1950 (RU **1949** I 822).
 
