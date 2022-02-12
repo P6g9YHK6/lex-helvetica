@@ -3,8 +3,8 @@ sr: "101"
 title: "Federal Constitution of 18 April 1999 of the Swiss Confederation"
 short: "Cst."
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20211128/en"
-version_date: "2021-11-28"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20220213/en"
+version_date: "2022-02-13"
 type: "Federal decree subject to mandatory referendum"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 English is not an official language of the Swiss Confederation. This translation is provided for information purposes only and has no legal force.
 
-of 18 April 1999 (Status as of 28 November 2021)
+of 18 April 1999 (Status as of 13 February 2022)
 
 **Preamble**
 
@@ -33,7 +33,7 @@ conscious of their common achievements and their responsibility towards future g
 
 and in the knowledge that only those who use their freedom remain free, and that the strength of a people is measured by the well-being of its weakest members,
 
-adopt the following Constitution*[^preamble-1]*:
+adopt the following Constitution[^preamble-1]:
 
 [^preamble-1]: Adopted by the popular vote on 18 April 1999 (FedD of 18 Dec. 1998, FCD of 11 Aug. 1999; [AS **1999** 2556](https://fedlex.data.admin.ch/eli/oc/1999/404);[BBl **1997** I 1](https://fedlex.data.admin.ch/eli/fga/1997/1_1_1_1),**1999** 162 [5986](https://fedlex.data.admin.ch/eli/fga/1999/1_5986_5306_4968)**)**.
 
@@ -41,7 +41,7 @@ adopt the following Constitution*[^preamble-1]*:
 
 ### Art. 1 The Swiss Confederation
 
-The People and the Cantons of Zurich, Bern, Lucerne, Uri, Schwyz, Obwalden and Nidwalden, Glarus, Zug, Fribourg, Solothurn, Basel Stadt and Basel Landschaft, Schaffhausen, Appenzell Ausserrhoden and Appenzell Innerrhoden, St. Gallen, Graubünden, Aargau, Thurgau, Ticino, Vaud, Valais, Neuchâtel, Geneva, and Jura form the Swiss Confederation.
+The People and the Cantons of Zurich, Bern, Lucerne, Uri, Schwyz, Obwalden and Nidwalden, Glarus, Zug, Fribourg, Solothurn, Basel Stadt and Basel Landschaft, Schaffhausen, Appenzell Ausserrhoden and Appenzell Innerrhoden, St Gallen, Graubünden, Aargau, Thurgau, Ticino, Vaud, Valais, Neuchâtel, Geneva, and Jura form the Swiss Confederation.
 
 ### Art. 2 Aims
 
@@ -353,13 +353,15 @@ In a legal dispute, every person has the right to have their case determined by 
 - d. every person who is fit to work can earn their living by working under fair conditions;
 - e. any person seeking accommodation for themselves and their family can find suitable accommodation on reasonable terms;
 - f. children and young people as well as persons of employable age can obtain an education and undergo basic and advanced training in accordance with their abilities;
-- g. children and young people are encouraged to develop into independent and socially responsible people and are supported in their social, cultural and political integration.
+- g.[^art_41-1] children and young people are encouraged to develop into independent and socially responsible people and are supported in their social, cultural and political integration and in leading healthy lives.
 
 <sup>2</sup> The Confederation and Cantons shall endeavour to ensure that every person is protected against the economic consequences of old-age, invalidity, illness, accident, unemployment, maternity, being orphaned and being widowed.
 
 <sup>3</sup> They shall endeavour to achieve these social objectives within the scope of their constitutional powers and the resources available to them.
 
 <sup>4</sup> No direct right to state benefits may be established on the basis of these social objectives.
+
+[^art_41-1]: Adopted by the popular vote on 13 Feb. 2022, in force since 13 Feb. 2022 (FedD of 1 Oct. 2021, FCD of 11 April 2022 – [AS **2022** 241](https://fedlex.data.admin.ch/eli/oc/2022/241); [BBl **2019** 6883](https://fedlex.data.admin.ch/eli/fga/2019/2386); [**2020** 7049](https://fedlex.data.admin.ch/eli/fga/2020/1895); [**2021** 2315](https://fedlex.data.admin.ch/eli/fga/2021/2315); [**2022** 895](https://fedlex.data.admin.ch/eli/fga/2022/895)).
 
 ## Title 3 Confederation, Cantons and Communes
 
@@ -599,7 +601,7 @@ The Cantons decide on the duties that they must fulfil within the scope of their
 <sup>3</sup> They shall ensure in the fulfilment of their duties[^art_61a-2] that general and vocational courses of study achieve equal recognition in society.
 
 [^art_61a-1]: Adopted by the popular vote on 21 May 2006, in force since 21 May 2006 (FedD of 16 Dec. 2005, FCD of 27 July 2006; [AS **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [BBl **2005** 5479](https://fedlex.data.admin.ch/eli/fga/2005/860)[5547](https://fedlex.data.admin.ch/eli/fga/2005/862)[7273](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6725](https://fedlex.data.admin.ch/eli/fga/2006/818)).
-[^art_61a-2]: Revised by the Editing Committee of the Federal Assembly, Art. 58 para. 1 ParlA ([SR **171.10**](https://fedlex.data.admin.ch/eli/cc/2003/510)).
+[^art_61a-2]: Revised by the Editing Committee of the Federal Assembly, Art. 58 para. 1 ParlA ([SR **171.10**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4991)).
 
 ##### Art. 62 School education[^art_62-1]*
 
@@ -1358,8 +1360,11 @@ Persons in need shall be supported by their Canton of residence. The Confederati
 <sup>2</sup> It shall legislate on:
 
 - a. the use of foodstuffs as well as therapeutic products, narcotics, organisms, chemicals and items that may be dangerous to health;
-- b. the combating of communicable, widespread or particularly dangerous human and animal diseases;
+- b.[^art_118-1] the combating of communicable, widespread or particularly dangerous human and animal diseases; it shall in particular prohibit any form of advertising for tobacco products from reaching children and adolescents;[^art_118-2]*
 - c. protection against ionising radiation.
+
+[^art_118-1]: Adopted by the popular vote on 13 Feb. 2022, in force since 13 Feb. 2022 (FedD of 1 Oct. 2021, FCD of 11 April 2022 – [AS **2022** 241](https://fedlex.data.admin.ch/eli/oc/2022/241); [BBl **2019** 6883](https://fedlex.data.admin.ch/eli/fga/2019/2386); [**2020** 7049](https://fedlex.data.admin.ch/eli/fga/2020/1895); [**2021** 2315](https://fedlex.data.admin.ch/eli/fga/2021/2315); [**2022** 895](https://fedlex.data.admin.ch/eli/fga/2022/895)).
+[^art_118-2]: <sup>*</sup> With transitional provision.
 
 ##### Art. 118*a*[^art_118a-1] Complementary medicine
 
@@ -1574,8 +1579,8 @@ The Confederation is responsible for legislation on weights and measures.
 <sup>4</sup> 5 per cent of the non-earmarked revenues shall be used to reduce the health insurance premiums of persons on low incomes, unless an alternative method of assisting such persons is provided for by law.
 
 [^art_130-1]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2007 (FedD of 19 March 2004, FCD of 26 Jan. 2005, FCD of 2 Feb. 2006; AS **2006** 1057; BBl **2003** 1531, **2004** 1363, **2005** 951). <sup>*</sup> With transitional provision
-[^art_130-2]: The legislature has made use of this power; see Art. 25 para. 4 of the Value Added Tax Act of 12 June 2009 ([SR **641.20**](https://fedlex.data.admin.ch/eli/cc/2009/615)), under which the rate of value added tax amounts to 3.7% (special rate for accommodation services), valid from 1 Jan. 2018 until 31 Dec. 2027.
-[^art_130-3]: The legislature has made use of this power; see Art. 25 para. 1 and 2 of the Value Added Tax Act of 12 June 2009 ([SR **641.20**](https://fedlex.data.admin.ch/eli/cc/2009/615)) under which the rates of value added tax amounts to 7.7% (standard rate) and 2.5% (reduced rate) valid from 1 Jan. 2018 until 31 Dec. 2027.
+[^art_130-2]: The legislature has made use of this power; see Art. 25 para. 4 of the Value Added Tax Act of 12 June 2009 ([SR **641.20**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/8079)), under which the rate of value added tax amounts to 3.7% (special rate for accommodation services), valid from 1 Jan. 2018 until 31 Dec. 2027.
+[^art_130-3]: The legislature has made use of this power; see Art. 25 para. 1 and 2 of the Value Added Tax Act of 12 June 2009 ([SR **641.20**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/8079)) under which the rates of value added tax amounts to 7.7% (standard rate) and 2.5% (reduced rate) valid from 1 Jan. 2018 until 31 Dec. 2027.
 [^art_130-4]: Adopted by the popular vote on 9 Feb. 2014, in force since 1 Jan. 2016 (FedD of 20 June 2013, FCD of 13 May 2014, FCD of 2 June 2014, FCD of 6 June 2014; [AS **2015** 645](https://fedlex.data.admin.ch/eli/oc/2015/104); [BBl **2010**6637](https://fedlex.data.admin.ch/eli/fga/2010/1168), [**2012** 1577](https://fedlex.data.admin.ch/eli/fga/2012/305), [**2013** 4725](https://fedlex.data.admin.ch/eli/fga/2013/897)[6518](https://fedlex.data.admin.ch/eli/fga/2013/1136), [**2014** 4113](https://fedlex.data.admin.ch/eli/fga/2014/970)[4117](https://fedlex.data.admin.ch/eli/fga/2014/972)).
 
 #### Art. 131 Special consumption taxes[^art_131-1]*
@@ -1696,7 +1701,7 @@ The political parties shall contribute to forming the opinion and will of the Pe
 
 <sup>2</sup> The following are submitted to a vote of the People:
 
-- a. popular initiatives for a total revision of the Federal Constitution;
+- popular initiatives for a total revision of the Federal Constitution;
 - a<sup>bis</sup>.[^art_140-1] ...
 - b.[^art_140-2] popular initiatives for a partial revision of the Federal Constitution in the form of a general proposal that have been rejected by the Federal Assembly;
 - c. the question of whether a total revision of the Federal Constitution should be carried out, in the event that there is disagreement between the two Councils.
@@ -2094,7 +2099,7 @@ The Federal Council submits drafts of Federal Assembly legislation to the Federa
 
 <sup>2</sup> Other duties and powers may be delegated by law to the Federal Council.
 
-### Chapter 4**[^chapter_4_federal_supreme_court_and_othe-1]** Federal Supreme Court and other Judicial Authorities
+### Chapter 4[^chapter_4_federal_supreme_court_and_othe-1] Federal Supreme Court and other Judicial Authorities
 
 [^chapter_4_federal_supreme_court_and_othe-1]: Adopted by the popular vote on 12 March 2000, in force since 1 Jan. 2007 (FedD of 8 Oct. 1999, FCD of 17 May 2000, FedD of 8 March 2005; [AS **2002** 3148](https://fedlex.data.admin.ch/eli/oc/2002/467), [**2006** 1059](https://fedlex.data.admin.ch/eli/oc/2006/185); [BBl **1997** I 1](https://fedlex.data.admin.ch/eli/fga/1997/1_1_1_1), [**1999** 8633](https://fedlex.data.admin.ch/eli/fga/1999/1_8633_7831_7454), [**2000** 2990](https://fedlex.data.admin.ch/eli/fga/2000/615), [**2001** 4202](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
@@ -2233,10 +2238,10 @@ The transfer of freight transit traffic from road to rail must be completed ten 
 
 <sup>8</sup> This provision applies until the Heavy Vehicle Charge Act of 19 December 1997[^transitional_provision_to_art_85_flat_ra-2] comes into force.
 
-#### Transitional provisions to Art. 86 (Use of charges for tasks and costs in connection with road transport), Art. 87 (Railways and other carriers) and Art. 87a (Railway infrastructure)*[^transitional_provisions_to_art_86_use_of-1]*
+#### Transitional provisions to Art. 86 (Use of charges for tasks and costs in connection with road transport), Art. 87 (Railways and other carriers) and Art. 87a (Railway infrastructure)[^transitional_provisions_to_art_86_use_of-1]
 
-[^transitional_provision_to_art_85_flat_ra-1]: [SR **741.01**](https://fedlex.data.admin.ch/eli/cc/1959/679_705_685)
-[^transitional_provision_to_art_85_flat_ra-2]: [SR **641.81**](https://fedlex.data.admin.ch/eli/cc/2000/24)
+[^transitional_provision_to_art_85_flat_ra-1]: [SR **741.01**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/8613)
+[^transitional_provision_to_art_85_flat_ra-2]: [SR **641.81**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/8159)
 [^transitional_provisions_to_art_86_use_of-1]: Adopted by the popular vote on 12 Feb. 2017, in force since 1 Jan. 2018 (FedD of 30 Sept. 2016, FCD of 10 Nov. 2016 – [AS **2017** 6731](https://fedlex.data.admin.ch/eli/oc/2017/751); [BBl **2015** 2065](https://fedlex.data.admin.ch/eli/fga/2015/416), [**2016** 7587](https://fedlex.data.admin.ch/eli/fga/2016/1628), [**2017** 3387](https://fedlex.data.admin.ch/eli/fga/2017/748)).
 
 <sup>1</sup> The major rail projects include the New Rail Link through the Alps (NRLA), RAIL 2000, the connection of Eastern and Western Switzerland to the European High Speed Rail Network as well as the improvement of noise protection along railway lines through active and passive measures.
@@ -2276,7 +2281,7 @@ Until the enactment of federal legislation, the Cantons must mutually recognise 
 
 For no more than ten years from the date on which the Constitution comes into force, the Cantons may retain existing regulations that make the opening of new businesses dependent on establishing a need, in order to guarantee the existence of important parts of a specific branch of the hotel and restaurant industry.
 
-#### 8.*[^8-1]* ...
+#### 8.[^8-1] ...
 
 [^8-1]: Art. 106 was revised on 11 March 2012.
 
@@ -2290,22 +2295,22 @@ For no more than ten years from the date on which the Constitution comes into fo
 
 #### Transitional provision to Art. 113 (Occupational Pension Scheme)
 
-[^transitional_provision_to_art_110_para_3-1]: [SR **822.11**](https://fedlex.data.admin.ch/eli/cc/1966/57_57_57)
+[^transitional_provision_to_art_110_para_3-1]: [SR **822.11**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9884)
 [^transitional_provision_to_art_110_para_3-2]: Repealed by the popular vote on 28 Nov. 2004, with effect from 1 Jan. 2008 (FCD of 3 Oct 2003, FCD of 26 Jan. 2005, FCD of 7 Nov. 2007; [AS **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [BBl **2002** 2291](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6591](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 951](https://fedlex.data.admin.ch/eli/fga/2005/116))
 
 Insured persons who belong to the generation working at the time of the introduction of the occupational pension scheme and therefore do not contribute for the full period shall receive the statutory minimum benefits, according to their income, within 10 to 20 years of the Act coming into force.
 
-#### 12.*[^12-1]* ...
+#### 12.[^12-1] ...
 
 [^12-1]: Art. 126 was revised on 2 Dec. 2001.
 
-#### 13.*[^13_transitional_provision_to_art_128_dur-1]* Transitional provision to Art. 128 (Duration of tax levy)
+#### 13.[^13_transitional_provision_to_art_128_dur-1] Transitional provision to Art. 128 (Duration of tax levy)
 
 [^13_transitional_provision_to_art_128_dur-1]: Adopted by the popular vote on 4 March 2018, in force since 1 Jan. 2021 (FedD of 16 June 2017, FCD of 13 Feb. 2019; [AS **2019** 769](https://fedlex.data.admin.ch/eli/oc/2019/137); [BBl **2016** 6221](https://fedlex.data.admin.ch/eli/fga/2016/1193), [**2017** 4205](https://fedlex.data.admin.ch/eli/fga/2017/1059), [**2018** 2761](https://fedlex.data.admin.ch/eli/fga/2018/1088)).
 
 The power to levy the direct federal tax shall be limited until the end of 2035.
 
-#### 14.*[^14_transitional_provision_to_art_130_val-1]* Transitional provision to Art. 130 (Value Added Tax)*[^14_transitional_provision_to_art_130_val-2]*
+#### 14.[^14_transitional_provision_to_art_130_val-1] Transitional provision to Art. 130 (Value Added Tax)[^14_transitional_provision_to_art_130_val-2]
 
 [^14_transitional_provision_to_art_130_val-1]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2007 (FedD of 19 March 2004, FCD of 26 Jan. 2005, FCD of 2 Feb. 2006; [AS **2006** 1057](https://fedlex.data.admin.ch/eli/oc/2006/184); [BBl **2003** 1531](https://fedlex.data.admin.ch/eli/fga/2003/220), [**2004** 1363](https://fedlex.data.admin.ch/eli/fga/2004/254), [**2005** 951](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 [^14_transitional_provision_to_art_130_val-2]: Adopted by the popular vote on 27 Sept. 2009, in force since 1 Jan. 2011 (FedD of 13 June 2008 and of 12 June 2009, FCD of 7 Sept. 2010; [AS **2010** 3821](https://fedlex.data.admin.ch/eli/oc/2010/542); [BBl **2005** 4623](https://fedlex.data.admin.ch/eli/fga/2005/721), [**2008** 5241](https://fedlex.data.admin.ch/eli/fga/2008/933), [**2009** 4371](https://fedlex.data.admin.ch/eli/fga/2009/772)[4377](https://fedlex.data.admin.ch/eli/fga/2009/774)[4379](https://fedlex.data.admin.ch/eli/fga/2009/775)[8719](https://fedlex.data.admin.ch/eli/fga/2009/1477)).
@@ -2320,11 +2325,11 @@ The power to levy the direct federal tax shall be limited until the end of 2035.
 
 <sup>5</sup> The entire revenue from the increase under paragraph 4 shall be allocated to the fund under Article 87*a*.[^14_transitional_provision_to_art_130_val-7]
 
-#### 15.*[^15-1]* ...
+#### 15.[^15-1] ...
 
 [^14_transitional_provision_to_art_130_val-3]: Adopted by the popular vote on 4 March 2018, in force since 1 Jan. 2021 (FedD of 16 June 2017, FCD of 13 Feb. 2019; [AS **2019** 769](https://fedlex.data.admin.ch/eli/oc/2019/137); [BBl **2016** 6221](https://fedlex.data.admin.ch/eli/fga/2016/1193), [**2017** 4205](https://fedlex.data.admin.ch/eli/fga/2017/1059), [**2018** 2761](https://fedlex.data.admin.ch/eli/fga/2018/1088)).
 [^14_transitional_provision_to_art_130_val-4]: Adopted by the popular vote on 27 Sept. 2009, in force since 1 Jan. 2011 (FedD of 13 June 2008 and of 12 June 2009, FCD of 7 Sept. 2010; [AS **2010** 3821](https://fedlex.data.admin.ch/eli/oc/2010/542); [BBl **2005** 4623](https://fedlex.data.admin.ch/eli/fga/2005/721), [**2008** 5241](https://fedlex.data.admin.ch/eli/fga/2008/933), [**2009** 4371](https://fedlex.data.admin.ch/eli/fga/2009/772)[4377](https://fedlex.data.admin.ch/eli/fga/2009/774)[4379](https://fedlex.data.admin.ch/eli/fga/2009/775)[8719](https://fedlex.data.admin.ch/eli/fga/2009/1477)).
-[^14_transitional_provision_to_art_130_val-5]: [SR **641.20**](https://fedlex.data.admin.ch/eli/cc/2009/615)
+[^14_transitional_provision_to_art_130_val-5]: [SR **641.20**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/8079)
 [^14_transitional_provision_to_art_130_val-6]: Adopted by the popular vote on 9 Feb. 2014, in force since 1 Jan. 2016 (FedD of 20 June 2013, FCD of 13 May 2014, FCD of 2 June 2014, FCD of 6 June 2014; [AS **2015** 645](https://fedlex.data.admin.ch/eli/oc/2015/104); [BBl **2010** 6637](https://fedlex.data.admin.ch/eli/fga/2010/1168), [**2012** 1577](https://fedlex.data.admin.ch/eli/fga/2012/305), [**2013** 4725](https://fedlex.data.admin.ch/eli/fga/2013/897)[6518](https://fedlex.data.admin.ch/eli/fga/2013/1136), [**2014** 4113](https://fedlex.data.admin.ch/eli/fga/2014/970)[4117](https://fedlex.data.admin.ch/eli/fga/2014/972)).
 [^14_transitional_provision_to_art_130_val-7]: Adopted by the popular vote on 9 Feb. 2014, in force since 1 Jan. 2016 (FedD of 20 June 2013, FCD of 13 May 2014, FCD of 2 June 2014, FCD of 6 June 2014; [AS **2015** 645](https://fedlex.data.admin.ch/eli/oc/2015/104); [BBl **2010** 6637](https://fedlex.data.admin.ch/eli/fga/2010/1168), [**2012** 1577](https://fedlex.data.admin.ch/eli/fga/2012/305), [**2013** 4725](https://fedlex.data.admin.ch/eli/fga/2013/897)[6518](https://fedlex.data.admin.ch/eli/fga/2013/1136), [**2014** 4113](https://fedlex.data.admin.ch/eli/fga/2014/970)[4117](https://fedlex.data.admin.ch/eli/fga/2014/972)).
 [^15-1]: Repealed by the popular vote on 4 March 2018, with effect from 1 Jan. 2021 (FedD of 16 June 2017, FCD of 13 Feb. 2019; [AS **2019** 769](https://fedlex.data.admin.ch/eli/oc/2019/137); [BBl **2016** 6221](https://fedlex.data.admin.ch/eli/fga/2016/1193), [**2017** 4205](https://fedlex.data.admin.ch/eli/fga/2017/1059), [**2018** 2761](https://fedlex.data.admin.ch/eli/fga/2018/1088)).
@@ -2343,39 +2348,39 @@ The power to levy the direct federal tax shall be limited until the end of 2035.
 
 <sup>2</sup> The Federal Council shall be authorised to submit an application to the Secretary General of the United Nations (UN) requesting Switzerland’s accession to the organisation, together with a declaration on the acceptance of the obligations contained in the UN Charter[^accession_of_switzerland_to_the_united_n-1].
 
-#### 2.*[^2_transitional_provision_to_art_62_schoo-1]* Transitional provision to Art. 62 (School education)
+#### 2.[^2_transitional_provision_to_art_62_schoo-1] Transitional provision to Art. 62 (School education)
 
-[^accession_of_switzerland_to_the_united_n-1]: [SR **0.120**](https://fedlex.data.admin.ch/eli/cc/2003/160)
+[^accession_of_switzerland_to_the_united_n-1]: [SR **0.120**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/41)
 [^2_transitional_provision_to_art_62_schoo-1]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2008 (FCD of 3 Oct 2003, FCD of 26 Jan. 2005, FCD of 7 Nov. 2007; [AS **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [BBl **2002** 2291](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6591](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 951](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
 From the date on which the Federal Decree of 3 October 2003[^2_transitional_provision_to_art_62_schoo-2] on the New System of Financial Equalisation and the Allocation of Tasks between the Confederation and Cantons comes into force, the Cantons shall, until they have their own approved special-needs school strategies, but for a minimum of three years, assume responsibility for the current payments made by the Invalidity Insurance for special needs education (including the special needs pre-school education in accordance with Art. 19 of the Federal Act of 19 June 1959[^2_transitional_provision_to_art_62_schoo-3] on Invalidity Insurance).
 
-#### 3.*[^3_transitional_provision_to_art_83_natio-1]* Transitional provision to Art. 83 (National highways)
+#### 3.[^3_transitional_provision_to_art_83_natio-1] Transitional provision to Art. 83 (National highways)
 
 [^2_transitional_provision_to_art_62_schoo-2]: [AS **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785)
-[^2_transitional_provision_to_art_62_schoo-3]: [SR **831.20**](https://fedlex.data.admin.ch/eli/cc/1959/827_857_845)
+[^2_transitional_provision_to_art_62_schoo-3]: [SR **831.20**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/10046)
 [^3_transitional_provision_to_art_83_natio-1]: Article 83 has now been revised. Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2008 (FCD of 3 Oct 2003, FCD of 26 Jan. 2005, FCD of 7 Nov. 2007; [AS **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [BBl **2002** 2291](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6591](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 951](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
 The Cantons shall construct the national highways listed in the Federal Decree of 21 June 1960[^3_transitional_provision_to_art_83_natio-2] on the National Highway Network (in its version valid on the commencement of the Federal Decree of 3 Oct. 2003[^3_transitional_provision_to_art_83_natio-3] on the New System of Financial Equalisation and the Allocation of Tasks between the Confederation and Cantons) in accordance with the regulations of and subject to the oversight of the Confederation. The Confederation and Cantons shall share the costs. The share of the costs borne by the individual Cantons shall be determined by the burden imposed on them by the national highways, their interest in these highways, and their financial capacity.
 
-#### 4.*[^4_transitional_provision_to_art_112b_pro-1]* Transitional provision to Art. 112b (Promoting the rehabilitation of people eligible for invalidity benefits)
+#### 4.[^4_transitional_provision_to_art_112b_pro-1] Transitional provision to Art. 112b (Promoting the rehabilitation of people eligible for invalidity benefits)
 
-[^3_transitional_provision_to_art_83_natio-2]: [SR **725.113.11**](https://fedlex.data.admin.ch/eli/cc/1960/872_912_900)
+[^3_transitional_provision_to_art_83_natio-2]: [SR **725.113.11**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/8457)
 [^3_transitional_provision_to_art_83_natio-3]: [AS **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785)
 [^4_transitional_provision_to_art_112b_pro-1]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2008 (FCD of 3 Oct 2003, FCD of 26 Jan. 2005, FCD of 7 Nov. 2007; [AS **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [BBl **2002** 2291](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6591](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 951](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
 From the date on which the Federal Decree of 3 October 2003[^4_transitional_provision_to_art_112b_pro-2] on the New System of Financial Equalisation and the Allocation of Tasks between the Confederation and Cantons comes into force, the Cantons shall assume responsibility for the current payments made by the Invalidity Insurance to institutions, workshops and residential homes until they have an approved strategy on people with disabilities that also regulates the granting of cantonal contributions towards the construction and running of institutions that accept residents from outside the relevant canton, but for a minimum of three years.
 
-#### 5.*[^5_transitional_provision_to_art_112c_aid-1]* Transitional provision to Art. 112c (Aid for elderly people and people with disabilities)
+#### 5.[^5_transitional_provision_to_art_112c_aid-1] Transitional provision to Art. 112c (Aid for elderly people and people with disabilities)
 
 [^4_transitional_provision_to_art_112b_pro-2]: [AS **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785)
 [^5_transitional_provision_to_art_112c_aid-1]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2008 (FCD of 3 Oct 2003, FCD of 26 Jan. 2005, FCD of 7 Nov. 2007; [AS **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [BBl **2002** 2291](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6591](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 951](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
-#### The current payments under Article 101<sup>bis</sup> of the Federal Act of 20 December 1946*[^the_current_payments_under_article_101bi-1]* on the Old-Age and Survivors’ Insurance for assistance and care in the home for elderly people and people with disabilities shall continue to be paid by the Cantons until cantonal regulations on the financing of assistance and care in the home come into force.
+#### The current payments under Article 101<sup>bis</sup> of the Federal Act of 20 December 1946[^the_current_payments_under_article_101bi-1] on the Old-Age and Survivors’ Insurance for assistance and care in the home for elderly people and people with disabilities shall continue to be paid by the Cantons until cantonal regulations on the financing of assistance and care in the home come into force.
 
-[^the_current_payments_under_article_101bi-1]: [SR **831.10**](https://fedlex.data.admin.ch/eli/cc/63/837_843_843)
+[^the_current_payments_under_article_101bi-1]: [SR **831.10**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/10002)
 
-#### 7.*[^7_transitional_provision_to_art_120_non_-1]* Transitional Provision to Art. 120 (Non-human gene technology)
+#### 7.[^7_transitional_provision_to_art_120_non_-1] Transitional Provision to Art. 120 (Non-human gene technology)
 
 [^7_transitional_provision_to_art_120_non_-1]: Adopted by the popular vote on 27 Nov. 2005, in force since 27 Nov. 2005 (FedD of 17 June 2005, FCD of 19 Jan. 2006; [AS **2006** 89](https://fedlex.data.admin.ch/eli/oc/2006/23); [BBl **2003** 6903](https://fedlex.data.admin.ch/eli/fga/2003/1148), [**2004** 4937](https://fedlex.data.admin.ch/eli/fga/2004/882), [**2005** 4039](https://fedlex.data.admin.ch/eli/fga/2005/591), [**2006** 1061](https://fedlex.data.admin.ch/eli/fga/2006/111)).
 
@@ -2384,13 +2389,13 @@ Swiss agriculture shall remain free of gene technology for a period of five year
 - a. genetically modified plants that are capable of propagation, parts of plants and seeds that are intended for agricultural, horticultural or forestry use in the environment;
 - b. genetically modified animals that are intended for the production of foodstuffs and other agricultural products.
 
-#### 8.*[^8_transitional_provision_to_art_121_resi-1]* Transitional provision to Art. 121 (Residence and Permanent Settlement of Foreign Nationals)
+#### 8.[^8_transitional_provision_to_art_121_resi-1] Transitional provision to Art. 121 (Residence and Permanent Settlement of Foreign Nationals)
 
 [^8_transitional_provision_to_art_121_resi-1]: Adopted by the popular vote on 28 Nov. 2010, in force since 28 Nov. 2010 (FedD of 18 June 2010, FCD of 17 March 2011; [AS **2011** 1199](https://fedlex.data.admin.ch/eli/oc/2011/175); [BBl **2008** 1927](https://fedlex.data.admin.ch/eli/fga/2008/430), [**2009** 5097](https://fedlex.data.admin.ch/eli/fga/2009/876), [**2010** 4241](https://fedlex.data.admin.ch/eli/fga/2010/717), [**2011** 2771](https://fedlex.data.admin.ch/eli/fga/2011/395)).
 
 The legislature must define and add to the offences covered by Article 121 paragraph 3 and issue the criminal provisions relating to illegal entry in accordance with Article 121 paragraph 6 within five years of the adoption of Article 121 paragraphs 3–6 by the People and the Cantons.
 
-#### 9.*[^9_transitional_provision_to_art_75b_seco-1]* Transitional provision to Art. 75b (Second homes)
+#### 9.[^9_transitional_provision_to_art_75b_seco-1] Transitional provision to Art. 75b (Second homes)
 
 [^9_transitional_provision_to_art_75b_seco-1]: Adopted by the popular vote on 11 March 2012, in force since 11 March 2012 (FedD of 17 June 2011, FCD of 20 June 2012; [AS **2012** 3627](https://fedlex.data.admin.ch/eli/oc/2012/416); [BBl **2008** 1113](https://fedlex.data.admin.ch/eli/fga/2008/235)[8757](https://fedlex.data.admin.ch/eli/fga/2008/1556), [**2011** 4825](https://fedlex.data.admin.ch/eli/fga/2011/766), [**2012** 6623](https://fedlex.data.admin.ch/eli/fga/2012/969)).
 
@@ -2398,13 +2403,13 @@ The legislature must define and add to the offences covered by Article 121 parag
 
 <sup>2</sup> Building permits for second homes granted between 1 January of the year following the adoption of Article 75*b* and the date on which the implementing provisions come into force shall be null and void.
 
-#### 10.*[^10_transitional_provision_to_art_95_para-1]* Transitional provision to Art. 95 para. 3
+#### 10.[^10_transitional_provision_to_art_95_para-1] Transitional provision to Art. 95 para. 3
 
 [^10_transitional_provision_to_art_95_para-1]: Adopted by the popular vote on 3 March 2013, in force since 3 March 2013 (FCD of 15 Nov. 2012 und 30 April 2013; [AS **2013** 1303](https://fedlex.data.admin.ch/eli/oc/2013/297); [BBl **2006** 8755](https://fedlex.data.admin.ch/eli/fga/2006/1115), [**2008** 2577](https://fedlex.data.admin.ch/eli/fga/2008/557), [**2009** 299](https://fedlex.data.admin.ch/eli/fga/2009/37), [**2012** 9219](https://fedlex.data.admin.ch/eli/fga/2012/1688), [**2013** 3129](https://fedlex.data.admin.ch/eli/fga/2013/646)).
 
 Until the statutory provisions come into force, the Federal Council shall issue the required implementing provisions within one year of the adoption of Article 95 paragraph 3 by the People and the Cantons.
 
-#### 11.*[^11_transitional_provision_to_art_121a_co-1]* Transitional provision to Art. 121a (Control of immigration)
+#### 11.[^11_transitional_provision_to_art_121a_co-1] Transitional provision to Art. 121a (Control of immigration)
 
 [^11_transitional_provision_to_art_121a_co-1]: Adopted by the popular vote on 9 Feb. 2014, in force since 9 Feb. 2014 (FedD of 27 Sept. 2013, FCD of 13 May 2014; [AS **2014** 1391](https://fedlex.data.admin.ch/eli/oc/2014/295); [BBl **2011** 6269](https://fedlex.data.admin.ch/eli/fga/2011/924), [**2012** 3869](https://fedlex.data.admin.ch/eli/fga/2012/506), [**2013** 291](https://fedlex.data.admin.ch/eli/fga/2013/50)[7351](https://fedlex.data.admin.ch/eli/fga/2013/1414), [**2014** 4117](https://fedlex.data.admin.ch/eli/fga/2014/972)).
 
@@ -2412,13 +2417,13 @@ Until the statutory provisions come into force, the Federal Council shall issue 
 
 <sup>2</sup> If the implementing legislation for Article 121*a* has not come into force within three years of its adoption by the People and the Cantons, the Federal Council shall issue temporary implementing provisions in the form of an ordinance.
 
-#### 12.*[^12_transitional_provision_to_art_10a_ban-1]* Transitional provision to Art. 10a (Ban on covering the face)
+#### 12.[^12_transitional_provision_to_art_10a_ban-1] Transitional provision to Art. 10a (Ban on covering the face)
 
 [^12_transitional_provision_to_art_10a_ban-1]: Adopted by the popular vote on 7 March 2021, in force since 7 March 2021 (FedD of 19 June 2020, FCD of 31 May 2021 – [AS **2021** 310](https://fedlex.data.admin.ch/eli/oc/2021/310); [BBl **2017** 6447](https://fedlex.data.admin.ch/eli/fga/2017/1844); [**2019** 2913](https://fedlex.data.admin.ch/eli/fga/2019/868); [**2020** 5507](https://fedlex.data.admin.ch/eli/fga/2020/1295); [**2021** 1185](https://fedlex.data.admin.ch/eli/fga/2021/1185)).
 
 The implementing legislation for Article 10*a* must be drawn up within two years of its adoption by the People and the Cantons.
 
-#### 13.*[^13_transitional_provision_to_art_117b_nu-1]* Transitional provision to Art. 117b (Nursing care)
+#### 13.[^13_transitional_provision_to_art_117b_nu-1] Transitional provision to Art. 117b (Nursing care)
 
 [^13_transitional_provision_to_art_117b_nu-1]: Adopted by the popular vote on 28 Nov. 2021, in force since 28 Nov. 2021 (FedD of 18 June 2021, FCD of 11 April 2022 – [AS **2022** 240](https://fedlex.data.admin.ch/eli/oc/2022/240); [BBl **2017** 7724](https://fedlex.data.admin.ch/eli/fga/2017/2238), [**2018** 7653](https://fedlex.data.admin.ch/eli/fga/2018/2676), [**2021** 1488](https://fedlex.data.admin.ch/eli/fga/2021/1488), [**2022** 894](https://fedlex.data.admin.ch/eli/fga/2022/894)).
 
@@ -2434,9 +2439,15 @@ The implementing legislation for Article 10*a* must be drawn up within two years
 
 <sup>2</sup> The Federal Assembly shall approve the statutory implementing provisions within four years of the adoption of Article 117*b* by the People and Cantons. Before the statutory implementing provisions come into force, the Federal Council shall, within eighteen months of the adoption of Article 117*b* by the People and Cantons, take effective measures in order to address the shortage of qualified nursing staff.
 
-Commencement Date: 1 January 2000[^13_transitional_provision_to_art_117b_nu-2]
+#### 14.[^14_transitional_provision_to_art_118_par-1] Transitional provision to Art. 118 para. 2 let. b (Health protection)
 
-[^13_transitional_provision_to_art_117b_nu-2]: FedD of 28 Sept. 1999 ([AS **1999** 2555](https://fedlex.data.admin.ch/eli/oc/1999/403); [BBl **1999** 7922](https://fedlex.data.admin.ch/eli/fga/1999/1_7922_7145_6784)).
+[^14_transitional_provision_to_art_118_par-1]: Adopted by the popular vote on 13 Feb. 2022, in force since 13 Feb. 2022 (FedD of 1 Oct. 2021, FCD of 11 April 2022 – [AS **2022** 241](https://fedlex.data.admin.ch/eli/oc/2022/241); [BBl **2019** 6883](https://fedlex.data.admin.ch/eli/fga/2019/2386); [**2020** 7049](https://fedlex.data.admin.ch/eli/fga/2020/1895); [**2021** 2315](https://fedlex.data.admin.ch/eli/fga/2021/2315); [**2022** 895](https://fedlex.data.admin.ch/eli/fga/2022/895)).
+
+The Federal Assembly shall approve the statutory implementing provisions within three years of the adoption of Article 118 paragraph 2 letter b by the People and Cantons.
+
+Commencement Date: 1 January 2000[^14_transitional_provision_to_art_118_par-2]
+
+[^14_transitional_provision_to_art_118_par-2]: FedD of 28 Sept. 1999 ([AS **1999** 2555](https://fedlex.data.admin.ch/eli/oc/1999/403); [BBl **1999** 7922](https://fedlex.data.admin.ch/eli/fga/1999/1_7922_7145_6784)).
 
 ## Final Provisions of the Federal Decree of 18 December 1998
 
@@ -2446,11 +2457,11 @@ II
 
 <sup>2</sup> The following provisions of the Federal Constitution, which must be re-enacted as statute law, continue to apply until the corresponding statutory provisions come into force:
 
-a. Art. 32<sup>quater</sup> para. 6*[^final_provisions_of_the_federal_decree_o-2]*
+a. Art. 32<sup>quater</sup> para. 6[^final_provisions_of_the_federal_decree_o-2]
 
 Hawking and other forms of itinerant sale of spirits are prohibited.
 
-b. Art. 36<sup>quinquies</sup> para. 1 first sentence, 2 second–last sentence and 4 second sentence*[^final_provisions_of_the_federal_decree_o-3]*
+b. Art. 36<sup>quinquies</sup> para. 1 first sentence, 2 second–last sentence and 4 second sentence[^final_provisions_of_the_federal_decree_o-3]
 
 <sup>1</sup> For the use of first and second class national highways, the Confederation shall levy an annual charge of 40 francs on each Swiss and foreign motor vehicle and trailer with a total weight not exceeding 3.5 tonnes. ...
 
@@ -2458,7 +2469,7 @@ b. Art. 36<sup>quinquies</sup> para. 1 first sentence, 2 second–last sentence 
 
 <sup>4</sup> ... The charge may be extended by federal act to further categories of vehicle that are not liable to pay the heavy vehicle charge.
 
-c. Art. 121<sup>bis</sup> para. 1, 2 and para. 3 first and second sentence*[^final_provisions_of_the_federal_decree_o-4]*
+c. Art. 121<sup>bis</sup> para. 1, 2 and para. 3 first and second sentence[^final_provisions_of_the_federal_decree_o-4]
 
 <sup>1</sup> If the Federal Assembly decides to submit a counter-proposal, voters shall be asked three questions on the same ballot paper. Each voter has the unrestricted right to state:
 
