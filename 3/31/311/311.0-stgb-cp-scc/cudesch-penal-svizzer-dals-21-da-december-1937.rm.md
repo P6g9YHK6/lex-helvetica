@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Cudesch penal svizzer dals 21 da december 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20220101/rm"
-version_date: "2022-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20220601/rm"
+version_date: "2022-06-01"
 type: "Lescha federala"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Confederaziun, numnadamain en la correspundenza cun persunas da lingua rumantscha. La translaziun d’in decret federal serva a l’infurmaziun, n’ha dentant nagina validitad legala.
 
-dals 21 da december 1937 (versiun dal 1. da schaner 2022)
+dals 21 da december 1937 (versiun dal 1. da zercladur 2022)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -352,7 +352,7 @@ Relaziuns, qualitads e circumstanzas persunalas spezialas che augmentan, reduces
 - a. la perditga è necessaria per salvar ina persuna d’in privel direct per il corp e per la vita; u
 - b.[^art_28a-1] in delict da mazzament en il senn dals artitgels 111–113 u in auter crim ch’è chastiabel cun in chasti da detenziun minimal da 3 onns u in malfatg tenor ils artitgels 187, 189–191, 197 alinea 4, 260<sup>ter</sup>, 260<sup>quinquies</sup>, 260<sup>sexies</sup>, 305<sup>bis</sup>, 305<sup>ter</sup> e 322<sup>ter</sup>–322<sup>septies</sup> da quest Cudesch penal u tenor l’artitgel 19 alinea 2 da la Lescha da narcotics dals 3 d’october 1951[^art_28a-2] na po betg vegnir sclerì u l’inculpà d’in tal malfatg na po betg vegnir arrestà senza la perditga.
 
-[^art_28a-1]: Versiun tenor la cifra II 2 da l’agiunta dal COF dals 25 da sett. 2020 davart l’approvaziun e la realisaziun da la Convenziun dal Cussegl da l’Europa per la prevenziun dal terrorissem e da ses protocol supplementar sco er davart il rinforzament da l’instrumentari penal cunter il terrorissem e la criminalitad organisada, en vigur dapi il 1. da fan. 2021 ([AS **2021** 360](https://fedlex.data.admin.ch/eli/oc/2021/360); [BBl **2018** 6427](https://fedlex.data.admin.ch/eli/fga/2018/2301)).
+[^art_28a-1]: Versiun tenor la cifra II 2 da l’agiunta dal COF dals 25 da sett. 2020 davart l’approvaziun e la realisaziun da la Convenziun dal Cussegl da l’Europa per la prevenziun dal terrorissem e da ses protocol supplementar sco er davart il rinforzament da l’instrumentari penal cunter il terrorissem e la criminalitad organisada, en vigur dapi il 1. da fan. 2021 (AS **20****21** 360; [BBl **2018** 6427](https://fedlex.data.admin.ch/eli/fga/2018/2301)).
 [^art_28a-2]: [SR **812.121**](https://fedlex.data.admin.ch/eli/cc/1952/241_241_245)
 
 ##### 7. Relaziuns da substituziun
@@ -1360,7 +1360,7 @@ Schʼil delinquent ha utilisà in vehichel a motor per commetter in crim u in de
 
 Il derschader dispona la confiscaziun da tut las valurs da facultad, da las qualas in’organisaziun criminala u terroristica ha la pussanza da disponer. En cas da valurs da facultad d’ina persuna che sa participescha u che ha sustegnì ina tala organisaziun (art. 260<sup>ter</sup>), vegni supponì che l’organisaziun criminala haja la pussanza da disponer, fin ch’igl è cumprovà il cuntrari.
 
-[^art_72-1]: Versiun tenor la cifra II 2 da l’agiunta dal COF dals 25 da sett. 2020 davart l’approvaziun e la realisaziun da la Convenziun dal Cussegl da l’Europa per la prevenziun dal terrorissem e da ses protocol supplementar sco er davart il rinforzament da l’instrumentari penal cunter il terrorissem e la criminalitad organisada, en vigur dapi il 1. da fan. 2021 ([AS **2021** 360](https://fedlex.data.admin.ch/eli/oc/2021/360); [BBl **2018** 6427](https://fedlex.data.admin.ch/eli/fga/2018/2301)).
+[^art_72-1]: Versiun tenor la cifra II 2 da l’agiunta dal COF dals 25 da sett. 2020 davart l’approvaziun e la realisaziun da la Convenziun dal Cussegl da l’Europa per la prevenziun dal terrorissem e da ses protocol supplementar sco er davart il rinforzament da l’instrumentari penal cunter il terrorissem e la criminalitad organisada, en vigur dapi il 1. da fan. 2021 ([AS **2021** 360](https://fedlex.data.admin.ch/eli/oc/2021/360); BBl **2****018** 6427).
 
 ###### 6. Utilisaziun a favur dal donnegià
 
@@ -1473,7 +1473,10 @@ L’arrest isolà sco separaziun permanenta dals ulteriurs praschuniers dastga v
 
 - a. al cumenzament da l’execuziun dal chasti e per introducir l’execuziun per ina durada maximala dad 1 emna;
 - b. per proteger il praschunier u terzas persunas;
-- c. sco sancziun disciplinara.
+- c. sco sancziun disciplinara;
+- d.[^art_78-1] per impedir che cumpraschuniers vegnian influenzads tras ideologias che pon promover l’execuziun d’activitads terroristicas, premess ch’i sajan avant maun indizis concrets per ina tala influenza.
+
+[^art_78-1]: Integrà tras la cifra I 6 da la LF dals 25 da sett. 2020 davart las mesiras polizialas per cumbatter cunter il terrorissem, en vigur dapi il 1. da zer. 2022 ([AS **2021** 565](https://fedlex.data.admin.ch/eli/oc/2021/565); [**2022** 300](https://fedlex.data.admin.ch/eli/oc/2022/300); [BBl **2019** 4751](https://fedlex.data.admin.ch/eli/fga/2019/1718)).
 
 ###### Art. 79[^art_79-1]
 
@@ -1647,25 +1650,27 @@ Sche la persuna ch’è vegnida relaschada cundiziunadamain sa cumprova fin a la
 
 - a. sco mesira terapeutica provisorica;
 - b. per proteger la persuna collocada u terzas persunas;
-- c. sco sancziun disciplinara.
+- c. sco sancziun disciplinara;
+- d.[^art_90-1] per impedir che autras persunas collocadas vegnian influenzadas tras ideologias che pon promover l’execuziun d’activitads terroristicas, premess ch’i sajan avant maun indizis concrets per ina tala influenza.
 
 <sup>2</sup> Al cumenzament da l’execuziun da la mesira vegn fatg in plan d’execuziun ensemen cun la persuna collocada u cun ses represchentant legal. Quest plan cuntegna en spezial indicaziuns davart il tractament dal disturbi psichic, da la dependenza u dal disturbi en il svilup da la persuna collocada sco er indicaziuns per evitar ina periclitaziun da terzas persunas.
 
-<sup>2bis</sup> Mesiras tenor ils artitgels 59–61 e 64 pon vegnir exequidas en furma da lavur e d’alloschi en l’externat, sch’i èn avant maun perspectivas motivadas che quai gidia essenzialmain a cuntanscher l’intent da la mesira e sch’ins na sto betg temair che la persuna collocada fugia u commettia ulteriurs malfatgs. L’artitgel 77*a* alineas 2 e 3 vala confurm al senn.[^art_90-1]
+<sup>2bis</sup> Mesiras tenor ils artitgels 59–61 e 64 pon vegnir exequidas en furma da lavur e d’alloschi en l’externat, sch’i èn avant maun perspectivas motivadas che quai gidia essenzialmain a cuntanscher l’intent da la mesira e sch’ins na sto betg temair che la persuna collocada fugia u commettia ulteriurs malfatgs. L’artitgel 77*a* alineas 2 e 3 vala confurm al senn.[^art_90-2]
 
 <sup>3</sup> Sche la persuna collocada è abla da lavurar, vegn ella obligada da prestar lavur, uschenavant che ses tractament staziunar u sia tgira pretenda u permetta quai. Ils artitgels 81–83 èn applitgabels confurm al senn.
 
 <sup>4</sup> Per las relaziuns da la persuna collocada cun il mund exteriur vala l’artitgel 84 confurm al senn, nun ch’i dettia motivs dal tractament staziunar che pretendan restricziuns pli severas.
 
-<sup>4bis</sup> Per la collocaziun en ina instituziun averta e per la permissiun da schluccadas da l’execuziun vala l’artitgel 75*a* confurm al senn.[^art_90-2]
+<sup>4bis</sup> Per la collocaziun en ina instituziun averta e per la permissiun da schluccadas da l’execuziun vala l’artitgel 75*a* confurm al senn.[^art_90-3]
 
-<sup>4ter</sup> Durant l’internament per vita duranta na vegnan permess nagins congedis u autras schluccadas da l’execuziun.[^art_90-3]
+<sup>4ter</sup> Durant l’internament per vita duranta na vegnan permess nagins congedis u autras schluccadas da l’execuziun.[^art_90-4]
 
 <sup>5</sup> Per controllas e per perquisiziuns vala l’artitgel 85 confurm al senn.
 
-[^art_90-1]: Integrà tras la cifra I da la LF dals 24 da mars 2006 (correcturas concernent las sancziuns ed il register penal), en vigur dapi il 1. da schan. 2007 ([AS **2006** 3539](https://fedlex.data.admin.ch/eli/oc/2006/550); [BBl **2005** 4689](https://fedlex.data.admin.ch/eli/fga/2005/735)).
+[^art_90-1]: Integrà tras la cifra I 6 da la LF dals 25 da sett. 2020 davart las mesiras polizialas per cumbatter cunter il terrorissem, en vigur dapi il 1. da zer. 2022 ([AS **2021** 565](https://fedlex.data.admin.ch/eli/oc/2021/565); [**2022** 300](https://fedlex.data.admin.ch/eli/oc/2022/300); [BBl **2019** 4751](https://fedlex.data.admin.ch/eli/fga/2019/1718)).
 [^art_90-2]: Integrà tras la cifra I da la LF dals 24 da mars 2006 (correcturas concernent las sancziuns ed il register penal), en vigur dapi il 1. da schan. 2007 ([AS **2006** 3539](https://fedlex.data.admin.ch/eli/oc/2006/550); [BBl **2005** 4689](https://fedlex.data.admin.ch/eli/fga/2005/735)).
-[^art_90-3]: Integrà tras la cifra I da la LF dals 21 da dec. 2007 (internament da delinquents privlus per vita duranta), en vigur dapi il 1. d’avust 2008 ([AS **2008** 2961](https://fedlex.data.admin.ch/eli/oc/2008/413); [BBl **2006** 889](https://fedlex.data.admin.ch/eli/fga/2006/104)).
+[^art_90-3]: Integrà tras la cifra I da la LF dals 24 da mars 2006 (correcturas concernent las sancziuns ed il register penal), en vigur dapi il 1. da schan. 2007 ([AS **2006** 3539](https://fedlex.data.admin.ch/eli/oc/2006/550); [BBl **2005** 4689](https://fedlex.data.admin.ch/eli/fga/2005/735)).
+[^art_90-4]: Integrà tras la cifra I da la LF dals 21 da dec. 2007 (internament da delinquents privlus per vita duranta), en vigur dapi il 1. d’avust 2008 ([AS **2008** 2961](https://fedlex.data.admin.ch/eli/oc/2008/413); [BBl **2006** 889](https://fedlex.data.admin.ch/eli/fga/2006/104)).
 
 ##### 4. Disposiziuns cuminaivlas.
 
@@ -1888,7 +1893,7 @@ Las disposiziuns da l’emprima part da quest Cudesch penal valan er per ils sur
 <sup>3</sup> Mesiras da detenziun (art. 59–61 e 64), in scumond dʼactivitad (art. 67), in scumond da contact e dʼareal (art. 67*b*) sco er ina publicaziun da la sentenzia (art. 68) èn admess mo en ils cas che vegnan fixads explicitamain da quest Cudesch penal.[^art_105-2]
 
 [^art_105-1]: Versiun tenor la cifra I 1 da la LF dals 20 da mars 2015 (realisaziun da l’art. 121 al. 3–6 Cst. davart l’expulsiun da persunas estras criminalas), en vigur dapi il 1. d’oct. 2016 ([AS **2016** 2329](https://fedlex.data.admin.ch/eli/oc/2016/380); [BBl **2013** 5975](https://fedlex.data.admin.ch/eli/fga/2013/1078)).
-[^art_105-2]: Versiun tenor la cifra I 1 da la LF dals 13 da dec. 2013 davart il scumond dʼactivitad e davart il scumond da contact e dʼareal, en vigur dapi il 1. da schan. 2015 ([AS **2014** 2055](https://fedlex.data.admin.ch/eli/oc/2014/355); [BBl **2012** 8819](https://fedlex.data.admin.ch/eli/fga/2012/1575)).
+[^art_105-2]: Versiun tenor la cifra I 1 da la LF dals 13 da dec. 2013 davart il scumond dʼactivitad e davart il scumond da contact e dʼareal, en vigur dapi il 1. da schan. 2015 ([AS **2014** 2055](https://fedlex.data.admin.ch/eli/oc/2014/355); BBl **201****2** 8819).
 
 #### Multa
 
@@ -1906,7 +1911,7 @@ Las disposiziuns da l’emprima part da quest Cudesch penal valan er per ils sur
 
 ##### Art. 107[^art_107-1]
 
-[^art_107-1]: Abolì tras la cifra I 1 da la LF dals 19 da zer. 2015 (midadas dal dretg da sancziuns), cun effect dapi il 1. da schan. 2018 (AS **20****16** 1249; [BBl **2012** 4721](https://fedlex.data.admin.ch/eli/fga/2012/670)).
+[^art_107-1]: Abolì tras la cifra I 1 da la LF dals 19 da zer. 2015 (midadas dal dretg da sancziuns), cun effect dapi il 1. da schan. 2018 ([AS **2016** 1249](https://fedlex.data.admin.ch/eli/oc/2016/249); [BBl **2012** 4721](https://fedlex.data.admin.ch/eli/fga/2012/670)).
 
 ##### Art. 108[^art_108-1]
 
@@ -3866,9 +3871,9 @@ vegn chastià cun in chasti da detenziun fin a 3 onns u cun in chasti pecuniar.
 [^art_263-1]: Nova circumscripziun da las smanatschas da chasti tenor la cifra II 1 da la LF dals 19 da zer. 2015 (midada dal dretg da sancziuns), en vigur dapi il 1. da schan. 2018 ([AS **2016** 1249](https://fedlex.data.admin.ch/eli/oc/2016/249); [BBl **2012** 4721](https://fedlex.data.admin.ch/eli/fga/2012/670)).
 [^art_263-2]: Versiun tenor la cifra II 1 al. 16 da la LF dals 13 da dec. 2002, en vigur dapi il 1. da schan. 2007 ([AS **2006** 3459](https://fedlex.data.admin.ch/eli/oc/2006/549); BBl **1999** 1979).
 
-### Dudeschavel titel<sup>bis</sup>:**[^dudeschavel_titelbis_genocid_e_crims_cun-1]** Genocid e crims cunter l’umanitad
+### Dudeschavel titel <sup>bi</sup><sup>s</sup>:**[^dudeschavel_titel_bis_genocid_e_crims_cu-1]** Genocid e crims cunter l’umanitad
 
-[^dudeschavel_titelbis_genocid_e_crims_cun-1]: Integrà tras la cifra I da la LF dals 24 da mars 2000 ([AS **2000** 2725](https://fedlex.data.admin.ch/eli/oc/2000/454); [BBl **1999** 5327](https://fedlex.data.admin.ch/eli/fga/1999/1_5327_4911_4611)). Versiun tenor la cifra I 1 da la LF dals 18 da zer. 2010 davart la midada da leschas federalas per realisar il Statut da Roma da la Curt penala internaziunala, en vigur dapi il 1. da schan. 2011 ([AS **2010** 4963](https://fedlex.data.admin.ch/eli/oc/2010/704); [BBl **2008** 3863](https://fedlex.data.admin.ch/eli/fga/2008/807)).
+[^dudeschavel_titel_bis_genocid_e_crims_cu-1]: Integrà tras la cifra I da la LF dals 24 da mars 2000 ([AS **2000** 2725](https://fedlex.data.admin.ch/eli/oc/2000/454); [BBl **1999** 5327](https://fedlex.data.admin.ch/eli/fga/1999/1_5327_4911_4611)). Versiun tenor la cifra I 1 da la LF dals 18 da zer. 2010 davart la midada da leschas federalas per realisar il Statut da Roma da la Curt penala internaziunala, en vigur dapi il 1. da schan. 2011 ([AS **2010** 4963](https://fedlex.data.admin.ch/eli/oc/2010/704); [BBl **2008** 3863](https://fedlex.data.admin.ch/eli/fga/2008/807)).
 
 #### Genocid
 
@@ -4506,7 +4511,7 @@ Tgi che refusa lʼassistenza da reabilitaziun ordinada dal derschader u da las a
 
 Tgi che offenda publicamain in stadi ester en la persuna da ses schef, en sia regenza u en la persuna dad in da ses represchentants diplomatics u dad in da ses delegads uffizials ad ina conferenza diplomatica che ha lieu en Svizra u dad in da ses represchentants uffizials tar in’organisaziun internaziunala che ha ses domicil en Svizra u tar in’organisaziun internaziunala ch’è sa radunada en Svizra u tar ina partiziun d’ina tala, vegn chastià cun in chasti da detenziun fin a 3 onns u cun in chasti pecuniar.
 
-[^art_296-1]: Versiun tenor la cifra I da la LF dals 5 d’oct. 1950, en vigur dapi ils 5 da schan. 1951 (AS **19****51** 1; BBl **1949** 1 1249).
+[^art_296-1]: Versiun tenor la cifra I da la LF dals 5 d’oct. 1950, en vigur dapi ils 5 da schan. 1951 ([AS **1951** 1](https://fedlex.data.admin.ch/eli/oc/1951/1_1_1); BBl **1949** 1 1249).
 
 #### Offensiun d’organisaziuns internaziunalas
 
