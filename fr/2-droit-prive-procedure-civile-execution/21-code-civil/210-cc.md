@@ -3,8 +3,8 @@ sr: "210"
 title: "Code civil suisse du 10 décembre 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20220101/fr"
-version_date: "2022-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20220701/fr"
+version_date: "2022-07-01"
 type: "Loi fédérale"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -13,7 +13,7 @@ source_format: "xml"
 
 # Code civil suisse
 
-du 10 décembre 1907 (Etat le 1<sup>er</sup> janvier 2022)
+du 10 décembre 1907 (Etat le 1<sup>er</sup> juillet 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -1491,13 +1491,11 @@ Les actions découlant des fiançailles se prescrivent par un an à compter de l
 
 ###### A. Capacité
 
-###### Art. 94
+###### Art. 94[^art_94-1]
 
-<sup>1</sup> Pour pouvoir contracter mariage, l’homme et la femme doivent être âgés de 18 ans révolus et capables de discernement.
+Le mariage peut être contracté par deux personnes âgées de 18 ans révolus et capables de discernement.
 
-<sup>2</sup> ...[^art_94-1]
-
-[^art_94-1]: Abrogé par le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), avec effet au 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)).
+[^art_94-1]: Nouvelle teneur selon le ch. I de la LF du 18 déc. 2020 (Mariage pour tous), en vigueur depuis le 1<sup>er</sup> juil. 2022 ([RO **2021** 747](https://fedlex.data.admin.ch/eli/oc/2021/747); [FF **2019** 8127](https://fedlex.data.admin.ch/eli/fga/2019/2985); [**2020** 1223](https://fedlex.data.admin.ch/eli/fga/2020/273)).
 
 ###### B. Empêchements
 
@@ -1513,11 +1511,13 @@ Les actions découlant des fiançailles se prescrivent par un an à compter de l
 
 [^art_95-1]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1<sup>er</sup> janv. 2006 ([RO **2005** 5685](https://fedlex.data.admin.ch/eli/oc/2005/782); [FF **2003** 1192](https://fedlex.data.admin.ch/eli/fga/2003/194)).
 
-###### II. Mariage antérieur
+###### II. Mariage ou partenariat enregistré antérieur
 
-###### Art. 96
+###### Art. 96[^art_96-1]
 
-Toute personne qui veut se remarier doit établir que son précédent mariage a été annulé ou dissous.
+Toute personne qui veut se marier doit établir que son partenariat enregistré avec une tierce personne ou son précédent mariage a été annulé ou dissous.
+
+[^art_96-1]: Nouvelle teneur selon le ch. I de la LF du 18 déc. 2020 (Mariage pour tous), en vigueur depuis le 1<sup>er</sup> juil. 2022 ([RO **2021** 747](https://fedlex.data.admin.ch/eli/oc/2021/747); [FF **2019** 8127](https://fedlex.data.admin.ch/eli/fga/2019/2985); [**2020** 1223](https://fedlex.data.admin.ch/eli/fga/2020/273)).
 
 ##### Chapitre III: De la procédure préparatoire et de la célébration du mariage
 
@@ -1603,9 +1603,11 @@ Le mariage peut être célébré dans les trois mois qui suivent la communicatio
 
 <sup>1</sup> Le mariage est célébré publiquement, en présence de deux témoins majeurs et capables de discernement.
 
-<sup>2</sup> L’officier de l’état civil demande séparément à la fiancée et au fiancé s’ils veulent s’unir par les liens du mariage.
+<sup>2</sup> L’officier de l’état civil demande séparément aux fiancés s’ils veulent s’unir par les liens du mariage.[^art_102-1]
 
 <sup>3</sup> Lorsque les fiancés ont répondu par l’affirmative, ils sont déclarés unis par les liens du mariage, en vertu de leur consentement mutuel.
+
+[^art_102-1]: Nouvelle teneur selon le ch. I de la LF du 18 déc. 2020 (Mariage pour tous), en vigueur depuis le 1<sup>er</sup> juil. 2022 ([RO **2021** 747](https://fedlex.data.admin.ch/eli/oc/2021/747); [FF **2019** 8127](https://fedlex.data.admin.ch/eli/fga/2019/2985); [**2020** 1223](https://fedlex.data.admin.ch/eli/fga/2020/273)).
 
 ###### D. Dispositions d’exécution
 
@@ -1629,17 +1631,18 @@ Le mariage célébré par un officier de l’état civil ne peut être annulé q
 
 Le mariage doit être annulé:
 
-- 1. lorsqu’un des époux était déjà marié au moment de la célébration et que le précédent mariage n’a pas été dissous par le divorce ou par le décès de son conjoint;
+- 1.[^art_105-1] lorsqu’un des époux était déjà lié par un partenariat enregistré avec une tierce personne ou marié au moment de la célébration et que le précédent mariage ou partenariat enregistré n’a pas été dissous;
 - 2. lorsqu’un des époux était incapable de discernement au moment de la célébration et qu’il n’a pas recouvré la capacité de discernement depuis lors;
-- 3.[^art_105-1] lorsque le mariage était prohibé en raison de la nature d’un lien de parenté;
-- 4.[^art_105-2] lorsque l’un des époux ne veut pas fonder une communauté conjugale mais éluder les dispositions sur l’admission et le séjour des étrangers;
-- 5.[^art_105-3] lorsque le mariage a été conclu en violation de la libre volonté d’un des époux;
-- 6.[^art_105-4] lorsque l’un des époux est mineur, à moins que son intérêt supérieur ne commande de maintenir le mariage.
+- 3.[^art_105-2] lorsque le mariage était prohibé en raison de la nature d’un lien de parenté;
+- 4.[^art_105-3] lorsque l’un des époux ne veut pas fonder une communauté conjugale mais éluder les dispositions sur l’admission et le séjour des étrangers;
+- 5.[^art_105-4] lorsque le mariage a été conclu en violation de la libre volonté d’un des époux;
+- 6.[^art_105-5] lorsque l’un des époux est mineur, à moins que son intérêt supérieur ne commande de maintenir le mariage.
 
-[^art_105-1]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1<sup>er</sup> janv. 2006 ([RO **2005** 5685](https://fedlex.data.admin.ch/eli/oc/2005/782); [FF **2003** 1192](https://fedlex.data.admin.ch/eli/fga/2003/194)).
-[^art_105-2]: Introduit par l’annexe ch. II 4 de la LF du 16 déc. 2005 sur les étrangers, en vigueur depuis le 1<sup>er</sup> janv. 2008 ([RO **2007** 5437](https://fedlex.data.admin.ch/eli/oc/2007/758); [FF **2002** 3469](https://fedlex.data.admin.ch/eli/fga/2002/541)).
-[^art_105-3]: Introduit par le ch. I 3 de la LF du 15 juin 2012 concernant les mesures de lutte contre les mariages forcés, en vigueur depuis le 1<sup>er</sup> juil. 2013 ([RO **2013** 1035](https://fedlex.data.admin.ch/eli/oc/2013/226); [FF **2011** 2045](https://fedlex.data.admin.ch/eli/fga/2011/292)).
+[^art_105-1]: Nouvelle teneur selon le ch. I de la LF du 18 déc. 2020 (Mariage pour tous), en vigueur depuis le 1<sup>er</sup> juil. 2022 ([RO **2021** 747](https://fedlex.data.admin.ch/eli/oc/2021/747); [FF **2019** 8127](https://fedlex.data.admin.ch/eli/fga/2019/2985); [**2020** 1223](https://fedlex.data.admin.ch/eli/fga/2020/273)).
+[^art_105-2]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1<sup>er</sup> janv. 2006 ([RO **2005** 5685](https://fedlex.data.admin.ch/eli/oc/2005/782); [FF **2003** 1192](https://fedlex.data.admin.ch/eli/fga/2003/194)).
+[^art_105-3]: Introduit par l’annexe ch. II 4 de la LF du 16 déc. 2005 sur les étrangers, en vigueur depuis le 1<sup>er</sup> janv. 2008 ([RO **2007** 5437](https://fedlex.data.admin.ch/eli/oc/2007/758); [FF **2002** 3469](https://fedlex.data.admin.ch/eli/fga/2002/541)).
 [^art_105-4]: Introduit par le ch. I 3 de la LF du 15 juin 2012 concernant les mesures de lutte contre les mariages forcés, en vigueur depuis le 1<sup>er</sup> juil. 2013 ([RO **2013** 1035](https://fedlex.data.admin.ch/eli/oc/2013/226); [FF **2011** 2045](https://fedlex.data.admin.ch/eli/fga/2011/292)).
+[^art_105-5]: Introduit par le ch. I 3 de la LF du 15 juin 2012 concernant les mesures de lutte contre les mariages forcés, en vigueur depuis le 1<sup>er</sup> juil. 2013 ([RO **2013** 1035](https://fedlex.data.admin.ch/eli/oc/2013/226); [FF **2011** 2045](https://fedlex.data.admin.ch/eli/fga/2011/292)).
 
 ###### II. Action
 
@@ -2080,11 +2083,13 @@ Les époux choisissent ensemble la demeure commune.
 
 ###### Art. 163
 
-<sup>1</sup> Mari et femme contribuent, chacun selon ses facultés, à l’entretien convenable de la famille.
+<sup>1</sup> Les époux contribuent, chacun selon ses facultés, à l’entretien convenable de la famille.[^art_163-1]
 
 <sup>2</sup> Ils conviennent de la façon dont chacun apporte sa contribution, notamment par des prestations en argent, son travail au foyer, les soins qu’il voue aux enfants ou l’aide qu’il prête à son conjoint dans sa profession ou son entreprise.
 
 <sup>3</sup> Ce faisant, ils tiennent compte des besoins de l’union conjugale et de leur situation personnelle.
+
+[^art_163-1]: Nouvelle teneur selon le ch. I de la LF du 18 déc. 2020 (Mariage pour tous), en vigueur depuis le 1<sup>er</sup> juil. 2022 ([RO **2021** 747](https://fedlex.data.admin.ch/eli/oc/2021/747); [FF **2019** 8127](https://fedlex.data.admin.ch/eli/fga/2019/2985); [**2020** 1223](https://fedlex.data.admin.ch/eli/fga/2020/273)).
 
 ###### II. Montant à libre disposition
 
@@ -2934,11 +2939,12 @@ Lorsqu’un bien est en copropriété, un époux peut, à la dissolution du rég
 
 <sup>1</sup> À l’égard de la mère, la filiation résulte de la naissance.
 
-<sup>2</sup> À l’égard du père, elle est établie par son mariage avec la mère, par reconnaissance ou par jugement.
+<sup>2</sup> À l’égard de l’autre parent, elle est établie par son mariage avec la mère ou, pour autant que cela soit prévu par la loi, par reconnaissance ou par jugement.[^art_252-2]
 
 <sup>3</sup> La filiation résulte en outre de l’adoption.
 
 [^art_252-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
+[^art_252-2]: Nouvelle teneur selon le ch. I de la LF du 18 déc. 2020 (Mariage pour tous), en vigueur depuis le 1<sup>er</sup> juil. 2022 ([RO **2021** 747](https://fedlex.data.admin.ch/eli/oc/2021/747); [FF **2019** 8127](https://fedlex.data.admin.ch/eli/fga/2019/2985); [**2020** 1223](https://fedlex.data.admin.ch/eli/fga/2020/273)).
 
 ###### B. ...
 
@@ -2950,11 +2956,15 @@ Lorsqu’un bien est en copropriété, un époux peut, à la dissolution du rég
 
 [^art_254-1]: Abrogé par l’annexe 1 ch. II 3 du CPC du 19 déc. 2008, avec effet au 1<sup>er</sup> janv. 2011 ([RO **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6841](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 
-##### Chapitre II: De la paternité du mari**[^chapitre_ii_de_la_paternité_du_mari-1]**
+##### Chapitre II: De la parentalité de l’époux ou de l’épouse**[^chapitre_ii_de_la_parentalité_de_l_époux-1]**
 
-[^chapitre_ii_de_la_paternité_du_mari-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
+[^chapitre_ii_de_la_parentalité_de_l_époux-1]: Nouvelle teneur selon le ch. I de la LF du 18 déc. 2020 (Mariage pour tous), en vigueur depuis le 1<sup>er</sup> juil. 2022 ([RO **2021** 747](https://fedlex.data.admin.ch/eli/oc/2021/747); [FF **2019** 8127](https://fedlex.data.admin.ch/eli/fga/2019/2985); [**2020** 1223](https://fedlex.data.admin.ch/eli/fga/2020/273)).
 
 ###### A. Présomption
+
+###### I. De la parentalité de l’époux[^i_de_la_parentalité_de_l_époux-1]
+
+[^i_de_la_parentalité_de_l_époux-1]: Nouvelle teneur selon le ch. I de la LF du 18 déc. 2020 (Mariage pour tous), en vigueur depuis le 1<sup>er</sup> juil. 2022 ([RO **2021** 747](https://fedlex.data.admin.ch/eli/oc/2021/747); [FF **2019** 8127](https://fedlex.data.admin.ch/eli/fga/2019/2985); [**2020** 1223](https://fedlex.data.admin.ch/eli/fga/2020/273)).
 
 ###### Art. 255[^art_255-1]
 
@@ -2966,9 +2976,22 @@ Lorsqu’un bien est en copropriété, un époux peut, à la dissolution du rég
 
 [^art_255-1]: Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1<sup>er</sup> janv. 2000 ([RO **1999** 1118](https://fedlex.data.admin.ch/eli/oc/1999/149); [FF **1996** I 1](https://fedlex.data.admin.ch/eli/fga/1996/1_1_1_1)).
 
-###### B. Désaveu
+###### II. De la parentalité de l’épouse
 
-###### I. Qualité pour agir
+###### Art. 255*a*[^art_255a-1]
+
+<sup>1</sup> Si la mère est mariée à une femme au moment de la naissance et si l’enfant a été conçu au moyen d’un don de sperme conformément aux dispositions de la loi fédérale du 18 décembre 1998 sur la procréation médicalement assistée[^art_255a-2], l’épouse de la mère est l’autre parent de l’enfant.
+
+<sup>2</sup> Si l’épouse de la mère décède ou est déclarée disparue, elle est considérée comme parent de l’enfant si l’insémination a eu lieu avant son décès ou avant le moment où elle était en danger de mort ou avant celui de la réception des dernières nouvelles la concernant.
+
+[^art_255a-1]: Introduit par le ch. I de la LF du 18 déc. 2020 (Mariage pour tous), en vigueur depuis le 1<sup>er</sup> juil. 2022 ([RO **2021** 747](https://fedlex.data.admin.ch/eli/oc/2021/747); [FF **2019** 8127](https://fedlex.data.admin.ch/eli/fga/2019/2985); [**2020** 1223](https://fedlex.data.admin.ch/eli/fga/2020/273)).
+[^art_255a-2]: [RS **810.11**](https://fedlex.data.admin.ch/eli/cc/2000/554)
+
+###### B. Désaveu de la parentalité de l’époux
+
+###### I. Qualité pour agir[^i_qualité_pour_agir-1]
+
+[^i_qualité_pour_agir-1]: Nouvelle teneur selon le ch. I de la LF du 18 déc. 2020 (Mariage pour tous), en vigueur depuis le 1<sup>er</sup> juil. 2022 ([RO **2021** 747](https://fedlex.data.admin.ch/eli/oc/2021/747); [FF **2019** 8127](https://fedlex.data.admin.ch/eli/fga/2019/2985); [**2020** 1223](https://fedlex.data.admin.ch/eli/fga/2020/273)).
 
 ###### Art. 256[^art_256-1]
 
@@ -3693,9 +3716,9 @@ Les père et mère et l’enfant se doivent mutuellement l’aide, les égards e
 
 ###### D. Action
 
-###### I. Qualité pour agir[^i_qualité_pour_agir-1]
+###### I. Qualité pour agir[^i_qualité_pour_agir-2]
 
-[^i_qualité_pour_agir-1]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 24 mars 2000 sur les fors, en vigueur depuis le 1<sup>er</sup> janv. 2001 ([RO **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); FF **1999** 2591).
+[^i_qualité_pour_agir-2]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 24 mars 2000 sur les fors, en vigueur depuis le 1<sup>er</sup> janv. 2001 ([RO **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); FF **1999** 2591).
 
 ###### Art. 279[^art_279-1]
 
@@ -11931,13 +11954,15 @@ Les époux qui étaient placés sous le régime de la séparation de biens léga
 
 ###### Art. 9*g*[^art_9g-1]
 
-<sup>1</sup> …
+<sup>1</sup> Les époux de même sexe mariés à l’étranger avant la dernière mise en vigueur partielle de la modification du 18 décembre 2020 du présent code sont soumis au régime ordinaire de la participation aux acquêts avec effet rétroactif au moment de la conclusion du mariage à moins qu’une convention sur les biens ou un contrat de mariage n’en dispose autrement.
 
 <sup>2</sup> Avant la dernière mise en vigueur partielle de la présente modification, chaque époux peut signifier par écrit à son conjoint que les rapports patrimoniaux prévus à l’art. 18 de la loi du 18 juin 2004 sur le partenariat (LPart)[^art_9g-2] sont maintenus jusqu’au moment de cette mise en vigueur.
 
-<sup>3</sup> et <sup>4</sup> …
+<sup>3</sup> Les rapports patrimoniaux prévus à l’art. 18 LPart sont également maintenus lorsque, au moment de la dernière mise en vigueur partielle de la présente modification, une action entraînant la dissolution du régime des biens selon le droit suisse est pendante.
 
-[^art_9g-1]: Introduit par le ch. I de la LF du 18 déc. 2020 (Mariage pour tous), en vigueur depuis le 1<sup>er</sup> janv. 2022, les al. 1, 3 et 4 entrent en vigueur le 1<sup>er</sup> juil. 2022 ([RO **2021** 747](https://fedlex.data.admin.ch/eli/oc/2021/747); [FF **2019** 8127](https://fedlex.data.admin.ch/eli/fga/2019/2985); [**2020** 1223](https://fedlex.data.admin.ch/eli/fga/2020/273)).
+<sup>4</sup> Les ordonnances correspondantes prévoient que les époux qui le souhaitent puissent être mentionnés comme mari et femme, respectivement comme père et mère de leurs enfants dans les documents, actes et formulaires.
+
+[^art_9g-1]: Introduit par le ch. I de la LF du 18 déc. 2020 (Mariage pour tous), en vigueur depuis le 1<sup>er</sup> janv. 2022, les al. 1, 3 et 4 en vigueur depuis le 1<sup>er</sup> juil. 2022 ([RO **2021** 747](https://fedlex.data.admin.ch/eli/oc/2021/747); [FF **2019** 8127](https://fedlex.data.admin.ch/eli/fga/2019/2985); [**2020** 1223](https://fedlex.data.admin.ch/eli/fga/2020/273)).
 [^art_9g-2]: [RS **211.231**](https://fedlex.data.admin.ch/eli/cc/2005/782)
 
 ###### 5. Contrats de mariage
