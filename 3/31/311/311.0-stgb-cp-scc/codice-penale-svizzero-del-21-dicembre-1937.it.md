@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Codice penale svizzero del 21 dicembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20220601/it"
-version_date: "2022-06-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20221122/it"
+version_date: "2022-11-22"
 type: "Legge federale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -13,7 +13,7 @@ source_format: "xml"
 
 # Codice penale svizzero
 
-del 21 dicembre 1937 (Stato 1° giugno 2022)
+del 21 dicembre 1937 (Stato 22 novembre 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -25,7 +25,7 @@ decreta:
 [^preamble-2]: Nuovo testo giusta il n. I della LF del 30 set. 2011, in vigore dal 1° lug. 2012 ([RU **2012** 2575](https://fedlex.data.admin.ch/eli/oc/2012/310); [FF **2010** 4941](https://fedlex.data.admin.ch/eli/fga/2010/992)[4967](https://fedlex.data.admin.ch/eli/fga/2010/994)).
 [^preamble-3]: FF **1918** II 1
 
-## Libro primo:**[^libro_primo_disposizioni_generali-1]** Disposizioni generali
+## Libro primo:[^libro_primo_disposizioni_generali-1] Disposizioni generali
 
 [^libro_primo_disposizioni_generali-1]: Nuovo testo giusta il n. I della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 ([RU **2006** 3459](https://fedlex.data.admin.ch/eli/oc/2006/549); FF **1999** 1669).
 
@@ -412,7 +412,7 @@ Quando l’avente diritto presenta querela contro uno dei compartecipi al reato,
 
 ##### Capo primo: Delle pene
 
-###### Sezione 1: Della pena pecuniaria e della pena detentiva**[^sezione_1_della_pena_pecuniaria_e_della_-1]**
+###### Sezione 1: Della pena pecuniaria e della pena detentiva[^sezione_1_della_pena_pecuniaria_e_della_-1]
 
 [^sezione_1_della_pena_pecuniaria_e_della_-1]: Nuovo testo giusta il n. I 1 della LF del 19 giu. 2015 (Modifica della disciplina delle sanzioni), in vigore dal 1° gen. 2018 ([RU **2016** 1249](https://fedlex.data.admin.ch/eli/oc/2016/249); [FF **2012** 4181](https://fedlex.data.admin.ch/eli/fga/2012/670)).
 
@@ -618,7 +618,7 @@ Il giudice computa nella pena il carcere preventivo scontato nell’ambito del p
 
 [^art_51-1]: Nuovo testo del per. giusta il n. I 1 della LF del 19 giu. 2015 (Modifica della disciplina delle sanzioni), in vigore dal 1° gen. 2018 ([RU **2016** 1249](https://fedlex.data.admin.ch/eli/oc/2016/249); [FF **2012** 4181](https://fedlex.data.admin.ch/eli/fga/2012/670)).
 
-###### Sezione 4: Dell’impunità nonché della sospensione e dell’abbandono del procedimento**[^sezione_4_dell_impunità_nonché_della_sos-1]**
+###### Sezione 4: Dell’impunità nonché della sospensione e dell’abbandono del procedimento[^sezione_4_dell_impunità_nonché_della_sos-1]
 
 [^sezione_4_dell_impunità_nonché_della_sos-1]: Introdotto dal n. I 3 della LF del 14 dic. 2018 intesa a migliorare la protezione delle vittime di violenza, in vigore dal 1° lug. 2020 ([RU **2019** 2273](https://fedlex.data.admin.ch/eli/oc/2019/432); [FF **2017** 6267](https://fedlex.data.admin.ch/eli/fga/2017/2095)).
 
@@ -2233,7 +2233,7 @@ Chiunque somministra a una persona minore di sedici anni, o le mette a disposizi
 
 [^art_136-1]: Nuovo testo giusta il n. II della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 ([RU **2011** 2559](https://fedlex.data.admin.ch/eli/oc/2011/361), [**2009** 2623](https://fedlex.data.admin.ch/eli/oc/2009/352); [FF **2006** 7879](https://fedlex.data.admin.ch/eli/fga/2006/1086)[7949](https://fedlex.data.admin.ch/eli/fga/2006/1088)).
 
-### Titolo secondo:**[^titolo_secondo_dei_reati_contro_il_patri-1]** Dei reati contro il patrimonio
+### Titolo secondo:[^titolo_secondo_dei_reati_contro_il_patri-1] Dei reati contro il patrimonio
 
 [^titolo_secondo_dei_reati_contro_il_patri-1]: Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° gen. 1995 ([RU **1994** 2290](https://fedlex.data.admin.ch/eli/oc/1994/2290_2290_2290); [FF **1991** II 797](https://fedlex.data.admin.ch/eli/fga/1991/2_969_933_797)).
 
@@ -2690,7 +2690,7 @@ il terzo che compie tali atti a vantaggio del debitore,
 
 <sup>2.</sup> Il presente disposto non è applicabile al furto aggravato (art. 139 n. 2 e 3), alla rapina e all’estorsione.
 
-### Titolo terzo: Dei delitti contro l’onore e la sfera personale riservata**[^titolo_terzo_dei_delitti_contro_l_onore_-1]**
+### Titolo terzo: Dei delitti contro l’onore e la sfera personale riservata[^titolo_terzo_dei_delitti_contro_l_onore_-1]
 
 [^titolo_terzo_dei_delitti_contro_l_onore_-1]: Nuovo testo giusta il n. I della LF del 20 dic. 1968, in vigore dal 1° mag. 1969 ([RU **1969** 327](https://fedlex.data.admin.ch/eli/oc/1969/319_327_327); [FF **1968** I 427](https://fedlex.data.admin.ch/eli/fga/1968/1_585_609_427)).
 
@@ -2994,7 +2994,7 @@ la salute della vittima è stata seriamente esposta a pericolo.
 
 Chiunque, indebitamente e contro la volontà dell’avente diritto, s’introduce in una casa, in un’abitazione, in un locale chiuso di una casa, od in uno spiazzo, corte o giardino cintati e attigui ad una casa, od in un cantiere, oppure vi si trattiene contro l’ingiunzione d’uscirne fatta da chi ne ha diritto, è punito, a querela di parte, con una pena detentiva sino a tre anni o con una pena pecuniaria.
 
-### Titolo quinto:**[^titolo_quinto_dei_reati_contro_l_integri-1]** Dei reati contro l’integrità sessuale
+### Titolo quinto:[^titolo_quinto_dei_reati_contro_l_integri-1] Dei reati contro l’integrità sessuale
 
 [^titolo_quinto_dei_reati_contro_l_integri-1]: Nuovo testo giusta il n. I del DAF del 21 giu. 1991, in vigore dal 1° ott. 1992 ([RU **1992** 1670](https://fedlex.data.admin.ch/eli/oc/1992/1670_1670_1670); [FF **1985** II 901](https://fedlex.data.admin.ch/eli/fga/1985/2_1009_1021_901)).
 
@@ -3854,7 +3854,7 @@ chiunque profana o pubblicamente insulta un cadavere umano,
 [^art_263-1]: Nuovo testo di parte del per. giusta il n. II 1 della LF del 19 giu. 2015 (Modifica della disciplina delle sanzioni), in vigore dal 1° gen. 2018 ([RU **2016** 1249](https://fedlex.data.admin.ch/eli/oc/2016/249); [FF **2012** 4181](https://fedlex.data.admin.ch/eli/fga/2012/670)).
 [^art_263-2]: Nuovo testo giusta il n. II 1 cpv. 16 della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 ([RU **2006** 3459](https://fedlex.data.admin.ch/eli/oc/2006/549); FF **1999** 1669).
 
-### Titolo dodicesimo<sup>bis</sup>:**[^titolo_dodicesimobis_genocidio_e_crimini-1]** Genocidio e crimini contro l’umanità
+### Titolo dodicesimo<sup>bis</sup>:[^titolo_dodicesimobis_genocidio_e_crimini-1] Genocidio e crimini contro l’umanità
 
 [^titolo_dodicesimobis_genocidio_e_crimini-1]: Introdotto dal n. I della LF del 24 mar. 2000 ([RU **2000** 2725](https://fedlex.data.admin.ch/eli/oc/2000/454); [FF **1999** 4611](https://fedlex.data.admin.ch/eli/fga/1999/1_5327_4911_4611)). Nuovo testo giusta il n. I 1 della LF del 18 giu. 2010 sulla modifica di leggi federali per l’attuazione dello Statuto di Roma della Corte penale internazionale, in vigore dal 1° gen. 2011 ([RU **2010** 4963](https://fedlex.data.admin.ch/eli/oc/2010/704); [FF **2008** 3293](https://fedlex.data.admin.ch/eli/fga/2008/807)).
 
@@ -3917,7 +3917,7 @@ Chiunque, nell’intento di distruggere, del tutto o in parte, un gruppo naziona
 
 <sup>3</sup> Nei casi meno gravi rientranti nel campo d’applicazione del capoverso 1 lettere c–j il giudice non può pronunciare una pena detentiva inferiore a un anno.
 
-### Titolo dodicesimo<sup>ter</sup>:**[^titolo_dodicesimoter_crimini_di_guerra-1]** Crimini di guerra
+### Titolo dodicesimo<sup>ter</sup>:[^titolo_dodicesimoter_crimini_di_guerra-1] Crimini di guerra
 
 [^titolo_dodicesimoter_crimini_di_guerra-1]: Introdotto dal n. I 1 della LF del 18 giu. 2010 sulla modifica di leggi federali per l’attuazione dello Statuto di Roma della Corte penale internazionale, in vigore dal 1° gen. 2011 ([RU **2010** 4963](https://fedlex.data.admin.ch/eli/oc/2010/704); [FF **2008** 3293](https://fedlex.data.admin.ch/eli/fga/2008/807)).
 
@@ -4052,7 +4052,7 @@ Gli articoli 264*d*–264*j* si applicano nel contesto di conflitti armati inter
 
 È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiunque, nel contesto di un conflitto armato e in modo diverso da quanto previsto dagli articoli 264*c*–264*i*, viola una disposizione del diritto internazionale umanitario, se tale violazione è dichiarata punibile dal diritto internazionale consuetudinario o da una convenzione riconosciuta come vincolante dalla Svizzera.
 
-### Titolo dodicesimo<sup>quater</sup>:**[^titolo_dodicesimoquater_disposizioni_com-1]** Disposizioni comuni ai titoli dodicesimo<sup>bis</sup> e dodicesimo<sup>ter</sup>
+### Titolo dodicesimo<sup>quater</sup>:[^titolo_dodicesimoquater_disposizioni_com-1] Disposizioni comuni ai titoli dodicesimo<sup>bis</sup> e dodicesimo<sup>ter</sup>
 
 [^titolo_dodicesimoquater_disposizioni_com-1]: Introdotto dal n. I 1 della LF del 18 giu. 2010 sulla modifica di leggi federali per l’attuazione dello Statuto di Roma della Corte penale internazionale, in vigore dal 1° gen. 2011 ([RU **2010** 4963](https://fedlex.data.admin.ch/eli/oc/2010/704); [FF **2008** 3293](https://fedlex.data.admin.ch/eli/fga/2008/807)).
 
@@ -4878,7 +4878,7 @@ Chiunque, in quanto responsabile giusta l’articolo 28 capoversi 2 e 3[^art_322
 [^art_322bis-1]: Introdotto dal n. I della LF del 10 ott. 1997, in vigore dal 1° apr. 1998 ([RU **1998** 852](https://fedlex.data.admin.ch/eli/oc/1998/852_852_852); [FF **1996** IV 449](https://fedlex.data.admin.ch/eli/fga/1996/4_525_533_449)).
 [^art_322bis-2]: Nuova testo di parte del per. giusta il n. II 2 della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 ([RU **2006** 3459](https://fedlex.data.admin.ch/eli/oc/2006/549); FF **1999** 1669).
 
-### Titolo diciannovesimo:**[^titolo_diciannovesimo_della_corruzione-1]** Della corruzione
+### Titolo diciannovesimo:[^titolo_diciannovesimo_della_corruzione-1] Della corruzione
 
 [^titolo_diciannovesimo_della_corruzione-1]: Introdotto dal n. I 1 della LF del 22 dic. 1999 (Revisione delle disposizioni penali in materia di corruzione), in vigore dal 1° mag. 2000 ([RU **2000** 1121](https://fedlex.data.admin.ch/eli/oc/2000/180); [FF **1999** 4721](https://fedlex.data.admin.ch/eli/fga/1999/1_5497_5045_4721)).
 
@@ -4962,7 +4962,7 @@ chiunque in qualità di membro di un’autorità giudiziaria o di un’altra aut
 
 [^art_322decies-1]: Introdotto dal n. I della LF del 25 set. 2015 (Disposizioni penali sulla corruzione), in vigore dal 1° lug. 2016 ([RU **2016** 1287](https://fedlex.data.admin.ch/eli/oc/2016/257); [FF **2014** 3099](https://fedlex.data.admin.ch/eli/fga/2014/787)).
 
-### Titolo ventesimo:**[^titolo_ventesimo_delle_contravvenzioni_a-1]** Delle contravvenzioni a disposizioni del diritto federale
+### Titolo ventesimo:[^titolo_ventesimo_delle_contravvenzioni_a-1] Delle contravvenzioni a disposizioni del diritto federale
 
 [^titolo_ventesimo_delle_contravvenzioni_a-1]: Originariamente tit. diciannovesimo.
 
@@ -5179,7 +5179,7 @@ Chiunque non dà l’avviso prescritto dall’articolo 720 capoverso 2, 720*a* e
 [^art_332-1]: Nuovo testo giusta il n. III della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore dal 1° apr. 2003 ([RU **2003** 463](https://fedlex.data.admin.ch/eli/oc/2003/100); [FF **2002** 3734](https://fedlex.data.admin.ch/eli/fga/2002/591)[5207](https://fedlex.data.admin.ch/eli/fga/2002/895)).
 [^art_332-2]: [RS **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
 
-## Libro terzo:**[^libro_terzo_dell_attuazione_e_dell_appli-1]** Dell’attuazione e dell’applicazione del Codice penale
+## Libro terzo:[^libro_terzo_dell_attuazione_e_dell_appli-1] Dell’attuazione e dell’applicazione del Codice penale
 
 [^libro_terzo_dell_attuazione_e_dell_appli-1]: Nuovo testo giusta il n. III della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 ([RU **2006** 3459](https://fedlex.data.admin.ch/eli/oc/2006/549); FF **1999** 1669).
 
@@ -5242,7 +5242,7 @@ Se in una disposizione di diritto penale è fatto riferimento a norme modificate
 
 [^art_339-1]: Abrogati dall’all. 1 n. II 8 del Codice di procedura penale del 5 ott. 2007, con effetto dal 1° gen. 2011 ([RU **2010** 1881](https://fedlex.data.admin.ch/eli/oc/2010/267); [FF **2006** 989](https://fedlex.data.admin.ch/eli/fga/2006/124)).
 
-### Titolo quarto: Dell’assistenza in materia di polizia**[^titolo_quarto_dell_assistenza_in_materia-1]**
+### Titolo quarto: Dell’assistenza in materia di polizia[^titolo_quarto_dell_assistenza_in_materia-1]
 
 [^titolo_quarto_dell_assistenza_in_materia-1]: Nuovo testo giusta l’all. 1 n. II 8 del Codice di procedura penale del 5 ott. 2007, in vigore dal 1° gen. 2011 ([RU **2010** 1881](https://fedlex.data.admin.ch/eli/oc/2010/267); [FF **2006** 989](https://fedlex.data.admin.ch/eli/fga/2006/124)).
 
@@ -5455,24 +5455,28 @@ La Confederazione può accordare a INTERPOL aiuti finanziari e indennità.
 - a. il centro di calcolo del Dipartimento federale di giustizia e polizia;
 - b. l’Ufficio federale di polizia;
 - c. i posti di confine;
-- d. le autorità cantonali di polizia.
+- d. le autorità cantonali di polizia;
+- e.[^art_354-1] la Segreteria di Stato della migrazione (SEM).
 
-<sup>3</sup> I dati personali inerenti ai dati segnaletici secondo il capoverso 1 sono trattati in sistemi d’informazione separati, disciplinati dalla legge federale del 13 giugno 2008[^art_354-1] sui sistemi d’informazione di polizia della Confederazione, dalla legge federale del 26 giugno 1998[^art_354-2] sull’asilo e dalla legge federale del 16 dicembre 2005[^art_354-3] sugli stranieri. Il sistema d’informazione basato sui profili del DNA è disciplinato dalla legge del 20 giugno 2003[^art_354-4] sui profili del DNA.[^art_354-5]
+<sup>3</sup> I dati personali inerenti ai dati segnaletici secondo il capoverso 1 sono trattati in sistemi d’informazione separati, disciplinati dalla legge federale del 13 giugno 2008[^art_354-2] sui sistemi d’informazione di polizia della Confederazione, dalla legge federale del 26 giugno 1998[^art_354-3] sull’asilo e dalla legge federale del 16 dicembre 2005[^art_354-4] sugli stranieri. Il sistema d’informazione basato sui profili del DNA è disciplinato dalla legge del 20 giugno 2003[^art_354-5] sui profili del DNA.[^art_354-6]
 
 <sup>4</sup> Il Consiglio federale:
 
 - a. disciplina le modalità, segnatamente la responsabilità del trattamento dei dati, le categorie dei dati da rilevare, la durata di conservazione dei dati e la collaborazione con i Cantoni;
 - b. designa le autorità che mediante procedura di richiamo possono immettere direttamente dati personali nel sistema, quelle che possono consultarli direttamente e quelle cui i dati personali possono essere comunicati nel singolo caso;
-- c. disciplina i diritti procedurali delle persone interessate, segnatamente la consultazione, la rettifica, l’archiviazione e la distruzione dei dati che le concernono.
+- c. disciplina i diritti procedurali delle persone interessate, segnatamente la consultazione, la rettifica, l’archiviazione e la distruzione dei dati che le concernono;
+- d.[^art_354-7] disciplina la trasmissione dei dati segnaletici da parte delle autorità federali competenti e dei Cantoni.
 
-<sup>5</sup> Ai fini delle segnalazioni nel sistema d’informazione Schengen (SIS) la SEM o l’Ufficio federale di polizia (fedpol) può trasferire i dati nella parte nazionale del Sistema d’informazione di Schengen (N-SIS) e nel SIS mediante procedura automatizzata.[^art_354-6]
+<sup>5</sup> Ai fini delle segnalazioni nel sistema d’informazione Schengen (SIS) la SEM o l’Ufficio federale di polizia (fedpol) può trasferire i dati nella parte nazionale del Sistema d’informazione di Schengen (N-SIS) e nel SIS mediante procedura automatizzata.[^art_354-8]
 
-[^art_354-1]: [RS **361**](https://fedlex.data.admin.ch/eli/cc/2008/698)
-[^art_354-2]: [RS **142.31**](https://fedlex.data.admin.ch/eli/cc/1999/358)
-[^art_354-3]: [RS **142.20**](https://fedlex.data.admin.ch/eli/cc/2007/758)
-[^art_354-4]: [RS **363**](https://fedlex.data.admin.ch/eli/cc/2004/811)
-[^art_354-5]: Nuovo testo giusta l’all. 1 n. 5 della LF del 13 giu. 2008 sui sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 ([RU **2008** 4989](https://fedlex.data.admin.ch/eli/oc/2008/698); [FF **2006** 4631](https://fedlex.data.admin.ch/eli/fga/2006/611)).
-[^art_354-6]: Introdotto dall’all. 1 n. 4 del DF del 18 dic. 2020 approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento delle basi legali dell’istituzione, dell’esercizio e dell’uso del sistema d’informazione Schengen (SIS), in vigore dal 1° lug. 2021 ([RU **2021** 365](https://fedlex.data.admin.ch/eli/oc/2021/365); [FF **2020** 3117](https://fedlex.data.admin.ch/eli/fga/2020/794)).
+[^art_354-1]: Introdotta dall’all. 1 n. 4 del DF del 18 dic. 2020 approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento delle basi legali dell’istituzione, dell’esercizio e dell’uso del sistema d’informazione Schengen (SIS), in vigore dal 22 nov. 2022 ([RU **2021** 365](https://fedlex.data.admin.ch/eli/oc/2021/365); [**2022** 638](https://fedlex.data.admin.ch/eli/oc/2022/638); [FF **2020** 3117](https://fedlex.data.admin.ch/eli/fga/2020/794)).
+[^art_354-2]: [RS **361**](https://fedlex.data.admin.ch/eli/cc/2008/698)
+[^art_354-3]: [RS **142.31**](https://fedlex.data.admin.ch/eli/cc/1999/358)
+[^art_354-4]: [RS **142.20**](https://fedlex.data.admin.ch/eli/cc/2007/758)
+[^art_354-5]: [RS **363**](https://fedlex.data.admin.ch/eli/cc/2004/811)
+[^art_354-6]: Nuovo testo giusta l’all. 1 n. 5 della LF del 13 giu. 2008 sui sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 ([RU **2008** 4989](https://fedlex.data.admin.ch/eli/oc/2008/698); [FF **2006** 4631](https://fedlex.data.admin.ch/eli/fga/2006/611)).
+[^art_354-7]: Introdotta dall’all. 1 n. 4 del DF del 18 dic. 2020 approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento delle basi legali dell’istituzione, dell’esercizio e dell’uso del sistema d’informazione Schengen (SIS), in vigore dal 22 nov. 2022 ([RU **2021** 365](https://fedlex.data.admin.ch/eli/oc/2021/365); [**2022** 638](https://fedlex.data.admin.ch/eli/oc/2022/638); [FF **2020** 3117](https://fedlex.data.admin.ch/eli/fga/2020/794)).
+[^art_354-8]: Introdotto dall’all. 1 n. 4 del DF del 18 dic. 2020 approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento delle basi legali dell’istituzione, dell’esercizio e dell’uso del sistema d’informazione Schengen (SIS), in vigore dal 1° lug. 2021 ([RU **2021** 365](https://fedlex.data.admin.ch/eli/oc/2021/365); [FF **2020** 3117](https://fedlex.data.admin.ch/eli/fga/2020/794)).
 
 #### 4. ...
 
@@ -5488,7 +5492,7 @@ La Confederazione può accordare a INTERPOL aiuti finanziari e indennità.
 
 ###### Art. 355*a*[^art_355a-1]
 
-<sup>1</sup> L’Ufficio federale di polizia (fedpol) e il Servizio delle attività informative della Confederazione (SIC) possono trasmettere all’Ufficio europeo di polizia (Europol) dati personali, inclusi quelli degni di particolare protezione e profili della personalità.[^art_355a-2]
+<sup>1</sup> Fedpol e il Servizio delle attività informative della Confederazione (SIC) possono trasmettere all’Ufficio europeo di polizia (Europol) dati personali, inclusi quelli degni di particolare protezione e profili della personalità.[^art_355a-2]
 
 <sup>2</sup> La trasmissione di questi dati sottostà segnatamente alle condizioni indicate negli articoli 3 e 10–13 dell’Accordo del 24 settembre 2004[^art_355a-3] tra la Confederazione Svizzera e l’Ufficio europeo di polizia.
 
@@ -5497,7 +5501,7 @@ La Confederazione può accordare a INTERPOL aiuti finanziari e indennità.
 <sup>4</sup> Gli scambi di dati personali con Europol sono equiparati a uno scambio con un’autorità competente di uno Stato Schengen (art. 349*b*).[^art_355a-4]
 
 [^art_355a-1]: Introdotto dall’art. 2 del DF del 7 ott. 2005 che approva e traspone nel diritto svizzero l’Acc. tra la Confederazione Svizzera e l’Ufficio europeo di polizia, in vigore dal 1° apr. 2006 ([RU **2006** 1017](https://fedlex.data.admin.ch/eli/oc/2006/180); [FF **2005** 859](https://fedlex.data.admin.ch/eli/fga/2005/131)).
-[^art_355a-2]: Nuovo testo giusta il n. I 3 dell’O del 4 dic. 2009 sull’adeguamento di disposizioni legali in seguito all’istituzione del Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 ([RU **2009** 6921](https://fedlex.data.admin.ch/eli/oc/2009/846)).
+[^art_355a-2]: Nuovo testo giusta l’all. 1 n. 4 del DF del 18 dic. 2020 approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento delle basi legali dell’istituzione, dell’esercizio e dell’uso del sistema d’informazione Schengen (SIS), in vigore dal 22 nov. 2022 ([RU **2021** 365](https://fedlex.data.admin.ch/eli/oc/2021/365); [**2022** 638](https://fedlex.data.admin.ch/eli/oc/2022/638); [FF **2020** 3117](https://fedlex.data.admin.ch/eli/fga/2020/794)).
 [^art_355a-3]: [RS **0.362.2**](https://fedlex.data.admin.ch/eli/cc/2006/181)
 [^art_355a-4]: Introdotto dal n. II 2 della LF del 28 set. 2018 che attua la direttiva (UE) 2016/680 relativa alla protezione delle persone fisiche con riguardo al trattamento dei dati personali a fini di prevenzione, indagine, accertamento e perseguimento di reati o esecuzione di sanzioni penali, in vigore dal 1° mar. 2019 ([RU **2019** 625](https://fedlex.data.admin.ch/eli/oc/2019/111); [FF **2017** 5939](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
@@ -5533,12 +5537,12 @@ Gli organi di polizia federali e cantonali eseguono le disposizioni contenute ne
 
 ##### Art. 355*e*[^art_355e-1]
 
-<sup>1</sup> Presso l’Ufficio federale di polizia è istituito un servizio centrale (ufficio SIRENE[^art_355e-2]) responsabile del N-SIS.
+<sup>1</sup> Fedpol gestisce il servizio centrale per lo scambio di informazioni supplementari con gli Stati Schengen (ufficio SIRENE).[^art_355e-2]
 
 <sup>2</sup> L’ufficio SIRENE è il centro di contatto, di coordinamento e di consultazione per lo scambio di informazioni relative alle segnalazioni inserite nel SIS. L’ufficio esamina l’ammissibilità formale delle segnalazioni nazionali e estere presenti nel SIS.
 
 [^art_355e-1]: Introdotto dall’art. 3 n. 4 del DF del 17 dic. 2004 che approva e traspone nel diritto svizzero gli accordi bilaterali con l’UE per l’associazione della Svizzera alla normativa di Schengen e Dublino, in vigore dal 1° giu. 2008 ([RU **2008** 447](https://fedlex.data.admin.ch/eli/oc/2008/112)[2179](https://fedlex.data.admin.ch/eli/oc/2008/318)[2227](https://fedlex.data.admin.ch/eli/oc/2008/324); [FF **2004** 5273](https://fedlex.data.admin.ch/eli/fga/2004/1084)).
-[^art_355e-2]: Supplementary information request at the national entry (richieste di informazioni supplementari presso il servizio nazionale).
+[^art_355e-2]: Nuovo testo giusta l’all. 1 n. 4 del DF del 18 dic. 2020 approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento delle basi legali dell’istituzione, dell’esercizio e dell’uso del sistema d’informazione Schengen (SIS), in vigore dal 22 nov. 2022 ([RU **2021** 365](https://fedlex.data.admin.ch/eli/oc/2021/365); [**2022** 638](https://fedlex.data.admin.ch/eli/oc/2022/638); [FF **2020** 3117](https://fedlex.data.admin.ch/eli/fga/2020/794)).
 
 ##### Art. 355*f* e 355*g*[^art_355f-1]
 
@@ -6005,7 +6009,7 @@ Le decisioni passate in giudicato e pronunciate in applicazione del diritto pena
 
 [^art_380-1]: Nuovo testo giusta il n. I 1 della LF del LF del 17 mar. 2017 (Modifica della disciplina delle sanzioni), in vigore dal 1° gen. 2018 ([RU **2016** 1249](https://fedlex.data.admin.ch/eli/oc/2016/249); [FF **2012** 4181](https://fedlex.data.admin.ch/eli/fga/2012/670)).
 
-### Titolo settimo *a*:**[^titolo_settimo_a_responsabilità_in_caso_-1]** Responsabilità in caso di soppressione dell’internamento a vita
+### Titolo settimo *a*:[^titolo_settimo_a_responsabilità_in_caso_-1] Responsabilità in caso di soppressione dell’internamento a vita
 
 [^titolo_settimo_a_responsabilità_in_caso_-1]: Introdotto dal n. I della LF del 21 dic. 2007 (Internamento a vita di criminali estremamente pericolosi), in vigore dal 1° ago. 2008 ([RU **2008** 2961](https://fedlex.data.admin.ch/eli/oc/2008/413); [FF **2006** 807](https://fedlex.data.admin.ch/eli/fga/2006/104)).
 
@@ -6154,11 +6158,11 @@ I Cantoni comunicano alla Confederazione le necessarie disposizioni di applicazi
 
 Il presente Codice entra in vigore il 1° gennaio 1942.
 
-## Disposizioni finali della modifica del 18 marzo 1971**[^disposizioni_finali_della_modifica_del_1-1]**
+## Disposizioni finali della modifica del 18 marzo 1971[^disposizioni_finali_della_modifica_del_1-1]
 
 [^disposizioni_finali_della_modifica_del_1-1]: DF del 18 mar. 1971, in vigore dal 1° lug. 1971 (RS **1971** 777 808; [FF **1965** I 474](https://fedlex.data.admin.ch/eli/fga/1965/1_561_569_474)) e per gli art. 49 n. 4 cpv. 2, 82–99, 370, 372, 373, 379 n. 1 cpv. 2, 385 e 391 in vigore dal 1° gen. 1974 ([RU **1973** 1840](https://fedlex.data.admin.ch/eli/oc/1973/1840_1840_1840)). Abrogate dal n. IV della LF del 13 dic. 2002, con effetto dal 1° gen. 2006 ([RU **2006** 3459](https://fedlex.data.admin.ch/eli/oc/2006/549)3535; FF **1999** 1669).
 
-## Disposizioni finali della modifica del 13 dicembre 2002**[^disposizioni_finali_della_modifica_del_1-2]**
+## Disposizioni finali della modifica del 13 dicembre 2002[^disposizioni_finali_della_modifica_del_1-2]
 
 [^disposizioni_finali_della_modifica_del_1-2]: [RU **2006** 3459](https://fedlex.data.admin.ch/eli/oc/2006/549)3535; FF **1999** 1669
 
@@ -6170,7 +6174,7 @@ Il presente Codice entra in vigore il 1° gennaio 1942.
 
 <sup>3</sup> Le disposizioni del nuovo diritto concernenti l’esecuzione delle pene detentive (art. 74–85, 91 e 92) nonché l’assistenza riabilitativa, le norme di condotta e l’assistenza sociale volontaria (art. 93–96) sono applicabili anche a chi è stato condannato secondo il diritto anteriore.
 
-2.*[^disposizioni_finali_della_modifica_del_1-7]* Misure: decisione e esecuzione
+2.[^disposizioni_finali_della_modifica_del_1-7] Misure: decisione e esecuzione
 
 <sup>1</sup> Le disposizioni del nuovo diritto in materia di misure (art. 56–65) e di esecuzione delle misure (art. 90) si applicano anche quando il fatto è stato commesso o l’autore condannato prima dell’entrata in vigore del nuovo diritto. Tuttavia:
 
@@ -6195,7 +6199,7 @@ Il presente Codice entra in vigore il 1° gennaio 1942.
 
 Al più tardi dieci anni dopo l’entrata in vigore del nuovo diritto i Cantoni istituiscono le istituzioni per l’esecuzione delle misure di cui agli articoli 59 capoverso 3 e 64 capoverso 3.
 
-## Disposizione transitoria della modifica del 12 dicembre 2014**[^disposizione_transitoria_della_modifica_-1]**
+## Disposizione transitoria della modifica del 12 dicembre 2014[^disposizione_transitoria_della_modifica_-1]
 
 [^disposizioni_finali_della_modifica_del_1-3]: [RU **1971** 777](https://fedlex.data.admin.ch/eli/oc/1971/777_777_777)
 [^disposizioni_finali_della_modifica_del_1-4]: CS **3** 187
@@ -6210,13 +6214,13 @@ Al più tardi dieci anni dopo l’entrata in vigore del nuovo diritto i Cantoni 
 
 L’articolo 305<sup>bis</sup> non è applicabile ai delitti fiscali qualificati ai sensi dell’articolo 305<sup>bis</sup> numero 1<sup>bis</sup> commessi prima dell’entrata in vigore della modifica del 12 dicembre 2014.
 
-## Disposizione transitoria della modifica del 26 settembre 2014**[^disposizione_transitoria_della_modifica_-2]**
+## Disposizione transitoria della modifica del 26 settembre 2014[^disposizione_transitoria_della_modifica_-2]
 
 [^disposizione_transitoria_della_modifica_-2]: [RU **2015** 1623](https://fedlex.data.admin.ch/eli/oc/2015/321); [FF **2014** 833](https://fedlex.data.admin.ch/eli/fga/2014/136)[855](https://fedlex.data.admin.ch/eli/fga/2014/138)
 
 Il diritto d’informazione di cui all’articolo 92*a* si applica anche all’esecuzione ordinata secondo il diritto anteriore.
 
-## Disposizione transitoria della modifica del 19 giugno 2015**[^disposizione_transitoria_della_modifica_-3]**
+## Disposizione transitoria della modifica del 19 giugno 2015[^disposizione_transitoria_della_modifica_-3]
 
 [^disposizione_transitoria_della_modifica_-3]: [RU **2016** 1249](https://fedlex.data.admin.ch/eli/oc/2016/249); [FF **2012** 4181](https://fedlex.data.admin.ch/eli/fga/2012/670)
 
