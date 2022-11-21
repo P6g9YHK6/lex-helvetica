@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Code pénal suisse du 21 décembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20220601/fr"
-version_date: "2022-06-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20221122/fr"
+version_date: "2022-11-22"
 type: "Loi fédérale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -13,7 +13,7 @@ source_format: "xml"
 
 # Code pénal suisse
 
-du 21 décembre 1937 (Etat le 1<sup>er</sup> juin 2022)
+du 21 décembre 1937 (État le 22 novembre 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -22,10 +22,10 @@ vu l’art. 123, al. 1 et 3, de la Constitution[^preamble-1],[^preamble-2] <br>v
 arrête:
 
 [^preamble-1]: [RS **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)
-[^preamble-2]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2011, en vigueur depuis le 1<sup>er</sup> juil. 2012 ([RO **2012** 2575](https://fedlex.data.admin.ch/eli/oc/2012/310); [FF **2010** 5125](https://fedlex.data.admin.ch/eli/fga/2010/992)[5151](https://fedlex.data.admin.ch/eli/fga/2010/994)).
+[^preamble-2]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2011, en vigueur depuis le 1<sup>er</sup> juil. 2012 ([RO **2012** 2575](https://fedlex.data.admin.ch/eli/oc/2012/310); [FF **2010** 5125](https://fedlex.data.admin.ch/eli/fga/2010/992), [5151](https://fedlex.data.admin.ch/eli/fga/2010/994)).
 [^preamble-3]: [FF **1918** IV 1](https://fedlex.data.admin.ch/eli/fga/1918/4_1_1_1)
 
-## Livre 1**[^livre_1_dispositions_générales-1]** Dispositions générales
+## Livre 1[^livre_1_dispositions_générales-1] Dispositions générales
 
 [^livre_1_dispositions_générales-1]: Nouvelle teneur selon le ch. I de la LF du 13 déc. 2002, en vigueur depuis le 1<sup>er</sup> janv. 2007 ([RO **2006** 3459](https://fedlex.data.admin.ch/eli/oc/2006/549); FF **1999** 1787).
 
@@ -412,7 +412,7 @@ Si un ayant droit a porté plainte contre un des participants à l’infraction,
 
 ##### Chapitre 1 Peines
 
-###### Section 1 Peine pécuniaire et peine privative de liberté**[^section_1_peine_pécuniaire_et_peine_priv-1]**
+###### Section 1 Peine pécuniaire et peine privative de liberté[^section_1_peine_pécuniaire_et_peine_priv-1]
 
 [^section_1_peine_pécuniaire_et_peine_priv-1]: Nouvelle teneur selon le ch. I 1 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1<sup>er</sup> janv. 2018 ([RO **2016** 1249](https://fedlex.data.admin.ch/eli/oc/2016/249); [FF **2012** 4385](https://fedlex.data.admin.ch/eli/fga/2012/670)).
 
@@ -428,7 +428,7 @@ Si un ayant droit a porté plainte contre un des participants à l’infraction,
 
 <sup>3</sup> Les autorités fédérales, cantonales et communales fournissent au juge les informations dont il a besoin pour fixer le montant du jour-amende.
 
-<sup>4</sup> Le jugement indique le nombre et le montant des jours-amende.
+<sup>4</sup> Le jugement indique le nombre et le montant des jours-amende.<br>
 
 [^art_34-1]: Nouvelle teneur selon le ch. I 1 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1<sup>er</sup> janv. 2018 ([RO **2016** 1249](https://fedlex.data.admin.ch/eli/oc/2016/249); [FF **2012** 4385](https://fedlex.data.admin.ch/eli/fga/2012/670)).
 [^art_34-2]: Nouvelle teneur selon le ch. I 1 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1<sup>er</sup> janv. 2018 ([RO **2016** 1249](https://fedlex.data.admin.ch/eli/oc/2016/249); [FF **2012** 4385](https://fedlex.data.admin.ch/eli/fga/2012/670)).
@@ -502,7 +502,7 @@ Si un ayant droit a porté plainte contre un des participants à l’infraction,
 
 <sup>3</sup> L’octroi du sursis peut également être refusé lorsque l’auteur a omis de réparer le dommage comme on pouvait raisonnablement l’attendre de lui.
 
-<sup>4</sup> Le juge peut prononcer, en plus d’une peine avec sursis, une amende conformément à l’art. 106.[^art_42-3]
+<sup>4</sup> Le juge peut prononcer, en plus d’une peine avec sursis, une amende conformément à l’art. 106.[^art_42-3]**<br>**
 
 [^art_42-1]: Nouvelle teneur selon le ch. I 1 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1<sup>er</sup> janv. 2018 ([RO **2016** 1249](https://fedlex.data.admin.ch/eli/oc/2016/249); [FF **2012** 4385](https://fedlex.data.admin.ch/eli/fga/2012/670)).
 [^art_42-2]: Nouvelle teneur selon le ch. I 1 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1<sup>er</sup> janv. 2018 ([RO **2016** 1249](https://fedlex.data.admin.ch/eli/oc/2016/249); [FF **2012** 4385](https://fedlex.data.admin.ch/eli/fga/2012/670)).
@@ -618,7 +618,7 @@ Le juge impute sur la peine la détention avant jugement subie par l’auteur da
 
 [^art_51-1]: Nouvelle teneur de la phrase selon le ch. I 1 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1<sup>er</sup> janv. 2018 ([RO **2016** 1249](https://fedlex.data.admin.ch/eli/oc/2016/249); [FF **2012** 4385](https://fedlex.data.admin.ch/eli/fga/2012/670)).
 
-###### Section 4 Exemption de peine et suspension et classement de la procédure**[^section_4_exemption_de_peine_et_suspensi-1]**
+###### Section 4 Exemption de peine et suspension et classement de la procédure[^section_4_exemption_de_peine_et_suspensi-1]
 
 [^section_4_exemption_de_peine_et_suspensi-1]: Nouvelle teneur selon le ch. I 3 de la LF du 14 déc. 2018 sur l’amélioration de la protection des victimes de violence, en vigueur depuis le 1<sup>er</sup> juil. 2020 ([RO **2019** 2273](https://fedlex.data.admin.ch/eli/oc/2019/432); [FF **2017** 6913](https://fedlex.data.admin.ch/eli/fga/2017/2095)).
 
@@ -642,7 +642,7 @@ Lorsque l’auteur a réparé le dommage ou accompli tous les efforts que l’on
 - b. si l’intérêt public et l’intérêt du lésé à poursuivre l’auteur pénalement sont peu importants, et
 - c. si l’auteur a admis les faits.
 
-[^art_53-1]: Nouvelle teneur selon le ch. I 1 de la LF du 14 déc. 2018 modifiant la disposition sur la réparation, en vigueur depuis le 1<sup>er</sup> juil. 2019 ([RO **2019** 1809](https://fedlex.data.admin.ch/eli/oc/2019/336); [FF **2018** 3881](https://fedlex.data.admin.ch/eli/fga/2018/1409)[5029](https://fedlex.data.admin.ch/eli/fga/2018/1707)).
+[^art_53-1]: Nouvelle teneur selon le ch. I 1 de la LF du 14 déc. 2018 modifiant la disposition sur la réparation, en vigueur depuis le 1<sup>er</sup> juil. 2019 ([RO **2019** 1809](https://fedlex.data.admin.ch/eli/oc/2019/336); [FF **2018** 3881](https://fedlex.data.admin.ch/eli/fga/2018/1409), [5029](https://fedlex.data.admin.ch/eli/fga/2018/1707)).
 
 ###### Atteinte subie par l’auteur à la suite de son acte
 
@@ -656,7 +656,7 @@ Si l’auteur a été directement atteint par les conséquences de son acte au p
 
 <sup>1</sup> Le juge ne révoque pas le sursis à l’exécution de la peine ou la libération conditionnelle si les conditions d’une exemption de peine sont réunies.
 
-<sup>2</sup> Les cantons désignent des organes chargés de l’administration de la justice pénale comme autorités compétentes au sens des art. 52, 53 et 54.
+<sup>2</sup> Les cantons désignent des organes chargés de l’administration de la justice pénale comme autorités compétentes au sens des art. 52, 53 et 54.**<br>**
 
 ###### 3. Suspension et classement de la procédure.
 
@@ -688,7 +688,7 @@ Si l’auteur a été directement atteint par les conséquences de son acte au p
 
 <sup>5</sup> Avant la fin de la suspension, le ministère public ou le tribunal procède à une évaluation. Si la situation de la victime s’est stabilisée ou améliorée, il ordonne le classement de la procédure.[^art_55a-9]
 
-[^art_55a-1]: Introduit par le ch. I de la LF du 3 oct. 2003 (Poursuite des infractions entre conjoints ou partenaires), en vigueur depuis le 1<sup>er</sup> avr. 2004 ([RO **2004** 1403](https://fedlex.data.admin.ch/eli/oc/2004/176); [FF **2003** 1750](https://fedlex.data.admin.ch/eli/fga/2003/226)[1779](https://fedlex.data.admin.ch/eli/fga/2003/228)).
+[^art_55a-1]: Introduit par le ch. I de la LF du 3 oct. 2003 (Poursuite des infractions entre conjoints ou partenaires), en vigueur depuis le 1<sup>er</sup> avr. 2004 ([RO **2004** 1403](https://fedlex.data.admin.ch/eli/oc/2004/176); [FF **2003** 1750](https://fedlex.data.admin.ch/eli/fga/2003/226), [1779](https://fedlex.data.admin.ch/eli/fga/2003/228)).
 [^art_55a-2]: Nouvelle teneur selon le ch. I 3 de la LF du 14 déc. 2018 sur l’amélioration de la protection des victimes de violence, en vigueur depuis le 1<sup>er</sup> juil. 2020 ([RO **2019** 2273](https://fedlex.data.admin.ch/eli/oc/2019/432); [FF **2017** 6913](https://fedlex.data.admin.ch/eli/fga/2017/2095)).
 [^art_55a-3]: Nouvelle teneur selon l’art. 37 ch. 1 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1<sup>er</sup> janv. 2007 ([RO **2005** 5685](https://fedlex.data.admin.ch/eli/oc/2005/782); [FF **2003** 1192](https://fedlex.data.admin.ch/eli/fga/2003/194)).
 [^art_55a-4]: Nouvelle teneur selon le ch. I 3 de la LF du 14 déc. 2018 sur l’amélioration de la protection des victimes de violence, en vigueur depuis le 1<sup>er</sup> juil. 2020 ([RO **2019** 2273](https://fedlex.data.admin.ch/eli/oc/2019/432); [FF **2017** 6913](https://fedlex.data.admin.ch/eli/fga/2017/2095)).
@@ -1499,7 +1499,7 @@ La détention cellulaire sous la forme de l’isolement ininterrompu d’avec le
 
 <sup>5</sup> L’autorité d’exécution fixe un délai de deux ans au plus durant lequel le condamné est tenu d’accomplir le travail d’intérêt général. Lorsqu’il s’agit d’une amende, le délai est d’un an au plus.
 
-<sup>6</sup> Si, malgré un avertissement, le condamné n’accomplit pas le travail d’intérêt général conformément aux conditions et charges fixées par l’autorité d’exécution ou ne l’accomplit pas dans le délai imparti, la peine privative de liberté est exécutée sous la forme ordinaire ou sous celle de la semi-détention ou la peine pécuniaire ou l’amende est recouvrée.
+<sup>6</sup> Si, malgré un avertissement, le condamné n’accomplit pas le travail d’intérêt général conformément aux conditions et charges fixées par l’autorité d’exécution ou ne l’accomplit pas dans le délai imparti, la peine privative de liberté est exécutée sous la forme ordinaire ou sous celle de la semi-détention ou la peine pécuniaire ou l’amende est recouvrée.**<br>**
 
 [^art_79a-1]: Introduit par le ch. I 1 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1<sup>er</sup> janv. 2018 ([RO **2016** 1249](https://fedlex.data.admin.ch/eli/oc/2016/249); [FF **2012** 4385](https://fedlex.data.admin.ch/eli/fga/2012/670)).
 
@@ -1712,7 +1712,7 @@ L’exécution des peines et des mesures peut être interrompue pour un motif gr
 
 <sup>4</sup> Si l’autorité d’exécution accepte la demande, elle rend son auteur attentif au caractère confidentiel des informations communiquées. Les personnes qui ont droit à une aide aux victimes selon la LAVI ne sont pas tenues à la confidentialité envers la personne chargée de les conseiller dans un centre de consultation au sens de l’art. 9 LAVI.
 
-[^art_92a-1]: Introduit par le ch. I 1 de la LF du 26 sept. 2014 sur le droit de la victime à être informée, en vigueur depuis le 1<sup>er</sup> janv. 2016 ([RO **2015** 1623](https://fedlex.data.admin.ch/eli/oc/2015/321); [FF **2014** 863](https://fedlex.data.admin.ch/eli/fga/2014/136)[885](https://fedlex.data.admin.ch/eli/fga/2014/138)).
+[^art_92a-1]: Introduit par le ch. I 1 de la LF du 26 sept. 2014 sur le droit de la victime à être informée, en vigueur depuis le 1<sup>er</sup> janv. 2016 ([RO **2015** 1623](https://fedlex.data.admin.ch/eli/oc/2015/321); [FF **2014** 863](https://fedlex.data.admin.ch/eli/fga/2014/136), [885](https://fedlex.data.admin.ch/eli/fga/2014/138)).
 [^art_92a-2]: [RS **312.5**](https://fedlex.data.admin.ch/eli/cc/2008/232)
 
 #### Titre 5 Assistance de probation, règles de conduite et assistance sociale facultative
@@ -1889,7 +1889,7 @@ Les dispositions de la première partie du présent code s’appliquent aux cont
 
 <sup>2</sup> La tentative et la complicité ne sont punissables que dans les cas expressément prévus par la loi.
 
-<sup>3</sup> Les mesures entraînant une privation de liberté (art. 59 à 61 et 64), l’interdiction d’exercer une activité (art. 67), l’interdiction de contact et l’interdiction géographique (art. 67*b*) ainsi que la publication du jugement (art. 68) ne peuvent être ordonnées que dans les cas expressément prévus par la loi.[^art_105-2]
+<sup>3</sup> Les mesures entraînant une privation de liberté (art. 59 à 61 et 64), l’interdiction d’exercer une activité (art. 67), l’interdiction de contact et l’interdiction géographique (art. 67*b*) ainsi que la publication du jugement (art. 68) ne peuvent être ordonnées que dans les cas expressément prévus par la loi.[^art_105-2]**<br>**
 
 [^art_105-1]: Nouvelle teneur selon le ch. I 1 de la LF du 20 mars 2015 (Mise en œuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le 1<sup>er</sup> oct. 2016 ([RO **2016** 2329](https://fedlex.data.admin.ch/eli/oc/2016/380); [FF **2013** 5373](https://fedlex.data.admin.ch/eli/fga/2013/1078)).
 [^art_105-2]: Nouvelle teneur selon le ch. I 1 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique, en vigueur depuis le 1<sup>er</sup> janv. 2015 ([RO **2014** 2055](https://fedlex.data.admin.ch/eli/oc/2014/355);[FF **2012** 8151](https://fedlex.data.admin.ch/eli/fga/2012/1575)).
@@ -2022,9 +2022,9 @@ Celui qui, par négligence, aura causé la mort d’une personne sera puni d’u
 
 <sup>4</sup> Les actions pénales visées aux al. 1 et 3 se prescrivent par trois ans.[^art_118-3]
 
-[^art_118-1]: Nouvelle teneur selon le ch. I de la LF du 23 mars 2001 (Interruption de grossesse), en vigueur depuis le 1<sup>er</sup> oct. 2002 ([RO **2002** 2989](https://fedlex.data.admin.ch/eli/oc/2002/429); FF **1998** 2629 4734).
+[^art_118-1]: Nouvelle teneur selon le ch. I de la LF du 23 mars 2001 (Interruption de grossesse), en vigueur depuis le 1<sup>er</sup> oct. 2002 ([RO **2002** 2989](https://fedlex.data.admin.ch/eli/oc/2002/429); FF **1998** 2629, 4734).
 [^art_118-2]: Nouvelle expression selon le ch. II 1 al. 4 de la LF du 13 déc. 2002, en vigueur depuis le 1<sup>er</sup> janv. 2007 ([RO **2006** 3459](https://fedlex.data.admin.ch/eli/oc/2006/549); FF **1999** 1787). Il a été tenu compte de cette mod. dans tout le Livre.
-[^art_118-3]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2002 (Prescription de l’action pénale), en vigueur depuis le 1<sup>er</sup> oct. 2002 ([RO **2002** 2986](https://fedlex.data.admin.ch/eli/oc/2002/428); [FF **2002** 2512](https://fedlex.data.admin.ch/eli/fga/2002/342)[1579](https://fedlex.data.admin.ch/eli/fga/2002/204)).
+[^art_118-3]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2002 (Prescription de l’action pénale), en vigueur depuis le 1<sup>er</sup> oct. 2002 ([RO **2002** 2986](https://fedlex.data.admin.ch/eli/oc/2002/428); [FF **2002** 2512](https://fedlex.data.admin.ch/eli/fga/2002/342), [1579](https://fedlex.data.admin.ch/eli/fga/2002/204)).
 
 ##### Interruption de grossesse non punissable
 
@@ -2040,7 +2040,7 @@ Celui qui, par négligence, aura causé la mort d’une personne sera puni d’u
 
 <sup>5</sup> À des fins statistiques, toute interruption de grossesse doit être annoncée à l’autorité de santé publique compétente; l’anonymat de la femme concernée est garanti et le secret médical doit être respecté.
 
-[^art_119-1]: Nouvelle teneur selon le ch. I de la LF du 23 mars 2001 (Interruption de grossesse), en vigueur depuis le 1<sup>er</sup> oct. 2002 ([RO **2002** 2989](https://fedlex.data.admin.ch/eli/oc/2002/429); FF **1998** 2629 4734).
+[^art_119-1]: Nouvelle teneur selon le ch. I de la LF du 23 mars 2001 (Interruption de grossesse), en vigueur depuis le 1<sup>er</sup> oct. 2002 ([RO **2002** 2989](https://fedlex.data.admin.ch/eli/oc/2002/429); FF **1998** 2629, 4734).
 
 ##### Contraventions commises par le médecin
 
@@ -2058,12 +2058,12 @@ Celui qui, par négligence, aura causé la mort d’une personne sera puni d’u
 
 <sup>2</sup> Sera puni de la même peine le médecin qui omet d’aviser l’autorité de santé publique compétente, conformément à l’art. 119, al. 5, de l’interruption de grossesse pratiquée.
 
-[^art_120-1]: Nouvelle teneur selon le ch. I de la LF du 23 mars 2001 (Interruption de grossesse), en vigueur depuis le 1<sup>er</sup> oct. 2002 ([RO **2002** 2989](https://fedlex.data.admin.ch/eli/oc/2002/429); FF **1998** 2629 4734).
+[^art_120-1]: Nouvelle teneur selon le ch. I de la LF du 23 mars 2001 (Interruption de grossesse), en vigueur depuis le 1<sup>er</sup> oct. 2002 ([RO **2002** 2989](https://fedlex.data.admin.ch/eli/oc/2002/429); FF **1998** 2629, 4734).
 [^art_120-2]: Nouvelle expression selon le ch. II 1 al. 5 de la LF du 13 déc. 2002, en vigueur depuis le 1<sup>er</sup> janv. 2007 ([RO **2006** 3459](https://fedlex.data.admin.ch/eli/oc/2006/549); FF **1999** 1787). Il a été tenu compte de cette mod. dans tout le Livre.
 
 ###### Art. 121[^art_121-1]
 
-[^art_121-1]: Abrogé par le ch. I de la LF du 23 mars 2001 (Interruption de grossesse), avec effet au 1<sup>er</sup> oct. 2002 ([RO **2002** 2989](https://fedlex.data.admin.ch/eli/oc/2002/429); FF **1998** 2629 4734).
+[^art_121-1]: Abrogé par le ch. I de la LF du 23 mars 2001 (Interruption de grossesse), avec effet au 1<sup>er</sup> oct. 2002 ([RO **2002** 2989](https://fedlex.data.admin.ch/eli/oc/2002/429); FF **1998** 2629, 4734).
 
 #### 3. Lésions corporelles
 
@@ -2104,9 +2104,9 @@ si l’auteur est le partenaire hétérosexuel ou homosexuel de la victime pour 
 
 [^art_123-1]: Nouvelle teneur selon le ch. I de la LF du 23 juin 1989, en vigueur depuis le 1<sup>er</sup> janv. 1990 ([RO **1989** 2449](https://fedlex.data.admin.ch/eli/oc/1989/2449_2449_2449); [FF **1985** II 1021](https://fedlex.data.admin.ch/eli/fga/1985/2_1009_1021_901)).
 [^art_123-2]: Nouvelle teneur du par. selon le ch. II 2 de la LF du 13 déc. 2002, en vigueur depuis le 1<sup>er</sup> janv. 2007 ([RO **2006** 3459](https://fedlex.data.admin.ch/eli/oc/2006/549); FF **1999** 1787).
-[^art_123-3]: Par. introduit par le ch. I de la LF du 3 oct. 2003 (Poursuite des infractions entre conjoints ou partenaires), en vigueur depuis le 1<sup>er</sup> avr. 2004 ([RO **2004** 1403](https://fedlex.data.admin.ch/eli/oc/2004/176); [FF **2003** 1750](https://fedlex.data.admin.ch/eli/fga/2003/226)[1779](https://fedlex.data.admin.ch/eli/fga/2003/228)).
+[^art_123-3]: Par. introduit par le ch. I de la LF du 3 oct. 2003 (Poursuite des infractions entre conjoints ou partenaires), en vigueur depuis le 1<sup>er</sup> avr. 2004 ([RO **2004** 1403](https://fedlex.data.admin.ch/eli/oc/2004/176); [FF **2003** 1750](https://fedlex.data.admin.ch/eli/fga/2003/226), [1779](https://fedlex.data.admin.ch/eli/fga/2003/228)).
 [^art_123-4]: Par. introduit par l’annexe ch. 18 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1<sup>er</sup> janv. 2007 ([RO **2005** 5685](https://fedlex.data.admin.ch/eli/oc/2005/782); [FF **2003** 1192](https://fedlex.data.admin.ch/eli/fga/2003/194)).
-[^art_123-5]: Anciennement par. 4. Introduit par le ch. I de la LF du 3 oct. 2003 (Poursuite des infractions entre conjoints ou partenaires), en vigueur depuis le 1<sup>er</sup> avr. 2004 ([RO **2004** 1403](https://fedlex.data.admin.ch/eli/oc/2004/176); [FF **2003** 1750](https://fedlex.data.admin.ch/eli/fga/2003/226)[1779](https://fedlex.data.admin.ch/eli/fga/2003/228)).
+[^art_123-5]: Anciennement par. 4. Introduit par le ch. I de la LF du 3 oct. 2003 (Poursuite des infractions entre conjoints ou partenaires), en vigueur depuis le 1<sup>er</sup> avr. 2004 ([RO **2004** 1403](https://fedlex.data.admin.ch/eli/oc/2004/176); [FF **2003** 1750](https://fedlex.data.admin.ch/eli/fga/2003/226), [1779](https://fedlex.data.admin.ch/eli/fga/2003/228)).
 
 ##### Mutilation d’organes génitaux féminins
 
@@ -2116,7 +2116,7 @@ si l’auteur est le partenaire hétérosexuel ou homosexuel de la victime pour 
 
 <sup>2</sup> Quiconque se trouve en Suisse et n’est pas extradé et commet la mutilation à l’étranger est punissable. L’art. 7, al. 4 et 5, est applicable.
 
-[^art_124-1]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2011, en vigueur depuis le 1<sup>er</sup> juil. 2012 ([RO **2012** 2575](https://fedlex.data.admin.ch/eli/oc/2012/310); [FF **2010** 5125](https://fedlex.data.admin.ch/eli/fga/2010/992)[5151](https://fedlex.data.admin.ch/eli/fga/2010/994)).
+[^art_124-1]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2011, en vigueur depuis le 1<sup>er</sup> juil. 2012 ([RO **2012** 2575](https://fedlex.data.admin.ch/eli/oc/2012/310); [FF **2010** 5125](https://fedlex.data.admin.ch/eli/fga/2010/992), [5151](https://fedlex.data.admin.ch/eli/fga/2010/994)).
 
 ##### Lésions corporelles par négligence
 
@@ -2142,7 +2142,7 @@ si l’auteur est le partenaire hétérosexuel ou homosexuel de la victime pour 
 - c. contre son partenaire hétérosexuel ou homosexuel pour autant qu’ils fassent ménage commun pour une durée indéterminée et que les atteintes aient été commises durant cette période ou dans l’année qui a suivi la séparation.[^art_126-2]
 
 [^art_126-1]: Introduite par l’annexe ch. 18 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1<sup>er</sup> janv. 2007 ([RO **2005** 5685](https://fedlex.data.admin.ch/eli/oc/2005/782); [FF **2003** 1192](https://fedlex.data.admin.ch/eli/fga/2003/194)).
-[^art_126-2]: Introduit par le ch. I de la LF du 23 juin 1989 ([RO **1989** 2449](https://fedlex.data.admin.ch/eli/oc/1989/2449_2449_2449); [FF **1985** II 1021](https://fedlex.data.admin.ch/eli/fga/1985/2_1009_1021_901)). Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (Poursuite des infractions entre conjoints ou partenaires), en vigueur depuis le 1<sup>er</sup> avr. 2004 ([RO **2004** 1403](https://fedlex.data.admin.ch/eli/oc/2004/176); [FF **2003** 1750](https://fedlex.data.admin.ch/eli/fga/2003/226)[1779](https://fedlex.data.admin.ch/eli/fga/2003/228)).
+[^art_126-2]: Introduit par le ch. I de la LF du 23 juin 1989 ([RO **1989** 2449](https://fedlex.data.admin.ch/eli/oc/1989/2449_2449_2449); [FF **1985** II 1021](https://fedlex.data.admin.ch/eli/fga/1985/2_1009_1021_901)). Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (Poursuite des infractions entre conjoints ou partenaires), en vigueur depuis le 1<sup>er</sup> avr. 2004 ([RO **2004** 1403](https://fedlex.data.admin.ch/eli/oc/2004/176); [FF **2003** 1750](https://fedlex.data.admin.ch/eli/fga/2003/226), [1779](https://fedlex.data.admin.ch/eli/fga/2003/228)).
 
 #### 4. Mise en danger de la vie ou de la santé d’autrui
 
@@ -2150,7 +2150,7 @@ si l’auteur est le partenaire hétérosexuel ou homosexuel de la victime pour 
 
 ###### Art. 127[^art_127-1]
 
-Celui qui, ayant la garde d’une personne hors d’état de se protéger elle-même ou le devoir de veiller sur elle, l’aura exposée à un danger de mort ou à un danger grave et imminent pour la santé, ou l’aura abandonnée en un tel danger, sera puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire.
+Celui qui, ayant la garde d’une personne hors d’état de se protéger elle-même ou le devoir de veiller sur elle, l’aura exposée à un danger de mort ou à un danger grave et imminent pour la santé, ou l’aura abandonnée en un tel danger, sera puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire.**<br>**
 
 [^art_127-1]: Nouvelle teneur selon le ch. I de la LF du 23 juin 1989, en vigueur depuis le 1<sup>er</sup> janv. 1990 ([RO **1989** 2449](https://fedlex.data.admin.ch/eli/oc/1989/2449_2449_2449); [FF **1985** II 1021](https://fedlex.data.admin.ch/eli/fga/1985/2_1009_1021_901)).
 
@@ -2184,7 +2184,7 @@ Celui qui, sans scrupules, aura mis autrui en danger de mort imminent sera puni 
 
 ###### Art. 130à132[^art_130-1]
 
-[^art_130-1]: Abrogés parle ch. I de la LF du 23 juin 1989, avec effet au 1<sup>er</sup> janv. 1990 ([RO **1989** 2449](https://fedlex.data.admin.ch/eli/oc/1989/2449_2449_2449); [FF **19851** II 1021](https://fedlex.data.admin.ch/eli/fga/19851/II 1021)).
+[^art_130-1]: Abrogés parle ch. I de la LF du 23 juin 1989, avec effet au 1<sup>er</sup> janv. 1990 ([RO **1989** 2449](https://fedlex.data.admin.ch/eli/oc/1989/2449_2449_2449); [FF **1985** II 1021](https://fedlex.data.admin.ch/eli/fga/1985/2_1009_1021_901)).
 
 ##### Rixe
 
@@ -2192,7 +2192,7 @@ Celui qui, sans scrupules, aura mis autrui en danger de mort imminent sera puni 
 
 <sup>1</sup> Celui qui aura pris part à une rixe ayant entraîné la mort d’une personne ou une lésion corporelle sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-<sup>2</sup> N’est pas punissable celui qui se sera borné à repousser une attaque, à défendre autrui ou à séparer les combattants.
+<sup>2</sup> N’est pas punissable celui qui se sera borné à repousser une attaque, à défendre autrui ou à séparer les combattants.**<br>**
 
 [^art_133-1]: Nouvelle teneur selon le ch. I de la LF du 23 juin 1989, en vigueur depuis le 1<sup>er</sup> janv. 1990 ([RO **1989** 2449](https://fedlex.data.admin.ch/eli/oc/1989/2449_2449_2449); [FF **1985** II 1021](https://fedlex.data.admin.ch/eli/fga/1985/2_1009_1021_901)).
 
@@ -2228,9 +2228,9 @@ Celui qui aura participé à une agression dirigée contre une ou plusieurs pers
 
 Quiconque aura remis à un enfant de moins de seize ans ou aura mis à sa disposition des boissons alcooliques ou d’autres substances dans des quantités pouvant mettre en danger sa santé sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-[^art_136-1]: Nouvelle teneur selon le ch. II de la LF du 20 mars 2008, en vigueur depuis le 1<sup>er</sup> juil. 2011 ([RO **2009** 2623](https://fedlex.data.admin.ch/eli/oc/2009/352), [**2011** 2559](https://fedlex.data.admin.ch/eli/oc/2011/361); [FF **2006** 8141](https://fedlex.data.admin.ch/eli/fga/2006/1086)[8211](https://fedlex.data.admin.ch/eli/fga/2006/1088)).
+[^art_136-1]: Nouvelle teneur selon le ch. II de la LF du 20 mars 2008, en vigueur depuis le 1<sup>er</sup> juil. 2011 ([RO **2009** 2623](https://fedlex.data.admin.ch/eli/oc/2009/352); [**2011** 2559](https://fedlex.data.admin.ch/eli/oc/2011/361); [FF **2006** 8141](https://fedlex.data.admin.ch/eli/fga/2006/1086), [8211](https://fedlex.data.admin.ch/eli/fga/2006/1088)).
 
-### Titre 2**[^titre_2_infractions_contre_le_patrimoine-1]** Infractions contre le patrimoine
+### Titre 2[^titre_2_infractions_contre_le_patrimoine-1] Infractions contre le patrimoine
 
 [^titre_2_infractions_contre_le_patrimoine-1]: Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1<sup>er</sup> janv. 1995 ([RO **1994** 2290](https://fedlex.data.admin.ch/eli/oc/1994/2290_2290_2290); [FF **1991** II 933](https://fedlex.data.admin.ch/eli/fga/1991/2_969_933_797)).
 
@@ -2467,7 +2467,7 @@ Celui qui aura déterminé une autorité chargée du registre du commerce à pro
 
 ###### Art. 154
 
-Abrogé
+*Abrogé*
 
 ##### Falsification de marchandises
 
@@ -2699,7 +2699,7 @@ sera puni d’une peine privative de liberté de trois ans au plus ou d’une pe
 
 <sup>2</sup> Cette disposition n’est pas applicable au vol qualifié (art. 139, ch. 2 et 3), au brigandage ainsi qu’à l’extorsion et au chantage.
 
-### Titre 3 Infractions contre l’honneur et contre le domaine secret ou le domaine privé**[^titre_3_infractions_contre_l_honneur_et_-1]**
+### Titre 3 Infractions contre l’honneur et contre le domaine secret ou le domaine privé[^titre_3_infractions_contre_l_honneur_et_-1]
 
 [^titre_3_infractions_contre_l_honneur_et_-1]: Nouvelle teneur selon le ch. I de la LF du 20 déc. 1968, en vigueur depuis le 1<sup>er</sup> mai 1969 ([RO **1969** 327](https://fedlex.data.admin.ch/eli/oc/1969/319_327_327); [FF **1968** I 609](https://fedlex.data.admin.ch/eli/fga/1968/1_585_609_427)).
 
@@ -2777,7 +2777,7 @@ sera, sur plainte, puni d’une peine privative de liberté de trois ans au plus
 
 <sup>2</sup> L’art. 31 est applicable en ce qui concerne la plainte.[^art_178-2]
 
-[^art_178-1]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2002 (Prescription de l’action pénale), en vigueur depuis le 1<sup>er</sup> oct. 2002 ([RO **2002** 2986](https://fedlex.data.admin.ch/eli/oc/2002/428); [FF **2002** 2512](https://fedlex.data.admin.ch/eli/fga/2002/342)[1579](https://fedlex.data.admin.ch/eli/fga/2002/204)).
+[^art_178-1]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2002 (Prescription de l’action pénale), en vigueur depuis le 1<sup>er</sup> oct. 2002 ([RO **2002** 2986](https://fedlex.data.admin.ch/eli/oc/2002/428); [FF **2002** 2512](https://fedlex.data.admin.ch/eli/fga/2002/342), [1579](https://fedlex.data.admin.ch/eli/fga/2002/204)).
 [^art_178-2]: Nouvelle teneur selon le ch. II 2 de la LF du 13 déc. 2002, en vigueur depuis le 1<sup>er</sup> janv. 2007 ([RO **2006** 3459](https://fedlex.data.admin.ch/eli/oc/2006/549); FF **1999** 1787).
 
 #### 2. Infractions contre le domaine secret ou le domaine privé[^2_infractions_contre_le_domaine_secret_o-1]
@@ -2846,7 +2846,7 @@ sera, sur plainte, puni d’une peine privative de liberté de trois ans au plus
 
 <sup>2</sup> Les art. 179<sup>bis</sup>, al. 2 et 3, et 179<sup>ter</sup>, al. 2, s’appliquent par analogie à l’utilisation des enregistrements.
 
-[^art_179quinquies-1]: Introduit par le ch. I de la LF du 20 déc. 1968 ([RO **1969** 327](https://fedlex.data.admin.ch/eli/oc/1969/319_327_327); [FF **1968** I 609](https://fedlex.data.admin.ch/eli/fga/1968/1_585_609_427)). Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003, en vigueur depuis le 1<sup>er</sup> mars 2004 ([RO **2004** 823](https://fedlex.data.admin.ch/eli/oc/2004/92); [FF **2001** 2502](https://fedlex.data.admin.ch/eli/fga/2001/528)[5556](https://fedlex.data.admin.ch/eli/fga/2001/920)).
+[^art_179quinquies-1]: Introduit par le ch. I de la LF du 20 déc. 1968 ([RO **1969** 327](https://fedlex.data.admin.ch/eli/oc/1969/319_327_327); [FF **1968** I 609](https://fedlex.data.admin.ch/eli/fga/1968/1_585_609_427)). Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003, en vigueur depuis le 1<sup>er</sup> mars 2004 ([RO **2004** 823](https://fedlex.data.admin.ch/eli/oc/2004/92); [FF **2001** 2502](https://fedlex.data.admin.ch/eli/fga/2001/528), [5556](https://fedlex.data.admin.ch/eli/fga/2001/920)).
 [^art_179quinquies-2]: Rectifié par la CdR de l’Ass. féd. (art. 33 LREC; [RO **1974** 1051](https://fedlex.data.admin.ch/eli/oc/1974/1051_1051_1051)).
 
 ##### Mise en circulation et réclame en faveur d’appareils d’écoute, de prise de son et de prise de vues
@@ -2880,7 +2880,7 @@ Celui qui, par méchanceté ou par espièglerie, aura utilisé abusivement une i
 <sup>2</sup> Les conditions de la surveillance de la correspondance par poste et télécommunication et la procédure sont régies par la loi fédérale du 6 octobre 2000 sur la surveillance de la correspondance par poste et télécommunication[^art_179octies-2].
 
 [^art_179octies-1]: Introduit par le ch. VII de la LF du 23 mars 1979 sur la protection de la vie privée ([RO **1979** 1170](https://fedlex.data.admin.ch/eli/oc/1979/1170_1170_1170); [FF **1976** I 521](https://fedlex.data.admin.ch/eli/fga/1976/1__521_)II 1529). Nouvelle teneur selon l’annexe ch. 1 de la LF du 6 oct. 2000 sur la surveillance de la correspondance par poste et télécommunication, en vigueur depuis le 1<sup>er</sup> janv. 2002 ([RO **2001** 3096](https://fedlex.data.admin.ch/eli/oc/2001/467); FF **1998** 3689).
-[^art_179octies-2]: [[RO **2001** 3096](https://fedlex.data.admin.ch/eli/oc/2001/467), [**2003** 3043](https://fedlex.data.admin.ch/eli/oc/2003/417)ch. I 2, [**2004** 3693](https://fedlex.data.admin.ch/eli/oc/2004/511), [**2007** 921](https://fedlex.data.admin.ch/eli/oc/2007/165)annexe ch. 3, [**2010** 1881](https://fedlex.data.admin.ch/eli/oc/2010/267)anexe [1](https://fedlex.data.admin.ch/eli/oc/2010/1)ch. II 26 [3267](https://fedlex.data.admin.ch/eli/oc/2010/444)annexe ch. II 14, **2017** 40195 annexe ch. II 12. [RO **2018** 117](https://fedlex.data.admin.ch/eli/oc/2018/31)annexe ch. I]. Voir actuellement la LF du 18 mars 2016 ([RS **780.1**](https://fedlex.data.admin.ch/eli/cc/2018/31)).
+[^art_179octies-2]: [[RO **2001** 3096](https://fedlex.data.admin.ch/eli/oc/2001/467); [**2003** 3043](https://fedlex.data.admin.ch/eli/oc/2003/417)ch. I 2, [**2004** 3693](https://fedlex.data.admin.ch/eli/oc/2004/511); [**2007** 921](https://fedlex.data.admin.ch/eli/oc/2007/165)annexe ch. 3, [**2010** 1881](https://fedlex.data.admin.ch/eli/oc/2010/267)anexe [1](https://fedlex.data.admin.ch/eli/oc/2010/1)ch. II 26 [3267](https://fedlex.data.admin.ch/eli/oc/2010/444)annexe ch. II 14, **2017** 40195 annexe ch. II 12. [RO **2018** 117](https://fedlex.data.admin.ch/eli/oc/2018/31)annexe ch. I]. Voir actuellement la LF du 18 mars 2016 ([RS **780.1**](https://fedlex.data.admin.ch/eli/cc/2018/31)).
 
 ##### Soustraction de données personnelles
 
@@ -2905,7 +2905,7 @@ Celui qui aura soustrait d’un fichier des données personnelles sensibles ou d
 - b. si l’auteur est le partenaire hétérosexuel ou homosexuel de la victime pour autant qu’ils fassent ménage commun pour une durée indéterminée et que la menace ait été commise durant cette période ou dans l’année qui a suivi la séparation.[^art_180-2]
 
 [^art_180-1]: Introduite par l’annexe ch. 18 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1<sup>er</sup> janv. 2007 ([RO **2005** 5685](https://fedlex.data.admin.ch/eli/oc/2005/782); [FF **2003** 1192](https://fedlex.data.admin.ch/eli/fga/2003/194)).
-[^art_180-2]: Introduit par le ch. I de la LF du 3 oct. 2003 (Poursuite des infractions entre conjoints ou partenaires), en vigueur depuis le 1<sup>er</sup> avr. 2004 ([RO **2004** 1403](https://fedlex.data.admin.ch/eli/oc/2004/176); [FF **2003** 1750](https://fedlex.data.admin.ch/eli/fga/2003/226)[1779](https://fedlex.data.admin.ch/eli/fga/2003/228)).
+[^art_180-2]: Introduit par le ch. I de la LF du 3 oct. 2003 (Poursuite des infractions entre conjoints ou partenaires), en vigueur depuis le 1<sup>er</sup> avr. 2004 ([RO **2004** 1403](https://fedlex.data.admin.ch/eli/oc/2004/176); [FF **2003** 1750](https://fedlex.data.admin.ch/eli/fga/2003/226), [1779](https://fedlex.data.admin.ch/eli/fga/2003/228)).
 
 #### Contrainte
 
@@ -3008,7 +3008,7 @@ sera puni d’une peine privative de liberté d’un an au moins.
 
 Celui qui, d’une manière illicite et contre la volonté de l’ayant droit, aura pénétré dans une maison, dans une habitation, dans un local fermé faisant partie d’une maison, dans un espace, cour ou jardin clos et attenant à une maison, ou dans un chantier, ou y sera demeuré au mépris de l’injonction de sortir à lui adressée par un ayant droit sera, sur plainte, puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-### Titre 5**[^titre_5_infractions_contre_l_intégrité_s-1]** Infractions contre l’intégrité sexuelle
+### Titre 5[^titre_5_infractions_contre_l_intégrité_s-1] Infractions contre l’intégrité sexuelle
 
 [^titre_5_infractions_contre_l_intégrité_s-1]: Nouvelle teneur selon le ch. I de la LF du 21 juin 1991, en vigueur depuis le 1<sup>er</sup> oct. 1992 ([RO **1992** 1670](https://fedlex.data.admin.ch/eli/oc/1992/1670_1670_1670); [FF **1985** II 1021](https://fedlex.data.admin.ch/eli/fga/1985/2_1009_1021_901)).
 
@@ -3037,8 +3037,8 @@ sera puni d’une peine privative de liberté de cinq ans au plus ou d’une pei
 <sup>6.</sup> ...[^art_187-3]
 
 [^art_187-1]: Nouvelle teneur selon le ch. I 1 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique, en vigueur depuis le 1<sup>er</sup> janv. 2015 ([RO **2014** 2055](https://fedlex.data.admin.ch/eli/oc/2014/355);[FF **2012** 8151](https://fedlex.data.admin.ch/eli/fga/2012/1575)).
-[^art_187-2]: Abrogé par le ch. I de la LF du 21 mars 1997, avec effet au 1<sup>er</sup> sept. 1997 ([RO **1997** 1626](https://fedlex.data.admin.ch/eli/oc/1997/1626_1626_1626); [FF **1996** IV 1315](https://fedlex.data.admin.ch/eli/fga/1996/4_1318_1315_1135)1320)
-[^art_187-3]: Introduit par le ch. I de la LF du 21 mars 1997 ([RO **1997** 1626](https://fedlex.data.admin.ch/eli/oc/1997/1626_1626_1626); [FF **1996** IV 1315](https://fedlex.data.admin.ch/eli/fga/1996/4_1318_1315_1135)1320). Abrogé par le ch. I de la LF du 5 oct. 2001 (Prescription de l’action pénale en général et en cas d’infraction contre l’intégrité sexuelle des enfants), avec effet au 1<sup>er</sup> oct. 2002 ([RO **2002** 2993](https://fedlex.data.admin.ch/eli/oc/2002/430); [FF **2000** 2769](https://fedlex.data.admin.ch/eli/fga/2000/612)).
+[^art_187-2]: Abrogé par le ch. I de la LF du 21 mars 1997, avec effet au 1<sup>er</sup> sept. 1997 ([RO **1997** 1626](https://fedlex.data.admin.ch/eli/oc/1997/1626_1626_1626); [FF **1996** IV 1315](https://fedlex.data.admin.ch/eli/fga/1996/4_1318_1315_1135), 1320)
+[^art_187-3]: Introduit par le ch. I de la LF du 21 mars 1997 ([RO **1997** 1626](https://fedlex.data.admin.ch/eli/oc/1997/1626_1626_1626); [FF **1996** IV 1315](https://fedlex.data.admin.ch/eli/fga/1996/4_1318_1315_1135), 1320). Abrogé par le ch. I de la LF du 5 oct. 2001 (Prescription de l’action pénale en général et en cas d’infraction contre l’intégrité sexuelle des enfants), avec effet au 1<sup>er</sup> oct. 2002 ([RO **2002** 2993](https://fedlex.data.admin.ch/eli/oc/2002/430); [FF **2000** 2769](https://fedlex.data.admin.ch/eli/fga/2000/612)).
 
 ##### Actes d’ordre sexuel avec des personnes dépendantes
 
@@ -3066,8 +3066,8 @@ sera puni d’une peine privative de liberté de trois ans au plus ou d’une pe
 
 <sup>3</sup> Si l’auteur a agi avec cruauté, notamment s’il a fait usage d’une arme dangereuse ou d’un autre objet dangereux, la peine sera la peine privative de liberté de trois ans au moins.[^art_189-2]
 
-[^art_189-1]: Abrogé par le ch. I de la LF du 3 oct. 2003 (Poursuite des infractions entre conjoints ou partenaires), avec effet au 1<sup>er</sup> avr. 2004 ([RO **2004** 1403](https://fedlex.data.admin.ch/eli/oc/2004/176); [FF **2003** 1750](https://fedlex.data.admin.ch/eli/fga/2003/226)[1779](https://fedlex.data.admin.ch/eli/fga/2003/228)).
-[^art_189-2]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (Poursuite des infractions entre conjoints ou partenaires), en vigueur depuis le 1<sup>er</sup> avr. 2004 ([RO **2004** 1403](https://fedlex.data.admin.ch/eli/oc/2004/176); [FF **2003** 1750](https://fedlex.data.admin.ch/eli/fga/2003/226)[1779](https://fedlex.data.admin.ch/eli/fga/2003/228)).
+[^art_189-1]: Abrogé par le ch. I de la LF du 3 oct. 2003 (Poursuite des infractions entre conjoints ou partenaires), avec effet au 1<sup>er</sup> avr. 2004 ([RO **2004** 1403](https://fedlex.data.admin.ch/eli/oc/2004/176); [FF **2003** 1750](https://fedlex.data.admin.ch/eli/fga/2003/226), [1779](https://fedlex.data.admin.ch/eli/fga/2003/228)).
+[^art_189-2]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (Poursuite des infractions entre conjoints ou partenaires), en vigueur depuis le 1<sup>er</sup> avr. 2004 ([RO **2004** 1403](https://fedlex.data.admin.ch/eli/oc/2004/176); [FF **2003** 1750](https://fedlex.data.admin.ch/eli/fga/2003/226), [1779](https://fedlex.data.admin.ch/eli/fga/2003/228)).
 
 ##### Viol
 
@@ -3079,8 +3079,8 @@ sera puni d’une peine privative de liberté de trois ans au plus ou d’une pe
 
 <sup>3</sup> Si l’auteur a agi avec cruauté, notamment s’il a fait usage d’une arme dangereuse ou d’un autre objet dangereux, la peine sera la peine privative de liberté de trois ans au moins.[^art_190-2]
 
-[^art_190-1]: Abrogé par le ch. I de la LF du 3 oct. 2003 (Poursuite des infractions entre conjoints ou partenaires), avec effet au 1<sup>er</sup> avr. 2004 ([RO **2004** 1403](https://fedlex.data.admin.ch/eli/oc/2004/176); [FF **2003** 1750](https://fedlex.data.admin.ch/eli/fga/2003/226)[1779](https://fedlex.data.admin.ch/eli/fga/2003/228)).
-[^art_190-2]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (Poursuite des infractions entre conjoints ou partenaires), en vigueur depuis le 1<sup>er</sup> avr. 2004 ([RO **2004** 1403](https://fedlex.data.admin.ch/eli/oc/2004/176); [FF **2003** 1750](https://fedlex.data.admin.ch/eli/fga/2003/226)[1779](https://fedlex.data.admin.ch/eli/fga/2003/228)).
+[^art_190-1]: Abrogé par le ch. I de la LF du 3 oct. 2003 (Poursuite des infractions entre conjoints ou partenaires), avec effet au 1<sup>er</sup> avr. 2004 ([RO **2004** 1403](https://fedlex.data.admin.ch/eli/oc/2004/176); [FF **2003** 1750](https://fedlex.data.admin.ch/eli/fga/2003/226), [1779](https://fedlex.data.admin.ch/eli/fga/2003/228)).
+[^art_190-2]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (Poursuite des infractions entre conjoints ou partenaires), en vigueur depuis le 1<sup>er</sup> avr. 2004 ([RO **2004** 1403](https://fedlex.data.admin.ch/eli/oc/2004/176); [FF **2003** 1750](https://fedlex.data.admin.ch/eli/fga/2003/226), [1779](https://fedlex.data.admin.ch/eli/fga/2003/228)).
 
 ##### Actes d’ordre sexuel commis sur une personne incapable de discernement ou de résistance
 
@@ -3663,7 +3663,7 @@ Celui qui, en induisant en erreur un fonctionnaire ou un officier public, l’au
 
 celui qui aura fait usage d’un titre ainsi obtenu pour tromper autrui sur le fait qui y est constaté,
 
-sera puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire.
+sera puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire.<br>
 
 #### Suppression de titres
 
@@ -3746,7 +3746,7 @@ Celui qui aura jeté l’alarme dans la population par la menace ou l’annonce 
 <sup>3</sup> Est également punissable celui qui commet les actes préparatoires à l’étranger lorsque les infractions doivent être commises en Suisse. L’art. 3, al. 2, est applicable.[^art_260bis-5]
 
 [^art_260bis-1]: Introduit par le ch. I de la LF du 9 oct. 1981, en vigueur depuis le 1<sup>er</sup> oct. 1982 ([RO **1982** 1530](https://fedlex.data.admin.ch/eli/oc/1982/1530_1530_1530); [FF **1980** I 1216](https://fedlex.data.admin.ch/eli/fga/1980/1_1241_1216_1032)).
-[^art_260bis-2]: Introduite par le ch. I de la LF du 30 sept. 2011, en vigueur depuis le 1<sup>er</sup> juil. 2012 ([RO **2012** 2575](https://fedlex.data.admin.ch/eli/oc/2012/310); [FF **2010** 5125](https://fedlex.data.admin.ch/eli/fga/2010/992)[5151](https://fedlex.data.admin.ch/eli/fga/2010/994)).
+[^art_260bis-2]: Introduite par le ch. I de la LF du 30 sept. 2011, en vigueur depuis le 1<sup>er</sup> juil. 2012 ([RO **2012** 2575](https://fedlex.data.admin.ch/eli/oc/2012/310); [FF **2010** 5125](https://fedlex.data.admin.ch/eli/fga/2010/992), [5151](https://fedlex.data.admin.ch/eli/fga/2010/994)).
 [^art_260bis-3]: Introduite par l’annexe 2 ch. 1 de l’AF du 18 déc. 2015 portant approbation et mise en œuvre de la Convention internationale pour la protection de toutes les personnes contre les disparitions forcées, en vigueur depuis le 1<sup>er</sup> janv. 2017 ([RO **2016** 4687](https://fedlex.data.admin.ch/eli/oc/2016/756); [FF **2014** 437](https://fedlex.data.admin.ch/eli/fga/2014/95)).
 [^art_260bis-4]: Nouvelle teneur selon le ch. I 1 de la LF du 18 juin 2010 (Statut de Rome de la Cour pénale internationale), en vigueur depuis le 1<sup>er</sup> janv. 2011 ([RO **2010** 4963](https://fedlex.data.admin.ch/eli/oc/2010/704); [FF **2008** 3461](https://fedlex.data.admin.ch/eli/fga/2008/807)).
 [^art_260bis-5]: Nouvelle teneur de la phrase selon le ch. II 2 de la LF du 13 déc. 2002, en vigueur depuis le 1<sup>er</sup> janv. 2007 ([RO **2006** 3459](https://fedlex.data.admin.ch/eli/oc/2006/549); FF **1999** 1787).
@@ -3843,7 +3843,7 @@ quiconque refuse à une personne ou à un groupe de personnes, en raison de leur
 
 est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-[^art_261bis-1]: Introduit par l’art. 1 de la LF du 18 juin 1993 ([RO **1994** 2887](https://fedlex.data.admin.ch/eli/oc/1994/2887_2887_2887); [FF **1992** III 265](https://fedlex.data.admin.ch/eli/fga/1992/3_269_265_217)). Nouvelle teneur selon le ch. I 1 de la LF du 14 déc. 2018 (Discrimination et incitation à la haine en raison de l’orientation sexuelle), en vigueur depuis le 1<sup>er</sup> juil. 2020 ([RO **2020** 1609](https://fedlex.data.admin.ch/eli/oc/2020/329); [FF **2018** 3897](https://fedlex.data.admin.ch/eli/fga/2018/1411)[5327](https://fedlex.data.admin.ch/eli/fga/2018/1916)).
+[^art_261bis-1]: Introduit par l’art. 1 de la LF du 18 juin 1993 ([RO **1994** 2887](https://fedlex.data.admin.ch/eli/oc/1994/2887_2887_2887); [FF **1992** III 265](https://fedlex.data.admin.ch/eli/fga/1992/3_269_265_217)). Nouvelle teneur selon le ch. I 1 de la LF du 14 déc. 2018 (Discrimination et incitation à la haine en raison de l’orientation sexuelle), en vigueur depuis le 1<sup>er</sup> juil. 2020 ([RO **2020** 1609](https://fedlex.data.admin.ch/eli/oc/2020/329); [FF **2018** 3897](https://fedlex.data.admin.ch/eli/fga/2018/1411), [5327](https://fedlex.data.admin.ch/eli/fga/2018/1916)).
 
 #### Atteinte à la paix des morts
 
@@ -3870,7 +3870,7 @@ sera puni d’une peine privative de liberté de trois ans au plus ou d’une pe
 [^art_263-1]: Nouvelle teneur de la peine selon le ch. II 1 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1<sup>er</sup> janv. 2018 ([RO **2016** 1249](https://fedlex.data.admin.ch/eli/oc/2016/249); [FF **2012** 4385](https://fedlex.data.admin.ch/eli/fga/2012/670)).
 [^art_263-2]: Nouvelle teneur selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1<sup>er</sup> janv. 2007 ([RO **2006** 3459](https://fedlex.data.admin.ch/eli/oc/2006/549); FF **1999** 1787).
 
-### Titre 12<sup>bis </sup>**[^titre_12bis_génocide_et_crimes_contre_l_-1]** Génocide et crimes contre l’humanité
+### Titre 12<sup>bis </sup>[^titre_12bis_génocide_et_crimes_contre_l_-1] Génocide et crimes contre l’humanité
 
 [^titre_12bis_génocide_et_crimes_contre_l_-1]: Introduit par le ch. I de la LF du 24 mars 2000 ([RO **2000** 2725](https://fedlex.data.admin.ch/eli/oc/2000/454); [FF **1999** 4911](https://fedlex.data.admin.ch/eli/fga/1999/1_5327_4911_4611)). Nouvelle teneur selon le ch. I 1 de la LF du 18 juin 2010 (Statut de Rome de la Cour pénale internationale), en vigueur depuis le 1<sup>er</sup> janv. 2011 ([RO **2010** 4963](https://fedlex.data.admin.ch/eli/oc/2010/704); [FF **2008** 3461](https://fedlex.data.admin.ch/eli/fga/2008/807)).
 
@@ -3929,7 +3929,7 @@ Est puni d’une peine privative de liberté à vie ou d’une peine privative d
 
 <sup>3</sup> Dans les cas de moindre gravité relevant de l’al. 1, let. c à j, le juge peut prononcer une peine privative de liberté d’un an au moins.
 
-### Titre 12<sup>ter</sup>**[^titre_12ter_crimes_de_guerre-1]** Crimes de guerre
+### Titre 12<sup>ter</sup>[^titre_12ter_crimes_de_guerre-1] Crimes de guerre
 
 [^titre_12ter_crimes_de_guerre-1]: Introduit par le ch. I 1 de la LF du 18 juin 2010 (Statut de Rome de la Cour pénale internationale), en vigueur depuis le 1<sup>er</sup> janv. 2011 ([RO **2010** 4963](https://fedlex.data.admin.ch/eli/oc/2010/704); [FF **2008** 3461](https://fedlex.data.admin.ch/eli/fga/2008/807)).
 
@@ -4055,7 +4055,7 @@ Est puni d’une peine privative de liberté de trois ans au plus ou d’une pei
 
 Quiconque, dans le contexte d’un conflit armé, enfreint, d’une manière qui n’est pas réprimée par les art. 264*c* à 264*i*, une norme du droit international humanitaire dont la violation est punissable en vertu du droit international coutumier ou d’une convention internationale reconnue comme contraignante par la Suisse est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-### Titre 12<sup>quater</sup>**[^titre_12quater_dispositions_communes_aux-1]** Dispositions communes aux titres 12<sup>bis</sup> et 12<sup>ter</sup>
+### Titre 12<sup>quater</sup>[^titre_12quater_dispositions_communes_aux-1] Dispositions communes aux titres 12<sup>bis</sup> et 12<sup>ter</sup>
 
 [^titre_12quater_dispositions_communes_aux-1]: Introduit par le ch. I 1 de la LF du 18 juin 2010 (Statut de Rome de la Cour pénale internationale), en vigueur depuis le 1<sup>er</sup> janv. 2011 ([RO **2010** 4963](https://fedlex.data.admin.ch/eli/oc/2010/704); [FF **2008** 3461](https://fedlex.data.admin.ch/eli/fga/2008/807)).
 
@@ -4173,11 +4173,10 @@ sera puni d’une peine privative de liberté d’un an au moins.
 
 <sup>2.</sup> Celui qui, intentionnellement, aura révélé ou rendu accessible au public un secret que l’intérêt de la Confédération commandait de garder, sera puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire.[^art_267-2]
 
-<sup>3.</sup> La peine sera une peine privative de liberté de trois ans au plus ou une peine pécuniaire si le délinquant a agi par négligence.[^art_267-3]
+<sup>3.</sup> La peine sera une peine privative de liberté de trois ans au plus ou
 
 [^art_267-1]: Nouvelle teneur selon le ch. I de la LF du 10 oct. 1997, en vigueur depuis le 1<sup>er</sup> avr. 1998 ([RO **1998** 852](https://fedlex.data.admin.ch/eli/oc/1998/852_852_852); [FF **1996** IV 533](https://fedlex.data.admin.ch/eli/fga/1996/4_525_533_449)).
 [^art_267-2]: Introduit par le ch. I de la LF du 10 oct. 1997, en vigueur depuis le 1<sup>er</sup> avr. 1998 ([RO **1998** 852](https://fedlex.data.admin.ch/eli/oc/1998/852_852_852); [FF **1996** IV 533](https://fedlex.data.admin.ch/eli/fga/1996/4_525_533_449)).
-[^art_267-3]: Anciennement ch. 2.
 
 ##### Déplacement de bornes officielles
 
@@ -4413,9 +4412,9 @@ Ceux d’entre eux qui auront commis des violences contre les personnes ou les p
 
 [^art_285-1]: [RS **742.101**](https://fedlex.data.admin.ch/eli/cc/1958/335_341_347)
 [^art_285-2]: [RS **745.1**](https://fedlex.data.admin.ch/eli/cc/2009/680)
-[^art_285-3]: [[RO **2009** 5597](https://fedlex.data.admin.ch/eli/oc/2009/679)[6019](https://fedlex.data.admin.ch/eli/oc/2009/737), [**2012** 5619](https://fedlex.data.admin.ch/eli/oc/2012/656), [**2013** 1603](https://fedlex.data.admin.ch/eli/oc/2013/375). [RO **2016** 1845](https://fedlex.data.admin.ch/eli/oc/2016/328)annexe ch. I 1]. Voir actuellement la LF du 25 sept. 2015 ([RS **742.41**](https://fedlex.data.admin.ch/eli/cc/2016/328)).
+[^art_285-3]: [[RO **2009** 5597](https://fedlex.data.admin.ch/eli/oc/2009/679), [6019](https://fedlex.data.admin.ch/eli/oc/2009/737); [**2012** 5619](https://fedlex.data.admin.ch/eli/oc/2012/656); [**2013** 1603](https://fedlex.data.admin.ch/eli/oc/2013/375). [RO **2016** 1845](https://fedlex.data.admin.ch/eli/oc/2016/328)annexe ch. I 1]. Voir actuellement la LF du 25 sept. 2015 ([RS **742.41**](https://fedlex.data.admin.ch/eli/cc/2016/328)).
 [^art_285-4]: [RS **745.2**](https://fedlex.data.admin.ch/eli/cc/2011/565)
-[^art_285-5]: Nouvelle teneur du par. selon l’art. 11 al. 2 de la LF du 18 juin 2010 sur les organes de sécurité des entreprises de transports publics, en vigueur depuis le 1<sup>er</sup> oct. 2011 ([RO **2011** 3961](https://fedlex.data.admin.ch/eli/oc/2011/565); [FF **2010** 821](https://fedlex.data.admin.ch/eli/fga/2010/156)[845](https://fedlex.data.admin.ch/eli/fga/2010/158))
+[^art_285-5]: Nouvelle teneur du par. selon l’art. 11 al. 2 de la LF du 18 juin 2010 sur les organes de sécurité des entreprises de transports publics, en vigueur depuis le 1<sup>er</sup> oct. 2011 ([RO **2011** 3961](https://fedlex.data.admin.ch/eli/oc/2011/565); [FF **2010** 821](https://fedlex.data.admin.ch/eli/fga/2010/156), [845](https://fedlex.data.admin.ch/eli/fga/2010/158)).
 [^art_285-6]: Nouvelle teneur selon le ch. II 5 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1<sup>er</sup> janv. 2010 ([RO **2009** 5597](https://fedlex.data.admin.ch/eli/oc/2009/679); [FF **2005** 2269](https://fedlex.data.admin.ch/eli/fga/2005/325), [**2007** 2517](https://fedlex.data.admin.ch/eli/fga/2007/425)).
 [^art_285-7]: Nouvelle teneur du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1<sup>er</sup> janv. 2007 ([RO **2006** 3459](https://fedlex.data.admin.ch/eli/oc/2006/549); FF **1999** 1787).
 
@@ -4427,12 +4426,12 @@ Celui qui aura empêché une autorité, un membre d’une autorité ou un foncti
 
 Les employés des entreprises définies par la loi du 20 décembre 1957 sur les chemins de fer[^art_286-2], la loi du 20 mars 2009 sur le transport de voyageurs[^art_286-3] et la loi du 19 décembre 2008 sur le transport ferroviaire de marchandises[^art_286-4] ainsi que les employés des organisations mandatées conformément à la loi fédérale du 18 juin 2010 sur les organes de sécurité des entreprises de transports publics[^art_286-5] et pourvues d’une autorisation de l’Office fédéral des transports sont également considérés comme des fonctionnaires.[^art_286-6]
 
-[^art_286-1]: Nouvelle teneur selon le ch. II 5 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1<sup>er</sup> janv. 2010 ([RO **2009** 5597](https://fedlex.data.admin.ch/eli/oc/2009/679); [FF **2005** 2269](https://fedlex.data.admin.ch/eli/fga/2005/325), [**2007** 2517](https://fedlex.data.admin.ch/eli/fga/2007/425)).
+[^art_286-1]: Nouvelle teneur selon le ch. II 5 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1<sup>er</sup> janv. 2010 ([RO **2009** 5597](https://fedlex.data.admin.ch/eli/oc/2009/679); [FF **2005** 2269](https://fedlex.data.admin.ch/eli/fga/2005/325); [**2007** 2517](https://fedlex.data.admin.ch/eli/fga/2007/425)).
 [^art_286-2]: [RS **742.101**](https://fedlex.data.admin.ch/eli/cc/1958/335_341_347)
 [^art_286-3]: [RS **745.1**](https://fedlex.data.admin.ch/eli/cc/2009/680)
-[^art_286-4]: [[RO **2009** 5597](https://fedlex.data.admin.ch/eli/oc/2009/679)[6019](https://fedlex.data.admin.ch/eli/oc/2009/737), [**2012** 5619](https://fedlex.data.admin.ch/eli/oc/2012/656), [**2013** 1603](https://fedlex.data.admin.ch/eli/oc/2013/375). [RO **2016** 1845](https://fedlex.data.admin.ch/eli/oc/2016/328)annexe ch. I 1]. Voir actuellement la LF du 25 sept. 2015 ([RS **742.41**](https://fedlex.data.admin.ch/eli/cc/2016/328)).
+[^art_286-4]: [[RO **2009** 5597](https://fedlex.data.admin.ch/eli/oc/2009/679), [6019](https://fedlex.data.admin.ch/eli/oc/2009/737); [**2012** 5619](https://fedlex.data.admin.ch/eli/oc/2012/656); [**2013** 1603](https://fedlex.data.admin.ch/eli/oc/2013/375). [RO **2016** 1845](https://fedlex.data.admin.ch/eli/oc/2016/328)annexe ch. I 1]. Voir actuellement la LF du 25 sept. 2015 ([RS **742.41**](https://fedlex.data.admin.ch/eli/cc/2016/328)).
 [^art_286-5]: [RS **745.2**](https://fedlex.data.admin.ch/eli/cc/2011/565)
-[^art_286-6]: Nouvelle teneur selon l’art. 11 al. 2 de la LF du 18 juin 2010 sur les organes de sécurité des entreprises de transports publics, en vigueur depuis le 1<sup>er</sup> oct. 2011 ([RO **2011** 3961](https://fedlex.data.admin.ch/eli/oc/2011/565); [FF **2010** 821](https://fedlex.data.admin.ch/eli/fga/2010/156)[845](https://fedlex.data.admin.ch/eli/fga/2010/158))
+[^art_286-6]: Nouvelle teneur selon l’art. 11 al. 2 de la LF du 18 juin 2010 sur les organes de sécurité des entreprises de transports publics, en vigueur depuis le 1<sup>er</sup> oct. 2011 ([RO **2011** 3961](https://fedlex.data.admin.ch/eli/oc/2011/565); [FF **2010** 821](https://fedlex.data.admin.ch/eli/fga/2010/156), [845](https://fedlex.data.admin.ch/eli/fga/2010/158))
 
 #### Usurpation de fonctions
 
@@ -4480,8 +4479,8 @@ Celui qui ne se sera pas conformé à une décision à lui signifiée, sous la m
 
 <sup>3</sup> L’acte n’est pas punissable si aucun intérêt public ou privé prépondérant ne s’opposait à la publication.[^art_293-2]
 
-[^art_293-1]: Nouvelle teneur selon le ch. I de la LF du 16 juin 2017 (Publication de débats officiels secrets), en vigueur depuis le 1<sup>er</sup> mars 2018 ([RO **2018** 567](https://fedlex.data.admin.ch/eli/oc/2018/76); [FF **2016** 7105](https://fedlex.data.admin.ch/eli/fga/2016/1580)[7359](https://fedlex.data.admin.ch/eli/fga/2016/1624)).
-[^art_293-2]: Introduit par le ch. I de la LF du 10 oct. 1997 ([RO **1998** 852](https://fedlex.data.admin.ch/eli/oc/1998/852_852_852); [FF **1996** IV 533](https://fedlex.data.admin.ch/eli/fga/1996/4_525_533_449)). Nouvelle teneur selon le ch. I de la LF du 16 juin 2017 (Publication de débats officiels secrets), en vigueur depuis le 1<sup>er</sup> mars 2018 ([RO **2018** 567](https://fedlex.data.admin.ch/eli/oc/2018/76); [FF **2016** 7105](https://fedlex.data.admin.ch/eli/fga/2016/1580)[7359](https://fedlex.data.admin.ch/eli/fga/2016/1624)).
+[^art_293-1]: Nouvelle teneur selon le ch. I de la LF du 16 juin 2017 (Publication de débats officiels secrets), en vigueur depuis le 1<sup>er</sup> mars 2018 ([RO **2018** 567](https://fedlex.data.admin.ch/eli/oc/2018/76); [FF **2016** 7105](https://fedlex.data.admin.ch/eli/fga/2016/1580), [7359](https://fedlex.data.admin.ch/eli/fga/2016/1624)).
+[^art_293-2]: Introduit par le ch. I de la LF du 10 oct. 1997 ([RO **1998** 852](https://fedlex.data.admin.ch/eli/oc/1998/852_852_852); [FF **1996** IV 533](https://fedlex.data.admin.ch/eli/fga/1996/4_525_533_449)). Nouvelle teneur selon le ch. I de la LF du 16 juin 2017 (Publication de débats officiels secrets), en vigueur depuis le 1<sup>er</sup> mars 2018 ([RO **2018** 567](https://fedlex.data.admin.ch/eli/oc/2018/76); [FF **2016** 7105](https://fedlex.data.admin.ch/eli/fga/2016/1580), [7359](https://fedlex.data.admin.ch/eli/fga/2016/1624)).
 
 #### Infraction à l’interdiction d’exercer une activité, à l’interdiction de contact ou à l’interdiction géographique
 
@@ -4572,7 +4571,7 @@ sera puni d’une peine privative de liberté de trois ans au plus ou d’une pe
 <sup>3</sup> Dans les cas prévus aux art. 296 et 297, l’action pénale se prescrit par deux ans.[^art_302-2]
 
 [^art_302-1]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951 ([RO **1951** 1](https://fedlex.data.admin.ch/eli/oc/1951/1_1_1); [FF **1949** I 1233](https://fedlex.data.admin.ch/eli/fga/1949/1_1249_1233_613)).
-[^art_302-2]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2002 (Prescription de l’action pénale), en vigueur depuis le 1<sup>er</sup> oct. 2002 ([RO **2002** 2986](https://fedlex.data.admin.ch/eli/oc/2002/428); [FF **2002** 2512](https://fedlex.data.admin.ch/eli/fga/2002/342)[1579](https://fedlex.data.admin.ch/eli/fga/2002/204)).
+[^art_302-2]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2002 (Prescription de l’action pénale), en vigueur depuis le 1<sup>er</sup> oct. 2002 ([RO **2002** 2986](https://fedlex.data.admin.ch/eli/oc/2002/428); [FF **2002** 2512](https://fedlex.data.admin.ch/eli/fga/2002/342), [1579](https://fedlex.data.admin.ch/eli/fga/2002/204)).
 
 ### Titre 17 Crimes ou délits contre l’administration de la justice
 
@@ -4631,7 +4630,7 @@ Le cas est grave, notamment lorsque le délinquant:
 - b. agit comme membre d’une bande formée pour se livrer de manière systématique au blanchiment d’argent[^art_305bis-8];
 - c. réalise un chiffre d’affaires ou un gain importants en faisant métier de blanchir de l’argent.
 
-<sup>3.</sup> Le délinquant est aussi punissable lorsque l’infraction principale a été commise à l’étranger et lorsqu’elle est aussi punissable dans l’État où elle a été commise.[^art_305bis-9]
+<sup>3.</sup> Le délinquant est aussi punissable lorsque l’infraction principale a été commise à l’étranger et lorsqu’elle est aussi punissable dans l’État où elle a été commise.[^art_305bis-9]<br>
 
 [^art_305bis-1]: Introduit par le ch. I de la LF du 23 mars 1990, en vigueur depuis le 1<sup>er</sup> août 1990 ([RO **1990** 1077](https://fedlex.data.admin.ch/eli/oc/1990/1077_1077_1077); [FF **1989** II 961](https://fedlex.data.admin.ch/eli/fga/1989/2_1061_961_837)).
 [^art_305bis-2]: Nouvelle teneur selon le ch. I 4 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1<sup>er</sup> janv. 2016 ([RO **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 585](https://fedlex.data.admin.ch/eli/fga/2014/100)). Voir aussi disp. trans. de cette mod. à la fin du texte.
@@ -4784,7 +4783,7 @@ seront punis d’une peine privative de liberté de cinq ans au plus ou d’une 
 
 <sup>3</sup> Celui qui fabrique, modifie ou utilise des titres en exécution de la loi fédérale du 23 décembre 2011 sur la protection extraprocédurale des témoins[^art_317bis-5] n’est pas punissable en vertu des art. 251, 252, 255 et 317.[^art_317bis-6]
 
-[^art_317bis-1]: Introduit par l’art. 24 ch. 1 de la LF du 20 juin 2003 sur l’investigation secrète ([RO **2004** 1409](https://fedlex.data.admin.ch/eli/oc/2004/177); FF **1998** 3689). Nouvelle teneur selon l’annexe ch. 3 de la LF du 23 déc. 2011, en vigueur depuis le 16 juil. 2012 ([RO **2012** 3745](https://fedlex.data.admin.ch/eli/oc/2012/428); [FF **2007** 4773](https://fedlex.data.admin.ch/eli/fga/2007/729), [**2010** 7147](https://fedlex.data.admin.ch/eli/fga/2010/1444)).
+[^art_317bis-1]: Introduit par l’art. 24 ch. 1 de la LF du 20 juin 2003 sur l’investigation secrète ([RO **2004** 1409](https://fedlex.data.admin.ch/eli/oc/2004/177); FF **1998** 3689). Nouvelle teneur selon l’annexe ch. 3 de la LF du 23 déc. 2011, en vigueur depuis le 16 juil. 2012 ([RO **2012** 3745](https://fedlex.data.admin.ch/eli/oc/2012/428); [FF **2007** 4773](https://fedlex.data.admin.ch/eli/fga/2007/729); [**2010** 7147](https://fedlex.data.admin.ch/eli/fga/2010/1444)).
 [^art_317bis-2]: [RS **121**](https://fedlex.data.admin.ch/eli/cc/2017/494)
 [^art_317bis-3]: Nouvelle teneur selon l’annexe ch. II 2 de l’AF du 25 sept. 2020 portant approbation et mise en œuvre de la Convention du Conseil de l’Europe pour la prévention du terrorisme et de son Protocole additionnel et concernant le renforcement des normes pénales contre le terrorisme et le crime organisé, en vigueur depuis le 1<sup>er</sup> juil. 2021 ([RO **2021** 360](https://fedlex.data.admin.ch/eli/oc/2021/360); [FF **2018** 6469](https://fedlex.data.admin.ch/eli/fga/2018/2301)).
 [^art_317bis-4]: Nouvelle teneur selon l’annexe ch. II 5 de la LF du 25 sept. 2017 sur le renseignement, en vigueur depuis le 1<sup>er</sup> sept. 2017 ([RO **2017** 4095](https://fedlex.data.admin.ch/eli/oc/2017/494); [FF **2014** 2029](https://fedlex.data.admin.ch/eli/fga/2014/407)).
@@ -4887,7 +4886,7 @@ La personne responsable au sens de l’art. 28, al. 2 et 3, d’une publication 
 [^art_322bis-3]: Nouvelle du membre de phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1<sup>er</sup> janv. 2007 ([RO **2006** 3459](https://fedlex.data.admin.ch/eli/oc/2006/549); FF **1999** 1787).
 [^art_322bis-4]: Nouvelle teneur de la phrase selon le ch. II 1 al. 16 de la LF du 13 déc. 2002, en vigueur depuis le 1<sup>er</sup> janv. 2007 ([RO **2006** 3459](https://fedlex.data.admin.ch/eli/oc/2006/549); FF **1999** 1787).
 
-### Titre 19**[^titre_19_corruption-1]** Corruption
+### Titre 19[^titre_19_corruption-1] Corruption
 
 [^titre_19_corruption-1]: Introduit par le ch. I 1 de la LF du 22 déc. 1999 (Révision du droit pénal de la corruption), en vigueur depuis le 1<sup>er</sup> mai 2000 ([RO **2000** 1121](https://fedlex.data.admin.ch/eli/oc/2000/180); [FF **1999** 5045](https://fedlex.data.admin.ch/eli/fga/1999/1_5497_5045_4721)).
 
@@ -4974,7 +4973,7 @@ sera puni d’une peine privative de liberté de cinq ans au plus ou d’une pei
 
 [^art_322decies-1]: Introduit par le ch. I de la LF du 25 sept. 2015 (Dispositions pénales incriminant la corruption), en vigueur depuis le 1<sup>er</sup> juil. 2016 ([RO **2016** 1287](https://fedlex.data.admin.ch/eli/oc/2016/257); [FF **2014** 3433](https://fedlex.data.admin.ch/eli/fga/2014/787)).
 
-### Titre 20**[^titre_20_contraventions_à_des_dispositio-1]** Contraventions à des dispositions du droit fédéral
+### Titre 20[^titre_20_contraventions_à_des_dispositio-1] Contraventions à des dispositions du droit fédéral
 
 [^titre_20_contraventions_à_des_dispositio-1]: Anciennement titre 19.
 
@@ -5107,7 +5106,7 @@ celui qui crée l’illusion qu’un sujet étranger non inscrit au registre du 
 
 est puni d’une amende[^art_326ter-2].
 
-[^art_326ter-1]: Introduit par le ch. I de la LF du 17 juin 1994 ([RO **1994** 2290](https://fedlex.data.admin.ch/eli/oc/1994/2290_2290_2290); [FF **1991** II 933](https://fedlex.data.admin.ch/eli/fga/1991/2_969_933_797)). Nouvelle teneur selon l’annexe ch. 5 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1<sup>er</sup> janv. 2008 ([RO **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2949](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3745](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^art_326ter-1]: Introduit par le ch. I de la LF du 17 juin 1994 ([RO **1994** 2290](https://fedlex.data.admin.ch/eli/oc/1994/2290_2290_2290); [FF **1991** II 933](https://fedlex.data.admin.ch/eli/fga/1991/2_969_933_797)). Nouvelle teneur selon l’annexe ch. 5 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1<sup>er</sup> janv. 2008 ([RO **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2949](https://fedlex.data.admin.ch/eli/fga/2002/443); [**2004** 3745](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 [^art_326ter-2]: Rectifié par la CdR de l’Ass. féd. (art. 58 al. 2 LParl; [RS [**171.10**](http://www.bk.admin.ch/ch/f/rs/c171_10.html)](https://fedlex.data.admin.ch/eli/cc/2003/510)).
 
 #### Faux renseignements émanant d’une institution de prévoyance en faveur du personnel
@@ -5186,10 +5185,10 @@ Celui qui aura porté d’une manière illicite l’uniforme de l’armée suiss
 
 Celui qui n’aura pas donné l’avis prescrit aux art. 720, al. 2, 720*a*, et 725, al. 1, du code civil suisse[^art_332-2], sera puni de l’amende.
 
-[^art_332-1]: Nouvelle teneur selon le ch. III de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le 1<sup>er</sup> avr. 2003 ([RO **2003** 463](https://fedlex.data.admin.ch/eli/oc/2003/100); [FF **2002** 3885](https://fedlex.data.admin.ch/eli/fga/2002/591)[5418](https://fedlex.data.admin.ch/eli/fga/2002/895)).
+[^art_332-1]: Nouvelle teneur selon le ch. III de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le 1<sup>er</sup> avr. 2003 ([RO **2003** 463](https://fedlex.data.admin.ch/eli/oc/2003/100); [FF **2002** 3885](https://fedlex.data.admin.ch/eli/fga/2002/591), [5418](https://fedlex.data.admin.ch/eli/fga/2002/895)).
 [^art_332-2]: [RS **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
 
-## Livre 3**[^livre_3_entrée_en_vigueur_et_application-1]** Entrée en vigueur et application du code pénal
+## Livre 3[^livre_3_entrée_en_vigueur_et_application-1] Entrée en vigueur et application du code pénal
 
 [^livre_3_entrée_en_vigueur_et_application-1]: Nouvelle teneur selon le ch. III de la LF du 13 déc. 2002, en vigueur depuis le 1<sup>er</sup> janv. 2007 ([RO **2006** 3459](https://fedlex.data.admin.ch/eli/oc/2006/549); FF **1999** 1787).
 
@@ -5252,7 +5251,7 @@ Lorsqu’une prescription du droit fédéral renvoie à une disposition modifié
 
 [^art_339-1]: Abrogé par l’annexe 1 ch. II 8 du CPP du 5 oct. 2007, avec effet au 1<sup>er</sup> janv. 2011 ([RO **2010** 1881](https://fedlex.data.admin.ch/eli/oc/2010/267); [FF **2006** 1057](https://fedlex.data.admin.ch/eli/fga/2006/124)).
 
-### Titre 4 Entraide en matière de police**[^titre_4_entraide_en_matière_de_police-1]**
+### Titre 4 Entraide en matière de police[^titre_4_entraide_en_matière_de_police-1]
 
 [^titre_4_entraide_en_matière_de_police-1]: Nouvelle teneur selon l’annexe 1 ch. II 8 du CPP du 5 oct. 2007, en vigueur depuis le 1<sup>er</sup> janv. 2011 ([RO **2010** 1881](https://fedlex.data.admin.ch/eli/oc/2010/267); [FF **2006** 1057](https://fedlex.data.admin.ch/eli/fga/2006/124)).
 
@@ -5394,7 +5393,7 @@ Les autorités fédérales compétentes ne sont en droit de communiquer des donn
 
 <sup>1</sup> La personne concernée qui rend vraisemblable qu’un échange de données personnelles la concernant pourrait être contraire à des prescriptions de protection des données personnelles peut demander au préposé l’ouverture d’une enquête au sens de l’art. 22 LPDS[^art_349h-2].
 
-<sup>2</sup> Une enquête ne peut être ouverte qu’à l’encontre d’une autorité fédérale assujettie à la surveillance du préposé.
+<sup>2</sup> Une enquête ne peut être ouverte qu’à l’encontre d’une autorité fédérale assujettie à la surveillance du préposé.<br>
 
 <sup>3</sup> La personne concernée et l’autorité fédérale contre laquelle une enquête a été ouverte ont qualité de partie.
 
@@ -5465,24 +5464,28 @@ La Confédération peut accorder à INTERPOL des aides financières et des indem
 - a. centre de calcul du Département fédéral de justice et police;
 - b. Office fédéral de la police;
 - c. postes frontière;
-- d. autorités de police des cantons.
+- d. autorités de police des cantons;
+- e.[^art_354-1] Secrétariat d’État aux migrations (SEM).
 
-<sup>3</sup> Les données personnelles se rapportant aux données signalétiques visées à l’al. 1 sont traitées dans des systèmes d’information séparés, à savoir les systèmes régis par la loi fédérale du 13 juin 2008 sur les systèmes d’information de police de la Confédération[^art_354-1], la loi fédérale du 26 juin 1998 sur l’asile[^art_354-2] et la loi fédérale du 16 décembre 2005 sur les étrangers[^art_354-3]. Le système d’information fondé sur les profils d’ADN est régi par la loi fédérale du 20 juin 2003 sur les profils d’ADN[^art_354-4].[^art_354-5]
+<sup>3</sup> Les données personnelles se rapportant aux données signalétiques visées à l’al. 1 sont traitées dans des systèmes d’information séparés, à savoir les systèmes régis par la loi fédérale du 13 juin 2008 sur les systèmes d’information de police de la Confédération[^art_354-2], la loi fédérale du 26 juin 1998 sur l’asile[^art_354-3] et la loi fédérale du 16 décembre 2005 sur les étrangers[^art_354-4]. Le système d’information fondé sur les profils d’ADN est régi par la loi fédérale du 20 juin 2003 sur les profils d’ADN[^art_354-5].[^art_354-6]
 
 <sup>4</sup> Le Conseil fédéral:
 
 - a. règle les modalités, notamment la responsabilité en matière de traitement des données, les catégories de données saisies, la durée de conservation de ces données et la collaboration avec les cantons;
 - b. désigne les autorités qui peuvent introduire et consulter les données personnelles en ligne et les autorités auxquelles des données peuvent être communiquées cas par cas;
-- c. règle les droits de procédure des personnes concernées, notamment la consultation de leurs données ainsi que leur rectification, leur archivage et leur destruction.
+- c. règle les droits de procédure des personnes concernées, notamment la consultation de leurs données ainsi que leur rectification, leur archivage et leur destruction;
+- d.[^art_354-7] règle la transmission des données signalétiques par les autorités fédérales compétentes et les cantons.
 
-<sup>5</sup> Le SEM ou l’Office fédéral de la police (fedpol) peut transmettre de manière automatisée les données à la partie nationale du Système d’information Schengen (N-SIS) et au Système d’information Schengen (SIS) aux fins de signalements dans le SIS.[^art_354-6]
+<sup>5</sup> Le SEM ou l’Office fédéral de la police (fedpol) peut transmettre de manière automatisée les données à la partie nationale du Système d’information Schengen (N-SIS) et au Système d’information Schengen (SIS) aux fins de signalements dans le SIS.[^art_354-8]
 
-[^art_354-1]: [RS **361**](https://fedlex.data.admin.ch/eli/cc/2008/698)
-[^art_354-2]: [RS **142.31**](https://fedlex.data.admin.ch/eli/cc/1999/358)
-[^art_354-3]: [RS **142.20**](https://fedlex.data.admin.ch/eli/cc/2007/758)
-[^art_354-4]: [RS **363**](https://fedlex.data.admin.ch/eli/cc/2004/811)
-[^art_354-5]: Nouvelle teneur selon l’annexe 1 ch. 5 de la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 ([RO **2008** 4989](https://fedlex.data.admin.ch/eli/oc/2008/698); [FF **2006** 4819](https://fedlex.data.admin.ch/eli/fga/2006/611)).
-[^art_354-6]: Introduit par l’annexe 1 ch. 4 de l’AF du 18 déc. 2020 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des bases légales concernant l’établissement, le fonctionnement et l’utilisation du système d’information Schengen (SIS), en vigueur depuis le 1<sup>er</sup> juil. 2021 ([RO **2021** 365](https://fedlex.data.admin.ch/eli/oc/2021/365); [FF **2020** 3361](https://fedlex.data.admin.ch/eli/fga/2020/794)).
+[^art_354-1]: Introduite par l’annexe 1 ch. 4 de l’AF du 18 déc. 2020 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des bases légales concernant l’établissement, le fonctionnement et l’utilisation du système d’information Schengen (SIS), en vigueur depuis le 22 nov. 2022 ([RO **2021** 365](https://fedlex.data.admin.ch/eli/oc/2021/365); [**2022** 638](https://fedlex.data.admin.ch/eli/oc/2022/638); [FF **2020** 3361](https://fedlex.data.admin.ch/eli/fga/2020/794)).
+[^art_354-2]: [RS **361**](https://fedlex.data.admin.ch/eli/cc/2008/698)
+[^art_354-3]: [RS **142.31**](https://fedlex.data.admin.ch/eli/cc/1999/358)
+[^art_354-4]: [RS **142.20**](https://fedlex.data.admin.ch/eli/cc/2007/758)
+[^art_354-5]: [RS **363**](https://fedlex.data.admin.ch/eli/cc/2004/811)
+[^art_354-6]: Nouvelle teneur selon l’annexe 1 ch. 5 de la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 ([RO **2008** 4989](https://fedlex.data.admin.ch/eli/oc/2008/698); [FF **2006** 4819](https://fedlex.data.admin.ch/eli/fga/2006/611)).
+[^art_354-7]: Introduite par l’annexe 1 ch. 4 de l’AF du 18 déc. 2020 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des bases légales concernant l’établissement, le fonctionnement et l’utilisation du système d’information Schengen (SIS), en vigueur depuis le 22 nov. 2022 ([RO **2021** 365](https://fedlex.data.admin.ch/eli/oc/2021/365); [**2022** 638](https://fedlex.data.admin.ch/eli/oc/2022/638); [FF **2020** 3361](https://fedlex.data.admin.ch/eli/fga/2020/794)).
+[^art_354-8]: Introduit par l’annexe 1 ch. 4 de l’AF du 18 déc. 2020 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des bases légales concernant l’établissement, le fonctionnement et l’utilisation du système d’information Schengen (SIS), en vigueur depuis le 1<sup>er</sup> juil. 2021 ([RO **2021** 365](https://fedlex.data.admin.ch/eli/oc/2021/365); [FF **2020** 3361](https://fedlex.data.admin.ch/eli/fga/2020/794)).
 
 #### 4. ...
 
@@ -5498,7 +5501,7 @@ La Confédération peut accorder à INTERPOL des aides financières et des indem
 
 ###### Art. 355*a*[^art_355a-1]
 
-<sup>1</sup> L’Office fédéral de la police (fedpol) et le Service de renseignement de la Confédération (SRC) peuvent transmettre des données personnelles à l’Office européen de police (Europol), y compris des données sensibles et des profils de la personnalité.[^art_355a-2]
+<sup>1</sup> Fedpol et le Service de renseignement de la Confédération (SRC) peuvent transmettre des données personnelles à l’Office européen de police (Europol), y compris des données sensibles et des profils de la personnalité.[^art_355a-2]
 
 <sup>2</sup> La transmission de ces données est soumise notamment aux conditions prévues aux art. 3 et 10 à 13 de l’Accord du 24 septembre 2004 entre la Confédération suisse et l’Office européen de police[^art_355a-3].
 
@@ -5507,7 +5510,7 @@ La Confédération peut accorder à INTERPOL des aides financières et des indem
 <sup>4</sup> Les échanges de données personnelles avec Europol sont assimilés à un échange avec une autorité compétente d’un État Schengen (art. 349*b*).[^art_355a-4]
 
 [^art_355a-1]: Introduit par l’art. 2 de l’AF du 7 oct. 2005 portant approbation et mise en œuvre de l’Ac. entre la Suisse et l’Office européen de police, en vigueur depuis le 1<sup>er</sup> avr. 2006 ([RO **2006** 1017](https://fedlex.data.admin.ch/eli/oc/2006/180); [FF **2005** 895](https://fedlex.data.admin.ch/eli/fga/2005/131)).
-[^art_355a-2]: Nouvelle teneur selon le ch. I 3 de l’O du 4 déc. 2009 concernant l’adaptation de disp. légales à la suite de la création du Service de renseignement de la Confédération, en vigueur depuis le 1<sup>er</sup> janv. 2010 ([RO **2009** 6921](https://fedlex.data.admin.ch/eli/oc/2009/846)).
+[^art_355a-2]: Nouvelle teneur selon l’annexe 1 ch. 4 de l’AF du 18 déc. 2020 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des bases légales concernant l’établissement, le fonctionnement et l’utilisation du système d’information Schengen (SIS), en vigueur depuis le 22 nov. 2022 ([RO **2021** 365](https://fedlex.data.admin.ch/eli/oc/2021/365); [**2022** 638](https://fedlex.data.admin.ch/eli/oc/2022/638); [FF **2020** 3361](https://fedlex.data.admin.ch/eli/fga/2020/794)).
 [^art_355a-3]: [RS **0.362.2**](https://fedlex.data.admin.ch/eli/cc/2006/181)
 [^art_355a-4]: Introduit par le ch. II 2 de la LF du 28 sept. 2018 mettant en œuvre la directive (UE) 2016/680 relative à la protection des personnes physiques à l’égard du traitement des données à caractère personnel à des fins de prévention et de détection des infractions pénales, d’enquêtes et de poursuites en la matière ou d’exécution de sanctions pénales, en vigueur depuis le 1<sup>er</sup> mars 2019 ([RO **2019** 625](https://fedlex.data.admin.ch/eli/oc/2019/111); [FF **2017** 6565](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
@@ -5543,16 +5546,16 @@ Les organes de police fédéraux et cantonaux appliquent les dispositions des ac
 
 ##### Art. 355*e*[^art_355e-1]
 
-<sup>1</sup> L’Office fédéral de la police gère un service centralisé (bureau SIRENE[^art_355e-2]) responsable du N-SIS.
+<sup>1</sup> Fedpol gère le service centralisé responsable de l’échange d’informations supplémentaires avec les États Schengen (bureau SIRENE).[^art_355e-2]
 
 <sup>2</sup> Le bureau SIRENE est l’autorité de contact, de coordination et de consultation pour l’échange d’informations en relation avec les signalements figurant dans le SIS. Il contrôle l’admissibilité formelle des signalements nationaux et étrangers dans le SIS.
 
 [^art_355e-1]: Introduit par l’art. 3 ch. 4 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre des Ac. bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin, en vigueur depuis le 1<sup>er</sup> juin 2008 ([RO **2008** 447](https://fedlex.data.admin.ch/eli/oc/2008/112); [FF **2004** 5593](https://fedlex.data.admin.ch/eli/fga/2004/1084)).
-[^art_355e-2]: *Supplementary Information Request at the National Entry* (Supplément d’information requis à l’entrée nationale).
+[^art_355e-2]: Nouvelle teneur selon l’annexe 1 ch. 4 de l’AF du 18 déc. 2020 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des bases légales concernant l’établissement, le fonctionnement et l’utilisation du système d’information Schengen (SIS), en vigueur depuis le 22 nov. 2022 ([RO **2021** 365](https://fedlex.data.admin.ch/eli/oc/2021/365); [**2022** 638](https://fedlex.data.admin.ch/eli/oc/2022/638); [FF **2020** 3361](https://fedlex.data.admin.ch/eli/fga/2020/794)).
 
 ##### Art. 355*f*et 355*g*[^art_355fet-1]
 
-[^art_355fet-1]: Introduits par le ch. 4 de la LF du 19 mars 2010 portant mise en œuvre de la décision-cadre 2008/977/JAI relative à la protection des données à caractère personnel traitées dans le cadre de la coopération policière et judiciaire en matière pénale ([RO **2010** 3387](https://fedlex.data.admin.ch/eli/oc/2010/464)3418; [FF **2009** 6091](https://fedlex.data.admin.ch/eli/fga/2009/1207)). Abrogés par le ch. II 2 de la LF du 28 sept. 2018 mettant en œuvre la directive (UE) 2016/680 relative à la protection des personnes physiques à l’égard du traitement des données à caractère personnel à des fins de prévention et de détection des infractions pénales, d’enquêtes et de poursuites en la matière ou d’exécution de sanctions pénales, avec effet au 1<sup>er</sup> mars 2019 ([RO **2019** 625](https://fedlex.data.admin.ch/eli/oc/2019/111); [FF **2017** 6565](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
+[^art_355fet-1]: Introduits par le ch. 4 de la LF du 19 mars 2010 portant mise en œuvre de la décision-cadre 2008/977/JAI relative à la protection des données à caractère personnel traitées dans le cadre de la coopération policière et judiciaire en matière pénale ([RO **2010** 3387](https://fedlex.data.admin.ch/eli/oc/2010/464), 3418; [FF **2009** 6091](https://fedlex.data.admin.ch/eli/fga/2009/1207)). Abrogés par le ch. II 2 de la LF du 28 sept. 2018 mettant en œuvre la directive (UE) 2016/680 relative à la protection des personnes physiques à l’égard du traitement des données à caractère personnel à des fins de prévention et de détection des infractions pénales, d’enquêtes et de poursuites en la matière ou d’exécution de sanctions pénales, avec effet au 1<sup>er</sup> mars 2019 ([RO **2019** 625](https://fedlex.data.admin.ch/eli/oc/2019/111); [FF **2017** 6565](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
 ##### Art. 356 à 361[^art_356-1]
 
@@ -5610,7 +5613,7 @@ Lorsqu’une autorité d’instruction constate que des objets pornographiques (
 - v.[^art_365-22] déterminer le risque pour la sécurité dans le cadre de la vérification des antécédents visée à l’art. 108*b* de la loi fédérale du 21 décembre 1948 sur l’aviation (LA)[^art_365-23].
 
 [^art_365-1]: Nouvelle teneur selon l’annexe ch. 14 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)).
-[^art_365-2]: [RS **1** 113; [RO **1949** 225](https://fedlex.data.admin.ch/eli/oc/1949/221_225_225), [**1987** 1665](https://fedlex.data.admin.ch/eli/oc/1987/1665_1665_1665), [**1988** 332](https://fedlex.data.admin.ch/eli/oc/1988/332_332_332), [**1990** 1587](https://fedlex.data.admin.ch/eli/oc/1990/1587_1587_1587)art. 3 al. 2, [**1991** 362](https://fedlex.data.admin.ch/eli/oc/1991/362_362_362)ch. II 11 [1034](https://fedlex.data.admin.ch/eli/oc/1991/1034_1034_1034)ch. III, [**1995** 146](https://fedlex.data.admin.ch/eli/oc/1995/146_146_146), [**1999** 1111](https://fedlex.data.admin.ch/eli/oc/1999/148)[2253](https://fedlex.data.admin.ch/eli/oc/1999/356)[2262](https://fedlex.data.admin.ch/eli/oc/1999/358)annexe ch. 1, [**2000** 1891](https://fedlex.data.admin.ch/eli/oc/2000/293)ch. IV 2, [**2002** 685](https://fedlex.data.admin.ch/eli/oc/2002/139)ch. I 1 [701](https://fedlex.data.admin.ch/eli/oc/2002/140)ch. I 1 [3988](https://fedlex.data.admin.ch/eli/oc/2002/639)annexe ch. 3, [**2003** 4557](https://fedlex.data.admin.ch/eli/oc/2003/674)annexe ch. II 2, [**2004** 1633](https://fedlex.data.admin.ch/eli/oc/2004/200)ch. I 1 [4655](https://fedlex.data.admin.ch/eli/oc/2004/715)ch. I 1, [**2005** 5685](https://fedlex.data.admin.ch/eli/oc/2005/782)annexe ch. 2, [**2006** 979](https://fedlex.data.admin.ch/eli/oc/2006/178)art. 2 ch. 1 [1931](https://fedlex.data.admin.ch/eli/oc/2006/301)art. 18 ch. 1 [2197](https://fedlex.data.admin.ch/eli/oc/2006/352)annexe ch. 3 [3459](https://fedlex.data.admin.ch/eli/oc/2006/549)annexe ch. 1 [4745](https://fedlex.data.admin.ch/eli/oc/2006/727)annexe ch. 1, [**2007** 359](https://fedlex.data.admin.ch/eli/oc/2007/71)annexe ch. 1. [RO **2007** 5437](https://fedlex.data.admin.ch/eli/oc/2007/758)annexe ch. I]. Voir actuellement la LF du 16 déc. 2005 sur les étrangers ([RS **142.20**](https://fedlex.data.admin.ch/eli/cc/2007/758)).
+[^art_365-2]: [RS **1** 113; [RO **1949** 225](https://fedlex.data.admin.ch/eli/oc/1949/221_225_225); [**1987** 1665](https://fedlex.data.admin.ch/eli/oc/1987/1665_1665_1665); [**1988** 332](https://fedlex.data.admin.ch/eli/oc/1988/332_332_332); [**1990** 1587](https://fedlex.data.admin.ch/eli/oc/1990/1587_1587_1587)art. 3 al. 2, [**1991** 362](https://fedlex.data.admin.ch/eli/oc/1991/362_362_362)ch. II 11 [1034](https://fedlex.data.admin.ch/eli/oc/1991/1034_1034_1034)ch. III, [**1995** 146](https://fedlex.data.admin.ch/eli/oc/1995/146_146_146); [**1999** 1111](https://fedlex.data.admin.ch/eli/oc/1999/148), [2253](https://fedlex.data.admin.ch/eli/oc/1999/356), [2262](https://fedlex.data.admin.ch/eli/oc/1999/358)annexe ch. 1, [**2000** 1891](https://fedlex.data.admin.ch/eli/oc/2000/293)ch. IV 2, [**2002** 685](https://fedlex.data.admin.ch/eli/oc/2002/139)ch. I 1 [701](https://fedlex.data.admin.ch/eli/oc/2002/140)ch. I 1 [3988](https://fedlex.data.admin.ch/eli/oc/2002/639)annexe ch. 3, [**2003** 4557](https://fedlex.data.admin.ch/eli/oc/2003/674)annexe ch. II 2, [**2004** 1633](https://fedlex.data.admin.ch/eli/oc/2004/200)ch. I 1 [4655](https://fedlex.data.admin.ch/eli/oc/2004/715)ch. I 1, [**2005** 5685](https://fedlex.data.admin.ch/eli/oc/2005/782)annexe ch. 2, [**2006** 979](https://fedlex.data.admin.ch/eli/oc/2006/178)art. 2 ch. 1 [1931](https://fedlex.data.admin.ch/eli/oc/2006/301)art. 18 ch. 1 [2197](https://fedlex.data.admin.ch/eli/oc/2006/352)annexe ch. 3 [3459](https://fedlex.data.admin.ch/eli/oc/2006/549)annexe ch. 1 [4745](https://fedlex.data.admin.ch/eli/oc/2006/727)annexe ch. 1, [**2007** 359](https://fedlex.data.admin.ch/eli/oc/2007/71)annexe ch. 1. [RO **2007** 5437](https://fedlex.data.admin.ch/eli/oc/2007/758)annexe ch. I]. Voir actuellement la LF du 16 déc. 2005 sur les étrangers ([RS **142.20**](https://fedlex.data.admin.ch/eli/cc/2007/758)).
 [^art_365-3]: [RS **142.31**](https://fedlex.data.admin.ch/eli/cc/1999/358)
 [^art_365-4]: [RS **741.01**](https://fedlex.data.admin.ch/eli/cc/1959/679_705_685)
 [^art_365-5]: [RS **431.01**](https://fedlex.data.admin.ch/eli/cc/1993/2080_2080_2080)
@@ -5750,13 +5753,13 @@ Lorsqu’une autorité d’instruction constate que des objets pornographiques (
 [^art_367-14]: Introduite par l’annexe ch. II 5 de la LF du 25 sept. 2017 sur le renseignement, en vigueur depuis le 1<sup>er</sup> sept. 2017 ([RO **2017** 4095](https://fedlex.data.admin.ch/eli/oc/2017/494); [FF **2014** 2029](https://fedlex.data.admin.ch/eli/fga/2014/407)).
 [^art_367-15]: Introduite par le ch. I 6 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1<sup>er</sup> janv. 2022 ([RO **2021** 565](https://fedlex.data.admin.ch/eli/oc/2021/565), [672](https://fedlex.data.admin.ch/eli/oc/2021/672); [FF **2019** 4541](https://fedlex.data.admin.ch/eli/fga/2019/1718)).
 [^art_367-16]: [RS **748.0**](https://fedlex.data.admin.ch/eli/cc/1950/471_491_479)
-[^art_367-17]: Nouvelle expression selon l’annexe ch. 2 de la LF du 18 mars 2016, en vigueur depuis le 1<sup>er</sup> janv. 2018 ([RO **2016** 4277](https://fedlex.data.admin.ch/eli/oc/2016/714), [**2017** 2297](https://fedlex.data.admin.ch/eli/oc/2017/215); [FF **2014** 6693](https://fedlex.data.admin.ch/eli/fga/2014/1566)).
+[^art_367-17]: Nouvelle expression selon l’annexe ch. 2 de la LF du 18 mars 2016, en vigueur depuis le 1<sup>er</sup> janv. 2018 ([RO **2016** 4277](https://fedlex.data.admin.ch/eli/oc/2016/714); [**2017** 2297](https://fedlex.data.admin.ch/eli/oc/2017/215); [FF **2014** 6693](https://fedlex.data.admin.ch/eli/fga/2014/1566)).
 [^art_367-18]: [RS **510.10**](https://fedlex.data.admin.ch/eli/cc/1995/4093_4093_4093)
 [^art_367-19]: Nouvelle teneur selon l’annexe ch. II 5 de la LF du 25 sept. 2017 sur le renseignement, en vigueur depuis le 1<sup>er</sup> sept. 2017 ([RO **2017** 4095](https://fedlex.data.admin.ch/eli/oc/2017/494); [FF **2014** 2029](https://fedlex.data.admin.ch/eli/fga/2014/407)).
 [^art_367-20]: Introduit par l’annexe ch. 1 de la LF du 3 oct. 2008 sur les systèmes d’information de l’armée ([RO **2009** 6617](https://fedlex.data.admin.ch/eli/oc/2009/823); [FF **2008** 2841](https://fedlex.data.admin.ch/eli/fga/2008/701)). Nouvelle teneur selon l’annexe ch. 2 de la LF du 19 mars 2010, en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2010** 6015](https://fedlex.data.admin.ch/eli/oc/2010/869), [**2011** 487](https://fedlex.data.admin.ch/eli/oc/2011/66); [FF **2009** 5331](https://fedlex.data.admin.ch/eli/fga/2009/1057)).
 [^art_367-21]: Introduit par le ch. I 1 de la LF du 20 mars 2015 (Mise en œuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le 1<sup>er</sup> oct. 2016 ([RO **2016** 2329](https://fedlex.data.admin.ch/eli/oc/2016/380); [FF **2013** 5373](https://fedlex.data.admin.ch/eli/fga/2013/1078)).
-[^art_367-22]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 18 mars 2016, en vigueur depuis le 1<sup>er</sup> janv. 2018 ([RO **2016** 4277](https://fedlex.data.admin.ch/eli/oc/2016/714), [**2017** 2297](https://fedlex.data.admin.ch/eli/oc/2017/215); [FF **2014** 6693](https://fedlex.data.admin.ch/eli/fga/2014/1566)).
-[^art_367-23]: Anciennement al. 2<sup>ter</sup>. Introduit par l’annexe ch. 1 de la LF du 3 oct. 2008 sur les systèmes d’information de l’armée ([RO **2009** 6617](https://fedlex.data.admin.ch/eli/oc/2009/823); [FF **2008** 2841](https://fedlex.data.admin.ch/eli/fga/2008/701)). Nouvelle teneur selon l’annexe ch. 2 de la LF du 19 mars 2010, en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2010** 6015](https://fedlex.data.admin.ch/eli/oc/2010/869), [**2011** 487](https://fedlex.data.admin.ch/eli/oc/2011/66); [FF **2009** 5331](https://fedlex.data.admin.ch/eli/fga/2009/1057)).
+[^art_367-22]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 18 mars 2016, en vigueur depuis le 1<sup>er</sup> janv. 2018 ([RO **2016** 4277](https://fedlex.data.admin.ch/eli/oc/2016/714); [**2017** 2297](https://fedlex.data.admin.ch/eli/oc/2017/215); [FF **2014** 6693](https://fedlex.data.admin.ch/eli/fga/2014/1566)).
+[^art_367-23]: Anciennement al. 2<sup>ter</sup>. Introduit par l’annexe ch. 1 de la LF du 3 oct. 2008 sur les systèmes d’information de l’armée ([RO **2009** 6617](https://fedlex.data.admin.ch/eli/oc/2009/823); [FF **2008** 2841](https://fedlex.data.admin.ch/eli/fga/2008/701)). Nouvelle teneur selon l’annexe ch. 2 de la LF du 19 mars 2010, en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2010** 6015](https://fedlex.data.admin.ch/eli/oc/2010/869); [**2011** 487](https://fedlex.data.admin.ch/eli/oc/2011/66); [FF **2009** 5331](https://fedlex.data.admin.ch/eli/fga/2009/1057)).
 [^art_367-24]: Introduit par l’annexe ch. 2 de la LF du 19 mars 2010 ([RO **2010** 6015](https://fedlex.data.admin.ch/eli/oc/2010/869); [FF **2009** 5331](https://fedlex.data.admin.ch/eli/fga/2009/1057)). Nouvelle teneur selon le ch. I 1 de la LF du 20 mars 2015 (Mise en œuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le 1<sup>er</sup> oct. 2016 ([RO **2016** 2329](https://fedlex.data.admin.ch/eli/oc/2016/380); [FF **2013** 5373](https://fedlex.data.admin.ch/eli/fga/2013/1078)).
 [^art_367-25]: Introduit par le ch. I 1 de la LF du 20 mars 2015 (Mise en œuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le 1<sup>er</sup> oct. 2016 ([RO **2016** 2329](https://fedlex.data.admin.ch/eli/oc/2016/380); [FF **2013** 5373](https://fedlex.data.admin.ch/eli/fga/2013/1078)).
 [^art_367-26]: Anciennement al. 2<sup>sexies</sup>. Introduit par les art. 34 ch. 1 et 36 de la LF du 17 juin 2011 sur l’encouragement du sport et de l’activité physique, en vigueur depuis le 1<sup>er</sup> oct. 2012 ([RO **2012** 3953](https://fedlex.data.admin.ch/eli/oc/2012/460); [FF **2009** 7401](https://fedlex.data.admin.ch/eli/fga/2009/1425)).
@@ -5942,7 +5945,7 @@ Une fois passée en force, toute décision rendue en vertu des législations pé
 
 <sup>4</sup> Les dispositions de la loi fédérale du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées[^art_374-2] sont réservées.[^art_374-3]
 
-[^art_374-1]: Nouvelle teneur selon le ch. II 2 de la L du 17 mars 2017 (Création d’une cour d’appel au TPF), en vigueur depuis le 1<sup>er</sup> janv. 2019 ([RO **2017** 5769](https://fedlex.data.admin.ch/eli/oc/2017/624); [FF **2013** 6375](https://fedlex.data.admin.ch/eli/fga/2013/1333), [**2016** 5983](https://fedlex.data.admin.ch/eli/fga/2016/1190)).
+[^art_374-1]: Nouvelle teneur selon le ch. II 2 de la L du 17 mars 2017 (Création d’une cour d’appel au TPF), en vigueur depuis le 1<sup>er</sup> janv. 2019 ([RO **2017** 5769](https://fedlex.data.admin.ch/eli/oc/2017/624); [FF **2013** 6375](https://fedlex.data.admin.ch/eli/fga/2013/1333); [**2016** 5983](https://fedlex.data.admin.ch/eli/fga/2016/1190)).
 [^art_374-2]: [RS **312.4**](https://fedlex.data.admin.ch/eli/cc/2004/468)
 [^art_374-3]: Introduit par l’annexe ch. 1 de la LF du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées, en vigueur depuis le 1<sup>er</sup> août 2004 ([RO **2004** 3503](https://fedlex.data.admin.ch/eli/oc/2004/468); [FF **2002** 423](https://fedlex.data.admin.ch/eli/fga/2002/69)).
 
@@ -6017,7 +6020,7 @@ Une fois passée en force, toute décision rendue en vertu des législations pé
 
 [^art_380-1]: Nouvelle teneur selon le ch. I 1 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1<sup>er</sup> janv. 2018 ([RO **2016** 1249](https://fedlex.data.admin.ch/eli/oc/2016/249); [FF **2012** 4385](https://fedlex.data.admin.ch/eli/fga/2012/670)).
 
-### Titre 7*a***[^titre_7a_responsabilité_en_cas_de_levée_-1]** Responsabilité en cas de levée de l’internement à vie
+### Titre 7*a*[^titre_7a_responsabilité_en_cas_de_levée_-1] Responsabilité en cas de levée de l’internement à vie
 
 [^titre_7a_responsabilité_en_cas_de_levée_-1]: Introduit par le ch. I de la LF du 21 déc. 2007 (Internement à vie des délinquants extrêmement dangereux), en vigueur depuis le 1<sup>er</sup> août 2008 ([RO **2008** 2961](https://fedlex.data.admin.ch/eli/oc/2008/413); [FF **2006** 869](https://fedlex.data.admin.ch/eli/fga/2006/104)).
 
@@ -6045,7 +6048,7 @@ Pour les jugements rendus en vertu du présent code ou d’une autre loi fédér
 - a.[^art_381-1] par l’Assemblée fédérale, dans les causes jugées par la Cour des affaires pénales ou la Cour d’appel du Tribunal pénal fédéral ou par une autorité administrative fédérale;
 - b. par l’autorité compétente du canton, dans les causes jugées par les autorités cantonales.
 
-[^art_381-1]: Nouvelle teneur selon le ch. II 2 de la L du 17 mars 2017 (Création d’une cour d’appel au TPF), en vigueur depuis le 1<sup>er</sup> janv. 2019 ([RO **2017** 5769](https://fedlex.data.admin.ch/eli/oc/2017/624); [FF **2013** 6375](https://fedlex.data.admin.ch/eli/fga/2013/1333), [**2016** 5983](https://fedlex.data.admin.ch/eli/fga/2016/1190)).
+[^art_381-1]: Nouvelle teneur selon le ch. II 2 de la L du 17 mars 2017 (Création d’une cour d’appel au TPF), en vigueur depuis le 1<sup>er</sup> janv. 2019 ([RO **2017** 5769](https://fedlex.data.admin.ch/eli/oc/2017/624); [FF **2013** 6375](https://fedlex.data.admin.ch/eli/fga/2013/1333); [**2016** 5983](https://fedlex.data.admin.ch/eli/fga/2016/1190)).
 
 ##### Recours en grâce
 
@@ -6166,11 +6169,11 @@ Les cantons communiquent à la Confédération les lois d’application du prés
 
 Le présent code entre en vigueur le 1<sup>er</sup> janvier 1942.
 
-## Dispositions finales de la modification du 18 mars 1971**[^dispositions_finales_de_la_modification_-1]**
+## Dispositions finales de la modification du 18 mars 1971[^dispositions_finales_de_la_modification_-1]
 
-[^dispositions_finales_de_la_modification_-1]: LF du 18 mars 1971, en vigueur depuis le 1<sup>er</sup> juil. 1971 ([RO **1971** 777](https://fedlex.data.admin.ch/eli/oc/1971/777_777_777); [FF **1965** I 569](https://fedlex.data.admin.ch/eli/fga/1965/1_561_569_474)) et, pour les art. 49 ch. 4 al. 2, 82 à 99, 370, 372, 373, 379 ch. 1 al. 2, 385 et 391, depuis le 1<sup>er</sup> janv. 1974 ([RO **1973** 1840](https://fedlex.data.admin.ch/eli/oc/1973/1840_1840_1840)). Abrogées par le ch. IV de la LF du 13 déc. 2002, avec effet au 1<sup>er</sup> janv. 2007 ([RO **2006** 3459](https://fedlex.data.admin.ch/eli/oc/2006/549)3535; FF **1999** 1787).
+[^dispositions_finales_de_la_modification_-1]: LF du 18 mars 1971, en vigueur depuis le 1<sup>er</sup> juil. 1971 ([RO **1971** 777](https://fedlex.data.admin.ch/eli/oc/1971/777_777_777); [FF **1965** I 569](https://fedlex.data.admin.ch/eli/fga/1965/1_561_569_474)) et, pour les art. 49 ch. 4 al. 2, 82 à 99, 370, 372, 373, 379 ch. 1 al. 2, 385 et 391, depuis le 1<sup>er</sup> janv. 1974 ([RO **1973** 1840](https://fedlex.data.admin.ch/eli/oc/1973/1840_1840_1840)). Abrogées par le ch. IV de la LF du 13 déc. 2002, avec effet au 1<sup>er</sup> janv. 2007 ([RO **2006** 3459](https://fedlex.data.admin.ch/eli/oc/2006/549), 3535; FF **1999** 1787).
 
-## Dispositions finales de la modification du 13 décembre 2002**[^dispositions_finales_de_la_modification_-2]**
+## Dispositions finales de la modification du 13 décembre 2002[^dispositions_finales_de_la_modification_-2]
 
 [^dispositions_finales_de_la_modification_-2]: [RO **2006** 3459](https://fedlex.data.admin.ch/eli/oc/2006/549); FF **1999** 1787
 
@@ -6182,7 +6185,7 @@ Le présent code entre en vigueur le 1<sup>er</sup> janvier 1942.
 
 <sup>3</sup> Les dispositions du nouveau droit relatives à l’exécution des peines privatives de liberté (art. 74 à 85, 91 et 92), à l’assistance de probation, aux règles de conduite et à l’assistance sociale facultative (art. 93 à 96) s’appliquent aussi aux auteurs condamnés en vertu de l’ancien droit.
 
-2.*[^dispositions_finales_de_la_modification_-7]* Prononcé et exécution des mesures
+2.[^dispositions_finales_de_la_modification_-7] Prononcé et exécution des mesures
 
 <sup>1</sup> Les dispositions du nouveau droit relatives aux mesures (art. 56 à 65) et à leur exécution (art. 90) s’appliquent aussi aux auteurs d’actes commis ou jugés avant leur entrée en vigueur. Cependant:
 
@@ -6207,7 +6210,7 @@ Le présent code entre en vigueur le 1<sup>er</sup> janvier 1942.
 
 Les cantons doivent créer des établissements pour l’exécution des mesures visées aux art. 59, al. 3, et 64, al. 3, dans les dix ans qui suivent l’entrée en vigueur des présentes modifications.
 
-## Disposition transitoire de la modification du 12 décembre 2014**[^disposition_transitoire_de_la_modificati-1]**
+## Disposition transitoire de la modification du 12 décembre 2014[^disposition_transitoire_de_la_modificati-1]
 
 [^dispositions_finales_de_la_modification_-3]: [RO **1971** 777](https://fedlex.data.admin.ch/eli/oc/1971/777_777_777)
 [^dispositions_finales_de_la_modification_-4]: RS **3** 193
@@ -6226,9 +6229,9 @@ L’art. 305<sup>bis</sup> ne s’applique pas aux délits fiscaux qualifiés vi
 
 Le droit à l’information prévu à l’art. 92*a* s’applique aussi à l’exécution ordonnée en vertu de l’ancien droit.[^disposition_transitoire_de_la_modificati-2]
 
-## Disposition transitoire de la modification du 19 juin 2015**[^disposition_transitoire_de_la_modificati-3]**
+## Disposition transitoire de la modification du 19 juin 2015[^disposition_transitoire_de_la_modificati-3]
 
-[^disposition_transitoire_de_la_modificati-2]: [RO **2015** 1623](https://fedlex.data.admin.ch/eli/oc/2015/321); [FF **2014** 863](https://fedlex.data.admin.ch/eli/fga/2014/136)[885](https://fedlex.data.admin.ch/eli/fga/2014/138)
+[^disposition_transitoire_de_la_modificati-2]: [RO **2015** 1623](https://fedlex.data.admin.ch/eli/oc/2015/321); [FF **2014** 863](https://fedlex.data.admin.ch/eli/fga/2014/136), [885](https://fedlex.data.admin.ch/eli/fga/2014/138)
 [^disposition_transitoire_de_la_modificati-3]: [RO **2016** 1249](https://fedlex.data.admin.ch/eli/oc/2016/249); [FF **2012** 4385](https://fedlex.data.admin.ch/eli/fga/2012/670)
 
 Il ne peut y avoir de sursis à l’exécution d’une peine (art. 42, al. 1) qu’en cas de circonstances particulièrement favorables si, durant les cinq ans qui précèdent l’infraction, l’auteur a été condamné à une peine pécuniaire de plus de 180 jours-amende en vertu de l’ancien droit.

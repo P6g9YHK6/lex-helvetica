@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Cudesch penal svizzer dals 21 da december 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20220601/rm"
-version_date: "2022-06-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20221122/rm"
+version_date: "2022-11-22"
 type: "Lescha federala"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Confederaziun, numnadamain en la correspundenza cun persunas da lingua rumantscha. La translaziun d’in decret federal serva a l’infurmaziun, n’ha dentant nagina validitad legala.
 
-dals 21 da december 1937 (versiun dal 1. da zercladur 2022)
+dals 21 da december 1937 (versiun dal 22 da november 2022)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -5497,7 +5497,7 @@ La Confederaziun po conceder ad INTERPOL agids finanzials ed indemnisaziuns.
 
 ###### Art. 355*a*[^art_355a-1]
 
-<sup>1</sup> L’Uffizi federal da polizia (fedpol) ed il Servetsch d’infurmaziun da la Confederaziun (SIC) pon dar vinavant a l’Uffizi europeic da polizia (Europol) datas da persunas, inclusiv datas da persunas ch’èn spezialmain degnas da vegnir protegidas e profils da la persunalitad.[^art_355a-2]
+<sup>1</sup> Il fedpol ed il Servetsch d’infurmaziun da la Confederaziun (SIC) pon dar vinavant a l’Uffizi europeic da polizia (Europol) datas da persunas, inclusiv datas da persunas ch’èn spezialmain degnas da vegnir protegidas e profils da la persunalitad.[^art_355a-2]
 
 <sup>2</sup> Per dar vinavant questas datas valan en spezial las premissas tenor ils artitgels 3 e 10–13 da la Cunvegna dals 24 da settember 2004[^art_355a-3] tranter la Confederaziun svizra e l’Uffizi europeic da polizia.
 
@@ -5506,7 +5506,7 @@ La Confederaziun po conceder ad INTERPOL agids finanzials ed indemnisaziuns.
 <sup>4</sup> Il barat da datas da persunas cun Europol ha il medem status sco il barat cun in’autoritad cumpetenta d’in stadi da Schengen (art. 349*b*).[^art_355a-4]
 
 [^art_355a-1]: Integrà tras l’art. 2 dal COF dals 7 d’oct. 2005 davart l’approvaziun e la realisaziun da la Cunvegna tranter la Svizra ed Europol, en vigur dapi il 1. d’avr. 2006 ([AS **2006** 1017](https://fedlex.data.admin.ch/eli/oc/2006/180); [BBl **2005** 983](https://fedlex.data.admin.ch/eli/fga/2005/131)).
-[^art_355a-2]: Versiun tenor la cifra I 3 da l’O dals 4 da dec. 2009 davart l’adattaziun da disposiziuns legalas pervia da la creaziun dal Servetsch d’infurmaziun da la Confederaziun, en vigur dapi il 1. da schan. 2010 ([AS **2009** 6921](https://fedlex.data.admin.ch/eli/oc/2009/846)).
+[^art_355a-2]: Versiun tenor la cifra 4 da l’agiunta 1 dal COF dals 18 da dec. 2020 davart l’approvaziun e la realisaziun dals barats da notas tranter la Svizra e la UE concernent la surpigliada da las basas giuridicas davart l’instituziun, il manaschi e l’utilisaziun dal sistem d’infurmaziun da Schengen (SIS), en vigur dapi ils 22 da nov. 2022 (AS **202****1** 365; **2022** 638; [BBl **2020** 3465](https://fedlex.data.admin.ch/eli/fga/2020/794)).
 [^art_355a-3]: [SR **0.362.2**](https://fedlex.data.admin.ch/eli/cc/2006/181)
 [^art_355a-4]: Integrà tras la cifra II 2 da la LF dals 28 da sett. 2018 davart la realisaziun da la directiva (UE) 2016/680 concernent la protecziun da persunas natiralas en connex cun l’elavuraziun da datas persunalas per la prevenziun, l’investigaziun, la scuvrida u la persecuziun da malfatgs u per l’execuziun penala, en vigur dapi il 1. da mars 2019 ([AS **2019** 625](https://fedlex.data.admin.ch/eli/oc/2019/111); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
@@ -5542,12 +5542,12 @@ Ils organs da polizia da la Confederaziun e dals chantuns exequeschan las dispos
 
 ##### Art. 355*e*[^art_355e-1]
 
-<sup>1</sup> L’Uffizi federal da polizia maina in post central (biro SIRENE[^art_355e-2]) ch’è cumpetent per il N-SIS.
+<sup>1</sup> Il fedpol maina il post central per il barat d’infurmaziuns supplementaras cun ils stadis da Schengen (biro SIRENE).[^art_355e-2]
 
 <sup>2</sup> Il biro SIRENE è in post da consultaziun e da coordinaziun per il barat d’infurmaziuns en connex cun las publicaziuns en il SIS. El examinescha l’admissibladad formala da las publicaziuns naziunalas ed estras en il SIS.
 
 [^art_355e-1]: Integrà tras l’art. 3 cifra 4 dal COF dals 17 da dec. 2004 davart l’approvaziun e la realisaziun da las cunvegnas bilateralas tranter la Svizra e la UE per l’associaziun a la reglamentaziun da Schengen e da Dublin, en vigur dapi il 1. da zer. 2008 ([AS **2008** 447](https://fedlex.data.admin.ch/eli/oc/2008/112)[2179](https://fedlex.data.admin.ch/eli/oc/2008/318)[2227](https://fedlex.data.admin.ch/eli/oc/2008/324); [BBl **2004** 5965](https://fedlex.data.admin.ch/eli/fga/2004/1084)).
-[^art_355e-2]: Supplementary Information REquest at the National Entry (dumondas d’infurmaziuns supplementaras tar il post d’entrada naziunal).
+[^art_355e-2]: Versiun tenor la cifra 4 da l’agiunta 1 dal COF dals 18 da dec. 2020 davart l’approvaziun e la realisaziun dals barats da notas tranter la Svizra e la UE concernent la surpigliada da las basas giuridicas davart l’instituziun, il manaschi e l’utilisaziun dal sistem d’infurmaziun da Schengen (SIS), en vigur dapi ils 22 da nov. 2022 ([AS **2021** 365](https://fedlex.data.admin.ch/eli/oc/2021/365); [2022](https://fedlex.data.admin.ch/eli/oc/2021/2022)[638](https://fedlex.data.admin.ch/eli/oc/2021/638); [BBl **2020** 3465](https://fedlex.data.admin.ch/eli/fga/2020/794)).
 
 ##### Art. 355*f* e 355*g*[^art_355f-1]
 
@@ -5555,7 +5555,7 @@ Ils organs da polizia da la Confederaziun e dals chantuns exequeschan las dispos
 
 ##### Art. 356–361[^art_356-1]
 
-[^art_356-1]: Abolì tras la cifra II 8 da l’agiunta 1 dal Cudesch da procedura penala dals 5 d’oct. 2007, cun effect dapi il 1. da schan. 2011 ([AS **2010** 1881](https://fedlex.data.admin.ch/eli/oc/2010/267); [BBl **2006** 1085](https://fedlex.data.admin.ch/eli/fga/2006/124)).
+[^art_356-1]: Abolì tras la cifra II 8 da l’agiunta 1 dal Cudesch da procedura penala dals 5 d’oct. 2007, cun effect dapi il 1. da schan. 2011 ([AS **2010** 1881](https://fedlex.data.admin.ch/eli/oc/2010/267); BBl **20****06** 1085).
 
 #### 6. Communicaziun en cas da pornografia
 
@@ -5621,7 +5621,7 @@ Sch’ina autoritad d’inquisiziun constatescha che objects pornografics (art. 
 [^art_365-11]: Integrà tras la cifra 1 da l’agiunta da la LF dals 3 d’oct. 2008 davart ils sistems d’infurmaziun da l’armada, en vigur dapi il 1. da schan. 2010 ([AS **2009** 6617](https://fedlex.data.admin.ch/eli/oc/2009/823); [BBl **2008** 3213](https://fedlex.data.admin.ch/eli/fga/2008/701)).
 [^art_365-12]: Integrà tras la cifra 1 da l’agiunta da la LF dals 3 d’oct. 2008 davart ils sistems d’infurmaziun da l’armada, en vigur dapi il 1. da schan. 2010 ([AS **2009** 6617](https://fedlex.data.admin.ch/eli/oc/2009/823); [BBl **2008** 3213](https://fedlex.data.admin.ch/eli/fga/2008/701)).
 [^art_365-13]: Integrà tras la cifra 1 da l’agiunta da la LF dals 3 d’oct. 2008 davart ils sistems d’infurmaziun da l’armada, en vigur dapi il 1. da schan. 2010 ([AS **2009** 6617](https://fedlex.data.admin.ch/eli/oc/2009/823); [BBl **2008** 3213](https://fedlex.data.admin.ch/eli/fga/2008/701)).
-[^art_365-14]: [SR **520.1**](https://fedlex.data.admin.ch/eli/cc/2020/887)
+[^art_365-14]: SR **520****.****1**
 [^art_365-15]: Integrà tras la cifra II 5 da l’agiunta da la LF dals 25 da sett. 2015 davart il servetsch d’infurmaziun, en vigur dapi il 1. da sett. 2017 ([AS **2017** 4095](https://fedlex.data.admin.ch/eli/oc/2017/494); [BBl **2014** 2105](https://fedlex.data.admin.ch/eli/fga/2014/407)).
 [^art_365-16]: [SR **121**](https://fedlex.data.admin.ch/eli/cc/2017/494)
 [^art_365-17]: Integrà tras la cifra II 5 da l’agiunta da la LF dals 25 da sett. 2015 davart il servetsch d’infurmaziun, en vigur dapi il 1. da sett. 2017 ([AS **2017** 4095](https://fedlex.data.admin.ch/eli/oc/2017/494); [BBl **2014** 2105](https://fedlex.data.admin.ch/eli/fga/2014/407)).
@@ -5656,7 +5656,7 @@ Sch’ina autoritad d’inquisiziun constatescha che objects pornografics (art. 
 <sup>4</sup> En il register èn er inscrittas persunas, cunter las qualas èn pendentas proceduras penalas pervia da crims e pervia da delicts en Svizra.[^art_366-4]
 
 [^art_366-1]: [SR **311.1**](https://fedlex.data.admin.ch/eli/cc/2006/551)
-[^art_366-2]: Integrà tras lʼart. 44 cifra 1 dal Dretg penal per giuvenils dals 20 da zer. 2003 ([AS **2006** 3545](https://fedlex.data.admin.ch/eli/oc/2006/551); BBl **1999** 1979). Versiun tenor la cifra I 1 da la LF dals 13 da dec. 2013 davart il scumond dʼactivitad e davart il scumond da contact e dʼareal, en vigur dapi il 1. da schan. 2015 ([AS **2014** 2055](https://fedlex.data.admin.ch/eli/oc/2014/355); [BBl **2012** 8819](https://fedlex.data.admin.ch/eli/fga/2012/1575)).
+[^art_366-2]: Integrà tras lʼart. 44 cifra 1 dal Dretg penal per giuvenils dals 20 da zer. 2003 (AS **200****6** 3545; BBl **1999** 1979). Versiun tenor la cifra I 1 da la LF dals 13 da dec. 2013 davart il scumond dʼactivitad e davart il scumond da contact e dʼareal, en vigur dapi il 1. da schan. 2015 ([AS **2014** 2055](https://fedlex.data.admin.ch/eli/oc/2014/355); [BBl **2012** 8819](https://fedlex.data.admin.ch/eli/fga/2012/1575)).
 [^art_366-3]: Integrà tras la cifra I 1 da la LF dals 13 da dec. 2013 davart il scumond dʼactivitad e davart il scumond da contact e dʼareal, en vigur dapi il 1. da schan. 2015 ([AS **2014** 2055](https://fedlex.data.admin.ch/eli/oc/2014/355); [BBl **2012** 8819](https://fedlex.data.admin.ch/eli/fga/2012/1575)).
 [^art_366-4]: Oriundamain al. 3.
 
@@ -5750,7 +5750,7 @@ Sch’ina autoritad d’inquisiziun constatescha che objects pornografics (art. 
 [^art_367-16]: [SR **748.0**](https://fedlex.data.admin.ch/eli/cc/1950/471_491_479)
 [^art_367-17]: Expressiun tenor la cifra 2 da l’agiunta da la LF dals 18 da mars 2016, en vigur dapi il 1. da schan. 2018 ([AS **2016** 4277](https://fedlex.data.admin.ch/eli/oc/2016/714), [**2017** 2297](https://fedlex.data.admin.ch/eli/oc/2017/215); [BBl **2014** 6955](https://fedlex.data.admin.ch/eli/fga/2014/1566)).
 [^art_367-18]: [SR **510.10**](https://fedlex.data.admin.ch/eli/cc/1995/4093_4093_4093)
-[^art_367-19]: Versiun tenor la cifra II 5 da l’agiunta da la LF dals 25 da sett. 2015 davart il servetsch d’infurmaziun, en vigur dapi il 1. da sett. 2017 ([AS **2017** 4095](https://fedlex.data.admin.ch/eli/oc/2017/494); [BBl **2014** 2105](https://fedlex.data.admin.ch/eli/fga/2014/407)).
+[^art_367-19]: Versiun tenor la cifra II 5 da l’agiunta da la LF dals 25 da sett. 2015 davart il servetsch d’infurmaziun, en vigur dapi il 1. da sett. 2017 (AS **2****017** 4095; [BBl **2014** 2105](https://fedlex.data.admin.ch/eli/fga/2014/407)).
 [^art_367-20]: Integrà tras la cifra 1 da l’agiunta da la LF dals 3 d’oct. 2008 davart ils sistems d’infurmaziun da l’armada ([AS **2009** 6617](https://fedlex.data.admin.ch/eli/oc/2009/823); [BBl **2008** 3213](https://fedlex.data.admin.ch/eli/fga/2008/701)). Versiun tenor la cifra 2 da l’agiunta da la LF dals 19 da mars 2010, en vigur dapi il 1. da schan. 2013 ([AS **2010** 6015](https://fedlex.data.admin.ch/eli/oc/2010/869), [**2011** 487](https://fedlex.data.admin.ch/eli/oc/2011/66); [BBl **2009** 5917](https://fedlex.data.admin.ch/eli/fga/2009/1057)).
 [^art_367-21]: Integrà tras la cifra I 1 da la LF dals 20 da mars 2015 (realisaziun da l’art. 121 al. 3–6 Cst. davart l’expulsiun da persunas estras criminalas), en vigur dapi il 1. d’oct. 2016 ([AS **2016** 2329](https://fedlex.data.admin.ch/eli/oc/2016/380); [BBl **2013** 5975](https://fedlex.data.admin.ch/eli/fga/2013/1078)).
 [^art_367-22]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 18 da mars 2016, en vigur dapi il 1. da schan. 2018 ([AS **2016** 4277](https://fedlex.data.admin.ch/eli/oc/2016/714), [**2017** 2297](https://fedlex.data.admin.ch/eli/oc/2017/215); [BBl **2014** 6955](https://fedlex.data.admin.ch/eli/fga/2014/1566)).

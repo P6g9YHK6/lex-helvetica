@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Schweizerisches Strafgesetzbuch vom 21. Dezember 1937"
 short: "StGB"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20220601/de"
-version_date: "2022-06-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20221122/de"
+version_date: "2022-11-22"
 type: "Bundesgesetz"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -13,7 +13,7 @@ source_format: "xml"
 
 # Schweizerisches Strafgesetzbuch
 
-vom 21. Dezember 1937 (Stand am 1. Juni 2022)
+vom 21. Dezember 1937 (Stand am 22. November 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -25,7 +25,7 @@ beschliesst:
 [^preamble-2]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2011 in Kraft seit 1. Juli 2012 ([AS **2012** 2575](https://fedlex.data.admin.ch/eli/oc/2012/310); [BBl **2010** 5651](https://fedlex.data.admin.ch/eli/fga/2010/992)[5677](https://fedlex.data.admin.ch/eli/fga/2010/994)).
 [^preamble-3]: [BBl **1918** IV 1](https://fedlex.data.admin.ch/eli/fga/1918/4_1_1_1)
 
-## Erstes Buch:**[^erstes_buch_allgemeine_bestimmungen-1]** Allgemeine Bestimmungen
+## Erstes Buch:[^erstes_buch_allgemeine_bestimmungen-1] Allgemeine Bestimmungen
 
 [^erstes_buch_allgemeine_bestimmungen-1]: Fassung gemäss Ziff. I des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 ([AS **2006** 3459](https://fedlex.data.admin.ch/eli/oc/2006/549); BBl **1999** 1979).
 
@@ -414,7 +414,7 @@ Stellt eine antragsberechtigte Person gegen einen an der Tat Beteiligten Strafan
 
 ##### Erstes Kapitel: Strafen
 
-###### Erster Abschnitt: Geldstrafe und Freiheitsstrafe**[^erster_abschnitt_geldstrafe_und_freiheit-1]**
+###### Erster Abschnitt: Geldstrafe und Freiheitsstrafe[^erster_abschnitt_geldstrafe_und_freiheit-1]
 
 [^erster_abschnitt_geldstrafe_und_freiheit-1]: Fassung gemäss Ziff. I 1 des BG vom 19. Juni 2015 (Änderungen des Sanktionenrechts), in Kraft seit 1. Jan. 2018 ([AS **2016** 1249](https://fedlex.data.admin.ch/eli/oc/2016/249); [BBl **2012** 4721](https://fedlex.data.admin.ch/eli/fga/2012/670)).
 
@@ -620,7 +620,7 @@ Das Gericht rechnet die Untersuchungshaft, die der Täter während dieses oder e
 
 [^art_51-1]: Fassung des zweiten Satzes gemäss Ziff. I 1 des BG vom 19. Juni 2015 (Änderungen des Sanktionenrechts), in Kraft seit 1. Jan. 2018 ([AS **2016** 1249](https://fedlex.data.admin.ch/eli/oc/2016/249); [BBl **2012** 4721](https://fedlex.data.admin.ch/eli/fga/2012/670)).
 
-###### Vierter Abschnitt: Strafbefreiung sowie Sistierung und Einstellung des Verfahrens**[^vierter_abschnitt_strafbefreiung_sowie_s-1]**
+###### Vierter Abschnitt: Strafbefreiung sowie Sistierung und Einstellung des Verfahrens[^vierter_abschnitt_strafbefreiung_sowie_s-1]
 
 [^vierter_abschnitt_strafbefreiung_sowie_s-1]: Fassung gemäss Ziff. I 3 des BG vom 14. Dez. 2018 über die Verbesserung des Schutzes gewaltbetroffener Personen, in Kraft seit 1. Juli 2020 ([AS **2019** 2273](https://fedlex.data.admin.ch/eli/oc/2019/432); [BBl **2017** 7307](https://fedlex.data.admin.ch/eli/fga/2017/2095)).
 
@@ -2230,7 +2230,7 @@ Wer einem Kind unter 16 Jahren alkoholische Getränke oder andere Stoffe in eine
 
 [^art_136-1]: Fassung gemäss Ziff. II des BG vom 20. März 2008, in Kraft seit 1. Juli 2011 ([AS **2009** 2623](https://fedlex.data.admin.ch/eli/oc/2009/352), [**2011** 2559](https://fedlex.data.admin.ch/eli/oc/2011/361); [BBl **2006** 8573](https://fedlex.data.admin.ch/eli/fga/2006/1086)[8645](https://fedlex.data.admin.ch/eli/fga/2006/1088)).
 
-### Zweiter Titel:**[^zweiter_titel_strafbare_handlungen_gegen-1]** Strafbare Handlungen gegen das Vermögen
+### Zweiter Titel:[^zweiter_titel_strafbare_handlungen_gegen-1] Strafbare Handlungen gegen das Vermögen
 
 [^zweiter_titel_strafbare_handlungen_gegen-1]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 ([AS **1994** 2290](https://fedlex.data.admin.ch/eli/oc/1994/2290_2290_2290); [BBl **1991** II 969](https://fedlex.data.admin.ch/eli/fga/1991/2_969_933_797)).
 
@@ -2701,7 +2701,7 @@ wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
 <sup>2</sup> Diese Vorschrift gilt nicht bei qualifiziertem Diebstahl (Art. 139 Ziff. 2 und 3), bei Raub und Erpressung.
 
-### Dritter Titel: Strafbare Handlungen gegen die Ehre und den Geheim- oder Privatbereich**[^dritter_titel_strafbare_handlungen_gegen-1]**
+### Dritter Titel: Strafbare Handlungen gegen die Ehre und den Geheim- oder Privatbereich[^dritter_titel_strafbare_handlungen_gegen-1]
 
 [^dritter_titel_strafbare_handlungen_gegen-1]: Fassung gemäss Ziff. I des BG vom 20. Dez. 1968, in Kraft seit 1. Mai 1969 ([AS **1969** 319](https://fedlex.data.admin.ch/eli/oc/1969/319_327_327); [BBl **1968** I 585](https://fedlex.data.admin.ch/eli/fga/1968/1_585_609_427)).
 
@@ -3010,7 +3010,7 @@ wird mit Freiheitsstrafe nicht unter einem Jahr bestraft.
 
 Wer gegen den Willen des Berechtigten in ein Haus, in eine Wohnung, in einen abgeschlossenen Raum eines Hauses oder in einen unmittelbar zu einem Hause gehörenden umfriedeten Platz, Hof oder Garten oder in einen Werkplatz unrechtmässig eindringt oder, trotz der Aufforderung eines Berechtigten, sich zu entfernen, darin verweilt, wird, auf Antrag, mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
-### Fünfter Titel:**[^fünfter_titel_strafbare_handlungen_gegen-1]** Strafbare Handlungen gegen die sexuelle Integrität
+### Fünfter Titel:[^fünfter_titel_strafbare_handlungen_gegen-1] Strafbare Handlungen gegen die sexuelle Integrität
 
 [^fünfter_titel_strafbare_handlungen_gegen-1]: Fassung gemäss Ziff. 1 des BG vom 21. Juni 1991, in Kraft seit 1. Okt. 1992 ([AS **1992** 1670](https://fedlex.data.admin.ch/eli/oc/1992/1670_1670_1670); [BBl **1985** II 1009](https://fedlex.data.admin.ch/eli/fga/1985/2_1009_1021_901)).
 
@@ -3872,7 +3872,7 @@ wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 [^art_263-1]: Strafdrohungen neu umschrieben gemäss Ziff. II 1 des BG vom 19. Juni 2015 (Änderung des Sanktionenrechts), in Kraft seit 1. Jan. 2018 ([AS **2016** 1249](https://fedlex.data.admin.ch/eli/oc/2016/249); [BBl **2012** 4721](https://fedlex.data.admin.ch/eli/fga/2012/670)).
 [^art_263-2]: Fassung gemäss Ziff. II 1 Abs. 16 des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 ([AS **2006** 3459](https://fedlex.data.admin.ch/eli/oc/2006/549); BBl **1999** 1979).
 
-### Zwölfter Titel<sup>bis</sup>:**[^zwölfter_titelbis_völkermord_und_verbrec-1]** Völkermord und Verbrechen gegen die Menschlichkeit
+### Zwölfter Titel<sup>bis</sup>:[^zwölfter_titelbis_völkermord_und_verbrec-1] Völkermord und Verbrechen gegen die Menschlichkeit
 
 [^zwölfter_titelbis_völkermord_und_verbrec-1]: Eingefügt durch Ziff. I des BG vom 24. März 2000 ([AS **2000** 2725](https://fedlex.data.admin.ch/eli/oc/2000/454); [BBl **1999** 5327](https://fedlex.data.admin.ch/eli/fga/1999/1_5327_4911_4611)). Fassung gemäss Ziff. I 1 des BG vom 18. Juni 2010 über die Änderung von Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, in Kraft seit 1. Jan. 2011 ([AS **2010** 4963](https://fedlex.data.admin.ch/eli/oc/2010/704); [BBl **2008** 3863](https://fedlex.data.admin.ch/eli/fga/2008/807)).
 
@@ -3931,7 +3931,7 @@ Mit lebenslänglicher Freiheitsstrafe oder mit Freiheitsstrafe nicht unter zehn 
 
 <sup>3</sup> In weniger schweren Fällen nach Absatz 1 Buchstaben c–j kann auf Freiheitsstrafe nicht unter einem Jahr erkannt werden.
 
-### Zwölfter Titel<sup>ter</sup>:**[^zwölfter_titelter_kriegsverbrechen-1]** Kriegsverbrechen
+### Zwölfter Titel<sup>ter</sup>:[^zwölfter_titelter_kriegsverbrechen-1] Kriegsverbrechen
 
 [^zwölfter_titelter_kriegsverbrechen-1]: Eingefügt durch Ziff. I 1 des BG vom 18. Juni 2010 über die Änderung von Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, in Kraft seit 1. Jan. 2011 ([AS **2010** 4963](https://fedlex.data.admin.ch/eli/oc/2010/704); [BBl **2008** 3863](https://fedlex.data.admin.ch/eli/fga/2008/807)).
 
@@ -4058,7 +4058,7 @@ Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer:
 
 Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer im Zusammenhang mit einem bewaffneten Konflikt auf andere Weise als nach den Artikeln 264*c*–264*i* eine Vorschrift des humanitären Völkerrechts verletzt, deren Verletzung durch das Völkergewohnheitsrecht oder ein internationales, von der Schweiz als verbindlich anerkanntes Übereinkommen als strafbar erklärt wird.
 
-### Zwölfter Titel<sup>quater</sup>:**[^zwölfter_titelquater_gemeinsame_bestimmu-1]** Gemeinsame Bestimmungen für den zwölften Titel<sup>bis</sup> und den zwölften Titel<sup>ter</sup>
+### Zwölfter Titel<sup>quater</sup>:[^zwölfter_titelquater_gemeinsame_bestimmu-1] Gemeinsame Bestimmungen für den zwölften Titel<sup>bis</sup> und den zwölften Titel<sup>ter</sup>
 
 [^zwölfter_titelquater_gemeinsame_bestimmu-1]: Eingefügt durch Ziff. I 1 des BG vom 18. Juni 2010 über die Änderung von Bundesgesetzen zur Umsetzung des Römer Statuts des Internationalen Strafgerichtshofs, in Kraft seit 1. Jan. 2011 ([AS **2010** 4963](https://fedlex.data.admin.ch/eli/oc/2010/704); [BBl **2008** 3863](https://fedlex.data.admin.ch/eli/fga/2008/807)).
 
@@ -4885,7 +4885,7 @@ Wer als Verantwortlicher nach Artikel 28 Absätze 2 und 3 eine Veröffentlichung
 [^art_322bis-1]: Eingefügt durch Ziff. I des BG vom 10. Okt. 1997, in Kraft seit 1. April 1998 ([AS **1998** 852](https://fedlex.data.admin.ch/eli/oc/1998/852_852_852); [BBl **1996** IV 525](https://fedlex.data.admin.ch/eli/fga/1996/4_525_533_449)).
 [^art_322bis-2]: Fassung des Halbsatzes gemäss Ziff. II 2 des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 ([AS **2006** 3459](https://fedlex.data.admin.ch/eli/oc/2006/549); BBl **1999** 1979).
 
-### Neunzehnter Titel:**[^neunzehnter_titel_bestechung-1]** Bestechung
+### Neunzehnter Titel:[^neunzehnter_titel_bestechung-1] Bestechung
 
 [^neunzehnter_titel_bestechung-1]: Eingefügt durch Ziff. I 1 des BG vom 22. Dez. 1999 (Revision des Korruptionsstrafrechts), in Kraft seit 1. Mai 2000 ([AS **2000** 1121](https://fedlex.data.admin.ch/eli/oc/2000/180); [BBl **1999** 5497](https://fedlex.data.admin.ch/eli/fga/1999/1_5497_5045_4721)).
 
@@ -4970,7 +4970,7 @@ wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.
 
 [^art_322decies-1]: Eingefügt durch Ziff. I des BG vom 25. Sept. 2015 (Korruptionsstrafrecht), in Kraft seit 1. Juli 2016 ([AS **2016** 1287](https://fedlex.data.admin.ch/eli/oc/2016/257); [BBl **2014** 3591](https://fedlex.data.admin.ch/eli/fga/2014/787)).
 
-### Zwanzigster Titel:**[^zwanzigster_titel_übertretungen_bundesre-1]** Übertretungen bundesrechtlicher Bestimmungen
+### Zwanzigster Titel:[^zwanzigster_titel_übertretungen_bundesre-1] Übertretungen bundesrechtlicher Bestimmungen
 
 [^zwanzigster_titel_übertretungen_bundesre-1]: Ursprünglich 19. Tit.
 
@@ -5191,7 +5191,7 @@ Wer beim Fund oder bei der Zuführung einer Sache nicht die in den Artikeln 720 
 [^art_332-1]: Fassung gemäss Ziff. III des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit 1. April 2003 ([AS **2003** 463](https://fedlex.data.admin.ch/eli/oc/2003/100); [BBl **2002** 4164](https://fedlex.data.admin.ch/eli/fga/2002/591)[5806](https://fedlex.data.admin.ch/eli/fga/2002/895)).
 [^art_332-2]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
 
-## Drittes Buch:**[^drittes_buch_einführung_und_anwendung_de-1]** Einführung und Anwendung des Gesetzes
+## Drittes Buch:[^drittes_buch_einführung_und_anwendung_de-1] Einführung und Anwendung des Gesetzes
 
 [^drittes_buch_einführung_und_anwendung_de-1]: Fassung gemäss Ziff. III des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 ([AS **2006** 3459](https://fedlex.data.admin.ch/eli/oc/2006/549); BBl **1999** 1979).
 
@@ -5254,7 +5254,7 @@ Wird in Bundesvorschriften auf Bestimmungen verwiesen, die durch dieses Gesetz g
 
 [^art_339-1]: Aufgehoben durch Anhang 1 Ziff. II 8 der Strafprozessordnung vom 5. Okt. 2007, mit Wirkung seit 1. Jan. 2011 ([AS **2010** 1881](https://fedlex.data.admin.ch/eli/oc/2010/267); [BBl **2006** 1085](https://fedlex.data.admin.ch/eli/fga/2006/124)).
 
-### Vierter Titel: Amtshilfe im Bereich der Polizei**[^vierter_titel_amtshilfe_im_bereich_der_p-1]**
+### Vierter Titel: Amtshilfe im Bereich der Polizei[^vierter_titel_amtshilfe_im_bereich_der_p-1]
 
 [^vierter_titel_amtshilfe_im_bereich_der_p-1]: Fassung gemäss Anhang 1 Ziff. II 8 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 ([AS **2010** 1881](https://fedlex.data.admin.ch/eli/oc/2010/267); [BBl **2006** 1085](https://fedlex.data.admin.ch/eli/fga/2006/124)).
 
@@ -5467,24 +5467,28 @@ Der Bund kann Finanzhilfen und Abgeltungen an INTERPOL ausrichten.
 - a. das Rechenzentrum des Eidgenössischen Justiz- und Polizeidepartementes;
 - b. das Bundesamt für Polizei;
 - c. die Grenzstellen;
-- d. die Polizeibehörden der Kantone.
+- d. die Polizeibehörden der Kantone;
+- e.[^art_354-1] das Staatssekretariat für Migration (SEM).
 
-<sup>3</sup> Die Personendaten, die sich auf erkennungsdienstliche Daten nach Absatz 1 beziehen, werden in getrennten Informationssystemen bearbeitet; dabei gelten die Bestimmungen des Bundesgesetzes vom 13. Juni 2008[^art_354-1] über die polizeilichen Informationssysteme des Bundes, des Asylgesetzes vom 26. Juni 1998[^art_354-2] und des Bundesgesetzes vom 16. Dezember 2005[^art_354-3] über die Ausländerinnen und Ausländer. Das DNA-Profil-Informationssystem unterliegt den Bestimmungen des DNA-Profil-Gesetzes vom 20. Juni 2003[^art_354-4].[^art_354-5]
+<sup>3</sup> Die Personendaten, die sich auf erkennungsdienstliche Daten nach Absatz 1 beziehen, werden in getrennten Informationssystemen bearbeitet; dabei gelten die Bestimmungen des Bundesgesetzes vom 13. Juni 2008[^art_354-2] über die polizeilichen Informationssysteme des Bundes, des Asylgesetzes vom 26. Juni 1998[^art_354-3] und des Bundesgesetzes vom 16. Dezember 2005[^art_354-4] über die Ausländerinnen und Ausländer. Das DNA-Profil-Informationssystem unterliegt den Bestimmungen des DNA-Profil-Gesetzes vom 20. Juni 2003[^art_354-5].[^art_354-6]
 
 <sup>4</sup> Der Bundesrat:
 
 - a. regelt die Einzelheiten, insbesondere die Verantwortung für die Datenbearbeitung, die Kategorien der zu erfassenden Daten, die Aufbewahrungsdauer der Daten und die Zusammenarbeit mit den Kantonen;
 - b. bestimmt die Behörden, welche Personendaten im Abrufverfahren eingeben und abfragen oder denen Personendaten im Einzelfall bekannt gegeben werden können;
-- c. regelt die Verfahrensrechte der betroffenen Personen, insbesondere die Einsicht in ihre Daten sowie deren Berichtigung, Archivierung und Vernichtung.
+- c. regelt die Verfahrensrechte der betroffenen Personen, insbesondere die Einsicht in ihre Daten sowie deren Berichtigung, Archivierung und Vernichtung;
+- d.[^art_354-7] regelt die Übermittlung der erkennungsdienstlichen Daten durch die zuständigen Bundesbehörden und die Kantone.
 
-<sup>5</sup> Das SEM oder das Bundesamt für Polizei (fedpol) können die Daten zwecks SIS-Ausschreibungen im Schengener Informationssystem (SIS) in einem automatisierten Verfahren in den nationalen Teil des Schengener Informationssystems (N-SIS) und das SIS überführen.[^art_354-6]
+<sup>5</sup> Das SEM oder das Bundesamt für Polizei (fedpol) können die Daten zwecks SIS-Ausschreibungen im Schengener Informationssystem (SIS) in einem automatisierten Verfahren in den nationalen Teil des Schengener Informationssystems (N-SIS) und das SIS überführen.[^art_354-8]
 
-[^art_354-1]: [SR **361**](https://fedlex.data.admin.ch/eli/cc/2008/698)
-[^art_354-2]: [SR **142.31**](https://fedlex.data.admin.ch/eli/cc/1999/358)
-[^art_354-3]: [SR **142.20**](https://fedlex.data.admin.ch/eli/cc/2007/758)
-[^art_354-4]: [SR **363**](https://fedlex.data.admin.ch/eli/cc/2004/811)
-[^art_354-5]: Fassung gemäss Anhang 1 Ziff. 5 des BG vom 13. Juni 2008 über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 ([AS **2008** 4989](https://fedlex.data.admin.ch/eli/oc/2008/698); [BBl **2006** 5061](https://fedlex.data.admin.ch/eli/fga/2006/611)).
-[^art_354-6]: Eingefügt durch Anhang 1 Ziff. 4 des BB vom 18. Dez. 2020 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Rechtsgrundlagen über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS), in Kraft seit 1. Juli 2021 ([AS **2021** 365](https://fedlex.data.admin.ch/eli/oc/2021/365); [BBl **2020** 3465](https://fedlex.data.admin.ch/eli/fga/2020/794)).
+[^art_354-1]: Eingefügt durch Anhang 1 Ziff. 4 des BB vom 18. Dez. 2020 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Rechtsgrundlagen über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS), in Kraft seit 22. Nov. 2022 ([AS **2021** 365](https://fedlex.data.admin.ch/eli/oc/2021/365); [**2022** 638](https://fedlex.data.admin.ch/eli/oc/2022/638); [BBl **2020** 3465](https://fedlex.data.admin.ch/eli/fga/2020/794)).
+[^art_354-2]: [SR **361**](https://fedlex.data.admin.ch/eli/cc/2008/698)
+[^art_354-3]: [SR **142.31**](https://fedlex.data.admin.ch/eli/cc/1999/358)
+[^art_354-4]: [SR **142.20**](https://fedlex.data.admin.ch/eli/cc/2007/758)
+[^art_354-5]: [SR **363**](https://fedlex.data.admin.ch/eli/cc/2004/811)
+[^art_354-6]: Fassung gemäss Anhang 1 Ziff. 5 des BG vom 13. Juni 2008 über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 ([AS **2008** 4989](https://fedlex.data.admin.ch/eli/oc/2008/698); [BBl **2006** 5061](https://fedlex.data.admin.ch/eli/fga/2006/611)).
+[^art_354-7]: Eingefügt durch Anhang 1 Ziff. 4 des BB vom 18. Dez. 2020 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Rechtsgrundlagen über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS), in Kraft seit 22. Nov. 2022 ([AS **2021** 365](https://fedlex.data.admin.ch/eli/oc/2021/365); [**2022** 638](https://fedlex.data.admin.ch/eli/oc/2022/638); [BBl **2020** 3465](https://fedlex.data.admin.ch/eli/fga/2020/794)).
+[^art_354-8]: Eingefügt durch Anhang 1 Ziff. 4 des BB vom 18. Dez. 2020 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Rechtsgrundlagen über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS), in Kraft seit 1. Juli 2021 ([AS **2021** 365](https://fedlex.data.admin.ch/eli/oc/2021/365); [BBl **2020** 3465](https://fedlex.data.admin.ch/eli/fga/2020/794)).
 
 #### 4. …
 
@@ -5500,7 +5504,7 @@ Der Bund kann Finanzhilfen und Abgeltungen an INTERPOL ausrichten.
 
 ###### Art. 355*a*[^art_355a-1]
 
-<sup>1</sup> Das Bundesamt für Polizei (fedpol) und der Nachrichtendienst des Bundes (NDB) können dem Europäischen Polizeiamt (Europol) Personendaten, einschliesslich besonders schützenswerter Personendaten und Persönlichkeitsprofile, weitergeben.[^art_355a-2]
+<sup>1</sup> Das fedpol und der Nachrichtendienst des Bundes (NDB) können dem Europäischen Polizeiamt (Europol) Personendaten, einschliesslich besonders schützenswerter Personendaten und Persönlichkeitsprofile, weitergeben.[^art_355a-2]
 
 <sup>2</sup> Für die Weitergabe dieser Daten gelten insbesondere die Voraussetzungen nach den Artikeln 3 und 10–13 des Abkommens vom 24. September 2004[^art_355a-3] zwischen der Schweizerischen Eidgenossenschaft und dem Europäischen Polizeiamt.
 
@@ -5509,7 +5513,7 @@ Der Bund kann Finanzhilfen und Abgeltungen an INTERPOL ausrichten.
 <sup>4</sup> Der Austausch von Personendaten mit Europol wird dem Austausch mit einer zuständigen Behörde eines Schengen-Staates gleichgesetzt (Art. 349*b*).[^art_355a-4]
 
 [^art_355a-1]: Eingefügt durch Art. 2 des BB vom 7. Okt. 2005 über die Genehmigung und die Umsetzung des Abk. zwischen der Schweiz und dem Europol, in Kraft seit 1. April 2006 ([AS **2006** 1017](https://fedlex.data.admin.ch/eli/oc/2006/180); [BBl **2005** 983](https://fedlex.data.admin.ch/eli/fga/2005/131)).
-[^art_355a-2]: Fassung gemäss Ziff. I 3 der V vom 4. Dez. 2009 über die Anpassung gesetzlicher Bestim-mungen infolge der Schaffung des Nachrichtendienstes des Bundes, in Kraft seit 1. Jan. 2010 ([AS **2009** 6921](https://fedlex.data.admin.ch/eli/oc/2009/846)).
+[^art_355a-2]: Fassung gemäss Anhang 1 Ziff. 4 des BB vom 18. Dez. 2020 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Rechtsgrundlagen über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS), in Kraft seit 1. Juli 2021 ([AS **2021** 365](https://fedlex.data.admin.ch/eli/oc/2021/365); [BBl **2020** 3465](https://fedlex.data.admin.ch/eli/fga/2020/794)).
 [^art_355a-3]: [SR **0.362.2**](https://fedlex.data.admin.ch/eli/cc/2006/181)
 [^art_355a-4]: Eingefügt durch Ziff. II 2 des BG vom 28. Sept. 2018 über die Umsetzung der Richtlinie (EU) 2016/680 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten zum Zwecke der Verhütung, Ermittlung, Aufdeckung oder Verfolgung von Straftaten oder der Strafvollstreckung, in Kraft seit 1. März 2019 ([AS **2019** 625](https://fedlex.data.admin.ch/eli/oc/2019/111); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
@@ -5545,12 +5549,12 @@ Die Polizeiorgane des Bundes und der Kantone vollziehen die Bestimmungen der Sch
 
 ##### Art. 355*e*[^art_355e-1]
 
-<sup>1</sup> Das Bundesamt für Polizei führt eine zentrale Stelle (SIRENE-Büro[^art_355e-2]), die für den N-SIS zuständig ist.
+<sup>1</sup> Das fedpol führt die zentrale Stelle für den Austausch von Zusatzinformationen mit den Schengen Staaten (SIRENE-Büro).[^art_355e-2]
 
 <sup>2</sup> Das SIRENE-Büro ist Anlauf-, Koordinations- und Konsultationsstelle für den Informationsaustausch im Zusammenhang mit den Ausschreibungen im SIS. Es überprüft die formelle Zulässigkeit der in- und ausländischen Ausschreibungen im SIS.
 
 [^art_355e-1]: Eingefügt durch Art. 3 Ziff. 4 des BB vom 17. Dez. 2004 über die Genehmigung und die Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und an Dublin, in Kraft seit 1. Juni 2008 ([AS **2008** 447](https://fedlex.data.admin.ch/eli/oc/2008/112)[2179](https://fedlex.data.admin.ch/eli/oc/2008/318)[2227](https://fedlex.data.admin.ch/eli/oc/2008/324); [BBl **2004** 5965](https://fedlex.data.admin.ch/eli/fga/2004/1084)).
-[^art_355e-2]: Supplementary Information REquest at the National Entry (Anträge auf Zusatzinformationen bei der nationalen Eingangsstelle).
+[^art_355e-2]: Fassung gemäss Anhang 1 Ziff. 4 des BB vom 18. Dez. 2020 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Rechtsgrundlagen über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS), in Kraft seit 22. Nov. 2022 ([AS **2021** 365](https://fedlex.data.admin.ch/eli/oc/2021/365), [**2022** 638](https://fedlex.data.admin.ch/eli/oc/2022/638); [BBl **2020** 3465](https://fedlex.data.admin.ch/eli/fga/2020/794)).
 
 ##### Art. 355*f* und 355*g*[^art_355f-1]
 
@@ -5853,7 +5857,7 @@ Urteile, die ein Verbot nach Artikel 67 Absätze 2–4 oder nach 67*b* dieses Ge
 
 ##### Art. 371
 
-<sup>1</sup> Jede Person kann beim schweizerischen Zentralstrafregister einen sie betreffenden schriftlichen Auszug aus dem Strafregister anfordern. In diesem erscheinen Urteile wegen Verbrechen und Vergehen; Urteile wegen Übertretungen erscheinen nur im Auszug, wenn ein Tätigkeitsverbot oder ein Kontakt- und Rayonverbot nach Artikel 67 oder 67*b* <br><br><br>dieses Gesetzes oder nach Artikel 50 oder 50*b* MStG[^art_371-1] oder nach Artikel 16*a* JStG[^art_371-2] verhängt wurde.[^art_371-3]
+<sup>1</sup> Jede Person kann beim schweizerischen Zentralstrafregister einen sie betreffenden schriftlichen Auszug aus dem Strafregister anfordern. In diesem erscheinen Urteile wegen Verbrechen und Vergehen; Urteile wegen Übertretungen erscheinen nur im Auszug, wenn ein Tätigkeitsverbot oder ein Kontakt- und Rayonverbot nach Artikel 67 oder 67*b* dieses Gesetzes oder nach Artikel 50 oder 50*b* MStG[^art_371-1] oder nach Artikel 16*a* JStG[^art_371-2] verhängt wurde.[^art_371-3]
 
 <sup>2</sup> Urteile betreffend Jugendliche erscheinen im Strafregisterauszug nur, wenn diese als Erwachsene wegen weiterer Taten verurteilt wurden, die in den Strafregisterauszug aufzunehmen sind.
 
@@ -6017,7 +6021,7 @@ Die auf Grund des Strafrechts des Bundes oder der Kantone ergangenen rechtskräf
 
 [^art_380-1]: Fassung gemäss Ziff. I 1 des BG vom 19. Juni 2015 (Änderungen des Sanktionenrechts), in Kraft seit 1. Jan. 2018 ([AS **2016** 1249](https://fedlex.data.admin.ch/eli/oc/2016/249); [BBl **2012** 4721](https://fedlex.data.admin.ch/eli/fga/2012/670)).
 
-### 7*a*. Titel:**[^7a_titel_haftung_bei_aufhebung_der_leben-1]** Haftung bei Aufhebung der lebenslänglichen Verwahrung
+### 7*a*. Titel:[^7a_titel_haftung_bei_aufhebung_der_leben-1] Haftung bei Aufhebung der lebenslänglichen Verwahrung
 
 [^7a_titel_haftung_bei_aufhebung_der_leben-1]: Eingefügt durch Ziff. I des BG vom 21. Dez. 2007 (Lebenslängliche Verwahrung extrem gefährlicher Straftäter), in Kraft seit 1. Aug. 2008 ([AS **2008** 2961](https://fedlex.data.admin.ch/eli/oc/2008/413); [BBl **2006** 889](https://fedlex.data.admin.ch/eli/fga/2006/104)).
 
@@ -6166,11 +6170,11 @@ Die Kantone teilen dem Bund die nötigen Einführungsbestimmungen zum Schweizeri
 
 Dieses Gesetz tritt am 1. Januar 1942 in Kraft.
 
-## Schlussbestimmungen der Änderung vom 18. März 1971**[^schlussbestimmungen_der_änderung_vom_18_-1]**
+## Schlussbestimmungen der Änderung vom 18. März 1971[^schlussbestimmungen_der_änderung_vom_18_-1]
 
 [^schlussbestimmungen_der_änderung_vom_18_-1]: BG vom 18. März 1971, in Kraft seit 1. Juli 1971 ([AS **1971** 777](https://fedlex.data.admin.ch/eli/oc/1971/777_777_777); [BBl **1965** I 561](https://fedlex.data.admin.ch/eli/fga/1965/1_561_569_474)) und für die Art. 49 Ziff. 4 Abs. 2, 82–99, 370, 372, 373, 379 Ziff. 1 Abs. 2, 385 und 391 in Kraft seit 1. Jan. 1974 ([AS **1973** 1840](https://fedlex.data.admin.ch/eli/oc/1973/1840_1840_1840)). Aufgehoben durch Ziff. IV des BG vom 13. Dez. 2002, mit Wirkung seit 1. Jan. 2007 ([AS **2006** 3459](https://fedlex.data.admin.ch/eli/oc/2006/549); BBl **1999** 1979).
 
-## Schlussbestimmungen der Änderung vom 13. Dezember 2002**[^schlussbestimmungen_der_änderung_vom_13_-1]**
+## Schlussbestimmungen der Änderung vom 13. Dezember 2002[^schlussbestimmungen_der_änderung_vom_13_-1]
 
 [^schlussbestimmungen_der_änderung_vom_13_-1]: [AS **2006** 3459](https://fedlex.data.admin.ch/eli/oc/2006/549); BBl **1999** 1979
 
@@ -6182,7 +6186,7 @@ Dieses Gesetz tritt am 1. Januar 1942 in Kraft.
 
 <sup>3</sup> Die Bestimmungen des neuen Rechts über den Vollzug von Freiheitsstrafen (Art. 74–85, 91 und 92) sowie über die Bewährungshilfe, die Weisungen und die freiwillige soziale Betreuung (Art. 93–96) sind auch auf die Täter anwendbar, die nach bisherigem Recht verurteilt worden sind.
 
-2.*[^schlussbestimmungen_der_änderung_vom_13_-6]* Anordnung und Vollzug von Massnahmen
+2.[^schlussbestimmungen_der_änderung_vom_13_-6] Anordnung und Vollzug von Massnahmen
 
 <sup>1</sup> Die Bestimmungen des neuen Rechts über die Massnahmen (Art. 56–65) und über den Massnahmenvollzug (Art. 90) sind auch auf die Täter anwendbar, die vor deren Inkrafttreten eine Tat begangen haben oder beurteilt worden sind. Jedoch gilt:
 
@@ -6207,7 +6211,7 @@ Dieses Gesetz tritt am 1. Januar 1942 in Kraft.
 
 Die Kantone errichten bis spätestens zehn Jahre nach Inkrafttreten dieser Änderungen Einrichtungen für den Vollzug der Massnahmen nach den Artikeln 59 Absatz 3 sowie 64 Absatz 3.
 
-## Übergangsbestimmung der Änderung vom 12. Dezember 2014**[^übergangsbestimmung_der_änderung_vom_12_-1]**
+## Übergangsbestimmung der Änderung vom 12. Dezember 2014[^übergangsbestimmung_der_änderung_vom_12_-1]
 
 [^schlussbestimmungen_der_änderung_vom_13_-2]: [AS **1971** 777](https://fedlex.data.admin.ch/eli/oc/1971/777_777_777)
 [^schlussbestimmungen_der_änderung_vom_13_-3]: BS **3** 203
@@ -6222,13 +6226,13 @@ Die Kantone errichten bis spätestens zehn Jahre nach Inkrafttreten dieser Ände
 
 Artikel 305<sup>bis</sup> ist nicht anwendbar auf qualifizierte Steuervergehen im Sinne von Artikel 305<sup>bis</sup> Ziffer 1<sup>bis</sup>, die vor dem Inkrafttreten der Änderung vom 12. Dezember 2014 begangen wurden.
 
-## Übergangsbestimmung zur Änderung vom 26. September 2014**[^übergangsbestimmung_zur_änderung_vom_26_-1]**
+## Übergangsbestimmung zur Änderung vom 26. September 2014[^übergangsbestimmung_zur_änderung_vom_26_-1]
 
 [^übergangsbestimmung_zur_änderung_vom_26_-1]: [AS **2015** 1623](https://fedlex.data.admin.ch/eli/oc/2015/321); [BBl **2014** 889](https://fedlex.data.admin.ch/eli/fga/2014/136)[913](https://fedlex.data.admin.ch/eli/fga/2014/138)
 
 Das Informationsrecht nach Artikel 92*a* ist auch auf den Vollzug anwendbar, der nach bisherigem Recht angeordnet worden ist.
 
-## Übergangsbestimmung zur Änderung vom 19. Juni 2015**[^übergangsbestimmung_zur_änderung_vom_19_-1]**
+## Übergangsbestimmung zur Änderung vom 19. Juni 2015[^übergangsbestimmung_zur_änderung_vom_19_-1]
 
 [^übergangsbestimmung_zur_änderung_vom_19_-1]: [AS **2016** 1249](https://fedlex.data.admin.ch/eli/oc/2016/249); [BBl **2012** 4721](https://fedlex.data.admin.ch/eli/fga/2012/670)
 
