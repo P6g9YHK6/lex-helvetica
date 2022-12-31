@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Code pénal suisse du 21 décembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20221122/fr"
-version_date: "2022-11-22"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20230101/fr"
+version_date: "2023-01-01"
 type: "Loi fédérale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -13,7 +13,7 @@ source_format: "xml"
 
 # Code pénal suisse
 
-du 21 décembre 1937 (État le 22 novembre 2022)
+du 21 décembre 1937 (État le 1<sup>er</sup> janvier 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -424,14 +424,16 @@ Si un ayant droit a porté plainte contre un des participants à l’infraction,
 
 <sup>1</sup> Sauf disposition contraire, la peine pécuniaire est de trois jours-amende au moins et ne peut excéder 180 jours-amende.[^art_34-1] Le juge fixe leur nombre en fonction de la culpabilité de l’auteur.
 
-<sup>2</sup> En règle générale, le jour-amende est de 30 francs au moins et de 3000 francs au plus. Il peut exceptionnellement, si la situation personnelle et économique de l’auteur l’exige, être réduit jusqu’à 10 francs. Le juge en fixe le montant selon la situation personnelle et économique de l’auteur au moment du jugement, notamment en tenant compte de son revenu et de sa fortune, de son mode de vie, de ses obligations d’assistance, en particulier familiales, et du minimum vital.[^art_34-2]
+<sup>2</sup> En règle générale, le jour-amende est de 30 francs au moins et de 3000 francs au plus.[^art_34-2] Le juge peut exceptionnellement, lorsque la situation personnelle et économique de l’auteur le justifie, réduire le montant du jour-amende à concurrence d’un minimum de 10 francs. Il peut dépasser le montant maximal du jour-amende lorsque la loi le prévoit.[^art_34-3] Il fixe le montant du jour amende selon la situation personnelle et économique de l’auteur au moment du jugement, notamment en tenant compte de son revenu et de sa fortune, de son mode de vie, de ses obligations d’assistance, en particulier familiales, et du minimum vital.[^art_34-4]
 
 <sup>3</sup> Les autorités fédérales, cantonales et communales fournissent au juge les informations dont il a besoin pour fixer le montant du jour-amende.
 
-<sup>4</sup> Le jugement indique le nombre et le montant des jours-amende.<br>
+<sup>4</sup> Le jugement indique le nombre et le montant des jours-amende.
 
 [^art_34-1]: Nouvelle teneur selon le ch. I 1 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1<sup>er</sup> janv. 2018 ([RO **2016** 1249](https://fedlex.data.admin.ch/eli/oc/2016/249); [FF **2012** 4385](https://fedlex.data.admin.ch/eli/fga/2012/670)).
 [^art_34-2]: Nouvelle teneur selon le ch. I 1 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1<sup>er</sup> janv. 2018 ([RO **2016** 1249](https://fedlex.data.admin.ch/eli/oc/2016/249); [FF **2012** 4385](https://fedlex.data.admin.ch/eli/fga/2012/670)).
+[^art_34-3]: Nouvelle teneur des 2<sup>ème</sup> et 3<sup>ème</sup> phrases selon l’annexe ch. 5 de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1<sup>er</sup> janv. 2023 ([RO **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 353](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_34-4]: Phrase introduite par l’annexe ch. 5 de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1<sup>er</sup> janv. 2023 ([RO **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 353](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### Recouvrement
 
@@ -2465,9 +2467,29 @@ sera puni d’une peine privative de liberté de trois ans au plus ou d’une pe
 
 Celui qui aura déterminé une autorité chargée du registre du commerce à procéder à l’inscription d’un fait contraire à la vérité ou lui aura tu un fait devant être inscrit sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-###### Art. 154
+#### Punissabilité des membres du conseil d’administration et de la direction de sociétés dont les actions sont cotées en bourse
 
-*Abrogé*
+##### Art. 154[^art_154-1]
+
+<sup>1</sup> Est puni d’une peine privative de liberté de trois ans au plus et d’une peine pécuniaire quiconque, en tant que membre du conseil d’administration ou de la direction d’une société dont les actions sont cotées en bourse, octroie ou reçoit une indemnité dont le versement est interdit en vertu de l’art. 735*c*, ch. 1, 5 et 6, le cas échéant en relation avec l’art. 735*d*, ch. 1, du code des obligations (CO)[^art_154-2].
+
+<sup>2</sup> Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque, en tant que membre du conseil d’administration d’une société dont les actions sont cotées en bourse:
+
+- a. délègue tout ou partie de la gestion à une personne morale, en violation de l’art. 716*b*, al. 1, 1<sup>re</sup> phrase, CO;
+- b. met en place une représentation par un membre d’un organe de la société ou par un dépositaire (art. 689*b*, al. 2, CO);
+  empêche:
+  - 1. que les statuts ne contiennent les dispositions visées à l’art. 626, al. 2, ch. 1 et 2, CO,
+  - 2. que l’assemblée générale n’élise annuellement et individuellement les membres et le président du conseil d’administration, les membres du comité de rémunération et le représentant indépendant (art. 698, al. 2, ch. 2, et al. 3, ch. 1 à 3, CO),
+  - 3. que l’assemblée générale ne vote sur les rémunérations que le conseil d’administration a fixées pour lui-même, pour la direction et pour le conseil consultatif (art. 698, al. 3, ch. 4, CO),
+  - 4. que les actionnaires ou leurs représentants n’exercent leurs droits par voie électronique (art. 689*c*, al. 6, CO).
+- c.
+
+<sup>3</sup> Si l’auteur n’a fait que s’accommoder de l’éventualité de la réalisation d’une infraction selon les al. 1 ou 2, il n’est pas punissable au sens desdites dispositions.
+
+<sup>4</sup> Pour le calcul de la peine pécuniaire, le juge n’est pas lié par le montant maximal du jour-amende (art. 34, al. 2, 1<sup>re</sup> phrase); la peine pécuniaire ne peut toutefois pas excéder six fois la rémunération annuelle convenue au moment de l’acte avec la société concernée.
+
+[^art_154-1]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1<sup>er</sup> janv. 2023 ([RO **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109), [110](https://fedlex.data.admin.ch/eli/oc/2022/110); [FF **2017** 353](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_154-2]: [RS **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
 
 ##### Falsification de marchandises
 
@@ -3663,7 +3685,7 @@ Celui qui, en induisant en erreur un fonctionnaire ou un officier public, l’au
 
 celui qui aura fait usage d’un titre ainsi obtenu pour tromper autrui sur le fait qui y est constaté,
 
-sera puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire.<br>
+sera puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire.
 
 #### Suppression de titres
 
@@ -4173,10 +4195,11 @@ sera puni d’une peine privative de liberté d’un an au moins.
 
 <sup>2.</sup> Celui qui, intentionnellement, aura révélé ou rendu accessible au public un secret que l’intérêt de la Confédération commandait de garder, sera puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire.[^art_267-2]
 
-<sup>3.</sup> La peine sera une peine privative de liberté de trois ans au plus ou
+<sup>3.</sup> La peine sera une peine privative de liberté de trois ans au plus ou une peine pécuniaire si le délinquant a agi par négligence.[^art_267-3]
 
 [^art_267-1]: Nouvelle teneur selon le ch. I de la LF du 10 oct. 1997, en vigueur depuis le 1<sup>er</sup> avr. 1998 ([RO **1998** 852](https://fedlex.data.admin.ch/eli/oc/1998/852_852_852); [FF **1996** IV 533](https://fedlex.data.admin.ch/eli/fga/1996/4_525_533_449)).
 [^art_267-2]: Introduit par le ch. I de la LF du 10 oct. 1997, en vigueur depuis le 1<sup>er</sup> avr. 1998 ([RO **1998** 852](https://fedlex.data.admin.ch/eli/oc/1998/852_852_852); [FF **1996** IV 533](https://fedlex.data.admin.ch/eli/fga/1996/4_525_533_449)).
+[^art_267-3]: Anciennement ch. 2
 
 ##### Déplacement de bornes officielles
 
@@ -4229,7 +4252,7 @@ celui qui aura engagé autrui pour un tel service ou favorisé de tels agissemen
 
 sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-<sup>2.</sup> Dans les cas graves, le juge prononcera une peine privative de liberté d’un an au moins. Sera en particulier considéré comme grave le fait d’avoir incité à des actes propres à compromettre la sûreté intérieure ou extérieure de la Confédération ou d’avoir donné de fausses informations de cette nature.
+<sup>2.</sup> Dans les cas graves, le juge prononcera une peine privative de liberté d’un an au moins. Sera en particulier considéré comme grave le fait d’avoir incité à des actes propres à compromettre la sûreté intérieure ou extérieure de la Confédération ou d’avoir donné de fausses informations de cette nature.**<br>**
 
 [^art_272-1]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 1950, en vigueur depuis le 5 janv. 1951 ([RO **1951** 1](https://fedlex.data.admin.ch/eli/oc/1951/1_1_1); [FF **1949** I 1233](https://fedlex.data.admin.ch/eli/fga/1949/1_1249_1233_613)).
 
@@ -4630,7 +4653,7 @@ Le cas est grave, notamment lorsque le délinquant:
 - b. agit comme membre d’une bande formée pour se livrer de manière systématique au blanchiment d’argent[^art_305bis-8];
 - c. réalise un chiffre d’affaires ou un gain importants en faisant métier de blanchir de l’argent.
 
-<sup>3.</sup> Le délinquant est aussi punissable lorsque l’infraction principale a été commise à l’étranger et lorsqu’elle est aussi punissable dans l’État où elle a été commise.[^art_305bis-9]<br>
+<sup>3.</sup> Le délinquant est aussi punissable lorsque l’infraction principale a été commise à l’étranger et lorsqu’elle est aussi punissable dans l’État où elle a été commise.[^art_305bis-9]
 
 [^art_305bis-1]: Introduit par le ch. I de la LF du 23 mars 1990, en vigueur depuis le 1<sup>er</sup> août 1990 ([RO **1990** 1077](https://fedlex.data.admin.ch/eli/oc/1990/1077_1077_1077); [FF **1989** II 961](https://fedlex.data.admin.ch/eli/fga/1989/2_1061_961_837)).
 [^art_305bis-2]: Nouvelle teneur selon le ch. I 4 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1<sup>er</sup> janv. 2016 ([RO **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 585](https://fedlex.data.admin.ch/eli/fga/2014/100)). Voir aussi disp. trans. de cette mod. à la fin du texte.
@@ -4808,13 +4831,15 @@ Le fonctionnaire qui aura aidé dans son évasion ou aura laissé s’évader un
 
 #### Violation du secret de fonction
 
-##### Art. 320
+##### Art. 320[^art_320-1]
 
-<sup>1.</sup> Celui qui aura révélé un secret à lui confié en sa qualité de membre d’une autorité ou de fonctionnaire, ou dont il avait eu connaissance à raison de sa charge ou de son emploi, sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
+<sup>1.</sup> Quiconque révèle un secret à lui confié en sa qualité de membre d’une autorité ou de fonctionnaire, ou dont il a eu connaissance à raison de sa charge ou de son emploi ou en tant qu’auxiliaire d’une autorité ou d’un fonctionnaire, est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-La révélation demeure punissable alors même que la charge ou l’emploi a pris fin.
+La révélation demeure punissable alors même que la charge ou l’emploi ou l’activité auxiliaire a pris fin.
 
-<sup>2.</sup> La révélation ne sera pas punissable si elle a été faite avec le consentement écrit de l’autorité supérieure.
+<sup>2.</sup> La révélation n’est pas punissable si elle est faite avec le consentement écrit de l’autorité supérieure.
+
+[^art_320-1]: Nouvelle teneur selon l’annexe ch. 7 de la L du 18 déc. 2020 sur la sécurité de l’information, en vigueur depuis le 1<sup>er </sup>janv. 2023 ([RO **2022** 232](https://fedlex.data.admin.ch/eli/oc/2022/232), [750](https://fedlex.data.admin.ch/eli/oc/2022/750); [FF **2017** 2765](https://fedlex.data.admin.ch/eli/fga/2017/647)).
 
 #### Violation du secret professionnel
 
@@ -4912,7 +4937,7 @@ sera puni d’une peine privative de liberté de cinq ans au plus ou d’une pei
 
 ###### Art. 322<sup>quinquies </sup>[^art_322quinquies-1]
 
-Quiconque offre, promet ou octroie un avantage indu à un membre d’une autorité judiciaire ou autre, à un fonctionnaire, à un expert, un traducteur ou un interprète commis par une autorité, à un arbitre ou à un militaire, en faveur de cette personne ou d’un tiers, pour qu’il accomplisse les devoirs de sa charge est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
+Quiconque offre, promet ou octroie un avantage indu à un membre d’une autorité judiciaire ou autre, à un fonctionnaire, à un expert, un traducteur ou un interprète commis par une autorité, à un arbitre ou à un militaire, en faveur de cette personne ou d’un tiers, pour qu’il accomplisse les devoirs de sa charge est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.**<br>**
 
 [^art_322quinquies-1]: Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015 (Dispositions pénales incriminant la corruption), en vigueur depuis le 1<sup>er</sup> juil. 2016 ([RO **2016** 1287](https://fedlex.data.admin.ch/eli/oc/2016/257); [FF **2014** 3433](https://fedlex.data.admin.ch/eli/fga/2014/787)).
 
@@ -5140,6 +5165,15 @@ Est puni d’une amende quiconque, intentionnellement, ne tient pas conformémen
 [^art_327a-1]: Introduit par le ch. I 2 de la LF du 21 juin 2019 sur la mise en œuvre des recommandations du Forum mondial sur la transparence et l’échange de renseignements à des fins fiscales, en vigueur depuis le 1<sup>er</sup> nov. 2019 ([RO **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [FF **2019** 277](https://fedlex.data.admin.ch/eli/fga/2019/18)).
 [^art_327a-2]: [RS **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
 [^art_327a-3]: [RS **951.31**](https://fedlex.data.admin.ch/eli/cc/2006/822)
+
+#### Inobservation des obligations applicables aux associations
+
+##### Art. 327*b*[^art_327b-1]
+
+Quiconque, intentionnellement, viole les obligations des associations prévues aux art. 61*a* et 69, al. 2, du code civil[^art_327b-2] est puni d’une amende.
+
+[^art_327b-1]: Introduit par l’annexe 1 ch. 2 de la LF du 19 mars 2021, en vigueur depuis le 1<sup>er</sup> janv. 2023 ([RO **2021** 656](https://fedlex.data.admin.ch/eli/oc/2021/656); [**2022** 551](https://fedlex.data.admin.ch/eli/oc/2022/551); [FF **2019** 5237](https://fedlex.data.admin.ch/eli/fga/2019/1932)).
+[^art_327b-2]: [RS **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
 
 #### Contrefaçon de valeurs postales sans dessein de faux
 
@@ -5681,48 +5715,51 @@ Lorsqu’une autorité d’instruction constate que des objets pornographiques (
 
 - a. les autorités énumérées à l’al. 1;
 - b. le Ministère public de la Confédération;
-- c. l’Office fédéral de la police, dans le cadre des enquêtes de police judiciaire;
-- d. le Groupement Défense[^art_367-3];
-- e.[^art_367-4] le Secrétariat d’état aux migrations[^art_367-5];
-- f.[^art_367-6] ...
+  l’Office fédéral de la police:
+  - 1. dans le cadre des enquêtes de police judiciaire,
+  - 2. pour traiter les demandes d’autorisation d’acquisition et d’autorisation exceptionnelle de précurseurs de substances explosibles, vérifier ces autorisations, traiter les signalements d’événements suspects liés à un précurseur de substance explosible et poursuivre et juger les infractions conformément à la loi fédérale du 25 septembre 2020 sur les précurseurs de substances explosibles[^art_367-4];
+- c.[^art_367-3]
+- d. le Groupement Défense[^art_367-5];
+- e.[^art_367-6] le Secrétariat d’état aux migrations[^art_367-7];
+- f.[^art_367-8] ...
 - g. les autorités cantonales de la police des étrangers;
 - h. les autorités cantonales chargées de la circulation routière;
-- i.[^art_367-7] les autorités fédérales qui effectuent les contrôles de sécurité relatifs à des personnes visés à l’art. 2, al. 2, let. a, de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^art_367-8];
-- j.[^art_367-9] l’Office fédéral du service civil[^art_367-10];
-- k.[^art_367-11] les services cantonaux chargés de l’exclusion du service de protection civile;
-- l.[^art_367-12] le Service de protection des témoins, en vertu de la loi fédérale du 23 décembre 2011 sur la protection extraprocédurale des témoins[^art_367-13], pour l’exécution de ses tâches;
-- m.[^art_367-14] le SRC;
-- n.[^art_367-15] les services de police cantonaux chargés de déterminer le risque pour la sécurité selon l’art. 108*c* LA[^art_367-16].
+- i.[^art_367-9] les autorités fédérales qui effectuent les contrôles de sécurité relatifs à des personnes visés à l’art. 2, al. 2, let. a, de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^art_367-10];
+- j.[^art_367-11] l’Office fédéral du service civil[^art_367-12];
+- k.[^art_367-13] les services cantonaux chargés de l’exclusion du service de protection civile;
+- l.[^art_367-14] le Service de protection des témoins, en vertu de la loi fédérale du 23 décembre 2011 sur la protection extraprocédurale des témoins[^art_367-15], pour l’exécution de ses tâches;
+- m.[^art_367-16] le SRC;
+- n.[^art_367-17] les services de police cantonaux chargés de déterminer le risque pour la sécurité selon l’art. 108*c* LA[^art_367-18].
 
 <sup>2bis</sup> Les données personnelles relatives aux jugements visés à l’art. 366, al. 3, let. c, peuvent aussi être consultées en ligne par les autorités suivantes:
 
-- a. le Groupement Défense[^art_367-17], pour les décisions de non-recrutement ou d’admission au recrutement, les décisions d’exclusion de l’armée ou de réintégration dans l’armée et les décision de dégradation au sens de la LAAM[^art_367-18], pour l’examen des motifs empêchant la remise de l’arme personnelle au sens de la LAAM et pour détermination de l’aptitude à une promotion ou à une nomination dans l’armée au sens de la LAAM;
-- b.[^art_367-19] les autorités fédérales qui effectuent les contrôles de sécurité relatifs à des personnes visés à l’art. 2, al. 2, let. a, de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure;
+- a. le Groupement Défense[^art_367-19], pour les décisions de non-recrutement ou d’admission au recrutement, les décisions d’exclusion de l’armée ou de réintégration dans l’armée et les décision de dégradation au sens de la LAAM[^art_367-20], pour l’examen des motifs empêchant la remise de l’arme personnelle au sens de la LAAM et pour détermination de l’aptitude à une promotion ou à une nomination dans l’armée au sens de la LAAM;
+- b.[^art_367-21] les autorités fédérales qui effectuent les contrôles de sécurité relatifs à des personnes visés à l’art. 2, al. 2, let. a, de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure;
 - c. les autorités de poursuite pénale, pour la conduite de procédures pénales (art. 365, al. 2, let. a);
 - d. les services de coordination des cantons et l’Office fédéral de la justice, pour l’accomplissement de leurs tâches légales dans le cadre de la tenue du registre;
-- e. les autorités d’exécution des peines, pour l’exécution des peines et des mesures (art. 365, al. 2, let. c).[^art_367-20]
+- e. les autorités d’exécution des peines, pour l’exécution des peines et des mesures (art. 365, al. 2, let. c).[^art_367-22]
 
-<sup>2ter</sup> Les autorités visées aux al. 2, let. c à l, et 2<sup>septies</sup>, peuvent consulter le jugement dans lequel est prononcée une expulsion aussi longtemps que la personne concernée est sous le coup de cette dernière. Si les délais déterminants au sens de l’art. 369 sont plus longs, ce sont eux qui s’appliquent à la consultation.[^art_367-21]
+<sup>2ter</sup> Les autorités visées aux al. 2, let. c à l, et 2<sup>septies</sup>, peuvent consulter le jugement dans lequel est prononcée une expulsion aussi longtemps que la personne concernée est sous le coup de cette dernière. Si les délais déterminants au sens de l’art. 369 sont plus longs, ce sont eux qui s’appliquent à la consultation.[^art_367-23]
 
-<sup>2quater</sup> Afin de permettre au Groupement Défense d’accomplir les tâches visées à l’art. 365, al. 2, let. n à q, le service fédéral responsable du casier judiciaire lui communique régulièrement les données ci-après, nouvellement enregistrées dans VOSTRA, relatives aux conscrits, aux militaires et aux personnes astreintes à servir dans la protection civile:[^art_367-22]
+<sup>2quater</sup> Afin de permettre au Groupement Défense d’accomplir les tâches visées à l’art. 365, al. 2, let. n à q, le service fédéral responsable du casier judiciaire lui communique régulièrement les données ci-après, nouvellement enregistrées dans VOSTRA, relatives aux conscrits, aux militaires et aux personnes astreintes à servir dans la protection civile:[^art_367-24]
 
 - a. les condamnations pour crime ou délit;
 - b. les mesures entraînant une privation de liberté;
-- c. les décisions relatives à un échec de la mise à l’épreuve prononcées contre des conscrits ou des militaires.[^art_367-23]
+- c. les décisions relatives à un échec de la mise à l’épreuve prononcées contre des conscrits ou des militaires.[^art_367-25]
 
-<sup>2quinquies</sup> Le service fédéral responsable du casier judiciaire communique l’identité des ressortissants suisses de plus de 17 ans enregistrés au casier judiciaire selon l’al. 2<sup>quater</sup>. Si l’état-major de conduite de l’armée constate que la personne concernée est un conscrit ou un militaire, le service chargé du casier judiciaire transmet les données relatives aux peines prononcées.[^art_367-24]
+<sup>2quinquies</sup> Le service fédéral responsable du casier judiciaire communique l’identité des ressortissants suisses de plus de 17 ans enregistrés au casier judiciaire selon l’al. 2<sup>quater</sup>. Si l’état-major de conduite de l’armée constate que la personne concernée est un conscrit ou un militaire, le service chargé du casier judiciaire transmet les données relatives aux peines prononcées.[^art_367-26]
 
-<sup>2sexies</sup> La communication et le constat visés à l’al. 2<sup>quinquies</sup> peuvent être effectués par une interface entre le Système d’information sur le personnel de l’armée (SIPA) et le casier judiciaire.[^art_367-25]
+<sup>2sexies</sup> La communication et le constat visés à l’al. 2<sup>quinquies</sup> peuvent être effectués par une interface entre le Système d’information sur le personnel de l’armée (SIPA) et le casier judiciaire.[^art_367-27]
 
-<sup>2septies</sup> L’Office fédéral du sport peut consulter, sur demande écrite, les données personnelles relatives à des condamnations afin d’examiner la réputation d’une personne avant de lui attribuer ou de lui retirer un certificat de cadre «Jeunesse et sport».[^art_367-26]
+<sup>2septies</sup> L’Office fédéral du sport peut consulter, sur demande écrite, les données personnelles relatives à des condamnations afin d’examiner la réputation d’une personne avant de lui attribuer ou de lui retirer un certificat de cadre «Jeunesse et sport».[^art_367-28]
 
-<sup>3</sup> Le Conseil fédéral peut, si le nombre des demandes de renseignement le justifie, et après consultation du Préposé fédéral à la protection des données et à la transparence[^art_367-27], étendre le droit d’accès visé à l’al. 2 à d’autres autorités judiciaires et administratives de la Confédération et des cantons jusqu’à l’entrée en vigueur d’une loi fédérale.
+<sup>3</sup> Le Conseil fédéral peut, si le nombre des demandes de renseignement le justifie, et après consultation du Préposé fédéral à la protection des données et à la transparence[^art_367-29], étendre le droit d’accès visé à l’al. 2 à d’autres autorités judiciaires et administratives de la Confédération et des cantons jusqu’à l’entrée en vigueur d’une loi fédérale.
 
-<sup>4</sup> Les données personnelles relatives à des procédures pénales en cours ne peuvent être traitées que par les autorités énumérées à l’al. 2, let. a à e, i, j, l à n.[^art_367-28]
+<sup>4</sup> Les données personnelles relatives à des procédures pénales en cours ne peuvent être traitées que par les autorités énumérées à l’al. 2, let. a à e, i, j, l à n.[^art_367-30]
 
-<sup>4bis</sup> ...[^art_367-29]
+<sup>4bis</sup> ...[^art_367-31]
 
-<sup>4ter</sup> L’Office fédéral du sport peut consulter, sur demande écrite, les données personnelles concernant des enquêtes pénales en cours afin d’examiner la réputation d’une personne avant de lui attribuer un certificat de cadre «Jeunesse et sport» ou de le suspendre.[^art_367-30]
+<sup>4ter</sup> L’Office fédéral du sport peut consulter, sur demande écrite, les données personnelles concernant des enquêtes pénales en cours afin d’examiner la réputation d’une personne avant de lui attribuer un certificat de cadre «Jeunesse et sport» ou de le suspendre.[^art_367-32]
 
 <sup>5</sup> Chaque canton désigne un service de coordination pour le traitement des données enregistrées dans le casier judiciaire.
 
@@ -5739,34 +5776,36 @@ Lorsqu’une autorité d’instruction constate que des objets pornographiques (
 
 [^art_367-1]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 19 mars 2010, en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2010** 6015](https://fedlex.data.admin.ch/eli/oc/2010/869), [**2011** 487](https://fedlex.data.admin.ch/eli/oc/2011/66); [FF **2009** 5331](https://fedlex.data.admin.ch/eli/fga/2009/1057)).
 [^art_367-2]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 19 mars 2010, en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2010** 6015](https://fedlex.data.admin.ch/eli/oc/2010/869), [**2011** 487](https://fedlex.data.admin.ch/eli/oc/2011/66); [FF **2009** 5331](https://fedlex.data.admin.ch/eli/fga/2009/1057)).
-[^art_367-3]: Nouvelle expression selon l’annexe ch. 2 de la LF du 18 mars 2016, en vigueur depuis le 1<sup>er</sup> janv. 2018 ([RO **2016** 4277](https://fedlex.data.admin.ch/eli/oc/2016/714), [**2017** 2297](https://fedlex.data.admin.ch/eli/oc/2017/215); [FF **2014** 6693](https://fedlex.data.admin.ch/eli/fga/2014/1566)).
-[^art_367-4]: Nouvelle teneur selon le ch. I 3 de l’O du 3 nov. 2004 relative à l’adaptation de disp. légales à la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le 1<sup>er</sup> janv. 2005 ([RO **2004** 4655](https://fedlex.data.admin.ch/eli/oc/2004/715)).
-[^art_367-5]: La désignation de l’unité administrative a été adaptée au 1<sup>er</sup> janv. 2015 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles ([RO **2004** 4237](https://fedlex.data.admin.ch/eli/oc/2004/629)).
-[^art_367-6]: Abrogée par le ch. I 3 de l’O du 3 nov. 2004 relative à l’adaptation de disp. légales à la suite de la réunion des offices fédéraux IMES et ODR, avec effet au 1<sup>er</sup> janv. 2005 ([RO **2004** 4655](https://fedlex.data.admin.ch/eli/oc/2004/715)).
-[^art_367-7]: Nouvelle teneur selon l’annexe ch. II 5 de la LF du 25 sept. 2017 sur le renseignement, en vigueur depuis le 1<sup>er</sup> sept. 2017 ([RO **2017** 4095](https://fedlex.data.admin.ch/eli/oc/2017/494); [FF **2014** 2029](https://fedlex.data.admin.ch/eli/fga/2014/407)).
-[^art_367-8]: [RS **120**](https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546)
-[^art_367-9]: Introduite par le ch. II de la LF du 21 mars 2003, en vigueur depuis le 1<sup>er</sup> janv. 2004 ([RO **2003** 4843](https://fedlex.data.admin.ch/eli/oc/2003/710); [FF **2001** 5819](https://fedlex.data.admin.ch/eli/fga/2001/1033)).
-[^art_367-10]: La désignation de l’unité administrative a été adaptée au 1<sup>er</sup> janv. 2019 en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles ([RS **170.512.1**](https://fedlex.data.admin.ch/eli/cc/2015/670)).
-[^art_367-11]: Introduite par l’annexe ch. 1 de la LF du 3 oct. 2008 sur les systèmes d’information de l’armée, en vigueur depuis le 1<sup>er</sup> janv 2010 ([RO **2009** 6617](https://fedlex.data.admin.ch/eli/oc/2009/823); [FF **2008** 2841](https://fedlex.data.admin.ch/eli/fga/2008/701)).
-[^art_367-12]: Introduite par l’annexe ch. 3 de la LF du 23 déc. 2011 sur la protection extraprocédurale des témoins, en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2012** 6715](https://fedlex.data.admin.ch/eli/oc/2012/814); [FF **2011** 1](https://fedlex.data.admin.ch/eli/fga/2011/1)).
-[^art_367-13]: [RS **312.2**](https://fedlex.data.admin.ch/eli/cc/2012/814)
-[^art_367-14]: Introduite par l’annexe ch. II 5 de la LF du 25 sept. 2017 sur le renseignement, en vigueur depuis le 1<sup>er</sup> sept. 2017 ([RO **2017** 4095](https://fedlex.data.admin.ch/eli/oc/2017/494); [FF **2014** 2029](https://fedlex.data.admin.ch/eli/fga/2014/407)).
-[^art_367-15]: Introduite par le ch. I 6 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1<sup>er</sup> janv. 2022 ([RO **2021** 565](https://fedlex.data.admin.ch/eli/oc/2021/565), [672](https://fedlex.data.admin.ch/eli/oc/2021/672); [FF **2019** 4541](https://fedlex.data.admin.ch/eli/fga/2019/1718)).
-[^art_367-16]: [RS **748.0**](https://fedlex.data.admin.ch/eli/cc/1950/471_491_479)
-[^art_367-17]: Nouvelle expression selon l’annexe ch. 2 de la LF du 18 mars 2016, en vigueur depuis le 1<sup>er</sup> janv. 2018 ([RO **2016** 4277](https://fedlex.data.admin.ch/eli/oc/2016/714); [**2017** 2297](https://fedlex.data.admin.ch/eli/oc/2017/215); [FF **2014** 6693](https://fedlex.data.admin.ch/eli/fga/2014/1566)).
-[^art_367-18]: [RS **510.10**](https://fedlex.data.admin.ch/eli/cc/1995/4093_4093_4093)
-[^art_367-19]: Nouvelle teneur selon l’annexe ch. II 5 de la LF du 25 sept. 2017 sur le renseignement, en vigueur depuis le 1<sup>er</sup> sept. 2017 ([RO **2017** 4095](https://fedlex.data.admin.ch/eli/oc/2017/494); [FF **2014** 2029](https://fedlex.data.admin.ch/eli/fga/2014/407)).
-[^art_367-20]: Introduit par l’annexe ch. 1 de la LF du 3 oct. 2008 sur les systèmes d’information de l’armée ([RO **2009** 6617](https://fedlex.data.admin.ch/eli/oc/2009/823); [FF **2008** 2841](https://fedlex.data.admin.ch/eli/fga/2008/701)). Nouvelle teneur selon l’annexe ch. 2 de la LF du 19 mars 2010, en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2010** 6015](https://fedlex.data.admin.ch/eli/oc/2010/869), [**2011** 487](https://fedlex.data.admin.ch/eli/oc/2011/66); [FF **2009** 5331](https://fedlex.data.admin.ch/eli/fga/2009/1057)).
-[^art_367-21]: Introduit par le ch. I 1 de la LF du 20 mars 2015 (Mise en œuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le 1<sup>er</sup> oct. 2016 ([RO **2016** 2329](https://fedlex.data.admin.ch/eli/oc/2016/380); [FF **2013** 5373](https://fedlex.data.admin.ch/eli/fga/2013/1078)).
-[^art_367-22]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 18 mars 2016, en vigueur depuis le 1<sup>er</sup> janv. 2018 ([RO **2016** 4277](https://fedlex.data.admin.ch/eli/oc/2016/714); [**2017** 2297](https://fedlex.data.admin.ch/eli/oc/2017/215); [FF **2014** 6693](https://fedlex.data.admin.ch/eli/fga/2014/1566)).
-[^art_367-23]: Anciennement al. 2<sup>ter</sup>. Introduit par l’annexe ch. 1 de la LF du 3 oct. 2008 sur les systèmes d’information de l’armée ([RO **2009** 6617](https://fedlex.data.admin.ch/eli/oc/2009/823); [FF **2008** 2841](https://fedlex.data.admin.ch/eli/fga/2008/701)). Nouvelle teneur selon l’annexe ch. 2 de la LF du 19 mars 2010, en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2010** 6015](https://fedlex.data.admin.ch/eli/oc/2010/869); [**2011** 487](https://fedlex.data.admin.ch/eli/oc/2011/66); [FF **2009** 5331](https://fedlex.data.admin.ch/eli/fga/2009/1057)).
-[^art_367-24]: Introduit par l’annexe ch. 2 de la LF du 19 mars 2010 ([RO **2010** 6015](https://fedlex.data.admin.ch/eli/oc/2010/869); [FF **2009** 5331](https://fedlex.data.admin.ch/eli/fga/2009/1057)). Nouvelle teneur selon le ch. I 1 de la LF du 20 mars 2015 (Mise en œuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le 1<sup>er</sup> oct. 2016 ([RO **2016** 2329](https://fedlex.data.admin.ch/eli/oc/2016/380); [FF **2013** 5373](https://fedlex.data.admin.ch/eli/fga/2013/1078)).
-[^art_367-25]: Introduit par le ch. I 1 de la LF du 20 mars 2015 (Mise en œuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le 1<sup>er</sup> oct. 2016 ([RO **2016** 2329](https://fedlex.data.admin.ch/eli/oc/2016/380); [FF **2013** 5373](https://fedlex.data.admin.ch/eli/fga/2013/1078)).
-[^art_367-26]: Anciennement al. 2<sup>sexies</sup>. Introduit par les art. 34 ch. 1 et 36 de la LF du 17 juin 2011 sur l’encouragement du sport et de l’activité physique, en vigueur depuis le 1<sup>er</sup> oct. 2012 ([RO **2012** 3953](https://fedlex.data.admin.ch/eli/oc/2012/460); [FF **2009** 7401](https://fedlex.data.admin.ch/eli/fga/2009/1425)).
-[^art_367-27]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles ([RO **2004** 4237](https://fedlex.data.admin.ch/eli/oc/2004/629)).
-[^art_367-28]: Nouvelle teneur selon le ch. I 6 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1<sup>er</sup> janv. 2022 ([RO **2021** 565](https://fedlex.data.admin.ch/eli/oc/2021/565), [672](https://fedlex.data.admin.ch/eli/oc/2021/672); [FF **2019** 4541](https://fedlex.data.admin.ch/eli/fga/2019/1718)).
-[^art_367-29]: Introduit par le ch. II 1 de la LF du 3 oct. 2008 ([RO **2009** 1093](https://fedlex.data.admin.ch/eli/oc/2009/172); [FF **2008** 2379](https://fedlex.data.admin.ch/eli/fga/2008/609)). Abrogé par selon le ch. II 1 de la LF du 25 sept. 2015, avec effet au 1<sup>er</sup> juil. 2016 ([RO **2016** 1883](https://fedlex.data.admin.ch/eli/oc/2016/330); [FF **2014** 6493](https://fedlex.data.admin.ch/eli/fga/2014/1528)).
-[^art_367-30]: Introduit par l’art. 34 ch. 1 de la LF du 17 juin 2011 sur l’encouragement du sport et de l’activité physique, en vigueur depuis le 1<sup>er</sup> oct. 2012 ([RO **2012** 3953](https://fedlex.data.admin.ch/eli/oc/2012/460); [FF **2009** 7401](https://fedlex.data.admin.ch/eli/fga/2009/1425)).
+[^art_367-3]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 25 sept. 2020 sur les précurseurs de substances explosibles, en vigueur depuis le 1<sup>er</sup> janv. 2023 ([RO **2022** 352](https://fedlex.data.admin.ch/eli/oc/2022/352); [FF **2020** 153](https://fedlex.data.admin.ch/eli/fga/2020/14)). Cette mod. sera sans objet ou abrogée au moment de l’entrée en vigueur de la loi du 17 juin 2019 sur le casier judiciaire ([RS **330**](https://fedlex.data.admin.ch/eli/cc/2022/600); [FF **2016** 4703](https://fedlex.data.admin.ch/eli/fga/2016/1052)) ([RO **2022** 352](https://fedlex.data.admin.ch/eli/oc/2022/352)art. 42).
+[^art_367-4]: [RS **941.42**](https://fedlex.data.admin.ch/eli/cc/2022/352)
+[^art_367-5]: Nouvelle expression selon l’annexe ch. 2 de la LF du 18 mars 2016, en vigueur depuis le 1<sup>er</sup> janv. 2018 ([RO **2016** 4277](https://fedlex.data.admin.ch/eli/oc/2016/714), [**2017** 2297](https://fedlex.data.admin.ch/eli/oc/2017/215); [FF **2014** 6693](https://fedlex.data.admin.ch/eli/fga/2014/1566)).
+[^art_367-6]: Nouvelle teneur selon le ch. I 3 de l’O du 3 nov. 2004 relative à l’adaptation de disp. légales à la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le 1<sup>er</sup> janv. 2005 ([RO **2004** 4655](https://fedlex.data.admin.ch/eli/oc/2004/715)).
+[^art_367-7]: La désignation de l’unité administrative a été adaptée au 1<sup>er</sup> janv. 2015 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles ([RO **2004** 4237](https://fedlex.data.admin.ch/eli/oc/2004/629)).
+[^art_367-8]: Abrogée par le ch. I 3 de l’O du 3 nov. 2004 relative à l’adaptation de disp. légales à la suite de la réunion des offices fédéraux IMES et ODR, avec effet au 1<sup>er</sup> janv. 2005 ([RO **2004** 4655](https://fedlex.data.admin.ch/eli/oc/2004/715)).
+[^art_367-9]: Nouvelle teneur selon l’annexe ch. II 5 de la LF du 25 sept. 2017 sur le renseignement, en vigueur depuis le 1<sup>er</sup> sept. 2017 ([RO **2017** 4095](https://fedlex.data.admin.ch/eli/oc/2017/494); [FF **2014** 2029](https://fedlex.data.admin.ch/eli/fga/2014/407)).
+[^art_367-10]: [RS **120**](https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546)
+[^art_367-11]: Introduite par le ch. II de la LF du 21 mars 2003, en vigueur depuis le 1<sup>er</sup> janv. 2004 ([RO **2003** 4843](https://fedlex.data.admin.ch/eli/oc/2003/710); [FF **2001** 5819](https://fedlex.data.admin.ch/eli/fga/2001/1033)).
+[^art_367-12]: La désignation de l’unité administrative a été adaptée au 1<sup>er</sup> janv. 2019 en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles ([RS **170.512.1**](https://fedlex.data.admin.ch/eli/cc/2015/670)).
+[^art_367-13]: Introduite par l’annexe ch. 1 de la LF du 3 oct. 2008 sur les systèmes d’information de l’armée, en vigueur depuis le 1<sup>er</sup> janv 2010 ([RO **2009** 6617](https://fedlex.data.admin.ch/eli/oc/2009/823); [FF **2008** 2841](https://fedlex.data.admin.ch/eli/fga/2008/701)).
+[^art_367-14]: Introduite par l’annexe ch. 3 de la LF du 23 déc. 2011 sur la protection extraprocédurale des témoins, en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2012** 6715](https://fedlex.data.admin.ch/eli/oc/2012/814); [FF **2011** 1](https://fedlex.data.admin.ch/eli/fga/2011/1)).
+[^art_367-15]: [RS **312.2**](https://fedlex.data.admin.ch/eli/cc/2012/814)
+[^art_367-16]: Introduite par l’annexe ch. II 5 de la LF du 25 sept. 2017 sur le renseignement, en vigueur depuis le 1<sup>er</sup> sept. 2017 ([RO **2017** 4095](https://fedlex.data.admin.ch/eli/oc/2017/494); [FF **2014** 2029](https://fedlex.data.admin.ch/eli/fga/2014/407)).
+[^art_367-17]: Introduite par le ch. I 6 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1<sup>er</sup> janv. 2022 ([RO **2021** 565](https://fedlex.data.admin.ch/eli/oc/2021/565), [672](https://fedlex.data.admin.ch/eli/oc/2021/672); [FF **2019** 4541](https://fedlex.data.admin.ch/eli/fga/2019/1718)).
+[^art_367-18]: [RS **748.0**](https://fedlex.data.admin.ch/eli/cc/1950/471_491_479)
+[^art_367-19]: Nouvelle expression selon l’annexe ch. 2 de la LF du 18 mars 2016, en vigueur depuis le 1<sup>er</sup> janv. 2018 ([RO **2016** 4277](https://fedlex.data.admin.ch/eli/oc/2016/714); [**2017** 2297](https://fedlex.data.admin.ch/eli/oc/2017/215); [FF **2014** 6693](https://fedlex.data.admin.ch/eli/fga/2014/1566)).
+[^art_367-20]: [RS **510.10**](https://fedlex.data.admin.ch/eli/cc/1995/4093_4093_4093)
+[^art_367-21]: Nouvelle teneur selon l’annexe ch. II 5 de la LF du 25 sept. 2017 sur le renseignement, en vigueur depuis le 1<sup>er</sup> sept. 2017 ([RO **2017** 4095](https://fedlex.data.admin.ch/eli/oc/2017/494); [FF **2014** 2029](https://fedlex.data.admin.ch/eli/fga/2014/407)).
+[^art_367-22]: Introduit par l’annexe ch. 1 de la LF du 3 oct. 2008 sur les systèmes d’information de l’armée ([RO **2009** 6617](https://fedlex.data.admin.ch/eli/oc/2009/823); [FF **2008** 2841](https://fedlex.data.admin.ch/eli/fga/2008/701)). Nouvelle teneur selon l’annexe ch. 2 de la LF du 19 mars 2010, en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2010** 6015](https://fedlex.data.admin.ch/eli/oc/2010/869), [**2011** 487](https://fedlex.data.admin.ch/eli/oc/2011/66); [FF **2009** 5331](https://fedlex.data.admin.ch/eli/fga/2009/1057)).
+[^art_367-23]: Introduit par le ch. I 1 de la LF du 20 mars 2015 (Mise en œuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le 1<sup>er</sup> oct. 2016 ([RO **2016** 2329](https://fedlex.data.admin.ch/eli/oc/2016/380); [FF **2013** 5373](https://fedlex.data.admin.ch/eli/fga/2013/1078)).
+[^art_367-24]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 18 mars 2016, en vigueur depuis le 1<sup>er</sup> janv. 2018 ([RO **2016** 4277](https://fedlex.data.admin.ch/eli/oc/2016/714); [**2017** 2297](https://fedlex.data.admin.ch/eli/oc/2017/215); [FF **2014** 6693](https://fedlex.data.admin.ch/eli/fga/2014/1566)).
+[^art_367-25]: Anciennement al. 2<sup>ter</sup>. Introduit par l’annexe ch. 1 de la LF du 3 oct. 2008 sur les systèmes d’information de l’armée ([RO **2009** 6617](https://fedlex.data.admin.ch/eli/oc/2009/823); [FF **2008** 2841](https://fedlex.data.admin.ch/eli/fga/2008/701)). Nouvelle teneur selon l’annexe ch. 2 de la LF du 19 mars 2010, en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2010** 6015](https://fedlex.data.admin.ch/eli/oc/2010/869); [**2011** 487](https://fedlex.data.admin.ch/eli/oc/2011/66); [FF **2009** 5331](https://fedlex.data.admin.ch/eli/fga/2009/1057)).
+[^art_367-26]: Introduit par l’annexe ch. 2 de la LF du 19 mars 2010 ([RO **2010** 6015](https://fedlex.data.admin.ch/eli/oc/2010/869); [FF **2009** 5331](https://fedlex.data.admin.ch/eli/fga/2009/1057)). Nouvelle teneur selon le ch. I 1 de la LF du 20 mars 2015 (Mise en œuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le 1<sup>er</sup> oct. 2016 ([RO **2016** 2329](https://fedlex.data.admin.ch/eli/oc/2016/380); [FF **2013** 5373](https://fedlex.data.admin.ch/eli/fga/2013/1078)).
+[^art_367-27]: Introduit par le ch. I 1 de la LF du 20 mars 2015 (Mise en œuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le 1<sup>er</sup> oct. 2016 ([RO **2016** 2329](https://fedlex.data.admin.ch/eli/oc/2016/380); [FF **2013** 5373](https://fedlex.data.admin.ch/eli/fga/2013/1078)).
+[^art_367-28]: Anciennement al. 2<sup>sexies</sup>. Introduit par les art. 34 ch. 1 et 36 de la LF du 17 juin 2011 sur l’encouragement du sport et de l’activité physique, en vigueur depuis le 1<sup>er</sup> oct. 2012 ([RO **2012** 3953](https://fedlex.data.admin.ch/eli/oc/2012/460); [FF **2009** 7401](https://fedlex.data.admin.ch/eli/fga/2009/1425)).
+[^art_367-29]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles ([RO **2004** 4237](https://fedlex.data.admin.ch/eli/oc/2004/629)).
+[^art_367-30]: Nouvelle teneur selon le ch. I 6 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1<sup>er</sup> janv. 2022 ([RO **2021** 565](https://fedlex.data.admin.ch/eli/oc/2021/565), [672](https://fedlex.data.admin.ch/eli/oc/2021/672); [FF **2019** 4541](https://fedlex.data.admin.ch/eli/fga/2019/1718)).
+[^art_367-31]: Introduit par le ch. II 1 de la LF du 3 oct. 2008 ([RO **2009** 1093](https://fedlex.data.admin.ch/eli/oc/2009/172); [FF **2008** 2379](https://fedlex.data.admin.ch/eli/fga/2008/609)). Abrogé par selon le ch. II 1 de la LF du 25 sept. 2015, avec effet au 1<sup>er</sup> juil. 2016 ([RO **2016** 1883](https://fedlex.data.admin.ch/eli/oc/2016/330); [FF **2014** 6493](https://fedlex.data.admin.ch/eli/fga/2014/1528)).
+[^art_367-32]: Introduit par l’art. 34 ch. 1 de la LF du 17 juin 2011 sur l’encouragement du sport et de l’activité physique, en vigueur depuis le 1<sup>er</sup> oct. 2012 ([RO **2012** 3953](https://fedlex.data.admin.ch/eli/oc/2012/460); [FF **2009** 7401](https://fedlex.data.admin.ch/eli/fga/2009/1425)).
 
 #### Communication de faits donnant lieu à une inscription
 
@@ -5814,7 +5853,7 @@ L’autorité fédérale compétente peut communiquer à l’État dont le conda
 
 <sup>7</sup> L’inscription ne doit pas pouvoir être reconstituée après son élimination. Le jugement éliminé ne peut plus être opposé à la personne concernée.
 
-<sup>8</sup> Les inscriptions portées au casier judiciaire ne sont pas archivées.
+<sup>8</sup> Les inscriptions portées au casier judiciaire ne sont pas archivées.<br>
 
 [^art_369-1]: Nouvelle teneur selon l’art. 44 ch. 1 du droit pénal des mineurs du 20 juin 2003, en vigueur depuis le 1<sup>er</sup> janv. 2007 ([RO **2006** 3545](https://fedlex.data.admin.ch/eli/oc/2006/551); FF **1999** 1787).
 [^art_369-2]: Introduite par l’art. 44 ch. 1 du droit pénal des mineurs du 20 juin 2003, en vigueur depuis le 1<sup>er</sup> janv. 2007 ([RO **2006** 3545](https://fedlex.data.admin.ch/eli/oc/2006/551); FF **1999** 1787).
@@ -6210,7 +6249,7 @@ Le présent code entre en vigueur le 1<sup>er</sup> janvier 1942.
 
 Les cantons doivent créer des établissements pour l’exécution des mesures visées aux art. 59, al. 3, et 64, al. 3, dans les dix ans qui suivent l’entrée en vigueur des présentes modifications.
 
-## Disposition transitoire de la modification du 12 décembre 2014[^disposition_transitoire_de_la_modificati-1]
+## Disposition transitoire de la modification du 26 septembre 2014[^disposition_transitoire_de_la_modificati-1]
 
 [^dispositions_finales_de_la_modification_-3]: [RO **1971** 777](https://fedlex.data.admin.ch/eli/oc/1971/777_777_777)
 [^dispositions_finales_de_la_modification_-4]: RS **3** 193
@@ -6221,17 +6260,18 @@ Les cantons doivent créer des établissements pour l’exécution des mesures v
 [^dispositions_finales_de_la_modification_-9]: [RO **1971** 777](https://fedlex.data.admin.ch/eli/oc/1971/777_777_777)
 [^dispositions_finales_de_la_modification_-10]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1<sup>er</sup> janv. 2007 ([RO **2006** 3539](https://fedlex.data.admin.ch/eli/oc/2006/550); [FF **2005** 4425](https://fedlex.data.admin.ch/eli/fga/2005/735)).
 [^dispositions_finales_de_la_modification_-11]: Introduit par le ch. I de la LF du 24 mars 2006 (Correctifs en matière de sanctions et casier judiciaire), en vigueur depuis le 1<sup>er</sup> janv. 2007 ([RO **2006** 3539](https://fedlex.data.admin.ch/eli/oc/2006/550); [FF **2005** 4425](https://fedlex.data.admin.ch/eli/fga/2005/735)).
-[^disposition_transitoire_de_la_modificati-1]: [RO **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 585](https://fedlex.data.admin.ch/eli/fga/2014/100)
+[^disposition_transitoire_de_la_modificati-1]: [RO **2015** 1623](https://fedlex.data.admin.ch/eli/oc/2015/321); [FF **2014** 863](https://fedlex.data.admin.ch/eli/fga/2014/136), [885](https://fedlex.data.admin.ch/eli/fga/2014/138)
+
+Le droit à l’information prévu à l’art. 92*a* s’applique aussi à l’exécution ordonnée en vertu de l’ancien droit.
+
+## Disposition transitoire de la modification du 12 décembre 2014[^disposition_transitoire_de_la_modificati-2]
+
+[^disposition_transitoire_de_la_modificati-2]: [RO **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 585](https://fedlex.data.admin.ch/eli/fga/2014/100)
 
 L’art. 305<sup>bis</sup> ne s’applique pas aux délits fiscaux qualifiés visés à l’art. 305<sup>bis</sup>, ch. 1bis, qui ont été commis avant l’entrée en vigueur de la modification du 12 décembre 2014.
 
-## Disposition transitoire de la modification du 26 septembre 2014
-
-Le droit à l’information prévu à l’art. 92*a* s’applique aussi à l’exécution ordonnée en vertu de l’ancien droit.[^disposition_transitoire_de_la_modificati-2]
-
 ## Disposition transitoire de la modification du 19 juin 2015[^disposition_transitoire_de_la_modificati-3]
 
-[^disposition_transitoire_de_la_modificati-2]: [RO **2015** 1623](https://fedlex.data.admin.ch/eli/oc/2015/321); [FF **2014** 863](https://fedlex.data.admin.ch/eli/fga/2014/136), [885](https://fedlex.data.admin.ch/eli/fga/2014/138)
 [^disposition_transitoire_de_la_modificati-3]: [RO **2016** 1249](https://fedlex.data.admin.ch/eli/oc/2016/249); [FF **2012** 4385](https://fedlex.data.admin.ch/eli/fga/2012/670)
 
 Il ne peut y avoir de sursis à l’exécution d’une peine (art. 42, al. 1) qu’en cas de circonstances particulièrement favorables si, durant les cinq ans qui précèdent l’infraction, l’auteur a été condamné à une peine pécuniaire de plus de 180 jours-amende en vertu de l’ancien droit.
