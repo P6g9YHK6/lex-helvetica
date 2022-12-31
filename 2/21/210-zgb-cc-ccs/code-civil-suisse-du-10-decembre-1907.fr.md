@@ -3,8 +3,8 @@ sr: "210"
 title: "Code civil suisse du 10 décembre 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20220701/fr"
-version_date: "2022-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20230101/fr"
+version_date: "2023-01-01"
 type: "Loi fédérale"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -13,7 +13,7 @@ source_format: "xml"
 
 # Code civil suisse
 
-du 10 décembre 1907 (Etat le 1<sup>er</sup> juillet 2022)
+du 10 décembre 1907 (État le 1<sup>er</sup> janvier 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -583,7 +583,7 @@ Si l’absent reparaît avant l’expiration du délai, si l’on a de ses nouve
 
 [^art_38-1]: Introduit par le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1<sup>er</sup> janv. 2000 ([RO **1999** 1118](https://fedlex.data.admin.ch/eli/oc/1999/149); [FF **1996** I 1](https://fedlex.data.admin.ch/eli/fga/1996/1_1_1_1)).
 
-#### Chapitre II:**[^chapitre_ii_des_actes_de_l_état_civil-1]** Des actes de l’état civil
+#### Chapitre II:[^chapitre_ii_des_actes_de_l_état_civil-1] Des actes de l’état civil
 
 [^chapitre_ii_des_actes_de_l_état_civil-1]: Nouvelle teneur selon le ch. I 1 de la LF du 26 juin 1998, en vigueur depuis le 1<sup>er</sup> janv. 2000 ([RO **1999** 1118](https://fedlex.data.admin.ch/eli/oc/1999/149); [FF **1996** I 1](https://fedlex.data.admin.ch/eli/fga/1996/1_1_1_1)).
 
@@ -858,7 +858,7 @@ Les personnes morales ont l’exercice des droits civils dès qu’elles possèd
 
 Le siège des personnes morales est, sauf disposition contraire des statuts, au siège de leur administration.
 
-[^art_56-1]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1<sup>er</sup> janvier 2008 ([RO **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2949](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3745](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^art_56-1]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1<sup>er</sup> janv. 2008 ([RO **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2949](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3745](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 ##### E. Suppression de la personnalité
 
@@ -904,7 +904,7 @@ Les biens des personnes morales sont liquidés en conformité des règles applic
 
 ###### II. Inscription au registre du commerce[^ii_inscription_au_registre_du_commerce-1]
 
-[^ii_inscription_au_registre_du_commerce-1]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1<sup>er</sup> janvier 2008 ([RO **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2949](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3745](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^ii_inscription_au_registre_du_commerce-1]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1<sup>er</sup> janv. 2008 ([RO **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2949](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3745](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 ###### Art. 61
 
@@ -913,11 +913,32 @@ Les biens des personnes morales sont liquidés en conformité des règles applic
 <sup>2</sup> Est tenue de s’inscrire toute association:
 
 - 1. qui, pour atteindre son but, exerce une industrie en la forme commerciale;
-- 2. qui est soumise à l’obligation de faire réviser ses comptes.[^art_61-1]
+- 2. qui est soumise à l’obligation de faire réviser ses comptes;
+- 3.[^art_61-1] qui, à titre principal, collecte ou distribue directement ou indirectement des fonds à l’étranger à des fins caritatives, religieuses, culturelles, éducatives ou sociales.[^art_61-2]
 
-<sup>3</sup> Les statuts et l’état des membres de la direction sont joints à la demande d’inscription.
+<sup>2bis</sup> Le Conseil fédéral édicte les dispositions d’exécution concernant l’inscription obligatoire au registre du commerce.[^art_61-3]
 
-[^art_61-1]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1<sup>er</sup> janvier 2008 ([RO **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2949](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3745](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+<sup>2ter</sup> Il peut exempter des associations visées à l’al. 2, ch. 3, de l’obligation de s’inscrire si, compte tenu, en particulier, du montant des fonds collectés ou distribués, de la provenance ou de la destination des fonds collectés ou distribués ou de l’affectation des fonds collectés ou distribués, elles présentent un risque faible d’être exploitées à des fins de blanchiment d’argent ou de financement du terrorisme.[^art_61-4]
+
+<sup>3</sup> …[^art_61-5]
+
+[^art_61-1]: Introduit par l’annexe 1 ch. 1 de la LF du 19 mars 2021, en vigueur depuis le 1<sup>er</sup> janv. 2023 ([RO **2021** 656](https://fedlex.data.admin.ch/eli/oc/2021/656); [**2022** 551](https://fedlex.data.admin.ch/eli/oc/2022/551); [FF **2019** 5237](https://fedlex.data.admin.ch/eli/fga/2019/1932)).
+[^art_61-2]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1<sup>er</sup> janv. 2008 ([RO **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2949](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3745](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^art_61-3]: Introduit par l’annexe 1 ch. 1 de la LF du 19 mars 2021, en vigueur depuis le 1<sup>er</sup> janv. 2023 ([RO **2021** 656](https://fedlex.data.admin.ch/eli/oc/2021/656); [**2022** 551](https://fedlex.data.admin.ch/eli/oc/2022/551); [FF **2019** 5237](https://fedlex.data.admin.ch/eli/fga/2019/1932)).
+[^art_61-4]: Introduit par l’annexe ch. 1 de la LF du 19 mars 2021, en vigueur depuis le 1<sup>er</sup> janv. 2023 ([RO **2021** 656](https://fedlex.data.admin.ch/eli/oc/2021/656); [**2022** 551](https://fedlex.data.admin.ch/eli/oc/2022/551); [FF **2019** 5237](https://fedlex.data.admin.ch/eli/fga/2019/1932)).
+[^art_61-5]: Abrogé par l’annexe 1 ch. 1 de la LF du 19 juin 2020 (Droit de la société anonyme), avec effet au 1<sup>er</sup> janv. 2023 ([RO **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 353](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+
+###### II*a.* Liste des membres
+
+###### Art. 61*a*[^art_61a-1]
+
+<sup>1</sup> Les associations tenues de s’inscrire au registre du commerce tiennent une liste des membres où sont mentionnés soit le prénom et le nom soit la raison sociale et l’adresse de chaque membre.
+
+<sup>2</sup> Elles tiennent cette liste de manière qu’il soit possible d’y accéder en tout temps en Suisse.
+
+<sup>3</sup> Elles conservent les informations relatives à chaque membre et les éventuelles pièces justificatives pendant cinq ans après la radiation du membre concerné.
+
+[^art_61a-1]: Introduit par l’annexe 1 ch. 1 de la LF du 19 mars 2021, en vigueur depuis le 1<sup>er</sup> janv. 2023 ([RO **2021** 656](https://fedlex.data.admin.ch/eli/oc/2021/656); [**2022** 551](https://fedlex.data.admin.ch/eli/oc/2022/551); [FF **2019** 5237](https://fedlex.data.admin.ch/eli/fga/2019/1932)).
 
 ###### III. Associations sans personnalité
 
@@ -987,11 +1008,15 @@ Tout sociétaire est de par la loi privé de son droit de vote dans les décisio
 
 ###### 1. Droits et devoirs en général[^1_droits_et_devoirs_en_général-1]
 
-[^1_droits_et_devoirs_en_général-1]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1<sup>er</sup> janvier 2008 ([RO **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2949](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3745](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^1_droits_et_devoirs_en_général-1]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1<sup>er</sup> janv. 2008 ([RO **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2949](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3745](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 ###### Art. 69
 
-La direction a le droit et le devoir de gérer les affaires de l’association et de la représenter en conformité des statuts.
+<sup>1</sup> La direction a le droit et le devoir de gérer les affaires de l’association et de la représenter en conformité des statuts.
+
+<sup>2</sup> Les associations tenues de s’inscrire au registre du commerce doivent pouvoir être représentées par une personne domiciliée en Suisse. Cette personne doit avoir accès à la liste des membres.[^art_69-1]
+
+[^art_69-1]: Introduit par l’annexe 1 ch. 1 de la LF du 19 mars 2021, en vigueur depuis le 1<sup>er</sup> janv. 2023 ([RO **2021** 656](https://fedlex.data.admin.ch/eli/oc/2021/656); [**2022** 551](https://fedlex.data.admin.ch/eli/oc/2022/551); [FF **2019** 5237](https://fedlex.data.admin.ch/eli/fga/2019/1932)).
 
 ###### 2. Comptabilité
 
@@ -1018,14 +1043,14 @@ La direction tient les livres de l’association. Les dispositions du code des o
 
 <sup>4</sup> Dans les autres cas, les statuts et l’assemblée générale peuvent organiser le contrôle librement.
 
-[^art_69b-1]: Introduit par l’annexe ch. 1 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1<sup>er</sup> janvier 2008 ([RO **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2949](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3745](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^art_69b-1]: Introduit par l’annexe ch. 1 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1<sup>er</sup> janv. 2008 ([RO **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2949](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3745](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 [^art_69b-2]: [RS **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
 
 ###### IV. Carences dans l’organisation de l’association
 
 ###### Art. 69*c*[^art_69c-1]
 
-<sup>1</sup> Lorsque l’association ne possède pas l’un des organes prescrits ou n’a plus de domicile à son siège, un membre ou un créancier peut requérir du tribunal qu’il prenne les mesures nécessaires.[^art_69c-2]
+<sup>1</sup> Lorsque l’association ne possède pas l’un des organes prescrits, ne tient pas la liste des membres selon l’art. 61*a* ou n’a plus de domicile à son siège, un membre ou un créancier peut requérir du tribunal qu’il prenne les mesures nécessaires.[^art_69c-2]
 
 <sup>2</sup> Le juge peut notamment fixer à l’association un délai pour régulariser sa situation; si nécessaire, il nomme un commissaire.
 
@@ -1033,8 +1058,16 @@ La direction tient les livres de l’association. Les dispositions du code des o
 
 <sup>4</sup> Pour de justes motifs, l’association peut demander au juge de révoquer une personne qu’il a nommée.
 
-[^art_69c-1]: Introduit par l’annexe ch. 1 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1<sup>er</sup> janvier 2008 ([RO **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2949](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3745](https://fedlex.data.admin.ch/eli/fga/2004/680)).
-[^art_69c-2]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 17 mars 2017 (Droit du registre du commerce), en vigueur depuis le 1<sup>er</sup> janv. 2021 ([RO **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [FF **2015** 3255](https://fedlex.data.admin.ch/eli/fga/2015/956)).
+[^art_69c-1]: Introduit par l’annexe ch. 1 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1<sup>er</sup> janv. 2008 ([RO **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2949](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3745](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^art_69c-2]: Nouvelle teneur selon l’annexe 1 ch. 1 de la LF du 19 mars 2021, en vigueur depuis le 1<sup>er</sup> janv. 2023 ([RO **2021** 656](https://fedlex.data.admin.ch/eli/oc/2021/656); [**2022** 551](https://fedlex.data.admin.ch/eli/oc/2022/551); [FF **2019** 5237](https://fedlex.data.admin.ch/eli/fga/2019/1932)).
+
+##### B<sup>bis</sup>. Menace d’insolvabilité et surendettement
+
+###### Art. 69*d*[^art_69d-1]
+
+Les dispositions du droit de la société anonyme régissant la menace d’insolvabilité et le surendettement ainsi que la réévaluation des immeubles et des participations s’appliquent par analogie aux associations tenues de requérir leur inscription au registre du commerce.
+
+[^art_69d-1]: Introduit par l’annexe ch. 1 de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1<sup>er</sup> janv. 2023 ([RO **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 353](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ##### C. Sociétaires
 
@@ -1184,7 +1217,7 @@ L’organe suprême de la fondation tient les livres de la fondation. Les dispos
 
 <sup>4</sup> Lorsque la fondation est tenue à un contrôle restreint, l’autorité de surveillance peut exiger un contrôle ordinaire, si cela est nécessaire pour révéler l’état du patrimoine et les résultats de la fondation.
 
-[^art_83b-1]: Introduit par le ch. I de la LF du 8 oct. 2004 (Droit des fondations; [RO **2005** 4545](https://fedlex.data.admin.ch/eli/oc/2005/591); [FF **2003** 7425](https://fedlex.data.admin.ch/eli/fga/2003/1402)[7463](https://fedlex.data.admin.ch/eli/fga/2003/1404)). Nouvelle teneur selon l’annexe ch. 1 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1<sup>er</sup> janvier 2008 ([RO **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2949](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3745](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^art_83b-1]: Introduit par le ch. I de la LF du 8 oct. 2004 (Droit des fondations; [RO **2005** 4545](https://fedlex.data.admin.ch/eli/oc/2005/591); [FF **2003** 7425](https://fedlex.data.admin.ch/eli/fga/2003/1402)[7463](https://fedlex.data.admin.ch/eli/fga/2003/1404)). Nouvelle teneur selon l’annexe ch. 1 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1<sup>er</sup> janv. 2008 ([RO **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2949](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3745](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 [^art_83b-2]: [RS **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
 
 ###### 2. Rapports avec l’autorité de surveillance
@@ -1193,7 +1226,7 @@ L’organe suprême de la fondation tient les livres de la fondation. Les dispos
 
 L’organe de révision transmet à l’autorité de surveillance une copie du rapport de révision ainsi que de l’ensemble des communications importantes adressées à la fondation.
 
-[^art_83c-1]: Introduit par l’annexe ch. 1 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1<sup>er</sup> janvier 2008 ([RO **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2949](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3745](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^art_83c-1]: Introduit par l’annexe ch. 1 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1<sup>er</sup> janv. 2008 ([RO **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2949](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3745](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 ###### IV. Carences dans l’organisation de la fondation
 
@@ -1210,7 +1243,7 @@ L’organe de révision transmet à l’autorité de surveillance une copie du r
 
 <sup>4</sup> Pour de justes motifs, la fondation peut demander à l’autorité de surveillance de révoquer une personne qu’elle a nommée.
 
-[^art_83d-1]: Introduit par l’annexe ch. 1 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1<sup>er</sup> janvier 2008 ([RO **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2949](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3745](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^art_83d-1]: Introduit par l’annexe ch. 1 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1<sup>er</sup> janv. 2008 ([RO **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2949](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3745](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 [^art_83d-2]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 17 mars 2017 (Droit du registre du commerce), en vigueur depuis le 1<sup>er</sup> janv. 2021 ([RO **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [FF **2015** 3255](https://fedlex.data.admin.ch/eli/fga/2015/956)).
 
 ##### C. Surveillance
@@ -1225,23 +1258,28 @@ L’organe de révision transmet à l’autorité de surveillance une copie du r
 
 [^art_84-1]: Introduit par le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1<sup>er</sup> janv. 2006 ([RO **2005** 4545](https://fedlex.data.admin.ch/eli/oc/2005/591); [FF **2003** 7425](https://fedlex.data.admin.ch/eli/fga/2003/1402)[7463](https://fedlex.data.admin.ch/eli/fga/2003/1404)).
 
-##### C<sup>bis</sup>. Mesures en cas de surendettement et d’insolvabilité
+##### C<sup>bis</sup>. Menace d’insolvabilité et surendettement
 
 ###### Art. 84*a*[^art_84a-1]
 
-<sup>1</sup> Si des raisons sérieuses laissent craindre que la fondation est surendettée ou qu’elle est insolvable à long terme, l’organe suprême de la fondation dresse un bilan intermédiaire fondé sur la valeur vénale des biens et le soumet pour examen à l’organe de révision. Si la fondation n’a pas d’organe de révision, l’organe suprême de la fondation soumet le bilan intermédiaire à l’autorité de surveillance
+<sup>1</sup> En cas de menace d’insolvabilité ou de surendettement, l’organe suprême de la fondation en avise sans délai l’autorité de surveillance.
 
-<sup>2</sup> Si l’organe de révision constate que la fondation est surendettée ou qu’elle est insolvable à long terme, il remet le bilan intermédiaire à l’autorité de surveillance.
+<sup>2</sup> Si l’organe de révision constate que la fondation est insolvable ou surendettée, il en informe l’autorité de surveillance.
 
-<sup>3</sup> L’autorité de surveillance ordonne à l’organe suprême de la fondation de prendre les mesures nécessaires. S’il ne le fait pas, l’autorité de surveillance prend elle-même les mesures qui s’imposent.
+<sup>3</sup> L’autorité de surveillance ordonne à l’organe suprême de la fondation de prendre les mesures nécessaires. S’il ne le fait pas, l’autorité de surveillance prend elle-même les mesures qui s’imposent ou avise le tribunal.
 
-<sup>4</sup> Au besoin, l’autorité de surveillance demande que des mesures d’exécution forcée soient prises; les dispositions du droit des sociétés anonymes relatives à l’ouverture ou l’ajournement de la faillite sont applicables par analogie.
+<sup>4</sup> Les dispositions du droit de la société anonyme régissant le surendettement ainsi que la réévaluation des immeubles et des participations sont applicables par analogie.
 
-[^art_84a-1]: Introduit par le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1<sup>er</sup> janv. 2006 ([RO **2005** 4545](https://fedlex.data.admin.ch/eli/oc/2005/591); [FF **2003** 7425](https://fedlex.data.admin.ch/eli/fga/2003/1402)[7463](https://fedlex.data.admin.ch/eli/fga/2003/1404)).
+[^art_84a-1]: Introduit par le ch. I de la LF du 8 oct. 2004 (Droit des fondations) ([RO **2005** 4545](https://fedlex.data.admin.ch/eli/oc/2005/591); [FF **2003** 7425](https://fedlex.data.admin.ch/eli/fga/2003/1402)[7463](https://fedlex.data.admin.ch/eli/fga/2003/1404)). Nouvelle teneur selon l’annexe ch. 1 de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1<sup>er</sup> janv. 2023 ([RO **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 353](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+
+##### C<sup>ter</sup>. Publicité des indemnités
 
 ###### Art. 84*b*[^art_84b-1]
 
-[^art_84b-1]: Introduit par le ch. I de la LF du 8 oct. 2004 (Droit des fondations; [RO **2005** 4545](https://fedlex.data.admin.ch/eli/oc/2005/591); [FF **2003** 7425](https://fedlex.data.admin.ch/eli/fga/2003/1402)[7463](https://fedlex.data.admin.ch/eli/fga/2003/1404)). Abrogé par l’annexe ch.1 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), avec effet au 1<sup>er</sup> janv. 2008 ([RO **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2949](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3745](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+L’organe suprême de la fondation communique tous les ans à l’autorité de surveillance séparément le montant global des indemnités au sens de l’art. 734*a*, al. 2, du code des obligations[^art_84b-2] qui lui ont été versées directement ou indirectement ainsi qu’à l’éventuelle direction.
+
+[^art_84b-1]: Introduit par le ch. I de la LF du 8 oct. 2004 (Droit des fondations; [RO **2005** 4545](https://fedlex.data.admin.ch/eli/oc/2005/591); [FF **2003** 7425](https://fedlex.data.admin.ch/eli/fga/2003/1402)[7463](https://fedlex.data.admin.ch/eli/fga/2003/1404)). Nouvelle teneur selon l’annexe ch. 1 de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1<sup>er</sup> janv. 2023 ([RO **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 353](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_84b-2]: [RS **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
 
 ##### D. Modification
 
@@ -1345,7 +1383,7 @@ L’autorité de surveillance peut, après avoir entendu l’organe suprême de 
 
 <sup>5</sup> Les bénéficiaires peuvent exiger en justice des prestations de la fondation, lorsqu’ils lui ont versé des contributions ou que les dispositions régissant la fondation leur donnent un droit à des prestations.
 
-<sup>6</sup> Les fondations de prévoyance en faveur du personnel dont l’activité s’étend au domaine de la prévoyance vieillesse, survivants et invalidité et qui sont soumises à la loi du 17 décembre 1993 sur le libre passage (LFLP)[^art_89a-6] sont en outre régies par les dispositions suivantes de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (LPP)[^art_89a-7] sur:[^art_89a-8]
+<sup>6</sup> Les fondations de prévoyance en faveur du personnel dont l’activité s’étend au domaine de la prévoyance vieillesse, survivants et invalidité et qui sont soumises à la loi du 17 décembre 1993 sur le libre-passage (LFLP)[^art_89a-6] sont en outre régies par les dispositions suivantes de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (LPP)[^art_89a-7] sur:[^art_89a-8]
 
 - 1.[^art_89a-9] la définition et les principes de la prévoyance professionnelle et le salaire ou le revenu assuré (art. 1, 33*a* et 33*b*),
 - 2.[^art_89a-10] l’assujettissement des personnes à l’AVS (art. 5, al. 1),
@@ -1369,12 +1407,12 @@ L’autorité de surveillance peut, après avoir entendu l’organe suprême de 
 - 15. la transparence (art. 65*a*),
 - 16. les réserves (art. 65*b*),
 - 17. les contrats d’assurance entre institutions de prévoyance et institutions d’assurance (art. 68, al. 3 et 4),
-- 18. l’administration de la fortune (art. 71),
+- 18.[^art_89a-23] l’administration de la fortune (art. 71) et l’obligation de voter en qualité d’actionnaire (art. 71*a* et 71*b*);
 - 19. le contentieux (art. 73 et 74),
 - 20. les dispositions pénales (art. 75 à 79),
 - 21. le rachat (art. 79*b*),
 - 22. le salaire et le revenu assurable (art. 79*c*),
-- 23. l’information des assurés (art. 86*b*).[^art_89a-23]
+- 23. l’information des assurés (art. 86*b*).[^art_89a-24]
 
 <sup>7</sup> Les fondations de prévoyance en faveur du personnel dont l’activité s’étend au domaine de la prévoyance vieillesse, survivants et invalidité mais qui ne sont pas soumises à la LFLP, comme les fonds patronaux de prévoyance à prestations discrétionnaires et les fondations de financement, sont régies exclusivement par les dispositions suivantes de la LPP sur:
 
@@ -1387,13 +1425,13 @@ L’autorité de surveillance peut, après avoir entendu l’organe suprême de 
 - 7. la surveillance et la haute surveillance (art. 61 à 62*a* et 64 à 64*b*);
 - 8. le contentieux (art. 73 et 74);
 - 9. les dispositions pénales (art. 75 à 79);
-- 10. le traitement fiscal (art. 80, 81, al. 1, et 83).[^art_89a-24]
+- 10. le traitement fiscal (art. 80, 81, al. 1, et 83).[^art_89a-25]
 
 <sup>8</sup> Les fondations de prévoyance visées à l’al. 7 sont en outre régies par les dispositions suivantes:
 
 - 1. elles administrent leur fortune de manière à garantir la sécurité des placements, un rendement raisonnable et à disposer des liquidités nécessaires à l’exécution de leurs tâches;
 - 2. l’autorité de surveillance décide, sur demande du conseil de fondation, de la liquidation partielle des fonds patronaux de prévoyance à prestations discrétionnaires;
-- 3. elles tiennent compte, par analogie, des principes de l’égalité de traitement et de l’adéquation.[^art_89a-25]
+- 3. elles tiennent compte, par analogie, des principes de l’égalité de traitement et de l’adéquation.[^art_89a-26]
 
 [^art_89a-1]: Introduit par le ch. II de la LF du 21 mars 1958, en vigueur depuis le 1<sup>er</sup> juil. 1958 ([RO **1958** 389](https://fedlex.data.admin.ch/eli/oc/1958/379_389_393); [FF **1956** II 845](https://fedlex.data.admin.ch/eli/fga/1956/2_825_845_)). Jusqu’à l’entrée en vigueur de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation) le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114)): art. 89<sup>bis</sup>.
 [^art_89a-2]: [RS **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
@@ -1417,11 +1455,12 @@ L’autorité de surveillance peut, après avoir entendu l’organe suprême de 
 [^art_89a-20]: Nouvelle teneur selon le ch. II 1 de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 3393](https://fedlex.data.admin.ch/eli/oc/2011/458); [FF **2007** 5381](https://fedlex.data.admin.ch/eli/fga/2007/788)).
 [^art_89a-21]: Abrogé par le ch. II 1 de la LF du 19 mars 2010 (Réforme structurelle), avec effet au 1<sup>er</sup> janv. 2012 ([RO **2011** 3393](https://fedlex.data.admin.ch/eli/oc/2011/458); [FF **2007** 5381](https://fedlex.data.admin.ch/eli/fga/2007/788)).
 [^art_89a-22]: Nouvelle teneur selon le ch. II 1 de la LF du 17 déc. 2010 (Financement des institutions de prévoyance de corporations de droit public), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 3385](https://fedlex.data.admin.ch/eli/oc/2011/457); [FF **2008** 7619](https://fedlex.data.admin.ch/eli/fga/2008/1439)).
-[^art_89a-23]: Introduit par le 1 de la LF du 25 juin 1982 sur la prévoyance professionnelle, vieillesse, survivants et invalidité ([RO **1983** 797](https://fedlex.data.admin.ch/eli/oc/1983/797_797_797); [FF **1976** I 117](https://fedlex.data.admin.ch/eli/fga/1976/1_149_117_113)). Nouvelle teneur selon l’annexe ch. 1 de la LF du 3 oct. 2003 (1<sup>re</sup> révision LPP), ch. 6, 7, 10 à 12, 14 ( à l’exception de l’art. 66 al. 4), 15, 17 à 20 et 23 en vigueur depuis le 1<sup>er</sup> avr. 2004, ch. 3 à 5, 8 et 9 13 14 (art. 66 al. 4), 16 en vigueur depuis le 1<sup>er</sup> janv. 2005, ch. 1, 21 et 22 en vigueur depuis le 1<sup>er</sup> janv. 2006 ([RO **2004** 1677](https://fedlex.data.admin.ch/eli/oc/2004/207); [FF **2000** 2495](https://fedlex.data.admin.ch/eli/fga/2000/555)).
-[^art_89a-24]: Introduit par le ch. I de la LF du 25 sept. 2015 (Fondations de prévoyance en faveur du personnel), en vigueur depuis le 1<sup>er</sup> avr. 2016 ([RO **2016** 935](https://fedlex.data.admin.ch/eli/oc/2016/163); [FF **2014** 5929](https://fedlex.data.admin.ch/eli/fga/2014/1295)[6399](https://fedlex.data.admin.ch/eli/fga/2014/1500)).
+[^art_89a-23]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1<sup>er</sup> janv. 2023 ([RO **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 353](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_89a-24]: Introduit par le 1 de la LF du 25 juin 1982 sur la prévoyance professionnelle, vieillesse, survivants et invalidité ([RO **1983** 797](https://fedlex.data.admin.ch/eli/oc/1983/797_797_797); [FF **1976** I 117](https://fedlex.data.admin.ch/eli/fga/1976/1_149_117_113)). Nouvelle teneur selon l’annexe ch. 1 de la LF du 3 oct. 2003 (1<sup>re</sup> révision LPP), ch. 6, 7, 10 à 12, 14 ( à l’exception de l’art. 66 al. 4), 15, 17 à 20 et 23 en vigueur depuis le 1<sup>er</sup> avr. 2004, ch. 3 à 5, 8 et 9 13 14 (art. 66 al. 4), 16 en vigueur depuis le 1<sup>er</sup> janv. 2005, ch. 1, 21 et 22 en vigueur depuis le 1<sup>er</sup> janv. 2006 ([RO **2004** 1677](https://fedlex.data.admin.ch/eli/oc/2004/207); [FF **2000** 2495](https://fedlex.data.admin.ch/eli/fga/2000/555)).
 [^art_89a-25]: Introduit par le ch. I de la LF du 25 sept. 2015 (Fondations de prévoyance en faveur du personnel), en vigueur depuis le 1<sup>er</sup> avr. 2016 ([RO **2016** 935](https://fedlex.data.admin.ch/eli/oc/2016/163); [FF **2014** 5929](https://fedlex.data.admin.ch/eli/fga/2014/1295)[6399](https://fedlex.data.admin.ch/eli/fga/2014/1500)).
+[^art_89a-26]: Introduit par le ch. I de la LF du 25 sept. 2015 (Fondations de prévoyance en faveur du personnel), en vigueur depuis le 1<sup>er</sup> avr. 2016 ([RO **2016** 935](https://fedlex.data.admin.ch/eli/oc/2016/163); [FF **2014** 5929](https://fedlex.data.admin.ch/eli/fga/2014/1295)[6399](https://fedlex.data.admin.ch/eli/fga/2014/1500)).
 
-### Titre deuxième<sup>bis</sup>:**[^titre_deuxièmebis_des_fonds_recueillis-1]** Des fonds recueillis
+### Titre deuxième<sup>bis</sup>:[^titre_deuxièmebis_des_fonds_recueillis-1] Des fonds recueillis
 
 [^titre_deuxièmebis_des_fonds_recueillis-1]: Introduit par le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)). Rectifié par la CdR de l’Ass. féd. (art. 58, al. 1, LParl; [RS **171.10**](https://fedlex.data.admin.ch/eli/cc/2003/510)).
 
@@ -1447,7 +1486,7 @@ L’autorité de surveillance peut, après avoir entendu l’organe suprême de 
 
 ### Première partie: Des époux
 
-#### Titre troisième:**[^titre_troisième_du_mariage-1]** Du mariage
+#### Titre troisième:[^titre_troisième_du_mariage-1] Du mariage
 
 [^titre_troisième_du_mariage-1]: Nouvelle teneur selon le ch. I 2 de la LF du 26 juin 1998, en vigueur depuis le 1<sup>er</sup> janv. 2000 ([RO **1999** 1118](https://fedlex.data.admin.ch/eli/oc/1999/149); [FF **1996** I 1](https://fedlex.data.admin.ch/eli/fga/1996/1_1_1_1)).
 
@@ -1695,7 +1734,7 @@ Un époux peut demander l’annulation du mariage:
 
 [^art_110-1]: Abrogé par l’annexe ch. II 3 du CPC du 19 déc. 2008, avec effet au 1<sup>er</sup> janv. 2011 ([RO **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6841](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 
-#### Titre quatrième:**[^titre_quatrième_du_divorce_et_de_la_sépa-1]** Du divorce et de la séparation de corps
+#### Titre quatrième:[^titre_quatrième_du_divorce_et_de_la_sépa-1] Du divorce et de la séparation de corps
 
 [^titre_quatrième_du_divorce_et_de_la_sépa-1]: Nouvelle teneur selon le ch. I 3 de la LF du 26 juin 1998, en vigueur depuis le 1<sup>er</sup> janv. 2000 ([RO **1999** 1118](https://fedlex.data.admin.ch/eli/oc/1999/149); [FF **1996** I 1](https://fedlex.data.admin.ch/eli/fga/1996/1_1_1_1)).
 
@@ -1789,7 +1828,15 @@ L’époux qui a changé de nom lors de la conclusion du mariage conserve ce nom
 
 <sup>1</sup> La liquidation du régime matrimonial est soumise aux dispositions sur le régime matrimonial.
 
-<sup>2</sup> Les époux divorcés cessent d’être les héritiers légaux l’un de l’autre et perdent tous les avantages résultant de dispositions pour cause de mort faites avant la litispendance de la procédure de divorce.
+<sup>2</sup> Les époux divorcés cessent d’être les héritiers légaux l’un de l’autre.[^art_120-1]
+
+<sup>3</sup> Sauf clause contraire, les époux perdent tous les avantages résultant de dispositions pour cause de mort:
+
+- 1. au moment du divorce;
+- 2. au moment du décès si une procédure de divorce entraînant la perte de la réserve du conjoint survivant est pendante.[^art_120-2]
+
+[^art_120-1]: Nouvelle teneur selon le ch. I de la LF du 18 déc. 2020 (Droit des successions), en vigueur depuis le 1<sup>er</sup> janv. 2023 ([RO **2021** 312](https://fedlex.data.admin.ch/eli/oc/2021/312); [FF **2018** 5865](https://fedlex.data.admin.ch/eli/fga/2018/2131)).
+[^art_120-2]: Introduit par le ch. I de la LF du 18 déc. 2020 (Droit des successions), en vigueur depuis le 1<sup>er</sup> janv. 2023 ([RO **2021** 312](https://fedlex.data.admin.ch/eli/oc/2021/312); [FF **2018** 5865](https://fedlex.data.admin.ch/eli/fga/2018/2131)).
 
 ###### C. Logement de la famille
 
@@ -1942,7 +1989,7 @@ Par convention, les époux peuvent exclure complètement ou partiellement la mod
 
 ###### Art. 128
 
-Le juge peut décider que la contribution d’entretien sera augmentée ou réduite d’office en fonction de variations déterminées du coût de la vie.
+Le juge peut décider que la contribution d’entretien sera augmentée ouréduite d’office en fonction de variations déterminées du coût de la vie.
 
 ###### 3. Modification par le juge
 
@@ -2037,7 +2084,7 @@ Le juge peut décider que la contribution d’entretien sera augmentée ou rédu
 
 Abrogés
 
-#### Titre cinquième:**[^titre_cinquième_des_effets_généraux_du_m-1]** Des effets généraux du mariage
+#### Titre cinquième:[^titre_cinquième_des_effets_généraux_du_m-1] Des effets généraux du mariage
 
 [^titre_cinquième_des_effets_généraux_du_m-1]: Nouvelle teneur selon le ch. I 1 de la LF du 5 oct. 1984, en vigueur depuis le 1<sup>er</sup> janv. 1988 ([RO **1986** 122](https://fedlex.data.admin.ch/eli/oc/1986/122_122_122)[153](https://fedlex.data.admin.ch/eli/oc/1986/153_153_153)art. 1; [FF **1979** II 1179](https://fedlex.data.admin.ch/eli/fga/1979/2_1191_1179_1119)). Voir aussi les art. 8 à 8*b* tit. fin.
 
@@ -2266,7 +2313,7 @@ Lorsqu’un époux ne satisfait pas à son devoir d’entretien, le juge peut pr
 
 [^art_180-1]: Abrogé par l’annexe ch. 2 de la LF du 24 mars 2000 sur les fors, avec effet au 1<sup>er</sup> janv. 2001 ([RO **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); FF **1999** 2591).
 
-#### Titre sixième:**[^titre_sixième_du_régime_matrimonial-1]** Du régime matrimonial
+#### Titre sixième:[^titre_sixième_du_régime_matrimonial-1] Du régime matrimonial
 
 [^titre_sixième_du_régime_matrimonial-1]: Nouvelle teneur selon le ch. I 1 de la LF du 5 oct. 1984, en vigueur depuis le 1<sup>er</sup> janv. 1988 ([RO **1986** 122](https://fedlex.data.admin.ch/eli/oc/1986/122_122_122)[153](https://fedlex.data.admin.ch/eli/oc/1986/153_153_153)art. 1; [FF **1979** II 1179](https://fedlex.data.admin.ch/eli/fga/1979/2_1191_1179_1119)). Voir aussi les art. 9 à 11*a* tit. fin.
 
@@ -2614,13 +2661,22 @@ Chaque époux répond de ses dettes sur tous ses biens.
 
 <sup>1</sup> Par contrat de mariage, les époux peuvent convenir d’une autre participation au bénéfice.
 
-<sup>2</sup> Ces conventions ne peuvent porter atteinte à la réserve des enfants non communs et de leurs descendants.
+<sup>2</sup> La participation au bénéfice attribuée en sus de la moitié n’est pas prise en compte pour le calcul des réserves héréditaires du conjoint ou du partenaire enregistré survivant ainsi que des enfants communs et de leurs descendants.[^art_216-1]
+
+<sup>3</sup> Une telle convention ne peut porter atteinte à la réserve des enfants non communs et de leurs descendants.[^art_216-2]
+
+[^art_216-1]: Nouvelle teneur selon le ch. I de la LF du 18 déc. 2020 (Droit des successions), en vigueur depuis le 1<sup>er</sup> janv. 2023 ([RO **2021** 312](https://fedlex.data.admin.ch/eli/oc/2021/312); [FF **2018** 5865](https://fedlex.data.admin.ch/eli/fga/2018/2131)).
+[^art_216-2]: Introduit par le ch. I de la LF du 18 déc. 2020 (Droit des successions), en vigueur depuis le 1<sup>er</sup> janv. 2023 ([RO **2021** 312](https://fedlex.data.admin.ch/eli/oc/2021/312); [FF **2018** 5865](https://fedlex.data.admin.ch/eli/fga/2018/2131)).
 
 ###### b. En cas de divorce, de séparation de corps, de nullité de mariage ou de séparation de biens judiciaire
 
 ###### Art. 217
 
-En cas de dissolution du régime pour cause de divorce, de séparation de corps, de nullité de mariage ou de séparation de biens judiciaire, les clauses qui modifient la participation légale au bénéfice ne s’appliquent pas, à moins que le contrat de mariage ne prévoie expressément le contraire.
+<sup>1</sup> En cas de dissolution du régime pour cause de divorce, de séparation de corps, de nullité de mariage ou de séparation de biens judiciaire, les clauses qui modifient la participation légale au bénéfice ne s’appliquent pas, à moins que le contrat de mariage ne prévoie expressément le contraire.
+
+<sup>2</sup> Il en va de même en cas de dissolution du régime pour cause de décès, lorsqu’une procédure de divorce entraînant la perte de la réserve du conjoint survivant est pendante.[^art_217-1]
+
+[^art_217-1]: Introduit par le ch. I de la LF du 18 déc. 2020 (Droit des successions), en vigueur depuis le 1<sup>er</sup> janv. 2023 ([RO **2021** 312](https://fedlex.data.admin.ch/eli/oc/2021/312); [FF **2018** 5865](https://fedlex.data.admin.ch/eli/fga/2018/2131)).
 
 ###### VI. Règlement de la créance de participation et de la part à la plus-value
 
@@ -2845,6 +2901,10 @@ Les biens communs existant à la dissolution sont estimés à leur valeur à l�
 
 <sup>3</sup> Ces conventions ne peuvent porter atteinte à la réserve des descendants.
 
+<sup>4</sup> Sauf clause contraire du contrat de mariage, la modification du partage légal ne s’applique pas en cas de décès lorsqu’une procédure de divorce entraînant la perte de la réserve du conjoint survivant est pendante.[^art_241-1]
+
+[^art_241-1]: Introduit par le ch. I de la LF du 18 déc. 2020 (Droit des successions), en vigueur depuis le 1<sup>er</sup> janv. 2023 ([RO **2021** 312](https://fedlex.data.admin.ch/eli/oc/2021/312); [FF **2018** 5865](https://fedlex.data.admin.ch/eli/fga/2018/2131)).
+
 ###### 2. Dans les autres cas
 
 ###### Art. 242
@@ -2925,11 +2985,11 @@ Lorsqu’un bien est en copropriété, un époux peut, à la dissolution du rég
 
 ### Deuxième partie: Des parents
 
-#### Titre septième: De l’établissement de la filiation**[^titre_septième_de_l_établissement_de_la_-1]**
+#### Titre septième: De l’établissement de la filiation[^titre_septième_de_l_établissement_de_la_-1]
 
 [^titre_septième_de_l_établissement_de_la_-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
-##### Chapitre I: Dispositions générales**[^chapitre_i_dispositions_générales-1]**
+##### Chapitre I: Dispositions générales[^chapitre_i_dispositions_générales-1]
 
 [^chapitre_i_dispositions_générales-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
@@ -2956,7 +3016,7 @@ Lorsqu’un bien est en copropriété, un époux peut, à la dissolution du rég
 
 [^art_254-1]: Abrogé par l’annexe 1 ch. II 3 du CPC du 19 déc. 2008, avec effet au 1<sup>er</sup> janv. 2011 ([RO **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6841](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 
-##### Chapitre II: De la parentalité de l’époux ou de l’épouse**[^chapitre_ii_de_la_parentalité_de_l_époux-1]**
+##### Chapitre II: De la parentalité de l’époux ou de l’épouse[^chapitre_ii_de_la_parentalité_de_l_époux-1]
 
 [^chapitre_ii_de_la_parentalité_de_l_époux-1]: Nouvelle teneur selon le ch. I de la LF du 18 déc. 2020 (Mariage pour tous), en vigueur depuis le 1<sup>er</sup> juil. 2022 ([RO **2021** 747](https://fedlex.data.admin.ch/eli/oc/2021/747); [FF **2019** 8127](https://fedlex.data.admin.ch/eli/fga/2019/2985); [**2020** 1223](https://fedlex.data.admin.ch/eli/fga/2020/273)).
 
@@ -3083,7 +3143,7 @@ Lorsqu’un bien est en copropriété, un époux peut, à la dissolution du rég
 
 [^art_259-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
-##### Chapitre III: De la reconnaissance et du jugement de paternité**[^chapitre_iii_de_la_reconnaissance_et_du_-1]**
+##### Chapitre III: De la reconnaissance et du jugement de paternité[^chapitre_iii_de_la_reconnaissance_et_du_-1]
 
 [^chapitre_iii_de_la_reconnaissance_et_du_-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
@@ -3179,7 +3239,7 @@ Lorsqu’un bien est en copropriété, un époux peut, à la dissolution du rég
 
 [^art_263-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
-##### Chapitre IV:**[^chapitre_iv_de_l_adoption-1]** De l’adoption
+##### Chapitre IV:[^chapitre_iv_de_l_adoption-1] De l’adoption
 
 [^chapitre_iv_de_l_adoption-1]: Anciennement chap. III.
 
@@ -3536,11 +3596,11 @@ L’action doit être intentée dans les six mois à compter du jour où le moti
 [^art_269c-2]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)).
 [^art_269c-3]: Abrogé par l’annexe ch. 15 de la LF du 17 juin 2005 sur le TAF, avec effet au 1<sup>er</sup> janv. 2007 ([RO **2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352); [FF **2001** 4000](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
-#### Titre huitième: Des effets de la filiation**[^titre_huitième_des_effets_de_la_filiatio-1]**
+#### Titre huitième: Des effets de la filiation[^titre_huitième_des_effets_de_la_filiatio-1]
 
 [^titre_huitième_des_effets_de_la_filiatio-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
-##### Chapitre I: De la communauté entre les père et mère et les enfants**[^chapitre_i_de_la_communauté_entre_les_pè-1]**
+##### Chapitre I: De la communauté entre les père et mère et les enfants[^chapitre_i_de_la_communauté_entre_les_pè-1]
 
 [^chapitre_i_de_la_communauté_entre_les_pè-1]: Introduit par le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
@@ -3661,7 +3721,7 @@ Les père et mère et l’enfant se doivent mutuellement l’aide, les égards e
 
 [^art_275a-1]: Introduit par le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1<sup>er</sup> janv. 2000 ([RO **1999** 1118](https://fedlex.data.admin.ch/eli/oc/1999/149); [FF **1996** I 1](https://fedlex.data.admin.ch/eli/fga/1996/1_1_1_1)).
 
-##### Chapitre II: De l’obligation d’entretien des père et mère**[^chapitre_ii_de_l_obligation_d_entretien_-1]**
+##### Chapitre II: De l’obligation d’entretien des père et mère[^chapitre_ii_de_l_obligation_d_entretien_-1]
 
 [^chapitre_ii_de_l_obligation_d_entretien_-1]: Introduit par le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
@@ -3910,7 +3970,7 @@ Lorsque les père et mère persistent à négliger leur obligation d’entretien
 [^art_295-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 [^art_295-2]: Nouvelle teneur selon l’annexe 1 ch. II 3 du CPC du 19 déc. 2008, en vigueur depuis le 1<sup>er</sup> janv. 2011 ([RO **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6841](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 
-##### Chapitre III: De l’autorité parentale**[^chapitre_iii_de_l_autorité_parentale-1]**
+##### Chapitre III: De l’autorité parentale[^chapitre_iii_de_l_autorité_parentale-1]
 
 [^chapitre_iii_de_l_autorité_parentale-1]: Introduit par le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
@@ -4171,7 +4231,7 @@ Chaque époux est tenu d’assister son conjoint de façon appropriée dans l’
 
 <sup>1</sup> L’autorité de protection de l’enfant prend les mesures nécessaires pour protéger l’enfant si son développement est menacé et que les père et mère n’y remédient pas d’eux-mêmes ou soient hors d’état de le faire.
 
-<sup>2</sup> Elle y est également tenue dans les mêmes circonstances à l’égard des enfants placés chez des parents nourriciers ou vivant, dans d’autres cas, hors de la communauté familiale de leur père et mère.
+<sup>2</sup> Elle y est également tenue dans les mêmes circonstances à l’égard des enfants placés chez des parents nourriciers ou vivant, dans d’autres cas, hors de la communauté familiale de leur père et mère.<br>
 
 <sup>3</sup> Elle peut, en particulier, rappeler les père et mère, les parents nourriciers ou l’enfant à leurs devoirs, donner des indications ou instructions relatives au soin, à l’éducation et à la formation de l’enfant, et désigner une personne ou un office qualifiés qui aura un droit de regard et d’information.
 
@@ -4205,7 +4265,7 @@ Chaque époux est tenu d’assister son conjoint de façon appropriée dans l’
 
 <sup>1</sup> Lorsqu’elle ne peut éviter autrement que le développement de l’enfant ne soit compromis, l’autorité de protection de l’enfant retire l’enfant aux père et mère ou aux tiers chez qui il se trouve et le place de façon appropriée.
 
-<sup>2</sup> À la demande des père et mère ou de l’enfant, l’autorité de protection de l’enfant prend les mêmes mesures lorsque les rapports entre eux sont si gravement atteints que le maintien de l’enfant dans la communauté familiale est devenu insupportable et que, selon toute prévision, d’autres moyens seraient inefficaces.
+<sup>2</sup> À la demande des père et mère ou de l’enfant, l’autorité de protection de l’enfant prend les mêmes mesures lorsque les rapports entre eux sont si gravement atteints que le maintien de l’enfant dans la communauté familiale est devenu insupportable et que, selon toute prévision, d’autres moyens seraient inefficaces.<br>
 
 <sup>3</sup> Lorsqu’un enfant a vécu longtemps chez des parents nourriciers, l’autorité de protection de l’enfant peut interdire aux père et mère de le reprendre s’il existe une menace sérieuse que son développement soit ainsi compromis.
 
@@ -4422,7 +4482,7 @@ Les cantons assurent, par des dispositions appropriées, une collaboration effic
 
 [^art_317-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
-##### Chapitre IV: Des biens des enfants**[^chapitre_iv_des_biens_des_enfants-1]**
+##### Chapitre IV: Des biens des enfants[^chapitre_iv_des_biens_des_enfants-1]
 
 [^chapitre_iv_des_biens_des_enfants-1]: Introduit par le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
@@ -4540,7 +4600,7 @@ Dès que l’autorité parentale ou l’administration des père et mère prend 
 
 [^art_327-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
-##### Chapitre V:**[^chapitre_v_des_mineurs_sous_tutelle-1]** Des mineurs sous tutelle
+##### Chapitre V:[^chapitre_v_des_mineurs_sous_tutelle-1] Des mineurs sous tutelle
 
 [^chapitre_v_des_mineurs_sous_tutelle-1]: Introduit par le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)).
 
@@ -4613,7 +4673,7 @@ Le statut juridique de l’enfant sous tutelle est le même que celui de l’enf
 
 ###### Art. 331
 
-<sup>1</sup> L’autorité domestique sur les personnes vivant en ménage commun appartient à celui qui est le chef de la famille en vertu de la loi, d’un contrat ou de l’usage.
+<sup>1</sup> L’autorité domestique sur les personnes vivant en ménage commun appartient à celui qui est le chef de la famille en vertu de la loi, d’un contrat ou de l’usage.<br>
 
 <sup>2</sup> Cette autorité s’étend sur tous ceux qui font ménage commun en qualité de parents ou d’alliés, ou aux termes d’un contrat individuel de travail en qualité de travailleurs ou dans une qualité analogue.[^art_331-1]
 
@@ -4814,7 +4874,7 @@ L’indivision cesse:
 
 [^art_359-1]: Abrogé par le ch. II 21 de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs des cantons par la Confédération, avec effet au 1<sup>er</sup> fév. 1991 ([RO **1991** 362](https://fedlex.data.admin.ch/eli/oc/1991/362_362_362); [FF **1988** II 1293](https://fedlex.data.admin.ch/eli/fga/1988/2_1333_1293_1149)).
 
-### Troisième partie:**[^troisième_partie_de_la_protection_de_l_a-1]** De la protection de l’adulte
+### Troisième partie:[^troisième_partie_de_la_protection_de_l_a-1] De la protection de l’adulte
 
 [^troisième_partie_de_la_protection_de_l_a-1]: Nouvelle teneur selon le ch. I 1 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)).
 
@@ -6075,44 +6135,46 @@ Toute personne capable de discernement et âgée de 18 ans révolus a la facult�
 
 ###### Art. 470
 
-<sup>1</sup> Celui qui laisse des descendants, ses père et mère, son conjoint ou son partenaire enregistré, a la faculté de disposer pour cause de mort de ce qui excède le montant de leur réserve.[^art_470-1]
+<sup>1</sup> Celui qui laisse des descendants, son conjoint ou son partenaire enregistré a la faculté de disposer pour cause de mort de ce qui excède le montant de leur réserve.[^art_470-1]
 
 <sup>2</sup> En dehors de ces cas, il peut disposer de toute la succession.
 
-[^art_470-1]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1<sup>er</sup> janv. 2007 ([RO **2005** 5685](https://fedlex.data.admin.ch/eli/oc/2005/782); [FF **2003** 1192](https://fedlex.data.admin.ch/eli/fga/2003/194)).
+[^art_470-1]: Nouvelle teneur selon le ch. I de la LF du 18 déc. 2020 (Droit des successions), en vigueur depuis le 1<sup>er</sup> janv. 2023 ([RO **2021** 312](https://fedlex.data.admin.ch/eli/oc/2021/312); [FF **2018** 5865](https://fedlex.data.admin.ch/eli/fga/2018/2131)).
 
 ###### II. Réserve
 
 ###### Art. 471[^art_471-1]
 
-La réserve est:
+La réserve est de la moitié du droit de succession.
 
-- 1. pour un descendant, des trois quarts de son droit de succession;
-- 2. pour le père ou la mère, de la moitié;
-- 3.[^art_471-2] pour le conjoint ou le partenaire enregistré survivant, de la moitié.
+[^art_471-1]: Nouvelle teneur selon le ch. I de la LF du 18 déc. 2020 (Droit des successions), en vigueur depuis le 1<sup>er</sup> janv. 2023 ([RO **2021** 312](https://fedlex.data.admin.ch/eli/oc/2021/312); [FF **2018** 5865](https://fedlex.data.admin.ch/eli/fga/2018/2131)).
 
-[^art_471-1]: Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1<sup>er</sup> janv. 1988 ([RO **1986** 122](https://fedlex.data.admin.ch/eli/oc/1986/122_122_122)[153](https://fedlex.data.admin.ch/eli/oc/1986/153_153_153)art. 1; [FF **1979** II 1179](https://fedlex.data.admin.ch/eli/fga/1979/2_1191_1179_1119)).
-[^art_471-2]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1<sup>er</sup> janv. 2007 ([RO **2005** 5685](https://fedlex.data.admin.ch/eli/oc/2005/782); [FF **2003** 1192](https://fedlex.data.admin.ch/eli/fga/2003/194)).
-
-###### III. ...
+###### III. Perte de la réserve en cas de procédure de divorce
 
 ###### Art. 472[^art_472-1]
 
-[^art_472-1]: Abrogé par le ch. I 2 de la LF du 5 oct. 1984, avec effet au 1<sup>er</sup> janv. 1988 ([RO **1986** 122](https://fedlex.data.admin.ch/eli/oc/1986/122_122_122); [FF **1979** II 1179](https://fedlex.data.admin.ch/eli/fga/1979/2_1191_1179_1119)).
+<sup>1</sup> Le conjoint survivant perd sa réserve si au moment du décès une procédure de divorce est pendante et que:
 
-###### IV. Libéralités en faveur du conjoint survivant
+- 1. la procédure a été introduite sur requête commune ou s’est poursuivie conformément aux dispositions relatives au divorce sur requête commune, ou
+- 2. les époux ont vécu séparés durant deux ans au moins.
 
-###### Art. 473
+<sup>2</sup> Dans un tel cas, les réserves se calculent comme si le défunt n’avait pas été marié.
 
-<sup>1</sup> L’un des conjoints peut, par disposition pour cause de mort, laisser au survivant l’usufruit de toute la part dévolue à leurs enfants communs.[^art_473-1]
+<sup>3</sup> Les al. 1 et 2 s’appliquent par analogie à la procédure de dissolution du partenariat enregistré.
 
-<sup>2</sup> Cet usufruit tient lieu du droit de succession attribué par la loi au conjoint survivant en concours avec ces descendants. Outre cet usufruit, la quotité disponible est d’un quart de la succession.[^art_473-2]
+[^art_472-1]: Nouvelle teneur selon le ch. I de la LF du 18 déc. 2020 (Droit des successions), en vigueur depuis le 1<sup>er</sup> janv. 2023 ([RO **2021** 312](https://fedlex.data.admin.ch/eli/oc/2021/312); [FF **2018** 5865](https://fedlex.data.admin.ch/eli/fga/2018/2131)).
 
-<sup>3</sup> Si le conjoint survivant se remarie, son usufruit cesse de grever pour l’avenir la partie de la succession qui, au décès du testateur, n’aurait pas pu être l’objet du legs d’usufruit selon les règles ordinaires sur les réserves des descendants.[^art_473-3]
+###### IV. Usufruit
 
-[^art_473-1]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 2001, en vigueur depuis le 1<sup>er</sup> mars 2002 ([RO **2002** 269](https://fedlex.data.admin.ch/eli/oc/2002/57); [FF **2001** 1057](https://fedlex.data.admin.ch/eli/fga/2001/194)[1901](https://fedlex.data.admin.ch/eli/fga/2001/443)[1999](https://fedlex.data.admin.ch/eli/fga/2001/463)).
-[^art_473-2]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 2001, en vigueur depuis le 1<sup>er</sup> mars 2002 ([RO **2002** 269](https://fedlex.data.admin.ch/eli/oc/2002/57); [FF **2001** 1057](https://fedlex.data.admin.ch/eli/fga/2001/194)[1901](https://fedlex.data.admin.ch/eli/fga/2001/443)[1999](https://fedlex.data.admin.ch/eli/fga/2001/463)).
-[^art_473-3]: Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1<sup>er</sup> janv. 1988 ([RO **1986** 122](https://fedlex.data.admin.ch/eli/oc/1986/122_122_122)[153](https://fedlex.data.admin.ch/eli/oc/1986/153_153_153)art. 1; [FF **1979** II 1179](https://fedlex.data.admin.ch/eli/fga/1979/2_1191_1179_1119)).
+###### Art. 473[^art_473-1]
+
+<sup>1</sup> Quel que soit l’usage qu’il fait de la quotité disponible, le conjoint ou le partenaire enregistré peut, par disposition pour cause de mort, laisser au survivant l’usufruit de toute la part dévolue à leurs descendants communs.
+
+<sup>2</sup> Cet usufruit tient lieu du droit de succession attribué par la loi au conjoint ou au partenaire enregistré survivant en concours avec ces descendants. Outre cet usufruit, la quotité disponible est de la moitié de la succession.
+
+<sup>3</sup> Si le conjoint survivant se remarie ou conclut un partenariat enregistré, son usufruit cesse de grever pour l’avenir la partie de la succession qui, au décès du testateur, n’aurait pas pu être l’objet du legs d’usufruit selon les règles ordinaires sur les réserves des descendants. Cette disposition s’applique par analogie lorsque le partenaire enregistré survivant conclut un nouveau partenariat enregistré ou se marie.
+
+[^art_473-1]: Nouvelle teneur selon le ch. I de la LF du 18 déc. 2020 (Droit des successions), en vigueur depuis le 1<sup>er</sup> janv. 2023 ([RO **2021** 312](https://fedlex.data.admin.ch/eli/oc/2021/312); [FF **2018** 5865](https://fedlex.data.admin.ch/eli/fga/2018/2131)).
 
 ###### V. Calcul de la quotité disponible
 
@@ -6130,11 +6192,15 @@ La réserve est:
 
 Les libéralités entre vifs s’ajoutent aux biens existants, dans la mesure où elles sont sujettes à réduction.
 
-###### 3. Assurances en cas de décès
+###### 3. Assurances en cas de décès et prévoyance individuelle liée
 
-###### Art. 476
+###### Art. 476[^art_476-1]
 
-Les assurances en cas de décès constituées sur la tête du défunt et qu’il a contractées ou dont il a disposé en faveur d’un tiers, par acte entre vifs ou pour cause de mort, ou qu’il a cédées gratuitement à une tierce personne de son vivant, ne sont comprises dans la succession que pour la valeur de rachat calculée au moment de la mort.
+<sup>1</sup> Les assurances en cas de décès constituées sur la tête du défunt, y compris dans le cadre de la prévoyance individuelle liée, qu’il a contractées ou dont il a disposé en faveur d’un tiers par acte entre vifs ou pour cause de mort, ou qu’il a cédées gratuitement à une tierce personne de son vivant, ne sont ajoutées à la succession que pour la valeur de rachat calculée au moment de la mort.
+
+<sup>2</sup> Sont également ajoutées à la succession les prétentions des bénéficiaires résultant de la prévoyance individuelle liée du défunt auprès d’une fondation bancaire.
+
+[^art_476-1]: Nouvelle teneur selon le ch. I de la LF du 18 déc. 2020 (Droit des successions), en vigueur depuis le 1<sup>er</sup> janv. 2023 ([RO **2021** 312](https://fedlex.data.admin.ch/eli/oc/2021/312); [FF **2018** 5865](https://fedlex.data.admin.ch/eli/fga/2018/2131)).
 
 ###### B. Exhérédation
 
@@ -6325,7 +6391,12 @@ Le disposant peut désigner une ou plusieurs personnes qui recueilleront la succ
 
 <sup>2</sup> Il continue à disposer librement de ses biens.
 
-<sup>3</sup> Peuvent être attaquées toutefois les dispositions pour cause de mort et les donations inconciliables avec les engagements résultant du pacte successoral.
+<sup>3</sup> Peuvent toutefois être attaquées les dispositions pour cause de mort et les libéralités entre vifs qui excèdent les présents d’usage, dans la mesure:
+
+- 1. où elles sont inconciliables avec les engagements résultant du pacte successoral, notamment lorsqu’elles réduisent les avantages résultant de ce dernier, et
+- 2. où elles n’ont pas été réservées dans ce pacte.[^art_494-1]
+
+[^art_494-1]: Nouvelle teneur selon le ch. I de la LF du 18 déc. 2020 (Droit des successions), en vigueur depuis le 1<sup>er</sup> janv. 2023 ([RO **2021** 312](https://fedlex.data.admin.ch/eli/oc/2021/312); [FF **2018** 5865](https://fedlex.data.admin.ch/eli/fga/2018/2131)).
 
 ###### II. Pacte de renonciation
 
@@ -6601,17 +6672,25 @@ Lorsque l’indication de l’année, du mois ou du jour de l’établissement d
 
 ###### 1. En général
 
-###### Art. 522
+###### Art. 522[^art_522-1]
 
-<sup>1</sup> Les héritiers qui ne reçoivent pas le montant de leur réserve ont l’action en réduction jusqu’à due concurrence contre les libéralités qui excédent la quotité disponible.
+<sup>1</sup> Les héritiers qui reçoivent en valeur un montant inférieur à leur réserve ont l’action en réduction, jusqu’à ce que la réserve soit reconstituée, contre:
 
-<sup>2</sup> Les clauses relatives aux lots des héritiers légaux sont tenues pour de simples règles de partage, si la disposition ne révèle pas une intention contraire de son auteur.
+- 1. les acquisitions pour cause de mort résultant de la loi;
+- 2. les libéralités pour cause de mort, et
+- 3. les libéralités entre vifs.
 
-###### 2. Libéralités en faveur de réservataires
+<sup>2</sup> Les dispositions pour cause de mort relatives aux lots des héritiers légaux sont tenues pour de simples règles de partage si elles ne révèlent pas une intention contraire de leur auteur.
 
-###### Art. 523
+[^art_522-1]: Nouvelle teneur selon le ch. I de la LF du 18 déc. 2020 (Droit des successions), en vigueur depuis le 1<sup>er</sup> janv. 2023 ([RO **2021** 312](https://fedlex.data.admin.ch/eli/oc/2021/312); [FF **2018** 5865](https://fedlex.data.admin.ch/eli/fga/2018/2131)).
 
-Les libéralités faites par disposition pour cause de mort à quelques-uns des héritiers réservataires, et qui dépassent la quotité disponible, sont réductibles entre cohéritiers proportionnellement au montant de ce qui excède leur réserve.
+###### 2. Réservataires
+
+###### Art. 523[^art_523-1]
+
+Les acquisitions pour cause de mort résultant de la loi et les libéralités pour cause de mort dont bénéficient les héritiers réservataires sont réductibles proportionnellement au montant de ce qui excède leur réserve.
+
+[^art_523-1]: Nouvelle teneur selon le ch. I de la LF du 18 déc. 2020 (Droit des successions), en vigueur depuis le 1<sup>er</sup> janv. 2023 ([RO **2021** 312](https://fedlex.data.admin.ch/eli/oc/2021/312); [FF **2018** 5865](https://fedlex.data.admin.ch/eli/fga/2018/2131)).
 
 ###### 3. Droit des créanciers d’un héritier
 
@@ -6658,11 +6737,15 @@ Sont sujettes à réduction comme les libéralités pour cause de mort:
 
 <sup>2</sup> Si la partie gratifiée dans un pacte successoral a subi une réduction, elle est autorisée à répéter une part proportionnelle des contre-prestations faites au disposant.
 
-###### 4. Assurances en cas de décès
+###### 4. Assurances en cas de décès et prévoyance individuelle liée
 
-###### Art. 529
+###### Art. 529[^art_529-1]
 
-Les assurances en cas de décès constituées sur la tête du défunt et qu’il a contractées ou dont il a disposé en faveur d’un tiers par acte entre vifs ou pour cause de mort, ou qu’il a cédées gratuitement à une tierce personne de son vivant, sont sujettes à réduction pour leur valeur de rachat.
+<sup>1</sup> Les assurances en cas de décès constituées sur la tête du défunt, y compris dans le cadre de la prévoyance individuelle liée, qu’il a contractées ou dont il a disposé en faveur d’un tiers par acte entre vifs ou pour cause de mort, ou qu’il a cédées gratuitement à une tierce personne de son vivant, sont sujettes à réduction pour leur valeur de rachat.
+
+<sup>2</sup> Sont également sujettes à réduction les prétentions des bénéficiaires résultant de la prévoyance individuelle liée du défunt auprès d’une fondation bancaire.
+
+[^art_529-1]: Nouvelle teneur selon le ch. I de la LF du 18 déc. 2020 (Droit des successions), en vigueur depuis le 1<sup>er</sup> janv. 2023 ([RO **2021** 312](https://fedlex.data.admin.ch/eli/oc/2021/312); [FF **2018** 5865](https://fedlex.data.admin.ch/eli/fga/2018/2131)).
 
 ###### 5. À l’égard des libéralités d’usufruit ou de rente
 
@@ -6680,9 +6763,21 @@ Toutes clauses de substitution sont nulles à l’égard de l’héritier, dans 
 
 ###### III. De l’ordre des réductions
 
-###### Art. 532
+###### Art. 532[^art_532-1]
 
-La réduction s’exerce en première ligne sur les dispositions pour cause de mort, puis sur les libéralités entre vifs, en remontant de la libéralité la plus récente à la plus ancienne jusqu’à ce que la réserve soit reconstituée.
+<sup>1</sup> La réduction s’exerce dans l’ordre suivant jusqu’à ce que la réserve soit reconstituée:
+
+- 1. sur les acquisitions pour cause de mort résultant de la loi;
+- 2. sur les libéralités pour cause de mort;
+- 3. sur les libéralités entre vifs.
+
+<sup>2</sup> Les libéralités entre vifs sont réduites dans l’ordre suivant:
+
+- 1. les libéralités accordées par contrat de mariage ou par convention sur les biens qui sont prises en compte pour le calcul des réserves;
+- 2. les libéralités librement révocables et les prestations de la prévoyance individuelle liée, dans une même proportion;
+- 3. les autres libéralités, en remontant de la plus récente à la plus ancienne.
+
+[^art_532-1]: Nouvelle teneur selon le ch. I de la LF du 18 déc. 2020 (Droit des successions), en vigueur depuis le 1<sup>er</sup> janv. 2023 ([RO **2021** 312](https://fedlex.data.admin.ch/eli/oc/2021/312); [FF **2018** 5865](https://fedlex.data.admin.ch/eli/fga/2018/2131)).
 
 ###### IV. Prescription
 
@@ -8523,7 +8618,7 @@ La législation cantonale peut régler la faculté réciproque des propriétaire
 
 ###### Art. 698
 
-Les ouvrages nécessaires à l’exercice des droits de voisinage sont <br>à la charge des propriétaires en raison de l’intérêt de chacun d’eux.
+Les ouvrages nécessaires à l’exercice des droits de voisinage sont à la charge des propriétaires en raison de l’intérêt de chacun d’eux.
 
 ###### IV. Droit d’accès sur le fonds d’autrui
 
@@ -8652,7 +8747,7 @@ La législation cantonale peut accorder à des voisins ou à d’autres personne
 
 L’expropriation du terrain situé autour de sources qui dépendent d’un service d’alimentation peut être demandée dans la mesure où elle est nécessaire pour empêcher que ces sources ne soient souillées.
 
-##### Chapitre III: De la propriété par étages**[^chapitre_iii_de_la_propriété_par_étages-1]**
+##### Chapitre III: De la propriété par étages[^chapitre_iii_de_la_propriété_par_étages-1]
 
 [^chapitre_iii_de_la_propriété_par_étages-1]: Introduit par le ch. II de la LF du 19 déc. 1963, en vigueur depuis le 1<sup>er</sup> janv. 1965 ([RO **1964** 989](https://fedlex.data.admin.ch/eli/oc/1964/993_989_1009); [FF **1962** II 1445](https://fedlex.data.admin.ch/eli/fga/1962/2_1461_1445_)).
 
@@ -9200,7 +9295,7 @@ Les droits de passage, tels que le passage à pied ou à char, ou en saison mort
 
 <sup>1</sup> Le propriétaire du fonds dominant entretient les ouvrages nécessaires à l’exercice de la servitude.
 
-<sup>2</sup> Si ces ouvrages sont également utiles au propriétaire grevé, la charge de l’entretien incombe aux deux parties, en proportion de leur intérêt. Une convention dérogeant à ce principe n’oblige l’acquéreur du fonds dominant ou du fonds servant que si elle résulte des pièces justificatives du registre foncier.[^art_741-1]
+<sup>2</sup> Si ces ouvrages sont également utiles au propriétaire grevé, la charge de l’entretien incombe aux deux parties, en proportion de leur intérêt. Une convention dérogeant à ce principe n’oblige l’acquéreur du fonds dominant ou du fonds servant que si elle résulte des pièces justificatives du registre foncier.[^art_741-1]<br>
 
 [^art_741-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
@@ -10318,7 +10413,7 @@ Les artisans et entrepreneurs au bénéfice d’hypothèques légales séparéme
 
 <sup>3</sup> Dès que le début des travaux a été mentionné au registre foncier sur l’avis d’un ayant droit, et jusqu’à la fin du délai d’inscription, aucun gage immobilier ne peut être inscrit, si ce n’est sous forme d’hypothèque.
 
-##### Chapitre III:**[^chapitre_iii_de_la_cédule_hypothécaire-1]** De la cédule hypothécaire
+##### Chapitre III:[^chapitre_iii_de_la_cédule_hypothécaire-1] De la cédule hypothécaire
 
 [^chapitre_iii_de_la_cédule_hypothécaire-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
@@ -10534,11 +10629,11 @@ La cédule hypothécaire sur papier ne peut être radiée du registre avant la c
 
 ###### Art. 865
 
-1 Lorsqu’un titre est perdu ou qu’il a été détruit sans intention d’éteindre la dette, le créancier peut requérir du juge qu’il en prononce l’annulation et en exige le paiement ou, si la créance n’est pas encore exigible, qu’il délivre un nouveau titre.
+<sup>1</sup> Lorsqu’un titre est perdu ou qu’il a été détruit sans intention d’éteindre la dette, le créancier peut requérir du juge qu’il en prononce l’annulation et en exige le paiement ou, si la créance n’est pas encore exigible, qu’il délivre un nouveau titre.
 
-2 L’annulation a lieu de la manière prescrite pour les titres au porteur; le délai d’opposition est de six mois.
+<sup>2</sup> L’annulation a lieu de la manière prescrite pour les titres au porteur; le délai d’opposition est de six mois.
 
-3 Le débiteur a pareillement le droit de faire prononcer l’annulation d’un titre acquitté qui ne peut être représenté.
+<sup>3</sup> Le débiteur a pareillement le droit de faire prononcer l’annulation d’un titre acquitté qui ne peut être représenté.
 
 ###### Art. 866 à 874
 
@@ -10759,7 +10854,7 @@ L’engagement subséquent d’une créance déjà grevée d’un droit de gage 
 
 ###### II. Représentation d’actions et de parts sociales d’une société à responsabilité limitée données en gage[^ii_représentation_d_actions_et_de_parts_-1]
 
-[^ii_représentation_d_actions_et_de_parts_-1]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1<sup>er</sup> janvier 2008 ([RO **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2949](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3745](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^ii_représentation_d_actions_et_de_parts_-1]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1<sup>er</sup> janv. 2008 ([RO **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2949](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3745](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 ###### Art. 905
 
@@ -10767,7 +10862,7 @@ L’engagement subséquent d’une créance déjà grevée d’un droit de gage 
 
 <sup>2</sup> Les parts sociales d’une société à responsabilité limitée données en gage sont représentées dans l’assemblée des associés par l’associé lui-même et non par le créancier gagiste.[^art_905-1]
 
-[^art_905-1]: Introduit par l’annexe ch. 1 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1<sup>er</sup> janvier 2008 ([RO **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2949](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3745](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^art_905-1]: Introduit par l’annexe ch. 1 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1<sup>er</sup> janv. 2008 ([RO **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2949](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3745](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 ###### III. Administration et remboursement
 
@@ -11205,17 +11300,23 @@ Le possesseur qui est en droit de prescrire a la faculté de joindre à sa posse
 
 [^art_949a-1]: Introduit par le ch. I de la LF du 4 oct. 1991 ([RO **1993** 1404](https://fedlex.data.admin.ch/eli/oc/1993/1404_1404_1404); [FF **1988** III 889](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)). Nouvelle teneur selon l’annexe ch. 1 de la LF du 19 déc. 2003 sur la signature électronique, en vigueur depuis le 1<sup>er</sup> janv. 2005 ([RO **2004** 5085](https://fedlex.data.admin.ch/eli/oc/2004/788); [FF **2001** 5423](https://fedlex.data.admin.ch/eli/fga/2001/889)).
 
-###### 4*a*. ...
+###### 4*a*. Identifiant des personnes dans le registre foncier
 
 ###### Art. 949*b*[^art_949b-1]
 
-[^art_949b-1]: Pas encore en vigueur ([RO **2018** 4017](https://fedlex.data.admin.ch/eli/oc/2018/649)).
+<sup>1</sup> Afin d’identifier les personnes, les offices du registre foncier utilisent de manière systématique le numéro AVS.
 
-###### 4*b*. ...
+<sup>2</sup> Ils ne communiquent le numéro AVS qu’à d’autres services et institutions qui en ont besoin pour accomplir leurs tâches légales en relation avec le registre foncier et qui sont habilités à l’utiliser de manière systématique.
+
+[^art_949b-1]: Introduit par le ch. I 2 de la LF du 15 déc. 2017 (Enregistrement de l’état civil et registre foncier), en vigueur depuis le 1<sup>er</sup> janv. 2023 ([RO **2018** 4017](https://fedlex.data.admin.ch/eli/oc/2018/649); [**2021** 917](https://fedlex.data.admin.ch/eli/oc/2021/917); [FF **2014** 3395](https://fedlex.data.admin.ch/eli/fga/2014/785)).
+
+###### 4*b*. Recherche d’immeubles sur tout le pays
 
 ###### Art. 949*c*[^art_949c-1]
 
-[^art_949c-1]: Pas encore en vigueur ([RO **2018** 4017](https://fedlex.data.admin.ch/eli/oc/2018/649)).
+Le Conseil fédéral règle la recherche sur tout le pays, par les autorités qui y sont habilitées, des immeubles sur lesquels une personne identifiée sur la base du numéro AVS détient des droits.
+
+[^art_949c-1]: Introduit par le ch. I 2 de la LF du 15 déc. 2017 (Enregistrement de l’état civil et registre foncier), en vigueur depuis le 1<sup>er</sup> janv. 2023 ([RO **2018** 4017](https://fedlex.data.admin.ch/eli/oc/2018/649); [**2021** 917](https://fedlex.data.admin.ch/eli/oc/2021/917); [FF **2014** 3395](https://fedlex.data.admin.ch/eli/fga/2014/785)).
 
 ###### 4*c*. Recours à des délégataires privés dans l’exploitation du registre foncier informatisé
 
@@ -11312,7 +11413,7 @@ Le possesseur qui est en droit de prescrire a la faculté de joindre à sa posse
 
 <sup>1</sup> Les décisions de l’office du registre foncier peuvent faire l’objet d’un recours devant l’autorité désignée par le canton; le déni de justice ou le retard injustifié dans l’accomplissement d’un acte équivalent à des décisions.
 
-<sup>2</sup> A qualité pour recourir:
+<sup>2</sup> À qualité pour recourir:
 
 - 1. toute personne atteinte de manière particulière par une décision de l’office du registre foncier et ayant un intérêt digne de protection à ce qu’elle soit annulée ou modifiée;
 - 2. l’autorité de surveillance administrative du canton dans la mesure où le droit cantonal lui accorde un droit de recours;
@@ -11741,7 +11842,7 @@ Les effets juridiques de faits qui se sont passés sous l’empire de la loi anc
 
 ###### 1. En général[^1_en_général-4]
 
-[^1_en_général-4]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1<sup>er</sup> janvier 2008 ([RO **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2949](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3745](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^1_en_général-4]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1<sup>er</sup> janv. 2008 ([RO **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2949](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3745](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 ###### Art. 6*b*[^art_6b-1]
 
@@ -11756,13 +11857,21 @@ Les effets juridiques de faits qui se sont passés sous l’empire de la loi anc
 [^art_6b-1]: Anciennement art. 7, puis 6*a*.
 [^art_6b-2]: Introduit par le ch. I 1 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1<sup>er</sup> janv. 2016 ([RO **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 585](https://fedlex.data.admin.ch/eli/fga/2014/100)).
 
+###### 1*a*. Associations tenues de s’inscrire au registre du commerce
+
+###### Art. 6*b*<sup>bis </sup>[^art_6bbis-1]
+
+Les associations existantes visées à l’art. 61, al. 2, doivent se conformer aux prescriptions des art. 61*a* et 69, al. 2, dans les 18 mois suivant l’entrée en vigueur de la modification du 19 mars 2021. Les associations existantes visées à l’art. 61, al. 2, ch. 3, doivent en outre, dans le même délai, s’inscrire au registre du commerce.
+
+[^art_6bbis-1]: Introduit par l’annexe 1 ch. 1 de la LF du 19 mars 2021, en vigueur depuis le 1<sup>er</sup> janv. 2023 ([RO **2021** 656](https://fedlex.data.admin.ch/eli/oc/2021/656); [**2022** 551](https://fedlex.data.admin.ch/eli/oc/2022/551); [FF **2019** 5237](https://fedlex.data.admin.ch/eli/fga/2019/1932)).
+
 ###### 2. Comptabilité et organe de révision
 
 ###### Art. 6*c*[^art_6c-1]
 
 Les dispositions de la modification du 16 décembre 2005[^art_6c-2] concernant la comptabilité et l’organe de révision sont applicables dès l’exercice qui commence avec l’entrée en vigueur de la présente loi ou qui la suit.
 
-[^art_6c-1]: Introduit par l’annexe ch. 1 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1<sup>er</sup> janvier 2008 ([RO **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2949](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3745](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^art_6c-1]: Introduit par l’annexe ch. 1 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1<sup>er</sup> janv. 2008 ([RO **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2949](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3745](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 [^art_6c-2]: [RO **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2949](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3745](https://fedlex.data.admin.ch/eli/fga/2004/680)
 
 ##### IV. Protection de la personnalité contre la violence, les menaces et le harcèlement
@@ -12714,15 +12823,15 @@ Le code fédéral des obligations du 14 juin 1881[^art_60-5].
 
 #### M. Dispositions finales
 
-##### Art. 61[^art_61-2]
+##### Art. 61[^art_61-6]
 
 <sup>1</sup> Le code civil entrera en vigueur le 1<sup>er</sup> janvier 1912.
 
 <sup>2</sup> Le Conseil fédéral peut, avec l’autorisation de l’Assemblée fédérale, mettre en vigueur avant cette date l’une ou l’autre des dispositions du présent code.
 
-[^art_61-2]: Nouvelle numérotation des quatre derniers articles, par suite de l’abrogation des art. 58 et 59 du texte original, selon le ch. I des disp. trans. CO, en vigueur depuis le 1<sup>er</sup> janv. 1912 ([RO **27** 321](https://fedlex.data.admin.ch/eli/oc/27/317_321_377); RS **2** 189; [FF **1905** II 1](https://fedlex.data.admin.ch/eli/fga/1905/2_1_1_), [**1909** III 747](https://fedlex.data.admin.ch/eli/fga/1909/3__747_), [**1911** I 695](https://fedlex.data.admin.ch/eli/fga/1911/1__695_)).
+[^art_61-6]: Nouvelle numérotation des quatre derniers articles, par suite de l’abrogation des art. 58 et 59 du texte original, selon le ch. I des disp. trans. CO, en vigueur depuis le 1<sup>er</sup> janv. 1912 ([RO **27** 321](https://fedlex.data.admin.ch/eli/oc/27/317_321_377); RS **2** 189; [FF **1905** II 1](https://fedlex.data.admin.ch/eli/fga/1905/2_1_1_), [**1909** III 747](https://fedlex.data.admin.ch/eli/fga/1909/3__747_), [**1911** I 695](https://fedlex.data.admin.ch/eli/fga/1911/1__695_)).
 
-## Teneur des anciennes dispositions du titre sixième**[^teneur_des_anciennes_dispositions_du_tit-1]**
+## Teneur des anciennes dispositions du titre sixième[^teneur_des_anciennes_dispositions_du_tit-1]
 
 [^teneur_des_anciennes_dispositions_du_tit-1]: RS **2** 3. Encore applicables comme droit transitoire, dans la mesure où les art. 9*a* et s. du tit. fin. (révision du droit matrimonial, du 5 oct. 1984) le prévoient.
 
