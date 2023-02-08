@@ -3,8 +3,8 @@ sr: "220"
 title: "Federal Act of 30 March 1911 on the Amendment of the Swiss Civil Code (Part Five: The Code of Obligations)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20230101/en"
-version_date: "2023-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20230209/en"
+version_date: "2023-02-09"
 type: "Federal act"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -17,7 +17,7 @@ English is not an official language of the Swiss Confederation. This translation
 
 (Part Five: The Code of Obligations)
 
-of 30 March 1911 (Status as of 1 January 2023)
+of 30 March 1911 (Status as of 9 February 2023)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -1390,7 +1390,7 @@ The following prescribe after five years:
 
 ###### Art. 128*a*[^art_128a-1]
 
-- Claims for damages or satisfaction arising from an injury or death in breach of contract prescribe three years from the date on which the person suffering damage became aware of the damage, but in any event twenty years after the date on which the harmful conduct took place or ceased.
+Claims for damages or satisfaction arising from an injury or death in breach of contract prescribe three years from the date on which the person suffering damage became aware of the damage, but in any event twenty years after the date on which the harmful conduct took place or ceased.
 
 [^art_128a-1]: Inserted by No I of the FA of 15 June 2018 (Revision of the Law on Prescription), in force since 1 Jan. 2020 ([AS **2018** 5343](https://fedlex.data.admin.ch/eli/oc/2018/807); [BBl **2014** 235](https://fedlex.data.admin.ch/eli/fga/2014/65)).
 
@@ -4263,7 +4263,7 @@ The employer may handle data concerning the employee only to the extent that suc
 
 <sup>3</sup> In addition, he must allow the employee the customary hours and days off work and, once notice has been given to terminate the employment relationship, the time required to seek other employment.
 
-<sup>4</sup> When determining time off work, due account is to be taken of the interests of both employer and employee.
+<sup>4</sup> When determining time off work, due account is to be taken of the interests of both employer and employee.<br>
 
 ###### 2. Holidays
 
@@ -4436,7 +4436,7 @@ An employee is entitled to paid leave for the time he or she spends caring for a
 - d. the salary and any additional benefits;
 - e. the length of the working week.
 
-<sup>2</sup> In the event of changes to the contractual elements that are subject to the duty of information pursuant to paragraph 1 during the employment relationship, the employee must be informed of such changes in writing within one month of their entry into force.
+<sup>2</sup> In the event of changes to the contractual elements that are subject to the duty of information pursuant to paragraph 1 during the employment relationship, the employee must be informed of such changes in writing within one month of their entry into force.**<br>**
 
 [^art_330b-1]: Inserted by Art. 2 No 2 of the FA of 17 Dec. 2004 approving and implementing the Protocol relating to the extension of the Agreement between the European Community and its Member States, of the one part, and the Swiss Confederation, of the other, on the free movement of persons to new EU member states and approving the revision of the accompanying measures on the free movement of persons, in force since 1 April 2006 ([AS **2006** 979](https://fedlex.data.admin.ch/eli/oc/2006/178); [BBl **2004** 5891](https://fedlex.data.admin.ch/eli/fga/2004/1081)[6565](https://fedlex.data.admin.ch/eli/fga/2004/1105)).
 
@@ -4702,7 +4702,7 @@ Mass redundancies are notices of termination given by the employer to employees 
 
 <sup>1</sup> The provisions governing mass redundancies apply equally to fixed-term employment relationships terminated prior to expiry of their agreed duration.
 
-<sup>2</sup> They do not apply in the event of cessation of business operations by court order or in the case of mass redundancies due to bankruptcy or under a composition agreement with assignment of assets.[^art_335e-2]
+<sup>2</sup> They do not apply in the event of cessation of business operations by court order or in the case of mass redundancies due to bankruptcy or under a composition agreement with assignment of assets.[^art_335e-2]**<br>**
 
 [^art_335e-1]: Inserted by No I of the FA of 17 Dec. 1993, in force since 1 May 1994 ([AS **1994** 804](https://fedlex.data.admin.ch/eli/oc/1994/804_804_804); [BBl **1993** I 805](https://fedlex.data.admin.ch/eli/fga/1993/1_805_757_609)).
 [^art_335e-2]: Amended by the Annex to the FA of 21 June 2013, in force since 1 Jan. 2014 ([AS **2013** 4111](https://fedlex.data.admin.ch/eli/oc/2013/757); [BBl **2010** 6455](https://fedlex.data.admin.ch/eli/fga/2010/1144)).
@@ -5138,7 +5138,7 @@ An apprenticeship contract is a contract whereby the employer undertakes to prov
 
 - a. the specialist supervising the training lacks the professional skills or personal qualities required to train the apprentice;
 - b. the apprentice does not have the physical or intellectual aptitude required for his training or if his health or morals are in doubt; the apprentice and, where applicable, his legal representative must be heard beforehand;
-- c. the training cannot be completed or can only be completed under fundamentally different conditions.
+- c. the training cannot be completed or can only be completed under fundamentally different conditions.**<br>**
 
 ###### 2. Certificate of apprenticeship
 
@@ -5946,7 +5946,7 @@ Unless otherwise agreed with the publisher, the originator retains the exclusive
 
 <sup>2</sup> If the author has a second copy of the destroyed work, he must make it available to the publisher, and otherwise he must recreate the work where this is possible with little effort.
 
-<sup>3</sup> In either case he is entitled to appropriate compensation.
+<sup>3</sup> In either case he is entitled to appropriate compensation.<br>
 
 ##### II. Destruction of the edition
 
@@ -5986,7 +5986,7 @@ Unless otherwise agreed with the publisher, the originator retains the exclusive
 
 <sup>2</sup> Contracts for the provision of work or services not covered by any other specific type of contract are subject to the provisions governing mandates.
 
-<sup>3</sup> Remuneration is payable where agreed or customary.
+<sup>3</sup> Remuneration is payable where agreed or customary.<br>
 
 ##### B. Creation
 
@@ -6397,7 +6397,7 @@ Unless otherwise provided by agreement or custom, the commission falls due at th
 
 <sup>1</sup> Where the agent is not obliged by written agreement to draw up a statement of commission, the principal must provide him with a written statement as at each due date indicating the transactions on which commission is payable.
 
-<sup>2</sup> On request, the agent must be granted access to the books of account or supporting documents that are relevant to such statement. The agent may not waive this right in advance.
+<sup>2</sup> On request, the agent must be granted access to the books of account or supporting documents that are relevant to such statement. The agent may not waive this right in advance.<br>
 
 ###### 2. Collection commission
 
@@ -6429,7 +6429,7 @@ Unless otherwise provided by agreement or custom, the commission falls due at th
 
 <sup>1</sup> By way of securing claims due to him under the commercial agency relationship and, in the event that the principal becomes insolvent, claims that are not yet due, the agent has a special lien on chattels and securities that he holds pursuant to the contract and on any payments received from clients by virtue of an authority to collect with which he has been vested, and this right of lien may not be waived in advance.
 
-<sup>2</sup> The lien does not extend to price lists and client lists.
+<sup>2</sup> The lien does not extend to price lists and client lists.<br>
 
 ##### E. Termination
 
@@ -6601,7 +6601,7 @@ Where the agent’s actions are subsequently approved by the principal, the prov
 
 <sup>1</sup> A commission agent who makes cash advances or extends credit to a third party without the consent of the principal does so at his own risk.
 
-<sup>2</sup> However, where sale on credit is the customary commercial practice at the place of sale, the commission agent is entitled to sell on credit unless the principal has instructed otherwise.
+<sup>2</sup> However, where sale on credit is the customary commercial practice at the place of sale, the commission agent is entitled to sell on credit unless the principal has instructed otherwise.**<br>**
 
 ###### 5. Del credere
 
@@ -7295,7 +7295,7 @@ Where two or more persons, with a view to protecting their rights, deposit an ob
 
 <sup>3</sup> Where the principal obligation may not fall due without notice being served by the creditor or the principal debtor, the time limit for the surety does not commence until the date on which he receives such notice.
 
-<sup>4</sup> Where the obligation of a principal debtor residing abroad is annulled or restricted by foreign legislation, such as by provisions relating to clearing systems or a ban on currency transfers, a surety resident in Switzerland may also rely on such legislation unless he has waived this defence.
+<sup>4</sup> Where the obligation of a principal debtor residing abroad is annulled or restricted by foreign legislation, such as by provisions relating to clearing systems or a ban on currency transfers, a surety resident in Switzerland may also rely on such legislation unless he has waived this defence.<br>
 
 ###### d. Defences
 
@@ -7753,7 +7753,7 @@ No partner may carry out transactions for his own benefit which thwart or obstru
 
 <sup>2</sup> Unless otherwise provided in the partnership agreement, the creditors of a partner may claim only the share in the proceeds of liquidation of that partner by way of satisfaction.
 
-<sup>3</sup> Subject to contrary agreement, partners are jointly and severally liable for obligations to third parties contracted jointly or through representatives.
+<sup>3</sup> Subject to contrary agreement, partners are jointly and severally liable for obligations to third parties contracted jointly or through representatives.<br>
 
 #### D. Dissolution
 
@@ -7910,7 +7910,7 @@ The only details concerning arrangements for representation that are admissible 
 
 <sup>2</sup> Where so provided under the agreement, interest and fees may be drawn during the financial year, whereas profit may not be drawn until the annual report has been approved.[^art_559-1]
 
-<sup>3</sup> Any profit, interest and fees not drawn by the partner are added to his share of the partnership’s capital once the annual report has been approved, provided that none of the other partners objects.[^art_559-2]
+<sup>3</sup> Any profit, interest and fees not drawn by the partner are added to his share of the partnership’s capital once the annual report has been approved, provided that none of the other partners objects.[^art_559-2]**<br>**
 
 [^art_559-1]: Amended by No I 3 of the FA of 23 Dec. 2011 (Financial Reporting Law), in force since 1 Jan. 2013 ([AS **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [BBl **2008** 1589](https://fedlex.data.admin.ch/eli/fga/2008/416)).
 [^art_559-2]: Amended by No I 3 of the FA of 23 Dec. 2011 (Financial Reporting Law), in force since 1 Jan. 2013 ([AS **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [BBl **2008** 1589](https://fedlex.data.admin.ch/eli/fga/2008/416)).
@@ -8199,19 +8199,19 @@ On completion of the liquidation, the liquidators apply to have the partnership�
 
 ##### B. Special cases
 
-##### C. Interruption
-
 ###### Art. 592
 
 <sup>1</sup> The five-year prescriptive period may not be invoked against a creditor seeking satisfaction solely from undivided partnership assets.
 
 <sup>2</sup> Where a partner takes over the partnership’s business with all its assets and liabilities, he may not invoke the five-year prescriptive period against its creditors. By contrast, for partners who have left the partnership, the five-year prescriptive period is replaced by the three-year prescriptive period in accordance with the principles governing assumption of debt; the same applies in the event that a third party takes over the partnership’s business with all its assets and liabilities.[^art_592-1]
 
-**Art. 593**
+[^art_592-1]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+
+##### C. Interruption
+
+###### Art. 593
 
 An interruption of the prescriptive period as against an ongoing partnership or another partner does not interrupt the prescriptive period as against a departing partner.
-
-[^art_592-1]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ### Title Twenty-Five: The Limited Partnership
 
@@ -8544,7 +8544,7 @@ In the event of the bankruptcy of a limited partner, neither the partnership’s
 - 3. the principles on the duties and responsibilities of the remuneration committee;
 - 4. the details of the vote of the general meeting on the remuneration of the board of directors, the executive board and of the board of advisors.[^art_626-5]
 
-<sup>3</sup> Other undertakings in terms of paragraph 2 number 1 do not include undertakings that are controlled by the company or that control the company.[^art_626-6]
+<sup>3</sup> Other undertakings in terms of paragraph 2 number 1 do not include undertakings that are controlled by the company or that control the company.[^art_626-6]<br>
 
 [^art_626-1]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 ([AS **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [BBl **1983** II 745](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 [^art_626-2]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
@@ -8584,16 +8584,18 @@ In the event of the bankruptcy of a limited partner, neither the partnership’s
 
 ###### 2. Share subscription
 
-###### II. Supporting documents
-
 ###### Art. 630[^art_630-1]
 
 The share subscription is valid only where:
 
 - 1. the number, nominal value, type, class and issue price of the shares are specified;
-- 2. an unconditional commitment is given to pay up the capital corresponding to the issue price.
+- 2. an unconditional commitment is given to pay up the capital corresponding to the issue price.<br>
 
-**Art. 631**[^art_630-2]
+[^art_630-1]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 ([AS **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [BBl **1983** II 745](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+
+###### II. Supporting documents
+
+###### Art. 631[^art_631-1]
 
 <sup>1</sup> In the deed of incorporation, the notary must specify the foundation documents individually and confirm that they have been laid before him or her and the founder members.
 
@@ -8604,11 +8606,10 @@ The share subscription is valid only where:
 - 3. the audit confirmation;
 - 4. confirmation that the capital contributions have been deposited in cash;
 - 5. the agreements on contributions-in-kind;
-- 6.[^art_630-3] …
+- 6.[^art_631-2] …
 
-[^art_630-1]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 ([AS **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [BBl **1983** II 745](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
-[^art_630-2]: Amended by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 ([AS **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [BBl **2002** 3148](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3969](https://fedlex.data.admin.ch/eli/fga/2004/680)).
-[^art_630-3]: Repealed by No I of the FA of 19 June 2020 (Company Law), with effect from 1 Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_631-1]: Amended by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 ([AS **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [BBl **2002** 3148](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3969](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^art_631-2]: Repealed by No I of the FA of 19 June 2020 (Company Law), with effect from 1 Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### III. Capital contributions
 
@@ -8618,7 +8619,7 @@ The share subscription is valid only where:
 
 <sup>1</sup> When the company is founded, capital equivalent to at least 20 per cent of the nominal value of each share must be paid up.
 
-<sup>2</sup> In all cases the capital contribution must be at least 50,000 francs. If the share capital is in a foreign currency, the contributions made at the time of foundation must have a value equivalent to at least 50,000 francs.[^art_632-2]
+<sup>2</sup> In all cases the capital contribution must be at least 50,000 francs. If the share capital is in a foreign currency, the contributions made at the time of foundation must have a value equivalent to at least 50,000 francs.[^art_632-2]**<br>**
 
 [^art_632-1]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 ([AS **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [BBl **1983** II 745](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 [^art_632-2]: Second sentence inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
@@ -8653,7 +8654,7 @@ The share subscription is valid only where:
 
 <sup>3</sup> A single public deed is sufficient even if immovable property situated in two or more cantons constitutes the contribution in kind. The deed must be done by a notary at the seat of the company.
 
-<sup>4</sup> The articles of association must indicate the items, their valuation and the name of the contributor and the shares that they have been issued and any other considerations provided by the company. The general meeting may repeal the related provisions of the articles of association after ten years.
+<sup>4</sup> The articles of association must indicate the items, their valuation and the name of the contributor and the shares that they have been issued and any other considerations provided by the company. The general meeting may repeal the related provisions of the articles of association after ten years. **<br>**
 
 [^art_634-1]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
@@ -8689,7 +8690,7 @@ The founder members shall draw up a written statutory report in which they give 
 
 - 1.[^art_635-2] the nature and condition of contributions in kind and the appropriateness of their valuation;
 - 2. the existence of debts and whether such debts may be set off;
-- 3. the reasons for and appropriateness of special privileges accorded to founder members or other persons.
+- 3. the reasons for and appropriateness of special privileges accorded to founder members or other persons.**<br>**
 
 [^art_635-1]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 ([AS **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [BBl **1983** II 745](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 [^art_635-2]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
@@ -8988,7 +8989,7 @@ Shares issued prior to entering the capital increase in the commercial register 
 - 4.[^art_653b-3] any restriction or cancellation of the subscription right of existing shareholders, provided they are not allocated the option rights;
 - 5. preferential rights attached to specific classes of shares;
 - 6. the restrictions on the transferability of newly registered shares;
-- 7.[^art_653b-4] the procedure for exercising the conversion or option rights and for waiving these rights.
+- 7.[^art_653b-4] the procedure for exercising the conversion or option rights and for waiving these rights
 
 <sup>2</sup> Where the bonds or similar debt instruments to which the conversion or option rights attach are not offered first to the shareholders for subscription, the articles of association must also stipulate:
 
@@ -9256,7 +9257,7 @@ The resolution of the general meeting on reducing the share capital must be done
 
 ###### Art. 653*v*[^art_653v-1]
 
-<sup>1</sup> If the general meeting resolves to increase or reduce the share capital or to change the currency of the share capital during the term of the board of directors’ authorisation, the resolution on the capital band shall lapse. The articles of association must be amended accordingly.
+<sup>1</sup> If the general meeting resolves to increase or reduce the share capital or to change the currency of the share capital during the term of the board of directors’ authorisation, the resolution on the capital band shall lapse. The articles of association must be amended accordingly.<br>
 
 <sup>2</sup> If the general meeting resolves to introduce contingent capital, the upper and lower limits of the capital band shall increase to the extent of the increase in the share capital. The general meeting may instead subsequently resolve to authorise the board of directors to increase the capital with conditional capital within the limits of the existing capital range.
 
@@ -9274,7 +9275,7 @@ The resolution of the general meeting on reducing the share capital must be done
 
 <sup>2</sup> Where a company has issued preference shares, further preference shares conferring preferential rights over the existing preference shares may be issued only with the consent of both a special meeting of the adversely affected holders of the existing preference shares and of a general meeting of all shareholders, unless otherwise provided in the articles of association.
 
-<sup>3</sup> The same applies to any proposal to vary or cancel preferential rights attached to the preference shares that were conferred pursuant to the articles of association.
+<sup>3</sup> The same applies to any proposal to vary or cancel preferential rights attached to the preference shares that were conferred pursuant to the articles of association.<br>
 
 ###### Art. 655[^art_655-1]
 
@@ -9376,7 +9377,7 @@ The resolution of the general meeting on reducing the share capital must be done
 
 <sup>1</sup> Whenever a general meeting is convened, notice must be given to participation certificate holders together with the agenda items and the motions tabled.
 
-<sup>2</sup> Any participation certificate holder may request access to the minutes within the 30 days following the general meeting.[^art_656d-2]
+<sup>2</sup> Any participation certificate holder may request access to the minutes within the 30 days following the general meeting.[^art_656d-2]<br>
 
 [^art_656d-1]: Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 ([AS **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [BBl **1983** II 745](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 [^art_656d-2]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
@@ -9413,7 +9414,7 @@ The articles of association may grant participation certificate holders the righ
 
 <sup>2</sup> The articles of association may provide that shareholders may subscribe only to shares and participation certificate holders only to participation certificates where the share capital and the participation capital are to be increased simultaneously in the same proportions.
 
-<sup>3</sup> Where only the participation capital or only the share capital is to be increased or one is to be increased by a greater proportion, the subscription rights must be allocated so that shareholders and participation certificate holders may retain their relative participations in the overall capital.
+<sup>3</sup> Where only the participation capital or only the share capital is to be increased or one is to be increased by a greater proportion, the subscription rights must be allocated so that shareholders and participation certificate holders may retain their relative participations in the overall capital.<br>
 
 [^art_656g-1]: Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 ([AS **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [BBl **1983** II 745](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 
@@ -9637,7 +9638,7 @@ Unless the articles of association provide otherwise, the share of the profits a
 
 <sup>2</sup> The external auditor must review the interim account before the general meeting passes the resolution. No audit is required if the company is not required to have its annual accounts reviewed by an external auditor in a limited audit. The audit may be dispensed with if all the shareholders agree to paying the interim dividend and the creditors’ claims are not put at risk thereby.
 
-<sup>3</sup> The provisions governing dividends apply (Art. 660 para. 1 and 3, 661, 671–674, 675 para. 2, 677, 678, 731 and 958*e*).
+<sup>3</sup> The provisions governing dividends apply (Art. 660 para. 1 and 3, 661, 671–674, 675 para. 2, 677, 678, 731 and 958*e*).<br>
 
 [^art_675a-1]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
@@ -10038,7 +10039,7 @@ After hearing the parties involved the company may delete entries in the share r
 
 <sup>1</sup> Where a share is owned collectively, the beneficiaries of the rights it confers may exercise such rights only through a joint representative.
 
-<sup>2</sup> In the case of the usufruct of a share, such rights are represented by the usufructuary; the usufructuary is liable in damages to the owner for any failure to take due account of the latter’s interests when exercising them.
+<sup>2</sup> In the case of the usufruct of a share, such rights are represented by the usufructuary; the usufructuary is liable in damages to the owner for any failure to take due account of the latter’s interests when exercising them.<br>
 
 ###### II. Unauthorised participation
 
@@ -10353,7 +10354,7 @@ Where information or inspection is wholly or partly refused or made impossible, 
 
 <sup>4</sup> Their request that the meeting be convened must be made in writing. The items on the agenda and motions must be included in the request.
 
-<sup>5</sup> Where the board of directors fails to grant such a request within a reasonable time, but at the most within 60 days, the requesting parties may request the court to order that the meeting be convened.
+<sup>5</sup> Where the board of directors fails to grant such a request within a reasonable time, but at the most within 60 days, the requesting parties may request the court to order that the meeting be convened. <br>
 
 [^art_699-1]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
@@ -10543,7 +10544,7 @@ The board of directors may provide that shareholders who are not present at the 
 <sup>1</sup> A resolution by the general meeting requires at least two-thirds of the votes represented and a majority of the nominal value of shares represented for each of the following:
 
 - 1. any amendment of the company’s objects;
-- 2. the consolidation of shares, unless the consent of all the shareholders concerned is required;
+- 2. the consolidation of shares, unless the consent of all the shareholders concerned is required;<br>
 - 3. a capital increase from equity capital, in return for contributions in kind or by offset with a claim, and the granting of special privileges;
 - 4. the restriction or cancellation of the subscription right;
 - 5. the introduction of contingent capital, the introduction of a capital band or the creation of reserve capital in accordance with Article 12 of the Banking Act of 8 November 1934[^art_704-2];
@@ -10559,7 +10560,7 @@ The board of directors may provide that shareholders who are not present at the 
 - 15. dispensing with the designation of an independent voting representative for conducting a virtual general meeting in the case of companies whose shares are not listed on a stock exchange;
 - 16. the dissolution of the company.[^art_704-3]
 
-<sup>2</sup> Provisions of the articles of association which stipulate that larger majorities than those prescribed by law are required in order to make certain resolutions may themselves be introduced, amended or repealed only with the majority specified.[^art_704-4]
+<sup>2</sup> Provisions of the articles of association which stipulate that larger majorities than those prescribed by law are required in order to make certain resolutions may themselves be introduced, amended or repealed only with the majority specified.[^art_704-4]<br>
 
 <sup>3</sup> Registered shareholders who did not vote in favour of a resolution to amend the company’s objects or to introduce shares with preferential right to vote are not bound by restrictions on the transferability of their shares imposed by the articles of association for the six months following publication of such resolutions in the Swiss Official Gazette of Commerce.
 
@@ -10604,7 +10605,7 @@ No resolutions may be passed on motions relating to agenda items for which due n
 
 ###### Art. 706
 
-<sup>1</sup> The board of directors and every shareholder may challenge resolutions of the general meeting which violate the law or the articles of association by bringing action against the company before the court.
+<sup>1</sup> The board of directors and every shareholder may challenge resolutions of the general meeting which violate the law or the articles of association by bringing action against the company before the court.<br>
 
 <sup>2</sup> In particular, challenges may be brought against resolutions which
 
@@ -10624,7 +10625,7 @@ No resolutions may be passed on motions relating to agenda items for which due n
 
 ###### Art. 706*a*[^art_706a-1]
 
-<sup>1</sup> The right to challenge shall lapse if the action is not brought within two months of the general meeting.
+<sup>1</sup> The right to challenge shall lapse if the action is not brought within two months of the general meeting.<br>
 
 <sup>2</sup> Where the board of directors is the claimant, the court shall appoint a representative for the company.
 
@@ -10663,7 +10664,7 @@ In particular, resolutions of the general meeting shall be void if they:
 
 <sup>2</sup> …[^art_707-2]
 
-<sup>3</sup> Where a legal entity or commercial company holds an equity participation in the company, it is not eligible as such to serve as a member of the board of directors; however, its representative may be elected in its stead.
+<sup>3</sup> Where a legal entity or commercial company holds an equity participation in the company, it is not eligible as such to serve as a member of the board of directors; however, its representative may be elected in its stead.<br>
 
 [^art_707-1]: Amended by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 ([AS **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [BBl **2002** 3148](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3969](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 [^art_707-2]: Repealed by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), with effect from 1 Jan. 2008 ([AS **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [BBl **2002** 3148](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3969](https://fedlex.data.admin.ch/eli/fga/2004/680)).
@@ -10838,7 +10839,7 @@ Any member of the board of directors may request that the chair convene a meetin
 
 <sup>1</sup> The members of the board of directors and the executive board shall inform the board of directors immediately and comprehensively of any conflicts of interest affecting them.
 
-<sup>2</sup> The board of directors shall take the measures required to safeguard the company’s interests.
+<sup>2</sup> The board of directors shall take the measures required to safeguard the company’s interests.<br>
 
 [^art_717a-1]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
@@ -10865,7 +10866,7 @@ Any member of the board of directors may request that the chair convene a meetin
 
 <sup>1</sup> The persons with authority to represent the company may carry out any legal acts on behalf of the company that are consistent with the company’s objects.
 
-<sup>2</sup> Any restriction of such authority shall have no effect against bona fide third parties; any provisions governing exclusive representation of the principal place of business or a branch office or governing joint representation of the company that are entered in the commercial register are exceptions to this rule.
+<sup>2</sup> Any restriction of such authority shall have no effect against bona fide third parties; any provisions governing exclusive representation of the principal place of business or a branch office or governing joint representation of the company that are entered in the commercial register are exceptions to this rule.<br>
 
 [^art_718a-1]: Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 ([AS **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733), [BBl **1983** II 745](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 
@@ -10933,7 +10934,7 @@ The company shall be liable for any loss or damage caused by unauthorised acts c
 
 <sup>1</sup> If the most recent annual accounts indicate that the assets less the liabilities no longer cover half of the sum of the share capital, the statutory capital reserve not to be repaid to the shareholders and the statutory retained earnings, the board of directors shall take measures to rectify the loss of capital. It shall take, where necessary, further measures to restructure the company or shall request the general meeting to approve such measures if they fall within the competence of the general meeting.
 
-<sup>2</sup> If the company does not have an external auditor, the most recent annual accounts must also undergo a limited audit by a licensed auditor before their approval by the general meeting. The board of directors shall appoint the licensed auditor.
+<sup>2</sup> If the company does not have an external auditor, the most recent annual accounts must also undergo a limited audit by a licensed auditor before their approval by the general meeting. The board of directors shall appoint the licensed auditor.<br>
 
 <sup>3</sup> The audit requirement in paragraph 2 does not apply if the board of directors applies for a debt restructuring moratorium.
 
@@ -11599,7 +11600,7 @@ On completion of the liquidation process, the liquidators shall apply to the com
 
 [^art_747-1]: Amended by No I 2 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revised recommendations of the Financial Action Task Force, in force since 1 July 2015 ([AS **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [BBl **2014** 605](https://fedlex.data.admin.ch/eli/fga/2014/100)).
 
-##### C. Dissolution without liquidation
+###### C. Dissolution without liquidation
 
 ###### I. ...
 
@@ -11654,7 +11655,7 @@ Founder members, members of the board of directors and all persons involved in e
 
 ###### Art. 755[^art_755-1]
 
-All persons engaged in auditing the annual and consolidated accounts, the company’s foundation, a capital increase or a capital reduction are liable both to the company and to the individual shareholders and creditors for the losses arising from any intentional or negligent breach of their duties.
+<sup>1</sup> All persons engaged in auditing the annual and consolidated accounts, the company’s foundation, a capital increase or a capital reduction are liable both to the company and to the individual shareholders and creditors for the losses arising from any intentional or negligent breach of their duties.
 
 <sup>2</sup> If the audit is conducted by a public audit office or by one of its employees, the relevant public authority is liable. Legal action against persons involved in the audit is governed by public law.[^art_755-2]
 
@@ -11663,7 +11664,7 @@ All persons engaged in auditing the annual and consolidated accounts, the compan
 
 ##### B. Damage to the company
 
-##### I. Claims outside insolvency
+###### I. Claims outside insolvency
 
 ###### Art. 756[^art_756-1]
 
@@ -14300,7 +14301,7 @@ The registration of a business name does not relieve the persons entitled to use
 
 <sup>3</sup> Financial reports are presented in the national currency or in the currency required for business operations. If the national currency is not used, the values must also be shown in the national currency. The exchange rates applied must be published in the notes to the accounts and if applicable explained.
 
-<sup>4</sup> Financial reports are presented in one of the official Swiss languages or in English.
+<sup>4</sup> Financial reports are presented in one of the official Swiss languages or in English.<br>
 
 ##### D. Publication and inspection[^d_publication_and_inspection-1]
 
@@ -14802,7 +14803,7 @@ The cash flow statement presents separately changes in cash and cash equivalents
 
 ###### Art. 964*d*
 
-<sup>1</sup> Companies that are required by law to undergo an ordinary audit and which and which are either themselves or through a company that they control involved in the extraction of minerals, oil or natural gas or in the harvesting of timber in primary forests must produce a report each year on the payments they have made to state bodies.
+<sup>1</sup> Companies that are required by law to undergo an ordinary audit and which and which are either themselves or through a company that they control involved in the extraction of minerals, oil or natural gas or in the harvesting of timber in primary forests must produce a report each year on the payments they have made to state bodies.[^art_964d-1]
 
 <sup>2</sup> If the company must draw up consolidated annual accounts, then it must produce a consolidated report on payments made to state bodies (group payments report); this replaces the reports from the individual companies.
 
@@ -14811,6 +14812,8 @@ The cash flow statement presents separately changes in cash and cash equivalents
 <sup>4</sup> Extraction includes all activities carried out by the company in the areas of exploration, prospecting, discovery, development and extraction of minerals, oil and natural gas deposits and the harvesting of timber in primary forests.
 
 <sup>5</sup> State bodies are national, regional or local authorities in a third country together with the departments and businesses controlled by such authorities.
+
+[^art_964d-1]: The correction by the FA Drafting Committee of 21 Nov. 2022, published on 9 Feb. 2023, relates to the French text only ([AS 2023 62](https://www.fedlex.admin.ch/eli/oc/2023/62/de)).
 
 ##### B. Forms of payment
 
@@ -14970,7 +14973,7 @@ In the case of all transferable securities, unless the content or nature of the 
 
 <sup>1</sup> A registered security or instrument to order may be converted into a bearer security only with the consent of all the beneficiaries and obligors concerned. Such consent must be declared on the instrument itself.
 
-<sup>2</sup> The same general principle applies to conversion of bearer securities into registered securities or instruments to order. In this case, where the consent of a beneficiary or obligor is lacking, conversion is effective but only as between the creditor who undertook it and his immediate legal successor.
+<sup>2</sup> The same general principle applies to conversion of bearer securities into registered securities or instruments to order. In this case, where the consent of a beneficiary or obligor is lacking, conversion is effective but only as between the creditor who undertook it and his immediate legal successor.<br>
 
 ##### E. Cancellation
 
@@ -15010,7 +15013,7 @@ The special provisions governing negotiable securities, such as bills of exchang
 
 <sup>2</sup> If fungible negotiable securities are entrusted to a bailee for collective custody, the bailor acquires on deposit joint fractional title to the negotiable securities of the same class belonging to the collective holding. In order to determine the fractional share, the nominal value or in the case of securities without nominal value, the number of securities, is decisive.
 
-<sup>3</sup> A bailor has the right at any time, irrespective of the involvement or consent of the other bailors to withdraw negotiable securities from the collective holding to the extent of his share.
+<sup>3</sup> A bailor has the right at any time, irrespective of the involvement or consent of the other bailors to withdraw negotiable securities from the collective holding to the extent of his share.**<br>**
 
 [^art_973a-1]: Inserted by Annex No 3 of the Uncertificated Securities Act of 3 Oct. 2008, in force since 1 Jan. 2010 ([AS **2009** 3577](https://fedlex.data.admin.ch/eli/oc/2009/450); [BBl **2006** 9315](https://fedlex.data.admin.ch/eli/fga/2006/1228)).
 
@@ -15312,7 +15315,7 @@ A bill of exchange contains:
 - 5. the bill domicile;
 - 6. the name of the person to whom or to whose order payment is to be made;
 - 7. the date and the place of issue;
-- 8. the drawer’s signature.
+- 8. the drawer’s signature.**<br>**
 
 ###### 2. Required content lacking
 
@@ -16002,7 +16005,7 @@ The acceptance for honour is noted on the bill of exchange; it must be signed by
 
 <sup>1</sup> Where the bill of exchange is accepted for honour by persons resident at the bill domicile or the persons indicated on the bill as being willing to pay in case of need are resident at the bill domicile, the holder must present the bill to all such persons no later than the day after the day on which the time limit for protest for non-payment expires and, where applicable, must arrange protest for failure to make payment for honour.
 
-<sup>2</sup> Any failure to make timely protest releases the person who appended the emergency address or in whose honour the bill was accepted and the subsequent endorsers.
+<sup>2</sup> Any failure to make timely protest releases the person who appended the emergency address or in whose honour the bill was accepted and the subsequent endorsers.**<br>**
 
 ###### c. Consequence of refusal
 
@@ -16552,7 +16555,7 @@ Where the cheque was somehow lost by a former bearer, a new bearer who has gaine
 
 ###### Art. 1117
 
-Where a cheque is payable at a place where the calendar is different from that of the place of issue, the issue date is determined according to the calendar of the place of payment.
+Where a cheque is payable at a place where the calendar is different from that of the place of issue, the issue date is determined according to the calendar of the place of payment.**<br>**
 
 ###### 4. Delivery to clearing house
 
@@ -17113,7 +17116,7 @@ Documents of title to goods issued by a warehouse keeper or carrier as negotiabl
 
 <sup>1</sup> Representation of bond creditors requires a written power of attorney, unless such representation has its basis in law.
 
-<sup>2</sup> The borrower is excluded from representing bond creditors with right to vote.
+<sup>2</sup> The borrower is excluded from representing bond creditors with right to vote.**<br>**
 
 ###### IV. Procedure
 
@@ -17403,7 +17406,7 @@ Where limited liability companies acquired their own capital contributions befor
 
 <sup>1</sup> Obligations under the articles of association to pay additional capital contributions that were established before this Act comes into force and that exceed twice the nominal value of the capital contributions, remain legally valid and may only be reduced by following the procedure under Article 795*c*.
 
-<sup>2</sup> Otherwise, the new provisions apply after this Act comes into force, in particular in relation to the call for additional capital contributions.
+<sup>2</sup> Otherwise, the new provisions apply after this Act comes into force, in particular in relation to the call for additional capital contributions.**<br>**
 
 ### G. External auditor
 
@@ -17921,7 +17924,7 @@ Where companies limited by shares, partnerships limited by shares and cooperativ
 
 <sup>2</sup> Cooperatives, whose members are personally liable for the obligations of the cooperative only by virtue of Article 689 of the previous Code of Obligations[^art_7-3], remain subject to the provisions of the previous law for five years.
 
-<sup>3</sup> During this period, resolutions on the full or partial exclusion of personal liability or an express finding of liability may be passed in the general meeting by an absolute majority of the votes cast. Article 889 paragraph 2 on departure does not apply.
+<sup>3</sup> During this period, resolutions on the full or partial exclusion of personal liability or an express finding of liability may be passed in the general meeting by an absolute majority of the votes cast. Article 889 paragraph 2 on departure does not apply.**<br>**
 
 [^art_7-3]: [AS **27** 317](https://fedlex.data.admin.ch/eli/oc/27/317_321_377)
 

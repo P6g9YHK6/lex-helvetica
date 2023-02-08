@@ -3,8 +3,8 @@ sr: "220"
 title: "Lescha federala dals 30 da mars 1911 davart la cumplettaziun dal cudesch civil svizzer (Tschintgavla part: Dretg d'obligaziuns)"
 short: "DO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20230101/rm"
-version_date: "2023-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20230209/rm"
+version_date: "2023-02-09"
 type: "Lescha federala"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Confederaziun, numnadamain en la correspundenza cun persunas da lingua rumantscha. La translaziun d’in decret federal serva a l’infurmaziun, n’ha dentant nagina validitad legala.
 
-dals 30 da mars 1911 (versiun dal 1. da schaner 2023)
+dals 30 da mars 1911 (versiun dals 9 da favrer 2023)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -729,7 +729,7 @@ Sch’in uman vegn mazzà e sch’el subescha blessuras corporalas, po il dersch
 
 <sup>1bis</sup> En cas dal mazzament d’in uman u en cas da blessuras corporalas surannescha il dretg sin indemnisaziun u sin satisfacziun suenter 3 onns quintà a partir dal di che la persuna donnegiada è vegnida a savair dal donn e da la persuna che sto pajar l’indemnisaziun u la satisfacziun, en mintga cas dentant suenter 20 onns quintà a partir dal di ch’il cumportament donnegiant ha gì lieu u è vegnì terminà.[^art_60-2]
 
-<sup>2</sup> Sche la persuna responsabla ha commess in malfatg tras ses cumportament donnegiant, surannescha il dretg sin indemnisaziun u sin satisfacziun – independentamain dals alineas qua survart – il pli baud cun l’entrada da la surannaziun da la persecuziun penala. Sche la surannaziun da la persecuziun penala n’entra betg pli en consequenza d’ina sentenzia penala da l’emprima instanza, surannescha il dretg il pli baud 3 onns suenter la communicaziun da la sentenzia.[^art_60-3]
+<sup>2</sup> Sche la persuna responsabla ha commess in malfatg tras ses cumportament donnegiant, surannescha il dretg sin indemnisaziun u sin satisfacziun – independentamain dals alineas qua survart – il pli baud cun l’entrada da la surannaziun da la persecuziun penala. Sche la surannaziun da la persecuziun penala n’entra betg pli en consequenza d’ina sentenzia penala da l’emprima instanza, surannescha il dretg il pli baud 3 onns suenter la communicaziun da la sentenzia.[^art_60-3]<sup><br></sup>
 
 <sup>3</sup> Sch’igl è vegnida stabilida ina pretensiun che sa basa sin in act illegal vers la persuna donnegiada, po quella persuna refusar d’ademplir questa pretensiun er, sche ses dretg che sa basa sin quest act illegal è surannà.
 
@@ -1084,8 +1084,8 @@ Sch’ina obligaziun debitada na po betg vegnir ademplida vers il creditur ed er
 <sup>2</sup> L’execuziun suttastat a las disposiziuns da la Lescha federala dals 11 avrigl 1889[^art_97-1] davart la scussiun ed il concurs ed a la Procedura civila dals 19 december 2008[^art_97-2] (PC).[^art_97-3]
 
 [^art_97-1]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
-[^art_97-2]: [SR **272**](https://fedlex.data.admin.ch/eli/cc/2010/262)
-[^art_97-3]: Versiun tenor la cifra II 5 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008, en vigur dapi il 1. da schan. 2011 ([AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914)).
+[^art_97-2]: [SR 272](https://fedlex.data.admin.ch/eli/cc/2010/262)
+[^art_97-3]: Versiun tenor la cifra II 5 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008, en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
 
 ###### 2. Obligaziuns da far u da betg far insatge
 
@@ -1511,7 +1511,7 @@ La surannaziun vegn interrutta:
 
 ###### Art. 139[^art_139-1]
 
-Sche plirs debiturs èn responsabels solidaricamain, surannescha il dretg da regress da quel debitur, che ha indemnisà il creditur, suenter 3 onns quintà a partir dal di ch’el ha indemnisà il creditur e ch’el enconuscha il cundebitur.
+Sche plirs debiturs èn responsabels solidaricamain, surannescha il dretg da regress da quel debitur, che ha indemnisà il creditur, suenter 3 onns quintà a partir dal di ch’el ha indemnisà il creditur e ch’el enconuscha il cundebitur.**<br>**
 
 [^art_139-1]: Versiun tenor la cifra I da la LF dals 15 da zer. 2018 (revisiun dal dretg da surannaziun), en vigur dapi il 1. da schan. 2020 ([AS **2018** 5343](https://fedlex.data.admin.ch/eli/oc/2018/807); [BBl **2014** 235](https://fedlex.data.admin.ch/eli/fga/2014/65)).
 
@@ -9152,7 +9152,7 @@ Il conclus da la radunanza generala davart la reducziun dal chapital d’aczias 
 
 [^art_653n-1]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
-###### f. Midada dals statuts e constataziuns dal cussegl d’administraziu; inscripziun en il register da commerzi
+###### f. Midada dals statuts e constataziuns dal cussegl d’administraziun; inscripziun en il register da commerzi
 
 ###### Art. 653*o*[^art_653o-1]
 
@@ -14802,7 +14802,7 @@ Il quint da la circulaziun dals daners preschenta mintgamai separadamain la mida
 
 ###### Art. 964*d*
 
-<sup>1</sup> Interpresas ch’èn obligadas tras lescha da far ina revisiun ordinaria e ch’èn – sezzas u tras ina interpresa controllada dad ellas – activas en il sectur da l’explotaziun da minerals, da petroli u da gas natiral ubain dal tagl da laina en guauds primars, ston rediger mintga onn in rapport davart ils pajaments a posts statals.
+<sup>1</sup> Interpresas ch’èn obligadas tras lescha da far ina revisiun ordinaria e ch’èn – sezzas u tras ina interpresa controllada dad ellas – activas en il sectur da l’explotaziun da minerals, da petroli u da gas natiral ubain dal tagl da laina en guauds primars, ston rediger mintga onn in rapport davart ils pajaments a posts statals.[^art_964d-1]
 
 <sup>2</sup> Sche l’interpresa sto far in quint annual consolidà, sto ella rediger in rapport consolidà davart ils pajaments a posts statals (rapport davart ils pajaments dal concern); quel remplazza la rapportaziun da las singulas societads.
 
@@ -14811,6 +14811,8 @@ Il quint da la circulaziun dals daners preschenta mintgamai separadamain la mida
 <sup>4</sup> L’explotaziun cumpiglia tut las activitads da l’interpresa en ils secturs da l’exploraziun, da la prospecziun, da la scuverta, da l’explotaziun e da l’extracziun da minerals, da petroli e da gas natiral sco er dal tagl da laina en guauds primars.
 
 <sup>5</sup> Sco posts statals valan autoritads naziunalas, regiunalas u communalas d’in terz pajais sco er partiziuns u interpresas controlladas da questas autoritads.
+
+[^art_964d-1]: La rectificaziun da la Cumissiun da redacziun da l’AF dals 21 da nov. 2022, publitgada ils 9 da favr. 2023, concerna mo il text franzos ([AS **2023** 62](https://fedlex.data.admin.ch/eli/oc/2023/62)).
 
 ##### B. Tips da prestaziuns
 
