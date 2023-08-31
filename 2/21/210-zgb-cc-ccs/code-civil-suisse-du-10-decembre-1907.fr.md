@@ -3,8 +3,8 @@ sr: "210"
 title: "Code civil suisse du 10 décembre 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20230123/fr"
-version_date: "2023-01-23"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20230901/fr"
+version_date: "2023-09-01"
 type: "Loi fédérale"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -13,7 +13,7 @@ source_format: "xml"
 
 # Code civil suisse
 
-du 10 décembre 1907 (État le 23 janvier 2023)
+du 10 décembre 1907 (État le 1<sup>er</sup> septembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -737,12 +737,13 @@ Les autorités de l’état civil rectifient d’office les inexactitudes résul
 - 2. le montant de l’émolument des cantons pour l’utilisation du système;
 - 3. les droits d’accès des autorités de l’état civil et des autres autorités qui disposent d’un droit d’accès;
 - 4. la collaboration opérationnelle entre la Confédération et les cantons;
-- 5. les mesures techniques et organisationnelles nécessaires pour assurer la protection et la sécurité des données;
+- 5.[^art_45a-2] les mesures organisationnelles et techniques nécessaires pour assurer la protection et la sécurité des données ainsi que la surveillance du respect des dispositions de protection des données;
 - 6. l’archivage des données.
 
 <sup>6</sup> Il peut prévoir que les coûts engendrés par des prestations en faveur de tiers à des fins qui ne relèvent pas du domaine de l’état civil sont facturés aux bénéficiaires.
 
 [^art_45a-1]: Introduit par le ch. I de la LF du 5 oct. 2001 (Tenue informatisée des registres de l’état civil) ([RO **2004** 2911](https://fedlex.data.admin.ch/eli/oc/2004/361); [FF **2001** 1537](https://fedlex.data.admin.ch/eli/fga/2001/407)). Nouvelle teneur selon le ch. I 1 de la LF du 15 déc. 2017 (Enregistrement de l’état civil et registre foncier), en vigueur depuis le 1<sup>er</sup> janv. 2019 ([RO **2018** 4017](https://fedlex.data.admin.ch/eli/oc/2018/649); [FF **2014** 3395](https://fedlex.data.admin.ch/eli/fga/2014/785)).
+[^art_45a-2]: Nouvelle teneur selon l’annexe 1 ch. II 16 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1<sup>er</sup> sept. 2023 ([RO **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 6565](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
 ###### II. Responsabilité
 
@@ -779,8 +780,7 @@ Les autorités de l’état civil rectifient d’office les inexactitudes résul
 - 1. aux registres à tenir et aux données à enregistrer;
 - 2. à l’utilisation du numéro AVS[^art_48-1] au sens de l’art. 50*c* de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^art_48-2] pour permettre l’échange électronique de données entre les registres officiels de personnes;
 - 3. à la tenue des registres;
-
-<sup>4.</sup> à la surveillance.[^art_48-3]
+- 4. à la surveillance.[^art_48-3]
 
 <sup>3</sup> Afin d’assurer une exacte exécution des tâches, le Conseil fédéral peut fixer des exigences minimales quant à la formation et à la formation continue des personnes qui travaillent dans le domaine de l’état civil et quant au degré d’occupation des officiers de l’état civil.[^art_48-4]
 
@@ -925,8 +925,8 @@ Les biens des personnes morales sont liquidés en conformité des règles applic
 [^art_61-1]: Introduit par l’annexe 1 ch. 1 de la LF du 19 mars 2021, en vigueur depuis le 1<sup>er</sup> janv. 2023 ([RO **2021** 656](https://fedlex.data.admin.ch/eli/oc/2021/656); [**2022** 551](https://fedlex.data.admin.ch/eli/oc/2022/551); [FF **2019** 5237](https://fedlex.data.admin.ch/eli/fga/2019/1932)).
 [^art_61-2]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1<sup>er</sup> janv. 2008 ([RO **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2949](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3745](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 [^art_61-3]: Introduit par l’annexe 1 ch. 1 de la LF du 19 mars 2021, en vigueur depuis le 1<sup>er</sup> janv. 2023 ([RO **2021** 656](https://fedlex.data.admin.ch/eli/oc/2021/656); [**2022** 551](https://fedlex.data.admin.ch/eli/oc/2022/551); [FF **2019** 5237](https://fedlex.data.admin.ch/eli/fga/2019/1932)).
-[^art_61-4]: Introduit par l’annexe ch. 1 de la LF du 19 mars 2021, en vigueur depuis le 1<sup>er</sup> janv. 2023 ([RO **2021** 656](https://fedlex.data.admin.ch/eli/oc/2021/656); [**2022** 551](https://fedlex.data.admin.ch/eli/oc/2022/551); [FF **2019** 5237](https://fedlex.data.admin.ch/eli/fga/2019/1932)).
-[^art_61-5]: Abrogé par l’annexe 1 ch. 1 de la LF du 19 juin 2020 (Droit de la société anonyme), avec effet au 1<sup>er</sup> janv. 2023 ([RO **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 353](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_61-4]: Introduit par l’annexe 1 ch. 1 de la LF du 19 mars 2021, en vigueur depuis le 1<sup>er</sup> janv. 2023 ([RO **2021** 656](https://fedlex.data.admin.ch/eli/oc/2021/656); [**2022** 551](https://fedlex.data.admin.ch/eli/oc/2022/551); [FF **2019** 5237](https://fedlex.data.admin.ch/eli/fga/2019/1932)).
+[^art_61-5]: Abrogé par l’annexe ch. 1 de la LF du 19 juin 2020 (Droit de la société anonyme), avec effet au 1<sup>er</sup> janv. 2023 ([RO **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 353](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### II*a.* Liste des membres
 
@@ -1287,7 +1287,7 @@ L’organe suprême de la fondation communique tous les ans à l’autorité de 
 
 ###### Art. 85[^art_85-1]
 
-L’autorité fédérale ou cantonale compétente peut, sur la proposition de l’autorité de surveillance et après avoir entendu l’organe suprême de la fondation, modifier l’organisation de celle-ci, lorsque cette mesure est absolument nécessaire pour conserver les biens ou pour maintenir le but de la fondation.
+L’autorité fédérale ou cantonale compétente peut, sur la proposition de l’autorité de surveillance et après avoir entendu l’organe suprême de la fondation, modifier l’organisation de celle-ci, lorsque cette mesure est absolument nécessaire pour conserver les biens ou pour maintenir le but de la fondation.<br>
 
 [^art_85-1]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1<sup>er</sup> janv. 2006 ([RO **2005** 4545](https://fedlex.data.admin.ch/eli/oc/2005/591); [FF **2003** 7425](https://fedlex.data.admin.ch/eli/fga/2003/1402)[7463](https://fedlex.data.admin.ch/eli/fga/2003/1404)).
 
@@ -3770,7 +3770,7 @@ Les père et mère et l’enfant se doivent mutuellement l’aide, les égards e
 
 <sup>1</sup> Pendant le mariage, les père et mère supportent les frais d’entretien conformément aux dispositions du droit du mariage.
 
-<sup>2</sup> Chaque époux est tenu d’assister son conjoint de façon appropriée dans l’accomplissement de son obligation d’entretien envers les enfants nés avant le mariage.
+<sup>2</sup> Chaque époux est tenu d’assister son conjoint de façon appropriée dans l’accomplissement de son obligation d’entretien envers les enfants nés avant le mariage.<br>
 
 [^art_278-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
@@ -3817,7 +3817,7 @@ Les père et mère et l’enfant se doivent mutuellement l’aide, les égards e
 
 <sup>2</sup> Les rentes d’assurances sociales et les autres prestations destinées à l’entretien de l’enfant qui reviennent à la personne tenue de pourvoir à son entretien doivent être payées en sus de la contribution d’entretien, sauf décision contraire du juge.
 
-<sup>3</sup> Les rentes d’assurances sociales ou les autres prestations destinées à l’entretien de l’enfant qui reviennent par la suite au père ou à la mère en raison de son âge ou de son invalidité et en remplacement du revenu d’une activité doivent être versées à l’enfant; le montant de la contribution d’entretien versée jusqu’alors est réduit d’office en conséquence.
+<sup>3</sup> Les rentes d’assurances sociales ou les autres prestations destinées à l’entretien de l’enfant qui reviennent par la suite au père ou à la mère en raison de son âge ou de son invalidité et en remplacement du revenu d’une activité doivent être versées à l’enfant; le montant de la contribution d’entretien versée jusqu’alors est réduit d’office en conséquence.<br>
 
 [^art_285a-1]: Introduit par le ch. I de la LF du 20 mars 2015 (Entretien de l’enfant), en vigueur depuis le 1<sup>er</sup> janv. 2017 ([RO **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [FF **2014** 511](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
@@ -4172,7 +4172,7 @@ Chaque époux est tenu d’assister son conjoint de façon appropriée dans l’
 
 <sup>2</sup> Sont nulles toutes conventions qui limiteraient leur liberté à cet égard.
 
-<sup>3</sup> L’enfant âgé de 16 ans révolus a le droit de choisir lui-même sa confession.
+<sup>3</sup> L’enfant âgé de 16 ans révolus a le droit de choisir lui-même sa confession.<br>
 
 [^art_303-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
@@ -4231,7 +4231,7 @@ Chaque époux est tenu d’assister son conjoint de façon appropriée dans l’
 
 <sup>1</sup> L’autorité de protection de l’enfant prend les mesures nécessaires pour protéger l’enfant si son développement est menacé et que les père et mère n’y remédient pas d’eux-mêmes ou soient hors d’état de le faire.
 
-<sup>2</sup> Elle y est également tenue dans les mêmes circonstances à l’égard des enfants placés chez des parents nourriciers ou vivant, dans d’autres cas, hors de la communauté familiale de leur père et mère.<br>
+<sup>2</sup> Elle y est également tenue dans les mêmes circonstances à l’égard des enfants placés chez des parents nourriciers ou vivant, dans d’autres cas, hors de la communauté familiale de leur père et mère.
 
 <sup>3</sup> Elle peut, en particulier, rappeler les père et mère, les parents nourriciers ou l’enfant à leurs devoirs, donner des indications ou instructions relatives au soin, à l’éducation et à la formation de l’enfant, et désigner une personne ou un office qualifiés qui aura un droit de regard et d’information.
 
@@ -4265,7 +4265,7 @@ Chaque époux est tenu d’assister son conjoint de façon appropriée dans l’
 
 <sup>1</sup> Lorsqu’elle ne peut éviter autrement que le développement de l’enfant ne soit compromis, l’autorité de protection de l’enfant retire l’enfant aux père et mère ou aux tiers chez qui il se trouve et le place de façon appropriée.
 
-<sup>2</sup> À la demande des père et mère ou de l’enfant, l’autorité de protection de l’enfant prend les mêmes mesures lorsque les rapports entre eux sont si gravement atteints que le maintien de l’enfant dans la communauté familiale est devenu insupportable et que, selon toute prévision, d’autres moyens seraient inefficaces.<br>
+<sup>2</sup> À la demande des père et mère ou de l’enfant, l’autorité de protection de l’enfant prend les mêmes mesures lorsque les rapports entre eux sont si gravement atteints que le maintien de l’enfant dans la communauté familiale est devenu insupportable et que, selon toute prévision, d’autres moyens seraient inefficaces.
 
 <sup>3</sup> Lorsqu’un enfant a vécu longtemps chez des parents nourriciers, l’autorité de protection de l’enfant peut interdire aux père et mère de le reprendre s’il existe une menace sérieuse que son développement soit ainsi compromis.
 
@@ -4286,7 +4286,7 @@ Chaque époux est tenu d’assister son conjoint de façon appropriée dans l’
 
 <sup>2</sup> Si le père et la mère sont déchus de l’autorité parentale, un tuteur est nommé à l’enfant.
 
-<sup>3</sup> Lorsque le contraire n’a pas été ordonné expressément, les effets du retrait s’étendent aux enfants nés après qu’il a été prononcé.
+<sup>3</sup> Lorsque le contraire n’a pas été ordonné expressément, les effets du retrait s’étendent aux enfants nés après qu’il a été prononcé.<br>
 
 [^art_311-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 [^art_311-2]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)).
@@ -4404,7 +4404,7 @@ L’autorité de protection de l’enfant prononce le retrait de l’autorité p
 
 <sup>3</sup> Les personnes soumises au secret professionnel en vertu du code pénal sont tenues de collaborer si l’intéressé les y a autorisées ou que l’autorité supérieure ou l’autorité de surveillance les a déliées du secret professionnel à la demande de l’autorité de protection de l’enfant. L’art. 13 de la loi du 23 juin 2000 sur les avocats[^art_314e-3] est réservé.
 
-<sup>4</sup> Les autorités administratives et les tribunaux fournissent les documents nécessaires, établissent les rapports officiels et communiquent les informations requises, à moins que des intérêts dignes de protection ne s’y opposent.
+<sup>4</sup> Les autorités administratives et les tribunaux fournissent les documents nécessaires, établissent les rapports officiels et communiquent les informations requises, à moins que des intérêts dignes de protection ne s’y opposent.<br>
 
 [^art_314e-1]: Introduit par le ch. I de la LF du 15 déc. 2017 (Protection de l’enfant), en vigueur depuis le 1<sup>er</sup> janv. 2019 ([RO **2018** 2947](https://fedlex.data.admin.ch/eli/oc/2018/450); [FF **2015** 3111](https://fedlex.data.admin.ch/eli/fga/2015/838)).
 [^art_314e-2]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
@@ -4673,7 +4673,7 @@ Le statut juridique de l’enfant sous tutelle est le même que celui de l’enf
 
 ###### Art. 331
 
-<sup>1</sup> L’autorité domestique sur les personnes vivant en ménage commun appartient à celui qui est le chef de la famille en vertu de la loi, d’un contrat ou de l’usage.<br>
+<sup>1</sup> L’autorité domestique sur les personnes vivant en ménage commun appartient à celui qui est le chef de la famille en vertu de la loi, d’un contrat ou de l’usage.
 
 <sup>2</sup> Cette autorité s’étend sur tous ceux qui font ménage commun en qualité de parents ou d’alliés, ou aux termes d’un contrat individuel de travail en qualité de travailleurs ou dans une qualité analogue.[^art_331-1]
 
@@ -13590,4 +13590,4 @@ Chaque époux a droit aux revenus de ses biens et au produit de son travail.
 
 <sup>2</sup> Le registre est public; des extraits sont délivrés à quiconque en fait la demande.
 
-<sup>3</sup> La publication du contrat de mariage mentionne simplement le régime matrimonial adopté par les époux.
+<sup>3</sup> La publication du contrat de mariage mentionne simplement le régime matrimonial adopté par les époux.<br>

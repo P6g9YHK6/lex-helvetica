@@ -3,8 +3,8 @@ sr: "220"
 title: "Loi fédérale du 30 mars 1911 complétant le Code civil suisse (Livre cinquième: Droit des obligations)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20230209/fr"
-version_date: "2023-02-09"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20230901/fr"
+version_date: "2023-09-01"
 type: "Loi fédérale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (Livre cinquième: Droit des obligations)
 
-du 30 mars 1911 (État le 9 février 2023)
+du 30 mars 1911 (État le 1<sup>er</sup> septembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -898,7 +898,8 @@ Si le contraire ne résulte de l’affaire, le choix appartient au débiteur lor
 - 1. si le délai est fixé par jours, la dette est échue le dernier jour du délai, celui de la conclusion du contrat n’étant pas compté; s’il est de huit ou de quinze jours, il signifie non pas une ou deux semaines, mais huit ou quinze jours pleins;
 - 2. si le délai est fixé par semaines, la dette est échue le jour qui, dans la dernière semaine, correspond par son nom au jour de la conclusion du contrat;
 - 3. si le délai est fixé par mois ou par un laps de temps comprenant plusieurs mois (année, semestre, trimestre), la dette est échue le jour qui, dans le dernier mois, correspond par son quantième au jour de la conclusion du contrat; s’il n’y a pas, dans le dernier mois, de jour correspondant l’obligation s’exécute le dernier jour dudit mois.
-- L’expression «demi-mois» équivaut à un délai de quinze jours; si le délai est d’un ou plusieurs mois et d’un demi-mois, les quinze jours sont comptés en dernier lieu.
+
+L’expression «demi-mois» équivaut à un délai de quinze jours; si le délai est d’un ou plusieurs mois et d’un demi-mois, les quinze jours sont comptés en dernier lieu.
 
 <sup>2</sup> Ces règles sont également applicables si le délai court à partir d’une époque autre que celle de la conclusion du contrat.
 
@@ -4248,10 +4249,11 @@ Le travailleur exécute en personne le travail dont il s’est chargé, à moins
 
 ###### Art. 328*b*[^art_328b-1]
 
-L’employeur ne peut traiter des données concernant le travailleur que dans la mesure où ces données portent sur les aptitudes du travailleur à remplir son emploi ou sont nécessaires à l’exécution du contrat de travail. En outre, les dispositions de la loi fédérale du 19 juin 1992 sur la protection des données[^art_328b-2] sont applicables.
+L’employeur ne peut traiter des données concernant le travailleur que dans la mesure où ces données portent sur les aptitudes du travailleur à remplir son emploi ou sont nécessaires à l’exécution du contrat de travail. En outre, les dispositions de la loi fédérale du 25 septembre 2020 sur la protection des données[^art_328b-2] sont applicables.[^art_328b-3]
 
 [^art_328b-1]: Introduit par l’annexe ch. 2 de la LF du 19 juin 1992 sur la protection des données, en vigueur depuis le 1<sup>er</sup> juil. 1993 ([RO **1993** 1945](https://fedlex.data.admin.ch/eli/oc/1993/1945_1945_1945); [FF **1988** II 421](https://fedlex.data.admin.ch/eli/fga/1988/2_413_421_353)).
 [^art_328b-2]: [RS **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_328b-3]: Nouvelle teneur de la phrase selon l’annexe 1 ch. II 18 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1<sup>er</sup> sept. 2023 ([RO **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 6565](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
 ###### VIII. Congés et vacances
 
@@ -6191,9 +6193,10 @@ Le contrat n’est valable que s’il est établi en la forme écrite et contien
 
 <sup>1</sup> Avant la signature du contrat et pendant son exécution, le mandataire informe le mandant des difficultés particulières pouvant survenir dans l’accomplissement du mandat au regard de sa personne.
 
-<sup>2</sup> Lors du traitement de données personnelles concernant le mandant, le mandataire est tenu à un devoir de discrétion; les dispositions de la loi fédérale du 19 juin 1992 sur la protection des données[^art_406g-1] sont réservées.
+<sup>2</sup> Lors du traitement de données personnelles concernant le mandant, le mandataire est tenu à un devoir de discrétion; les dispositions de la loi fédérale du 25 septembre 2020 sur la protection des données[^art_406g-1] sont réservées.[^art_406g-2]
 
 [^art_406g-1]: [RS **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_406g-2]: Nouvelle teneur selon l’annexe 1 ch. II 18 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1<sup>er</sup> sept. 2023 ([RO **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 6565](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
 ##### G. Rémunération et frais excessifs
 
@@ -9077,8 +9080,6 @@ Les actions émises avant l’inscription au registre du commerce de l’augment
 <sup>3</sup> La décision relative à la modification des statuts et les constatations revêtent la forme authentique. L’officier public mentionne toutes les pièces sur lesquelles se fonde l’augmentation du capital-actions et atteste qu’elles lui ont été présentées. Elles sont jointes à l’acte authentique.
 
 [^art_653g-1]: Introduit par le ch. I de la LF du 4 oct. 1991 ([RO **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 757](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1<sup>er</sup> janv. 2023 ([RO **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746);[**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 353](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-
-###### d. …
 
 ###### Art. 653*h*[^art_653h-1]
 
@@ -14044,9 +14045,9 @@ Les autorités du registre du commerce vérifient que les conditions légales re
 
 L’office du registre du commerce peut punir d’une amende d’ordre de 5000 francs au plus celui qui a été sommé de s’acquitter de son obligation de requérir une inscription sous la menace de la peine prévue au présent article et qui a omis de le faire dans le délai imparti.
 
-##### I. Émoluments
+#### I. Émoluments
 
-###### Art. 941
+##### Art. 941
 
 <sup>1</sup> Quiconque provoque une décision d’une autorité du registre du commerce ou sollicite d’elle une prestation est tenu de payer un émolument.
 
@@ -15135,7 +15136,7 @@ Demeurent réservées les règles spéciales concernant les divers papiers-valeu
 [^art_973g-1]: Introduit par le ch. I 1 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1<sup>er</sup> fév. 2021 ([RO **2021** 33](https://fedlex.data.admin.ch/eli/oc/2021/33); [FF **2020** 223](https://fedlex.data.admin.ch/eli/fga/2020/16)).
 [^art_973g-2]: [RS **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
 
-##### V. Annulation
+###### V. Annulation
 
 ###### Art. 973*h*[^art_973h-1]
 
@@ -15145,7 +15146,7 @@ Demeurent réservées les règles spéciales concernant les divers papiers-valeu
 
 [^art_973h-1]: Introduit par le ch. I 1 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1<sup>er</sup> fév. 2021 ([RO **2021** 33](https://fedlex.data.admin.ch/eli/oc/2021/33); [FF **2020** 223](https://fedlex.data.admin.ch/eli/fga/2020/16)).
 
-##### VI. Information et responsabilité
+###### VI. Information et responsabilité
 
 ###### Art. 973*i*[^art_973i-1]
 
@@ -15617,15 +15618,7 @@ La lettre de change peut être, jusqu’à l’échéance, présentée à l’ac
 
 ###### Art. 1023
 
-<sup>1</sup> Une lettre de change peut être tirée:
-
-à vue;
-
-à un certain délai de vue;
-
-à un certain délai de date;
-
-à jour fixe.
+<sup>1</sup> Une lettre de change peut être tirée: <br>à vue; <br>à un certain délai de vue; <br>à un certain délai de date; <br>à jour fixe.
 
 <sup>2</sup> Les lettres de change, soit à d’autres échéances, soit à échéances successives, sont nulles.
 
@@ -15727,13 +15720,7 @@ La lettre de change peut être, jusqu’à l’échéance, présentée à l’ac
 
 ###### Art. 1033[^art_1033-1]
 
-Le porteur peut exercer ses recours contre les endosseurs, le tireur et les autres obligés:
-
-à l’échéance:
-
-si le paiement n’a pas eu lieu;
-
-même avant l’échéance:
+Le porteur peut exercer ses recours contre les endosseurs, le tireur et les autres obligés: <br>à l’échéance: <br>si le paiement n’a pas eu lieu; <br>même avant l’échéance:
 
 - 1. s’il y a eu refus, total ou partiel, d’acceptation;
 - 2. dans les cas de faillite du tiré, accepteur ou non, de cessation de ses paiements, même non constatée par un jugement, ou de saisie de ses biens demeurée infructueuse;
@@ -17931,6 +17918,8 @@ Si des sociétés anonymes, sociétés en commandite par actions et sociétés c
 
 <sup>2</sup> Lorsqu’une telle décision a été appliquée pour l’établissement d’un bilan, il en est fait mention dans ce dernier.
 
+#### II. …
+
 ##### Art. 6[^art_6-12]
 
 [^art_6-12]: Sans objet.
@@ -18129,7 +18118,7 @@ Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
 [^dispositions_finales_du_chapitre_ii_du_t-1]: Introduites par le ch. II de la LF du 1<sup>er</sup> avr. 1949, en vigueur depuis le 1<sup>er</sup> janv. 1950 (RO **1949** I 820; [FF **1947** III 905](https://fedlex.data.admin.ch/eli/fga/1947/3_869_905_)).
 
-- 1\. et 2.[^dispositions_finales_du_chapitre_ii_du_t-2]
+- 1. et 2. …[^dispositions_finales_du_chapitre_ii_du_t-2]
 - 3. Les décisions de la communauté votées sous le régime de l’ancien droit demeurent valables sous celui du nouveau droit.
 - Les décisions votées après l’entrée en vigueur de la présente loi sont soumises aux prescriptions du nouveau droit.
 - Toutefois, lorsqu’un débiteur aura déjà bénéficié, en vertu de décisions de la communauté prises sous le régime de l’ancien droit, de facilités égales ou correspondantes à celles que prévoit l’art. 1170, il en sera tenu équitablement compte lors de l’application de cette disposition.

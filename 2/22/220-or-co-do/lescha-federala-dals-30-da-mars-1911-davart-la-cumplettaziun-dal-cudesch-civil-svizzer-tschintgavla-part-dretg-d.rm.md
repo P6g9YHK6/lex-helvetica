@@ -3,8 +3,8 @@ sr: "220"
 title: "Lescha federala dals 30 da mars 1911 davart la cumplettaziun dal cudesch civil svizzer (Tschintgavla part: Dretg d'obligaziuns)"
 short: "DO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20230209/rm"
-version_date: "2023-02-09"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20230901/rm"
+version_date: "2023-09-01"
 type: "Lescha federala"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Confederaziun, numnadamain en la correspundenza cun persunas da lingua rumantscha. La translaziun d’in decret federal serva a l’infurmaziun, n’ha dentant nagina validitad legala.
 
-dals 30 da mars 1911 (versiun dals 9 da favrer 2023)
+dals 30 da mars 1911 (versiun dal 1. da settember 2023)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -1084,7 +1084,7 @@ Sch’ina obligaziun debitada na po betg vegnir ademplida vers il creditur ed er
 <sup>2</sup> L’execuziun suttastat a las disposiziuns da la Lescha federala dals 11 avrigl 1889[^art_97-1] davart la scussiun ed il concurs ed a la Procedura civila dals 19 december 2008[^art_97-2] (PC).[^art_97-3]
 
 [^art_97-1]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
-[^art_97-2]: [SR 272](https://fedlex.data.admin.ch/eli/cc/2010/262)
+[^art_97-2]: [SR **272**](https://fedlex.data.admin.ch/eli/cc/2010/262)
 [^art_97-3]: Versiun tenor la cifra II 5 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008, en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
 
 ###### 2. Obligaziuns da far u da betg far insatge
@@ -4242,10 +4242,11 @@ Il lavurant sto prestar persunalmain la lavur ch’el ha surpiglià tras il cont
 
 ###### Art. 328*b*[^art_328b-1]
 
-Il patrun dastga mo elavurar datas davart il lavurant, sche questas datas concernan sia qualificaziun per la relaziun da lavur u èn necessarias per realisar il contract da lavur. Dal rest valan las disposiziuns da la Lescha federala dals 19 da zercladur 1992[^art_328b-2] davart la protecziun da datas.
+Il patrun dastga mo elavurar datas davart il lavurant, sche questas datas concernan sia qualificaziun per la relaziun da lavur u èn necessarias per realisar il contract da lavur. Dal rest valan las disposiziuns da la Lescha federala dals 25 da settember 2020[^art_328b-2] davart la protecziun da datas.[^art_328b-3]
 
 [^art_328b-1]: Integrà tras la cifra 2 da l’agiunta da la LF dals 19 da zer. 1992 davart la protecziun da datas, en vigur dapi il 1. da fan. 1993 ([AS **1993** 1945](https://fedlex.data.admin.ch/eli/oc/1993/1945_1945_1945); [BBl **1988** II 413](https://fedlex.data.admin.ch/eli/fga/1988/2_413_421_353)).
 [^art_328b-2]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_328b-3]: Versiun da la segunda frasa tenor la cifra II 18 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
 ###### VIII. Temp liber, vacanzas e congedi
 
@@ -4434,7 +4435,7 @@ Il lavurant ha il dretg d’in congedi pajà per il temp ch’è necessari per a
 - d. il salari ed eventuals supplements da salari;
 - e. il temp da lavur per emna.
 
-<sup>2</sup> Sch’i vegnan midads durant la relaziun da lavur elements dal contract che suttastattan a l’obligaziun da dar infurmaziuns tenor l’alinea 1, ston questas midadas vegnir communitgadas en scrit al lavurant il pli tard 1 mais suenter ch’ellas èn entradas en vigur.
+<sup>2</sup> Sch’i vegnan midads durant la relaziun da lavur elements dal contract che suttastattan a l’obligaziun da dar infurmaziuns tenor l’alinea 1, ston questas midadas vegnir communitgadas en scrit al lavurant il pli tard 1 mais suenter ch’ellas èn entradas en vigur.**<br>**
 
 [^art_330b-1]: Integrà tras l’art. 2 cifra 2 dal COF dals 17 da dec. 2004 pertutgant l’approvaziun e la realisaziun dal protocol concernent l’extensiun da la cunvegna davart la libra circulaziun da persunas sin ils novs stadis commembers da la CE tranter la Confederaziun svizra d’ina vart e la Communitad europeica e ses stadis commembers da l’autra vart sco er pertutgant l’approvaziun da la revisiun da las mesiras accumpagnantas concernent la libra circulaziun da persunas, en vigur dapi il 1. d’avr. 2006 ([AS **2006** 979](https://fedlex.data.admin.ch/eli/oc/2006/178); [BBl **2004** 5891](https://fedlex.data.admin.ch/eli/fga/2004/1081)[6565](https://fedlex.data.admin.ch/eli/fga/2004/1105)).
 
@@ -6187,9 +6188,10 @@ Il contract è mo valaivel, sch’el vegn fixà en scrit e sch’el cuntegna las
 
 <sup>1</sup> Avant che suttascriver il contract e durant la durada dal contract infurmescha il mandatari il mandant davart difficultads spezialas che pon – en vista a las relaziuns persunalas dal mandant – resultar tras l’adempliment dal mandat.
 
-<sup>2</sup> Tar l’elavuraziun da las datas persunalas dal mandant è il mandatari suttamess a l’obligaziun da la secretezza; las disposiziuns da la Lescha federala dals 19 da zercladur 1992[^art_406g-1] davart la protecziun da datas restan resalvadas.
+<sup>2</sup> Tar l’elavuraziun da las datas persunalas dal mandant è il mandatari suttamess a l’obligaziun da la secretezza; las disposiziuns da la Lescha federala dals 25 da settember 2020[^art_406g-1] davart la protecziun da datas restan resalvadas.[^art_406g-2]
 
 [^art_406g-1]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_406g-2]: Versiun tenor la cifra II 18 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
 ##### G. Reducziun
 
@@ -8852,7 +8854,7 @@ Il conclus da la radunanza generala u dal cussegl d’administraziun davart ina 
 
 ###### Art. 652*b*[^art_652b-1]
 
-<sup>1</sup> Mintga acziunari ha il dretg da suttascriver quella part da las aczias che vegnan emessas da nov, la quala correspunda a sia participaziun anteriura.
+<sup>1</sup> Mintga acziunari ha il dretg da suttascriver quella part da las aczias che vegnan emessas da nov, la quala correspunda a sia participaziun anteriura.<sup><br></sup>
 
 <sup>2</sup> Il conclus da la radunanza generala davart l’augment dal chapital d’aczias dastga restrenscher u abolir il dretg da suttascripziun mo per motivs impurtants. Sco motivs impurtants valan en spezial la surpigliada d’interpresas, da parts d’interpresas u da participaziuns sco er la participaziun dals lavurants.[^art_652b-2]
 
@@ -8887,7 +8889,7 @@ Sche la lescha na prescriva nagut auter, ston ils apports vegnir prestads tenor 
 - 1. cun il quint annual en la versiun approvada da la radunanza generala e controllada d’in revisur admess; u
 - 2. cun ina clusiun intermediara controllada d’in revisur admess, sch’i èn passads – il mument dal conclus da la radunanza generala – dapli che 6 mais dapi il di da referenza da la bilantscha.[^art_652d-2]
 
-<sup>3</sup> Ils statuts ston menziunar ch’il chapital è vegnì augmentà tras la conversiun d’agen chapital libramain disponibel.[^art_652d-3]
+<sup>3</sup> Ils statuts ston menziunar ch’il chapital è vegnì augmentà tras la conversiun d’agen chapital libramain disponibel.[^art_652d-3]**<br>**
 
 [^art_652d-1]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 ([AS **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); BBl **1983** II745).
 [^art_652d-2]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
@@ -9412,7 +9414,7 @@ Ils statuts pon conceder als participants il dretg d’avair in represchentant e
 
 <sup>2</sup> Ils statuts pon prevair ch’ils acziunaris possian suttascriver mo aczias ed ils participants mo certificats da participaziun, sch’il chapital d’aczias e sch’il chapital da participaziun vegnan augmentads a medem temp ed en la medema proporziun.
 
-<sup>3</sup> Sche mo il chapital da participaziun u sche mo il chapital d’aczias vegn augmentà ubain sch’in da quests chapitals vegn augmentà pli fitg che l’auter, ston ils dretgs da suttascripziun vegnir attribuids uschia, ch’ils acziunaris e ch’ils participants pon mantegnair la participaziun a l’entir chapital en la medema proporziun sco fin ussa.
+<sup>3</sup> Sche mo il chapital da participaziun u sche mo il chapital d’aczias vegn augmentà ubain sch’in da quests chapitals vegn augmentà pli fitg che l’auter, ston ils dretgs da suttascripziun vegnir attribuids uschia, ch’ils acziunaris e ch’ils participants pon mantegnair la participaziun a l’entir chapital en la medema proporziun sco fin ussa.**<br>**
 
 [^art_656g-1]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 ([AS **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); BBl **1983** II745).
 
@@ -9646,7 +9648,7 @@ Las quotas dal gudogn e dal retgav da la liquidaziun ston vegnir calculadas en l
 
 ###### Art. 676
 
-<sup>1</sup> Per il temp ch’i dovra per preparar e per construir l’interpresa fin al cumenzament dal manaschi cumplain, po vegnir garantì als acziunaris in tschains d’ina tscherta autezza a quint dal conto d’investiziun. Entaifer quest rom ston ils statuts inditgar la data, a partir da la quala quest tschains na vegn betg pli pajà.
+<sup>1</sup> Per il temp ch’i dovra per preparar e per construir l’interpresa fin al cumenzament dal manaschi cumplain, po vegnir garantì als acziunaris in tschains d’ina tscherta autezza a quint dal conto d’investiziun. Entaifer quest rom ston ils statuts inditgar la data, a partir da la quala quest tschains na vegn betg pli pajà.<sup><br></sup>
 
 <sup>2</sup> Sche l’interpresa vegn engrondida tras l’emissiun da novas aczias, po il conclus davart l’augment dal chapital attribuir a las novas aczias in tschert tschains a quint dal conto d’investiziun, e quai fin ad ina data che sto vegnir inditgada exactamain, maximalmain dentant fin che las novas installaziuns vegnan messas en funcziun.
 
@@ -10025,7 +10027,7 @@ Suenter avair tadlà il pertutgà po la societad stritgar inscripziuns en il reg
 
 <sup>1</sup> Ils represchentants independents dal dretg da votar, ils represchentants dal dretg da votar da l’organ ed ils depositaris communitgeschan a la societad il dumber, la spezia, la valur nominala e la categoria da las aczias ch’els represchentan. Sch’els na fan betg quai, èn ils conclus da la radunanza generala contestabels sut las medemas premissas sco en cas d’ina participaziun nunautorisada a la radunanza generala (art. 691).
 
-<sup>2</sup> Il parsura communitgescha questas indicaziuns a la radunanza generala, e quai globalmain per mintga moda da represchentaziun. Sch’el na fa betg quai, cumbain ch’in acziunari ha pretendì quai, po mintga acziunari contestar ils conclus da la radunanza generala cun in plant cunter la societad.
+<sup>2</sup> Il parsura communitgescha questas indicaziuns a la radunanza generala, e quai globalmain per mintga moda da represchentaziun. Sch’el na fa betg quai, cumbain ch’in acziunari ha pretendì quai, po mintga acziunari contestar ils conclus da la radunanza generala cun in plant cunter la societad.**<br>**
 
 [^art_689f-1]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
@@ -10863,7 +10865,7 @@ Inditgond ils motivs, po mintga commember dal cussegl d’administraziun pretend
 
 <sup>1</sup> Las persunas ch’èn autorisadas da represchentar la societad pon far – en num da la societad – tut ils acts giuridics che pon vegnir cumpigliads da l’intent da la societad.
 
-<sup>2</sup> Ina restricziun da questa autorisaziun da represchentanza n’ha nagin effect vers terzas persunas da buna fai; exceptadas èn las disposiziuns ch’èn inscrittas en il register da commerzi concernent la represchentanza exclusiva da la sedia principala u d’ina filiala ubain concernent la represchentanza cuminaivla da la societad.
+<sup>2</sup> Ina restricziun da questa autorisaziun da represchentanza n’ha nagin effect vers terzas persunas da buna fai; exceptadas èn las disposiziuns ch’èn inscrittas en il register da commerzi concernent la represchentanza exclusiva da la sedia principala u d’ina filiala ubain concernent la represchentanza cuminaivla da la societad.**<br>**
 
 [^art_718a-1]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 ([AS **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); BBl **1983** II745).
 
@@ -10965,7 +10967,7 @@ La societad è responsabla per il donn ch’ina persuna, ch’è incumbensada cu
 
 ###### Art. 725*c*[^art_725c-1]
 
-<sup>1</sup> Per eliminar ina perdita da chapital tenor l’artitgel 725*a* u ina surdebitaziun tenor l’artitgel 725*b* dastga, en cas nua che la valur reala da bains immobigliars u da participaziuns è s’augmentada sur ils custs d’acquisiziun u da producziun, lur valur vegnir augmentada maximalmain fin a questa plivalur. L’import da revalitaziun sto figurar separadamain en la reserva legala dal gudogn sco reserva da revalitaziun.
+<sup>1</sup> Per eliminar ina perdita da chapital tenor l’artitgel 725*a* u ina surdebitaziun tenor l’artitgel 725*b* dastga, en cas nua che la valur reala da bains immobigliars u da participaziuns è s’augmentada sur ils custs d’acquisiziun u da producziun, lur valur vegnir augmentada maximalmain fin a questa plivalur. L’import da revalitaziun sto figurar separadamain en la reserva legala dal gudogn sco reserva da revalitaziun.<sup><br></sup>
 
 <sup>2</sup> La revalitaziun è mo admissibla, sch’il post da revisiun u – en cas che la societad n’ha betg in post da revisiun – in revisur admess conferma en scrit che las disposiziuns legalas vegnian observadas.
 
@@ -14170,7 +14172,7 @@ La firma vertenta po vegnir mantegnida, sch’il num dal possessur da la fatsche
 
 ##### Art. 955
 
-L’administratur dal register da commerzi è obligà d’uffizi d’intimar ils participads d’observar las disposiziuns davart la furmaziun d’ina firma.
+L’administratur dal register da commerzi è obligà d’uffizi d’intimar ils participads d’observar las disposiziuns davart la furmaziun d’ina firma.**<br>**
 
 #### D. Resalva d’autras prescripziuns federalas
 
@@ -14802,7 +14804,7 @@ Il quint da la circulaziun dals daners preschenta mintgamai separadamain la mida
 
 ###### Art. 964*d*
 
-<sup>1</sup> Interpresas ch’èn obligadas tras lescha da far ina revisiun ordinaria e ch’èn – sezzas u tras ina interpresa controllada dad ellas – activas en il sectur da l’explotaziun da minerals, da petroli u da gas natiral ubain dal tagl da laina en guauds primars, ston rediger mintga onn in rapport davart ils pajaments a posts statals.[^art_964d-1]
+<sup>1</sup> Interpresas ch’èn obligadas tras lescha da far ina revisiun ordinaria e ch’èn – sezzas u tras ina interpresa controllada dad ellas – activas en il sectur da l’explotaziun da minerals, da petroli u da gas natiral ubain dal tagl da laina en guauds primars, ston rediger mintga onn in rapport davart ils pajaments a posts statals.
 
 <sup>2</sup> Sche l’interpresa sto far in quint annual consolidà, sto ella rediger in rapport consolidà davart ils pajaments a posts statals (rapport davart ils pajaments dal concern); quel remplazza la rapportaziun da las singulas societads.
 
@@ -14811,8 +14813,6 @@ Il quint da la circulaziun dals daners preschenta mintgamai separadamain la mida
 <sup>4</sup> L’explotaziun cumpiglia tut las activitads da l’interpresa en ils secturs da l’exploraziun, da la prospecziun, da la scuverta, da l’explotaziun e da l’extracziun da minerals, da petroli e da gas natiral sco er dal tagl da laina en guauds primars.
 
 <sup>5</sup> Sco posts statals valan autoritads naziunalas, regiunalas u communalas d’in terz pajais sco er partiziuns u interpresas controlladas da questas autoritads.
-
-[^art_964d-1]: La rectificaziun da la Cumissiun da redacziun da l’AF dals 21 da nov. 2022, publitgada ils 9 da favr. 2023, concerna mo il text franzos ([AS **2023** 62](https://fedlex.data.admin.ch/eli/oc/2023/62)).
 
 ##### B. Tips da prestaziuns
 
