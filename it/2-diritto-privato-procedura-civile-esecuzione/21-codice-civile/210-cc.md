@@ -3,8 +3,8 @@ sr: "210"
 title: "Codice civile svizzero del 10 dicembre 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20230123/it"
-version_date: "2023-01-23"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20230901/it"
+version_date: "2023-09-01"
 type: "Legge federale"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -13,7 +13,7 @@ source_format: "xml"
 
 # Codice civile svizzero
 
-del 10 dicembre 1907 (Stato 23 gennaio 2023)
+del 10 dicembre 1907 (Stato 1° settembre 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -738,12 +738,13 @@ Le autorità dello stato civile rettificano d’ufficio errori che dipendono da 
 - 2. l’ammontare dell’emolumento versato dai Cantoni per l’uso del sistema;
 - 3. i diritti di accesso delle autorità dello stato civile e degli altri servizi aventi accesso al sistema;
 - 4. la collaborazione operativa tra la Confederazione e i Cantoni;
-- 5. le misure tecniche e organizzative necessarie per garantire la protezione e la sicurezza dei dati;
+- 5.[^art_45a-2] le misure organizzative e tecniche necessarie per garantire la protezione e la sicurezza dei dati nonché la vigilanza sul rispetto delle disposizioni in materia di protezione dei dati;
 - 6. l’archiviazione dei dati.
 
 <sup>6</sup> Il Consiglio federale può prescrivere che i costi delle prestazioni fornite a terzi per scopi non inerenti allo stato civile siano loro addebitati.
 
 [^art_45a-1]: Introdotto dal n. I della LF del 5 ott. 2001 (Gestione elettronica dei registri dello stato civile ([RU **2004** 2911](https://fedlex.data.admin.ch/eli/oc/2004/361); [FF **2001** 1417](https://fedlex.data.admin.ch/eli/fga/2001/407)). Nuovo testo giusta il n. I 1 della LF del 15 dic. 2017 (Atti dello stato civile e registro fondiario), in vigore dal 1° gen. 2019 ([RU **2018** 4017](https://fedlex.data.admin.ch/eli/oc/2018/649); [FF **2014** 3059](https://fedlex.data.admin.ch/eli/fga/2014/785)).
+[^art_45a-2]: Nuovo testo giusta l’all. 1 n. II 16 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 ([RU **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 5939](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
 ###### II. Responsabilità
 
@@ -912,7 +913,7 @@ La procedura di liquidazione del patrimonio di una persona giuridica avviene con
 <sup>2</sup> L’iscrizione è obbligatoria se l’associazione:
 
 - 1. per conseguire il suo fine esercita uno stabilimento d’indole commerciale;
-- 2. sottostà all’obbligo di revisione.
+- 2. sottostà all’obbligo di revisione;
 - 3.[^art_61-1] raccoglie o distribuisce prevalentemente fondi all’estero, direttamente o indirettamente, per scopi caritatevoli, religiosi, culturali, educativi o sociali.[^art_61-2]
 
 <sup>2bis</sup> Il Consiglio federale emana le norme esecutive sull’obbligo di iscrizione nel registro di commercio.[^art_61-3]
@@ -2280,7 +2281,7 @@ Sono applicabili le disposizioni relative all’aiuto all’incasso e agli antic
 
 [^art_176a-1]: Introdotto dal n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 ([RU **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [FF **2014** 489](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
-###### b. Diffida ai debitori[^b_diffida_ai_debitori-1]
+###### b. Diffida ai debitori*[^b_diffida_ai_debitori-1]*
 
 [^b_diffida_ai_debitori-1]: Nuovo testo giusta il n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 ([RU **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [FF **2014** 489](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
@@ -3786,7 +3787,7 @@ I genitori ed i figli si devono vicendevolmente l’assistenza, i riguardi e il 
 
 <sup>1</sup> Il figlio può proporre azione contro il padre o la madre o contro ambedue per chiedere il mantenimento futuro e quello per l’anno precedente l’azione.
 
-<sup>2</sup> e <sup>3</sup> …[^art_279-2]
+<sup>2</sup> e <sup>3</sup> ...[^art_279-2]
 
 [^art_279-1]: Nuovo testo il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 ([RU **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 [^art_279-2]: Abrogati dall’all. n. 2 della L del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 ([RU **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); FF **1999** 2427).
@@ -11871,9 +11872,9 @@ I fatti verificatisi sotto l’impero del diritto anteriore, ma dai quali al mom
 [^art_6b-1]: Originario art. 7 e art. 6*a*.
 [^art_6b-2]: Introdotto dal n. I 1 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° gen. 2016 ([RU **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 563](https://fedlex.data.admin.ch/eli/fga/2014/100)).
 
-##### 1*a*. Associazioni tenute all’iscrizione nel registro di commercio
+###### 1*a*. Associazioni tenute all’iscrizione nel registro di commercio
 
-###### Art. 6*b*<sup>bis</sup>[^art_6bbis-1]
+###### Art. 6*b*<sup>bis </sup>[^art_6bbis-1]
 
 Le associazioni già esistenti di cui all’articolo 61 capoverso 2 devono adempiere gli obblighi secondo gli articoli 61*a* e 69 capoverso 2 entro 18 mesi dall’entrata in vigore della modifica del 19 marzo 2021. Le associazioni già esistenti di cui all’articolo 61 capoverso 2 numero 3 devono inoltre, entro tale termine, farsi iscrivere nel registro di commercio.
 

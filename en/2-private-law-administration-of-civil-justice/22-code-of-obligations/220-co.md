@@ -3,8 +3,8 @@ sr: "220"
 title: "Federal Act of 30 March 1911 on the Amendment of the Swiss Civil Code (Part Five: The Code of Obligations)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20230209/en"
-version_date: "2023-02-09"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20230901/en"
+version_date: "2023-09-01"
 type: "Federal act"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -17,7 +17,7 @@ English is not an official language of the Swiss Confederation. This translation
 
 (Part Five: The Code of Obligations)
 
-of 30 March 1911 (Status as of 9 February 2023)
+of 30 March 1911 (Status as of 1 September 2023)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -3111,7 +3111,7 @@ A party may terminate a lease of chattels by giving three days’ notice expirin
 
 ###### Art. 266*i*
 
-In the event of the death of the tenant or lessee, his heirs may terminate the contract by giving the legally prescribed notice expiring on the next admissible termination date.
+In the event of the death of the tenant or lessee, his heirs may terminate the contract by giving the legally prescribed notice expiring on the next admissible termination date.<br>
 
 ###### 4. Chattels
 
@@ -4081,7 +4081,7 @@ The employee must carry out the contractually assumed tasks in person, unless ot
 
 <sup>3</sup> Shares in business results are payable as soon as the results are determined, but not later than six months after the end of the financial year.
 
-<sup>4</sup> If an employee is in hardship and requests an advance against salary due for work already performed, the employer must advance such sum as may reasonably be expected of him.
+<sup>4</sup> If an employee is in hardship and requests an advance against salary due for work already performed, the employer must advance such sum as may reasonably be expected of him.<br>
 
 ###### 2. Withholding of salary
 
@@ -4244,10 +4244,11 @@ The employee must carry out the contractually assumed tasks in person, unless ot
 
 ###### Art. 328*b*[^art_328b-1]
 
-The employer may handle data concerning the employee only to the extent that such data concern the employee’s suitability for his job or are necessary for the performance of the employment contract. In all other respects, the provisions of the Federal Act of 19 June 1992[^art_328b-2] on Data Protection apply.
+The employer may handle data concerning the employee only to the extent that such data concern the employee’s suitability for his job or are necessary for the performance of the employment contract. In all other respects, the provisions of the Data Protection Act of 25 September 2020[^art_328b-2] apply.[^art_328b-3]
 
 [^art_328b-1]: Inserted by Annex No 2 to the FA of 19 June 1992 on Data Protection, in force since 1 July 1993 ([AS **1993** 1945](https://fedlex.data.admin.ch/eli/oc/1993/1945_1945_1945); [BBl **1988** II 413](https://fedlex.data.admin.ch/eli/fga/1988/2_413_421_353)).
 [^art_328b-2]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_328b-3]: Second sentence amended by Annex 1 No II 18 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
 ###### VIII. Days off work, holidays, and leave
 
@@ -6189,9 +6190,10 @@ The contract must be done in writing and contain the following information:
 
 <sup>1</sup> Before the contract is signed and throughout its duration, the mandatee must inform the mandator of any particular difficulties pertaining to the latter’s personal circumstances that might arise in the performance of the obligations thereunder.
 
-<sup>2</sup> When processing the mandator’s personal data, the mandatee is bound by a duty of discretion; the provisions of the Federal Act of 19 June 1992[^art_406g-1] on Data Protection apply.
+<sup>2</sup> When processing the mandator’s personal data, the mandatee is bound by a duty of discretion; the provisions of the Data Protection Act of 25 September 2020[^art_406g-1] apply.[^art_406g-2]
 
 [^art_406g-1]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_406g-2]: Amended by Annex 1 No II 18 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
 ##### G. Reduction
 
@@ -8199,19 +8201,19 @@ On completion of the liquidation, the liquidators apply to have the partnership�
 
 ##### B. Special cases
 
+##### C. Interruption
+
 ###### Art. 592
 
 <sup>1</sup> The five-year prescriptive period may not be invoked against a creditor seeking satisfaction solely from undivided partnership assets.
 
 <sup>2</sup> Where a partner takes over the partnership’s business with all its assets and liabilities, he may not invoke the five-year prescriptive period against its creditors. By contrast, for partners who have left the partnership, the five-year prescriptive period is replaced by the three-year prescriptive period in accordance with the principles governing assumption of debt; the same applies in the event that a third party takes over the partnership’s business with all its assets and liabilities.[^art_592-1]
 
-[^art_592-1]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-
-##### C. Interruption
-
-###### Art. 593
+**Art. 593**
 
 An interruption of the prescriptive period as against an ongoing partnership or another partner does not interrupt the prescriptive period as against a departing partner.
+
+[^art_592-1]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ### Title Twenty-Five: The Limited Partnership
 
@@ -8816,7 +8818,7 @@ The resolution adopted by the general meeting or the board of directors concerni
 - 9. any restrictions on or cancellation of the subscription right and the consequences if this right is not exercised or is withdrawn;
 - 10. the conditions to be met when exercising contractual subscription rights.
 
-<sup>3</sup> An application to register the capital increase must be filed with the commercial register office within six months of the resolution of the general meeting, otherwise the resolution becomes invalid.
+<sup>3</sup> An application to register the capital increase must be filed with the commercial register office within six months of the resolution of the general meeting, otherwise the resolution becomes invalid
 
 [^art_650-1]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
@@ -8955,7 +8957,7 @@ Shares issued prior to entering the capital increase in the commercial register 
 
 ###### Art. 653[^art_653-1]
 
-<sup>1</sup> The general meeting resolve to create contingent capital by granting shareholders, creditors of bonds or similar debt instruments, employees, members of the board of directors of the company or another company in the group or third parties the right to subscribe for new shares (conversion and option rights).
+<sup>1</sup> The general meeting resolve to create contingent capital by granting shareholders, creditors of bonds or similar debt instruments, employees, members of the board of directors of the company or another company in the group or third parties the right to subscribe for new shares (conversion and option rights).<br>
 
 <sup>2</sup> The share capital automatically increases whenever and to the extent that such conversion or option rights are exercised and the contribution obligations are discharged by payment or offsetting.
 
@@ -8989,7 +8991,7 @@ Shares issued prior to entering the capital increase in the commercial register 
 - 4.[^art_653b-3] any restriction or cancellation of the subscription right of existing shareholders, provided they are not allocated the option rights;
 - 5. preferential rights attached to specific classes of shares;
 - 6. the restrictions on the transferability of newly registered shares;
-- 7.[^art_653b-4] the procedure for exercising the conversion or option rights and for waiving these rights
+- 7.[^art_653b-4] the procedure for exercising the conversion or option rights and for waiving these rights.<br>
 
 <sup>2</sup> Where the bonds or similar debt instruments to which the conversion or option rights attach are not offered first to the shareholders for subscription, the articles of association must also stipulate:
 
@@ -9170,7 +9172,7 @@ The resolution of the general meeting on reducing the share capital must be done
 
 ###### Art. 653*p*[^art_653p-1]
 
-<sup>1</sup> If the share capital is reduced in order to partly or fully correct a situation of negative net worth caused by losses and if a licensed audit expert confirms to the general meeting that the amount of the capital reduction does not exceed the amount of the negative net worth, the provisions relating to an ordinary capital reduction on securing claims, the interim account, the audit confirmation and the declarations of the board of directors do not apply.
+<sup>1</sup> If the share capital is reduced in order to partly or fully correct a situation of negative net worth caused by losses and if a licensed audit expert confirms to the general meeting that the amount of the capital reduction does not exceed the amount of the negative net worth, the provisions relating to an ordinary capital reduction on securing claims, the interim account, the audit confirmation and the declarations of the board of directors do not apply.<br>
 
 <sup>2</sup> The resolution of the general meeting shall contain the information specified in Article 653*n*. It shall make reference to the result of the audit report and amend the articles of association.
 
@@ -9208,7 +9210,7 @@ The resolution of the general meeting on reducing the share capital must be done
 
 <sup>1</sup> The articles of association may authorise the board of directors to vary the share capital within a bandwidth (capital band) for a period not exceeding five years. They shall specify the limits within which the board of directors may increase and reduce the share capital.
 
-<sup>2</sup> The upper limit of the capital band may not exceed the share capital specified in the commercial register by more than half. The lower limit of the capital band may not be less than half of the share capital specified in the commercial register.
+<sup>2</sup> The upper limit of the capital band may not exceed the share capital specified in the commercial register by more than half. The lower limit of the capital band may not be less than half of the share capital specified in the commercial register.<br>
 
 <sup>3</sup> The articles of association may restrict the powers of the board of directors. They may in particular provide that the board of directors may only increase or only reduce the share capital.
 
@@ -9257,7 +9259,7 @@ The resolution of the general meeting on reducing the share capital must be done
 
 ###### Art. 653*v*[^art_653v-1]
 
-<sup>1</sup> If the general meeting resolves to increase or reduce the share capital or to change the currency of the share capital during the term of the board of directors’ authorisation, the resolution on the capital band shall lapse. The articles of association must be amended accordingly.<br>
+<sup>1</sup> If the general meeting resolves to increase or reduce the share capital or to change the currency of the share capital during the term of the board of directors’ authorisation, the resolution on the capital band shall lapse. The articles of association must be amended accordingly.
 
 <sup>2</sup> If the general meeting resolves to introduce contingent capital, the upper and lower limits of the capital band shall increase to the extent of the increase in the share capital. The general meeting may instead subsequently resolve to authorise the board of directors to increase the capital with conditional capital within the limits of the existing capital range.
 
@@ -9275,7 +9277,7 @@ The resolution of the general meeting on reducing the share capital must be done
 
 <sup>2</sup> Where a company has issued preference shares, further preference shares conferring preferential rights over the existing preference shares may be issued only with the consent of both a special meeting of the adversely affected holders of the existing preference shares and of a general meeting of all shareholders, unless otherwise provided in the articles of association.
 
-<sup>3</sup> The same applies to any proposal to vary or cancel preferential rights attached to the preference shares that were conferred pursuant to the articles of association.<br>
+<sup>3</sup> The same applies to any proposal to vary or cancel preferential rights attached to the preference shares that were conferred pursuant to the articles of association.
 
 ###### Art. 655[^art_655-1]
 
@@ -10246,7 +10248,7 @@ Where information or inspection is wholly or partly refused or made impossible, 
 
 <sup>4</sup> The shareholder must give notice to the company within three months of any change to the first name or surname or to the address of the beneficial owner.
 
-<sup>5</sup> The obligation to give notice does not apply if the bearer shares are organised as intermediated securities and deposited with a custodian in Switzerland or entered in the main register. The company shall designate the custodian.
+<sup>5</sup> The obligation to give notice does not apply if the shares are organised as intermediated securities and deposited with a custodian in Switzerland or entered in the main register. The company shall designate the custodian.
 
 [^art_697j-1]: Inserted by No I 2 of the FA of 12 Dec. 2014 on the Implementation of the revised recommendations 2012 of the Financial Action Task Force ([AS **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [BBl **2014** 605](https://fedlex.data.admin.ch/eli/fga/2014/100)). Amended by No I 1 of the FA of 21 June 2019 on the Implementation of the Recommendations of the Global Forum on Transparency and the Exchange of Information for Tax Purposes, in force since 1 Nov. 2019 ([AS **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [BBl **2019** 279](https://fedlex.data.admin.ch/eli/fga/2019/18)).
 
@@ -10605,7 +10607,7 @@ No resolutions may be passed on motions relating to agenda items for which due n
 
 ###### Art. 706
 
-<sup>1</sup> The board of directors and every shareholder may challenge resolutions of the general meeting which violate the law or the articles of association by bringing action against the company before the court.<br>
+<sup>1</sup> The board of directors and every shareholder may challenge resolutions of the general meeting which violate the law or the articles of association by bringing action against the company before the court.
 
 <sup>2</sup> In particular, challenges may be brought against resolutions which
 
@@ -11600,7 +11602,7 @@ On completion of the liquidation process, the liquidators shall apply to the com
 
 [^art_747-1]: Amended by No I 2 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revised recommendations of the Financial Action Task Force, in force since 1 July 2015 ([AS **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [BBl **2014** 605](https://fedlex.data.admin.ch/eli/fga/2014/100)).
 
-###### C. Dissolution without liquidation
+##### C. Dissolution without liquidation
 
 ###### I. ...
 
@@ -11655,7 +11657,7 @@ Founder members, members of the board of directors and all persons involved in e
 
 ###### Art. 755[^art_755-1]
 
-<sup>1</sup> All persons engaged in auditing the annual and consolidated accounts, the company’s foundation, a capital increase or a capital reduction are liable both to the company and to the individual shareholders and creditors for the losses arising from any intentional or negligent breach of their duties.
+All persons engaged in auditing the annual and consolidated accounts, the company’s foundation, a capital increase or a capital reduction are liable both to the company and to the individual shareholders and creditors for the losses arising from any intentional or negligent breach of their duties.
 
 <sup>2</sup> If the audit is conducted by a public audit office or by one of its employees, the relevant public authority is liable. Legal action against persons involved in the audit is governed by public law.[^art_755-2]
 
@@ -11664,7 +11666,7 @@ Founder members, members of the board of directors and all persons involved in e
 
 ##### B. Damage to the company
 
-###### I. Claims outside insolvency
+##### I. Claims outside insolvency
 
 ###### Art. 756[^art_756-1]
 
