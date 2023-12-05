@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Code pénal suisse du 21 décembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20230901/fr"
-version_date: "2023-09-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20231206/fr"
+version_date: "2023-12-06"
 type: "Loi fédérale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -13,7 +13,7 @@ source_format: "xml"
 
 # Code pénal suisse
 
-du 21 décembre 1937 (État le 1<sup>er</sup> septembre 2023)
+du 21 décembre 1937 (État le 6 décembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -2503,7 +2503,7 @@ Quiconque détermine une autorité chargée du registre du commerce à procéder
 
 <sup>2</sup> Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque, en tant que membre du conseil d’administration d’une société dont les actions sont cotées en bourse:
 
-- a. délègue tout ou partie de la gestion à une personne morale, en violation de l’art. 716*b*, al. 1, 1<sup>re</sup> phrase, CO;
+- a.[^art_154-3] délègue tout ou partie de la gestion à une personne morale, en violation de l’art. 716*b*, al. 2, 1<sup>re</sup> phrase, CO;
 - b. met en place une représentation par un membre d’un organe de la société ou par un dépositaire (art. 689*b*, al. 2, CO);
   empêche:
   - 1. que les statuts ne contiennent les dispositions visées à l’art. 626, al. 2, ch. 1 et 2, CO,
@@ -2518,6 +2518,7 @@ Quiconque détermine une autorité chargée du registre du commerce à procéder
 
 [^art_154-1]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1<sup>er</sup> janv. 2023 ([RO **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109), [110](https://fedlex.data.admin.ch/eli/oc/2022/110); [FF **2017** 353](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 [^art_154-2]: [RS **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
+[^art_154-3]: Erratum de la CdR de l’Ass. féd. du 22 nov. 2023, publié le 6 déc. 2023 ([RO **2023** 739](https://fedlex.data.admin.ch/eli/oc/2023/739)).
 
 ##### Falsification de marchandises
 

@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Cudesch penal svizzer dals 21 da december 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20230901/rm"
-version_date: "2023-09-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20231206/rm"
+version_date: "2023-12-06"
 type: "Lescha federala"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Confederaziun, numnadamain en la correspundenza cun persunas da lingua rumantscha. La translaziun d’in decret federal serva a l’infurmaziun, n’ha dentant nagina validitad legala.
 
-dals 21 da december 1937 (versiun dal 1. da settember 2023)
+dals 21 da december 1937 (versiun dal 6 da december 2023)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -2494,7 +2494,7 @@ Tgi ch’è la culpa ch’ina autoritad dal register da commerzi fa ina registra
 
 <sup>2</sup> Cun in chasti da detenziun da fin 3 onns u cun in chasti pecuniar vegn chastià, tgi che fa – sco commember dal cussegl d’administraziun d’ina societad cun aczias quotadas ad ina bursa – il suandant:
 
-- a. deleghescha, cuntrari a l’artitgel 716*b* alinea 1 emprima frasa DO, l’entira gestiun u ina part da tala ad ina persuna giuridica;
+- a.[^art_154-3] deleghescha, cuntrari a l’artitgel 716*b* alinea 2 emprima frasa DO, l’entira gestiun u ina part da tala ad ina persuna giuridica;
 - b. instituescha ina represchentanza dal dretg da votar da l’organ u dal deposit (art. 689*b* al. 2 DO);
   impedescha:
   - 1. ch’ils statuts cuntegnan las disposiziuns tenor l’artitgel 626 alinea 2 cifras 1 e 2 DO,
@@ -2509,6 +2509,7 @@ Tgi ch’è la culpa ch’ina autoritad dal register da commerzi fa ina registra
 
 [^art_154-1]: Versiun tenor la cifra 5 da l’agiunta da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109), [110](https://fedlex.data.admin.ch/eli/oc/2022/110); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 [^art_154-2]: [SR **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
+[^art_154-3]: Rectifitgà da la Cumissiun da redacziun da la AF ils 22 da nov. 2023, publitgà ils 6 da dec. 2023 ([AS **2023** 739](https://fedlex.data.admin.ch/eli/oc/2023/739)).
 
 ##### Falsificaziun da rauba
 

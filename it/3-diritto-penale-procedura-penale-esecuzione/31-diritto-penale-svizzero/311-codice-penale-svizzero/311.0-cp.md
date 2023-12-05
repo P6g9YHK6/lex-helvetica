@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Codice penale svizzero del 21 dicembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20230901/it"
-version_date: "2023-09-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20231206/it"
+version_date: "2023-12-06"
 type: "Legge federale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -13,7 +13,7 @@ source_format: "xml"
 
 # Codice penale svizzero
 
-del 21 dicembre 1937 (Stato 1° settembre 2023)
+del 21 dicembre 1937 (Stato 6 dicembre 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -431,9 +431,9 @@ Quando l’avente diritto presenta querela contro uno dei compartecipi al reato,
 <sup>4</sup> Il numero e l’importo delle aliquote giornaliere sono fissati nella sentenza.
 
 [^art_34-1]: Nuovo testo giusta il n. I 1 della LF del 19 giu. 2015 (Modifica della disciplina delle sanzioni), in vigore dal 1° gen. 2018 ([RU **2016** 1249](https://fedlex.data.admin.ch/eli/oc/2016/249); [FF **2012** 4181](https://fedlex.data.admin.ch/eli/fga/2012/670)).
-[^art_34-2]: Nuovo testo del primo e del secondo per. giusta l’all. n. 5 della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_34-3]: Nuovo testo del per. giusta l’all. n. 5 della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_34-4]: Introdotto dall’all. n. 5 della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_34-2]: Nuovo testo giusta il n. I 1 della LF del 19 giu. 2015 (Modifica della disciplina delle sanzioni), in vigore dal 1° gen. 2018 ([RU **2016** 1249](https://fedlex.data.admin.ch/eli/oc/2016/249); [FF **2012** 4181](https://fedlex.data.admin.ch/eli/fga/2012/670)).
+[^art_34-3]: Nuovo testo del primo e del secondo per. giusta l’all. n. 5 della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_34-4]: Per. introdotto dall’all. n. 5 della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### Esazione
 
@@ -2491,7 +2491,7 @@ Chiunque induce l’autorità preposta al registro di commercio a iscrivere un f
 
 <sup>2</sup> È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chi, in qualità di membro del consiglio d’amministrazione di una società le cui azioni sono quotate in borsa:
 
-- a. delega in tutto o in parte la gestione a una persona giuridica, in violazione dell’articolo 716*b* capoverso 1 primo periodo CO;
+- a.[^art_154-3] delega in tutto o in parte la gestione a una persona giuridica, in violazione dell’articolo 716*b* capoverso 2 primo periodo CO;
 - b. istituisce una rappresentanza da parte di un organo della società o da parte di un depositario (art. 689*b* cpv. 2 CO);
   impedisce:
   - 1. che lo statuto preveda le disposizioni di cui all’articolo 626 capoverso 2 numeri 1 e 2 CO,
@@ -2506,6 +2506,7 @@ Chiunque induce l’autorità preposta al registro di commercio a iscrivere un f
 
 [^art_154-1]: Nuovo testo giusta l’all. n. 5 della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109), [110](https://fedlex.data.admin.ch/eli/oc/2022/110); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 [^art_154-2]: [RS **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
+[^art_154-3]: Correzione della CdR dell’AF del 22 nov. 2023, pubblicata il 6 dic. 2023 ([RU **2023** 739](https://fedlex.data.admin.ch/eli/oc/2023/739)).
 
 ##### Contraffazione di merci
 
