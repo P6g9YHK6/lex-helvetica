@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Schweizerisches Strafgesetzbuch vom 21. Dezember 1937"
 short: "StGB"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20230901/de"
-version_date: "2023-09-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20231206/de"
+version_date: "2023-12-06"
 type: "Bundesgesetz"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -13,7 +13,7 @@ source_format: "xml"
 
 # Schweizerisches Strafgesetzbuch
 
-vom 21. Dezember 1937 (Stand am 1. September 2023)
+vom 21. Dezember 1937 (Stand am 6. Dezember 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -2493,7 +2493,7 @@ Wer eine Handelsregisterbehörde zu einer unwahren Eintragung veranlasst oder ih
 
 <sup>2</sup> Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer als Mitglied des Verwaltungsrats einer Gesellschaft, deren Aktien an einer Börse kotiert sind:
 
-- a. die Geschäftsführung entgegen Artikel 716*b* Absatz 1 erster Satz OR ganz oder zum Teil einer juristischen Person überträgt;
+- a.[^art_154-3] die Geschäftsführung entgegen Artikel 716*b* Absatz 2 erster Satz OR ganz oder zum Teil einer juristischen Person überträgt;
 - b. eine Organ- oder Depotstimmrechtsvertretung einsetzt (Art. 689*b* Abs. 2 OR);
   verhindert, dass:
   - 1. die Statuten die Bestimmungen nach Artikel 626 Absatz 2 Ziffern 1 und 2 OR enthalten,
@@ -2508,6 +2508,7 @@ Wer eine Handelsregisterbehörde zu einer unwahren Eintragung veranlasst oder ih
 
 [^art_154-1]: Fassung gemäss Anhang Ziff. 5 des BG vom 19. Juni 2020 (Aktienrecht), in Kraft seit 1. Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109), [110](https://fedlex.data.admin.ch/eli/oc/2022/110); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 [^art_154-2]: [SR **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
+[^art_154-3]: Berichtigung der RedK der BVers vom 22. Nov. 2023, publiziert am 6. Dez. 2023 (AS **202****3** 739).
 
 ##### Warenfälschung
 
