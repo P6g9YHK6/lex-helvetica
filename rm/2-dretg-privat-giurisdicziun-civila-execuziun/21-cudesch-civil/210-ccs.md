@@ -3,8 +3,8 @@ sr: "210"
 title: "Cudesch civil svizzer dals 10 da december 1907"
 short: "CCS"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20230901/rm"
-version_date: "2023-09-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20240101/rm"
+version_date: "2024-01-01"
 type: "Lescha federala"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Confederaziun, numnadamain en la correspundenza cun persunas da lingua rumantscha. La translaziun d’in decret federal serva a l’infurmaziun, n’ha dentant nagina validitad legala.
 
-dals 10 da december 1907 (versiun dal 1. da settember 2023)
+dals 10 da december 1907 (versiun dal 1. da schaner 2024)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -343,6 +343,8 @@ Persunas maiorennas sut curatella cumplessiva han lur domicil a la sedia da l’
 <sup>1</sup> Tgi che vegn violà illegalmain en sia persunalitad, po – per sa proteger – appellar a la dretgira cunter mintgin che sa participescha a la violaziun.
 
 <sup>2</sup> Ina violaziun è illegala, sch’ella n’è betg giustifitgada tras il consentiment da la persuna violada, tras in interess privat u public predominant u tenor la lescha.
+
+**<br>**
 
 [^art_28-1]: Versiun tenor la cifra I da la LF dals 16 da dec. 1983, en vigur dapi il 1. da fan. 1985 ([AS **1984** 778](https://fedlex.data.admin.ch/eli/oc/1984/778_778_778); [BBl **1982** II 636](https://fedlex.data.admin.ch/eli/fga/1982/2_636_661_628)).
 
@@ -1277,7 +1279,10 @@ Il post da revisiun transmetta a l’autoritad da surveglianza ina copia dal rap
 
 <sup>2</sup> L’autoritad da surveglianza ha da procurar che la facultad da la fundaziun vegnia duvrada tenor ses intents.
 
+<sup>3</sup> Sch’ils benefiziaris u ils crediturs da la fundaziun, il fundatur, ulteriurs contribuiders sco er ils anteriurs ed actuals commembers dal cussegl da fundaziun han in interess che l’administraziun da la fundaziun stettia en concordanza cun la lescha e cun il document da fundaziun, pon els far recurs tar l’autoritad da surveglianza cunter acts e cunter omissiuns dals organs da fundaziun.[^art_84-2]
+
 [^art_84-1]: Integrà tras la cifra I da la LF dals 8 d’oct. 2004 (dretg da fundaziuns), en vigur dapi il 1. da schan. 2006 ([AS **2005** 4545](https://fedlex.data.admin.ch/eli/oc/2005/591); [BBl **2003** 8153](https://fedlex.data.admin.ch/eli/fga/2003/1402)[8191](https://fedlex.data.admin.ch/eli/fga/2003/1404)).
+[^art_84-2]: Integrà tras la cifra I da la LF dals 17 da dec. 2021 (rinforzament da l’attractivitad da la Svizra per las fundaziuns), en vigur dapi il 1. da schan. 2024 ([AS **2022** 452](https://fedlex.data.admin.ch/eli/oc/2022/452); [BBl **2021** 485](https://fedlex.data.admin.ch/eli/fga/2021/485), [1169](https://fedlex.data.admin.ch/eli/fga/2021/1169)).
 
 ##### C<sup>bis</sup>. Insolvenza smanatschanta e surdebitaziun
 
@@ -1302,9 +1307,11 @@ L’organ suprem da la fundaziun sto communitgar a l’autoritad da surveglianza
 [^art_84b-1]: Integrà tras la cifra I da la LF dals 8 d’oct. 2004 (dretg da fundaziuns) ([AS **2005** 4545](https://fedlex.data.admin.ch/eli/oc/2005/591); [BBl **2003** 8153](https://fedlex.data.admin.ch/eli/fga/2003/1402)[8191](https://fedlex.data.admin.ch/eli/fga/2003/1404)). Versiun tenor la cifra 1 da l’agiunta da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 [^art_84b-2]: [SR **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
 
-##### D. Transfurmaziun
+##### D. Transfurmaziun da la fundaziun
 
-###### I. Midada da l’organisaziun
+###### I. Midada da l’organisaziun sin dumonda da l’autoritad da surveglianza[^i_midada_da_l_organisaziun_sin_dumonda_d-1]
+
+[^i_midada_da_l_organisaziun_sin_dumonda_d-1]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (rinforzament da l’attractivitad da la Svizra per las fundaziuns), en vigur dapi il 1. da schan. 2024 ([AS **2022** 452](https://fedlex.data.admin.ch/eli/oc/2022/452); [BBl **2021** 485](https://fedlex.data.admin.ch/eli/fga/2021/485), [1169](https://fedlex.data.admin.ch/eli/fga/2021/1169)).
 
 ###### Art. 85[^art_85-1]
 
@@ -1312,11 +1319,9 @@ Sin dumonda da l’autoritad da surveglianza e suenter avair tadlà l’organ su
 
 [^art_85-1]: Versiun tenor la cifra I da la LF dals 8 d’oct. 2004 (dretg da fundaziuns), en vigur dapi il 1. da schan. 2006 ([AS **2005** 4545](https://fedlex.data.admin.ch/eli/oc/2005/591); [BBl **2003** 8153](https://fedlex.data.admin.ch/eli/fga/2003/1402)[8191](https://fedlex.data.admin.ch/eli/fga/2003/1404)).
 
-###### II. Midada da l’intent
+###### II. Midada da l’intent sin dumonda da l’autoritad da surveglianza u da l’organ suprem da la fundaziun[^ii_midada_da_l_intent_sin_dumonda_da_l_a-1]
 
-###### 1. Sin dumonda da l’autoritad da surveglianza u da l’organ suprem da la fundaziun[^1_sin_dumonda_da_l_autoritad_da_survegli-1]
-
-[^1_sin_dumonda_da_l_autoritad_da_survegli-1]: Versiun tenor la cifra I da la LF dals 8 d’oct. 2004 (dretg da fundaziuns), en vigur dapi il 1. da schan. 2006 ([AS **2005** 4545](https://fedlex.data.admin.ch/eli/oc/2005/591); [BBl **2003** 8153](https://fedlex.data.admin.ch/eli/fga/2003/1402)[8191](https://fedlex.data.admin.ch/eli/fga/2003/1404)).
+[^ii_midada_da_l_intent_sin_dumonda_da_l_a-1]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (rinforzament da l’attractivitad da la Svizra per las fundaziuns), en vigur dapi il 1. da schan. 2024 ([AS **2022** 452](https://fedlex.data.admin.ch/eli/oc/2022/452); [BBl **2021** 485](https://fedlex.data.admin.ch/eli/fga/2021/485), [1169](https://fedlex.data.admin.ch/eli/fga/2021/1169)).
 
 ###### Art. 86
 
@@ -1326,30 +1331,44 @@ Sin dumonda da l’autoritad da surveglianza e suenter avair tadlà l’organ su
 
 [^art_86-1]: Versiun tenor la cifra I da la LF dals 8 d’oct. 2004 (dretg da fundaziuns), en vigur dapi il 1. da schan. 2006 ([AS **2005** 4545](https://fedlex.data.admin.ch/eli/oc/2005/591); [BBl **2003** 8153](https://fedlex.data.admin.ch/eli/fga/2003/1402)[8191](https://fedlex.data.admin.ch/eli/fga/2003/1404)).
 
-###### 2. Sin dumonda dal fundatur u sin basa da sia disposiziun per causa da mort
+###### III. Midada da l’intent u da l’organisaziun sin basa d’ina resalva dal fundatur[^iii_midada_da_l_intent_u_da_l_organisazi-1]
+
+[^iii_midada_da_l_intent_u_da_l_organisazi-1]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (rinforzament da l’attractivitad da la Svizra per las fundaziuns), en vigur dapi il 1. da schan. 2024 ([AS **2022** 452](https://fedlex.data.admin.ch/eli/oc/2022/452); [BBl **2021** 485](https://fedlex.data.admin.ch/eli/fga/2021/485), [1169](https://fedlex.data.admin.ch/eli/fga/2021/1169)).
 
 ###### Art. 86*a*[^art_86a-1]
 
-<sup>1</sup> L’autoritad federala u chantunala cumpetenta mida l’intent d’ina fundaziun sin dumonda dal fundatur u sin basa da sia disposiziun per causa da mort, sch’ina midada d’intent è resalvada en il document da fundaziun e sch’i èn passads almain 10 onns dapi che la fundaziun è vegnida constituida u dapi ch’il fundatur ha dumandà l’ultima midada.
+<sup>1</sup> L’autoritad federala u chantunala cumpetenta mida l’intent u l’organisaziun d’ina fundaziun sin dumonda dal fundatur u sin basa da sia disposiziun per causa da mort, sch’ina midada da l’intent u da l’organisaziun è vegnida resalvada en il document da fundaziun e sch’i èn passads almain 10 onns, dapi che la fundaziun è vegnida constituida u dapi ch’il fundatur ha dumandà l’ultima midada da l’intent u da l’organisaziun. Ils termins curran independentamain in da l’auter.[^art_86a-2]
 
-<sup>2</sup> Sche la fundaziun ha in intent public u d’utilitad publica tenor l’artitgel 56 litera g da la Lescha federala dals 14 da december 1990[^art_86a-2] davart la taglia federala directa, sto il nov intent medemamain esser public u d’utilitad publica.
+<sup>2</sup> Sche la fundaziun ha in intent public u d’utilitad publica tenor l’artitgel 56 litera g da la Lescha federala dals 14 da december 1990[^art_86a-3] davart la taglia federala directa, sto il nov intent medemamain esser public u d’utilitad publica.
 
-<sup>3</sup> Il dretg da midar l’intent da la fundaziun na po betg vegnir ertà u transferì. Sch’il fundatur è ina persuna giuridica, extingua quest dretg il pli tard 20 onns suenter che la fundaziun è vegnida constituida.
+<sup>3</sup> Il dretg da midar l’intent e l’organisaziun da la fundaziun na po betg vegnir ertà u transferì.[^art_86a-4] Sch’il fundatur è ina persuna giuridica, extingua quest dretg il pli tard 20 onns, suenter che la fundaziun è vegnida constituida.
 
-<sup>4</sup> Sche pliras persunas han constituì la fundaziun, pon ellas dumandar mo cuminaivlamain da midar l’intent da la fundaziun.
+<sup>4</sup> Sche pliras persunas han constituì la fundaziun, pon ellas dumandar mo cuminaivlamain da midar l’intent u l’organisaziun da la fundaziun.[^art_86a-5]
 
-<sup>5</sup> L’autoritad che avra la disposiziun per causa da mort, communitgescha a l’autoritad da surveglianza cumpetenta l’ordinaziun da midar l’intent da la fundaziun.
+<sup>5</sup> L’autoritad che avra la disposiziun per causa da mort, communitgescha a l’autoritad da surveglianza cumpetenta l’ordinaziun da midar l’intent u l’organisaziun da la fundaziun.[^art_86a-6]
 
 [^art_86a-1]: Integrà tras la cifra I da la LF dals 8 d’oct. 2004 (dretg da fundaziuns), en vigur dapi il 1. da schan. 2006 ([AS **2005** 4545](https://fedlex.data.admin.ch/eli/oc/2005/591); [BBl **2003** 8153](https://fedlex.data.admin.ch/eli/fga/2003/1402)[8191](https://fedlex.data.admin.ch/eli/fga/2003/1404)).
-[^art_86a-2]: [SR **642.11**](https://fedlex.data.admin.ch/eli/cc/1991/1184_1184_1184)
+[^art_86a-2]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (rinforzament da l’attractivitad da la Svizra per las fundaziuns), en vigur dapi il 1. da schan. 2024 ([AS **2022** 452](https://fedlex.data.admin.ch/eli/oc/2022/452); [BBl **2021** 485](https://fedlex.data.admin.ch/eli/fga/2021/485), [1169](https://fedlex.data.admin.ch/eli/fga/2021/1169)).
+[^art_86a-3]: [SR **642.11**](https://fedlex.data.admin.ch/eli/cc/1991/1184_1184_1184)
+[^art_86a-4]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (rinforzament da l’attractivitad da la Svizra per las fundaziuns), en vigur dapi il 1. da schan. 2024 ([AS **2022** 452](https://fedlex.data.admin.ch/eli/oc/2022/452); [BBl **2021** 485](https://fedlex.data.admin.ch/eli/fga/2021/485), [1169](https://fedlex.data.admin.ch/eli/fga/2021/1169)).
+[^art_86a-5]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (rinforzament da l’attractivitad da la Svizra per las fundaziuns), en vigur dapi il 1. da schan. 2024 ([AS **2022** 452](https://fedlex.data.admin.ch/eli/oc/2022/452); [BBl **2021** 485](https://fedlex.data.admin.ch/eli/fga/2021/485), [1169](https://fedlex.data.admin.ch/eli/fga/2021/1169)).
+[^art_86a-6]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (rinforzament da l’attractivitad da la Svizra per las fundaziuns), en vigur dapi il 1. da schan. 2024 ([AS **2022** 452](https://fedlex.data.admin.ch/eli/oc/2022/452); [BBl **2021** 485](https://fedlex.data.admin.ch/eli/fga/2021/485), [1169](https://fedlex.data.admin.ch/eli/fga/2021/1169)).
 
-###### III. Midadas minimalas dal document da fundaziun
+###### IV. Midadas minimalas dal document da fundaziun
 
 ###### Art. 86*b*[^art_86b-1]
 
-Suenter avair tadlà l’organ suprem da la fundaziun po l’autoritad da surveglianza far midadas minimalas vi dal document da fundaziun, sche quai para dad esser inditgà per motivs objectivamain giustifitgads e sch’i na vegnan violads nagins dretgs da terzas persunas.
+Suenter avair tadlà l’organ suprem da la fundaziun po l’autoritad da surveglianza far midadas minimalas vi dal document da fundaziun, sche quai para dad esser giustifitgà per motivs objectivs e sch’i na vegnan violads nagins dretgs da terzas persunas.
 
-[^art_86b-1]: Integrà tras la cifra I da la LF dals 8 d’oct. 2004 (dretg da fundaziuns), en vigur dapi il 1. da schan. 2006 ([AS **2005** 4545](https://fedlex.data.admin.ch/eli/oc/2005/591); [BBl **2003** 8153](https://fedlex.data.admin.ch/eli/fga/2003/1402)[8191](https://fedlex.data.admin.ch/eli/fga/2003/1404)).
+[^art_86b-1]: Integrà tras la cifra I da la LF dals 8 d’oct. 2004 (dretg da fundaziuns) ([AS **2005** 4545](https://fedlex.data.admin.ch/eli/oc/2005/591); [BBl **2003** 8153](https://fedlex.data.admin.ch/eli/fga/2003/1402)[8191](https://fedlex.data.admin.ch/eli/fga/2003/1404)). Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (rinforzament da l’attractivitad da la Svizra per las fundaziuns), en vigur dapi il 1. da schan. 2024 ([AS **2022** 452](https://fedlex.data.admin.ch/eli/oc/2022/452); [BBl **2021** 485](https://fedlex.data.admin.ch/eli/fga/2021/485), [1169](https://fedlex.data.admin.ch/eli/fga/2021/1169)).
+
+###### V. Furma da las midadas
+
+###### Art. 86*c*[^art_86c-1]
+
+Midadas dal document da fundaziun tenor ils artitgels 85–86*b* vegnan disponidas da l’autoritad federala u chantunala cumpetenta u da l’autoritad da surveglianza. Ina documentaziun publica da las midadas n’è betg necessaria.
+
+[^art_86c-1]: Integrà tras la cifra I da la LF dals 17 da dec. 2021 (rinforzament da l’attractivitad da la Svizra per las fundaziuns), en vigur dapi il 1. da schan. 2024 ([AS **2022** 452](https://fedlex.data.admin.ch/eli/oc/2022/452); [BBl **2021** 485](https://fedlex.data.admin.ch/eli/fga/2021/485), [1169](https://fedlex.data.admin.ch/eli/fga/2021/1169)).
 
 ##### E. Fundaziuns da famiglia e fundaziuns ecclesiasticas
 
@@ -1408,32 +1427,33 @@ Suenter avair tadlà l’organ suprem da la fundaziun po l’autoritad da surveg
 
 - 1.[^art_89a-9] la definiziun ed ils princips dal provediment professiunal sco er dal salari assicurabel u da las entradas assicurablas (art. 1. 33*a* e 33*b*);
 - 2.[^art_89a-10] l’attribuziun da las persunas a la AVS (art. 5 al. 1);
+- 2*a*.[^art_89a-11] la retratga da la prestaziun da vegliadetgna (art. 13 al. 2, 13*a* e 13*b*);
 - 3. ils benefiziaris da prestaziuns per survivents (art. 20*a*);
-- 3*a*.[^art_89a-11] l’adattaziun da la renta d’invaliditad suenter la cumpensaziun dal provediment professiunal (art. 24 al. 5);
-- 3*b*.[^art_89a-12] la cuntinuaziun provisorica da l’assicuranza ed il mantegniment dal dretg da prestaziuns en cas che la renta da l’assicuranza d’invaliditad vegn reducida u abolida (art. 26*a*);
-- 4*a*.[^art_89a-13] il consentiment en cas d’ina cumpensaziun en chapital (art. 37*a*);
-- 4*b*.[^art_89a-14] las mesiras en cas che l’obligaziun da mantegniment vegn negligida (art. 40);
-- 4.[^art_89a-15] l’adattaziun da las prestaziuns reglamentaras al svilup dals pretschs (art. 36 al. 2–4);
+- 3*a*.[^art_89a-12] l’adattaziun da la renta d’invaliditad suenter la cumpensaziun dal provediment professiunal (art. 24 al. 5);
+- 3*b*.[^art_89a-13] la cuntinuaziun provisorica da l’assicuranza ed il mantegniment dal dretg da prestaziuns en cas che la renta da l’assicuranza d’invaliditad vegn reducida u abolida (art. 26*a*);
+- 4*a*.[^art_89a-14] il consentiment en cas d’ina cumpensaziun en chapital (art. 37*a*);
+- 4*b*.[^art_89a-15] las mesiras en cas che l’obligaziun da mantegniment vegn negligida (art. 40);
+- 4.[^art_89a-16] l’adattaziun da las prestaziuns reglamentaras al svilup dals pretschs (art. 36 al. 2–4);
 - 5. la surannaziun da dretgs e la conservaziun da documents da provediment (art. 41);
-- 5*a*.[^art_89a-16] l’utilisaziun, l’elavuraziun e la communicaziun dal numer da la AVS (art. 48 al. 4, art. 85*a* lit. f ed art. 86*a* al. 2 lit. b<sup>bis</sup>);
+- 5*a*.[^art_89a-17] l’utilisaziun, l’elavuraziun e la communicaziun dal numer da la AVS (art. 48 al. 4, art. 85*a* lit. f ed art. 86*a* al. 2 lit. b<sup>bis</sup>);
 - 6. la responsabladad (art. 52);
-- 7.[^art_89a-17] l’admissiun e las incumbensas dals organs da controlla (art. 52a–52e);
-- 8.[^art_89a-18] l’integritad e la loialitad da las persunas responsablas, ils acts giuridics cun persunas da confidenza ed ils conflicts d’interess (art. 51b, 51c e 53a);
+- 7.[^art_89a-18] l’admissiun e las incumbensas dals organs da controlla (art. 52a–52e);
+- 8.[^art_89a-19] l’integritad e la loialitad da las persunas responsablas, ils acts giuridics cun persunas da confidenza ed ils conflicts d’interess (art. 51b, 51c e 53a);
 - 9. la liquidaziun parziala u totala (art. 53*b*–53*d*);
-- 10.[^art_89a-19] l’annullaziun da contracts (art. 53*e* e 53*f*);
-- 11. il fond da garanzia (art. 56 al. 1 lit. c ed al. 2–5, art. 56*a*, 57 e 59);
-- 12.[^art_89a-20] la surveglianza e la surveglianza suprema (art. 61–62*a* e 64–64*c*);
-- 13.[^art_89a-21] ...
-- 14.[^art_89a-22] la segirezza finanziala (art. 65 al. 1, 3 e 4, art. 66 al. 4, art. 67 ed art. 72*a*–72*g*);
+- 10.[^art_89a-20] l’annullaziun da contracts (art. 53*e*–53*f*);
+- 11.[^art_89a-21] il fond da garanzia (art. 56 al. 1 lit. c ed i ed al. 2–5, 56*a*, 57 e 59);
+- 12.[^art_89a-22] la surveglianza e la surveglianza suprema (art. 61–62*a* e 64–64*c*);
+- 13.[^art_89a-23] ...
+- 14.[^art_89a-24] la segirezza finanziala (art. 65 al. 1, 3 e 4, art. 66 al. 4, art. 67 ed art. 72*a*–72*g*);
 - 15. la transparenza (art. 65*a*);
-- 16. las reservas (art. 65*b*);
+- 16.[^art_89a-25] las retenziuns e las reservas da fluctuaziun da la valur (art. 65*b*);
 - 17. ils contracts d’assicuranza tranter las instituziuns da provediment e las instituziuns d’assicuranza (art. 68 al. 3 e 4);
-- 18.[^art_89a-23] l’administraziun da la facultad (art. 71) e l’obligaziun da votar sco acziunaria (art. 71*a* e 71*b*);
+- 18.[^art_89a-26] l’administraziun da la facultad (art. 71) e l’obligaziun da votar sco acziunaria (art. 71*a* e 71*b*);
 - 19. la giurisdicziun (art 73 e 74);
 - 20. las disposiziuns penalas (art. 75–79);
 - 21. il sa cumprar en (art. 79*b*);
 - 22. il salari assicurabel e las entradas assicurablas (art. 79*c*);
-- 23. l’infurmaziun da las persunas assicuradas (art. 86*b*).[^art_89a-24]
+- 23. l’infurmaziun da las persunas assicuradas (art. 86*b*).[^art_89a-27]
 
 <sup>7</sup> Per fundaziuns per il provediment dal persunal, ch’èn activas sin il champ dal provediment per vegls, survivents ed invaliditad, ma che n’èn betg suttamessas a la LFLP, sco ils uschenumnads fonds da provediment da patruns cun prestaziuns a discreziun u las fundaziuns da finanziaziun, valan mo las suandantas disposiziuns da la LPP:
 
@@ -1446,13 +1466,13 @@ Suenter avair tadlà l’organ suprem da la fundaziun po l’autoritad da surveg
 - 7. la surveglianza e la surveglianza suprema (art. 61–62*a* e 64–64*b*);
 - 8. la giurisdicziun (art 73 e 74);
 - 9. las disposiziuns penalas (art. 75–79);
-- 10. il tractament fiscal (art. 80, 81 al. 1 ed 83).[^art_89a-25]
+- 10. il tractament fiscal (art. 80, 81 al. 1 ed 83).[^art_89a-28]
 
 <sup>8</sup> Per las fundaziuns per il provediment dal persunal tenor l’alinea 7 valan plinavant las suandantas disposiziuns:
 
 - 1. ellas administreschan lur facultad en ina moda che garantescha per segirezza, per in retgav suffizient sin las investiziuns e per ils meds liquids necessaris per ademplir lur incumbensas;
 - 2. davart la liquidaziun parziala da fonds da provediment da patruns cun prestaziuns a discreziun dispona l’autoritad da surveglianza sin dumonda dal cussegl da fundaziun;
-- 3. ellas tegnan quint, tenor il senn, dals princips dal tractament egual e da l’adequatezza.[^art_89a-26]
+- 3. ellas tegnan quint, tenor il senn, dals princips dal tractament egual e da l’adequatezza.[^art_89a-29]
 
 [^art_89a-1]: Integrà tras la cifra II da la LF dals 21 da mars 1958, en vigur dapi il 1. da fan. 1958 ([AS **1958** 379](https://fedlex.data.admin.ch/eli/oc/1958/379_389_393); [BBl **1956** II 825](https://fedlex.data.admin.ch/eli/fga/1956/2_825_845_)). Fin a l’entrada en vigur da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants) il 1. da schan. 2013 ([AS **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114)): art. 89<sup>bis</sup>*.*
 [^art_89a-2]: [SR **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
@@ -1464,22 +1484,25 @@ Suenter avair tadlà l’organ suprem da la fundaziun po l’autoritad da surveg
 [^art_89a-8]: Versiun tenor la cifra I da la LF dals 25 da sett. 2015 (fundaziuns per il provediment dal persunal), en vigur dapi il 1. d’avr. 2016 ([AS **2016** 935](https://fedlex.data.admin.ch/eli/oc/2016/163); [BBl **2014** 6143](https://fedlex.data.admin.ch/eli/fga/2014/1295)[6649](https://fedlex.data.admin.ch/eli/fga/2014/1500)).
 [^art_89a-9]: Versiun tenor la cifra II 1 da la LF dals 11 da dec. 2009 (mesiras per facilitar a lavurants pli vegls la participaziun al martgà da lavur), en vigur dapi il 1. da schan. 2011 ([AS **2010** 4427](https://fedlex.data.admin.ch/eli/oc/2010/622); [BBl **2007** 5669](https://fedlex.data.admin.ch/eli/fga/2007/788)).
 [^art_89a-10]: Versiun tenor la cifra I da la LF dals 25 da sett. 2015 (fundaziuns per il provediment dal persunal), en vigur dapi il 1. d’avr. 2016 ([AS **2016** 935](https://fedlex.data.admin.ch/eli/oc/2016/163); [BBl **2014** 6143](https://fedlex.data.admin.ch/eli/fga/2014/1295)[6649](https://fedlex.data.admin.ch/eli/fga/2014/1500)).
-[^art_89a-11]: Integrà tras la cifra 2 da l’agiunta da la LF dals 18 da mars 2011 (6. revisiun da la AI, emprim pachet da mesiras) ([AS **2011** 5659](https://fedlex.data.admin.ch/eli/oc/2011/799); [BBl **2010** 1817](https://fedlex.data.admin.ch/eli/fga/2010/340)). Versiun tenor la cifra I da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
-[^art_89a-12]: Integrà tras la cifra I da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
+[^art_89a-11]: Integrà tras la cifra 1 da l’agiunta da la LF dals 17 da dec. 2021 (AVS 21), en vigur dapi il 1. da schan. 2024 ([AS **2023** 92](https://fedlex.data.admin.ch/eli/oc/2023/92); [BBl **2019** 6305](https://fedlex.data.admin.ch/eli/fga/2019/2267)).
+[^art_89a-12]: Integrà tras la cifra 2 da l’agiunta da la LF dals 18 da mars 2011 (6. revisiun da la AI, emprim pachet da mesiras) ([AS **2011** 5659](https://fedlex.data.admin.ch/eli/oc/2011/799); [BBl **2010** 1817](https://fedlex.data.admin.ch/eli/fga/2010/340)). Versiun tenor la cifra I da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
 [^art_89a-13]: Integrà tras la cifra I da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
-[^art_89a-14]: Integrà tras la cifra I da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2022 ([AS **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728), [**2020** 5](https://fedlex.data.admin.ch/eli/oc/2020/3); [BBl **2014** 529](https://fedlex.data.admin.ch/eli/fga/2014/98)).
-[^art_89a-15]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 18 da zer. 2004, en vigur dapi il 1. da schan. 2005 ([AS **2004** 4635](https://fedlex.data.admin.ch/eli/oc/2004/711); [BBl **2003** 6399](https://fedlex.data.admin.ch/eli/fga/2003/1054)).
-[^art_89a-16]: Integrà tras la cifra 1 da l’agiunta da la LF dals 23 da zer. 2006 (nov numer d’assicuranza da la AVS), en vigur dapi il 1. da dec. 2007 ([AS **2007** 5259](https://fedlex.data.admin.ch/eli/oc/2007/747); [BBl **2006** 501](https://fedlex.data.admin.ch/eli/fga/2006/52)).
-[^art_89a-17]: Versiun tenor la cifra II 1 da la LF dals 19 da mars 2010 (refurma structurala da la LPP), en vigur dapi il 1. da schan. 2012 ([AS **2011** 3393](https://fedlex.data.admin.ch/eli/oc/2011/458); [BBl **2007** 5669](https://fedlex.data.admin.ch/eli/fga/2007/788)).
+[^art_89a-14]: Integrà tras la cifra I da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
+[^art_89a-15]: Integrà tras la cifra I da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2022 ([AS **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728), [**2020** 5](https://fedlex.data.admin.ch/eli/oc/2020/3); [BBl **2014** 529](https://fedlex.data.admin.ch/eli/fga/2014/98)).
+[^art_89a-16]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 18 da zer. 2004, en vigur dapi il 1. da schan. 2005 ([AS **2004** 4635](https://fedlex.data.admin.ch/eli/oc/2004/711); [BBl **2003** 6399](https://fedlex.data.admin.ch/eli/fga/2003/1054)).
+[^art_89a-17]: Integrà tras la cifra 1 da l’agiunta da la LF dals 23 da zer. 2006 (nov numer d’assicuranza da la AVS), en vigur dapi il 1. da dec. 2007 ([AS **2007** 5259](https://fedlex.data.admin.ch/eli/oc/2007/747); [BBl **2006** 501](https://fedlex.data.admin.ch/eli/fga/2006/52)).
 [^art_89a-18]: Versiun tenor la cifra II 1 da la LF dals 19 da mars 2010 (refurma structurala da la LPP), en vigur dapi il 1. da schan. 2012 ([AS **2011** 3393](https://fedlex.data.admin.ch/eli/oc/2011/458); [BBl **2007** 5669](https://fedlex.data.admin.ch/eli/fga/2007/788)).
-[^art_89a-19]: Versiun tenor la cifra II da la LF dals 20 da dec. 2006 (midada da l’instituziun da provediment), en vigur dapi il 1. da matg 2007 ([AS **2007** 1803](https://fedlex.data.admin.ch/eli/oc/2007/263); [BBl **2005** 5941](https://fedlex.data.admin.ch/eli/fga/2005/954)[5953](https://fedlex.data.admin.ch/eli/fga/2005/956)).
-[^art_89a-20]: Versiun tenor la cifra II 1 da la LF dals 19 da mars 2010 (refurma structurala da la LPP), en vigur dapi il 1. da schan. 2012 ([AS **2011** 3393](https://fedlex.data.admin.ch/eli/oc/2011/458); [BBl **2007** 5669](https://fedlex.data.admin.ch/eli/fga/2007/788)).
-[^art_89a-21]: Abolì tras la cifra II 1 da la LF dals 19 da mars 2010 (refurma structurala da la LPP), cun effect dapi il 1. da schan. 2012 ([AS **2011** 3393](https://fedlex.data.admin.ch/eli/oc/2011/458); [BBl **2007** 5669](https://fedlex.data.admin.ch/eli/fga/2007/788)).
-[^art_89a-22]: Versiun tenor la cifra II 1 da la LF dals 17 da dec. 2010 (finanziaziun da las instituziuns da provediment da corporaziuns da dretg public), en vigur dapi il 1. da schan. 2012 ([AS **2011** 3385](https://fedlex.data.admin.ch/eli/oc/2011/457); [BBl **2008** 8411](https://fedlex.data.admin.ch/eli/fga/2008/1439)).
-[^art_89a-23]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_89a-24]: Integrà tras la cifra 1 da l’agiunta da la LF dals 25 da zer. 1982 davart il provediment professiunal per vegls, survivents ed invaliditad ([AS **1983** 797](https://fedlex.data.admin.ch/eli/oc/1983/797_797_797); [BBl **1976** I 149](https://fedlex.data.admin.ch/eli/fga/1976/1_149_117_113)). Versiun tenor la cifra 1 da l’agiunta da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), cifras 6, 7, 10–12, 14 (cun excepziun da l’art. 66 al. 4), 15, 17–20 e 23 en vigur dapi il 1. d’avr. 2004, cifras 3–5, 8, 9, 13, 14 (art. 66 al. 4) e 16 en vigur dapi il 1. da schan. 2005, cifras 1, 21 e 22 en vigur dapi il 1. da schan. 2006 ([AS **2004** 1677](https://fedlex.data.admin.ch/eli/oc/2004/207); [BBl **2000** 2637](https://fedlex.data.admin.ch/eli/fga/2000/555)).
-[^art_89a-25]: Integrà tras la cifra I da la LF dals 25 da sett. 2015 (fundaziuns per il provediment dal persunal), en vigur dapi il 1. d’avr. 2016 ([AS **2016** 935](https://fedlex.data.admin.ch/eli/oc/2016/163); [BBl **2014** 6143](https://fedlex.data.admin.ch/eli/fga/2014/1295)[6649](https://fedlex.data.admin.ch/eli/fga/2014/1500)).
-[^art_89a-26]: Integrà tras la cifra I da la LF dals 25 da sett. 2015 (fundaziuns per il provediment dal persunal), en vigur dapi il 1. d’avr. 2016 ([AS **2016** 935](https://fedlex.data.admin.ch/eli/oc/2016/163); [BBl **2014** 6143](https://fedlex.data.admin.ch/eli/fga/2014/1295)[6649](https://fedlex.data.admin.ch/eli/fga/2014/1500)).
+[^art_89a-19]: Versiun tenor la cifra II 1 da la LF dals 19 da mars 2010 (refurma structurala da la LPP), en vigur dapi il 1. da schan. 2012 ([AS **2011** 3393](https://fedlex.data.admin.ch/eli/oc/2011/458); [BBl **2007** 5669](https://fedlex.data.admin.ch/eli/fga/2007/788)).
+[^art_89a-20]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 ([AS **2023** 688](https://fedlex.data.admin.ch/eli/oc/2023/688); [BBl **2020** 1](https://fedlex.data.admin.ch/eli/fga/2020/1)).
+[^art_89a-21]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 ([AS **2023** 688](https://fedlex.data.admin.ch/eli/oc/2023/688); [BBl **2020** 1](https://fedlex.data.admin.ch/eli/fga/2020/1)).
+[^art_89a-22]: Versiun tenor la cifra II 1 da la LF dals 19 da mars 2010 (refurma structurala da la LPP), en vigur dapi il 1. da schan. 2012 ([AS **2011** 3393](https://fedlex.data.admin.ch/eli/oc/2011/458); [BBl **2007** 5669](https://fedlex.data.admin.ch/eli/fga/2007/788)).
+[^art_89a-23]: Abolì tras la cifra II 1 da la LF dals 19 da mars 2010 (refurma structurala da la LPP), cun effect dapi il 1. da schan. 2012 ([AS **2011** 3393](https://fedlex.data.admin.ch/eli/oc/2011/458); [BBl **2007** 5669](https://fedlex.data.admin.ch/eli/fga/2007/788)).
+[^art_89a-24]: Versiun tenor la cifra II 1 da la LF dals 17 da dec. 2010 (finanziaziun da las instituziuns da provediment da corporaziuns da dretg public), en vigur dapi il 1. da schan. 2012 ([AS **2011** 3385](https://fedlex.data.admin.ch/eli/oc/2011/457); [BBl **2008** 8411](https://fedlex.data.admin.ch/eli/fga/2008/1439)).
+[^art_89a-25]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 ([AS **2023** 688](https://fedlex.data.admin.ch/eli/oc/2023/688); [BBl **2020** 1](https://fedlex.data.admin.ch/eli/fga/2020/1)).
+[^art_89a-26]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_89a-27]: Integrà tras la cifra 1 da l’agiunta da la LF dals 25 da zer. 1982 davart il provediment professiunal per vegls, survivents ed invaliditad ([AS **1983** 797](https://fedlex.data.admin.ch/eli/oc/1983/797_797_797); [BBl **1976** I 149](https://fedlex.data.admin.ch/eli/fga/1976/1_149_117_113)). Versiun tenor la cifra 1 da l’agiunta da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), cifras 6, 7, 10–12, 14 (cun excepziun da l’art. 66 al. 4), 15, 17–20 e 23 en vigur dapi il 1. d’avr. 2004, cifras 3–5, 8, 9, 13, 14 (art. 66 al. 4) e 16 en vigur dapi il 1. da schan. 2005, cifras 1, 21 e 22 en vigur dapi il 1. da schan. 2006 ([AS **2004** 1677](https://fedlex.data.admin.ch/eli/oc/2004/207); [BBl **2000** 2637](https://fedlex.data.admin.ch/eli/fga/2000/555)).
+[^art_89a-28]: Integrà tras la cifra I da la LF dals 25 da sett. 2015 (fundaziuns per il provediment dal persunal), en vigur dapi il 1. d’avr. 2016 ([AS **2016** 935](https://fedlex.data.admin.ch/eli/oc/2016/163); [BBl **2014** 6143](https://fedlex.data.admin.ch/eli/fga/2014/1295)[6649](https://fedlex.data.admin.ch/eli/fga/2014/1500)).
+[^art_89a-29]: Integrà tras la cifra I da la LF dals 25 da sett. 2015 (fundaziuns per il provediment dal persunal), en vigur dapi il 1. d’avr. 2016 ([AS **2016** 935](https://fedlex.data.admin.ch/eli/oc/2016/163); [BBl **2014** 6143](https://fedlex.data.admin.ch/eli/fga/2014/1295)[6649](https://fedlex.data.admin.ch/eli/fga/2014/1500)).
 
 ### Segund titel<sup>bis</sup>:[^segund_titelbis_las_facultads_collectada-1][^segund_titelbis_las_facultads_collectada-2] Las facultads collectadas
 
@@ -1894,14 +1917,18 @@ Las pretensiuns dal provediment professiunal ch’èn vegnidas acquistadas duran
 
 <sup>3</sup> Las prestaziuns d’extrada ch’èn da parter vegnan calculadas tenor ils artitgels 15–17 e 22*a* u 22*b* da la Lescha dals 17 da december 1993[^art_123-2] davart la libra circulaziun.
 
+**<br>**
+
 [^art_123-1]: Versiun tenor la cifra I da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
 [^art_123-2]: [SR **831.42**](https://fedlex.data.admin.ch/eli/cc/1994/2386_2386_2386)
 
-###### III. Cumpensaziun en cas da rentas d’invaliditad avant la vegliadetgna reglamentarica da renta
+###### III. Cumpensaziun en cas da rentas d’invaliditad avant la vegliadetgna da referenza reglamentara[^iii_cumpensaziun_en_cas_da_rentas_d_inva-1]
+
+[^iii_cumpensaziun_en_cas_da_rentas_d_inva-1]: Expressiun tenor la cifra 1 da l’agiunta da la LF dals 17 da dec. 2021 (AVS 21), en vigur dapi il 1. da schan. 2024 ([AS **2023** 92](https://fedlex.data.admin.ch/eli/oc/2023/92); [BBl **2019** 6305](https://fedlex.data.admin.ch/eli/fga/2019/2267)). Questa midada è vegnida fatga en las disposiziuns numnadas en la AS.
 
 ###### Art. 124[^art_124-1]
 
-<sup>1</sup> Sch’in consort retira il mument da l’introducziun da la procedura da divorzi ina renta d’invaliditad avant la vegliadetgna reglamentarica da renta, vala la summa ch’el survegniss tenor l’artitgel 2 alinea 1<sup>ter</sup> da la Lescha dals 17 da december 1993[^art_124-2] davart la libra circulaziun suenter l’aboliziun da la renta d’invaliditad, sco prestaziun d’extrada.
+<sup>1</sup> Sch’in consort retira il mument da l’introducziun da la procedura da divorzi ina renta d’invaliditad avant la vegliadetgna da referenza reglamentara, vala sco prestaziun d’extrada la summa ch’el survegniss tenor l’artitgel 2 alinea 1<sup>ter</sup> da la Lescha dals 17 da december 1993[^art_124-2] davart la libra circulaziun suenter l’aboliziun da la renta d’invaliditad.
 
 <sup>2</sup> Las disposiziuns davart la cumpensaziun en cas da prestaziuns d’extrada valan tenor il senn.
 
@@ -1910,11 +1937,11 @@ Las pretensiuns dal provediment professiunal ch’èn vegnidas acquistadas duran
 [^art_124-1]: Versiun tenor la cifra I da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
 [^art_124-2]: [SR **831.42**](https://fedlex.data.admin.ch/eli/cc/1994/2386_2386_2386)
 
-###### IV. Cumpensaziun en cas da rentas d’invaliditad suenter la vegliadetgna reglamentarica da renta ed en cas da rentas da vegliadetgna
+###### IV. Cumpensaziun en cas da rentas d’invaliditad suenter la vegliadetgna da referenza reglamentara ed en cas da rentas da vegliadetgna
 
 ###### Art. 124*a*[^art_124a-1]
 
-<sup>1</sup> Sch’in consort retira il mument da l’introducziun da la procedura da divorzi ina renta d’invaliditad suenter la vegliadetgna reglamentarica da renta u ina renta da vegliadetgna, decida la dretgira tenor appreziar davart la partiziun da la renta. En quest connex resguarda ella en spezial la durada da la lètg ed ils basegns da provediment da tuts dus consorts.
+<sup>1</sup> Sch’in consort retira il mument da l’introducziun da la procedura da divorzi ina renta d’invaliditad suenter la vegliadetgna da referenza reglamentara u ina renta da vegliadetgna, decida la dretgira tenor appreziar davart la partiziun da la renta. En quest connex resguarda ella en spezial la durada da la lètg ed ils basegns da provediment da tuts dus consorts.
 
 <sup>2</sup> La part da la renta che vegn attribuida al consort creditur vegn convertida en ina renta per vita duranta. Quella al vegn pajada da l’instituziun da provediment dal consort debitur u transferida en ses provediment.
 
@@ -4264,7 +4291,7 @@ Mintga consort ha da gidar e da represchentar l’auter en moda adequata tar l�
 
 ###### Art. 306[^art_306-1]
 
-<sup>1</sup> Sch’els èn abels da giuditgar, pon uffants sut tgira genituriala agir – cun il consentiment dals geniturs – per la cuminanza famigliara; en quest cas n’obligheschan els betg sasezs, mabain ils geniturs.[^art_306-2]<sup><br></sup>
+<sup>1</sup> Sch’els èn abels da giuditgar, pon uffants sut tgira genituriala agir – cun il consentiment dals geniturs – per la cuminanza famigliara; en quest cas n’obligheschan els betg sasezs, mabain ils geniturs.[^art_306-2]
 
 <sup>2</sup> Sch’ils geniturs èn impedids d’agir u sch’els han en in affar interess che s’opponan a quels da l’uffant, nominescha l’autoritad per la protecziun d’uffants in procuratur u regla sezza quest affar.[^art_306-3]
 
@@ -4335,7 +4362,7 @@ Mintga consort ha da gidar e da represchentar l’auter en moda adequata tar l�
 <sup>1</sup> Sche autras mesiras per la protecziun dals uffants n’han gì nagin success u sch’ellas paran dad esser insuffizientas da bel principi, retira l’autoritad per la protecziun d’uffants la tgira genituriala:[^art_311-2]
 
 - 1.[^art_311-3] sch’ils geniturs n’èn betg en cas d’exequir la tgira genituriala pervia da mancanza d’experientscha, pervia da malsogna, pervia da mendas, pervia d’absenza, pervia da violenza u pervia da motivs sumegliants;
-- 2. sch’ils geniturs n’èn betg s’occupads seriusamain da l’uffant u han violà malamain lur obligaziuns vers l’uffant.<sup><br></sup>
+- 2. sch’ils geniturs n’èn betg s’occupads seriusamain da l’uffant u han violà malamain lur obligaziuns vers l’uffant.
 
 <sup>2</sup> Sche tuts dus geniturs vegnan privads da la tgira genituriala, survegnan ils uffants in avugà.
 
@@ -4416,7 +4443,7 @@ L’autoritad per la protecziun d’uffants retira la tgira genituriala:[^art_31
 
 <sup>1</sup> Sche l’uffant sto vegnir plazzà en in institut serrà u en ina clinica psichiatrica, èn applitgablas las disposiziuns da la protecziun da creschids davart il plazzament per motivs da provediment tenor il senn.
 
-<sup>2</sup> Sche l’uffant è abel da giuditgar, po el appellar sez a la dretgira.**<br>**
+<sup>2</sup> Sche l’uffant è abel da giuditgar, po el appellar sez a la dretgira.
 
 [^art_314b-1]: Integrà tras la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 ([AS **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [BBl **2006** 7001](https://fedlex.data.admin.ch/eli/fga/2006/899)).
 
@@ -4451,7 +4478,7 @@ L’autoritad per la protecziun d’uffants retira la tgira genituriala:[^art_31
 
 ###### Art. 314*e*[^art_314e-1]
 
-<sup>1</sup> Las persunas participadas a la procedura e terzas persunas èn obligadas da cooperar tar l’examinaziun dals fatgs. L’autoritad per la protecziun d’uffants prenda las mesiras ch’èn necessarias per proteger ils interess degns da vegnir protegids. Sche necessari ordinescha ella la realisaziun obligatorica da l’obligaziun da cooperar.<br>
+<sup>1</sup> Las persunas participadas a la procedura e terzas persunas èn obligadas da cooperar tar l’examinaziun dals fatgs. L’autoritad per la protecziun d’uffants prenda las mesiras ch’èn necessarias per proteger ils interess degns da vegnir protegids. Sche necessari ordinescha ella la realisaziun obligatorica da l’obligaziun da cooperar.
 
 <sup>2</sup> Las persunas ch’èn suttamessas al secret professiunal tenor il Cudesch penal svizzer[^art_314e-2] han il dretg da cooperar, senza ch’ellas stoppian l’emprim sa laschar liberar dal secret professiunal. Questa disposiziun na vala betg per las persunas auxiliaras ch’èn suttamessas al secret professiunal tenor il Cudesch penal svizzer.
 
@@ -5337,7 +5364,9 @@ Sche l’installaziun d’ina curatella para dad esser evidentamain sproporziuna
 
 <sup>3</sup> Senza restrenscher l’abilitad d’agir da la persuna pertutgada, la po l’autoritad per la protecziun da creschids privar da l’access a singulas valurs da facultad.
 
-<sup>4</sup> Sche l’autoritad per la protecziun da creschids scumonda a la persuna pertutgada da disponer d’in bain immobigliar, lascha ella inscriver quai en il register funsil.
+<sup>4</sup> …[^art_395-1]
+
+[^art_395-1]: Abolì tras la cifra I da la LF dals 16 da dec. 2016 (communicaziun da mesiras da la protecziun da creschids), cun effect dapi il 1. da schan. 2024 ([AS **2023** 84](https://fedlex.data.admin.ch/eli/oc/2023/84); [BBl **2016** 5161](https://fedlex.data.admin.ch/eli/fga/2016/1115), [5175](https://fedlex.data.admin.ch/eli/fga/2016/1117)).
 
 ###### C. Curatella participativa
 
@@ -5918,12 +5947,34 @@ L’autoritad per la protecziun da creschids ordinescha sche necessari la repres
 
 ###### J. Obligaziun d’annunzia
 
-###### Art. 449*c*
+###### Art. 449*c*[^art_449c-1]
 
-L’autoritad per la protecziun da creschids annunzia a l’uffizi dal stadi civil:
+<sup>1</sup> Sche l’autoritad per la protecziun da creschids ordinescha, mida u abolescha mesiras, communitgescha ella immediatamain sia decisiun, uschespert che tala è executabla, a las suandantas autoritads:
 
-- 1. sch’ella metta ina persuna sut curatella cumplessiva pervia da sia inabilitad permanenta da giuditgar;
-- 2. sch’in mandat preventiv entra en vigur per ina persuna ch’è permanentamain inabla da giuditgar.
+  a l’uffizi dal stadi civil, sche:
+  - a. ella ha mess ina persuna sut curatella cumplessiva,
+  - b. ella ha ordinà ina mesira che premetta il consentiment dal represchentant legal tenor l’artitgel 260 alinea 2, u
+  - c. in mandat preventiv è entrà en vigur per ina persuna ch’è permanentamain inabla da giuditgar;
+- 1.
+  a la vischnanca da domicil, sche:
+  - a. ella ha mess ina persuna sut curatella, u
+  - b. in mandat preventiv è entrà en vigur per ina persuna ch’è permanentamain inabla da giuditgar;
+- 2.
+  a l’uffizi da scussiun dal domicil da la persuna pertutgada, sche:
+  - a. ella ha constituì per ina persuna minorenna in’avugadia u ina curatella tenor l’artitgel 325,
+  - b. ella ha constituì per ina persuna maiorenna ina curatella che cumpiglia cumpetenzas d’administrar la facultad ubain che retira u restrenscha l’abilitad d’agir, u
+  - c. in mandat preventiv è entrà en vigur per ina persuna ch’è permanentamain inabla da giuditgar;
+- 3.
+  a l’autoritad emittenta tenor la Lescha dals 22 da zercladur 2001[^art_449c-2] davart ils documents d’identitad, sche:
+  - a. ella ha constituì per ina persuna minorenna in’avugadia u ha restrenschì la tgira genituriala en connex cun la dumonda d’emetter in document d’identitad, u
+  - b. ella ha constituì per ina persuna maiorenna ina curatella che restrenscha l’abilitad d’agir en connex cun la dumonda d’emetter in document d’identitad;
+- 4.
+- 5. a l’uffizi dal register funsil, sco annunzia per ina menziun, sch’ella ha constituì per ina persuna ina curatella che restrenscha u retira l’abilitad da disponer d’in bain immobigliar.
+
+<sup>2</sup> En cas che l’autoritad per la protecziun da creschids cumpetenta vegn midada, è cumpetenta la nova autoritad per las communicaziuns respectivas.
+
+[^art_449c-1]: Versiun tenor la cifra I da la LF dals 16 da dec. 2016 (communicaziun da mesiras da la protecziun da creschids), cun effect dapi il 1. da schan. 2024 ([AS **2023** 84](https://fedlex.data.admin.ch/eli/oc/2023/84); [BBl **2016** 5161](https://fedlex.data.admin.ch/eli/fga/2016/1115), [5175](https://fedlex.data.admin.ch/eli/fga/2016/1117)).
+[^art_449c-2]: [SR **143.1**](https://fedlex.data.admin.ch/eli/cc/2002/441)
 
 ###### Segund sutchapitel: Davant l’instanza giudiziala da recurs
 
@@ -6015,7 +6066,9 @@ Dal rest èn applitgablas las disposiziuns dal Cudesch da procedura civila tenor
 
 <sup>1</sup> L’autoritad per la protecziun da creschids è obligada da mantegnair discreziun, nun che quai cuntrafetschia ad interess predominants.
 
-<sup>2</sup> Tgi che cumprova in interess, po pretender da l’autoritad per la protecziun da creschids infurmaziuns davart l’existenza e davart l’effect d’ina mesira da la protecziun da creschids.
+<sup>2</sup> Tgi che cumprova in interess, po pretender da l’autoritad per la protecziun da creschids infurmaziuns davart l’existenza e davart l’effect d’ina mesira da la protecziun da creschids. Il Cussegl federal procura che las infurmaziuns respectivas vegnian dadas da maniera simpla, svelt ed unitara. Per quest intent decretescha el in’ordinaziun.[^art_451-1]
+
+[^art_451-1]: Integrà la segunda e terza frasa tras la cifra I da la LF dals 16 da dec. 2016 (communicaziun da mesiras da la protecziun da creschids), cun effect dapi il 1. da schan. 2024 ([AS **2023** 84](https://fedlex.data.admin.ch/eli/oc/2023/84); [BBl **2016** 5161](https://fedlex.data.admin.ch/eli/fga/2016/1115), [5175](https://fedlex.data.admin.ch/eli/fga/2016/1117)).
 
 ###### B. Effect da las mesiras envers terzas persunas
 
@@ -8929,7 +8982,7 @@ Ils proprietaris da stabiliments da provediment cun aua da baiver pon far exprop
 
 <sup>3</sup> Dal rest po mintga proprietari en condomini pretender ch’i vegnia fatg in reglament davart l’administraziun e davart il diever e che quel vegnia inscrit en il register funsil; quel dovra per esser valaivel l’approvaziun da la maioritad dals proprietaris en condomini che ston a medem temp disponer da dapli che la mesadad da las parts; questa maioritad po er midar quest reglament, er sch’el è vegnì stabilì en l’act da constituziun.
 
-<sup>4</sup> Ina midada da la repartiziun reglamentarica dals dretgs exclusivs d’utilisaziun dovra ultra da quai il consentiment dals proprietaris en condomini pertutgads directamain.[^art_712g-1]
+<sup>4</sup> Ina midada da la repartiziun reglamentara dals dretgs exclusivs d’utilisaziun dovra ultra da quai il consentiment dals proprietaris en condomini pertutgads directamain.[^art_712g-1]
 
 [^art_712g-1]: Integrà tras la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 ([AS **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [BBl **2007** 5283](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
@@ -12045,7 +12098,7 @@ Per process da divorzi ch’èn pendents tar l’entrada en vigur da la midada d
 
 ###### Art. 7*e*[^art_7e-1]
 
-<sup>1</sup> Sche la dretgira ha – en cas d’in divorzi tenor il dretg vegl – concedì al consort creditur suenter l’entrada d’in cas da provediment ina indemnisaziun en furma d’ina renta che scada pir cun la mort dal consort debitur u creditur, po il consort creditur pretender entaifer 1 onn suenter l’entrada en vigur da la midada dals 19 da zercladur 2015 davant dretgira ch’el survegnia empè da quai ina renta per vita duranta tenor l’artitgel 124*a*, sch’il consort debitur retira ina renta d’invaliditad suenter la vegliadetgna reglamentarica da renta u ina renta da vegliadetgna.
+<sup>1</sup> Sche la dretgira ha – en cas d’in divorzi tenor il dretg vegl – concedì al consort creditur suenter l’entrada d’in cas da provediment ina indemnisaziun en furma d’ina renta che scada pir cun la mort dal consort debitur u creditur, po il consort creditur pretender entaifer 1 onn suenter l’entrada en vigur da la midada dals 19 da zercladur 2015 davant dretgira ch’el survegnia empè da quai ina renta per vita duranta tenor l’artitgel 124*a*, sch’il consort debitur retira ina renta d’invaliditad suenter la vegliadetgna reglamentara da renta u ina renta da vegliadetgna.
 
 <sup>2</sup> En cas da decisiuns estras sa drizza la cumpetenza tenor l’artitgel 64 da la Lescha federala dals 18 da december 1987[^art_7e-2] davart il dretg internaziunal privat.
 

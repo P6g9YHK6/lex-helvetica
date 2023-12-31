@@ -3,8 +3,8 @@ sr: "210"
 title: "Codice civile svizzero del 10 dicembre 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20230901/it"
-version_date: "2023-09-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20240101/it"
+version_date: "2024-01-01"
 type: "Legge federale"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -13,7 +13,7 @@ source_format: "xml"
 
 # Codice civile svizzero
 
-del 10 dicembre 1907 (Stato 1° settembre 2023)
+del 10 dicembre 1907 (Stato 1° gennaio 2024)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -58,7 +58,7 @@ decreta:
 
 ##### Art. 4
 
-<sup>1</sup> Il giudice è tenuto a decidere secondo il diritto e l’equità quando la legge si rimette al suo prudente criterio o fa dipendere la decisione dall’apprezzamento delle circostanze, o da motivi gravi.
+Il giudice è tenuto a decidere secondo il diritto e l’equità quando la legge si rimette al suo prudente criterio o fa dipendere la decisione dall’apprezzamento delle circostanze, o da motivi gravi.
 
 ### C. Rapporti col diritto cantonale
 
@@ -415,7 +415,7 @@ Il domicilio dei maggiorenni sotto curatela generale è nella sede dell’autori
 
 <sup>1</sup> Il testo della risposta deve limitarsi concisamente all’oggetto dell’esposizione di fatti contestata.
 
-<sup>2</sup> La risposta può essere rifiutata se è manifestamente inesatta o contraria alla legge o ai buoni costumi.
+<sup>2</sup> La risposta può essere rifiutata se è manifestamente inesatta o contraria alla legge o ai buoni costumi.<br>
 
 [^art_28h-1]: Introdotto dal n. I della LF del 16 dic. 1983, in vigore dal 1° lug. 1985 ([RU **1984** 778](https://fedlex.data.admin.ch/eli/oc/1984/778_778_778); [FF **1982** II 628](https://fedlex.data.admin.ch/eli/fga/1982/2_636_661_628)).
 
@@ -449,7 +449,7 @@ Il domicilio dei maggiorenni sotto curatela generale è nella sede dell’autori
 
 <sup>2</sup> …[^art_28l-2]
 
-<sup>3</sup> e <sup>4</sup> ...[^art_28l-3]
+<sup>3</sup> e <sup>4</sup> ...[^art_28l-3]<br>
 
 [^art_28l-1]: Introdotto dal n. I della LF del 16 dic. 1983, in vigore dal 1° lug. 1985 ([RU **1984** 778](https://fedlex.data.admin.ch/eli/oc/1984/778_778_778); [FF **1982** II 628](https://fedlex.data.admin.ch/eli/fga/1982/2_636_661_628)).
 [^art_28l-2]: Abrogato dall’all. n. 2 della L del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 ([RU **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); FF **1999** 2427).
@@ -776,7 +776,7 @@ Le autorità dello stato civile rettificano d’ufficio errori che dipendono da 
 
 <sup>1</sup> Il Consiglio federale emana le disposizioni d’esecuzione.
 
-<sup>2</sup> Esso disciplina in particolare
+<sup>2</sup> Esso disciplina in particolare:
 
 - 1. i registri da tenere e i dati da registrare;
 - 2. l’utilizzazione del numero AVS[^art_48-1] conformemente all’articolo 50*c* della legge federale del 20 dicembre 1946[^art_48-2] sull’assicurazione per la vecchiaia e per i superstiti (LAVS) ai fini dello scambio elettronico di dati tra i registri ufficiali di per-sone;
@@ -920,7 +920,7 @@ La procedura di liquidazione del patrimonio di una persona giuridica avviene con
 
 <sup>2ter</sup> Può esonerare le associazioni di cui al capoverso 2 numero 3 dall’obbligo di iscrizione segnatamente se, in base all’importo, alla provenienza, alla destinazione o all’impiego previsto dei fondi raccolti o distribuiti, esse presentano un rischio esiguo di essere sfruttate per scopi di riciclaggio di denaro o di finanziamento del terrorismo.[^art_61-4]
 
-<sup>3</sup> ...[^art_61-5]
+<sup>3</sup> ...[^art_61-5]**<br>**
 
 [^art_61-1]: Introdotto dall’all. 1 n. 1 della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 ([RU **2021** 656](https://fedlex.data.admin.ch/eli/oc/2021/656); [**2022** 551](https://fedlex.data.admin.ch/eli/oc/2022/551); [FF **2019** 4539](https://fedlex.data.admin.ch/eli/fga/2019/1932)).
 [^art_61-2]: Nuovo testo giusta l’all. n. 1 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
@@ -1238,7 +1238,7 @@ L’ufficio di revisione trasmette all’autorità di vigilanza una copia della 
 - 1. assegnare alla fondazione un termine per ripristinare la situazione legale; o
 - 2. nominare l’organo mancante o un commissario.
 
-<sup>2</sup> Se non è possibile organizzare la fondazione conformemente al suo fine, l’autorità di vigilanza ne devolve il patrimonio a un’altra fondazione avente uno scopo quanto possibile affine.
+<sup>2</sup> Se non è possibile organizzare la fondazione conformemente al suo fine, l’autorità di vigilanza ne devolve il patrimonio a un’altra fondazione avente uno scopo quanto possibile affine.<sup><br></sup>
 
 <sup>3</sup> La fondazione si assume le spese di queste misure. L’autorità di vigilanza può obbligarla a versare un anticipo alle persone nominate.
 
@@ -1257,7 +1257,10 @@ L’ufficio di revisione trasmette all’autorità di vigilanza una copia della 
 
 <sup>2</sup> L’autorità di vigilanza provvede affinché i beni siano impiegati conformemente al fine della fondazione.
 
+<sup>3</sup> Se hanno un interesse ad accertare che la fondazione sia amministrata conformemente alla legge e all’atto di fondazione, i beneficiari e i creditori della fondazione, il fondatore, gli autori di conferimenti aggiuntivi, nonché i membri attuali e gli ex membri del consiglio di fondazione possono contestare gli atti e le omissioni degli organi della fondazione dinanzi all’autorità di vigilanza.[^art_84-2]
+
 [^art_84-1]: Introdotto dal n. I della LF dell’8 ott. 2004 (Diritto delle fondazioni), in vigore dal 1° gen. 2006 ([RU **2005** 4545](https://fedlex.data.admin.ch/eli/oc/2005/591); [FF **2003** 7053](https://fedlex.data.admin.ch/eli/fga/2003/1402)[7093](https://fedlex.data.admin.ch/eli/fga/2003/1404)).
+[^art_84-2]: Introdotto dal n. I della LF del 17 dic. 2021 (Rafforzare l’attrattiva della Svizzera per le fondazioni), in vigore dal 1° gen. 2024 ([RU **2022** 452](https://fedlex.data.admin.ch/eli/oc/2022/452); [FF **2021** 485](https://fedlex.data.admin.ch/eli/fga/2021/485), [1169](https://fedlex.data.admin.ch/eli/fga/2021/1169)).
 
 ##### C<sup>bis</sup>. Rischio di insolvenza ed eccedenza di debiti
 
@@ -1271,7 +1274,7 @@ L’ufficio di revisione trasmette all’autorità di vigilanza una copia della 
 
 <sup>4</sup> Le disposizioni del diritto della società anonima sull’accertamento dell’eccedenza di debiti nonché sulla rivalutazione di fondi e partecipazioni sono applicabili per analogia.
 
-[^art_84a-1]: Introdotto dal n. I della LF dell’8 ott. 2004 (Diritto delle fondazioni ([RU **2005** 4545](https://fedlex.data.admin.ch/eli/oc/2005/591); [FF **2003** 7053](https://fedlex.data.admin.ch/eli/fga/2003/1402)[7093](https://fedlex.data.admin.ch/eli/fga/2003/1404)). Nuovo testo giusta l’all. n. 1 della LF del 19 giu 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746), [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_84a-1]: Introdotto dal n. I della LF dell’8 ott. 2004 (Diritto delle fondazioni ([RU **2005** 4545](https://fedlex.data.admin.ch/eli/oc/2005/591); [FF **2003** 7053](https://fedlex.data.admin.ch/eli/fga/2003/1402), [7093](https://fedlex.data.admin.ch/eli/fga/2003/1404)). Nuovo testo giusta l’all. n. 1 della LF del 19 giu 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746), [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ##### C<sup>ter</sup>. Pubblicità delle retribuzioni
 
@@ -1284,7 +1287,9 @@ Ogni anno l’organo superiore della fondazione comunica separatamente all’aut
 
 ##### D. Modificazione
 
-###### I. Dell’organizzazione
+###### I. Dell’organizzazione su proposta dell’autorità di vigilanza[^i_dell_organizzazione_su_proposta_dell_a-1]
+
+[^i_dell_organizzazione_su_proposta_dell_a-1]: Nuovo testo giusta il n. I della LF del 17 dic. 2021 (Rafforzare l’attrattiva della Svizzera per le fondazioni), in vigore dal 1° gen. 2024 ([RU **2022** 452](https://fedlex.data.admin.ch/eli/oc/2022/452); [FF **2021** 485](https://fedlex.data.admin.ch/eli/fga/2021/485), [1169](https://fedlex.data.admin.ch/eli/fga/2021/1169)).
 
 ###### Art. 85[^art_85-1]
 
@@ -1292,11 +1297,9 @@ L’autorità federale o cantonale competente può, su proposta dell’autorità
 
 [^art_85-1]: Nuovo testo giusta il n. I della LF dell’8 ott. 2004 (diritto delle fondazioni), in vigore dal 1° gen. 2006 ([RU **2005** 4545](https://fedlex.data.admin.ch/eli/oc/2005/591); [FF **2003** 7053](https://fedlex.data.admin.ch/eli/fga/2003/1402)[7093](https://fedlex.data.admin.ch/eli/fga/2003/1404)).
 
-###### II. Del fine
+###### II. Del fine su proposta dell’autorità di vigilanza o dell’organo superiore della fondazione[^ii_del_fine_su_proposta_dell_autorità_di-1]
 
-###### 1. Su proposta dell’autorità di vigilanza o dell’organo superiore della fondazione[^1_su_proposta_dell_autorità_di_vigilanza-1]
-
-[^1_su_proposta_dell_autorità_di_vigilanza-1]: Nuovo testo giusta il n. I della LF dell’8 ott. 2004 (diritto delle fondazioni), in vigore dal 1° gen. 2006 ([RU **2005** 4545](https://fedlex.data.admin.ch/eli/oc/2005/591); [FF **2003** 7053](https://fedlex.data.admin.ch/eli/fga/2003/1402)[7093](https://fedlex.data.admin.ch/eli/fga/2003/1404)).
+[^ii_del_fine_su_proposta_dell_autorità_di-1]: Nuovo testo giusta il n. I della LF del 17 dic. 2021 (Rafforzare l’attrattiva della Svizzera per le fondazioni), in vigore dal 1° gen. 2024 ([RU **2022** 452](https://fedlex.data.admin.ch/eli/oc/2022/452); [FF **2021** 485](https://fedlex.data.admin.ch/eli/fga/2021/485), [1169](https://fedlex.data.admin.ch/eli/fga/2021/1169)).
 
 ###### Art. 86
 
@@ -1306,30 +1309,44 @@ L’autorità federale o cantonale competente può, su proposta dell’autorità
 
 [^art_86-1]: Nuovo testo giusta il n. I della LF dell’8 ott. 2004 (diritto delle fondazioni), in vigore dal 1° gen. 2006 ([RU **2005** 4545](https://fedlex.data.admin.ch/eli/oc/2005/591); [FF **2003** 7053](https://fedlex.data.admin.ch/eli/fga/2003/1402)[7093](https://fedlex.data.admin.ch/eli/fga/2003/1404)).
 
-###### 2. Su richiesta del fondatore o in virtù di una sua disposizione a causa di morte
+###### III. Del fine o dell’organizzazione in virtù di una riserva del fondatore[^iii_del_fine_o_dell_organizzazione_in_vi-1]
+
+[^iii_del_fine_o_dell_organizzazione_in_vi-1]: Nuovo testo giusta il n. I della LF del 17 dic. 2021 (Rafforzare l’attrattiva della Svizzera per le fondazioni), in vigore dal 1° gen. 2024 ([RU **2022** 452](https://fedlex.data.admin.ch/eli/oc/2022/452); [FF **2021** 485](https://fedlex.data.admin.ch/eli/fga/2021/485), [1169](https://fedlex.data.admin.ch/eli/fga/2021/1169)).
 
 ###### Art. 86*a*[^art_86a-1]
 
-<sup>1</sup> L’autorità federale o cantonale competente modifica il fine della fondazione su richiesta del fondatore o in virtù di una sua disposizione a causa di morte se tale possibilità è stata prevista nell’atto di fondazione e sono trascorsi almeno dieci anni dalla costituzione della fondazione o dall’ultima modifica chiesta dal fondatore.
+<sup>1</sup> L’autorità federale o cantonale competente modifica il fine o l’organizzazione della fondazione su richiesta del fondatore o in virtù di una sua disposizione a causa di morte se tale possibilità è stata prevista nell’atto di fondazione e sono trascorsi almeno dieci anni dalla costituzione della fondazione o dall’ultima modifica del fine o dell’organizzazione chiesta dal fondatore. I termini decorrono in modo indipendente gli uni dagli altri.[^art_86a-2]
 
-<sup>2</sup> Se la fondazione persegue uno scopo pubblico o di utilità pubblica secondo l’articolo 56 lettera g della legge federale del 14 dicembre 1990[^art_86a-2] sull’imposta federale diretta, anche il nuovo fine dev’essere pubblico o di utilità pubblica.
+<sup>2</sup> Se la fondazione persegue uno scopo pubblico o di utilità pubblica secondo l’articolo 56 lettera g della legge federale del 14 dicembre 1990[^art_86a-3] sull’imposta federale diretta, anche il nuovo fine dev’essere pubblico o di utilità pubblica.
 
-<sup>3</sup> Il diritto di esigere la modifica del fine non si può cedere e non si trasmette per successione. Se il fondatore è una persona giuridica, esso si estingue al più tardi dopo venti anni dalla costituzione della fondazione.
+<sup>3</sup> Il diritto di esigere la modifica del fine o dell’organizzazione non si può cedere e non si trasmette per successione.[^art_86a-4] Se il fondatore è una persona giuridica, esso si estingue al più tardi dopo venti anni dalla costituzione della fondazione.
 
-<sup>4</sup> Se la fondazione è stata costituita da più persone, esse possono chiedere la modifica del fine soltanto congiuntamente.
+<sup>4</sup> Se la fondazione è costituita da più persone, esse possono chiedere la modifica del fine o dell’organizzazione soltanto congiuntamente.[^art_86a-5]
 
-<sup>5</sup> L’autorità che procede alla pubblicazione della disposizione a causa di morte comunica all’autorità di vigilanza competente la prevista modifica del fine della fondazione.
+<sup>5</sup> L’autorità che procede alla pubblicazione della disposizione a causa di morte comunica all’autorità di vigilanza competente la prevista modifica del fine o dell’organizzazione della fondazione.[^art_86a-6]
 
 [^art_86a-1]: Introdotto dal n. I della LF dell’8 ott. 2004 (diritto delle fondazioni), in vigore dal 1° gen. 2006 ([RU **2005** 4545](https://fedlex.data.admin.ch/eli/oc/2005/591); [FF **2003** 7053](https://fedlex.data.admin.ch/eli/fga/2003/1402)[7093](https://fedlex.data.admin.ch/eli/fga/2003/1404)).
-[^art_86a-2]: [RS **642.11**](https://fedlex.data.admin.ch/eli/cc/1991/1184_1184_1184)
+[^art_86a-2]: Nuovo testo giusta il n. I della LF del 17 dic. 2021 (Rafforzare l’attrattiva della Svizzera per le fondazioni), in vigore dal 1° gen. 2024 ([RU **2022** 452](https://fedlex.data.admin.ch/eli/oc/2022/452); [FF **2021** 485](https://fedlex.data.admin.ch/eli/fga/2021/485), [1169](https://fedlex.data.admin.ch/eli/fga/2021/1169)).
+[^art_86a-3]: [RS **642.11**](https://fedlex.data.admin.ch/eli/cc/1991/1184_1184_1184)
+[^art_86a-4]: Nuovo testo giusta il n. I della LF del 17 dic. 2021 (Rafforzare l’attrattiva della Svizzera per le fondazioni), in vigore dal 1° gen. 2024 ([RU **2022** 452](https://fedlex.data.admin.ch/eli/oc/2022/452); [FF **2021** 485](https://fedlex.data.admin.ch/eli/fga/2021/485), [1169](https://fedlex.data.admin.ch/eli/fga/2021/1169)).
+[^art_86a-5]: Nuovo testo giusta il n. I della LF del 17 dic. 2021 (Rafforzare l’attrattiva della Svizzera per le fondazioni), in vigore dal 1° gen. 2024 ([RU **2022** 452](https://fedlex.data.admin.ch/eli/oc/2022/452); [FF **2021** 485](https://fedlex.data.admin.ch/eli/fga/2021/485), [1169](https://fedlex.data.admin.ch/eli/fga/2021/1169)).
+[^art_86a-6]: Nuovo testo giusta il n. I della LF del 17 dic. 2021 (Rafforzare l’attrattiva della Svizzera per le fondazioni), in vigore dal 1° gen. 2024 ([RU **2022** 452](https://fedlex.data.admin.ch/eli/oc/2022/452); [FF **2021** 485](https://fedlex.data.admin.ch/eli/fga/2021/485), [1169](https://fedlex.data.admin.ch/eli/fga/2021/1169)).
 
-###### III. Modifiche accessorie dell’atto di fondazione
+###### IV. Modifiche accessorie dell’atto di fondazione
 
 ###### Art. 86*b*[^art_86b-1]
 
-L’autorità di vigilanza può, sentito l’organo superiore della fondazione, apportare modifiche accessorie all’atto di fondazione, sempreché esse siano richieste da motivi oggettivamente fondati e non pregiudichino i diritti di terzi.
+L’autorità di vigilanza può, sentito l’organo superiore della fondazione, apportare modifiche accessorie all’atto di fondazione, sempreché esse appaiano giustificate da motivi oggettivi e non pregiudichino i diritti di terzi.
 
-[^art_86b-1]: Introdotto dal n. I della LF dell’8 ott. 2004 (Diritto delle fondazioni), in vigore dal 1° gen. 2006 ([RU **2005** 4545](https://fedlex.data.admin.ch/eli/oc/2005/591); [FF **2003** 7053](https://fedlex.data.admin.ch/eli/fga/2003/1402)[7093](https://fedlex.data.admin.ch/eli/fga/2003/1404)).
+[^art_86b-1]: Introdotto dal n. I della LF dell’8 ott. 2004 (Diritto delle fondazioni) ([RU **2005** 4545](https://fedlex.data.admin.ch/eli/oc/2005/591); [FF **2003** 7053](https://fedlex.data.admin.ch/eli/fga/2003/1402)[7093](https://fedlex.data.admin.ch/eli/fga/2003/1404)). Nuovo testo giusta il n. I della LF del 17 dic. 2021 (Rafforzare l’attrattiva della Svizzera per le fondazioni), in vigore dal 1° gen. 2024 ([RU **2022** 452](https://fedlex.data.admin.ch/eli/oc/2022/452); [FF **2021** 485](https://fedlex.data.admin.ch/eli/fga/2021/485), [1169](https://fedlex.data.admin.ch/eli/fga/2021/1169)).
+
+###### V. Forma delle modifiche
+
+###### Art. 86*c*[^art_86c-1]
+
+Le modifiche dell’atto di fondazione di cui agli articoli 85–86*b* sono decise dalla competente autorità federale o cantonale o dall’autorità di vigilanza. Le modifiche non richiedono l’atto pubblico.
+
+[^art_86c-1]: Introdotto dal n. I della LF del 17 dic. 2021 (Rafforzare l’attrattiva della Svizzera per le fondazioni), in vigore dal 1° gen. 2024 ([RU **2022** 452](https://fedlex.data.admin.ch/eli/oc/2022/452); [FF **2021** 485](https://fedlex.data.admin.ch/eli/fga/2021/485), [1169](https://fedlex.data.admin.ch/eli/fga/2021/1169)).
 
 ##### E. Fondazioni di famiglia ed ecclesiastiche
 
@@ -1388,32 +1405,33 @@ L’autorità di vigilanza può, sentito l’organo superiore della fondazione, 
 
 - 1.[^art_89a-8] la definizione e i principi della previdenza professionale e del salario o reddito assicurabile (art. 1, 33*a* e 33*b*),
 - 2.[^art_89a-9] l’assoggettamento delle persone all’AVS (art. 5 cpv. 1);
+- 2*a*.[^art_89a-10] la riscossione della prestazione di vecchiaia (art. 13 cpv. 2, 13*a* e 13*b*);
 - 3. i beneficiari di prestazioni per i superstiti (art. 20*a*),
-- 3*a*.[^art_89a-10] l’adeguamento della rendita d’invalidità dopo il conguaglio della previdenza professionale (art. 24 cpv. 5),
-- 3*b*.[^art_89a-11] la proroga provvisoria del rapporto di assicurazione e il mantenimento del diritto alle prestazioni in caso di riduzione o sop-pressione della rendita dell’assicurazione invalidità (art. 26*a*),
-- 4.[^art_89a-12] l’adeguamento delle prestazioni regolamentari all’evoluzione dei prezzi (art. 36 cpv. 2–4),
-- 4*a*.[^art_89a-13] il consenso alla liquidazione in capitale (art. 37*a*),
-- 4*b*.[^art_89a-14] le misure in caso d’inosservanza dell’obbligo di mantenimento (art. 40);
+- 3*a*.[^art_89a-11] l’adeguamento della rendita d’invalidità dopo il conguaglio della previdenza professionale (art. 24 cpv. 5),
+- 3*b*.[^art_89a-12] la proroga provvisoria del rapporto di assicurazione e il mantenimento del diritto alle prestazioni in caso di riduzione o sop-pressione della rendita dell’assicurazione invalidità (art. 26*a*),
+- 4.[^art_89a-13] l’adeguamento delle prestazioni regolamentari all’evoluzione dei prezzi (art. 36 cpv. 2–4),
+- 4*a*.[^art_89a-14] il consenso alla liquidazione in capitale (art. 37*a*),
+- 4*b*.[^art_89a-15] le misure in caso d’inosservanza dell’obbligo di mantenimento (art. 40);
 - 5. la prescrizione dei diritti e la conservazione di documenti (art. 41),
-- 5*a*.[^art_89a-15] l’utilizzazione, il trattamento e la comunicazione del numero AVS dell’assicurazione vecchiaia e superstiti (art. 48 cpv. 4, 85*a* lett. f e 86*a* cpv. 2 lett. b<sup>bis</sup>),
+- 5*a*.[^art_89a-16] l’utilizzazione, il trattamento e la comunicazione del numero AVS dell’assicurazione vecchiaia e superstiti (art. 48 cpv. 4, 85*a* lett. f e 86*a* cpv. 2 lett. b<sup>bis</sup>),
 - 6. la responsabilità (art. 52),
-- 7.[^art_89a-16] l’abilitazione e i compiti degli organi di controllo (art. 52*a*‑52*e*),
-- 8.[^art_89a-17] l’integrità e la lealtà dei responsabili, i negozi giuridici con persone vicine e i conflitti d’interesse (art. 51*b*, 51*c* e 53*a*),
+- 7.[^art_89a-17] l’abilitazione e i compiti degli organi di controllo (art. 52*a*‑52*e*),
+- 8.[^art_89a-18] l’integrità e la lealtà dei responsabili, i negozi giuridici con persone vicine e i conflitti d’interesse (art. 51*b*, 51*c* e 53*a*),
 - 9. la liquidazione parziale o totale (art. 53*b*–53*d*),
-- 10.[^art_89a-18] lo scioglimento dei contratti (art. 53*e* e 53*f*),
-- 11. il fondo di garanzia (art. 56 cpv. 1 lett. c e cpv. 2–5, 56*a*, 57 e 59),
-- 12.[^art_89a-19] la vigilanza e l’alta vigilanza (art. 61–62*a* e 64–64*c*),
-- 13.[^art_89a-20] ...
-- 14.[^art_89a-21] la sicurezza finanziaria (art. 65 cpv. 1, 3 e 4, 66 cpv. 4, 67 e 72*a*–72*g*),
+- 10.[^art_89a-19] lo scioglimento dei contratti (art. 53e–53f),
+- 11.[^art_89a-20] il fondo di garanzia (art. 56 cpv. 1 lett. c e i nonché cpv. 2–5, 56*a*, 57 e 59),
+- 12.[^art_89a-21] la vigilanza e l’alta vigilanza (art. 61–62*a* e 64–64*c*),
+- 13.[^art_89a-22] ...
+- 14.[^art_89a-23] la sicurezza finanziaria (art. 65 cpv. 1, 3 e 4, 66 cpv. 4, 67 e 72*a*–72*g*),
 - 15. la trasparenza (art. 65*a*),
-- 16. le riserve (art. 65*b*),
+- 16.[^art_89a-24] gli accantonamenti e le riserve di fluttuazione di valore (art. 65*b*),
 - 17. i contratti assicurativi tra istituti di previdenza e istituti d’assicurazione (art. 68 cpv. 3 e 4),
-- 18.[^art_89a-22] l’amministrazione del patrimonio (art. 71) e l’obbligo di voto in quanto azionista (art. 71*a* e 71*b*);
+- 18.[^art_89a-25] l’amministrazione del patrimonio (art. 71) e l’obbligo di voto in quanto azionista (art. 71*a* e 71*b*);
 - 19. il contenzioso (art. 73 e 74),
 - 20. le disposizioni penali (art. 75–79),
 - 21. il riscatto (art. 79*b*),
 - 22. il salario assicurabile e il reddito assicurabile (art. 79*c*),
-- 23. l’informazione degli assicurati (art. 86*b*).[^art_89a-23]
+- 23. l’informazione degli assicurati (art. 86*b*).[^art_89a-26]
 
 <sup>7</sup> Per le fondazioni di previdenza a favore del personale che operano nel campo della previdenza professionale per la vecchiaia, i superstiti e l’invalidità, ma non soggiacciono alla LFLP, come i cosiddetti fondi padronali di previdenza con prestazioni discrezionali e le fondazioni di finanziamento, si applicano soltanto le seguenti disposizioni della LPP concernenti:
 
@@ -1426,13 +1444,13 @@ L’autorità di vigilanza può, sentito l’organo superiore della fondazione, 
 - 7. la vigilanza e l’alta vigilanza (art. 61–62*a* e 64–64*b*);
 - 8. il contenzioso (art. 73 e 74);
 - 9. le disposizioni penali (art. 75–79);
-- 10. il trattamento fiscale (art. 80, 81 cpv. 1 e 83).[^art_89a-24]
+- 10. il trattamento fiscale (art. 80, 81 cpv. 1 e 83).[^art_89a-27]
 
 <sup>8</sup> Per le fondazioni di previdenza a favore del personale di cui al capoverso 7 si applicano inoltre le disposizioni seguenti:
 
 - 1. esse amministrano il loro patrimonio in modo da garantire la sicurezza degli investimenti, la loro sufficiente redditività e le liquidità necessarie all’adempimento dei propri compiti;
 - 2. l’autorità di vigilanza decide, su richiesta del consiglio di fondazione, in merito a fatti concernenti la liquidazione parziale di fondi padronali di previdenza con prestazioni discrezionali;
-- 3. esse tengono conto, per analogia, dei principi della parità di trattamento e di adeguatezza.[^art_89a-25]
+- 3. esse tengono conto, per analogia, dei principi della parità di trattamento e di adeguatezza.[^art_89a-28]
 
 [^art_89a-1]: Introdotto dal n. II della LF del 21 mar. 1958, in vigore dal 1° lug. 1958 ([RU **1958** 393](https://fedlex.data.admin.ch/eli/oc/1958/379_389_393)). Fino all’entrata della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione) il 1° gen. 2013 ([RU **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114)): art. 89<sup>bis</sup>.
 [^art_89a-2]: [RS **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
@@ -1443,26 +1461,29 @@ L’autorità di vigilanza può, sentito l’organo superiore della fondazione, 
 [^art_89a-7]: Nuovo testo giusta il n. I della LF del 25 set. 2015 (Fondazioni di previdenza a favore del personale), in vigore dal 1° apr. 2016 ([RU **2016** 935](https://fedlex.data.admin.ch/eli/oc/2016/163); [FF **2014** 5295](https://fedlex.data.admin.ch/eli/fga/2014/1295)[5673](https://fedlex.data.admin.ch/eli/fga/2014/1500)).
 [^art_89a-8]: Nuovo testo giusta il n. II 1 della LF dell’11 dic. 2009 (Misure per agevolare la partecipazione al mercato del lavoro dei lavoratori anziani), in vigore dal 1° gen. 2011 ([RU **2010** 4427](https://fedlex.data.admin.ch/eli/oc/2010/622); [FF **2007** 5199](https://fedlex.data.admin.ch/eli/fga/2007/788)).
 [^art_89a-9]: Nuovo testo giusta il n. I della LF del 25 set. 2016 (Fondazioni di previdenza a favore del personale), in vigore dal 1° apr. 2016 ([RU **2016** 935](https://fedlex.data.admin.ch/eli/oc/2016/163); [FF **2014** 5295](https://fedlex.data.admin.ch/eli/fga/2014/1295)[5673](https://fedlex.data.admin.ch/eli/fga/2014/1500)).
-[^art_89a-10]: Introdotta dall’all. n. 2 della LF del 18 mar. 2011 (6<sup>a</sup> revisione AI, primo pacchetto di misure) ([RU **2011** 5659](https://fedlex.data.admin.ch/eli/oc/2011/799); [FF **2010** 1603](https://fedlex.data.admin.ch/eli/fga/2010/340)). Nuovo testo giusta il n. 1 della LF del 19 giugno 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 ([RU **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [FF **2013** 4151](https://fedlex.data.admin.ch/eli/fga/2013/942)).
-[^art_89a-11]: Introdotto dal n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 ([RU **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [FF **2013** 4151](https://fedlex.data.admin.ch/eli/fga/2013/942)).
-[^art_89a-12]: Nuovo testo giusta l’all. n. 1 della LF del 18 giu. 2004, in vigore dal 1° gen. 2005 ([RU **2004** 4635](https://fedlex.data.admin.ch/eli/oc/2004/711); [FF **2003** 5557](https://fedlex.data.admin.ch/eli/fga/2003/1054)).
-[^art_89a-13]: Introdotto dal n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 ([RU **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [FF **2013** 4151](https://fedlex.data.admin.ch/eli/fga/2013/942)).
-[^art_89a-14]: Introdotto dal n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2022 ([RU **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728), [**2020** 5](https://fedlex.data.admin.ch/eli/oc/2020/3); FF **2014** 529).
-[^art_89a-15]: Introdotto dall’all. n. 1 della LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS), in vigore dal 1° dic. 2007 ([RU **2007** 5259](https://fedlex.data.admin.ch/eli/oc/2007/747); [FF **2006** 471](https://fedlex.data.admin.ch/eli/fga/2006/52)).
-[^art_89a-16]: Nuovo testo giusta il n. II 1 della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 ([RU **2011** 3393](https://fedlex.data.admin.ch/eli/oc/2011/458); [FF **2007** 5199](https://fedlex.data.admin.ch/eli/fga/2007/788)).
+[^art_89a-10]: Introdotta dall’all. n. 1 della LF del 17 dic. 2021 (AVS 21), in vigore dal 1° gen. 2024 ([RU **2023** 92](https://fedlex.data.admin.ch/eli/oc/2023/92); [FF **2019** 5179](https://fedlex.data.admin.ch/eli/fga/2019/2267)).
+[^art_89a-11]: Introdotta dall’all. n. 2 della LF del 18 mar. 2011 (6<sup>a</sup> revisione AI, primo pacchetto di misure) ([RU **2011** 5659](https://fedlex.data.admin.ch/eli/oc/2011/799); [FF **2010** 1603](https://fedlex.data.admin.ch/eli/fga/2010/340)). Nuovo testo giusta il n. 1 della LF del 19 giugno 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 ([RU **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [FF **2013** 4151](https://fedlex.data.admin.ch/eli/fga/2013/942)).
+[^art_89a-12]: Introdotto dal n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 ([RU **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [FF **2013** 4151](https://fedlex.data.admin.ch/eli/fga/2013/942)).
+[^art_89a-13]: Nuovo testo giusta l’all. n. 1 della LF del 18 giu. 2004, in vigore dal 1° gen. 2005 ([RU **2004** 4635](https://fedlex.data.admin.ch/eli/oc/2004/711); [FF **2003** 5557](https://fedlex.data.admin.ch/eli/fga/2003/1054)).
+[^art_89a-14]: Introdotto dal n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 ([RU **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [FF **2013** 4151](https://fedlex.data.admin.ch/eli/fga/2013/942)).
+[^art_89a-15]: Introdotto dal n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2022 ([RU **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728), [**2020** 5](https://fedlex.data.admin.ch/eli/oc/2020/3); FF **2014** 529).
+[^art_89a-16]: Introdotto dall’all. n. 1 della LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS), in vigore dal 1° dic. 2007 ([RU **2007** 5259](https://fedlex.data.admin.ch/eli/oc/2007/747); [FF **2006** 471](https://fedlex.data.admin.ch/eli/fga/2006/52)).
 [^art_89a-17]: Nuovo testo giusta il n. II 1 della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 ([RU **2011** 3393](https://fedlex.data.admin.ch/eli/oc/2011/458); [FF **2007** 5199](https://fedlex.data.admin.ch/eli/fga/2007/788)).
-[^art_89a-18]: Nuovo testo giusta il n. II della LF del 20 dic. 2006 (Cambiamento dell’istituto di previdenza), in vigore dal 1° mag. 2007 ([RU **2007** 1803](https://fedlex.data.admin.ch/eli/oc/2007/263); [FF **2005** 5283](https://fedlex.data.admin.ch/eli/fga/2005/954)[5295](https://fedlex.data.admin.ch/eli/fga/2005/956)).
-[^art_89a-19]: Nuovo testo giusta il n. II 1 della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 ([RU **2011** 3393](https://fedlex.data.admin.ch/eli/oc/2011/458); [FF **2007** 5199](https://fedlex.data.admin.ch/eli/fga/2007/788)).
-[^art_89a-20]: Abrogato dal n. II 1 della LF del 19 mar. 2010 (Riforma strutturale), con effetto dal 1° gen. 2012 ([RU **2011** 3393](https://fedlex.data.admin.ch/eli/oc/2011/458); [FF **2007** 5199](https://fedlex.data.admin.ch/eli/fga/2007/788)).
-[^art_89a-21]: Nuovo testo giusta il n. II 1 della LF del 17 dic. 2010 (Finanziamento degli istituti di previdenza degli enti di diritto pubblico), in vigore dal 1° gen. 2012 ([RU **2011** 3385](https://fedlex.data.admin.ch/eli/oc/2011/457); [FF **2008** 7339](https://fedlex.data.admin.ch/eli/fga/2008/1439)).
-[^art_89a-22]: Nuovo testo giusta l’all. n. 1 della LF del 19 giu 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746), [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_89a-23]: Introdotto dall’all. n. I della LF del 25 giu. 1982 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità ([RU **1983** 797](https://fedlex.data.admin.ch/eli/oc/1983/797_797_797); [FF **1976** I 113](https://fedlex.data.admin.ch/eli/fga/1976/1_149_117_113)). Nuovo testo giusta l’all. n. 1 della LF del 3 ott. 2003 (1<sup>a</sup> revisione della LPP); n. 6, 7, 10 a 12, 14 (ad eccezione dell’art. 66 cpv. 4), 15, 17 a 20 e 23 in vigore dal 1° apr. 2004; n. 3 a 5, 8, 9, 13, 14 (art. 66 cpv. 4) e 16 in vigore dal 1° gen. 2005; n. 1, 21 e 22 in vigore dal 1° gen. 2006 ([RU **2004** 1677](https://fedlex.data.admin.ch/eli/oc/2004/207); [FF **2000** 2416](https://fedlex.data.admin.ch/eli/fga/2000/556)).
-[^art_89a-24]: Introdotto dal n. I della LF del 25 set. 2015 (Fondazioni di previdenza a favore del personale), in vigore dal 1° apr. 2016 ([RU **2016** 935](https://fedlex.data.admin.ch/eli/oc/2016/163); [FF **2014** 5295](https://fedlex.data.admin.ch/eli/fga/2014/1295)[5673](https://fedlex.data.admin.ch/eli/fga/2014/1500)).
-[^art_89a-25]: Introdotto dal n. I della LF del 25 set. 2015 (Fondazioni di previdenza a favore del personale), in vigore dal 1° apr. 2015 ([RU **2016** 935](https://fedlex.data.admin.ch/eli/oc/2016/163); [FF **2014** 5295](https://fedlex.data.admin.ch/eli/fga/2014/1295)[5673](https://fedlex.data.admin.ch/eli/fga/2014/1500)).
+[^art_89a-18]: Nuovo testo giusta il n. II 1 della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 ([RU **2011** 3393](https://fedlex.data.admin.ch/eli/oc/2011/458); [FF **2007** 5199](https://fedlex.data.admin.ch/eli/fga/2007/788)).
+[^art_89a-19]: Nuovo testo giusta l’all. n. 1 della LF del 17 giu. 2022 (Modernizzazione della vigilanza), in vigore dal 1° gen. 2024 ([RU **2023** 688](https://fedlex.data.admin.ch/eli/oc/2023/688); [FF **2020** 1](https://fedlex.data.admin.ch/eli/fga/2020/1)).
+[^art_89a-20]: Nuovo testo giusta l’all. n. 1 della LF del 17 giu. 2022 (Modernizzazione della vigilanza), in vigore dal 1° gen. 2024 ([RU **2023** 688](https://fedlex.data.admin.ch/eli/oc/2023/688); [FF **2020** 1](https://fedlex.data.admin.ch/eli/fga/2020/1)).
+[^art_89a-21]: Nuovo testo giusta il n. II 1 della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 ([RU **2011** 3393](https://fedlex.data.admin.ch/eli/oc/2011/458); [FF **2007** 5199](https://fedlex.data.admin.ch/eli/fga/2007/788)).
+[^art_89a-22]: Abrogato dal n. II 1 della LF del 19 mar. 2010 (Riforma strutturale), con effetto dal 1° gen. 2012 ([RU **2011** 3393](https://fedlex.data.admin.ch/eli/oc/2011/458); [FF **2007** 5199](https://fedlex.data.admin.ch/eli/fga/2007/788)).
+[^art_89a-23]: Nuovo testo giusta il n. II 1 della LF del 17 dic. 2010 (Finanziamento degli istituti di previdenza degli enti di diritto pubblico), in vigore dal 1° gen. 2012 ([RU **2011** 3385](https://fedlex.data.admin.ch/eli/oc/2011/457); [FF **2008** 7339](https://fedlex.data.admin.ch/eli/fga/2008/1439)).
+[^art_89a-24]: Nuovo testo giusta l’all. n. 1 della LF del 17 giu. 2022 (Modernizzazione della vigilanza), in vigore dal 1° gen. 2024 ([RU **2023** 688](https://fedlex.data.admin.ch/eli/oc/2023/688); [FF **2020** 1](https://fedlex.data.admin.ch/eli/fga/2020/1)).
+[^art_89a-25]: Nuovo testo giusta l’all. n. 1 della LF del 19 giu 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746), [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_89a-26]: Introdotto dall’all. n. I della LF del 25 giu. 1982 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità ([RU **1983** 797](https://fedlex.data.admin.ch/eli/oc/1983/797_797_797); [FF **1976** I 113](https://fedlex.data.admin.ch/eli/fga/1976/1_149_117_113)). Nuovo testo giusta l’all. n. 1 della LF del 3 ott. 2003 (1<sup>a</sup> revisione della LPP); n. 6, 7, 10 a 12, 14 (ad eccezione dell’art. 66 cpv. 4), 15, 17 a 20 e 23 in vigore dal 1° apr. 2004; n. 3 a 5, 8, 9, 13, 14 (art. 66 cpv. 4) e 16 in vigore dal 1° gen. 2005; n. 1, 21 e 22 in vigore dal 1° gen. 2006 ([RU **2004** 1677](https://fedlex.data.admin.ch/eli/oc/2004/207); [FF **2000** 2416](https://fedlex.data.admin.ch/eli/fga/2000/556)).
+[^art_89a-27]: Introdotto dal n. I della LF del 25 set. 2015 (Fondazioni di previdenza a favore del personale), in vigore dal 1° apr. 2016 ([RU **2016** 935](https://fedlex.data.admin.ch/eli/oc/2016/163); [FF **2014** 5295](https://fedlex.data.admin.ch/eli/fga/2014/1295)[5673](https://fedlex.data.admin.ch/eli/fga/2014/1500)).
+[^art_89a-28]: Introdotto dal n. I della LF del 25 set. 2015 (Fondazioni di previdenza a favore del personale), in vigore dal 1° apr. 2015 ([RU **2016** 935](https://fedlex.data.admin.ch/eli/oc/2016/163); [FF **2014** 5295](https://fedlex.data.admin.ch/eli/fga/2014/1295)[5673](https://fedlex.data.admin.ch/eli/fga/2014/1500)).
 
 ### Titolo secondo<sup>bis</sup>:[^titolo_secondobis_delle_collette_pubblic-1] Delle collette pubbliche
 
-[^titolo_secondobis_delle_collette_pubblic-1]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParL; [RS **171.10**](https://fedlex.data.admin.ch/eli/cc/2003/510)). Introdotto dal n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 ([RU **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6391](https://fedlex.data.admin.ch/eli/fga/2006/899)).
+[^titolo_secondobis_delle_collette_pubblic-1]: Introdotto dal n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 ([RU **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6391](https://fedlex.data.admin.ch/eli/fga/2006/899)). Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParL; [RS **171.10**](https://fedlex.data.admin.ch/eli/cc/2003/510)).
 
 #### A. Difetto di amministrazione
 
@@ -1532,7 +1553,7 @@ Le azioni derivanti dal fidanzamento si prescrivono in un anno dalla rottura del
 
 ###### Art. 94
 
-<sup>1</sup> Per contrarre matrimonio, gli sposi devono aver compiuto il diciottesimo anno d’età ed essere capaci di discernimento.
+<sup>1</sup> Per contrarre matrimonio, gli sposi devono aver compiuto il diciottesimo anno d’età ed essere capaci di discernimento.**<br>**
 
 <sup>2</sup> ...[^art_94-1]
 
@@ -1661,7 +1682,7 @@ Il Consiglio federale e, nell’ambito della loro competenza, i Cantoni emanano 
 
 ###### Art. 104
 
-Il matrimonio celebrato da un ufficiale dello stato civile può essere annullato soltanto per uno dei motivi previsti dal presente capo.
+Il matrimonio celebrato da un ufficiale dello stato civile può essere annullato soltanto per uno dei motivi previsti dal presente capo.**<br>**
 
 ###### B. Nullità assoluta
 
@@ -1689,7 +1710,7 @@ Il matrimonio celebrato da un ufficiale dello stato civile può essere annullato
 
 ###### Art. 106
 
-<sup>1</sup> L’azione è promossa d’ufficio dall’autorità cantonale competente al domicilio dei coniugi; la può inoltre proporre qualsiasi interessato. Compatibilmente con i loro compiti, le autorità della Confederazione e dei Cantoni che hanno motivo di ritenere nullo un matrimonio ne informano l’autorità competente per promuovere l’azione.[^art_106-1]
+<sup>1</sup> L’azione è promossa d’ufficio dall’autorità cantonale competente al domicilio dei coniugi; la può inoltre proporre qualsiasi interessato. Compatibilmente con i loro compiti, le autorità della Confederazione e dei Cantoni che hanno motivo di ritenere nullo un matrimonio ne informano l’autorità competente per promuovere l’azione.[^art_106-1]<sup><br></sup>
 
 <sup>2</sup> Dopo lo scioglimento del matrimonio l’azione di nullità non è più proponibile d’ufficio; ogni interessato può nondimeno proporla.
 
@@ -1873,11 +1894,13 @@ Le pretese di previdenza professionale acquisite durante il matrimonio fino al p
 [^art_123-1]: Nuovo testo giusta il n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 ([RU **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [FF **2013** 4151](https://fedlex.data.admin.ch/eli/fga/2013/942)).
 [^art_123-2]: [RS **831.42**](https://fedlex.data.admin.ch/eli/cc/1994/2386_2386_2386)
 
-###### III. Conguaglio delle rendite d’invalidità versate prima dell’età di pensionamento stabilita dal regolamento
+###### III. Conguaglio delle rendite d’invalidità versate prima dell’età di riferimento[^iii_conguaglio_delle_rendite_d_invalidit-1] stabilita dal regolamento
+
+[^iii_conguaglio_delle_rendite_d_invalidit-1]: Nuova espr. giusta l’all. n. 1 della LF del 17 dic. 2021 (AVS 21), in vigore dal 1° gen. 2024 ([RU **2023** 92](https://fedlex.data.admin.ch/eli/oc/2023/92); [FF **2019** 5179](https://fedlex.data.admin.ch/eli/fga/2019/2267)). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
 
 ###### Art. 124[^art_124-1]
 
-<sup>1</sup> Se, al momento del promovimento della procedura di divorzio, un coniuge percepisce una rendita d’invalidità e non ha ancora raggiunto l’età di pensionamento stabilita dal regolamento, l’importo che gli spetterebbe conformemente all’articolo 2 capoverso 1<sup>ter</sup> della legge del 17 dicembre 1993[^art_124-2] sul libero passaggio in caso di soppressione della rendita d’invalidità vale come prestazione d’uscita.
+<sup>1</sup> Se, al momento del promovimento della procedura di divorzio, un coniuge percepisce una rendita d’invalidità e non ha ancora raggiunto l’età di riferimento stabilita dal regolamento, l’importo che gli spetterebbe conformemente all’articolo 2 capoverso 1<sup>ter</sup> della legge del 17 dicembre 1993[^art_124-2] sul libero passaggio in caso di soppressione della rendita d’invalidità vale come prestazione d’uscita.
 
 <sup>2</sup> Le disposizioni sul conguaglio delle prestazioni d’uscita si applicano per analogia.
 
@@ -1886,11 +1909,11 @@ Le pretese di previdenza professionale acquisite durante il matrimonio fino al p
 [^art_124-1]: Nuovo testo giusta il n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 ([RU **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [FF **2013** 4151](https://fedlex.data.admin.ch/eli/fga/2013/942)).
 [^art_124-2]: [RS **831.42**](https://fedlex.data.admin.ch/eli/cc/1994/2386_2386_2386)
 
-###### IV. Conguaglio delle rendite d’invalidità versate dopo l’età di pensionamento stabilita dal regolamento o di rendite di vecchiaia
+###### IV. Conguaglio delle rendite d’invalidità versate dopo l’età di riferimento stabilita dal regolamento o di rendite di vecchiaia
 
 ###### Art. 124*a*[^art_124a-1]
 
-<sup>1</sup> Se, al momento del promovimento della procedura di divorzio, un coniuge percepisce una rendita d’invalidità e ha già raggiunto l’età di pensionamento stabilita dal regolamento, oppure percepisce una rendita di vecchiaia, il giudice decide secondo equità sulla divisione della rendita. A tal fine, tiene conto in particolare della durata del matrimonio e dei bisogni di previdenza di entrambi i coniugi.
+<sup>1</sup> Se, al momento del promovimento della procedura di divorzio, un coniuge percepisce una rendita d’invalidità e ha già raggiunto l’età di riferimento stabilita dal regolamento, oppure percepisce una rendita di vecchiaia, il giudice decide secondo equità sulla divisione della rendita. A tal fine, tiene conto in particolare della durata del matrimonio e dei bisogni di previdenza di entrambi i coniugi.
 
 <sup>2</sup> La parte di rendita assegnata al coniuge creditore è convertita in una rendita vitalizia. Quest’ultima gli è versata dall’istituto di previdenza del coniuge debitore o è trasferita nella sua previdenza.
 
@@ -2281,7 +2304,7 @@ Sono applicabili le disposizioni relative all’aiuto all’incasso e agli antic
 
 [^art_176a-1]: Introdotto dal n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 ([RU **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [FF **2014** 489](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
-###### b. Diffida ai debitori*[^b_diffida_ai_debitori-1]*
+###### b. Diffida ai debitori[^b_diffida_ai_debitori-1]
 
 [^b_diffida_ai_debitori-1]: Nuovo testo giusta il n. I della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 ([RU **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [FF **2014** 489](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
@@ -3313,7 +3336,7 @@ Se un bene è in comproprietà, il coniuge che provi d’avere un interesse prep
 
 <sup>1</sup> Se l’adottando è capace di discernimento, il suo consenso è necessario perché possa essere adottato.
 
-<sup>2</sup> Se è sotto tutela o curatela, è necessario il consenso dell’autorità di protezione dei minori, quand’anche l’adottando sia capace di discernimento.
+<sup>2</sup> Se è sotto tutela o curatela, è necessario il consenso dell’autorità di protezione dei minori, quand’anche l’adottando sia capace di discernimento.<sup><br></sup>
 
 [^art_265-1]: Nuovo testo giusta il n. I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 ([RU **2017** 3699](https://fedlex.data.admin.ch/eli/oc/2017/425); [FF **2015** 793](https://fedlex.data.admin.ch/eli/fga/2015/94)).
 
@@ -3762,7 +3785,7 @@ I genitori ed i figli si devono vicendevolmente l’assistenza, i riguardi e il 
 
 <sup>1</sup> L’obbligo di mantenimento dura fino alla maggiore età del figlio.
 
-<sup>2</sup> Se, raggiunta la maggiore età, il figlio non ha ancora una formazione appropriata, i genitori, per quanto si possa ragionevolmente pretendere da loro dato l’insieme delle circostanze, devono continuare a provvedere al suo mantenimento fino al momento in cui una simile formazione possa normalmente concludersi.[^art_277-2]
+<sup>2</sup> Se, raggiunta la maggiore età, il figlio non ha ancora una formazione appropriata, i genitori, per quanto si possa ragionevolmente pretendere da loro dato l’insieme delle circostanze, devono continuare a provvedere al suo mantenimento fino al momento in cui una simile formazione possa normalmente concludersi.[^art_277-2]<sup><br></sup>
 
 [^art_277-1]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 ([RU **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 [^art_277-2]: Nuovo testo giusta il n. I 1 della LF del 7 ott. 1994, in vigore dal 1° gen. 1996 ([RU **1995** 1126](https://fedlex.data.admin.ch/eli/oc/1995/1126_1126_1126); [FF **1993** I 921](https://fedlex.data.admin.ch/eli/fga/1993/1_1169_1093_921)).
@@ -3848,7 +3871,7 @@ I genitori ed i figli si devono vicendevolmente l’assistenza, i riguardi e il 
 
 <sup>1</sup> Se in un contratto di mantenimento approvato o in una decisione è stabilito che non è stato possibile fissare un contributo sufficiente ad assicurare il debito mantenimento del figlio e se la situazione del genitore tenuto al mantenimento è da allora migliorata in modo straordinario, il figlio ha il diritto di esigere che tale genitore versi gli importi mancanti per coprire il debito mantenimento degli ultimi cinque anni nei quali il contributo di mantenimento era dovuto.
 
-<sup>2</sup> Tale diritto deve essere fatto valere entro un anno dal momento in cui si viene a conoscenza del miglioramento straordinario della situazione del genitore tenuto al mantenimento.
+<sup>2</sup> Tale diritto deve essere fatto valere entro un anno dal momento in cui si viene a conoscenza del miglioramento straordinario della situazione del genitore tenuto al mantenimento.<sup><br></sup>
 
 <sup>3</sup> Tale diritto passa, con i diritti ad esso connessi, all’altro genitore o all’ente pubblico, in quanto abbia provveduto a versare l’importo mancante per coprire il debito mantenimento del figlio.
 
@@ -4161,7 +4184,7 @@ Ogni coniuge deve all’altro adeguata assistenza nell’esercizio dell’autori
 
 <sup>1</sup> I genitori devono educare il figlio secondo la loro condizione, promuovendone e proteggendone lo sviluppo fisico, intellettuale e morale.
 
-<sup>2</sup> Essi devono procurare al figlio, particolarmente se infermo di corpo o di mente, un’appropriata istruzione generale e professionale, conforme quanto possibile alle sue attitudini e inclinazioni.
+<sup>2</sup> Essi devono procurare al figlio, particolarmente se infermo di corpo o di mente, un’appropriata istruzione generale e professionale, conforme quanto possibile alle sue attitudini e inclinazioni.<br>
 
 <sup>3</sup> A tal fine, essi devono cooperare appropriatamente con la scuola e, ove le circostanze lo richiedano, con le istituzioni pubbliche e d’utilità pubblica per l’aiuto alla gioventù.
 
@@ -4248,7 +4271,7 @@ Ogni coniuge deve all’altro adeguata assistenza nell’esercizio dell’autori
 
 ###### Art. 308[^art_308-1]
 
-<sup>1</sup> Se le circostanze lo richiedono, l’autorità di protezione dei minori nomina al figlio un curatore, perché consigli ed aiuti i genitori nella cura del figlio.
+<sup>1</sup> Se le circostanze lo richiedono, l’autorità di protezione dei minori nomina al figlio un curatore, perché consigli ed aiuti i genitori nella cura del figlio.<br>
 
 <sup>2</sup> L’autorità di protezione dei minori può conferire al curatore speciali poteri, segnatamente la rappresentanza del figlio per l’accertamento della paternità, per salvaguardarne il diritto al mantenimento o diritti d’altra natura e la vigilanza delle relazioni personali.[^art_308-2]
 
@@ -4285,7 +4308,7 @@ Ogni coniuge deve all’altro adeguata assistenza nell’esercizio dell’autori
 
 <sup>1</sup> Se altre misure per la protezione del figlio sono rimaste infruttuose o sembrano a priori insufficienti, l’autorità di protezione dei minori priva i genitori dell’autorità parentale:[^art_311-2]
 
-- 1.[^art_311-3] quando per inesperienza, malattia, infermità, assenza, violenza o analoghi motivi non sono in grado di esercitarla debitamente;
+- 1.[^art_311-3] quando per inesperienza, malattia, infermità, assenza, violenza o analoghi motivi non sono in grado di esercitarla debitamente;<br>
 - 2. quando non si sono curati seriamente del figlio o hanno violato gravemente i loro doveri nei suoi confronti.
 
 <sup>2</sup> Quando l’autorità parentale sia tolta ad entrambi i genitori, si procede alla nomina di un tutore.
@@ -4357,7 +4380,8 @@ L’autorità di protezione dei minori priva i genitori dell’autorità parenta
 
 - 1. il procedimento concerne il ricovero del figlio;
 - 2. gli interessati propongono conclusioni differenti in merito all’autorità parentale o a questioni importanti concernenti le relazioni personali.
-- <sup>3</sup> Il curatore del figlio può proporre conclusioni e presentare impugnazioni.
+
+<sup>3</sup> Il curatore del figlio può proporre conclusioni e presentare impugnazioni.
 
 [^art_314abis-1]: Introdotto dal n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 ([RU **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6391](https://fedlex.data.admin.ch/eli/fga/2006/899)).
 
@@ -4462,7 +4486,7 @@ L’autorità di protezione dei minori priva i genitori dell’autorità parenta
 
 <sup>2</sup> Negli altri casi è competente l’autorità di protezione dei minori.[^art_315b-2]
 
-[^art_315b-1]: Nuovo testo giusta il n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 ([RU **1999** 1118](https://fedlex.data.admin.ch/eli/oc/1999/149); [FF **1996** I 1](https://fedlex.data.admin.ch/eli/fga/1996/1_1_1_1)).
+[^art_315b-1]: Introdotto dal n. I 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 ([RU **1999** 1118](https://fedlex.data.admin.ch/eli/oc/1999/149); [FF **1996** I 1](https://fedlex.data.admin.ch/eli/fga/1996/1_1_1_1)).
 [^art_315b-2]: Nuovo testo giusta il n. I 2 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 ([RU **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6391](https://fedlex.data.admin.ch/eli/fga/2006/899)).
 
 ###### VIII. Vigilanza sugli affiliati
@@ -4566,7 +4590,7 @@ I Cantoni assicurano con appropriate prescrizioni l’acconcia cooperazione fra 
 
 <sup>2</sup> Essa può segnatamente dare istruzioni per l’amministrazione e, se i rapporti e i rendiconti periodici non bastano, ordinare il deposito o la prestazione di garanzie.
 
-<sup>3</sup> Le disposizioni sulla protezione del figlio s’applicano per analogia alla procedura e alla competenza.
+<sup>3</sup> Le disposizioni sulla protezione del figlio s’applicano per analogia alla procedura e alla competenza.<br>
 
 [^art_324-1]: Nuovo testo giusta il n. I 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 ([RU **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
@@ -4743,7 +4767,7 @@ Il minorenne sotto tutela ha lo stesso stato giuridico del minorenne sotto autor
 
 <sup>1</sup> Possono essere erette delle fondazioni di famiglia secondo le norme del diritto delle persone o del diritto successorio, nel senso che si possono dedicare dei beni a beneficio di una famiglia per le spese di educazione, dotazione od assistenza dei suoi membri o per altro simile fine.
 
-<sup>2</sup> L’erezione di fedecommessi di famiglia non è più permessa.
+<sup>2</sup> L’erezione di fedecommessi di famiglia non è più permessa.<br>
 
 ###### B. Indivisione
 
@@ -4849,7 +4873,7 @@ L’indivisione si scioglie:
 
 <sup>1</sup> La divisione dei beni comuni, o la tacitazione dei diritti di un partecipante, avviene secondo la situazione patrimoniale del momento in cui si è verificata la causa di scioglimento.
 
-<sup>2</sup> La sua esecuzione non può essere domandata intempestivamente.
+<sup>2</sup> La sua esecuzione non può essere domandata intempestivamente.<br>
 
 ###### V. Compartecipazione
 
@@ -4920,8 +4944,6 @@ L’indivisione si scioglie:
 <sup>2</sup> Egli può revocare il mandato anche distruggendo il documento.
 
 <sup>3</sup> Un nuovo mandato sostituisce il precedente, anche senza revoca espressa, eccetto che se ne riveli un indubbio complemento.
-
-**<br>**
 
 ###### C. Convalida e accettazione
 
@@ -5004,8 +5026,6 @@ Il mandatario può chiedere all’autorità di protezione degli adulti di interp
 
 <sup>3</sup> Può prendere disposizioni alternative per il caso in cui la persona designata non sia idonea a svolgere il compito, non accetti il mandato o lo disdica.
 
-**<br>**
-
 ###### B. Costituzione e revoca
 
 ###### Art. 371
@@ -5054,7 +5074,7 @@ Il mandatario può chiedere all’autorità di protezione degli adulti di interp
 - 2. l’amministrazione ordinaria del reddito e dei rimanenti beni; e
 - 3. se necessario, il potere di aprire e sbrigare la corrispondenza.
 
-<sup>3</sup> Per gli atti giuridici inerenti all’amministrazione straordinaria dei beni il coniuge o il partner registrato deve ottenere il consenso dell’autorità di protezione degli adulti.
+<sup>3</sup> Per gli atti giuridici inerenti all’amministrazione straordinaria dei beni il coniuge o il partner registrato deve ottenere il consenso dell’autorità di protezione degli adulti.<br>
 
 ###### B. Esercizio del diritto di rappresentanza
 
@@ -5177,8 +5197,6 @@ Il trattamento in una clinica psichiatrica della turba psichica di una persona i
 
 <sup>3</sup> Ogni domanda che solleciti una decisione dell’autorità di protezione degli adulti deve esserle trasmessa senza indugio.
 
-**<br>**
-
 ###### C. Protezione della personalità
 
 ###### Art. 386
@@ -5287,7 +5305,9 @@ Se l’istituzione di una curatela appare manifestamente sproporzionata rispetto
 
 <sup>3</sup> L’autorità di protezione degli adulti può privare l’interessato dell’accesso a dati beni senza limitarne l’esercizio dei diritti civili.
 
-<sup>4</sup> Se vieta all’interessato di disporre di un fondo, ne ordina la menzione nel registro fondiario.
+<sup>4</sup> ...[^art_395-1]
+
+[^art_395-1]: Abrogato dal n. I della LF 16 dic. 2026 (Comunicazione di misure di protezione degli adulti), con effetto dal 1° gen. 2024 ([RU **2023** 84](https://fedlex.data.admin.ch/eli/oc/2023/84); [FF **2016** 4585](https://fedlex.data.admin.ch/eli/fga/2016/1115), [4599](https://fedlex.data.admin.ch/eli/fga/2016/1117)).
 
 ###### C. Curatela di cooperazione
 
@@ -5866,12 +5886,34 @@ Se necessario, l’autorità di protezione degli adulti ordina che l’interessa
 
 ###### J. Obbligo di comunicazione
 
-###### Art. 449*c*
+###### Art. 449*c*[^art_449c-1]
 
-L’autorità di protezione degli adulti comunica all’ufficio dello stato civile se:
+<sup>1</sup> Qualora ordini, modifichi o revochi misure, l’autorità di protezione degli adulti comunica senza indugio la sua decisione, non appena essa è esecutiva, alle autorità seguenti:
 
-- 1. sottopone una persona a curatela generale a causa di durevole incapacità di discernimento;
-- 2. per una persona durevolmente incapace di discernimento prende effetto un mandato precauzionale.
+  all’ufficio dello stato civile se:
+  - a. ha sottoposto una persona a curatela generale,
+  - b. ha ordinato una misura che rende necessario il consenso del rappresentante legale conformemente all’articolo 260 capoverso 2, o
+  - c. per una persona durevolmente incapace di discernimento ha preso effetto un mandato precauzionale;
+- 1.
+  al Comune di domicilio se:
+  - a. ha sottoposto una persona a curatela, o
+  - b. per una persona durevolmente incapace di discernimento ha preso effetto un mandato precauzionale;
+- 2.
+  all’ufficio delle esecuzioni del domicilio dell’interessato se:
+  - a. per una persona minorenne ha istituito una tutela o una curatela secondo l’articolo 325,
+  - b. per una persona maggiorenne ha istituito una curatela che conferisce al curatore poteri di amministrazione dei beni oppure revoca o limita l’esercizio dei diritti civili dell’interessato, o
+  - c. per una persona durevolmente incapace di discernimento ha preso effetto un mandato precauzionale;
+- 3.
+  all’autorità per il rilascio dei documenti d’identità conformemente alla legge federale del 22 giugno 2001[^art_449c-2] sui documenti d’identità dei cittadini svizzeri se:
+  - a. per una persona minorenne ha istituito una tutela, oppure ha limitato l’autorità parentale in relazione alla domanda di rilascio di documenti d’identità, o
+  - b. per una persona maggiorenne ha istituito una curatela che ne limita l’esercizio dei diritti civili in relazione alla domanda di rilascio di documenti d’identità;
+- 4.
+- 5. all’ufficio del registro fondiario, in quanto notificazione per una menzione, se per una persona ha istituito una curatela che ne limita la capacità di disporre di un fondo o la priva di tale capacità.
+
+<sup>2</sup> In caso di cambiamento dell’autorità di protezione degli adulti competente, spetta alla nuova autorità provvedere alle pertinenti comunicazioni.
+
+[^art_449c-1]: Nuovo testo giusta il n. I della LF 16 dic. 2026 (Comunicazione di misure di protezione degli adulti), in vigore dal 1° gen. 2024 ([RU **2023** 84](https://fedlex.data.admin.ch/eli/oc/2023/84); [FF **2016** 4585](https://fedlex.data.admin.ch/eli/fga/2016/1115), [4599](https://fedlex.data.admin.ch/eli/fga/2016/1117)).
+[^art_449c-2]: [RS **143.1**](https://fedlex.data.admin.ch/eli/cc/2002/441)
 
 ###### Sezione seconda: Davanti all’autorità giudiziaria di reclamo
 
@@ -5963,7 +6005,9 @@ Per il resto si applicano per analogia le disposizioni del diritto processuale c
 
 <sup>1</sup> L’autorità di protezione degli adulti è tenuta alla discrezione, salvo che interessi preponderanti vi si oppongano.
 
-<sup>2</sup> Chi rende verosimile un interesse può chiedere all’autorità di protezione degli adulti se sussiste una misura di protezione degli adulti e quali ne siano gli effetti.
+<sup>2</sup> Chi rende verosimile un interesse può chiedere all’autorità di protezione degli adulti se sussiste una misura di protezione degli adulti e quali ne siano gli effetti. Il Consiglio federale provvede affinché le relative informazioni siano trasmesse in modo semplice, rapido e uniforme. A tal fine emana un’ordinanza.[^art_451-1]
+
+[^art_451-1]: Secondo e terzo per. introdotti dal n. I della LF 16 dic. 2026 (Comunicazione di misure di protezione degli adulti), in vigore dal 1° gen. 2024 ([RU **2023** 84](https://fedlex.data.admin.ch/eli/oc/2023/84); [FF **2016** 4585](https://fedlex.data.admin.ch/eli/fga/2016/1115), [4599](https://fedlex.data.admin.ch/eli/fga/2016/1117)).
 
 ###### B. Effetto delle misure nei confronti dei terzi
 
@@ -6173,7 +6217,7 @@ La porzione legittima è della metà della quota ereditaria.
 
 <sup>2</sup> In tal caso le porzioni legittime sono calcolate come se il disponente non fosse stato sposato.
 
-<sup>3</sup> I capoversi 1 e 2 si applicano per analogia allo scioglimento dell’unione domestica registrata.
+<sup>3</sup> I capoversi 1 e 2 si applicano per analogia allo scioglimento dell’unione domestica registrata.<br>
 
 [^art_472-1]: Nuovo testo giusta il n. I della LF del 18 dic. 2020 (Diritto successorio), in vigore dal 1° gen. 2023 ([RU **2021** 312](https://fedlex.data.admin.ch/eli/oc/2021/312); [FF **2018** 4901](https://fedlex.data.admin.ch/eli/fga/2018/2131)).
 
@@ -6252,7 +6296,7 @@ Mediante disposizione a causa di morte, l’erede può essere privato della legi
 
 <sup>1</sup> Il discendente contro il quale esistono dei certificati di carenza di beni può essere privato della metà della sua porzione legittima a condizione che sia lasciata ai suoi discendenti, nati e nascituri.
 
-<sup>2</sup> Questa diseredazione cade, ad istanza del diseredato, se al momento dell’apertura della successione non esistono più certificati di carenza di beni o se il loro importo non supera il quarto della quota ereditaria.
+<sup>2</sup> Questa diseredazione cade, ad istanza del diseredato, se al momento dell’apertura della successione non esistono più certificati di carenza di beni o se il loro importo non supera il quarto della quota ereditaria.**<br>**
 
 ##### Capo terzo: Dei modi di disporre
 
@@ -6720,7 +6764,7 @@ Gli acquisti a causa di morte risultanti dalla legge e le liberalità a causa di
 
 <sup>1</sup> La riduzione è sopportata nella medesima proporzione da tutti gli eredi e legatari istituiti, eccettoché una diversa intenzione non risulti dalla disposizione.
 
-<sup>2</sup> Dovendosi ridurre le liberalità ad un beneficato che sia debitore alla sua volta di legati, egli può chiedere, sotto la stessa riserva, che tali legati sieno ridotti in proporzione.
+<sup>2</sup> Dovendosi ridurre le liberalità ad un beneficato che sia debitore alla sua volta di legati, egli può chiedere, sotto la stessa riserva, che tali legati sieno ridotti in proporzione.<br>
 
 ###### 2. Legato di cosa singola
 
@@ -7160,7 +7204,7 @@ L’apposizione dei sigilli può essere ordinata nei casi previsti dal diritto c
 
 <sup>1</sup> Il termine per rinunciare è di tre mesi.
 
-<sup>2</sup> Esso decorre, per gli eredi legittimi, dal momento in cui ebbero conoscenza della morte del loro autore, a meno che provino di aver conosciuto più tardi l’apertura della successione; per gli eredi istituiti, dal momento in cui hanno ricevuto la comunicazione officiale della disposizione che li riguarda.
+<sup>2</sup> Esso decorre, per gli eredi legittimi, dal momento in cui ebbero conoscenza della morte del loro autore, a meno che provino di aver conosciuto più tardi l’apertura della successione; per gli eredi istituiti, dal momento in cui hanno ricevuto la comunicazione officiale della disposizione che li riguarda.<br>
 
 ###### b. In caso di inventario
 
@@ -7711,7 +7755,7 @@ La ripresa e l’imputazione di aziende e fondi agricoli sono rette dalla legge 
 
 <sup>1</sup> La collazione si fa a norma del valore della liberalità al momento dell’aperta successione o, per le cose precedentemente alienate, secondo il loro prezzo di vendita.
 
-<sup>2</sup> Le spese fatte, le deteriorazioni ed i frutti percepiti sono computati fra gli eredi secondo le regole del possesso.
+<sup>2</sup> Le spese fatte, le deteriorazioni ed i frutti percepiti sono computati fra gli eredi secondo le regole del possesso.<br>
 
 ###### D. Spese di educazione
 
@@ -7797,7 +7841,7 @@ L’azione di rescissione del contratto di divisione è soggetta alle norme dell
 
 <sup>2</sup> L’azione di regresso si propone anzitutto contro l’erede che aveva assunto il debito.
 
-<sup>3</sup> Salvo contraria disposizione, gli eredi devono del resto contribuire al pagamento dei debiti in proporzione delle loro quote.
+<sup>3</sup> Salvo contraria disposizione, gli eredi devono del resto contribuire al pagamento dei debiti in proporzione delle loro quote.**<br>**
 
 ## Libro quarto: Dei diritti reali
 
@@ -7966,7 +8010,7 @@ I lavori di manutenzione, di riparazione e di rinnovazione necessari a conservar
 
 <sup>1</sup> Le spese d’amministrazione, le imposte ed altri aggravi derivanti dalla comproprietà, o che incombono alla cosa comune, sono sopportati dai comproprietari in proporzione delle loro quote, salvo patto contrario.
 
-<sup>2</sup> Il comproprietario che ha sopportato più della sua parte di tali spese può chiederne compenso agli altri nella stessa proporzione.
+<sup>2</sup> Il comproprietario che ha sopportato più della sua parte di tali spese può chiederne compenso agli altri nella stessa proporzione.<br>
 
 [^art_649-1]: Nuovo testo giusta il n. I della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 ([RU **1964** 1009](https://fedlex.data.admin.ch/eli/oc/1964/993_989_1009); FF **1962** 1809).
 
@@ -8038,7 +8082,7 @@ Le disposizioni concernenti l’esclusione d’un comproprietario si applicano p
 
 <sup>2</sup> Il giudice può obbligare la parte a cui è attribuito l’animale a versare un adeguato indennizzo alla controparte; egli ne determina liberamente l’ammontare secondo il suo apprezzamento.
 
-<sup>3</sup> Il tribunale adotta le necessarie misure provvisionali, segnatamente in relazione alla sistemazione provvisoria dell’animale.
+<sup>3</sup> Il tribunale adotta le necessarie misure provvisionali, segnatamente in relazione alla sistemazione provvisoria dell’animale.<br>
 
 [^art_651a-1]: Introdotto dal n. I della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore dal 1° apr. 2003 ([RU **2003** 463](https://fedlex.data.admin.ch/eli/oc/2003/100); [FF **2002** 3734](https://fedlex.data.admin.ch/eli/fga/2002/591)[5207](https://fedlex.data.admin.ch/eli/fga/2002/895)).
 
@@ -8134,7 +8178,7 @@ Lo scioglimento della proprietà collettiva di aziende e fondi agricoli è inolt
 
 <sup>1</sup> Il contratto traslativo della proprietà richiede per la sua validità l’atto pubblico.
 
-<sup>2</sup> Le disposizioni a causa di morte e le convenzioni matrimoniali devono essere fatte nelle forme prescritte dal diritto successorio e matrimoniale.
+<sup>2</sup> Le disposizioni a causa di morte e le convenzioni matrimoniali devono essere fatte nelle forme prescritte dal diritto successorio e matrimoniale.<br>
 
 ###### 2. Occupazione
 
@@ -8174,7 +8218,7 @@ Lo scioglimento della proprietà collettiva di aziende e fondi agricoli è inolt
 
 <sup>2</sup> Nella designazione dei territori dev’essere presa in considerazione la natura dei fondi interessati.
 
-<sup>3</sup> L’appartenenza di un fondo a un tale territorio dev’essere comunicata in maniera adeguata agli interessati e menzionata nel registro fondiario.
+<sup>3</sup> L’appartenenza di un fondo a un tale territorio dev’essere comunicata in maniera adeguata agli interessati e menzionata nel registro fondiario.<br>
 
 [^art_660a-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 ([RU **1993** 1404](https://fedlex.data.admin.ch/eli/oc/1993/1404_1404_1404); [FF **1988** III 821](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
 
@@ -8345,7 +8389,7 @@ Nei casi in cui il valore della costruzione superi manifestamente quello del suo
 
 <sup>2</sup> Tale diritto può essere iscritto nel registro fondiario come servitù.
 
-<sup>3</sup> Qualora l’opera sporgente sia fatta senza diritto, ma il vicino danneggiato non abbia fatto opposizione alla stessa a tempo debito, malgrado che fosse riconoscibile, il giudice può, se le circostanze lo esigono, accordare mediante equa indennità, al costruttore in buona fede il diritto reale sull’opera o la proprietà del terreno.
+<sup>3</sup> Qualora l’opera sporgente sia fatta senza diritto, ma il vicino danneggiato non abbia fatto opposizione alla stessa a tempo debito, malgrado che fosse riconoscibile, il giudice può, se le circostanze lo esigono, accordare mediante equa indennità, al costruttore in buona fede il diritto reale sull’opera o la proprietà del terreno.<br>
 
 ###### 3. Diritto di superficie
 
@@ -9303,7 +9347,7 @@ L’estensione dei diritti di passaggio, quali i sentieri nei campi e nei boschi
 
 <sup>1</sup> Se per l’esercizio della servitù sono necessarie delle opere, spetta all’avente diritto il mantenerle.
 
-<sup>2</sup> Se le opere servono anche gli interessi del fondo serviente, la manutenzione è fatta in comune, in proporzione dei rispettivi vantaggi. Una diversa convenzione vincola l’acquirente del fondo dominante o del fondo serviente se risulta dai documenti giustificativi del registro fondiario.[^art_741-1]
+<sup>2</sup> Se le opere servono anche gli interessi del fondo serviente, la manutenzione è fatta in comune, in proporzione dei rispettivi vantaggi. Una diversa convenzione vincola l’acquirente del fondo dominante o del fondo serviente se risulta dai documenti giustificativi del registro fondiario.[^art_741-1]<br>
 
 [^art_741-1]: Nuovo testo giusta il n. I 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 ([RU **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 4845](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
@@ -9349,7 +9393,7 @@ L’estensione dei diritti di passaggio, quali i sentieri nei campi e nei boschi
 
 <sup>2</sup> Esso attribuisce all’usufruttuario il pieno godimento della cosa, salvo contraria disposizione.
 
-<sup>3</sup> L’esercizio dell’usufrutto su un fondo può anche essere limitato a una determinata parte di un edificio o del fondo.[^art_745-1]
+<sup>3</sup> L’esercizio dell’usufrutto su un fondo può anche essere limitato a una determinata parte di un edificio o del fondo.[^art_745-1]<br>
 
 [^art_745-1]: Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004 ([RU **2003** 4121](https://fedlex.data.admin.ch/eli/oc/2003/613); [FF **2002** 4208](https://fedlex.data.admin.ch/eli/fga/2002/775)).
 
@@ -9977,7 +10021,7 @@ Il riscatto si fa per la somma iscritta nel registro come valore totale dell’o
 
 <sup>1</sup> Nella costituzione del pegno immobiliare si deve specialmente indicare il fondo dato in pegno.
 
-<sup>2</sup> Le parti di un fondo non possono essere costituite in pegno prima che la divisione sia iscritta nel registro fondiario.
+<sup>2</sup> Le parti di un fondo non possono essere costituite in pegno prima che la divisione sia iscritta nel registro fondiario.<br>
 
 ###### b. Più fondi
 
@@ -10899,7 +10943,7 @@ Il pegno posteriore di un credito richiede per la sua validità l’avviso scrit
 
 <sup>2</sup> I Cantoni possono stabilire che questa autorizzazione sia data soltanto ad istituti pubblici del Cantone o dei Comuni o ad istituti di utilità pubblica.
 
-<sup>3</sup> Essi possono imporre tasse particolari sull’esercizio di tali imprese.
+<sup>3</sup> Essi possono imporre tasse particolari sull’esercizio di tali imprese.<br>
 
 ###### II. Durata
 
@@ -11125,7 +11169,7 @@ Chi in buona fede ha ricevuto una cosa mobile a titolo di proprietà o di un dir
 
 <sup>3</sup> Del resto la restituzione ha luogo secondo le norme relative ai diritti del possessore di buona fede.
 
-[^art_934-1]: <sup> Nuovo testo </sup>giusta <sup>il n. I della LF del 4 ott. 2002 (Articolo di principio sugli animali),</sup> <sup>in vigore dal 1° apr. 2003 (</sup>[<sup>RU </sup><sup>**2003**</sup><sup> 463</sup>](https://fedlex.data.admin.ch/eli/oc/2003/100)<sup>; </sup>[<sup>FF </sup><sup>**2002**</sup><sup> 3734 </sup>](https://fedlex.data.admin.ch/eli/fga/2002/591)<sup>[5207](https://fedlex.data.admin.ch/eli/fga/2002/895)).</sup>
+[^art_934-1]: Nuovo testo giusta il n. I della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore dal 1° apr. 2003 ([RU **2003** 463](https://fedlex.data.admin.ch/eli/oc/2003/100); [FF **2002** 3734](https://fedlex.data.admin.ch/eli/fga/2002/591)[5207](https://fedlex.data.admin.ch/eli/fga/2002/895)).
 [^art_934-2]: [RS **444.1**](https://fedlex.data.admin.ch/eli/cc/2005/317)
 [^art_934-3]: Introdotto dall’art. 32 n. 1 della L del 20 giu. 2003 sul trasferimento dei beni culturali, in vigore dal 1° giu. 2005 ([RU **2005** 1869](https://fedlex.data.admin.ch/eli/oc/2005/317); [FF **2002** 457](https://fedlex.data.admin.ch/eli/fga/2002/93)).
 
@@ -11141,7 +11185,7 @@ Il denaro ed i titoli al portatore non possono essere rivendicati contro il dete
 
 <sup>1</sup> Chi ha acquistato il possesso della cosa mobile non essendo in buona fede, può sempre essere costretto alla restituzione da parte del precedente possessore.
 
-<sup>2</sup> Se però lo stesso possessore precedente non l’aveva acquistata in buona fede, egli non può rivendicarla da un possessore susseguente.
+<sup>2</sup> Se però lo stesso possessore precedente non l’aveva acquistata in buona fede, egli non può rivendicarla da un possessore susseguente.<br>
 
 ###### 5. Presunzione per i fondi
 
@@ -11944,7 +11988,7 @@ Ai procedimenti pendenti al momento dell’entrata in vigore della modifica del 
 
 Nei processi di divorzio pendenti al momento dell’entrata in vigore della modifica del presente Codice del 19 dicembre 2003[^art_7c-2] e che devono essere giudicati da un’istanza cantonale si applica il termine di separazione previsto dalla legge nuova.
 
-[^art_7c-1]: Nuovo testo giusta il n. I della LF del 19 dic. 2003 (Termine di separazione nel diritto del divorzio), in vigore dal 1° giu. 2004 ([RU **2004** 2161](https://fedlex.data.admin.ch/eli/oc/2004/254); [FF **2003** 7101](https://fedlex.data.admin.ch/eli/fga/2003/1406)[5066](https://fedlex.data.admin.ch/eli/fga/2003/893)).
+[^art_7c-1]: Introdotto dal n. I della LF del 19 dic. 2003 (Termine di separazione nel diritto del divorzio), in vigore dal 1° giu. 2004 ([RU **2004** 2161](https://fedlex.data.admin.ch/eli/oc/2004/254); [FF **2003** 7101](https://fedlex.data.admin.ch/eli/fga/2003/1406)[5066](https://fedlex.data.admin.ch/eli/fga/2003/893)).
 [^art_7c-2]: [RU **2004** 2161](https://fedlex.data.admin.ch/eli/oc/2004/254)
 
 ###### 4. Previdenza professionale
@@ -12669,7 +12713,7 @@ Le disposizioni di questo codice sui diritti reali sono applicabili in generale 
 
 <sup>2</sup> I Cantoni possono prescrivete che queste forme, anche prima o senza l’introduzione del registro fondiario, abbiano gli effetti di questo per la nascita, la trasmissione, le modificazioni e l’estinzione dei diritti reali.
 
-<sup>3</sup> Per contro, fin che non sia introdotto il registro fondiario od un altro organo di pubblicità parificato al medesimo, non possono verificarsi gli effetti derivanti dal registro a favore dei terzi di buona fede.
+<sup>3</sup> Per contro, fin che non sia introdotto il registro fondiario od un altro organo di pubblicità parificato al medesimo, non possono verificarsi gli effetti derivanti dal registro a favore dei terzi di buona fede.<br>
 
 #### F. Prescrizione
 
@@ -12789,7 +12833,7 @@ Le concessioni di acque pubbliche, in quanto siano date per almeno trent’anni 
 
 La legge federale dell’11 aprile 1889[^art_58-2] sulla esecuzione e sul fallimento rimarrà modificata come segue dall’entrata in vigore del presente codice:
 
-…[^art_58-3]
+…[^art_58-3]<br>
 
 [^art_58-1]: Nuova numerazione degli ultimi quattro articoli, risultante dall’abrogazione degli articoli 58 e 59 originari, giusta il n. I delle disp. trans. CO, in vigore dal 1° gen. 1912 ([RU **27** 377](https://fedlex.data.admin.ch/eli/oc/27/317_321_377)e CS **2** 193; ediz. ted. BBl **1905** II 1, **1909** III 725, **1911** I 845, ediz. franc. FF **1905** II 1, **1909** III 747, **1911** I 695).
 [^art_58-2]: [RS **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
@@ -13023,7 +13067,7 @@ Se un coniuge afferma che un oggetto è bene riservato deve fornirne la prova.
 
 <sup>2</sup> Il marito è proprietario dei beni da lui apportati e di ogni sostanza coniugale che non sia apporto della moglie.
 
-<sup>3</sup> Le rendite della moglie ed i frutti naturali dei di lei apporti diventano proprietà del marito dal momento della scadenza o della separazione, sotto riserva delle disposizioni circa i beni riservati.
+<sup>3</sup> Le rendite della moglie ed i frutti naturali dei di lei apporti diventano proprietà del marito dal momento della scadenza o della separazione, sotto riserva delle disposizioni circa i beni riservati.<br>
 
 ###### III. Prova
 
@@ -13177,7 +13221,7 @@ Il marito è responsabile:
 
 <sup>2</sup> Se esistono dei crediti del marito, sono dedotti.
 
-<sup>3</sup> La moglie ricupera in proprietà gli enti patrimoniali che si rinvengono in natura.
+<sup>3</sup> La moglie ricupera in proprietà gli enti patrimoniali che si rinvengono in natura.<br>
 
 ###### 2. Privilegio
 
@@ -13436,7 +13480,7 @@ Il coniuge superstite può domandare che nella divisione i beni da esso apportat
 
 <sup>2</sup> Se muore uno dei figli lasciando discendenti, gli altri membri della comunione possono domandarne l’esclusione.
 
-<sup>3</sup> Morendo senza discendenti, la sua parte rimane in comune, riservato ogni diritto degli eredi estranei alla comunione.
+<sup>3</sup> Morendo senza discendenti, la sua parte rimane in comune, riservato ogni diritto degli eredi estranei alla comunione.<br>
 
 ###### 5. Modo della divisione
 
@@ -13590,4 +13634,4 @@ Le rendite ed i guadagni appartengono al coniuge dalla cui sostanza o dal cui la
 
 <sup>2</sup> Ognuno ha il diritto di esaminare il registro dei beni matrimoniali e di chiederne degli estratti.
 
-<sup>3</sup> La pubblicazione delle convenzioni matrimoniali indica soltanto il regime dei beni adottato dai coniugi.
+<sup>3</sup> La pubblicazione delle convenzioni matrimoniali indica soltanto il regime dei beni adottato dai coniugi.**<br>**
