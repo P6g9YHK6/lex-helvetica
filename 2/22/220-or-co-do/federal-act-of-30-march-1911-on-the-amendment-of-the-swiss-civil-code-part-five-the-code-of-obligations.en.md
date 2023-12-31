@@ -3,8 +3,8 @@ sr: "220"
 title: "Federal Act of 30 March 1911 on the Amendment of the Swiss Civil Code (Part Five: The Code of Obligations)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20230901/en"
-version_date: "2023-09-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20240101/en"
+version_date: "2024-01-01"
 type: "Federal act"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -17,7 +17,7 @@ English is not an official language of the Swiss Confederation. This translation
 
 (Part Five: The Code of Obligations)
 
-of 30 March 1911 (Status as of 1 September 2023)
+of 30 March 1911 (Status as of 1 January 2024)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -4293,7 +4293,7 @@ The employer may handle data concerning the employee only to the extent that suc
 
 - a. a female employee who is prevented from working by pregnancy for up to two months;
 - b. a female employee who has taken maternity leave in accordance with Article 329*f*;
-- c.[^art_329b-3] a male employee who has taken paternity leave in accordance with Article 329*g*;
+- c.[^art_329b-3] an employee who has taken parental leave in accordance with Article 329*g* or leave in the event of the mother’s death in accordance with Article 329*g*<sup>bis</sup>;
 - d. an employee who has taken carer’s leave in accordance with Article 329*i*,
 - e.[^art_329b-4] an employee who has taken adoption leave in accordance with Article 329*j*.[^art_329b-5]
 
@@ -4301,7 +4301,7 @@ The employer may handle data concerning the employee only to the extent that suc
 
 [^art_329b-1]: Amended by Art. 117 of the FA of 25 June 1982 on Unemployment Insurance, in force since 1 Jan. 1984 ([AS **1982** 2184](https://fedlex.data.admin.ch/eli/oc/1982/2184_2184_2184), [**1983** 1204](https://fedlex.data.admin.ch/eli/oc/1983/1204_1204_1204); [BBl **1980** III 489](https://fedlex.data.admin.ch/eli/fga/1980/3_489_485_469)).
 [^art_329b-2]: Amended by Art. 13 of the FA of 6 Oct. 1989 on Youth Work, in force since 1 Jan. 1991 ([AS **1990** 2007](https://fedlex.data.admin.ch/eli/oc/1990/2007_2007_2007); [BBl **1988** I 825](https://fedlex.data.admin.ch/eli/fga/1988/1_825_777_641)).
-[^art_329b-3]: Amended by Annex No 1 of the FA of 1 Oct. 2021, in force since 1 Jan. 2023 ([AS **2022** 468](https://fedlex.data.admin.ch/eli/oc/2022/468); [BBl **2019** 7095](https://fedlex.data.admin.ch/eli/fga/2019/2553), [7303](https://fedlex.data.admin.ch/eli/fga/2019/2640)).
+[^art_329b-3]: Amended by Annex No 1 of the FA of 17 March 2023 (Daily Allowance for the Surviving Parent), in force since 1 Jan. 2024 ([AS **2023** 680](https://fedlex.data.admin.ch/eli/oc/2023/680); [BBl **2022** 2515](https://fedlex.data.admin.ch/eli/fga/2022/2515), [2742](https://fedlex.data.admin.ch/eli/fga/2022/2742)).
 [^art_329b-4]: Amended by Annex No 1 of the FA of 1 Oct. 2021, in force since 1 Jan. 2023 ([AS **2022** 468](https://fedlex.data.admin.ch/eli/oc/2022/468); [BBl **2019** 7095](https://fedlex.data.admin.ch/eli/fga/2019/2553), [7303](https://fedlex.data.admin.ch/eli/fga/2019/2640)).
 [^art_329b-5]: Amended by No II 1 of the FA of 20 Dec. 2019 on Improving the Compatibility of Work and Caring for Family Members, in force since 1 July 2021 ([AS **2020** 4525](https://fedlex.data.admin.ch/eli/oc/2020/799); [BBl **2019** 4103](https://fedlex.data.admin.ch/eli/fga/2019/1504)).
 [^art_329b-6]: Inserted by No I of the FA of 16 Dec. 1983, in force since 1 July 1984 ([AS **1984** 580](https://fedlex.data.admin.ch/eli/oc/1984/580_580_580); [BBl **1982** III 201](https://fedlex.data.admin.ch/eli/fga/1982/3_201_177_161)).
@@ -4346,22 +4346,42 @@ The employer may handle data concerning the employee only to the extent that suc
 
 <sup>1</sup> After having given birth, a female employee is entitled to maternity leave of at least 14 weeks.
 
-<sup>2</sup> In the event of the hospitalisation of the new-born child, the maternity leave shall be extended by the extended period of payment of the maternity allowance.[^art_329f-2]
+<sup>2</sup> In the event of the hospitalisation of the new-born child, the maternity leave shall be extended by the extended period of payment the maternity allowance.[^art_329f-2]
+
+<sup>3</sup> In the event of the death of the other parent during the six months following the birth of the child, a female employee is entitled to two additional weeks of leave; she may take this leave in full weeks or on a day-to-day basis within a period of six months from the day after the death.[^art_329f-3]
 
 [^art_329f-1]: Inserted by Annex No 1 to the FA of 3 Oct. 2003, in force since 1 July 2005 ([AS **2005** 1429](https://fedlex.data.admin.ch/eli/oc/2005/217); [BBl **2002** 7522](https://fedlex.data.admin.ch/eli/fga/2002/1197), [**2003** 1112](https://fedlex.data.admin.ch/eli/fga/2003/169)[2923](https://fedlex.data.admin.ch/eli/fga/2003/381)).
 [^art_329f-2]: Inserted by No II of the FA of 18 Dec. 2020, in force since 1 July 2021 ([AS **2021** 288](https://fedlex.data.admin.ch/eli/oc/2021/288); [BBl **2019** 141](https://fedlex.data.admin.ch/eli/fga/2019/9)).
+[^art_329f-3]: Inserted by Annex No 1 of the FA of 17 March 2023 (Daily Allowance for the Surviving Parent), in force since 1 Jan. 2024 ([AS **2023** 680](https://fedlex.data.admin.ch/eli/oc/2023/680); [BBl **2022** 2515](https://fedlex.data.admin.ch/eli/fga/2022/2515), [2742](https://fedlex.data.admin.ch/eli/fga/2022/2742)).
 
-###### 5. Paternity leave
+###### 5. Parental leave
+
+###### a. General
 
 ###### Art. 329*g*[^art_329g-1]
 
-<sup>1</sup> An employee who is legally the father at the time of the birth of a child or who becomes the legal father within the following six months is entitled to paternity leave of two weeks.
+<sup>1</sup> The following persons are entitled to parental leave of two weeks:
 
-<sup>2</sup> Paternity leave must be taken within six months of the birth of the child.
+- a. an employee who is legally the father at the time of the birth of a child or who becomes the legal father within the following six months;
+- b. a female employee who is legally the other parent at the time of the birth of the child.
 
-<sup>3</sup> It may be taken in full weeks or on a day-to-day basis.
+<sup>2</sup> Parental leave must be taken within six months of the birth of the child. This period is suspended during leave in accordance with Article 329*g*<sup>bis</sup>.
 
-[^art_329g-1]: Inserted by No II 1 of the FA of 20 Dec. 2019 on Improving the Compatibility of Employment and Caring for Family Members, in force since 1 Jan. 2021 ([AS **2020** 4525](https://fedlex.data.admin.ch/eli/oc/2020/799); [BBl **2019** 4103](https://fedlex.data.admin.ch/eli/fga/2019/1504)).
+<sup>3</sup> The leave may be taken in full weeks or on a day-to-day basis.
+
+[^art_329g-1]: Inserted by No II 1 of the FA of 20 Dec. 2019 on Improving the Compatibility of Employment and Caring for Family Members ([AS **2020** 4525](https://fedlex.data.admin.ch/eli/oc/2020/799); [BBl **2019** 4103](https://fedlex.data.admin.ch/eli/fga/2019/1504)). Amended by Annex No 1 of the FA of 17 March 2023 (Daily Allowance for the Surviving Parent), in force since 1 Jan. 2024 ([AS **2023** 680](https://fedlex.data.admin.ch/eli/oc/2023/680); [BBl **2022** 2515](https://fedlex.data.admin.ch/eli/fga/2022/2515), [2742](https://fedlex.data.admin.ch/eli/fga/2022/2742)).
+
+###### b. In the event of the mother’s death
+
+###### Art. 329*g*<sup>bis </sup>[^art_329gbis-1]
+
+<sup>1</sup> If the mother dies on the day of the birth or during the 14 weeks thereafter, the other parent is entitled to leave of 14 weeks; this leave must be taken on consecutive days from the date of the death.
+
+<sup>2</sup> The other parent is entitled to the leave if the relationship with the child is established on the date of death or during the 14 weeks thereafter.
+
+<sup>3</sup> In the event of the hospitalisation of the new-born child in accordance with Article 329*f* paragraph 2, leave in accordance with paragraph 1 shall be extended by the duration of the hospitalisation, up to a maximum of eight weeks.
+
+[^art_329gbis-1]: Inserted by Annex No 1 of the FA of 17 March 2023 (Daily Allowance for the Surviving Parent), in force since 1 Jan. 2024 ([AS **2023** 680](https://fedlex.data.admin.ch/eli/oc/2023/680); [BBl **2022** 2515](https://fedlex.data.admin.ch/eli/fga/2022/2515), [2742](https://fedlex.data.admin.ch/eli/fga/2022/2742)).
 
 ###### 6. Leave to care for family members
 
@@ -4437,7 +4457,7 @@ An employee is entitled to paid leave for the time he or she spends caring for a
 - d. the salary and any additional benefits;
 - e. the length of the working week.
 
-<sup>2</sup> In the event of changes to the contractual elements that are subject to the duty of information pursuant to paragraph 1 during the employment relationship, the employee must be informed of such changes in writing within one month of their entry into force.**<br>**
+<sup>2</sup> In the event of changes to the contractual elements that are subject to the duty of information pursuant to paragraph 1 during the employment relationship, the employee must be informed of such changes in writing within one month of their entry into force.
 
 [^art_330b-1]: Inserted by Art. 2 No 2 of the FA of 17 Dec. 2004 approving and implementing the Protocol relating to the extension of the Agreement between the European Community and its Member States, of the one part, and the Swiss Confederation, of the other, on the free movement of persons to new EU member states and approving the revision of the accompanying measures on the free movement of persons, in force since 1 April 2006 ([AS **2006** 979](https://fedlex.data.admin.ch/eli/oc/2006/178); [BBl **2004** 5891](https://fedlex.data.admin.ch/eli/fga/2004/1081)[6565](https://fedlex.data.admin.ch/eli/fga/2004/1105)).
 
@@ -4678,10 +4698,10 @@ If the company or part thereof is transferred during a debt restructuring morato
 
 <sup>2</sup> These notice periods may be varied by written individual, standard or collective employment contract; however, they may be reduced to less than one month only by collective employment contract and only for the first year of service.
 
-<sup>3</sup> If the employer terminates the employment relationship and if the employee is entitled to paternity leave in accordance with Article 329*g* before the end of the employment relationship, the period of notice of termination shall be extended by the number of days of paternity leave not yet taken.[^art_335c-2]
+<sup>3</sup> If the employer terminates the employment relationship and if the employee is entitled to parental leave in accordance with Article 329*g* before the end of the employment relationship, the period of notice of termination shall be extended by the number of days of paternity leave not yet taken.[^art_335c-2]
 
 [^art_335c-1]: Inserted by No I of the FA of 18 March 1988, in force since 1 Jan. 1989 ([AS **1988** 1472](https://fedlex.data.admin.ch/eli/oc/1988/1472_1472_1472); [BBl **1984** II 551](https://fedlex.data.admin.ch/eli/fga/1984/2_551_574_494)).
-[^art_335c-2]: Inserted by Annex No 1 of the FA of 27 Sept. 2019, in force since 1 Jan. 2021 ([AS **2020** 4689](https://fedlex.data.admin.ch/eli/oc/2020/844); [BBl **2019** 3405](https://fedlex.data.admin.ch/eli/fga/2019/1215)[3851](https://fedlex.data.admin.ch/eli/fga/2019/1398)).
+[^art_335c-2]: Inserted by Annex No 1 of the FA of 27 Sept. 2019([AS **2020** 4689](https://fedlex.data.admin.ch/eli/oc/2020/844); [BBl **2019** 3405](https://fedlex.data.admin.ch/eli/fga/2019/1215)[3851](https://fedlex.data.admin.ch/eli/fga/2019/1398)). Amended by Annex No 1 of the FA of 17 March 2023 (Daily Allowance for the Surviving Parent), in force since 1 Jan. 2024 ([AS **2023** 680](https://fedlex.data.admin.ch/eli/oc/2023/680); [BBl **2022** 2515](https://fedlex.data.admin.ch/eli/fga/2022/2515), [2742](https://fedlex.data.admin.ch/eli/fga/2022/2742)).
 
 ###### II<sup>bis</sup>. Mass redundancies
 
@@ -4703,7 +4723,7 @@ Mass redundancies are notices of termination given by the employer to employees 
 
 <sup>1</sup> The provisions governing mass redundancies apply equally to fixed-term employment relationships terminated prior to expiry of their agreed duration.
 
-<sup>2</sup> They do not apply in the event of cessation of business operations by court order or in the case of mass redundancies due to bankruptcy or under a composition agreement with assignment of assets.[^art_335e-2]**<br>**
+<sup>2</sup> They do not apply in the event of cessation of business operations by court order or in the case of mass redundancies due to bankruptcy or under a composition agreement with assignment of assets.[^art_335e-2]
 
 [^art_335e-1]: Inserted by No I of the FA of 17 Dec. 1993, in force since 1 May 1994 ([AS **1994** 804](https://fedlex.data.admin.ch/eli/oc/1994/804_804_804); [BBl **1993** I 805](https://fedlex.data.admin.ch/eli/fga/1993/1_805_757_609)).
 [^art_335e-2]: Amended by the Annex to the FA of 21 June 2013, in force since 1 Jan. 2014 ([AS **2013** 4111](https://fedlex.data.admin.ch/eli/oc/2013/757); [BBl **2010** 6455](https://fedlex.data.admin.ch/eli/fga/2010/1144)).
@@ -4856,7 +4876,9 @@ The provisions on the social plan (Art. 335*h*–335*j*) do not apply to mass re
 - b. while the employee through no fault of his own is partially or entirely prevented from working by illness or accident for up to 30 days in the first year of service, 90 days in the second to fifth years of service and 180 days in the sixth and subsequent years of service;
 - c. during the pregnancy of an employee and the sixteen weeks following birth;
 - c<sup>bis</sup>.[^art_336c-4] before the end of the extended period of maternity leave in accordance with Article 329*f* paragraph 2;
-- c<sup>ter</sup>.[^art_336c-5] for as long as the employee is entitled to carer’s leave under Article 329*i*, but for no longer than six months from the day on which the period within which to take the leave begins;
+- c<sup>ter</sup>.[^art_336c-5] between the start of leave in accordance with Article 329*f* paragraph 3 and the last day of leave taken, but for a maximum of three months from the end of the period in accordance with letter c;
+- c<sup>quater</sup>.[^art_336c-6] for as long as the employee is entitled to carer’s leave under Article 329*i*, but for no longer than six months from the day on which the period within which to take the leave begins;
+- c<sup>quinquies</sup>.[^art_336c-7] while leave is being taken in accordance with Article 329*g*<sup>bis</sup>;
 - d. while the employee is participating with the employer’s consent in an overseas aid project ordered by the competent federal authority.
 
 <sup>2</sup> Any notice of termination given during the proscribed periods stipulated in paragraph 1 is void; by contrast, where such notice was given prior to the commencement of a proscribed period but the notice period has not yet expired at that juncture, it is suspended and does not resume until the proscribed period has ended.
@@ -4867,7 +4889,9 @@ The provisions on the social plan (Art. 335*h*–335*j*) do not apply to mass re
 [^art_336c-2]: Amended by Annex No 3 to the FA of 6 Oct. 1995 on Alternative Civilian Service, in force since 1 Oct. 1996 ([AS **1996** 1445](https://fedlex.data.admin.ch/eli/oc/1996/1445_1445_1445); [BBl **1994** III 1609](https://fedlex.data.admin.ch/eli/fga/1994/3_1609_1579_1445)).
 [^art_336c-3]: Revised by the Federal Assembly Drafting Committee (Art. 33 ParlPA; [AS **1974** 1051](https://fedlex.data.admin.ch/eli/oc/1974/1051_1051_1051)).
 [^art_336c-4]: Inserted by No II of the FA of 18 Dec. 2020, in force since 1 July 2021 ([AS **2021** 288](https://fedlex.data.admin.ch/eli/oc/2021/288); [BBl **2019** 141](https://fedlex.data.admin.ch/eli/fga/2019/9)).
-[^art_336c-5]: Originally let. c<sup>bis</sup>. Inserted by No II 1 of the FA of 20 Dec. 2019 on Improving the Compatibility of Work and Caring for Family Members, in force since 1 July 2021 ([AS **2020** 4525](https://fedlex.data.admin.ch/eli/oc/2020/799); [BBl **2019** 4103](https://fedlex.data.admin.ch/eli/fga/2019/1504)).
+[^art_336c-5]: Inserted by Annex No 1 of the FA of 17 March 2023 (Daily Allowance for the Surviving Parent), in force since 1 Jan. 2024 ([AS **2023** 680](https://fedlex.data.admin.ch/eli/oc/2023/680); [BBl **2022** 2515](https://fedlex.data.admin.ch/eli/fga/2022/2515), [2742](https://fedlex.data.admin.ch/eli/fga/2022/2742)).
+[^art_336c-6]: Originally let. c<sup>bis</sup>, then c<sup>ter</sup>. Inserted by No II 1 of the FA of 20 Dec. 2019 on Improving the Compatibility of Work and Caring for Family Members, in force since 1 July 2021 ([AS **2020** 4525](https://fedlex.data.admin.ch/eli/oc/2020/799); [BBl **2019** 4103](https://fedlex.data.admin.ch/eli/fga/2019/1504)).
+[^art_336c-7]: Inserted by Annex No 1 of the FA of 17 March 2023 (Daily Allowance for the Surviving Parent), in force since 1 Jan. 2024 ([AS **2023** 680](https://fedlex.data.admin.ch/eli/oc/2023/680); [BBl **2022** 2515](https://fedlex.data.admin.ch/eli/fga/2022/2515), [2742](https://fedlex.data.admin.ch/eli/fga/2022/2742)).
 
 ###### b. By the employee
 
@@ -5139,7 +5163,7 @@ An apprenticeship contract is a contract whereby the employer undertakes to prov
 
 - a. the specialist supervising the training lacks the professional skills or personal qualities required to train the apprentice;
 - b. the apprentice does not have the physical or intellectual aptitude required for his training or if his health or morals are in doubt; the apprentice and, where applicable, his legal representative must be heard beforehand;
-- c. the training cannot be completed or can only be completed under fundamentally different conditions.**<br>**
+- c. the training cannot be completed or can only be completed under fundamentally different conditions
 
 ###### 2. Certificate of apprenticeship
 
@@ -5563,34 +5587,61 @@ A canton issuing a standard employment contract pursuant to Article 360*a* must 
 
 <sup>1</sup> It is not permissible to derogate from the following provisions to the detriment of either the employer or the employee by individual agreement, standard employment contract or collective employment contract:
 
-- Article 321*c*: paragraph 1 (overtime);
-- Article 323: paragraph 4 (advances);
-- Article 323*b*: paragraph 2 (set-off against countervailing claims);
-- Article 325: paragraph 2 (assignment and pledge of salary claims);
-- Article 326: paragraph 2 (allocation of work);
-- Article 329*d*: paragraph 2 and 3 (holiday pay);
-- Article 331: paragraphs 1 and 2 (employee benefits scheme contributions);
-- Article 331*b*: (assignment and pledge of claims to occupational benefits);[^art_361-1]
-- ...[^art_361-2]
-- Article 334: paragraph 3 (termination of long-term employment relationships);
-- Article 335: (termination of employment relationships);
-- Article 335*k*: (social plan during bankruptcy or composition proceedings)[^art_361-3]
-- Article 336: paragraph 1 (wrongful termination);
-- Article 336*a*: (compensation in the event of wrongful termination);
-- Article 336*b*: (compensation procedure);
-- Article 336*d*: (termination by the employee at an inopportune juncture);
-- Article 337: paragraphs 1 and 2 (termination with immediate effect for good cause);
-- Article 337*b*: paragraph 1 (consequences of justified termination);
-- Article 337*d*: (consequences of failure to take up post or departure without just cause);
-- Article 339: paragraph 1 (maturity of claims);
-- Article 339*a*: (return);
-- Article 340*b*: paragraph 1 and 2 (consequences of infringement of the prohibition of competition);
-- Article 342: paragraph 2 (civil law effects of public law);
-- ...[^art_361-4]
-- Article 346: (early termination of apprenticeship contract);
-- Article 349*c*: paragraph 3 (prevention from travelling);
-- Article 350: (termination in special cases);
-- Article 350*a*: paragraph 2 (return).[^art_361-5]
+Article 321*c*: paragraph 1 (overtime);
+
+Article 323: paragraph 4 (advances);
+
+Article 323*b*: paragraph 2 (set-off against countervailing claims);
+
+Article 325: paragraph 2 (assignment and pledge of salary claims);
+
+Article 326: paragraph 2 (allocation of work);
+
+Article 329*d*: paragraph 2 and 3 (holiday pay);
+
+Article 331: paragraphs 1 and 2 (employee benefits scheme contributions);
+
+Article 331*b*: (assignment and pledge of claims to occupational benefits);[^art_361-1]
+
+...[^art_361-2]
+
+Article 334: paragraph 3 (termination of long-term employment relationships);
+
+Article 335: (termination of employment relationships);
+
+Article 335*k*: (social plan during bankruptcy or composition proceedings)[^art_361-3]
+
+Article 336: paragraph 1 (wrongful termination);
+
+Article 336*a*: (compensation in the event of wrongful termination);
+
+Article 336*b*: (compensation procedure);
+
+Article 336*d*: (termination by the employee at an inopportune juncture);
+
+Article 337: paragraphs 1 and 2 (termination with immediate effect for good cause);
+
+Article 337*b*: paragraph 1 (consequences of justified termination);
+
+Article 337*d*: (consequences of failure to take up post or departure without just cause);
+
+Article 339: paragraph 1 (maturity of claims);
+
+Article 339*a*: (return);
+
+Article 340*b*: paragraph 1 and 2 (consequences of infringement of the prohibition of competition);
+
+Article 342: paragraph 2 (civil law effects of public law);
+
+...[^art_361-4]
+
+Article 346: (early termination of apprenticeship contract);
+
+Article 349*c*: paragraph 3 (prevention from travelling);
+
+Article 350: (termination in special cases);
+
+Article 350*a*: paragraph 2 (return).[^art_361-5]
 
 <sup>2</sup> Any agreement or clause of a standard employment contract or collective employment contract that derogates from the aforementioned provisions to the detriment of the employer or the employee is void.
 
@@ -5602,88 +5653,150 @@ A canton issuing a standard employment contract pursuant to Article 360*a* must 
 
 ##### B. Provisions from which no derogation is permissible to the detriment of the employee
 
-###### **Article 362**
+###### Art. 362
 
-<sup>1</sup> It is not permissible to derogate from the following provisions to the detriment of the employee by individual agreement, standard employment contract or collective employment contract:[^article_362-1]
+<sup>1</sup> It is not permissible to derogate from the following provisions to the detriment of the employee by individual agreement, standard employment contract or collective employment contract:[^art_362-1]
 
-- Article 321*e*: (employee’s liability);
-- Article 322*a*: paragraphs 2 and 3 (share in the business results);
-- Article 322*b*: paragraphs 1 and 2 (entitlement to commission);
-- Article 322*c*: (statement of commission);
-- Article 323*b*: paragraph 1, second sentence (salary statement);
-- Article 324: (salary where employer fails to accept work);
-- Article 324*a*: paragraphs 1 and 3 (salary where employee is prevented from working);
-- Article 324*b*: (salary where employee has compulsory insurance);
-- Article 326: paragraphs 1, 3 and 4 (piece work);
-- Article 326*a*: (piece work rates);
-- Article 327*a*: paragraph 1 (reimbursement of expenses in general);
-- Article 327*b*: paragraph 1 (reimbursement of expenses for motor vehicles);
-- Article 327*c*: paragraph 2 (advances for expenses);
-- Article 328: (protection of the employee’s personality rights in general);
-- Article 328*a*: (protection of personality rights of employees living in the employer’s household);
-- Article 328*b*: (protection when handling personal data);[^article_362-2]
-- Article 329: paragraphs 1, 2 and 3 (days off work);
-- Article 329*a*: paragraphs 1 and 3 (holiday entitlement);
-- Article 329*b*: paragraphs 2 and 3 (reduction of holiday entitlement);
-- Article 329*c*: (consecutive weeks and timing of holidays);
-- Article 329*d*: paragraph 1 (holiday pay);
-- Article 329*e*: paragraphs 1 and 3 (leave for youth work);[^article_362-3]
-- Article 329*f*: (maternity leave);[^article_362-4]
-- Article 329*g*: (paternity leave);[^article_362-5]
-- Article 329*h*: (leave to care for family members);[^article_362-6]
-- Article 329*i*: (Leave to care for a child whose health is seriously impaired by illness or accident);[^article_362-7]
-- Article 329*j*: (Adoption leave);[^article_362-8]
-- Article 330: paragraphs 1, 3 and 4 (security);
-- Article 330*a*: (reference);
-- Article 331: paragraphs 3 and 4 (contributions and information for employee benefits);
-- Article 331*a*: (beginning and end of insurance cover);[^article_362-9]
-- ...[^article_362-10]
-- Article 332: paragraph 4 (remuneration for inventions);
-- Article 333: paragraph 3 (liability in the event of transfer of employment relationships);
-- Article 335*c*: (notice periods)[^article_362-11]
-- Article 335*i*: (duty to negotiate in order to conclude a social plan)[^article_362-12]
-- Article 335*j*: (preparation of the social plan by an arbitral tribunal)[^article_362-13]
-- Article 336: paragraph 2 (wrongful termination by the employer);
-- Article 336*c*: (termination by the employer at an inopportune juncture);
-- Article 337*a*: (termination with immediate effect because salary is at risk);
-- Article 337*c*: paragraph 1 (consequences of termination without just cause);
-- Article 338: (death of the employee);
-- Article 338*a*: (death of the employer);
-- Article. 339*b*: (Requirements for severance allowance);
-- Article. 339*d*: (benefits in lieu);
-- Article. 340: paragraph 1 (Requirements for prohibition of competition);
-- Article. 340*a*: paragraph 1 (restrictions on prohibition of competition);
-- Article. 340*c*: (extinction of prohibition of competition);
-- Article. 341: paragraph 1 (no right of waiver);
-- Article. 345*a*: (obligations of the master[^article_362-14]);
-- Article. 346*a*: (certificate of apprenticeship);
-- Article. 349*a*: paragraph 1 (commercial traveller’s salary);
-- Article. 349*b*: paragraph 3 (payment of commission);
-- Article. 349*c*: paragraph 1 (salary where prevented from travelling);
-- Article. 349*e*: paragraph 1 (commercial traveller’s lien);
-- Article. 350*a*: paragraph 1 (commission on termination of the employment relationship);
-- Article. 352*a*: paragraph 3 (home worker’s liability);
-- Article. 353: (acceptance of completed work);
-- Article. 353*a*: (payment of salary);
-- Article. 353*b*: paragraph 1 (salary where home worker is prevented from working).[^article_362-15]
+Article 321*e*: (employee’s liability);
 
-[^article_362-1]: Amended by No II 1 of the FA of 20 Dec. 2019 on Improving the Compatibility of Employment and Caring for Family Members, in force since 1 Jan. 2021 ([AS **2020** 4525](https://fedlex.data.admin.ch/eli/oc/2020/799); [BBl **2019** 4103](https://fedlex.data.admin.ch/eli/fga/2019/1504)).
-[^article_362-2]: Inserted by Annex No 2 to the FA of 19 June 1992 on Data Protection, in force since 1 July 1993 ([AS **1993** 1945](https://fedlex.data.admin.ch/eli/oc/1993/1945_1945_1945); [BBl **1988** II 413](https://fedlex.data.admin.ch/eli/fga/1988/2_413_421_353)).
-[^article_362-3]: Inserted by Art. 13 of the FA of 6 Oct. 1989 on Youth Work, in force since 1 Jan. 1991 ([AS **1990** 2007](https://fedlex.data.admin.ch/eli/oc/1990/2007_2007_2007); [BBl **1988** I 825](https://fedlex.data.admin.ch/eli/fga/1988/1_825_777_641)).
-[^article_362-4]: Inserted by Annex No 12 Annex No 1 to the FA of 3 Oct. 2003, in force since 1 July 2005 ([AS **2005** 1429](https://fedlex.data.admin.ch/eli/oc/2005/217); [BBl **2002** 7522](https://fedlex.data.admin.ch/eli/fga/2002/1197), [**2003** 1112](https://fedlex.data.admin.ch/eli/fga/2003/169)[2923](https://fedlex.data.admin.ch/eli/fga/2003/381)).
-[^article_362-5]: Inserted by No II 1 of the FA of 20 Dec. 2019 on Improving the Compatibility of Employment and Caring for Family Members, in force since 1 Jan. 2021 ([AS **2020** 4525](https://fedlex.data.admin.ch/eli/oc/2020/799); [BBl **2019** 4103](https://fedlex.data.admin.ch/eli/fga/2019/1504)).
-[^article_362-6]: Inserted by No II 1 of the FA of 20 Dec. 2019 on Improving the Compatibility of Employment and Caring for Family Members, in force since 1 Jan. 2021 ([AS **2020** 4525](https://fedlex.data.admin.ch/eli/oc/2020/799); [BBl **2019** 4103](https://fedlex.data.admin.ch/eli/fga/2019/1504)).
-[^article_362-7]: Inserted by No II 1 of the FA of 20 Dec. 2019 on Improving the Compatibility of Work and Caring for Family Members, in force since 1 July 2021 ([AS **2020** 4525](https://fedlex.data.admin.ch/eli/oc/2020/799); [BBl **2019** 4103](https://fedlex.data.admin.ch/eli/fga/2019/1504)).
-[^article_362-8]: Inserted by Annex No 1 of the FA of 1 Oct. 2021, in force since 1 Jan. 2023 ([AS **2022** 468](https://fedlex.data.admin.ch/eli/oc/2022/468); [BBl **2019** 7095](https://fedlex.data.admin.ch/eli/fga/2019/2553), [7303](https://fedlex.data.admin.ch/eli/fga/2019/2640)).
-[^article_362-9]: Amended by Annex No 2 to the FA of 17 Dec. 1993 on the Vesting of Occupational Old Age, Survivors' and Invalidity Benefits, in force since 1 Jan. 1995 ([AS **1994** 2386](https://fedlex.data.admin.ch/eli/oc/1994/2386_2386_2386); [BBl **1992** III 533](https://fedlex.data.admin.ch/eli/fga/1992/3_533_529_477)).
-[^article_362-10]: Repealed by Annex No 2 to the FA of 17 Dec. 1993 on the Vesting of Occupational Old Age, Survivors' and Invalidity Benefits, with effect from 1 Jan. 1995 ([AS **1994** 2386](https://fedlex.data.admin.ch/eli/oc/1994/2386_2386_2386); [BBl **1992** III 533](https://fedlex.data.admin.ch/eli/fga/1992/3_533_529_477)).
-[^article_362-11]: Inserted by No II 1 of the FA of 20 Dec. 2019 on Improving the Compatibility of Employment and Caring for Family Members, in force since 1 Jan. 2021 ([AS **2020** 4525](https://fedlex.data.admin.ch/eli/oc/2020/799); [BBl **2019** 4103](https://fedlex.data.admin.ch/eli/fga/2019/1504)).
-[^article_362-12]: Inserted by the Annex to the FA of 21 June 2013, in force since 1 Jan. 2014 ([AS **2013** 4111](https://fedlex.data.admin.ch/eli/oc/2013/757); [BBl **2010** 6455](https://fedlex.data.admin.ch/eli/fga/2010/1144)).
-[^article_362-13]: Inserted by the Annex to the FA of 21 June 2013, in force since 1 Jan. 2014 ([AS **2013** 4111](https://fedlex.data.admin.ch/eli/oc/2013/757); [BBl **2010** 6455](https://fedlex.data.admin.ch/eli/fga/2010/1144)).
-[^article_362-14]: Now: the employer.
-[^article_362-15]: Amended by No I of the FA of 18 March 1988, in force since 1 Jan. 1989 ([AS **1988** 1472](https://fedlex.data.admin.ch/eli/oc/1988/1472_1472_1472); [BBl **1984** II 551](https://fedlex.data.admin.ch/eli/fga/1984/2_551_574_494)).
+Article 322*a*: paragraphs 2 and 3 (share in the business results);
+
+Article 322*b*: paragraphs 1 and 2 (entitlement to commission);
+
+Article 322*c*: (statement of commission);
+
+Article 323*b*: paragraph 1, second sentence (salary statement);
+
+Article 324: (salary where employer fails to accept work);
+
+Article 324*a*: paragraphs 1 and 3 (salary where employee is prevented from working);
+
+Article 324*b*: (salary where employee has compulsory insurance);
+
+Article 326: paragraphs 1, 3 and 4 (piece work);
+
+Article 326*a*: (piece work rates);
+
+Article 327*a*: paragraph 1 (reimbursement of expenses in general);
+
+Article 327*b*: paragraph 1 (reimbursement of expenses for motor vehicles);
+
+Article 327*c*: paragraph 2 (advances for expenses);
+
+Article 328: (protection of the employee’s personality rights in general);
+
+Article 328*a*: (protection of personality rights of employees living in the employer’s household);
+
+Article 328*b*: (protection when handling personal data);[^art_362-2]
+
+Article 329: paragraphs 1, 2 and 3 (days off work);
+
+Article 329*a*: paragraphs 1 and 3 (holiday entitlement);
+
+Article 329*b*: paragraphs 2 and 3 (reduction of holiday entitlement);
+
+Article 329*c*: (consecutive weeks and timing of holidays);
+
+Article 329*d*: paragraph 1 (holiday pay);
+
+Article 329*e*: paragraphs 1 and 3 (leave for youth work);[^art_362-3]
+
+Article 329*f*: (maternity leave);[^art_362-4]
+
+Article 329*g*: (parental leave);[^art_362-5]
+
+Article 329*g*<sup>bis</sup>: (leave in the event of the mother’s death)[^art_362-6]
+
+Article 329*h*: (leave to care for family members);[^art_362-7]
+
+Article 329*i*: (Leave to care for a child whose health is seriously impaired by illness or accident);[^art_362-8]
+
+Article 329*j*: (Adoption leave);[^art_362-9]
+
+Article 330: paragraphs 1, 3 and 4 (security);
+
+Article 330*a*: (reference);
+
+Article 331: paragraphs 3 and 4 (contributions and information for employee benefits);
+
+Article 331*a*: (beginning and end of insurance cover);[^art_362-10]
+
+...[^art_362-11]
+
+Article 332: paragraph 4 (remuneration for inventions);
+
+Article 333: paragraph 3 (liability in the event of transfer of employment relationships);
+
+Article 335*c*: (notice periods)[^art_362-12]
+
+Article 335*i*: (duty to negotiate in order to conclude a social plan)[^art_362-13]
+
+Article 335*j*: (preparation of the social plan by an arbitral tribunal)[^art_362-14]
+
+Article 336: paragraph 2 (wrongful termination by the employer);
+
+Article 336*c*: (termination by the employer at an inopportune juncture);
+
+Article 337*a*: (termination with immediate effect because salary is at risk);
+
+Article 337*c*: paragraph 1 (consequences of termination without just cause);
+
+Article 338: (death of the employee);
+
+Article 338*a*: (death of the employer);
+
+Article. 339*b*: (Requirements for severance allowance);
+
+Article. 339*d*: (benefits in lieu);
+
+Article. 340: paragraph 1 (Requirements for prohibition of competition);
+
+Article. 340*a*: paragraph 1 (restrictions on prohibition of competition);
+
+Article. 340*c*: (extinction of prohibition of competition);
+
+Article. 341: paragraph 1 (no right of waiver);
+
+Article. 345*a*: (obligations of the master[^art_362-15]);
+
+Article. 346*a*: (certificate of apprenticeship);
+
+Article. 349*a*: paragraph 1 (commercial traveller’s salary);
+
+Article. 349*b*: paragraph 3 (payment of commission);
+
+Article. 349*c*: paragraph 1 (salary where prevented from travelling);
+
+Article. 349*e*: paragraph 1 (commercial traveller’s lien);
+
+Article. 350*a*: paragraph 1 (commission on termination of the employment relationship);
+
+Article. 352*a*: paragraph 3 (home worker’s liability);
+
+Article. 353: (acceptance of completed work);
+
+Article. 353*a*: (payment of salary);
+
+Article. 353*b*: paragraph 1 (salary where home worker is prevented from working).[^art_362-16]
 
 <sup>2</sup> Any agreement or clause of a standard employment contract or collective employment contract that derogates from the aforementioned provisions to the detriment of the employee is void.
+
+[^art_362-1]: Amended by No II 1 of the FA of 20 Dec. 2019 on Improving the Compatibility of Employment and Caring for Family Members, in force since 1 Jan. 2021 ([AS **2020** 4525](https://fedlex.data.admin.ch/eli/oc/2020/799); [BBl **2019** 4103](https://fedlex.data.admin.ch/eli/fga/2019/1504)).
+[^art_362-2]: Inserted by Annex No 2 to the FA of 19 June 1992 on Data Protection, in force since 1 July 1993 ([AS **1993** 1945](https://fedlex.data.admin.ch/eli/oc/1993/1945_1945_1945); [BBl **1988** II 413](https://fedlex.data.admin.ch/eli/fga/1988/2_413_421_353)).
+[^art_362-3]: Inserted by Art. 13 of the FA of 6 Oct. 1989 on Youth Work, in force since 1 Jan. 1991 ([AS **1990** 2007](https://fedlex.data.admin.ch/eli/oc/1990/2007_2007_2007); [BBl **1988** I 825](https://fedlex.data.admin.ch/eli/fga/1988/1_825_777_641)).
+[^art_362-4]: Inserted by Annex No 12 Annex No 1 to the FA of 3 Oct. 2003, in force since 1 July 2005 ([AS **2005** 1429](https://fedlex.data.admin.ch/eli/oc/2005/217); [BBl **2002** 7522](https://fedlex.data.admin.ch/eli/fga/2002/1197), [**2003** 1112](https://fedlex.data.admin.ch/eli/fga/2003/169)[2923](https://fedlex.data.admin.ch/eli/fga/2003/381)).
+[^art_362-5]: Inserted by No II 1 of the FA of 20 Dec. 2019 on Improving the Compatibility of Employment and Caring for Family Members ([AS **2020** 4525](https://fedlex.data.admin.ch/eli/oc/2020/799); [BBl **2019** 4103](https://fedlex.data.admin.ch/eli/fga/2019/1504)). Amended by Annex No 1 of the FA of 17 March 2023 (Daily Allowance for the Surviving Parent), in force since 1 Jan. 2024 ([AS **2023** 680](https://fedlex.data.admin.ch/eli/oc/2023/680); [BBl **2022** 2515](https://fedlex.data.admin.ch/eli/fga/2022/2515), [2742](https://fedlex.data.admin.ch/eli/fga/2022/2742)).
+[^art_362-6]: Inserted by Annex No 1 of the FA of 17 March 2023 (Daily Allowance for the Surviving Parent), in force since 1 Jan. 2024 ([AS **2023** 680](https://fedlex.data.admin.ch/eli/oc/2023/680); [BBl **2022** 2515](https://fedlex.data.admin.ch/eli/fga/2022/2515), [2742](https://fedlex.data.admin.ch/eli/fga/2022/2742)).
+[^art_362-7]: Inserted by No II 1 of the FA of 20 Dec. 2019 on Improving the Compatibility of Employment and Caring for Family Members, in force since 1 Jan. 2021 ([AS **2020** 4525](https://fedlex.data.admin.ch/eli/oc/2020/799); [BBl **2019** 4103](https://fedlex.data.admin.ch/eli/fga/2019/1504)).
+[^art_362-8]: Inserted by No II 1 of the FA of 20 Dec. 2019 on Improving the Compatibility of Work and Caring for Family Members, in force since 1 July 2021 ([AS **2020** 4525](https://fedlex.data.admin.ch/eli/oc/2020/799); [BBl **2019** 4103](https://fedlex.data.admin.ch/eli/fga/2019/1504)).
+[^art_362-9]: Inserted by Annex No 1 of the FA of 1 Oct. 2021, in force since 1 Jan. 2023 ([AS **2022** 468](https://fedlex.data.admin.ch/eli/oc/2022/468); [BBl **2019** 7095](https://fedlex.data.admin.ch/eli/fga/2019/2553), [7303](https://fedlex.data.admin.ch/eli/fga/2019/2640)).
+[^art_362-10]: Amended by Annex No 2 to the FA of 17 Dec. 1993 on the Vesting of Occupational Old Age, Survivors' and Invalidity Benefits, in force since 1 Jan. 1995 ([AS **1994** 2386](https://fedlex.data.admin.ch/eli/oc/1994/2386_2386_2386); [BBl **1992** III 533](https://fedlex.data.admin.ch/eli/fga/1992/3_533_529_477)).
+[^art_362-11]: Repealed by Annex No 2 to the FA of 17 Dec. 1993 on the Vesting of Occupational Old Age, Survivors' and Invalidity Benefits, with effect from 1 Jan. 1995 ([AS **1994** 2386](https://fedlex.data.admin.ch/eli/oc/1994/2386_2386_2386); [BBl **1992** III 533](https://fedlex.data.admin.ch/eli/fga/1992/3_533_529_477)).
+[^art_362-12]: Inserted by No II 1 of the FA of 20 Dec. 2019 on Improving the Compatibility of Employment and Caring for Family Members, in force since 1 Jan. 2021 ([AS **2020** 4525](https://fedlex.data.admin.ch/eli/oc/2020/799); [BBl **2019** 4103](https://fedlex.data.admin.ch/eli/fga/2019/1504)).
+[^art_362-13]: Inserted by the Annex to the FA of 21 June 2013, in force since 1 Jan. 2014 ([AS **2013** 4111](https://fedlex.data.admin.ch/eli/oc/2013/757); [BBl **2010** 6455](https://fedlex.data.admin.ch/eli/fga/2010/1144)).
+[^art_362-14]: Inserted by the Annex to the FA of 21 June 2013, in force since 1 Jan. 2014 ([AS **2013** 4111](https://fedlex.data.admin.ch/eli/oc/2013/757); [BBl **2010** 6455](https://fedlex.data.admin.ch/eli/fga/2010/1144)).
+[^art_362-15]: Now: the employer.
+[^art_362-16]: Amended by No I of the FA of 18 March 1988, in force since 1 Jan. 1989 ([AS **1988** 1472](https://fedlex.data.admin.ch/eli/oc/1988/1472_1472_1472); [BBl **1984** II 551](https://fedlex.data.admin.ch/eli/fga/1984/2_551_574_494)).
 
 ### Title Eleven: The Work Contract
 
@@ -5947,7 +6060,7 @@ Unless otherwise agreed with the publisher, the originator retains the exclusive
 
 <sup>2</sup> If the author has a second copy of the destroyed work, he must make it available to the publisher, and otherwise he must recreate the work where this is possible with little effort.
 
-<sup>3</sup> In either case he is entitled to appropriate compensation.<br>
+<sup>3</sup> In either case he is entitled to appropriate compensation.
 
 ##### II. Destruction of the edition
 
@@ -5987,7 +6100,7 @@ Unless otherwise agreed with the publisher, the originator retains the exclusive
 
 <sup>2</sup> Contracts for the provision of work or services not covered by any other specific type of contract are subject to the provisions governing mandates.
 
-<sup>3</sup> Remuneration is payable where agreed or customary.<br>
+<sup>3</sup> Remuneration is payable where agreed or customary.
 
 ##### B. Creation
 
@@ -6399,7 +6512,7 @@ Unless otherwise provided by agreement or custom, the commission falls due at th
 
 <sup>1</sup> Where the agent is not obliged by written agreement to draw up a statement of commission, the principal must provide him with a written statement as at each due date indicating the transactions on which commission is payable.
 
-<sup>2</sup> On request, the agent must be granted access to the books of account or supporting documents that are relevant to such statement. The agent may not waive this right in advance.<br>
+<sup>2</sup> On request, the agent must be granted access to the books of account or supporting documents that are relevant to such statement. The agent may not waive this right in advance.
 
 ###### 2. Collection commission
 
@@ -6431,7 +6544,7 @@ Unless otherwise provided by agreement or custom, the commission falls due at th
 
 <sup>1</sup> By way of securing claims due to him under the commercial agency relationship and, in the event that the principal becomes insolvent, claims that are not yet due, the agent has a special lien on chattels and securities that he holds pursuant to the contract and on any payments received from clients by virtue of an authority to collect with which he has been vested, and this right of lien may not be waived in advance.
 
-<sup>2</sup> The lien does not extend to price lists and client lists.<br>
+<sup>2</sup> The lien does not extend to price lists and client lists.
 
 ##### E. Termination
 
@@ -6603,7 +6716,7 @@ Where the agent’s actions are subsequently approved by the principal, the prov
 
 <sup>1</sup> A commission agent who makes cash advances or extends credit to a third party without the consent of the principal does so at his own risk.
 
-<sup>2</sup> However, where sale on credit is the customary commercial practice at the place of sale, the commission agent is entitled to sell on credit unless the principal has instructed otherwise.**<br>**
+<sup>2</sup> However, where sale on credit is the customary commercial practice at the place of sale, the commission agent is entitled to sell on credit unless the principal has instructed otherwise.
 
 ###### 5. Del credere
 
@@ -7297,7 +7410,7 @@ Where two or more persons, with a view to protecting their rights, deposit an ob
 
 <sup>3</sup> Where the principal obligation may not fall due without notice being served by the creditor or the principal debtor, the time limit for the surety does not commence until the date on which he receives such notice.
 
-<sup>4</sup> Where the obligation of a principal debtor residing abroad is annulled or restricted by foreign legislation, such as by provisions relating to clearing systems or a ban on currency transfers, a surety resident in Switzerland may also rely on such legislation unless he has waived this defence.<br>
+<sup>4</sup> Where the obligation of a principal debtor residing abroad is annulled or restricted by foreign legislation, such as by provisions relating to clearing systems or a ban on currency transfers, a surety resident in Switzerland may also rely on such legislation unless he has waived this defence.
 
 ###### d. Defences
 
@@ -7755,7 +7868,7 @@ No partner may carry out transactions for his own benefit which thwart or obstru
 
 <sup>2</sup> Unless otherwise provided in the partnership agreement, the creditors of a partner may claim only the share in the proceeds of liquidation of that partner by way of satisfaction.
 
-<sup>3</sup> Subject to contrary agreement, partners are jointly and severally liable for obligations to third parties contracted jointly or through representatives.<br>
+<sup>3</sup> Subject to contrary agreement, partners are jointly and severally liable for obligations to third parties contracted jointly or through representatives.
 
 #### D. Dissolution
 
@@ -7912,7 +8025,7 @@ The only details concerning arrangements for representation that are admissible 
 
 <sup>2</sup> Where so provided under the agreement, interest and fees may be drawn during the financial year, whereas profit may not be drawn until the annual report has been approved.[^art_559-1]
 
-<sup>3</sup> Any profit, interest and fees not drawn by the partner are added to his share of the partnership’s capital once the annual report has been approved, provided that none of the other partners objects.[^art_559-2]**<br>**
+<sup>3</sup> Any profit, interest and fees not drawn by the partner are added to his share of the partnership’s capital once the annual report has been approved, provided that none of the other partners objects.[^art_559-2]
 
 [^art_559-1]: Amended by No I 3 of the FA of 23 Dec. 2011 (Financial Reporting Law), in force since 1 Jan. 2013 ([AS **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [BBl **2008** 1589](https://fedlex.data.admin.ch/eli/fga/2008/416)).
 [^art_559-2]: Amended by No I 3 of the FA of 23 Dec. 2011 (Financial Reporting Law), in force since 1 Jan. 2013 ([AS **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [BBl **2008** 1589](https://fedlex.data.admin.ch/eli/fga/2008/416)).
@@ -8621,7 +8734,7 @@ The share subscription is valid only where:
 
 <sup>1</sup> When the company is founded, capital equivalent to at least 20 per cent of the nominal value of each share must be paid up.
 
-<sup>2</sup> In all cases the capital contribution must be at least 50,000 francs. If the share capital is in a foreign currency, the contributions made at the time of foundation must have a value equivalent to at least 50,000 francs.[^art_632-2]**<br>**
+<sup>2</sup> In all cases the capital contribution must be at least 50,000 francs. If the share capital is in a foreign currency, the contributions made at the time of foundation must have a value equivalent to at least 50,000 francs.[^art_632-2]
 
 [^art_632-1]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 ([AS **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [BBl **1983** II 745](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 [^art_632-2]: Second sentence inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
@@ -8656,7 +8769,7 @@ The share subscription is valid only where:
 
 <sup>3</sup> A single public deed is sufficient even if immovable property situated in two or more cantons constitutes the contribution in kind. The deed must be done by a notary at the seat of the company.
 
-<sup>4</sup> The articles of association must indicate the items, their valuation and the name of the contributor and the shares that they have been issued and any other considerations provided by the company. The general meeting may repeal the related provisions of the articles of association after ten years. **<br>**
+<sup>4</sup> The articles of association must indicate the items, their valuation and the name of the contributor and the shares that they have been issued and any other considerations provided by the company. The general meeting may repeal the related provisions of the articles of association after ten years.
 
 [^art_634-1]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
@@ -8692,7 +8805,7 @@ The founder members shall draw up a written statutory report in which they give 
 
 - 1.[^art_635-2] the nature and condition of contributions in kind and the appropriateness of their valuation;
 - 2. the existence of debts and whether such debts may be set off;
-- 3. the reasons for and appropriateness of special privileges accorded to founder members or other persons.**<br>**
+- 3. the reasons for and appropriateness of special privileges accorded to founder members or other persons.
 
 [^art_635-1]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 ([AS **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [BBl **1983** II 745](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 [^art_635-2]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
@@ -8957,9 +9070,7 @@ Shares issued prior to entering the capital increase in the commercial register 
 
 ###### Art. 653[^art_653-1]
 
-<sup>1</sup> The general meeting resolve to create contingent capital by granting shareholders, creditors of bonds or similar debt instruments, employees, members of the board of directors of the company or another company in the group or third parties the right to subscribe for new shares (conversion and option rights).<br>
-
-<sup>2</sup> The share capital automatically increases whenever and to the extent that such conversion or option rights are exercised and the contribution obligations are discharged by payment or offsetting.
+<sup>1</sup> The general meeting resolve to create contingent capital by granting shareholders, creditors of bonds or similar debt instruments, employees, members of the board of directors of the company or another company in the group or third parties the right to subscribe for new shares (conversion and option rights).<sup>2</sup> The share capital automatically increases whenever and to the extent that such conversion or option rights are exercised and the contribution obligations are discharged by payment or offsetting.
 
 <sup>3</sup> The provisions on increasing the share capital from contingent capital also apply *mutatis mutandis* in the event that conversion and acquisition requirements are imposed.
 
@@ -8991,7 +9102,7 @@ Shares issued prior to entering the capital increase in the commercial register 
 - 4.[^art_653b-3] any restriction or cancellation of the subscription right of existing shareholders, provided they are not allocated the option rights;
 - 5. preferential rights attached to specific classes of shares;
 - 6. the restrictions on the transferability of newly registered shares;
-- 7.[^art_653b-4] the procedure for exercising the conversion or option rights and for waiving these rights.<br>
+- 7.[^art_653b-4] the procedure for exercising the conversion or option rights and for waiving these rights.
 
 <sup>2</sup> Where the bonds or similar debt instruments to which the conversion or option rights attach are not offered first to the shareholders for subscription, the articles of association must also stipulate:
 
@@ -9172,7 +9283,7 @@ The resolution of the general meeting on reducing the share capital must be done
 
 ###### Art. 653*p*[^art_653p-1]
 
-<sup>1</sup> If the share capital is reduced in order to partly or fully correct a situation of negative net worth caused by losses and if a licensed audit expert confirms to the general meeting that the amount of the capital reduction does not exceed the amount of the negative net worth, the provisions relating to an ordinary capital reduction on securing claims, the interim account, the audit confirmation and the declarations of the board of directors do not apply.<br>
+<sup>1</sup> If the share capital is reduced in order to partly or fully correct a situation of negative net worth caused by losses and if a licensed audit expert confirms to the general meeting that the amount of the capital reduction does not exceed the amount of the negative net worth, the provisions relating to an ordinary capital reduction on securing claims, the interim account, the audit confirmation and the declarations of the board of directors do not apply.<sup>2</sup> The resolution of the general meeting shall contain the information specified in Article 653*n*. It shall make reference to the result of the audit report and amend the articles of association.
 
 <sup>2</sup> The resolution of the general meeting shall contain the information specified in Article 653*n*. It shall make reference to the result of the audit report and amend the articles of association.
 
@@ -9210,7 +9321,7 @@ The resolution of the general meeting on reducing the share capital must be done
 
 <sup>1</sup> The articles of association may authorise the board of directors to vary the share capital within a bandwidth (capital band) for a period not exceeding five years. They shall specify the limits within which the board of directors may increase and reduce the share capital.
 
-<sup>2</sup> The upper limit of the capital band may not exceed the share capital specified in the commercial register by more than half. The lower limit of the capital band may not be less than half of the share capital specified in the commercial register.<br>
+<sup>2</sup> The upper limit of the capital band may not exceed the share capital specified in the commercial register by more than half. The lower limit of the capital band may not be less than half of the share capital specified in the commercial register.
 
 <sup>3</sup> The articles of association may restrict the powers of the board of directors. They may in particular provide that the board of directors may only increase or only reduce the share capital.
 
@@ -9379,7 +9490,7 @@ The resolution of the general meeting on reducing the share capital must be done
 
 <sup>1</sup> Whenever a general meeting is convened, notice must be given to participation certificate holders together with the agenda items and the motions tabled.
 
-<sup>2</sup> Any participation certificate holder may request access to the minutes within the 30 days following the general meeting.[^art_656d-2]<br>
+<sup>2</sup> Any participation certificate holder may request access to the minutes within the 30 days following the general meeting.[^art_656d-2]
 
 [^art_656d-1]: Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 ([AS **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [BBl **1983** II 745](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 [^art_656d-2]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
@@ -9416,7 +9527,7 @@ The articles of association may grant participation certificate holders the righ
 
 <sup>2</sup> The articles of association may provide that shareholders may subscribe only to shares and participation certificate holders only to participation certificates where the share capital and the participation capital are to be increased simultaneously in the same proportions.
 
-<sup>3</sup> Where only the participation capital or only the share capital is to be increased or one is to be increased by a greater proportion, the subscription rights must be allocated so that shareholders and participation certificate holders may retain their relative participations in the overall capital.<br>
+<sup>3</sup> Where only the participation capital or only the share capital is to be increased or one is to be increased by a greater proportion, the subscription rights must be allocated so that shareholders and participation certificate holders may retain their relative participations in the overall capital.
 
 [^art_656g-1]: Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 ([AS **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [BBl **1983** II 745](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 
@@ -14805,7 +14916,7 @@ The cash flow statement presents separately changes in cash and cash equivalents
 
 ###### Art. 964*d*
 
-<sup>1</sup> Companies that are required by law to undergo an ordinary audit and which and which are either themselves or through a company that they control involved in the extraction of minerals, oil or natural gas or in the harvesting of timber in primary forests must produce a report each year on the payments they have made to state bodies.[^art_964d-1]
+<sup>1</sup> Companies that are required by law to undergo an ordinary audit and which are either themselves or through a company that they control involved in the extraction of minerals, oil or natural gas or in the harvesting of timber in primary forests must produce a report each year on the payments they have made to state bodies.[^art_964d-1]
 
 <sup>2</sup> If the company must draw up consolidated annual accounts, then it must produce a consolidated report on payments made to state bodies (group payments report); this replaces the reports from the individual companies.
 
