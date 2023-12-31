@@ -3,8 +3,8 @@ sr: "101"
 title: "Costituzione federale della Confederazione Svizzera del 18 aprile 1999"
 short: "Cost."
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20220213/it"
-version_date: "2022-02-13"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20240101/it"
+version_date: "2024-01-01"
 type: "Decreti federali che sottostanno a referendum obbligatorio"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,7 +13,7 @@ source_format: "xml"
 
 # Costituzione federale della Confederazione Svizzera
 
-del 18 aprile 1999 (Stato 13 febbraio 2022)
+del 18 aprile 1999 (Stato 1° gennaio 2024)
 
 **Preambolo**
 
@@ -1236,7 +1236,7 @@ La legislazione sulla fabbricazione, l’importazione, la rettificazione e la ve
 <sup>3</sup> L’assicurazione è finanziata:
 
 - a. con i contributi degli assicurati; la metà dei contributi dei dipendenti è a carico del datore di lavoro;
-- b.[^art_112-2]con prestazioni finanziarie della Confederazione.
+- b.[^art_112-2] con prestazioni finanziarie della Confederazione.
 
 <sup>4</sup> Le prestazioni della Confederazione assommano a non oltre la metà delle spese.[^art_112-3]
 
@@ -1552,8 +1552,8 @@ La legislazione sulla metrologia compete alla Confederazione.
 <sup>4</sup> I Cantoni provvedono all’imposizione e all’esazione. Ad essi spetta almeno il 17 per cento del gettito fiscale lordo. Questa quota può essere ridotta sino al 15 per cento qualora lo esigano gli effetti della perequazione finanziaria.[^art_128-4]
 
 [^art_128-1]: <sup>*</sup> Con disposizione transitoria.
-[^art_128-2]: Accettata nella [votazione popolare del 28 nov. 2004](http://www.admin.ch/ch/i/pore/va/20041128/index.html), in vigore dal 1° gen. 2007 (DF del del 19 mar. 2004, DCF del 26 gen. 2005, DCF del 2 feb. 2006 – [RU **2006** 1057](https://fedlex.data.admin.ch/eli/oc/2006/184); [FF **2003** 1361](https://fedlex.data.admin.ch/eli/fga/2003/220), [**2004** 1175](https://fedlex.data.admin.ch/eli/fga/2004/254), [**2005** 849](https://fedlex.data.admin.ch/eli/fga/2005/116)).
-[^art_128-3]: Abrogata nella [votazione popolare del 28 nov. 2004](http://www.admin.ch/ch/i/pore/va/20041128/index.html), con effetto dal 1° gen. 2007 (DF del del 19 mar. 2004, DCF del 26 gen. 2005, DCF del 2 feb. 2006 – [RU **2006** 1057](https://fedlex.data.admin.ch/eli/oc/2006/184); [FF **2003** 1361](https://fedlex.data.admin.ch/eli/fga/2003/220), [**2004** 1175](https://fedlex.data.admin.ch/eli/fga/2004/254), [**2005** 849](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^art_128-2]: Accettata nella [votazione popolare del 28 nov. 2004](http://www.admin.ch/ch/i/pore/va/20041128/index.html), in vigore dal 1° gen. 2007 (DF del 19 mar. 2004, DCF del 26 gen. 2005, DCF del 2 feb. 2006 – [RU **2006** 1057](https://fedlex.data.admin.ch/eli/oc/2006/184); [FF **2003** 1361](https://fedlex.data.admin.ch/eli/fga/2003/220), [**2004** 1175](https://fedlex.data.admin.ch/eli/fga/2004/254), [**2005** 849](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^art_128-3]: Abrogata nella [votazione popolare del 28 nov. 2004](http://www.admin.ch/ch/i/pore/va/20041128/index.html), con effetto dal 1° gen. 2007 (DF del 19 mar. 2004, DCF del 26 gen. 2005, DCF del 2 feb. 2006 – [RU **2006** 1057](https://fedlex.data.admin.ch/eli/oc/2006/184); [FF **2003** 1361](https://fedlex.data.admin.ch/eli/fga/2003/220), [**2004** 1175](https://fedlex.data.admin.ch/eli/fga/2004/254), [**2005** 849](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 [^art_128-4]: Accettato nella [votazione popolare del 28 nov. 2004](http://www.admin.ch/ch/i/pore/va/20041128/index.html), in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – [RU **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2065](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 5745](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 849](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
 #### Art. 129 Armonizzazione fiscale
@@ -1563,6 +1563,21 @@ La legislazione sulla metrologia compete alla Confederazione.
 <sup>2</sup> L’armonizzazione si estende all’assoggettamento, all’oggetto e al periodo di calcolo delle imposte, alla procedura e alle disposizioni penali. Rimangono escluse dall’armonizzazione in particolare le tariffe e aliquote fiscali e gli importi esenti da imposta.
 
 <sup>3</sup> La Confederazione può emanare prescrizioni contro il conferimento di agevolazioni fiscali ingiustificate.
+
+#### Art. 129*a*[^art_129a-1] Imposizione speciale dei grandi gruppi di imprese
+
+<sup>1</sup> La Confederazione può emanare, per i grandi gruppi di imprese, disposizioni concernenti un’imposizione nello Stato di commercializzazione e un’imposizione minima.
+
+<sup>2</sup> A tal fine si basa su standard e modelli di prescrizioni internazionali.
+
+<sup>3</sup> Per tutelare gli interessi dell’economia nazionale, la Confederazione può derogare:
+
+- a. ai principi della generalità e dell’uniformità dell’imposizione come pure al principio dell’imposizione secondo la capacità economica di cui all’articolo 127 capoverso 2;
+- b. alle aliquote massime di cui all’articolo 128 capoverso 1;
+- c. alle disposizioni concernenti l’esecuzione di cui all’articolo 128 capoverso 4 primo periodo;
+- d. alle esclusioni dall’armonizzazione fiscale di cui all’articolo 129 capoverso 2, secondo periodo.
+
+[^art_129a-1]: Accettato nella [votazione popolare del 18 giu. 2023](http://www.admin.ch/ch/i/pore/va/20230618/index.html), in vigore dal 1° gen. 2024 (DF del 16 dic. 2022, DCF del 12 apr. 2023, DCF del 28 ago. 2023 – [RU **2023** 482](https://fedlex.data.admin.ch/eli/oc/2023/482); [FF **2022** 1700](https://fedlex.data.admin.ch/eli/fga/2022/1700); [**2023** 970](https://fedlex.data.admin.ch/eli/fga/2023/970), [2015](https://fedlex.data.admin.ch/eli/fga/2023/2015)).
 
 #### Art. 130[^art_130-1] Imposta sul valore aggiunto[^art_130-2]*
 
@@ -1574,13 +1589,19 @@ La legislazione sulla metrologia compete alla Confederazione.
 
 <sup>3bis</sup> Per finanziare l’infrastruttura ferroviaria le aliquote sono aumentate di 0,1 punti percentuali.[^art_130-5]
 
+<sup>3ter</sup> Per garantire il finanziamento dell’assicurazione per la vecchiaia e per i superstiti, il Consiglio federale aumenta l’aliquota ordinaria di 0,4 punti percentuali, l’aliquota ridotta di 0,1 punti percentuali e l’aliquota speciale per prestazioni del settore alberghiero di 0,1 punti percentuali, sempreché la legge sancisca il principio dell’armonizzazione dell’età di riferimento per gli uomini e per le donne nell’assicurazione per la vecchiaia e per i superstiti.[^art_130-6]
+
+<sup>3quater</sup> I proventi degli aumenti di cui al capoverso 3<sup>ter</sup> sono devoluti integralmente al fondo di compensazione dell’assicurazione per la vecchiaia e per i superstiti.[^art_130-7]
+
 <sup>4</sup> Il 5 per cento del gettito d’imposta la cui destinazione non è vincolata è impiegato per la riduzione dei premi dell’assicurazione malattie a favore delle classi di reddito inferiori, per quanto non si stabilisca per legge un’altra utilizzazione volta a sgravare queste classi di reddito.
 
-[^art_130-1]: Accettato nella [votazione popolare del 28 nov. 2004](http://www.admin.ch/ch/i/pore/va/20041128/index.html), in vigore dal 1° gen. 2007 (DF del del 19 mar. 2004, DCF del 26 gen. 2005, DCF del 2 feb. 2006 – [RU **2006** 1057](https://fedlex.data.admin.ch/eli/oc/2006/184); [FF **2003** 1361](https://fedlex.data.admin.ch/eli/fga/2003/220), [**2004** 1175](https://fedlex.data.admin.ch/eli/fga/2004/254), [**2005** 849](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^art_130-1]: Accettato nella [votazione popolare del 28 nov. 2004](http://www.admin.ch/ch/i/pore/va/20041128/index.html), in vigore dal 1° gen. 2007 (DF del 19 mar. 2004, DCF del 26 gen. 2005, DCF del 2 feb. 2006 – [RU **2006** 1057](https://fedlex.data.admin.ch/eli/oc/2006/184); [FF **2003** 1361](https://fedlex.data.admin.ch/eli/fga/2003/220), [**2004** 1175](https://fedlex.data.admin.ch/eli/fga/2004/254), [**2005** 849](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 [^art_130-2]: <sup>*</sup> Con disposizione transitoria.
-[^art_130-3]: Dal 1° gen. 2018 fino al massimo il 31 dic. 2027 l’aliquota speciale per le prestazioni del settore alberghiero ammonta al 3,7 % (art. 25 cpv. 4 della L del 12 giu. 2009 sull’IVA; [RS **641.20**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/8079)).
-[^art_130-4]: Dal 1° gen. 2018 fino al massimo il 31 dic. 2030 l’aliquota normale ammonta al 7,7 % e l’aliquota ridotta al 2,5 % (art. 25 cpv. 1 e 2 della L del 12 giu. 2009 sull’IVA; [RS **641.20**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/8079)).
-[^art_130-5]: Accettato nella [votazione popolare del 9 feb. 2014](http://www.admin.ch/ch/i/pore/va/20140209/index.html), in vigore dal 1° gen. 2016 (DF del 20 giu. 2013, DCF 13 mag. 2014, DCF 2 giu. 2014, DCF 6 giu. 2014 – [RU **2015** 645](https://fedlex.data.admin.ch/eli/oc/2015/104); [FF **2010** 5843](https://fedlex.data.admin.ch/eli/fga/2010/1168), [**2012** 1283](https://fedlex.data.admin.ch/eli/fga/2012/305), [**2013** 4003](https://fedlex.data.admin.ch/eli/fga/2013/897)5646, [**2014** 3507](https://fedlex.data.admin.ch/eli/fga/2014/970)[3511](https://fedlex.data.admin.ch/eli/fga/2014/972)).
+[^art_130-3]: Dal 1° gen. 2024 l’aliquota speciale per le prestazioni del settore alberghiero ammonta al 3,8 % (art. 25 cpv. 4 della L del 12 giu. 2009 sull’IVA; [RS **641.20**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/8079)).
+[^art_130-4]: Dal 1° gen. 2024 l’aliquota normale ammonta al 8,1 % e l’aliquota ridotta al 2,6 % (art. 25 cpv. 1 e 2 della L del 12 giu. 2009 sull’IVA; [RS **641.20**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/8079)).
+[^art_130-5]: Accettato nella [votazione popolare del 9 feb. 2014](http://www.admin.ch/ch/i/pore/va/20140209/index.html), in vigore dal 1° gen. 2016 (DF del 20 giu. 2013, DCF del 13 mag. 2014, DCF del 2 giu. 2014, DCF del 6 giu. 2014 – [RU **2015** 645](https://fedlex.data.admin.ch/eli/oc/2015/104); [FF **2010** 5843](https://fedlex.data.admin.ch/eli/fga/2010/1168), [**2012** 1283](https://fedlex.data.admin.ch/eli/fga/2012/305), [**2013** 4003](https://fedlex.data.admin.ch/eli/fga/2013/897)5646, [**2014** 3507](https://fedlex.data.admin.ch/eli/fga/2014/970)[3511](https://fedlex.data.admin.ch/eli/fga/2014/972)).
+[^art_130-6]: Accettato nella [votazione popolare del 25 set. 2022](http://www.admin.ch/ch/i/pore/va/20220925/index.html), in vigore dal 1° gen. 2024 (DF del 17 dic. 2021, DCF del 9 dic. 2022, DCF del 20 feb. 2023; [RU **2023** 91](https://fedlex.data.admin.ch/eli/oc/2023/91); [FF **2019** 5179](https://fedlex.data.admin.ch/eli/fga/2019/2267); [**2021** 2991](https://fedlex.data.admin.ch/eli/fga/2021/2991); [**2023** 486](https://fedlex.data.admin.ch/eli/fga/2023/486)).
+[^art_130-7]: Accettato nella [votazione popolare del 25 set. 2022](http://www.admin.ch/ch/i/pore/va/20220925/index.html), in vigore dal 1° gen. 2024 (DF del 17 dic. 2021, DCF del 9 dic. 2022, DCF del 20 feb. 2023; [RU **2023** 91](https://fedlex.data.admin.ch/eli/oc/2023/91); [FF **2019** 5179](https://fedlex.data.admin.ch/eli/fga/2019/2267); [**2021** 2991](https://fedlex.data.admin.ch/eli/fga/2021/2991); [**2023** 486](https://fedlex.data.admin.ch/eli/fga/2023/486)).
 
 #### Art. 131 Imposte speciali di consumo[^art_131-1]
 
@@ -2312,7 +2333,7 @@ La facoltà di riscuotere l’imposta federale diretta decade alla fine del 2035
 
 #### 14.[^14_disposizioni_transitorie_ad_art_130_i-1] Disposizioni transitorie ad art. 130 (Imposta sul valore aggiunto)[^14_disposizioni_transitorie_ad_art_130_i-2]
 
-[^14_disposizioni_transitorie_ad_art_130_i-1]: Accettato nella [votazione popolare del 28 nov. 2004](http://www.admin.ch/ch/i/pore/va/20041128/index.html), in vigore dal 1° gen. 2007 (DF del del 19 mar. 2004, DCF del 26 gen. 2005, DCF del 2 feb. 2006 – [RU **2006** 1057](https://fedlex.data.admin.ch/eli/oc/2006/184); [FF **2003** 1361](https://fedlex.data.admin.ch/eli/fga/2003/220), [**2004** 1175](https://fedlex.data.admin.ch/eli/fga/2004/254), [**2005** 849](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^14_disposizioni_transitorie_ad_art_130_i-1]: Accettato nella [votazione popolare del 28 nov. 2004](http://www.admin.ch/ch/i/pore/va/20041128/index.html), in vigore dal 1° gen. 2007 (DF del 19 mar. 2004, DCF del 26 gen. 2005, DCF del 2 feb. 2006 – [RU **2006** 1057](https://fedlex.data.admin.ch/eli/oc/2006/184); [FF **2003** 1361](https://fedlex.data.admin.ch/eli/fga/2003/220), [**2004** 1175](https://fedlex.data.admin.ch/eli/fga/2004/254), [**2005** 849](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 [^14_disposizioni_transitorie_ad_art_130_i-2]: Accettato nella [votazione popolare del 26 set. 2009](http://www.admin.ch/ch/i/pore/va/20090926/index.html), in vigore dal 1° gen. 2011 (DF del 13 giu. 2008 e del 12 giu. 2009, DCF del 7 set. 2010 – [RU **2010** 3821](https://fedlex.data.admin.ch/eli/oc/2010/542); [FF **2005** 4151](https://fedlex.data.admin.ch/eli/fga/2005/721), [**2008** 4573](https://fedlex.data.admin.ch/eli/fga/2008/933), [**2009** 3753](https://fedlex.data.admin.ch/eli/fga/2009/772)[3759](https://fedlex.data.admin.ch/eli/fga/2009/774)[3761](https://fedlex.data.admin.ch/eli/fga/2009/775)[7599](https://fedlex.data.admin.ch/eli/fga/2009/1477)).
 
 <sup>1</sup> La facoltà di riscuotere l’imposta sul valore aggiunto decade alla fine del 2035.[^14_disposizioni_transitorie_ad_art_130_i-3]
@@ -2361,7 +2382,7 @@ Dall’entrata in vigore del decreto federale del 3 ottobre 2003[^2_disposizione
 
 [^2_disposizione_transitoria_dell_art_62_s-2]: [RU **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785)
 [^2_disposizione_transitoria_dell_art_62_s-3]: [RS **831.20**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/10046)
-[^3_disposizione_transitoria_dell_art_83_s-1]: L'art. 83 ha un nuovo testo. Accettato nella [votazione popolare del 28 nov. 2004](http://www.admin.ch/ch/i/pore/va/20041128/index.html), in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – [RU **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2065](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 5745](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 849](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^3_disposizione_transitoria_dell_art_83_s-1]: L’art. 83 ha un nuovo testo. Accettato nella [votazione popolare del 28 nov. 2004](http://www.admin.ch/ch/i/pore/va/20041128/index.html), in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – [RU **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [FF **2002** 2065](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 5745](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 849](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
 I Cantoni portano a termine la costruzione delle strade nazionali elencate nel decreto federale del 21 giugno 1960[^3_disposizione_transitoria_dell_art_83_s-2] concernente la rete delle strade nazionali (stato all’entrata in vigore del DF del 3 ott. 2003[^3_disposizione_transitoria_dell_art_83_s-3] concernente la nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni) secondo le prescrizioni e sotto l’alta vigilanza della Confederazione. La Confederazione e i Cantoni sopperiscono insieme alle spese. La quota a carico dei singoli Cantoni è commisurata all’onere causato loro dalle strade nazionali, nonché al loro interesse per quest’ultime e alla loro capacità finanziaria.
 
@@ -2380,9 +2401,13 @@ Dall’entrata in vigore del decreto federale del 3 ottobre 2003[^4_disposizione
 
 Fino all’entrata in vigore di un disciplinamento cantonale in materia, i Cantoni continuano a versare agli anziani e ai disabili le prestazioni per l’assistenza e le cure a domicilio conformemente all’articolo 101<sup>bis</sup> della legge federale del 20 dicembre 1946[^5_disposizione_transitoria_dell_art_112c-2] sull’assicurazione per la vecchiaia e per i superstiti.
 
-#### 7.[^7_disposizione_transitoria_dell_art_120_-1] Disposizione transitoria dell’art. 120 (Ingegneria genetica in ambito non umano)
+#### 6.[^6-1]
 
 [^5_disposizione_transitoria_dell_art_112c-2]: [RS **831.10**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/10002)
+[^6-1]: Questa cifra non è stata utilizzata.
+
+#### 7.[^7_disposizione_transitoria_dell_art_120_-1] Disposizione transitoria dell’art. 120 (Ingegneria genetica in ambito non umano)
+
 [^7_disposizione_transitoria_dell_art_120_-1]: Accettato nella [votazione popolare del 27 nov. 2005](http://www.admin.ch/ch/i/pore/va/20051127/index.html), in vigore dal 27 nov. 2005 (DF del 17 giu. 2005, DCF del 19 gen. 2006 – [RU **2006** 89](https://fedlex.data.admin.ch/eli/oc/2006/23); [FF **2003** 6017](https://fedlex.data.admin.ch/eli/fga/2003/1148), [**2004** 4365](https://fedlex.data.admin.ch/eli/fga/2004/882), [**2005** 3637](https://fedlex.data.admin.ch/eli/fga/2005/591), [**2006** 973](https://fedlex.data.admin.ch/eli/fga/2006/111)).
 
 Nei cinque anni seguenti l’accettazione della presente disposizione costituzionale l’agricoltura svizzera non utilizza organismi geneticamente modificati. Non possono in particolare essere importati né messi in circolazione:
@@ -2446,9 +2471,48 @@ La legislazione d’esecuzione relativa all’articolo 10*a* è elaborata entro 
 
 L’Assemblea federale adotta le disposizioni legislative di esecuzione entro tre anni dall’accettazione dell’articolo 118 capoverso 2 lettera b da parte del Popolo e dei Cantoni.
 
-Data dell’entrata in vigore: 1° gennaio 2000[^14_disposizione_transitoria_dell_art_118-2]
+#### 15.[^15_disposizione_transitoria_dell_art_129-1] Disposizione transitoria dell’art. 129a (Imposizione speciale dei grandi gruppi di imprese)
 
-[^14_disposizione_transitoria_dell_art_118-2]: DF del 28 set. 1999 ([RU **1999** 2555](https://fedlex.data.admin.ch/eli/oc/1999/403); [FF **1999** 6784](https://fedlex.data.admin.ch/eli/fga/1999/1_7922_7145_6784)).
+[^15_disposizione_transitoria_dell_art_129-1]: Accettato nella [votazione popolare del 18 giu. 2023](http://www.admin.ch/ch/i/pore/va/20230618/index.html), in vigore dal 1° gen. 2024 (DF del 16 dic. 2022, DCF del 12 apr. 2023, DCF del 28 ago. 2023 – [RU **2023** 482](https://fedlex.data.admin.ch/eli/oc/2023/482); [FF **2022** 1700](https://fedlex.data.admin.ch/eli/fga/2022/1700); [**2023** 970](https://fedlex.data.admin.ch/eli/fga/2023/970), [2015](https://fedlex.data.admin.ch/eli/fga/2023/2015)).
+
+<sup>1</sup> Fino all’entrata in vigore delle disposizioni di legge, il Consiglio federale può emanare le disposizioni necessarie concernenti l’imposizione minima dei grandi gruppi di imprese.
+
+<sup>2</sup> A tal fine osserva i principi seguenti:
+
+- a. le disposizioni sono applicabili alle unità operative di un gruppo di imprese multinazionale che consegue una cifra d’affari annua consolidata di almeno 750 milioni di euro;
+- b. se in Svizzera o in un’altra giurisdizione fiscale le imposte determinanti delle unità operative sono complessivamente inferiori all’imposizione minima con aliquota del 15 per cento degli utili determinanti, per compensare la differenza tra l’aliquota d’imposta effettiva e quella minima la Confederazione preleva un’imposta integrativa;
+- c. sono determinanti in particolare le imposte dirette contabilizzate nel conto economico delle unità operative;
+- d. l’utile determinante di un’unità operativa corrisponde all’utile o alla perdita calcolati per il conto annuale consolidato del gruppo di imprese, secondo uno standard di presentazione dei conti riconosciuto, prima di dedurre le transazioni tra le unità operative e tenuto conto di altre correzioni; gli utili e le perdite correlati al traffico marittimo internazionale non sono presi in considerazione;
+- e. l’aliquota d’imposta effettiva per una giurisdizione fiscale è calcolata dividendo la somma delle imposte determinanti di tutte le unità operative in questa giurisdizione fiscale per la somma degli utili determinanti di queste unità operative;
+- f. l’imposta integrativa per una giurisdizione fiscale è calcolata moltiplicando l’utile eccedente per l’aliquota dell’imposta integrativa;
+- g. l’utile eccedente in una giurisdizione fiscale corrisponde alla somma degli utili determinanti di tutte le unità operative in questa giurisdizione fiscale al netto della deduzione ammessa per i valori patrimoniali materiali e i costi salariali;
+- h. l’aliquota dell’imposta integrativa per una giurisdizione fiscale corrisponde alla differenza positiva tra l’aliquota minima del 15 per cento e l’aliquota d’imposta effettiva;
+- i. in caso di imposizione ridotta in Svizzera, l’imposta integrativa è imputata alle unità operative svizzere proporzionalmente alla loro corresponsabilità in relazione all’imposizione ridotta;
+- j. in caso di imposizione ridotta in un’altra giurisdizione fiscale, l’imposta integrativa è imputata in primo luogo all’unità operativa svizzera di livello più elevato e in secondo luogo a tutte le unità operative svizzere.
+
+<sup>3</sup> Il Consiglio federale può emanare disposizioni complementari per l’attuazione dell’imposizione minima, riguardanti in particolare:
+
+- a. la considerazione di particolari situazioni imprenditoriali;
+- b. la deducibilità dell’imposta integrativa come spesa in relazione alle imposte sull’utile della Confederazione e dei Cantoni;
+- c. la procedura e i rimedi giuridici;
+- d. le disposizioni penali, conformemente alle altre disposizioni del diritto penale fiscale;
+- e. le regolamentazioni transitorie.
+
+<sup>4</sup> Se lo ritiene necessario per l’attuazione dell’imposizione minima, il Consiglio federale può derogare ai principi di cui al capoverso 2. Può dichiarare applicabili i modelli di prescrizioni internazionali e le relative regolamentazioni. Può delegare tali competenze al Dipartimento federale delle finanze.
+
+<sup>5</sup> Le disposizioni sull’imposta integrativa sono eseguite dai Cantoni sotto la vigilanza dell’Amministrazione federale delle contribuzioni. Il Consiglio federale può prevedere un indennizzo per compensare l’onere amministrativo derivante dall’esecuzione di tali disposizioni.
+
+<sup>6</sup> Il gettito lordo dell’imposta integrativa spetta per il 75 per cento ai Cantoni in cui le unità operative sono assoggettate fiscalmente. I Cantoni tengono adeguatamente conto dei Comuni. Il gettito lordo dell’imposta integrativa su attività delle unità operative di Confederazione, Cantoni e Comuni esentate dall’imposta sull’utile spetta al rispettivo ente pubblico.
+
+<sup>7</sup> Nell’ambito della perequazione finanziaria e della compensazione degli oneri, la quota del gettito lordo dell’imposta integrativa spettante ai Cantoni è tenuta in considerazione come entrata fiscale supplementare.
+
+<sup>8</sup> Se si avvale della competenza attribuitagli nel capoverso 1, entro sei anni dall’entrata in vigore della relativa ordinanza il Consiglio federale sottopone al Parlamento le disposizioni legali sull’imposizione minima dei grandi gruppi di imprese multinazionali.
+
+<sup>9</sup> La Confederazione utilizza la propria quota del gettito lordo dell’imposta integrativa, al netto delle maggiori uscite per la perequazione finanziaria e la compensazione degli oneri generate da tale imposta, per promuovere ulteriormente l’attrattiva della piazza economica svizzera.
+
+Data dell’entrata in vigore: 1° gennaio 2000[^15_disposizione_transitoria_dell_art_129-2]
+
+[^15_disposizione_transitoria_dell_art_129-2]: DF del 28 set. 1999 ([RU **1999** 2555](https://fedlex.data.admin.ch/eli/oc/1999/403); [FF **1999** 6784](https://fedlex.data.admin.ch/eli/fga/1999/1_7922_7145_6784)).
 
 ## Disposizioni finali del Decreto federale del 18 dicembre 1998
 
@@ -3176,7 +3240,13 @@ Deputati
 - – dei Cantoni 150
 - – del Popolo 149
 
-**Deroga** al diritto cantonale 49
+**Deroga**
+
+- – al diritto cantonale 49
+- – al principi dell’imposizione secondo la capacità economica 129*a*
+- – al principi dell’uniformità dell’imposizione 129*a*
+- – al principi della generalità 129*a*
+- – al principio della libertà economica 94, 100, 101, 102, 103, 104
 
 **Destinazione vincolata** delle imposte 85, 86, 112, 196 n. 3
 
@@ -3277,7 +3347,7 @@ Divieto
 - – dell’arbitrio 9
 - – di dissimulare il proprio viso 10*a*
 - – dell’edificazione di minareti 72
-- – d'entrata 121
+- – d’entrata 121
 - – di ricevere istruzioni 161
 
 **Domanda di grazia** 157, 173
@@ -3629,7 +3699,10 @@ Imposizione fiscale
 - – esclusione 134
 - – princìpi 127
 
-**Imposizione** secondo la capacità economica 127
+**Imposizione**
+
+- – dei grandi gruppi di imprese 129*a*
+- – secondo la capacità economica 127
 
 Imposta
 
@@ -3776,6 +3849,8 @@ Istruzione
 ### J
 
 **Jackpot** 106
+
+### K
 
 ### L
 
@@ -5058,6 +5133,10 @@ Voto
 - – espressione fedele del 34
 
 ### W
+
+### X
+
+### Y
 
 ### Z
 
