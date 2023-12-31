@@ -3,8 +3,8 @@ sr: "210"
 title: "Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907"
 short: "ZGB"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20230901/de"
-version_date: "2023-09-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20240101/de"
+version_date: "2024-01-01"
 type: "Bundesgesetz"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -13,7 +13,7 @@ source_format: "xml"
 
 # Schweizerisches Zivilgesetzbuch
 
-vom 10. Dezember 1907 (Stand am 1. September 2023)
+vom 10. Dezember 1907 (Stand am 1. Januar 2024)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -56,8 +56,6 @@ beschliesst:
 <sup>1</sup> Wo das Gesetz eine Rechtswirkung an den guten Glauben einer Person geknüpft hat, ist dessen Dasein zu vermuten.
 
 <sup>2</sup> Wer bei der Aufmerksamkeit, wie sie nach den Umständen von ihm verlangt werden darf, nicht gutgläubig sein konnte, ist nicht berechtigt, sich auf den guten Glauben zu berufen.
-
-**<br>**
 
 #### III. Gerichtliches[^iii_gerichtliches_ermessen-1] Ermessen
 
@@ -1269,7 +1267,10 @@ Die Revisionsstelle übermittelt der Aufsichtsbehörde eine Kopie des Revisionsb
 
 <sup>2</sup> Die Aufsichtsbehörde hat dafür zu sorgen, dass das Stiftungsvermögen seinen Zwecken gemäss verwendet wird.
 
+<sup>3</sup> Begünstigte oder Gläubiger der Stiftung, der Stifter, Zustifter und ehemalige und aktuelle Stiftungsratsmitglieder, welche ein Interesse daran haben, dass die Verwaltung der Stiftung mit Gesetz und Stiftungsurkunde in Einklang steht, können gegen Handlungen und Unterlassungen der Stiftungsorgane Beschwerde bei der Aufsichtsbehörde erheben.[^art_84-2]
+
 [^art_84-1]: Eingefügt durch Ziff. I des BG vom 8. Okt. 2004 (Stiftungsrecht), in Kraft seit 1. Jan. 2006 ([AS **2005** 4545](https://fedlex.data.admin.ch/eli/oc/2005/591); [BBl **2003** 8153](https://fedlex.data.admin.ch/eli/fga/2003/1402)[8191](https://fedlex.data.admin.ch/eli/fga/2003/1404)).
+[^art_84-2]: Eingefügt durch Ziff. I des BG vom 17. Dez. 2021 (Stärkung des Schweizer Stiftungsstandorts), in Kraft seit 1. Jan. 2024 ([AS **2022** 452](https://fedlex.data.admin.ch/eli/oc/2022/452); [BBl **2021** 485](https://fedlex.data.admin.ch/eli/fga/2021/485), [1169](https://fedlex.data.admin.ch/eli/fga/2021/1169)).
 
 ##### C<sup>bis</sup>. Drohende Zahlungsunfähigkeit und Überschuldung
 
@@ -1296,7 +1297,9 @@ Das oberste Stiftungsorgan muss der Aufsichtsbehörde jährlich den Gesamtbetrag
 
 ##### D. Umwandlung der Stiftung
 
-###### I. Änderung der Organisation
+###### I. Änderung der Organisation auf Antrag der Aufsichtsbehörde[^i_änderung_der_organisation_auf_antrag_d-1]
+
+[^i_änderung_der_organisation_auf_antrag_d-1]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021 (Stärkung des Schweizer Stiftungsstandorts), in Kraft seit 1. Jan. 2024 ([AS **2022** 452](https://fedlex.data.admin.ch/eli/oc/2022/452); [BBl **2021** 485](https://fedlex.data.admin.ch/eli/fga/2021/485), [1169](https://fedlex.data.admin.ch/eli/fga/2021/1169)).
 
 ###### Art. 85[^art_85-1]
 
@@ -1304,11 +1307,9 @@ Die zuständige Bundes- oder Kantonsbehörde kann auf Antrag der Aufsichtsbehör
 
 [^art_85-1]: Fassung gemäss Ziff. I des BG vom 8. Okt. 2004 (Stiftungsrecht), in Kraft seit 1. Jan. 2006 ([AS **2005** 4545](https://fedlex.data.admin.ch/eli/oc/2005/591); [BBl **2003** 8153](https://fedlex.data.admin.ch/eli/fga/2003/1402)[8191](https://fedlex.data.admin.ch/eli/fga/2003/1404)).
 
-###### II. Änderung des Zwecks
+###### II. Änderung des Zwecks auf Antrag der Aufsichtsbehörde oder des obersten Stiftungsorgans[^ii_änderung_des_zwecks_auf_antrag_der_au-1]
 
-###### 1. Auf Antrag der Aufsichtsbehörde oder des obersten Stiftungsorgans[^1_auf_antrag_der_aufsichtsbehörde_oder_d-1]
-
-[^1_auf_antrag_der_aufsichtsbehörde_oder_d-1]: Fassung gemäss Ziff. I des BG vom 8. Okt. 2004 (Stiftungsrecht), in Kraft seit 1. Jan. 2006 ([AS **2005** 4545](https://fedlex.data.admin.ch/eli/oc/2005/591); [BBl **2003** 8153](https://fedlex.data.admin.ch/eli/fga/2003/1402)[8191](https://fedlex.data.admin.ch/eli/fga/2003/1404)).
+[^ii_änderung_des_zwecks_auf_antrag_der_au-1]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021 (Stärkung des Schweizer Stiftungsstandorts), in Kraft seit 1. Jan. 2024 ([AS **2022** 452](https://fedlex.data.admin.ch/eli/oc/2022/452); [BBl **2021** 485](https://fedlex.data.admin.ch/eli/fga/2021/485), [1169](https://fedlex.data.admin.ch/eli/fga/2021/1169)).
 
 ###### Art. 86
 
@@ -1318,30 +1319,44 @@ Die zuständige Bundes- oder Kantonsbehörde kann auf Antrag der Aufsichtsbehör
 
 [^art_86-1]: Fassung gemäss Ziff. I des BG vom 8. Okt. 2004 (Stiftungsrecht), in Kraft seit 1. Jan. 2006 ([AS **2005** 4545](https://fedlex.data.admin.ch/eli/oc/2005/591); [BBl **2003** 8153](https://fedlex.data.admin.ch/eli/fga/2003/1402)[8191](https://fedlex.data.admin.ch/eli/fga/2003/1404)).
 
-###### 2. Auf Antrag des Stifters oder auf Grund seiner Verfügung von Todes wegen
+###### III. Änderung des Zwecks oder der Organisation infolge Vorbehalt des Stifters[^iii_änderung_des_zwecks_oder_der_organis-1]
+
+[^iii_änderung_des_zwecks_oder_der_organis-1]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021 (Stärkung des Schweizer Stiftungsstandorts), in Kraft seit 1. Jan. 2024 ([AS **2022** 452](https://fedlex.data.admin.ch/eli/oc/2022/452); [BBl **2021** 485](https://fedlex.data.admin.ch/eli/fga/2021/485), [1169](https://fedlex.data.admin.ch/eli/fga/2021/1169)).
 
 ###### Art. 86*a*[^art_86a-1]
 
-<sup>1</sup> Die zuständige Bundes- oder Kantonsbehörde ändert den Zweck einer Stiftung auf Antrag des Stifters oder auf Grund von dessen Verfügung von Todes wegen, wenn in der Stiftungsurkunde eine Zweckänderung vorbehalten worden ist und seit der Errichtung der Stiftung oder seit der letzten vom Stifter verlangten Änderung mindestens zehn Jahre verstrichen sind.
+<sup>1</sup> Die zuständige Bundes- oder Kantonsbehörde ändert den Zweck oder die Organisation einer Stiftung auf Antrag des Stifters oder auf Grund von dessen Verfügung von Todes wegen, wenn in der Stiftungsurkunde eine Zweck- oder Organisationsänderung vorbehalten worden ist und seit der Errichtung der Stiftung oder seit der letzten vom Stifter verlangten Zweck- oder Organisationsänderung mindestens zehn Jahre verstrichen sind. Die Fristen laufen unabhängig voneinander.[^art_86a-2]
 
-<sup>2</sup> Verfolgt die Stiftung einen öffentlichen oder gemeinnützigen Zweck nach Artikel 56 Buchstabe g des Bundesgesetzes vom 14. Dezember 1990[^art_86a-2] über die direkte Bundessteuer, so muss der geänderte Zweck ebenfalls öffentlich oder gemeinnützig sein.
+<sup>2</sup> Verfolgt die Stiftung einen öffentlichen oder gemeinnützigen Zweck nach Artikel 56 Buchstabe g des Bundesgesetzes vom 14. Dezember 1990[^art_86a-3] über die direkte Bundessteuer, so muss der geänderte Zweck ebenfalls öffentlich oder gemeinnützig sein.
 
-<sup>3</sup> Das Recht auf Änderung des Stiftungszwecks ist unvererblich und unübertragbar. Ist der Stifter eine juristische Person, so erlischt dieses Recht spätestens 20 Jahre nach der Errichtung der Stiftung.
+<sup>3</sup> Das Recht auf Änderung des Stiftungszwecks und der Stiftungsorganisation ist unvererblich und unübertragbar.[^art_86a-4] Ist der Stifter eine juristische Person, so erlischt dieses Recht spätestens 20 Jahre nach der Errichtung der Stiftung.
 
-<sup>4</sup> Haben mehrere Personen die Stiftung errichtet, so können sie die Änderung des Stiftungszwecks nur gemeinsam verlangen.
+<sup>4</sup> Haben mehrere Personen die Stiftung errichtet, so können sie die Änderung des Stiftungszwecks oder der Stiftungsorganisation nur gemeinsam verlangen.[^art_86a-5]
 
-<sup>5</sup> Die Behörde, welche die Verfügung von Todes wegen eröffnet, teilt der zuständigen Aufsichtsbehörde die Anordnung zur Änderung des Stiftungszwecks mit.
+<sup>5</sup> Die Behörde, welche die Verfügung von Todes wegen eröffnet, teilt der zuständigen Aufsichtsbehörde die Anordnung zur Änderung des Stiftungszwecks oder der Stiftungsorganisation mit.[^art_86a-6]
 
 [^art_86a-1]: Eingefügt durch Ziff. I des BG vom 8. Okt. 2004 (Stiftungsrecht), in Kraft seit 1. Jan. 2006 ([AS **2005** 4545](https://fedlex.data.admin.ch/eli/oc/2005/591); [BBl **2003** 8153](https://fedlex.data.admin.ch/eli/fga/2003/1402)[8191](https://fedlex.data.admin.ch/eli/fga/2003/1404)).
-[^art_86a-2]: [SR **642.11**](https://fedlex.data.admin.ch/eli/cc/1991/1184_1184_1184)
+[^art_86a-2]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021 (Stärkung des Schweizer Stiftungsstandorts), in Kraft seit 1. Jan. 2024 ([AS **2022** 452](https://fedlex.data.admin.ch/eli/oc/2022/452); [BBl **2021** 485](https://fedlex.data.admin.ch/eli/fga/2021/485), [1169](https://fedlex.data.admin.ch/eli/fga/2021/1169)).
+[^art_86a-3]: [SR **642.11**](https://fedlex.data.admin.ch/eli/cc/1991/1184_1184_1184)
+[^art_86a-4]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021 (Stärkung des Schweizer Stiftungsstandorts), in Kraft seit 1. Jan. 2024 ([AS **2022** 452](https://fedlex.data.admin.ch/eli/oc/2022/452); [BBl **2021** 485](https://fedlex.data.admin.ch/eli/fga/2021/485), [1169](https://fedlex.data.admin.ch/eli/fga/2021/1169)).
+[^art_86a-5]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021 (Stärkung des Schweizer Stiftungsstandorts), in Kraft seit 1. Jan. 2024 ([AS **2022** 452](https://fedlex.data.admin.ch/eli/oc/2022/452); [BBl **2021** 485](https://fedlex.data.admin.ch/eli/fga/2021/485), [1169](https://fedlex.data.admin.ch/eli/fga/2021/1169)).
+[^art_86a-6]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021 (Stärkung des Schweizer Stiftungsstandorts), in Kraft seit 1. Jan. 2024 ([AS **2022** 452](https://fedlex.data.admin.ch/eli/oc/2022/452); [BBl **2021** 485](https://fedlex.data.admin.ch/eli/fga/2021/485), [1169](https://fedlex.data.admin.ch/eli/fga/2021/1169)).
 
-###### III. Unwesentliche Änderungen der Stiftungsurkunde
+###### IV. Unwesentliche Änderungen der Stiftungsurkunde
 
 ###### Art. 86*b*[^art_86b-1]
 
-Die Aufsichtsbehörde kann nach Anhörung des obersten Stiftungsorgans unwesentliche Änderungen der Stiftungsurkunde vornehmen, sofern dies aus triftigen sachlichen Gründen als geboten erscheint und keine Rechte Dritter beeinträchtigt.
+Die Aufsichtsbehörde kann nach Anhörung des obersten Stiftungsorgans unwesentliche Änderungen der Stiftungsurkunde vornehmen, sofern dies aus sachlichen Gründen als gerechtfertigt erscheint und keine Rechte Dritter beeinträchtigt.
 
-[^art_86b-1]: Eingefügt durch Ziff. I des BG vom 8. Okt. 2004 (Stiftungsrecht), in Kraft seit 1. Jan. 2006 ([AS **2005** 4545](https://fedlex.data.admin.ch/eli/oc/2005/591); [BBl **2003** 8153](https://fedlex.data.admin.ch/eli/fga/2003/1402)[8191](https://fedlex.data.admin.ch/eli/fga/2003/1404)).
+[^art_86b-1]: Eingefügt durch Ziff. I des BG vom 8. Okt. 2004 (Stiftungsrecht) ([AS **2005** 4545](https://fedlex.data.admin.ch/eli/oc/2005/591); [BBl **2003** 8153](https://fedlex.data.admin.ch/eli/fga/2003/1402)[8191](https://fedlex.data.admin.ch/eli/fga/2003/1404)). Fassung gemäss Ziff. I des BG vom 17. Dez. 2021 (Stärkung des Schweizer Stiftungsstandorts), in Kraft seit 1. Jan. 2024 ([AS **2022** 452](https://fedlex.data.admin.ch/eli/oc/2022/452); [BBl **2021** 485](https://fedlex.data.admin.ch/eli/fga/2021/485), [1169](https://fedlex.data.admin.ch/eli/fga/2021/1169)).
+
+###### V. Form der Änderungen
+
+###### Art. 86*c*[^art_86c-1]
+
+Änderungen der Stiftungsurkunde nach den Artikeln 85–86*b* werden von der zuständigen Bundes- oder Kantonsbehörde oder von der Aufsichtsbehörde verfügt. Eine öffentliche Beurkundung der Änderungen ist nicht erforderlich.
+
+[^art_86c-1]: Eingefügt durch Ziff. I des BG vom 17. Dez. 2021 (Stärkung des Schweizer Stiftungsstandorts), in Kraft seit 1. Jan. 2024 ([AS **2022** 452](https://fedlex.data.admin.ch/eli/oc/2022/452); [BBl **2021** 485](https://fedlex.data.admin.ch/eli/fga/2021/485), [1169](https://fedlex.data.admin.ch/eli/fga/2021/1169)).
 
 ##### E. Familienstiftungen und kirchliche Stiftungen
 
@@ -1400,32 +1415,33 @@ Die Aufsichtsbehörde kann nach Anhörung des obersten Stiftungsorgans unwesentl
 
 - 1.[^art_89a-9] die Definition und Grundsätze der beruflichen Vorsorge sowie des versicherbaren Lohnes oder des versicherbaren Einkommens (Art. 1, 33*a* und 33*b*);
 - 2.[^art_89a-10] die Unterstellung der Personen unter die AHV (Art. 5 Abs. 1);
+- 2*a*.[^art_89a-11] den Bezug der Altersleistung (Art. 13 Abs. 2, Art. 13*a* und 13*b*),
 - 3. die Begünstigten bei Hinterlassenenleistungen (Art. 20*a*);
-- 3*a*.[^art_89a-11] die Anpassung der Invalidenrente nach dem Vorsorgeausgleich (Art. 24 Abs. 5);
-- 3*b*.[^art_89a-12] die provisorische Weiterversicherung und Aufrechterhaltung des Leistungsanspruchs bei Herabsetzung oder Aufhebung der Rente der Invalidenversicherung (Art. 26*a*);
-- 4.[^art_89a-13] die Anpassung der reglementarischen Leistungen an die Preisentwicklung (Art. 36 Abs. 2–4);
-- 4*a*.[^art_89a-14] die Zustimmung bei Kapitalabfindung (Art. 37*a*);
-- 4*b*.[^art_89a-15] die Massnahmen bei Vernachlässigung der Unterhaltspflicht (Art. 40);
+- 3*a*.[^art_89a-12] die Anpassung der Invalidenrente nach dem Vorsorgeausgleich (Art. 24 Abs. 5);
+- 3*b*.[^art_89a-13] die provisorische Weiterversicherung und Aufrechterhaltung des Leistungsanspruchs bei Herabsetzung oder Aufhebung der Rente der Invalidenversicherung (Art. 26*a*);
+- 4.[^art_89a-14] die Anpassung der reglementarischen Leistungen an die Preisentwicklung (Art. 36 Abs. 2–4);
+- 4*a*.[^art_89a-15] die Zustimmung bei Kapitalabfindung (Art. 37*a*);
+- 4*b*.[^art_89a-16] die Massnahmen bei Vernachlässigung der Unterhaltspflicht (Art. 40);
 - 5. die Verjährung von Ansprüchen und die Aufbewahrung von Vorsorgeunterlagen (Art. 41);
-- 5*a*.[^art_89a-16] die Verwendung, Bearbeitung und Bekanntgabe der AHV-Nummer (Art. 48 Abs. 4, Art. 85*a* Bst. f und Art. 86*a* Abs. 2 Bst. b<sup>bis</sup>);
+- 5*a*.[^art_89a-17] die Verwendung, Bearbeitung und Bekanntgabe der AHV-Nummer (Art. 48 Abs. 4, Art. 85*a* Bst. f und Art. 86*a* Abs. 2 Bst. b<sup>bis</sup>);
 - 6. die Verantwortlichkeit (Art. 52);
-- 7.[^art_89a-17] die Zulassung und die Aufgaben der Kontrollorgane (Art. 52*a*–52*e*);
-- 8.[^art_89a-18] die Integrität und Loyalität der Verantwortlichen, die Rechtsgeschäfte mit Nahestehenden und die Interessenkonflikte (Art. 51*b*, 51*c* und 53*a*);
+- 7.[^art_89a-18] die Zulassung und die Aufgaben der Kontrollorgane (Art. 52*a*–52*e*);
+- 8.[^art_89a-19] die Integrität und Loyalität der Verantwortlichen, die Rechtsgeschäfte mit Nahestehenden und die Interessenkonflikte (Art. 51*b*, 51*c* und 53*a*);
 - 9. die Teil- oder Gesamtliquidation (Art. 53*b*–53*d*);
-- 10.[^art_89a-19] die Auflösung von Verträgen (Art. 53*e* und 53*f*);
-- 11. den Sicherheitsfonds (Art. 56 Abs. 1 Bst. c und Abs. 2–5, Art. 56*a*, 57 und 59);
-- 12.[^art_89a-20] die Aufsicht und die Oberaufsicht (Art. 61–62*a* und 64–64*c*);
-- 13.[^art_89a-21] …
-- 14.[^art_89a-22] die finanzielle Sicherheit (Art. 65 Abs. 1, 3 und 4, Art. 66 Abs. 4, Art. 67 und Art. 72*a*–72*g*);
+- 10.[^art_89a-20] die Auflösung von Verträgen (Art. 53*e*–53*f*);
+- 11.[^art_89a-21] den Sicherheitsfonds (Art. 56 Abs. 1 Bst. c und i und Abs. 2–5, 56*a*, 57 und 59);
+- 12.[^art_89a-22] die Aufsicht und die Oberaufsicht (Art. 61–62*a* und 64–64*c*);
+- 13.[^art_89a-23] …
+- 14.[^art_89a-24] die finanzielle Sicherheit (Art. 65 Abs. 1, 3 und 4, Art. 66 Abs. 4, Art. 67 und Art. 72*a*–72*g*);
 - 15. die Transparenz (Art. 65*a*);
-- 16. die Rückstellungen (Art. 65*b*);
+- 16.[^art_89a-25] die Rückstellungen und die Wertschwankungsreserven (Art. 65*b*);
 - 17. die Versicherungsverträge zwischen Vorsorgeeinrichtungen und Versicherungseinrichtungen (Art. 68 Abs. 3 und 4);
-- 18.[^art_89a-23] die Vermögensverwaltung (Art. 71) und die Stimmpflicht als Aktionärin (Art. 71*a* und 71*b*);
+- 18.[^art_89a-26] die Vermögensverwaltung (Art. 71) und die Stimmpflicht als Aktionärin (Art. 71*a* und 71*b*);
 - 19. die Rechtspflege (Art. 73 und 74);
 - 20. die Strafbestimmungen (Art. 75–79);
 - 21. den Einkauf (Art. 79*b*);
 - 22. den versicherbaren Lohn und das versicherbare Einkommen (Art. 79*c*);
-- 23. die Information der Versicherten (Art. 86*b*).[^art_89a-24]
+- 23. die Information der Versicherten (Art. 86*b*).[^art_89a-27]
 
 <sup>7</sup> Für Personalfürsorgestiftungen, die auf dem Gebiet der Alters-, Hinterlassenen- und Invalidenvorsorge tätig sind, aber nicht dem FZG unterstellt sind, wie sogenannte patronale Wohlfahrtsfonds mit Ermessensleistungen sowie Finanzierungsstiftungen, gelten von den Bestimmungen des BVG nur die folgenden:
 
@@ -1438,13 +1454,13 @@ Die Aufsichtsbehörde kann nach Anhörung des obersten Stiftungsorgans unwesentl
 - 7. die Aufsicht und die Oberaufsicht (Art. 61–62*a* und 64–64*b*);
 - 8. die Rechtspflege (Art. 73 und 74);
 - 9. die Strafbestimmungen (Art. 75–79);
-- 10. die steuerliche Behandlung (Art. 80, 81 Abs. 1 und 83).[^art_89a-25]
+- 10. die steuerliche Behandlung (Art. 80, 81 Abs. 1 und 83).[^art_89a-28]
 
 <sup>8</sup> Für Personalfürsorgestiftungen nach Absatz 7 gelten zudem die folgenden Bestimmungen:
 
 - 1. Sie verwalten ihr Vermögen so, dass Sicherheit, genügender Ertrag auf den Anlagen und die für ihre Aufgaben benötigten flüssigen Mittel gewährleistet sind.
 - 2. Über Teilliquidationssachverhalte von patronalen Wohlfahrtsfonds mit Ermessensleistungen verfügt die Aufsichtsbehörde auf Antrag des Stiftungsrats.
-- 3. Sie beachten die Grundsätze der Gleichbehandlung und der Angemessenheit sinngemäss.[^art_89a-26]
+- 3. Sie beachten die Grundsätze der Gleichbehandlung und der Angemessenheit sinngemäss.[^art_89a-29]
 
 [^art_89a-1]: Eingefügt durch Ziff. II des BG vom 21. März 1958, in Kraft seit 1. Juli 1958 ([AS **1958** 379](https://fedlex.data.admin.ch/eli/oc/1958/379_389_393); [BBl **1956** II 825](https://fedlex.data.admin.ch/eli/fga/1956/2_825_845_)). Bis zum Inkrafttreten des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht) am 1. Jan. 2013 ([AS **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114)): Art. 89<sup>bis</sup>*.*
 [^art_89a-2]: [SR **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
@@ -1456,27 +1472,29 @@ Die Aufsichtsbehörde kann nach Anhörung des obersten Stiftungsorgans unwesentl
 [^art_89a-8]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015 (Personalfürsorgestiftungen), in Kraft seit 1. April 2016 ([AS **2016** 935](https://fedlex.data.admin.ch/eli/oc/2016/163); [BBl **2014** 6143](https://fedlex.data.admin.ch/eli/fga/2014/1295)[6649](https://fedlex.data.admin.ch/eli/fga/2014/1500)).
 [^art_89a-9]: Fassung gemäss Ziff. II 1 des BG vom 11. Dez. 2009 (Massnahmen zur Erleichterung der Arbeitsmarktbeteiligung älterer Arbeitnehmender), in Kraft seit 1. Jan. 2011 ([AS **2010** 4427](https://fedlex.data.admin.ch/eli/oc/2010/622); [BBl **2007** 5669](https://fedlex.data.admin.ch/eli/fga/2007/788)).
 [^art_89a-10]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015 (Personalfürsorgestiftungen), in Kraft seit 1. April 2016 ([AS **2016** 935](https://fedlex.data.admin.ch/eli/oc/2016/163); [BBl **2014** 6143](https://fedlex.data.admin.ch/eli/fga/2014/1295)[6649](https://fedlex.data.admin.ch/eli/fga/2014/1500)).
-[^art_89a-11]: Eingefügt durch Anhang Ziff. 2 des BG vom 18. März 2011 (6. IV-Revision, erstes Massnahmepaket) ([AS **2011** 5659](https://fedlex.data.admin.ch/eli/oc/2011/799); [BBl **2010** 1817](https://fedlex.data.admin.ch/eli/fga/2010/340)). Fassung gemäss Ziff. I des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
-[^art_89a-12]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
-[^art_89a-13]: Fassung gemäss Anhang Ziff. 1 des BG vom 18. Juni 2004, in Kraft seit 1. Jan. 2005 ([AS **2004** 4635](https://fedlex.data.admin.ch/eli/oc/2004/711); [BBl **2003** 6399](https://fedlex.data.admin.ch/eli/fga/2003/1054)).
-[^art_89a-14]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
-[^art_89a-15]: Eingefügt durch Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2022 ([AS **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728), [**2020** 5](https://fedlex.data.admin.ch/eli/oc/2020/3); [BBl **2014** 529](https://fedlex.data.admin.ch/eli/fga/2014/98)).
-[^art_89a-16]: Eingefügt durch Anhang Ziff. 1 des BG vom 23. Juni 2006 (Neue AHV-Versichertennummer), in Kraft seit 1. Dez. 2007 ([AS **2007** 5259](https://fedlex.data.admin.ch/eli/oc/2007/747); [BBl **2006** 501](https://fedlex.data.admin.ch/eli/fga/2006/52)).
-[^art_89a-17]: Fassung gemäss Ziff. II 1 des BG vom 19. März 2010 (Strukturreform BVG), in Kraft seit 1. Jan. 2012 ([AS **2011** 3393](https://fedlex.data.admin.ch/eli/oc/2011/458); [BBl **2007** 5669](https://fedlex.data.admin.ch/eli/fga/2007/788)).
+[^art_89a-11]: Eingefügt durch Anhang Ziff. 1 des BG vom 17. Dez. 2021 (AHV 21), in Kraft seit 1. Jan. 2024 ([AS **2023** 92](https://fedlex.data.admin.ch/eli/oc/2023/92); [BBl **2019** 6305](https://fedlex.data.admin.ch/eli/fga/2019/2267)).
+[^art_89a-12]: Eingefügt durch Anhang Ziff. 2 des BG vom 18. März 2011 (6. IV-Revision, erstes Massnahmepaket) ([AS **2011** 5659](https://fedlex.data.admin.ch/eli/oc/2011/799); [BBl **2010** 1817](https://fedlex.data.admin.ch/eli/fga/2010/340)). Fassung gemäss Ziff. I des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
+[^art_89a-13]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
+[^art_89a-14]: Fassung gemäss Anhang Ziff. 1 des BG vom 18. Juni 2004, in Kraft seit 1. Jan. 2005 ([AS **2004** 4635](https://fedlex.data.admin.ch/eli/oc/2004/711); [BBl **2003** 6399](https://fedlex.data.admin.ch/eli/fga/2003/1054)).
+[^art_89a-15]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
+[^art_89a-16]: Eingefügt durch Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2022 ([AS **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728), [**2020** 5](https://fedlex.data.admin.ch/eli/oc/2020/3); [BBl **2014** 529](https://fedlex.data.admin.ch/eli/fga/2014/98)).
+[^art_89a-17]: Eingefügt durch Anhang Ziff. 1 des BG vom 23. Juni 2006 (Neue AHV-Versichertennummer), in Kraft seit 1. Dez. 2007 ([AS **2007** 5259](https://fedlex.data.admin.ch/eli/oc/2007/747); [BBl **2006** 501](https://fedlex.data.admin.ch/eli/fga/2006/52)).
 [^art_89a-18]: Fassung gemäss Ziff. II 1 des BG vom 19. März 2010 (Strukturreform BVG), in Kraft seit 1. Jan. 2012 ([AS **2011** 3393](https://fedlex.data.admin.ch/eli/oc/2011/458); [BBl **2007** 5669](https://fedlex.data.admin.ch/eli/fga/2007/788)).
-[^art_89a-19]: Fassung gemäss Ziff. II des BG vom 20. Dez. 2006 (Wechsel der Vorsorgeeinrichtung), in Kraft seit 1. Mai 2007 ([AS **2007** 1803](https://fedlex.data.admin.ch/eli/oc/2007/263); [BBl **2005** 5941](https://fedlex.data.admin.ch/eli/fga/2005/954)[5953](https://fedlex.data.admin.ch/eli/fga/2005/956)).
-[^art_89a-20]: Fassung gemäss Ziff. II 1 des BG vom 19. März 2010 (Strukturreform BVG), in Kraft seit 1. Jan. 2012 ([AS **2011** 3393](https://fedlex.data.admin.ch/eli/oc/2011/458); [BBl **2007** 5669](https://fedlex.data.admin.ch/eli/fga/2007/788)).
-[^art_89a-21]: Aufgehoben durch Ziff. II 1 des BG vom 19. März 2010 (Strukturreform BVG), mit Wirkung seit 1. Jan. 2012 ([AS **2011** 3393](https://fedlex.data.admin.ch/eli/oc/2011/458); [BBl **2007** 5669](https://fedlex.data.admin.ch/eli/fga/2007/788)).
-[^art_89a-22]: Fassung gemäss Ziff. II 1 des BG vom 17. Dez. 2010 (Finanzierung von Vorsorgeeinrichtungen öffentlich-rechtlicher Körperschaften), in Kraft seit 1. Jan. 2012 ([AS **2011** 3385](https://fedlex.data.admin.ch/eli/oc/2011/457); [BBl **2008** 8411](https://fedlex.data.admin.ch/eli/fga/2008/1439)).
-[^art_89a-23]: Fassung gemäss Anhang Ziff. 1 des BG vom 19. Juni 2020 (Aktienrecht), in Kraft seit 1. Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_89a-24]: Eingefügt durch Anhang Ziff. 1 des BG vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge ([AS **1983** 797](https://fedlex.data.admin.ch/eli/oc/1983/797_797_797); [BBl **1976** I 149](https://fedlex.data.admin.ch/eli/fga/1976/1_149_117_113)). Fassung gemäss Anhang Ziff. 1 des BG vom 3. Okt. 2003 (1. BVG-Revision), Ziff. 6, 7, 10–12, 14 (mit Ausnahme von Art. 66 Abs. 4), 15, 17–20 und 23 in Kraft seit 1. April 2004, Ziff. 3–5, 8, 9, 13, 14 (Art. 66 Abs. 4) und 16 in Kraft seit 1. Jan. 2005, Ziff. 1, 21 und 22 in Kraft seit 1. Jan. 2006 ([AS **2004** 1677](https://fedlex.data.admin.ch/eli/oc/2004/207); [BBl **2000** 2637](https://fedlex.data.admin.ch/eli/fga/2000/555)).
-[^art_89a-25]: Eingefügt durch Ziff. I des BG vom 25. Sept. 2015 (Personalfürsorgestiftungen), in Kraft seit 1. April 2016 ([AS **2016** 935](https://fedlex.data.admin.ch/eli/oc/2016/163); [BBl **2014** 6143](https://fedlex.data.admin.ch/eli/fga/2014/1295)[6649](https://fedlex.data.admin.ch/eli/fga/2014/1500)).
-[^art_89a-26]: Eingefügt durch Ziff. I des BG vom 25. Sept. 2015 (Personalfürsorgestiftungen), in Kraft seit 1. April 2016 ([AS **2016** 935](https://fedlex.data.admin.ch/eli/oc/2016/163); [BBl **2014** 6143](https://fedlex.data.admin.ch/eli/fga/2014/1295)[6649](https://fedlex.data.admin.ch/eli/fga/2014/1500)).
+[^art_89a-19]: Fassung gemäss Ziff. II 1 des BG vom 19. März 2010 (Strukturreform BVG), in Kraft seit 1. Jan. 2012 ([AS **2011** 3393](https://fedlex.data.admin.ch/eli/oc/2011/458); [BBl **2007** 5669](https://fedlex.data.admin.ch/eli/fga/2007/788)).
+[^art_89a-20]: Fassung gemäss Anhang Ziff. 1 des BG vom 17. Juni 2022 (Modernisierung der Aufsicht), in Kraft seit 1. Jan. 2024 ([AS **2023** 688](https://fedlex.data.admin.ch/eli/oc/2023/688); [BBl **2020** 1](https://fedlex.data.admin.ch/eli/fga/2020/1)).
+[^art_89a-21]: Fassung gemäss Anhang Ziff. 1 des BG vom 17. Juni 2022 (Modernisierung der Aufsicht), in Kraft seit 1. Jan. 2024 ([AS **2023** 688](https://fedlex.data.admin.ch/eli/oc/2023/688); [BBl **2020** 1](https://fedlex.data.admin.ch/eli/fga/2020/1)).
+[^art_89a-22]: Fassung gemäss Ziff. II 1 des BG vom 19. März 2010 (Strukturreform BVG), in Kraft seit 1. Jan. 2012 ([AS **2011** 3393](https://fedlex.data.admin.ch/eli/oc/2011/458); [BBl **2007** 5669](https://fedlex.data.admin.ch/eli/fga/2007/788)).
+[^art_89a-23]: Aufgehoben durch Ziff. II 1 des BG vom 19. März 2010 (Strukturreform BVG), mit Wirkung seit 1. Jan. 2012 ([AS **2011** 3393](https://fedlex.data.admin.ch/eli/oc/2011/458); [BBl **2007** 5669](https://fedlex.data.admin.ch/eli/fga/2007/788)).
+[^art_89a-24]: Fassung gemäss Ziff. II 1 des BG vom 17. Dez. 2010 (Finanzierung von Vorsorgeeinrichtungen öffentlich-rechtlicher Körperschaften), in Kraft seit 1. Jan. 2012 ([AS **2011** 3385](https://fedlex.data.admin.ch/eli/oc/2011/457); [BBl **2008** 8411](https://fedlex.data.admin.ch/eli/fga/2008/1439)).
+[^art_89a-25]: Fassung gemäss Anhang Ziff. 1 des BG vom 17. Juni 2022 (Modernisierung der Aufsicht), in Kraft seit 1. Jan. 2024 ([AS **2023** 688](https://fedlex.data.admin.ch/eli/oc/2023/688); [BBl **2020** 1](https://fedlex.data.admin.ch/eli/fga/2020/1)).
+[^art_89a-26]: Fassung gemäss Anhang Ziff. 1 des BG vom 19. Juni 2020 (Aktienrecht), in Kraft seit 1. Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_89a-27]: Eingefügt durch Anhang Ziff. 1 des BG vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge ([AS **1983** 797](https://fedlex.data.admin.ch/eli/oc/1983/797_797_797); [BBl **1976** I 149](https://fedlex.data.admin.ch/eli/fga/1976/1_149_117_113)). Fassung gemäss Anhang Ziff. 1 des BG vom 3. Okt. 2003 (1. BVG-Revision), Ziff. 6, 7, 10–12, 14 (mit Ausnahme von Art. 66 Abs. 4), 15, 17–20 und 23 in Kraft seit 1. April 2004, Ziff. 3–5, 8, 9, 13, 14 (Art. 66 Abs. 4) und 16 in Kraft seit 1. Jan. 2005, Ziff. 1, 21 und 22 in Kraft seit 1. Jan. 2006 ([AS **2004** 1677](https://fedlex.data.admin.ch/eli/oc/2004/207); [BBl **2000** 2637](https://fedlex.data.admin.ch/eli/fga/2000/555)).
+[^art_89a-28]: Eingefügt durch Ziff. I des BG vom 25. Sept. 2015 (Personalfürsorgestiftungen), in Kraft seit 1. April 2016 ([AS **2016** 935](https://fedlex.data.admin.ch/eli/oc/2016/163); [BBl **2014** 6143](https://fedlex.data.admin.ch/eli/fga/2014/1295)[6649](https://fedlex.data.admin.ch/eli/fga/2014/1500)).
+[^art_89a-29]: Eingefügt durch Ziff. I des BG vom 25. Sept. 2015 (Personalfürsorgestiftungen), in Kraft seit 1. April 2016 ([AS **2016** 935](https://fedlex.data.admin.ch/eli/oc/2016/163); [BBl **2014** 6143](https://fedlex.data.admin.ch/eli/fga/2014/1295)[6649](https://fedlex.data.admin.ch/eli/fga/2014/1500)).
 
-### Zweiter Titel<sup>bis</sup>:[^zweiter_titelbis_die_sammelvermögen-1][^zweiter_titelbis_die_sammelvermögen-2] Die Sammelvermögen
+### Zweiter Titel<sup>bis</sup>:[^zweiter_titelbis_die_sammelvermögen-1] Die Sammelvermögen
 
-[^zweiter_titelbis_die_sammelvermögen-1]: Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG – [SR **171.10**](https://fedlex.data.admin.ch/eli/cc/2003/510)).
-[^zweiter_titelbis_die_sammelvermögen-2]: Eingefügt durch Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 ([AS **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [BBl **2006** 7001](https://fedlex.data.admin.ch/eli/fga/2006/899)).
+[^zweiter_titelbis_die_sammelvermögen-1]: Eingefügt durch Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 ([AS **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [BBl **2006** 7001](https://fedlex.data.admin.ch/eli/fga/2006/899)). Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG – [SR **171.10**](https://fedlex.data.admin.ch/eli/cc/2003/510)).
 
 #### A. Fehlende Verwaltung
 
@@ -1889,11 +1907,13 @@ Die während der Ehe bis zum Zeitpunkt der Einleitung des Scheidungsverfahrens e
 [^art_123-1]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
 [^art_123-2]: [SR **831.42**](https://fedlex.data.admin.ch/eli/cc/1994/2386_2386_2386)
 
-###### III. Ausgleich bei Invalidenrenten vor dem reglementarischen Rentenalter
+###### III. Ausgleich bei Invalidenrenten vor dem reglementarischen Referenzalter[^iii_ausgleich_bei_invalidenrenten_vor_de-1]
+
+[^iii_ausgleich_bei_invalidenrenten_vor_de-1]: Ausdruck gemäss Anhang Ziff. 1 des BG vom 17. Dez. 2021 (AHV 21), in Kraft seit 1. Jan. 2024 ([AS **2023** 92](https://fedlex.data.admin.ch/eli/oc/2023/92); [BBl **2019** 6305](https://fedlex.data.admin.ch/eli/fga/2019/2267)). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
 
 ###### Art. 124[^art_124-1]
 
-<sup>1</sup> Bezieht ein Ehegatte im Zeitpunkt der Einleitung des Scheidungsverfahrens eine Invalidenrente vor dem reglementarischen Rentenalter, so gilt der Betrag, der ihm nach Artikel 2 Absatz 1<sup>ter</sup> des Freizügigkeitsgesetzes vom 17. Dezember 1993[^art_124-2] nach Aufhebung der Invalidenrente zukommen würde, als Austrittsleistung.
+<sup>1</sup> Bezieht ein Ehegatte im Zeitpunkt der Einleitung des Scheidungsverfahrens eine Invalidenrente vor dem reglementarischen Referenzalter, so gilt der Betrag, der ihm nach Artikel 2 Absatz 1<sup>ter</sup> des Freizügigkeitsgesetzes vom 17. Dezember 1993[^art_124-2] nach Aufhebung der Invalidenrente zukommen würde, als Austrittsleistung.
 
 <sup>2</sup> Die Bestimmungen über den Ausgleich bei Austrittsleistungen gelten sinngemäss.
 
@@ -1902,11 +1922,11 @@ Die während der Ehe bis zum Zeitpunkt der Einleitung des Scheidungsverfahrens e
 [^art_124-1]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
 [^art_124-2]: [SR **831.42**](https://fedlex.data.admin.ch/eli/cc/1994/2386_2386_2386)
 
-###### IV. Ausgleich bei Invalidenrenten nach dem reglementarischen Rentenalter und bei Altersrenten
+###### IV. Ausgleich bei Invalidenrenten nach dem reglementarischen Referenzalter und bei Altersrenten
 
 ###### Art. 124*a*[^art_124a-1]
 
-<sup>1</sup> Bezieht ein Ehegatte im Zeitpunkt der Einleitung des Scheidungsverfahrens eine Invalidenrente nach dem reglementarischen Rentenalter oder eine Altersrente, so entscheidet das Gericht nach Ermessen über die Teilung der Rente. Es beachtet dabei insbesondere die Dauer der Ehe und die Vorsorgebedürfnisse beider Ehegatten.
+<sup>1</sup> Bezieht ein Ehegatte im Zeitpunkt der Einleitung des Scheidungsverfahrens eine Invalidenrente nach dem reglementarischen Referenzalter oder eine Altersrente, so entscheidet das Gericht nach Ermessen über die Teilung der Rente. Es beachtet dabei insbesondere die Dauer der Ehe und die Vorsorgebedürfnisse beider Ehegatten.
 
 <sup>2</sup> Der dem berechtigten Ehegatten zugesprochene Rentenanteil wird in eine lebenslange Rente umgerechnet. Diese wird ihm von der Vorsorgeeinrichtung des verpflichteten Ehegatten ausgerichtet oder in seine Vorsorge übertragen.
 
@@ -2046,8 +2066,6 @@ Das Gericht kann anordnen, dass der Unterhaltsbeitrag sich bei bestimmten Verän
 <sup>1</sup> Dem öffentlichen Recht bleibt vorbehalten, die Ausrichtung von Vorschüssen zu regeln, wenn die verpflichtete Person ihrer Unterhaltspflicht nicht nachkommt.
 
 <sup>2</sup> Soweit das Gemeinwesen für den Unterhalt der berechtigten Person aufkommt, geht der Unterhaltsanspruch mit allen Rechten auf das Gemeinwesen über.
-
-**<br>**
 
 [^art_131a-1]: Eingefügt durch Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 ([AS **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [BBl **2014** 529](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
@@ -2667,8 +2685,6 @@ Bei der güterrechtlichen Auseinandersetzung sind die Vermögensgegenstände zu 
 
 <sup>2</sup> Für Vermögenswerte, die zur Errungenschaft hinzugerechnet werden, ist der Zeitpunkt massgebend, in dem sie veräussert worden sind.
 
-**<br>**
-
 ###### V. Beteiligung am Vorschlag
 
 ###### 1. Nach Gesetz
@@ -2713,8 +2729,6 @@ Bei der güterrechtlichen Auseinandersetzung sind die Vermögensgegenstände zu 
 <sup>1</sup> Bringt die sofortige Bezahlung der Beteiligungsforderung und des Mehrwertanteils den verpflichteten Ehegatten in ernstliche Schwierigkeiten, so kann er verlangen, dass ihm Zahlungsfristen eingeräumt werden.
 
 <sup>2</sup> Die Beteiligungsforderung und der Mehrwertanteil sind, soweit die Parteien nichts anderes vereinbaren, vom Abschluss der Auseinandersetzung an zu verzinsen und, wenn es die Umstände rechtfertigen, sicherzustellen.
-
-**<br>**
 
 ###### 2. Wohnung und Hausrat
 
@@ -3141,8 +3155,6 @@ Steht ein Vermögenswert im Miteigentum und weist ein Ehegatte ein überwiegende
 
 <sup>2</sup> Wird diese Vermutung beseitigt, so gilt der erste Ehemann als Vater.
 
-**<br>**
-
 [^art_257-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 ([AS **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [BBl **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 [^art_257-2]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 ([AS **1999** 1118](https://fedlex.data.admin.ch/eli/oc/1999/149); [BBl **1996** I 1](https://fedlex.data.admin.ch/eli/fga/1996/1_1_1_1)).
 
@@ -3347,8 +3359,6 @@ Steht ein Vermögenswert im Miteigentum und weist ein Ehegatte ein überwiegende
 <sup>1</sup> Ist das Kind urteilsfähig, so bedarf die Adoption seiner Zustimmung.
 
 <sup>2</sup> Ist es bevormundet oder verbeiständet, so kann, auch wenn es urteilsfähig ist, die Adoption nur mit Zustimmung der Kindesschutzbehörde erfolgen.
-
-**<br>**
 
 [^art_265-1]: Fassung gemäss Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 ([AS **2017** 3699](https://fedlex.data.admin.ch/eli/oc/2017/425); [BBl **2015** 877](https://fedlex.data.admin.ch/eli/fga/2015/94)).
 
@@ -3768,7 +3778,7 @@ Eltern und Kinder sind einander allen Beistand, alle Rücksicht und Achtung schu
 
 ###### I. Gegenstand und Umfang[^i_gegenstand_und_umfang-1]
 
-[^i_gegenstand_und_umfang-1]: Eingefügt durch Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 ([AS **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [BBl **2014** 529](https://fedlex.data.admin.ch/eli/fga/2014/98)).
+[^i_gegenstand_und_umfang-1]: Fassung gemäss Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 ([AS **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [BBl **2014** 529](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
 ###### Art. 276[^art_276-1]
 
@@ -3865,7 +3875,7 @@ Eltern und Kinder sind einander allen Beistand, alle Rücksicht und Achtung schu
 
 ###### 1. Im Allgemeinen[^1_im_allgemeinen-1]
 
-[^1_im_allgemeinen-1]: Eingefügt durch Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 ([AS **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [BBl **2014** 529](https://fedlex.data.admin.ch/eli/fga/2014/98)).
+[^1_im_allgemeinen-1]: Fassung gemäss Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 ([AS **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [BBl **2014** 529](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
 ###### Art. 286[^art_286-1]
 
@@ -3914,8 +3924,6 @@ Werden im Unterhaltsvertrag Unterhaltsbeiträge festgelegt, so ist darin anzugeb
 - b. welcher Betrag für jedes Kind bestimmt ist;
 - c. welcher Betrag zur Deckung des gebührenden Unterhalts jedes Kindes fehlt;
 - d. ob und in welchem Ausmass die Unterhaltsbeiträge den Veränderungen der Lebenskosten angepasst werden.
-
-**<br>**
 
 [^art_287a-1]: Eingefügt durch Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 ([AS **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [BBl **2014** 529](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
@@ -4231,8 +4239,6 @@ Jeder Ehegatte hat dem andern in der Ausübung der elterlichen Sorge gegenüber 
 <sup>1</sup> Die Eltern haben von Gesetzes wegen die Vertretung des Kindes gegenüber Drittpersonen im Umfang der ihnen zustehenden elterlichen Sorge.[^art_304-2]
 
 <sup>2</sup> Sind beide Eltern Inhaber der elterlichen Sorge, so dürfen gutgläubige Drittpersonen voraussetzen, dass jeder Elternteil im Einvernehmen mit dem andern handelt.[^art_304-3]
-
-**<br>**
 
 <sup>3</sup> Die Eltern dürfen in Vertretung des Kindes keine Bürgschaften eingehen, keine Stiftungen errichten und keine Schenkungen vornehmen, mit Ausnahme der üblichen Gelegenheitsgeschenke.[^art_304-4]
 
@@ -5323,7 +5329,9 @@ Erscheint die Errichtung einer Beistandschaft wegen des Umfangs der Aufgaben als
 
 <sup>3</sup> Ohne die Handlungsfähigkeit der betroffenen Person einzuschränken, kann ihr die Erwachsenenschutzbehörde den Zugriff auf einzelne Vermögenswerte entziehen.
 
-<sup>4</sup> Untersagt die Erwachsenenschutzbehörde der betroffenen Person, über ein Grundstück zu verfügen, so lässt sie dies im Grundbuch anmerken.
+<sup>4</sup> …[^art_395-1]
+
+[^art_395-1]: Aufgehoben durch Ziff. I des BG vom 16. Dez. 2016 (Mitteilung von Erwachsenenschutzmassnahmen), mit Wirkung seit 1. Jan. 2024 ([AS **2023** 84](https://fedlex.data.admin.ch/eli/oc/2023/84); [BBl **2016** 5161](https://fedlex.data.admin.ch/eli/fga/2016/1115), [5175](https://fedlex.data.admin.ch/eli/fga/2016/1117)).
 
 ###### C. Mitwirkungsbeistandschaft
 
@@ -5902,12 +5910,34 @@ Die Erwachsenenschutzbehörde ordnet wenn nötig die Vertretung der betroffenen 
 
 ###### J. Mitteilungspflicht
 
-###### Art. 449*c*
+###### Art. 449*c*[^art_449c-1]
 
-Die Erwachsenenschutzbehörde macht dem Zivilstandsamt Mitteilung, wenn:
+<sup>1</sup> Die Erwachsenenschutzbehörde teilt unverzüglich folgenden Behörden ihre Entscheide betreffend die Anordnung, Änderung oder Aufhebung von Massnahmen mit, sobald diese vollstreckbar geworden sind:
 
-- 1. sie eine Person wegen dauernder Urteilsunfähigkeit unter umfassende Beistandschaft stellt;
-- 2. für eine dauernd urteilsunfähige Person ein Vorsorgeauftrag wirksam wird.
+  dem Zivilstandsamt, wenn:
+  - a. sie eine Person unter umfassende Beistandschaft gestellt hat,
+  - b. sie eine Anordnung getroffen hat, welche die Zustimmung des gesetzlichen Vertreters nach Artikel 260 Absatz 2 erforderlich macht, oder
+  - c. für eine dauernd urteilsunfähige Person ein Vorsorgeauftrag wirksam geworden ist;
+- 1.
+  der Wohnsitzgemeinde, wenn:
+  - a. sie eine Person unter eine Beistandschaft gestellt hat, oder
+  - b. für eine dauernd urteilsunfähige Person ein Vorsorgeauftrag wirksam geworden ist;
+- 2.
+  dem Betreibungsamt am Wohnsitz der betroffenen Person, wenn:
+  - a. sie für eine minderjährige Person eine Vormundschaft oder eine Beistandschaft nach Artikel 325 errichtet hat,
+  - b. sie für eine volljährige Person eine Beistandschaft errichtet hat, welche Vermögensverwaltungsbefugnisse umfasst oder die Handlungsfähigkeit entzieht oder einschränkt, oder
+  - c. für eine dauernd urteilsunfähige Person ein Vorsorgeauftrag wirksam geworden ist;
+- 3.
+  der ausstellenden Behörde nach dem Ausweisgesetz vom 22. Juni 2001[^art_449c-2], wenn sie:
+  - a. für eine minderjährige Person eine Vormundschaft errichtet hat oder die elterliche Sorge in Bezug auf den Antrag auf Ausstellung eines Ausweises eingeschränkt hat, oder
+  - b. für eine volljährige Person eine Beistandschaft errichtet hat, welche die Handlungsfähigkeit in Bezug auf den Antrag auf Ausstellung eines Ausweises einschränkt;
+- 4.
+- 5. dem Grundbuchamt als Anmeldung für eine Anmerkung, wenn sie für eine Person eine Beistandschaft errichtet hat, welche die Verfügungsfähigkeit über ein Grundstück einschränkt oder entzieht.
+
+<sup>2</sup> Bei einem Wechsel der zuständigen Erwachsenenschutzbehörde ist die neu zuständige Behörde für die betreffenden Mitteilungen zuständig.
+
+[^art_449c-1]: Fassung gemäss Ziff. I des BG vom 16. Dez. 2016 (Mitteilung von Erwachsenenschutzmassnahmen), in Kraft seit 1. Jan. 2024 ([AS **2023** 84](https://fedlex.data.admin.ch/eli/oc/2023/84); [BBl **2016** 5161](https://fedlex.data.admin.ch/eli/fga/2016/1115), [5175](https://fedlex.data.admin.ch/eli/fga/2016/1117)).
+[^art_449c-2]: [SR **143.1**](https://fedlex.data.admin.ch/eli/cc/2002/441)
 
 ###### Zweiter Unterabschnitt: Vor der gerichtlichen Beschwerdeinstanz
 
@@ -5999,7 +6029,9 @@ Im Übrigen sind die Bestimmungen der Zivilprozessordnung sinngemäss anwendbar,
 
 <sup>1</sup> Die Erwachsenenschutzbehörde ist zur Verschwiegenheit verpflichtet, soweit nicht überwiegende Interessen entgegenstehen.
 
-<sup>2</sup> Wer ein Interesse glaubhaft macht, kann von der Erwachsenenschutzbehörde Auskunft über das Vorliegen und die Wirkungen einer Massnahme des Erwachsenenschutzes verlangen.
+<sup>2</sup> Wer ein Interesse glaubhaft macht, kann von der Erwachsenenschutzbehörde Auskunft über das Vorliegen und die Wirkungen einer Massnahme des Erwachsenenschutzes verlangen. Der Bundesrat sorgt dafür, dass die entsprechenden Auskünfte einfach, rasch und einheitlich erteilt werden. Er erlässt dafür eine Verordnung.[^art_451-1]
+
+[^art_451-1]: Zweiter und dritter Satz eingefügt durch Ziff. I des BG vom 16. Dez. 2016 (Mitteilung von Erwachsenenschutzmassnahmen), in Kraft seit 1. Jan. 2024 ([AS **2023** 84](https://fedlex.data.admin.ch/eli/oc/2023/84); [BBl **2016** 5161](https://fedlex.data.admin.ch/eli/fga/2016/1115), [5175](https://fedlex.data.admin.ch/eli/fga/2016/1117)).
 
 ###### B. Wirkung der Massnahmen gegenüber Dritten
 
@@ -6557,8 +6589,6 @@ Die Kantone haben dafür zu sorgen, dass die mit der Beurkundung betrauten Beamt
 
 <sup>3</sup> Für die Zeugen gelten die gleichen Ausschliessungsvorschriften wie bei der öffentlichen Verfügung.
 
-**<br>**
-
 ###### b. Beurkundung
 
 ###### Art. 507
@@ -6766,8 +6796,6 @@ Bei pflichtteilsberechtigten Erben werden Erwerbungen gemäss der gesetzlichen E
 ###### Art. 526
 
 Gelangt das Vermächtnis einer einzelnen Sache, die ohne Schädigung ihres Wertes nicht geteilt werden kann, zur Herabsetzung, so kann der Bedachte entweder gegen Vergütung des Mehrbetrages die Sache selbst oder anstatt der Sache den verfügbaren Betrag beanspruchen.
-
-**<br>**
 
 ###### 3. Bei Verfügungen unter Lebenden
 
@@ -7694,8 +7722,6 @@ Grundstücke sind den Erben zum Verkehrswert anzurechnen, der ihnen im Zeitpunkt
 
 <sup>2</sup> …[^art_618-2]
 
-**<br>**
-
 [^art_618-1]: Fassung gemäss Anhang 1 Ziff. II 3 der Zivilprozessordnung vom 19. Dez. 2008, in Kraft seit 1. Jan. 2011 ([AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 [^art_618-2]: Aufgehoben durch Ziff. I 1 des BG vom 6. Okt. 1972, mit Wirkung seit 15. Febr. 1973 ([AS **1973** 93](https://fedlex.data.admin.ch/eli/oc/1973/93_93_99); [BBl **1970** I 805](https://fedlex.data.admin.ch/eli/fga/1970/1_805_813_601), [**1971** I 737](https://fedlex.data.admin.ch/eli/fga/1971/1_737__)).
 
@@ -7949,8 +7975,6 @@ Zugehör sind niemals solche bewegliche Sachen, die dem Besitzer der Hauptsache 
 
 <sup>2</sup> Mit Zustimmung der Mehrheit aller Miteigentümer kann die Zuständigkeit zu diesen Verwaltungshandlungen unter Vorbehalt der Bestimmungen des Gesetzes über die notwendigen und dringlichen Massnahmen anders geregelt werden.
 
-**<br>**
-
 [^art_647a-1]: Eingefügt durch Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 ([AS **1964** 993](https://fedlex.data.admin.ch/eli/oc/1964/993_989_1009); [BBl **1962** II 1461](https://fedlex.data.admin.ch/eli/fga/1962/2_1461_1445_)).
 
 ###### 4. Wichtigere Verwaltungshandlungen
@@ -8014,8 +8038,6 @@ Unterhalts-, Wiederherstellungs- und Erneuerungsarbeiten, die für die Erhaltung
 <sup>1</sup> Die Verwaltungskosten, Steuern und anderen Lasten, die aus dem Miteigentum erwachsen oder auf der gemeinschaftlichen Sache ruhen, werden von den Miteigentümern, wo es nicht anders bestimmt ist, im Verhältnis ihrer Anteile getragen.
 
 <sup>2</sup> Hat ein Miteigentümer solche Ausgaben über diesen Anteil hinaus getragen, so kann er von den anderen nach dem gleichen Verhältnis Ersatz verlangen.
-
-**<br>**
 
 [^art_649-1]: Fassung gemäss Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 ([AS **1964** 993](https://fedlex.data.admin.ch/eli/oc/1964/993_989_1009); [BBl **1962** II 1461](https://fedlex.data.admin.ch/eli/fga/1962/2_1461_1445_)).
 
@@ -8297,8 +8319,9 @@ Für die Berechnung der Fristen, die Unterbrechung und den Stillstand der Ersitz
 
 ###### Art. 666*a*[^art_666a-1]
 
-- <sup>1</sup> Lässt sich der im Grundbuch eingetragene Eigentümer nicht identifizieren, ist sein Wohnort unbekannt oder ist von einem oder mehreren seiner Erben der Name oder Wohnort unbekannt, so kann das Gericht auf Antrag die erforderlichen Massnahmen anordnen.
-- <sup>2</sup> Insbesondere kann das Gericht einen Vertreter ernennen. Es legt auf Antrag den Umfang der Vertretungsmacht fest. Bestimmt es nichts anderes, so beschränkt sich diese auf erhaltende Massnahmen.
+<sup>1</sup> Lässt sich der im Grundbuch eingetragene Eigentümer nicht identifizieren, ist sein Wohnort unbekannt oder ist von einem oder mehreren seiner Erben der Name oder Wohnort unbekannt, so kann das Gericht auf Antrag die erforderlichen Massnahmen anordnen.
+
+<sup>2</sup> Insbesondere kann das Gericht einen Vertreter ernennen. Es legt auf Antrag den Umfang der Vertretungsmacht fest. Bestimmt es nichts anderes, so beschränkt sich diese auf erhaltende Massnahmen.
 
 <sup>3</sup> Antrag auf Anordnung von Massnahmen stellen kann:
 
@@ -8504,8 +8527,6 @@ Fügt ein Grundeigentümer bei rechtmässiger Bewirtschaftung seines Grundstück
 <sup>1</sup> Die Vereinbarung, mit welcher ein gesetzliches Vorkaufsrecht ausgeschlossen oder abgeändert wird, bedarf zu ihrer Gültigkeit der öffentlichen Beurkundung. Sie kann im Grundbuch vorgemerkt werden, wenn das Vorkaufsrecht dem jeweiligen Eigentümer eines andern Grundstücks zusteht.
 
 <sup>2</sup> Nach Eintritt des Vorkaufsfalls kann der Berechtigte schriftlich auf die Ausübung eines gesetzlichen Vorkaufsrechts verzichten.
-
-**<br>**
 
 [^art_681b-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 ([AS **1993** 1404](https://fedlex.data.admin.ch/eli/oc/1993/1404_1404_1404); [BBl **1988** III 953](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
 
@@ -10911,7 +10932,7 @@ Ein nachgehendes Forderungspfandrecht ist nur gültig, wenn der vorgehende Pfand
 
 ###### II. Vertretung verpfändeter Aktienund Stammanteile von Gesellschaften mit beschränkter Haftung[^ii_vertretung_verpfändeter_aktienund_sta-1]
 
-[^ii_vertretung_verpfändeter_aktienund_sta-1]: Eingefügt durch Anhang Ziff. 1 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 ([AS **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [BBl **2002** 3148](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3969](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^ii_vertretung_verpfändeter_aktienund_sta-1]: Fassung gemäss Anhang Ziff. 1 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 ([AS **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [BBl **2002** 3148](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3969](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 ###### Art. 905
 
@@ -12211,8 +12232,6 @@ Bereitet bei einer güterrechtlichen Auseinandersetzung im Zusammenhang mit dem 
 
 Ändert sich das eheliche Güterrecht mit dem Inkrafttreten des Bundesgesetzes vom 5. Oktober 1984, so gelten für die Haftung die Bestimmungen über den Schutz der Gläubiger bei Änderung des Güterstandes.
 
-**<br>**
-
 [^art_11a-1]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 ([AS **1986** 122](https://fedlex.data.admin.ch/eli/oc/1986/122_122_122)[153](https://fedlex.data.admin.ch/eli/oc/1986/153_153_153)Art. 1; [BBl **1979** II 1191](https://fedlex.data.admin.ch/eli/fga/1979/2_1191_1179_1119)).
 
 ##### III. Das Kindesverhältnis im Allgemeinen
@@ -12636,8 +12655,6 @@ Der Besitz steht mit dem Inkrafttreten dieses Gesetzes unter dem neuen Recht.
 ###### a. …
 
 ###### Art. 39[^art_39-2]
-
-…
 
 [^art_39-2]: Aufgehoben durch Anhang Ziff. II des BG vom 5. Okt. 2007 über Geoinformation, mit Wirkung seit 1. Juli 2008 ([AS **2008** 2793](https://fedlex.data.admin.ch/eli/oc/2008/388); [BBl **2006** 7817](https://fedlex.data.admin.ch/eli/fga/2006/982))
 
