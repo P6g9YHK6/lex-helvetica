@@ -3,8 +3,8 @@ sr: "101"
 title: "Federal Constitution of 18 April 1999 of the Swiss Confederation"
 short: "Cst."
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20220213/en"
-version_date: "2022-02-13"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20240101/en"
+version_date: "2024-01-01"
 type: "Federal decree subject to mandatory referendum"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 English is not an official language of the Swiss Confederation. This translation is provided for information purposes only and has no legal force.
 
-of 18 April 1999 (Status as of 13 February 2022)
+of 18 April 1999 (Status as of 1 January 2024)
 
 **Preamble**
 
@@ -1566,22 +1566,43 @@ The Confederation is responsible for legislation on weights and measures.
 
 <sup>3</sup> The Confederation may issue regulations to prevent unjustified tax benefits.
 
+#### Art. 129*a*[^art_129a-1] Special taxation of large corporate groups
+
+<sup>1</sup> The Confederation may issue regulations for large corporate groups on being taxed in the market state and on a minimum rate of tax.
+
+<sup>2</sup> In doing so, it shall be guided by international standards und model regulations.
+
+<sup>3</sup> In order to safeguard the interests of the Swiss economy as a whole, it may derogate from:
+
+- a. the principles of universality and uniformity of taxation and the principle of taxation according to ability to pay in accordance with Article 127 paragraph 2;
+- b. the maximum tax rates in accordance with Article 128 paragraph 1;
+- c. the regulations on enforcement in accordance with the first sentence of Article 128 paragraph 4;
+- d. the matters excluded from tax harmonisation in accordance with the second sentence of Article 129 paragraph 2.
+
+[^art_129a-1]: Adopted by the popular vote on 18 June 2023, in force since 1 Jan. 2024 (FedD of 16 Dec. 2022, FCD of 12 April 2023, FCD of 28 Aug. 2023 – [AS **2023** 482](https://fedlex.data.admin.ch/eli/oc/2023/482); [BBl **2022** 1700](https://fedlex.data.admin.ch/eli/fga/2022/1700); [**2023** 970](https://fedlex.data.admin.ch/eli/fga/2023/970), [2015](https://fedlex.data.admin.ch/eli/fga/2023/2015)).
+
 #### Art. 130[^art_130-1] Value added tax<sup>*</sup>
 
 <sup>1</sup> The Confederation may levy value added tax on the supply of goods, on services, including goods and services for personal use, and on imports, at a standard rate of a maximum of 6.5 per cent and at a reduced rate of at least 2.0 per cent.
 
 <sup>2</sup> The law may provide for the taxation of accommodation services at a rate between the reduced rate and the standard rate.[^art_130-2]
 
-<sup>3</sup> If, due to demographic changes, the financing of the Old-Age, Survivors’ and Invalidity Insurance is no longer guaranteed, the standard rate may be increased by federal act by a maximum of 1 percentage point and the reduced rate by a maximum of 0.3 of a percentage point.[^art_130-3]
+<sup>3</sup> If, due to demographic changes, the funding of the Old-Age, Survivors’ and Invalidity Insurance is no longer guaranteed, the standard rate may be increased by federal act by a maximum of 1 percentage point and the reduced rate by a maximum of 0.3 of a percentage point.[^art_130-3]
 
 <sup>3bis</sup> In order to finance railway infrastructure, the rates shall be increased by 0.1 of a percentage point.[^art_130-4]
+
+<sup>3ter</sup> In order to safeguard funding for the Old-Age and Survivors’ Insurance, the Federal Council shall raise the standard rate by 0.4 of a percentage point, and the reduced rate and special rate for accommodation services each by 0.1 of a percentage point, provided the principle of standardising the reference age for men and women in the Old-Age and Survivors’ Insurance is enshrined in law.[^art_130-5]
+
+<sup>3quater</sup> The entire revenue from the increase in accordance with paragraph 3<sup>ter</sup> shall be allocated to the Compensation Fund for the Old-Age and Survivors’ Insurance.[^art_130-6]
 
 <sup>4</sup> 5 per cent of the non-earmarked revenues shall be used to reduce the health insurance premiums of persons on low incomes, unless an alternative method of assisting such persons is provided for by law.
 
 [^art_130-1]: Adopted by the popular vote on 28 Nov. 2004, in force since 1 Jan. 2007 (FedD of 19 March 2004, FCD of 26 Jan. 2005, FCD of 2 Feb. 2006; AS **2006** 1057; BBl **2003** 1531, **2004** 1363, **2005** 951). <sup>*</sup> With transitional provision
-[^art_130-2]: The legislature has made use of this power; see Art. 25 para. 4 of the Value Added Tax Act of 12 June 2009 ([SR **641.20**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/8079)), under which the rate of value added tax amounts to 3.7% (special rate for accommodation services), valid from 1 Jan. 2018 until 31 Dec. 2027.
-[^art_130-3]: The legislature has made use of this power; see Art. 25 para. 1 and 2 of the Value Added Tax Act of 12 June 2009 ([SR **641.20**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/8079)) under which the rates of value added tax amounts to 7.7% (standard rate) and 2.5% (reduced rate) valid from 1 Jan. 2018 until 31 Dec. 2027.
+[^art_130-2]: The legislature has made use of this power; see Art. 25 para. 4 of the Value Added Tax Act of 12 June 2009 ([SR **641.20**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/8079)), under which the rate of value added tax amounts to 3.8% (special rate for accommodation services).
+[^art_130-3]: The legislature has made use of this power; see Art. 25 para. 1 and 2 of the Value Added Tax Act of 12 June 2009 ([SR **641.20**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/8079)) under which the rates of value added tax amounts to 8.1% (standard rate) and 2.6% (reduced rate).
 [^art_130-4]: Adopted by the popular vote on 9 Feb. 2014, in force since 1 Jan. 2016 (FedD of 20 June 2013, FCD of 13 May 2014, FCD of 2 June 2014, FCD of 6 June 2014; [AS **2015** 645](https://fedlex.data.admin.ch/eli/oc/2015/104); [BBl **2010**6637](https://fedlex.data.admin.ch/eli/fga/2010/1168), [**2012** 1577](https://fedlex.data.admin.ch/eli/fga/2012/305), [**2013** 4725](https://fedlex.data.admin.ch/eli/fga/2013/897)[6518](https://fedlex.data.admin.ch/eli/fga/2013/1136), [**2014** 4113](https://fedlex.data.admin.ch/eli/fga/2014/970)[4117](https://fedlex.data.admin.ch/eli/fga/2014/972)).
+[^art_130-5]: Adopted by the popular vote on 25 Sept. 2022, in force since 1 Jan. 2024 (FedD of 17 Dec. 2021, FCD of 9 Dec. 2022, FCD of 20 Feb. 2023 – [AS **2023** 91](https://fedlex.data.admin.ch/eli/oc/2023/91); [BBl **2019** 6305](https://fedlex.data.admin.ch/eli/fga/2019/2267); [**2021** 2991](https://fedlex.data.admin.ch/eli/fga/2021/2991); [**2023** 486](https://fedlex.data.admin.ch/eli/fga/2023/486)).
+[^art_130-6]: Adopted by the popular vote on 25 Sept. 2022, in force since 1 Jan. 2024 (FedD of 17 Dec. 2021, FCD of 9 Dec. 2022, FCD of 20 Feb. 2023 – [AS **2023** 91](https://fedlex.data.admin.ch/eli/oc/2023/91); [BBl **2019** 6305](https://fedlex.data.admin.ch/eli/fga/2019/2267); [**2021** 2991](https://fedlex.data.admin.ch/eli/fga/2021/2991); [**2023** 486](https://fedlex.data.admin.ch/eli/fga/2023/486)).
 
 #### Art. 131 Special consumption taxes[^art_131-1]*
 
@@ -2380,6 +2401,10 @@ From the date on which the Federal Decree of 3 October 2003[^4_transitional_prov
 
 [^the_current_payments_under_article_101bi-1]: [SR **831.10**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/10002)
 
+#### 6.[^6-1]
+
+[^6-1]: This number has no provision.
+
 #### 7.[^7_transitional_provision_to_art_120_non_-1] Transitional Provision to Art. 120 (Non-human gene technology)
 
 [^7_transitional_provision_to_art_120_non_-1]: Adopted by the popular vote on 27 Nov. 2005, in force since 27 Nov. 2005 (FedD of 17 June 2005, FCD of 19 Jan. 2006; [AS **2006** 89](https://fedlex.data.admin.ch/eli/oc/2006/23); [BBl **2003** 6903](https://fedlex.data.admin.ch/eli/fga/2003/1148), [**2004** 4937](https://fedlex.data.admin.ch/eli/fga/2004/882), [**2005** 4039](https://fedlex.data.admin.ch/eli/fga/2005/591), [**2006** 1061](https://fedlex.data.admin.ch/eli/fga/2006/111)).
@@ -2445,9 +2470,48 @@ The implementing legislation for Article 10*a* must be drawn up within two years
 
 The Federal Assembly shall approve the statutory implementing provisions within three years of the adoption of Article 118 paragraph 2 letter b by the People and Cantons.
 
-Commencement Date: 1 January 2000[^14_transitional_provision_to_art_118_par-2]
+#### 15.[^15_transitional_provision_to_art_129a_sp-1] Transitional provision to Art. 129a (Special taxation of large corporate groups)
 
-[^14_transitional_provision_to_art_118_par-2]: FedD of 28 Sept. 1999 ([AS **1999** 2555](https://fedlex.data.admin.ch/eli/oc/1999/403); [BBl **1999** 7922](https://fedlex.data.admin.ch/eli/fga/1999/1_7922_7145_6784)).
+[^15_transitional_provision_to_art_129a_sp-1]: Adopted by the popular vote on 18 June 2023, in force since 1 Jan. 2024 (FedD of 16 Dec. 2022, FCD of 12 April 2023, FCD of 28 Aug. 2023 – [AS **2023** 482](https://fedlex.data.admin.ch/eli/oc/2023/482); [BBl **2022** 1700](https://fedlex.data.admin.ch/eli/fga/2022/1700); [**2023** 970](https://fedlex.data.admin.ch/eli/fga/2023/970), [2015](https://fedlex.data.admin.ch/eli/fga/2023/2015)).
+
+<sup>1</sup> Until the statutory provisions come into force, the Federal Council may issue the required regulations on the minimum rate of tax for large corporate groups.
+
+<sup>2</sup> In doing so, it shall observe the following principles:
+
+- a. The regulations apply to the business units of any multinational corporate group that achieves a consolidated annual turnover of 750 million euros.
+- b. If the total tax payable by the business units in Switzerland or in another tax jurisdiction fall below the minimum tax payable at a rate of 15 per cent of the relevant profits, the Confederation shall levy a supplementary tax to compensate for the difference between the effective tax rate and the minimum tax rate.
+- c. Relevant taxes are in particular the direct taxes indicated in the income statement of the business units.
+- d. The relevant profit of a business unit is the profit or loss calculated for the consolidated financial statements of the group of companies in accordance with a recognised accounting standard before eliminating transactions between the business units and after taking other adjustments into account; profits and losses from international shipping are not taken into account.
+- e. The effective tax rate in a tax jurisdiction is calculated by dividing the sum of the relevant taxes payable by all business units in this tax jurisdiction by the sum of the relevant profits of these business units.
+- f. The supplementary tax for a tax jurisdiction is calculated by multiplying the profit surplus by the supplementary tax rate.
+- g. The profit surplus in a tax jurisdiction is the sum of the relevant profits of all business units in this tax jurisdiction after the permitted deduction for tangible assets and labour costs.
+- h. The supplementary tax rate for a tax jurisdiction corresponds to the positive difference between 15 per cent and the effective tax rate.
+- i. In the event of under-taxation in Switzerland, the supplementary tax is levied on the domestic business units in proportion to the extent to which they have contributed to the under-taxation.
+- j. In the event of under-taxation in another tax jurisdiction, the supplementary tax is primarily levied on the principal domestic business unit and secondarily on all domestic business units.
+
+<sup>3</sup> The Federal Council may issue supplementary regulations on implementing the minimum rate of tax, in particular on:
+
+- a. taking account of the specific company circumstances;
+- b. whether the supplementary tax may be deducted as an expense for the purpose of federal and cantonal income taxes;
+- c. the procedure and rights of appeal;
+- d. the criminal provisions in accordance with other criminal provisions of tax law;
+- e. the transitional arrangements.
+
+<sup>4</sup> Where the Federal Council deems it necessary in order to implement the minimum rate of tax, it may derogate from the principles set out in paragraph 2. It may declare international model regulations and related sets of rules to be applicable. It may delegate these powers to the Federal Department of Finance.
+
+<sup>5</sup> The regulations on the supplementary tax shall be enforced by the cantons under the supervision of the Federal Tax Administration. The Federal Council may provide for the reimbursement of the administrative costs incurred in enforcing these regulations.
+
+<sup>6</sup> The cantons to which the business units belong for tax purposes are entitled to 75 per cent of the gross revenue from the supplementary tax. The cantons shall take appropriate account of the communes. The gross revenue from the supplementary tax from profit tax-exempt activities of federal, cantonal and communal business units, shall be paid to the collective body concerned.
+
+<sup>7</sup> The cantonal share of the gross revenue from the supplementary tax shall be recognised as additional tax revenue in the context of the equalisation of financial resources and burdens.
+
+<sup>8</sup> If the Federal Council makes use of its power in paragraph 1, it shall submit the statutory provisions on the minimum taxation of large multinational corporate groups to Parliament within six years of the ordinance coming into force.
+
+<sup>9</sup> The Confederation shall use its share of the gross revenue from the supplementary tax, after deducting its additional expenditure for the equalisation of financial resources and burdens caused by the supplementary tax, to further promote Switzerland's attractiveness as a business location.
+
+Commencement Date: 1 January 2000[^15_transitional_provision_to_art_129a_sp-2]
+
+[^15_transitional_provision_to_art_129a_sp-2]: FedD of 28 Sept. 1999 ([AS **1999** 2555](https://fedlex.data.admin.ch/eli/oc/1999/403); [BBl **1999** 7922](https://fedlex.data.admin.ch/eli/fga/1999/1_7922_7145_6784)).
 
 ## Final Provisions of the Federal Decree of 18 December 1998
 

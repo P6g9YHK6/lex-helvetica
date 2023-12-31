@@ -3,8 +3,8 @@ sr: "101"
 title: "Bundesverfassung der Schweizerischen Eidgenossenschaft vom 18. April 1999"
 short: "BV"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20220213/de"
-version_date: "2022-02-13"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20240101/de"
+version_date: "2024-01-01"
 type: "Bundesbeschluss der dem obligatorschen Referendum untersteht"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,7 +13,7 @@ source_format: "xml"
 
 # Bundesverfassung der Schweizerischen Eidgenossenschaft
 
-vom 18. April 1999 (Stand am 13. Februar 2022)
+vom 18. April 1999 (Stand am 1. Januar 2024)
 
 **Präambel**
 
@@ -321,7 +321,7 @@ Jede Person hat bei Rechtsstreitigkeiten Anspruch auf Beurteilung durch eine ric
 - a. Personen der dritten Ausländergeneration;
 - b. staatenlosen Kindern.[^art_38-1]
 
-[^art_38-1]: Angenommen in der [Volksabstimmung vom 12. Febr. 2017](http://www.admin.ch/ch/d/pore/va/20170212/index.html), in Kraft seit 12. Febr. 2017 (BB vom 30. Sept. 2016, BRB vom 13. April 2017 – [AS **2017** 2643](https://fedlex.data.admin.ch/eli/oc/2017/259); [BBl **2015** 769](https://fedlex.data.admin.ch/eli/fga/2015/62), [1327](https://fedlex.data.admin.ch/eli/fga/2015/132), [**2017** 3387](https://fedlex.data.admin.ch/eli/fga/2017/748)).
+[^art_38-1]: Angenommen in der [Volksabstimmung vom 12. Febr. 2017](http://www.admin.ch/ch/d/pore/va/20170212/index.html), in Kraft seit 12. Febr. 2017 (BB vom 30. Sept. 2016, BRB vom 13. April 2017 – [AS **2017** 2643](https://fedlex.data.admin.ch/eli/oc/2017/259); [BBl **2015** 769](https://fedlex.data.admin.ch/eli/fga/2015/62), [1327](https://fedlex.data.admin.ch/eli/fga/2015/132); [**2017** 3387](https://fedlex.data.admin.ch/eli/fga/2017/748)).
 
 #### Art. 39 Ausübung der politischen Rechte
 
@@ -465,8 +465,8 @@ Die Kantone bestimmen, welche Aufgaben sie im Rahmen ihrer Zuständigkeiten erf�
 <sup>3</sup> Das Gesetz legt die Voraussetzungen für die Allgemeinverbindlicherklärung und für die Beteiligungsverpflichtung fest und regelt das Verfahren.
 
 [^art_48a-1]: Angenommen in der [Volksabstimmung vom 28. Nov. 2004](http://www.admin.ch/ch/d/pore/va/20041128/index.html), in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – [AS **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [BBl **2002** 2291](https://fedlex.data.admin.ch/eli/fga/2002/316); [**2003** 6591](https://fedlex.data.admin.ch/eli/fga/2003/1089); [**2005** 951](https://fedlex.data.admin.ch/eli/fga/2005/116)).
-[^art_48a-2]: Angenommen in der [Volksabstimmung vom 21. Mai 2006](http://www.admin.ch/ch/d/pore/va/20060521/index.html), in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – [AS **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [BBl **2005** 5479](https://fedlex.data.admin.ch/eli/fga/2005/860), [5547](https://fedlex.data.admin.ch/eli/fga/2005/862), [7273](https://fedlex.data.admin.ch/eli/fga/2005/1171); [**2006** 6725](https://fedlex.data.admin.ch/eli/fga/2006/818)).
-[^art_48a-3]: Angenommen in der [Volksabstimmung vom 21. Mai 2006](http://www.admin.ch/ch/d/pore/va/20060521/index.html), in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – [AS **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [BBl **2005** 5479](https://fedlex.data.admin.ch/eli/fga/2005/860), [5547](https://fedlex.data.admin.ch/eli/fga/2005/862), [7273](https://fedlex.data.admin.ch/eli/fga/2005/1171); [**2006** 6725](https://fedlex.data.admin.ch/eli/fga/2006/818)).
+[^art_48a-2]: Angenommen in der [Volksabstimmung vom 21. Mai 2006](http://www.admin.ch/ch/d/pore/va/20060521/index.html), in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – [AS **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [BBl **2005** 5479](https://fedlex.data.admin.ch/eli/fga/2005/860), [5547](https://fedlex.data.admin.ch/eli/fga/2005/862)[7273](https://fedlex.data.admin.ch/eli/fga/2005/1171); [**2006** 6725](https://fedlex.data.admin.ch/eli/fga/2006/818)).
+[^art_48a-3]: Angenommen in der [Volksabstimmung vom 21. Mai 2006](http://www.admin.ch/ch/d/pore/va/20060521/index.html), in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – [AS **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [BBl **2005** 5479](https://fedlex.data.admin.ch/eli/fga/2005/860), [5547](https://fedlex.data.admin.ch/eli/fga/2005/862)[7273](https://fedlex.data.admin.ch/eli/fga/2005/1171); [**2006** 6725](https://fedlex.data.admin.ch/eli/fga/2006/818)).
 
 ##### Art. 49 Vorrang und Einhaltung des Bundesrechts
 
@@ -598,7 +598,7 @@ Die Kantone bestimmen, welche Aufgaben sie im Rahmen ihrer Zuständigkeiten erf�
 
 <sup>3</sup> Sie setzen sich bei der Erfüllung ihrer Aufgaben[^art_61a-2] dafür ein, dass allgemein bildende und berufsbezogene Bildungswege eine gleichwertige gesellschaftliche Anerkennung finden.
 
-[^art_61a-1]: Angenommen in der [Volksabstimmung vom 21. Mai 2006](http://www.admin.ch/ch/d/pore/va/20060521/index.html), in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – [AS **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [BBl **2005** 5479](https://fedlex.data.admin.ch/eli/fga/2005/860), [5547](https://fedlex.data.admin.ch/eli/fga/2005/862), [7273](https://fedlex.data.admin.ch/eli/fga/2005/1171), [**2006** 6725](https://fedlex.data.admin.ch/eli/fga/2006/818)).
+[^art_61a-1]: Angenommen in der [Volksabstimmung vom 21. Mai 2006](http://www.admin.ch/ch/d/pore/va/20060521/index.html), in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – [AS **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [BBl **2005** 5479](https://fedlex.data.admin.ch/eli/fga/2005/860), [5547](https://fedlex.data.admin.ch/eli/fga/2005/862)[7273](https://fedlex.data.admin.ch/eli/fga/2005/1171); [**2006** 6725](https://fedlex.data.admin.ch/eli/fga/2006/818)).
 [^art_61a-2]: Berichtigt von der Redaktionskommission der BVers, Art. 58 Abs. 1 ParlG ([SR **171.10**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4991)).
 
 ##### Art. 62 Schulwesen[^art_62-1]*
@@ -616,11 +616,11 @@ Die Kantone bestimmen, welche Aufgaben sie im Rahmen ihrer Zuständigkeiten erf�
 <sup>6</sup> Bei der Vorbereitung von Erlassen des Bundes, welche die Zuständigkeit der Kantone betreffen, kommt der Mitwirkung der Kantone besonderes Gewicht zu.[^art_62-6]
 
 [^art_62-1]: <sup>*</sup> Mit Übergangsbestimmung.
-[^art_62-2]: Angenommen in der [Volksabstimmung vom 21. Mai 2006](http://www.admin.ch/ch/d/pore/va/20060521/index.html), in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – [AS **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [BBl **2005** 5479](https://fedlex.data.admin.ch/eli/fga/2005/860), [5547](https://fedlex.data.admin.ch/eli/fga/2005/862), [7273](https://fedlex.data.admin.ch/eli/fga/2005/1171); [**2006** 6725](https://fedlex.data.admin.ch/eli/fga/2006/818)).
+[^art_62-2]: Angenommen in der [Volksabstimmung vom 21. Mai 2006](http://www.admin.ch/ch/d/pore/va/20060521/index.html), in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – [AS **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [BBl **2005** 5479](https://fedlex.data.admin.ch/eli/fga/2005/860), [5547](https://fedlex.data.admin.ch/eli/fga/2005/862)[7273](https://fedlex.data.admin.ch/eli/fga/2005/1171); [**2006** 6725](https://fedlex.data.admin.ch/eli/fga/2006/818)).
 [^art_62-3]: Angenommen in der [Volksabstimmung vom 28. Nov. 2004](http://www.admin.ch/ch/d/pore/va/20041128/index.html), in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – [AS **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [BBl **2002** 2291](https://fedlex.data.admin.ch/eli/fga/2002/316); [**2003** 6591](https://fedlex.data.admin.ch/eli/fga/2003/1089); [**2005** 951](https://fedlex.data.admin.ch/eli/fga/2005/116)).
-[^art_62-4]: Angenommen in der [Volksabstimmung vom 21. Mai 2006](http://www.admin.ch/ch/d/pore/va/20060521/index.html), in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – [AS **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [BBl **2005** 5479](https://fedlex.data.admin.ch/eli/fga/2005/860), [5547](https://fedlex.data.admin.ch/eli/fga/2005/862), [7273](https://fedlex.data.admin.ch/eli/fga/2005/1171); [**2006** 6725](https://fedlex.data.admin.ch/eli/fga/2006/818)).
-[^art_62-5]: Angenommen in der [Volksabstimmung vom 21. Mai 2006](http://www.admin.ch/ch/d/pore/va/20060521/index.html), in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – [AS **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [BBl **2005** 5479](https://fedlex.data.admin.ch/eli/fga/2005/860), [5547](https://fedlex.data.admin.ch/eli/fga/2005/862), [7273](https://fedlex.data.admin.ch/eli/fga/2005/1171); [**2006** 6725](https://fedlex.data.admin.ch/eli/fga/2006/818)).
-[^art_62-6]: Angenommen in der [Volksabstimmung vom 21. Mai 2006](http://www.admin.ch/ch/d/pore/va/20060521/index.html), in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – [AS **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [BBl **2005** 5479](https://fedlex.data.admin.ch/eli/fga/2005/860), [5547](https://fedlex.data.admin.ch/eli/fga/2005/862), [7273](https://fedlex.data.admin.ch/eli/fga/2005/1171); [**2006** 6725](https://fedlex.data.admin.ch/eli/fga/2006/818)).
+[^art_62-4]: Angenommen in der [Volksabstimmung vom 21. Mai 2006](http://www.admin.ch/ch/d/pore/va/20060521/index.html), in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – [AS **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [BBl **2005** 5479](https://fedlex.data.admin.ch/eli/fga/2005/860), [5547](https://fedlex.data.admin.ch/eli/fga/2005/862)[7273](https://fedlex.data.admin.ch/eli/fga/2005/1171); [**2006** 6725](https://fedlex.data.admin.ch/eli/fga/2006/818)).
+[^art_62-5]: Angenommen in der [Volksabstimmung vom 21. Mai 2006](http://www.admin.ch/ch/d/pore/va/20060521/index.html), in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – [AS **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [BBl **2005** 5479](https://fedlex.data.admin.ch/eli/fga/2005/860), [5547](https://fedlex.data.admin.ch/eli/fga/2005/862)[7273](https://fedlex.data.admin.ch/eli/fga/2005/1171); [**2006** 6725](https://fedlex.data.admin.ch/eli/fga/2006/818)).
+[^art_62-6]: Angenommen in der [Volksabstimmung vom 21. Mai 2006](http://www.admin.ch/ch/d/pore/va/20060521/index.html), in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – [AS **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [BBl **2005** 5479](https://fedlex.data.admin.ch/eli/fga/2005/860), [5547](https://fedlex.data.admin.ch/eli/fga/2005/862)[7273](https://fedlex.data.admin.ch/eli/fga/2005/1171); [**2006** 6725](https://fedlex.data.admin.ch/eli/fga/2006/818)).
 
 ##### Art. 63[^art_63-1] Berufsbildung
 
@@ -628,7 +628,7 @@ Die Kantone bestimmen, welche Aufgaben sie im Rahmen ihrer Zuständigkeiten erf�
 
 <sup>2</sup> Er fördert ein breites und durchlässiges Angebot im Bereich der Berufsbildung.
 
-[^art_63-1]: Angenommen in der [Volksabstimmung vom 21. Mai 2006](http://www.admin.ch/ch/d/pore/va/20060521/index.html), in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – [AS **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [BBl **2005** 5479](https://fedlex.data.admin.ch/eli/fga/2005/860), [5547](https://fedlex.data.admin.ch/eli/fga/2005/862), [7273](https://fedlex.data.admin.ch/eli/fga/2005/1171); [**2006** 6725](https://fedlex.data.admin.ch/eli/fga/2006/818)).
+[^art_63-1]: Angenommen in der [Volksabstimmung vom 21. Mai 2006](http://www.admin.ch/ch/d/pore/va/20060521/index.html), in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – [AS **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [BBl **2005** 5479](https://fedlex.data.admin.ch/eli/fga/2005/860), [5547](https://fedlex.data.admin.ch/eli/fga/2005/862)[7273](https://fedlex.data.admin.ch/eli/fga/2005/1171); [**2006** 6725](https://fedlex.data.admin.ch/eli/fga/2006/818)).
 
 ##### Art. 63*a*[^art_63a-1] Hochschulen
 
@@ -642,7 +642,7 @@ Die Kantone bestimmen, welche Aufgaben sie im Rahmen ihrer Zuständigkeiten erf�
 
 <sup>5</sup> Erreichen Bund und Kantone auf dem Weg der Koordination die gemeinsamen Ziele nicht, so erlässt der Bund Vorschriften über die Studienstufen und deren Übergänge, über die Weiterbildung und über die Anerkennung von Institutionen und Abschlüssen. Zudem kann der Bund die Unterstützung der Hochschulen an einheitliche Finanzierungsgrundsätze binden und von der Aufgabenteilung zwischen den Hochschulen in besonders kostenintensiven Bereichen abhängig machen.
 
-[^art_63a-1]: Angenommen in der [Volksabstimmung vom 21. Mai 2006](http://www.admin.ch/ch/d/pore/va/20060521/index.html), in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – [AS **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [BBl **2005** 5479](https://fedlex.data.admin.ch/eli/fga/2005/860), [5547](https://fedlex.data.admin.ch/eli/fga/2005/862), [7273](https://fedlex.data.admin.ch/eli/fga/2005/1171); [**2006** 6725](https://fedlex.data.admin.ch/eli/fga/2006/818)).
+[^art_63a-1]: Angenommen in der [Volksabstimmung vom 21. Mai 2006](http://www.admin.ch/ch/d/pore/va/20060521/index.html), in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – [AS **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [BBl **2005** 5479](https://fedlex.data.admin.ch/eli/fga/2005/860), [5547](https://fedlex.data.admin.ch/eli/fga/2005/862)[7273](https://fedlex.data.admin.ch/eli/fga/2005/1171); [**2006** 6725](https://fedlex.data.admin.ch/eli/fga/2006/818)).
 
 ##### Art. 64 Forschung
 
@@ -652,8 +652,8 @@ Die Kantone bestimmen, welche Aufgaben sie im Rahmen ihrer Zuständigkeiten erf�
 
 <sup>3</sup> Er kann Forschungsstätten errichten, übernehmen oder betreiben.
 
-[^art_64-1]: Angenommen in der [Volksabstimmung vom 21. Mai 2006](http://www.admin.ch/ch/d/pore/va/20060521/index.html), in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – [AS **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [BBl **2005** 5479](https://fedlex.data.admin.ch/eli/fga/2005/860), [5547](https://fedlex.data.admin.ch/eli/fga/2005/862), [7273](https://fedlex.data.admin.ch/eli/fga/2005/1171); [**2006** 6725](https://fedlex.data.admin.ch/eli/fga/2006/818)).
-[^art_64-2]: Angenommen in der [Volksabstimmung vom 21. Mai 2006](http://www.admin.ch/ch/d/pore/va/20060521/index.html), in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – [AS **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [BBl **2005** 5479](https://fedlex.data.admin.ch/eli/fga/2005/860), [5547](https://fedlex.data.admin.ch/eli/fga/2005/862), [7273](https://fedlex.data.admin.ch/eli/fga/2005/1171); [**2006** 6725](https://fedlex.data.admin.ch/eli/fga/2006/818)).
+[^art_64-1]: Angenommen in der [Volksabstimmung vom 21. Mai 2006](http://www.admin.ch/ch/d/pore/va/20060521/index.html), in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – [AS **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [BBl **2005** 5479](https://fedlex.data.admin.ch/eli/fga/2005/860), [5547](https://fedlex.data.admin.ch/eli/fga/2005/862)[7273](https://fedlex.data.admin.ch/eli/fga/2005/1171); [**2006** 6725](https://fedlex.data.admin.ch/eli/fga/2006/818)).
+[^art_64-2]: Angenommen in der [Volksabstimmung vom 21. Mai 2006](http://www.admin.ch/ch/d/pore/va/20060521/index.html), in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – [AS **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [BBl **2005** 5479](https://fedlex.data.admin.ch/eli/fga/2005/860), [5547](https://fedlex.data.admin.ch/eli/fga/2005/862)[7273](https://fedlex.data.admin.ch/eli/fga/2005/1171); [**2006** 6725](https://fedlex.data.admin.ch/eli/fga/2006/818)).
 
 ##### Art. 64*a*[^art_64a-1] Weiterbildung
 
@@ -663,7 +663,7 @@ Die Kantone bestimmen, welche Aufgaben sie im Rahmen ihrer Zuständigkeiten erf�
 
 <sup>3</sup> Das Gesetz legt die Bereiche und die Kriterien fest.
 
-[^art_64a-1]: Angenommen in der [Volksabstimmung vom 21. Mai 2006](http://www.admin.ch/ch/d/pore/va/20060521/index.html), in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – [AS **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [BBl **2005** 5479](https://fedlex.data.admin.ch/eli/fga/2005/860), [5547](https://fedlex.data.admin.ch/eli/fga/2005/862), [7273](https://fedlex.data.admin.ch/eli/fga/2005/1171); [**2006** 6725](https://fedlex.data.admin.ch/eli/fga/2006/818)).
+[^art_64a-1]: Angenommen in der [Volksabstimmung vom 21. Mai 2006](http://www.admin.ch/ch/d/pore/va/20060521/index.html), in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – [AS **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [BBl **2005** 5479](https://fedlex.data.admin.ch/eli/fga/2005/860), [5547](https://fedlex.data.admin.ch/eli/fga/2005/862)[7273](https://fedlex.data.admin.ch/eli/fga/2005/1171); [**2006** 6725](https://fedlex.data.admin.ch/eli/fga/2006/818)).
 
 ##### Art. 65 Statistik
 
@@ -671,7 +671,7 @@ Die Kantone bestimmen, welche Aufgaben sie im Rahmen ihrer Zuständigkeiten erf�
 
 <sup>2</sup> Er kann Vorschriften über die Harmonisierung und Führung amtlicher Register erlassen, um den Erhebungsaufwand möglichst gering zu halten.
 
-[^art_65-1]: Angenommen in der [Volksabstimmung vom 21. Mai 2006](http://www.admin.ch/ch/d/pore/va/20060521/index.html), in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – [AS **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [BBl **2005** 5479](https://fedlex.data.admin.ch/eli/fga/2005/860), [5547](https://fedlex.data.admin.ch/eli/fga/2005/862), [7273](https://fedlex.data.admin.ch/eli/fga/2005/1171); [**2006** 6725](https://fedlex.data.admin.ch/eli/fga/2006/818)).
+[^art_65-1]: Angenommen in der [Volksabstimmung vom 21. Mai 2006](http://www.admin.ch/ch/d/pore/va/20060521/index.html), in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – [AS **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [BBl **2005** 5479](https://fedlex.data.admin.ch/eli/fga/2005/860), [5547](https://fedlex.data.admin.ch/eli/fga/2005/862)[7273](https://fedlex.data.admin.ch/eli/fga/2005/1171); [**2006** 6725](https://fedlex.data.admin.ch/eli/fga/2006/818)).
 
 ##### Art. 66 Ausbildungsbeiträge[^art_66-1]
 
@@ -679,8 +679,8 @@ Die Kantone bestimmen, welche Aufgaben sie im Rahmen ihrer Zuständigkeiten erf�
 
 <sup>2</sup> Er kann zudem in Ergänzung zu den kantonalen Massnahmen und unter Wahrung der kantonalen Schulhoheit eigene Massnahmen zur Förderung der Ausbildung ergreifen.
 
-[^art_66-1]: Angenommen in der [Volksabstimmung vom 21. Mai 2006](http://www.admin.ch/ch/d/pore/va/20060521/index.html), in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – [AS **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [BBl **2005** 5479](https://fedlex.data.admin.ch/eli/fga/2005/860), [5547](https://fedlex.data.admin.ch/eli/fga/2005/862), [7273](https://fedlex.data.admin.ch/eli/fga/2005/1171); [**2006** 6725](https://fedlex.data.admin.ch/eli/fga/2006/818)).
-[^art_66-2]: Angenommen in der [Volksabstimmung vom 21. Mai 2006](http://www.admin.ch/ch/d/pore/va/20060521/index.html), in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – [AS **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [BBl **2005** 5479](https://fedlex.data.admin.ch/eli/fga/2005/860), [5547](https://fedlex.data.admin.ch/eli/fga/2005/862), [7273](https://fedlex.data.admin.ch/eli/fga/2005/1171); [**2006** 6725](https://fedlex.data.admin.ch/eli/fga/2006/818)).
+[^art_66-1]: Angenommen in der [Volksabstimmung vom 21. Mai 2006](http://www.admin.ch/ch/d/pore/va/20060521/index.html), in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – [AS **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [BBl **2005** 5479](https://fedlex.data.admin.ch/eli/fga/2005/860), [5547](https://fedlex.data.admin.ch/eli/fga/2005/862)[7273](https://fedlex.data.admin.ch/eli/fga/2005/1171); [**2006** 6725](https://fedlex.data.admin.ch/eli/fga/2006/818)).
+[^art_66-2]: Angenommen in der [Volksabstimmung vom 21. Mai 2006](http://www.admin.ch/ch/d/pore/va/20060521/index.html), in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – [AS **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [BBl **2005** 5479](https://fedlex.data.admin.ch/eli/fga/2005/860), [5547](https://fedlex.data.admin.ch/eli/fga/2005/862)[7273](https://fedlex.data.admin.ch/eli/fga/2005/1171); [**2006** 6725](https://fedlex.data.admin.ch/eli/fga/2006/818)).
 
 ##### Art. 67 Förderung von Kindern und Jugendlichen[^art_67-1]
 
@@ -688,8 +688,8 @@ Die Kantone bestimmen, welche Aufgaben sie im Rahmen ihrer Zuständigkeiten erf�
 
 <sup>2</sup> Der Bund kann in Ergänzung zu kantonalen Massnahmen die ausserschulische Arbeit mit Kindern und Jugendlichen unterstützen.[^art_67-2]
 
-[^art_67-1]: Angenommen in der [Volksabstimmung vom 21. Mai 2006](http://www.admin.ch/ch/d/pore/va/20060521/index.html), in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – [AS **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [BBl **2005** 5479](https://fedlex.data.admin.ch/eli/fga/2005/860), [5547](https://fedlex.data.admin.ch/eli/fga/2005/862), [7273](https://fedlex.data.admin.ch/eli/fga/2005/1171); [**2006** 6725](https://fedlex.data.admin.ch/eli/fga/2006/818)).
-[^art_67-2]: Angenommen in der [Volksabstimmung vom 21. Mai 2006](http://www.admin.ch/ch/d/pore/va/20060521/index.html), in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – [AS **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [BBl **2005** 5479](https://fedlex.data.admin.ch/eli/fga/2005/860), [5547](https://fedlex.data.admin.ch/eli/fga/2005/862), [7273](https://fedlex.data.admin.ch/eli/fga/2005/1171); [**2006** 6725](https://fedlex.data.admin.ch/eli/fga/2006/818)).
+[^art_67-1]: Angenommen in der [Volksabstimmung vom 21. Mai 2006](http://www.admin.ch/ch/d/pore/va/20060521/index.html), in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – [AS **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [BBl **2005** 5479](https://fedlex.data.admin.ch/eli/fga/2005/860), [5547](https://fedlex.data.admin.ch/eli/fga/2005/862)[7273](https://fedlex.data.admin.ch/eli/fga/2005/1171); [**2006** 6725](https://fedlex.data.admin.ch/eli/fga/2006/818)).
+[^art_67-2]: Angenommen in der [Volksabstimmung vom 21. Mai 2006](http://www.admin.ch/ch/d/pore/va/20060521/index.html), in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – [AS **2006** 3033](https://fedlex.data.admin.ch/eli/oc/2006/468); [BBl **2005** 5479](https://fedlex.data.admin.ch/eli/fga/2005/860), [5547](https://fedlex.data.admin.ch/eli/fga/2005/862)[7273](https://fedlex.data.admin.ch/eli/fga/2005/1171); [**2006** 6725](https://fedlex.data.admin.ch/eli/fga/2006/818)).
 
 ##### Art. 67*a*[^art_67a-1] Musikalische Bildung
 
@@ -1467,7 +1467,7 @@ Bund und Kantone sorgen im Rahmen ihrer Zuständigkeiten für die Berücksichtig
 
 <sup>2</sup> Für die Organisation der Gerichte und die Rechtsprechung in Zivilsachen sind die Kantone zuständig, soweit das Gesetz nichts anderes vorsieht.
 
-[^art_122-1]: Angenommen in der [Volksabstimmung vom 12. März 2000](http://www.admin.ch/ch/d/pore/va/20000312/index.html), in Kraft seit 1. Jan. 2007 (BB vom 8. Okt. 1999, BRB vom 17. Mai 2000, BB vom 8. März 2005 – [AS **2002** 3148](https://fedlex.data.admin.ch/eli/oc/2002/467), [**2006** 1059](https://fedlex.data.admin.ch/eli/oc/2006/185); [BBl **1997** I 1](https://fedlex.data.admin.ch/eli/fga/1997/1_1_1_1); [**1999** 8633](https://fedlex.data.admin.ch/eli/fga/1999/1_8633_7831_7454); [**2000** 2990](https://fedlex.data.admin.ch/eli/fga/2000/615); [**2001** 4202](https://fedlex.data.admin.ch/eli/fga/2001/731)).
+[^art_122-1]: Angenommen in der [Volksabstimmung vom 12. März 2000](http://www.admin.ch/ch/d/pore/va/20000312/index.html), in Kraft seit 1. Jan. 2007 (BB vom 8. Okt. 1999, BRB vom 17. Mai 2000, BB vom 8. März 2005 – [AS **2002** 3148](https://fedlex.data.admin.ch/eli/oc/2002/467); [**2006** 1059](https://fedlex.data.admin.ch/eli/oc/2006/185); [BBl **1997** I 1](https://fedlex.data.admin.ch/eli/fga/1997/1_1_1_1); [**1999** 8633](https://fedlex.data.admin.ch/eli/fga/1999/1_8633_7831_7454); [**2000** 2990](https://fedlex.data.admin.ch/eli/fga/2000/615); [**2001** 4202](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
 ##### Art. 123[^art_123-1] Strafrecht
 
@@ -1565,6 +1565,21 @@ Die Gesetzgebung über das Messwesen ist Sache des Bundes.
 
 <sup>3</sup> Der Bund kann Vorschriften gegen ungerechtfertigte steuerliche Vergünstigungen erlassen.
 
+#### Art. 129*a*[^art_129a-1] Besondere Besteuerung grosser Unternehmensgruppen
+
+<sup>1</sup> Der Bund kann für grosse Unternehmensgruppen Vorschriften über eine Besteuerung im Marktstaat und eine Mindestbesteuerung erlassen.
+
+<sup>2</sup> Er orientiert sich dabei an internationalen Standards und Mustervorschriften.
+
+<sup>3</sup> Er kann zur Wahrung der Interessen der schweizerischen Gesamtwirtschaft abweichen von:
+
+- a. den Grundsätzen der Allgemeinheit und der Gleichmässigkeit der Besteuerung sowie dem Grundsatz der Besteuerung nach der wirtschaftlichen Leistungsfähigkeit gemäss Artikel 127 Absatz 2;
+- b. den maximalen Steuersätzen gemäss Artikel 128 Absatz 1;
+- c. den Vorschriften über den Vollzug gemäss Artikel 128 Absatz 4 erster Satz;
+- d. den Ausnahmen von der Steuerharmonisierung gemäss Artikel 129 Absatz 2 zweiter Satz.
+
+[^art_129a-1]: Angenommen in der [Volksabstimmung vom 18. Juni 2023](http://www.admin.ch/ch/d/pore/va/20230618/index.html), in Kraft seit 1. Jan. 2024 (BB vom 16. Dez. 2022, BRB vom 12. April 2023, BRB vom 28. Aug. 2023 – [AS **2023** 482](https://fedlex.data.admin.ch/eli/oc/2023/482); [BBl **2022** 1700](https://fedlex.data.admin.ch/eli/fga/2022/1700); [**2023** 970](https://fedlex.data.admin.ch/eli/fga/2023/970), [2015](https://fedlex.data.admin.ch/eli/fga/2023/2015)).
+
 #### Art. 130[^art_130-1] Mehrwertsteuer[^art_130-2]*
 
 <sup>1</sup> Der Bund kann auf Lieferungen von Gegenständen und auf Dienstleistungen einschliesslich Eigenverbrauch sowie auf Einfuhren eine Mehrwertsteuer mit einem Normalsatz von höchstens 6,5 Prozent und einem reduzierten Satz von mindestens 2,0 Prozent erheben.
@@ -1575,13 +1590,19 @@ Die Gesetzgebung über das Messwesen ist Sache des Bundes.
 
 <sup>3bis</sup> Zur Finanzierung der Eisenbahninfrastruktur werden die Sätze um 0,1 Prozentpunkte erhöht.[^art_130-5]
 
+<sup>3ter</sup> Zur Sicherung der Finanzierung der Alters- und Hinterlassenenversicherung erhöht der Bundesrat den Normalsatz um 0,4 Prozentpunkte, den reduzierten Satz und den Sondersatz für Beherbergungsleistungen um je 0,1 Prozentpunkte, sofern der Grundsatz der Vereinheitlichung des Referenzalters von Frauen und Männern in der Alters- und Hinterlassenenversicherung gesetzlich verankert wird.[^art_130-6]
+
+<sup>3quater</sup> Der Ertrag aus der Erhöhung nach Absatz 3<sup>ter</sup> wird vollumfänglich dem Ausgleichsfonds der Alters- und Hinterlassenenversicherung zugewiesen.[^art_130-7]
+
 <sup>4</sup> 5 Prozent des nicht zweckgebundenen Ertrags werden für die Prämienverbilligung in der Krankenversicherung zu Gunsten unterer Einkommensschichten verwendet, sofern nicht durch Gesetz eine andere Verwendung zur Entlastung unterer Einkommensschichten festgelegt wird.
 
 [^art_130-1]: Angenommen in der [Volksabstimmung vom 28. Nov. 2004](http://www.admin.ch/ch/d/pore/va/20041128/index.html), in Kraft seit 1. Jan. 2007 (BB vom 19. März 2004, BRB vom 26. Jan. 2005, BRB vom 2. Febr. 2006 – [AS **2006** 1057](https://fedlex.data.admin.ch/eli/oc/2006/184); [BBl **2003** 1531](https://fedlex.data.admin.ch/eli/fga/2003/220); [**2004** 1363](https://fedlex.data.admin.ch/eli/fga/2004/254); [**2005** 951](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 [^art_130-2]: <sup>*</sup> Mit Übergangsbestimmung.
-[^art_130-3]: Vom 1. Jan. 2018 bis längstens zum 31. Dez. 2027 beträgt der Sondersatz für Beherbergungsleistungen 3,7 % (Art. 25 Abs. 4 des Mehrwertsteuergesetzes vom 12. Juni 2009 – [SR **641.20**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/8079)).
-[^art_130-4]: Vom 1. Jan. 2018 bis längstens zum 31. Dez. 2030 betragen die Mehrwertsteuersätze 7,7 % (Normalsatz) und 2,5 % (ermässigter Satz) (Art. 25 Abs. 1 und 2 des Mehrwertsteuergesetzes vom 12. Juni 2009 – [SR **641.20**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/8079)).
+[^art_130-3]: Seit dem 1. Jan. 2024 beträgt der Sondersatz für Beherbergungsleistungen 3,8 % (Art. 25 Abs. 4 des Mehrwertsteuergesetzes vom 12. Juni 2009 – [SR **641.20**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/8079)).
+[^art_130-4]: Seit dem 1. Jan. 2024 betragen die Mehrwertsteuersätze 8,1 % (Normalsatz) und 2,6 % (ermässigter Satz) (Art. 25 Abs. 1 und 2 des Mehrwertsteuergesetzes vom 12. Juni 2009 – [SR **641.20**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/8079)).
 [^art_130-5]: Angenommen in der [Volksabstimmung vom 9. Febr. 2014](http://www.admin.ch/ch/d/pore/va/20140209/index.html), in Kraft seit 1. Jan. 2016 (BB vom 20. Juni 2013, BRB vom 13. Mai 2014, BRB vom 2. Juni 2014, BRB vom 6. Juni 2014 – [AS **2015** 645](https://fedlex.data.admin.ch/eli/oc/2015/104); [BBl **2010** 6637](https://fedlex.data.admin.ch/eli/fga/2010/1168); [**2012** 1577](https://fedlex.data.admin.ch/eli/fga/2012/305); [**2013** 4725](https://fedlex.data.admin.ch/eli/fga/2013/897), [6518](https://fedlex.data.admin.ch/eli/fga/2013/1136); [**2014** 4113](https://fedlex.data.admin.ch/eli/fga/2014/970), [4117](https://fedlex.data.admin.ch/eli/fga/2014/972)).
+[^art_130-6]: Angenommen in der [Volksabstimmung vom 25. Sept. 2022](http://www.admin.ch/ch/d/pore/va/20220925/index.html), in Kraft seit 1. Jan. 2024 (BB vom 17. Dez. 2021, BRB vom 9. Dez. 2022, BRB vom 20. Febr. 2023 – [AS **2023** 91](https://fedlex.data.admin.ch/eli/oc/2023/91); [BBl **2019** 6305](https://fedlex.data.admin.ch/eli/fga/2019/2267); [**2021** 2991](https://fedlex.data.admin.ch/eli/fga/2021/2991); [**2023** 486](https://fedlex.data.admin.ch/eli/fga/2023/486)).
+[^art_130-7]: Angenommen in der [Volksabstimmung vom 25. Sept. 2022](http://www.admin.ch/ch/d/pore/va/20220925/index.html), in Kraft seit 1. Jan. 2024 (BB vom 17. Dez. 2021, BRB vom 9. Dez. 2022, BRB vom 20. Febr. 2023 – [AS **2023** 91](https://fedlex.data.admin.ch/eli/oc/2023/91); [BBl **2019** 6305](https://fedlex.data.admin.ch/eli/fga/2019/2267); [**2021** 2991](https://fedlex.data.admin.ch/eli/fga/2021/2991); [**2023** 486](https://fedlex.data.admin.ch/eli/fga/2023/486)).
 
 #### Art. 131 Besondere Verbrauchssteuern[^art_131-1]*
 
@@ -1674,11 +1695,11 @@ Die politischen Parteien wirken an der Meinungs- und Willensbildung des Volkes m
 
 <sup>5</sup> Eine Initiative in der Form des ausgearbeiteten Entwurfs wird Volk und Ständen zur Abstimmung unterbreitet. Die Bundesversammlung empfiehlt die Initiative zur Annahme oder zur Ablehnung. Sie kann der Initiative einen Gegenentwurf gegenüberstellen.
 
-[^art_139-1]: Angenommen in der [Volksabstimmung vom 27. Sept. 2009](http://www.admin.ch/ch/d/pore/va/20090927/index.html), in Kraft seit 27. Sept. 2009 (BB vom 19. Dez. 2008, BRB vom 1. Dez. 2009 – [AS **2009** 6409](https://fedlex.data.admin.ch/eli/oc/2009/783); [BBl **2008** 2891](https://fedlex.data.admin.ch/eli/fga/2008/642), [2907](https://fedlex.data.admin.ch/eli/fga/2008/644); [**2009** 13](https://fedlex.data.admin.ch/eli/fga/2009/3)[8719](https://fedlex.data.admin.ch/eli/fga/2009/1477)).
+[^art_139-1]: Angenommen in der [Volksabstimmung vom 27. Sept. 2009](http://www.admin.ch/ch/d/pore/va/20090927/index.html), in Kraft seit 27. Sept. 2009 (BB vom 19. Dez. 2008, BRB vom 1. Dez. 2009 – [AS **2009** 6409](https://fedlex.data.admin.ch/eli/oc/2009/783); [BBl **2008** 2891](https://fedlex.data.admin.ch/eli/fga/2008/642), [2907](https://fedlex.data.admin.ch/eli/fga/2008/644); [**2009** 13](https://fedlex.data.admin.ch/eli/fga/2009/3), [8719](https://fedlex.data.admin.ch/eli/fga/2009/1477)).
 
 #### Art. 139*a*[^art_139a-1]
 
-[^art_139a-1]: Angenommen in der [Volksabstimmung vom 9. Febr. 2003](http://www.admin.ch/ch/d/pore/va/20030209/index.html)(BB vom 4. Okt. 2002, BRB vom 25. März 2003 – [AS **2003** 1949](https://fedlex.data.admin.ch/eli/oc/2003/296); [BBl **2001** 4803](https://fedlex.data.admin.ch/eli/fga/2001/781), [6080](https://fedlex.data.admin.ch/eli/fga/2001/1021); [**2002** 6485](https://fedlex.data.admin.ch/eli/fga/2002/1020); [**2003** 3111](https://fedlex.data.admin.ch/eli/fga/2003/390)). Aufgehoben in der [Volksabstimmung vom 27. Sept. 2009](http://www.admin.ch/ch/d/pore/va/20090927/index.html), mit Wirkung seit 27. Sept. 2009 (BB vom 19. Dez. 2008, BRB vom 1. Dez. 2009 – [AS **2009** 6409](https://fedlex.data.admin.ch/eli/oc/2009/783); [BBl **2008** 2891](https://fedlex.data.admin.ch/eli/fga/2008/642), [2907](https://fedlex.data.admin.ch/eli/fga/2008/644); [**2009** 13](https://fedlex.data.admin.ch/eli/fga/2009/3)[8719](https://fedlex.data.admin.ch/eli/fga/2009/1477)). Dieser Art. in der Fassung des BB vom 4. Okt. 2002 ist nie in Kraft getreten.
+[^art_139a-1]: Angenommen in der [Volksabstimmung vom 9. Febr. 2003](http://www.admin.ch/ch/d/pore/va/20030209/index.html)(BB vom 4. Okt. 2002, BRB vom 25. März 2003 – [AS **2003** 1949](https://fedlex.data.admin.ch/eli/oc/2003/296); [BBl **2001** 4803](https://fedlex.data.admin.ch/eli/fga/2001/781), [6080](https://fedlex.data.admin.ch/eli/fga/2001/1021); [**2002** 6485](https://fedlex.data.admin.ch/eli/fga/2002/1020); [**2003** 3111](https://fedlex.data.admin.ch/eli/fga/2003/390)). Aufgehoben in der [Volksabstimmung vom 27. Sept. 2009](http://www.admin.ch/ch/d/pore/va/20090927/index.html), mit Wirkung seit 27. Sept. 2009 (BB vom 19. Dez. 2008, BRB vom 1. Dez. 2009 – [AS **2009** 6409](https://fedlex.data.admin.ch/eli/oc/2009/783); [BBl **2008** 2891](https://fedlex.data.admin.ch/eli/fga/2008/642), [2907](https://fedlex.data.admin.ch/eli/fga/2008/644); [**2009** 13](https://fedlex.data.admin.ch/eli/fga/2009/3), [8719](https://fedlex.data.admin.ch/eli/fga/2009/1477)). Dieser Art. in der Fassung des BB vom 4. Okt. 2002 ist nie in Kraft getreten.
 
 #### Art. 139*b*[^art_139b-1] Verfahren bei Initiative und Gegenentwurf
 
@@ -1706,7 +1727,7 @@ Die politischen Parteien wirken an der Meinungs- und Willensbildung des Volkes m
 - b.[^art_140-2] die Volksinitiativen auf Teilrevision der Bundesverfassung in der Form der allgemeinen Anregung, die von der Bundesversammlung abgelehnt worden sind;
 - c. die Frage, ob eine Totalrevision der Bundesverfassung durchzuführen ist, bei Uneinigkeit der beiden Räte.
 
-[^art_140-1]: Angenommen in der [Volksabstimmung vom 9. Febr. 2003](http://www.admin.ch/ch/d/pore/va/20030209/index.html)(BB vom 4. Okt. 2002, BRB vom 25. März 2003 – [AS **2003** 1949](https://fedlex.data.admin.ch/eli/oc/2003/296); [BBl **2001** 4803](https://fedlex.data.admin.ch/eli/fga/2001/781), [6080](https://fedlex.data.admin.ch/eli/fga/2001/1021); [**2002** 6485](https://fedlex.data.admin.ch/eli/fga/2002/1020); [**2003** 3111](https://fedlex.data.admin.ch/eli/fga/2003/390)). Aufgehoben in der [Volksabstimmung vom 27. Sept. 2009](http://www.admin.ch/ch/d/pore/va/20090927/index.html), mit Wirkung seit 27. Sept. 2009 (BB vom 19. Dez. 2008, BRB vom 1. Dez. 2009 – [AS **2009** 6409](https://fedlex.data.admin.ch/eli/oc/2009/783); [BBl **2008** 2891](https://fedlex.data.admin.ch/eli/fga/2008/642), [2907](https://fedlex.data.admin.ch/eli/fga/2008/644); [**2009** 13](https://fedlex.data.admin.ch/eli/fga/2009/3), [8719](https://fedlex.data.admin.ch/eli/fga/2009/1477)). Dieser Bst. in der Fassung des BB vom 4. Okt. 2002 ist nie in Kraft getreten.
+[^art_140-1]: Angenommen in der [Volksabstimmung vom 9. Febr. 2003](http://www.admin.ch/ch/d/pore/va/20030209/index.html)(BB vom 4. Okt. 2002, BRB vom 25. März 2003 – [AS **2003** 1949](https://fedlex.data.admin.ch/eli/oc/2003/296); [BBl **2001** 4803](https://fedlex.data.admin.ch/eli/fga/2001/781), [6080](https://fedlex.data.admin.ch/eli/fga/2001/1021); [**2002** 6485](https://fedlex.data.admin.ch/eli/fga/2002/1020); [**2003** 3111](https://fedlex.data.admin.ch/eli/fga/2003/390)). Aufgehoben in der [Volksabstimmung vom 27. Sept. 2009](http://www.admin.ch/ch/d/pore/va/20090927/index.html), mit Wirkung seit 27. Sept. 2009 (BB vom 19. Dez. 2008, BRB vom 1. Dez. 2009 – [AS **2009** 6409](https://fedlex.data.admin.ch/eli/oc/2009/783); [BBl **2008** 2891](https://fedlex.data.admin.ch/eli/fga/2008/642), [2907](https://fedlex.data.admin.ch/eli/fga/2008/644); [**2009** 13](https://fedlex.data.admin.ch/eli/fga/2009/3)[8719](https://fedlex.data.admin.ch/eli/fga/2009/1477)). Dieser Bst. in der Fassung des BB vom 4. Okt. 2002 ist nie in Kraft getreten.
 [^art_140-2]: Angenommen in der [Volksabstimmung vom 27. Sept. 2009](http://www.admin.ch/ch/d/pore/va/20090927/index.html), in Kraft seit 27. Sept. 2009 (BB vom 19. Dez. 2008, BRB vom 1. Dez. 2009 – [AS **2009** 6409](https://fedlex.data.admin.ch/eli/oc/2009/783); [BBl **2008** 2891](https://fedlex.data.admin.ch/eli/fga/2008/642), [2907](https://fedlex.data.admin.ch/eli/fga/2008/644); [**2009** 13](https://fedlex.data.admin.ch/eli/fga/2009/3), [8719](https://fedlex.data.admin.ch/eli/fga/2009/1477)).
 
 #### Art. 141 Fakultatives Referendum
@@ -2005,7 +2026,7 @@ Der Bundesrat ist die oberste leitende und vollziehende Behörde des Bundes.
 
 <sup>4</sup> Dabei ist darauf Rücksicht zu nehmen, dass die Landesgegenden und Sprachregionen angemessen vertreten sind.[^art_175-2]
 
-[^art_175-1]: Angenommen in der [Volksabstimmung vom 7. Febr. 1999](http://www.admin.ch/ch/d/pore/va/19990207/index.html), in Kraft seit 1. Jan. 2000 (BB vom 9. Okt. 1998, BRB vom 2. März 1999 – [AS **1999** 1239](https://fedlex.data.admin.ch/eli/oc/1999/168); [BBl **1993** IV 554](https://fedlex.data.admin.ch/eli/fga/1993/4_554_566_501); [**1994** III 1370](https://fedlex.data.admin.ch/eli/fga/1994/3_1370_1356_1236); **1998** 4800; **1999** 2475, [8768](https://fedlex.data.admin.ch/eli/fga/1999/1_8768_7967_7589)).
+[^art_175-1]: Angenommen in der [Volksabstimmung vom 7. Febr. 1999](http://www.admin.ch/ch/d/pore/va/19990207/index.html), in Kraft seit 1. Jan. 2000 (BB vom 9. Okt. 1998, BRB vom 2. März 1999 – [AS **1999** 1239](https://fedlex.data.admin.ch/eli/oc/1999/168); [BBl **1993** IV 554](https://fedlex.data.admin.ch/eli/fga/1993/4_554_566_501), [**1994** III 1370](https://fedlex.data.admin.ch/eli/fga/1994/3_1370_1356_1236); **1998** 4800; **1999** 2475, [8768](https://fedlex.data.admin.ch/eli/fga/1999/1_8768_7967_7589)).
 [^art_175-2]: Angenommen in der [Volksabstimmung vom 7. Febr. 1999](http://www.admin.ch/ch/d/pore/va/19990207/index.html), in Kraft seit 1. Jan. 2000 (BB vom 9. Okt. 1998, BRB vom 2. März 1999 – [AS **1999** 1239](https://fedlex.data.admin.ch/eli/oc/1999/168); [BBl **1993** IV 554](https://fedlex.data.admin.ch/eli/fga/1993/4_554_566_501); [**1994** III 1370](https://fedlex.data.admin.ch/eli/fga/1994/3_1370_1356_1236); **1998** 4800; **1999** 2475, [8768](https://fedlex.data.admin.ch/eli/fga/1999/1_8768_7967_7589)).
 
 ##### Art. 176 Vorsitz
@@ -2332,9 +2353,9 @@ Die Befugnis zur Erhebung der direkten Bundessteuer ist bis Ende 2035 befristet.
 [^14_übergangsbestimmung_zu_art_130_mehrwe-3]: Angenommen in der [Volksabstimmung vom 4. März 2018](http://www.admin.ch/ch/d/pore/va/20180304/index.html), in Kraft seit 1. Jan. 2021 (BB vom 16. Juni 2017, BRB vom 13. Febr. 2019 – [AS **2019** 769](https://fedlex.data.admin.ch/eli/oc/2019/137); [BBl **2016** 6221](https://fedlex.data.admin.ch/eli/fga/2016/1193); [**2017** 4205](https://fedlex.data.admin.ch/eli/fga/2017/1059); [**2018** 2761](https://fedlex.data.admin.ch/eli/fga/2018/1088)).
 [^14_übergangsbestimmung_zu_art_130_mehrwe-4]: Angenommen in der [Volksabstimmung vom 27. Sept. 2009](http://www.admin.ch/ch/d/pore/va/20090927/index.html), in Kraft seit 1. Jan. 2011 (BB vom 13. Juni 2008 und vom 12. Juni 2009, BRB vom 7. Sept. 2010 – [AS **2010** 3821](https://fedlex.data.admin.ch/eli/oc/2010/542); [BBl **2005** 4623](https://fedlex.data.admin.ch/eli/fga/2005/721); [**2008** 5241](https://fedlex.data.admin.ch/eli/fga/2008/933); [**2009** 4371](https://fedlex.data.admin.ch/eli/fga/2009/772), [4377](https://fedlex.data.admin.ch/eli/fga/2009/774), [4379](https://fedlex.data.admin.ch/eli/fga/2009/775), [8719](https://fedlex.data.admin.ch/eli/fga/2009/1477)).
 [^14_übergangsbestimmung_zu_art_130_mehrwe-5]: [SR **641.20**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/8079)
-[^14_übergangsbestimmung_zu_art_130_mehrwe-6]: Angenommen in der [Volksabstimmung vom 9. Febr. 2014](http://www.admin.ch/ch/d/pore/va/20140209/index.html), in Kraft seit 1. Jan. 2016 (BB vom 20. Juni 2013, BRB vom 13. Mai 2014, BRB vom 2. Juni 2014, BRB vom 6. Juni 2014 – [AS **2015** 645](https://fedlex.data.admin.ch/eli/oc/2015/104); [BBl **2010** 6637](https://fedlex.data.admin.ch/eli/fga/2010/1168); [**2012** 1577](https://fedlex.data.admin.ch/eli/fga/2012/305); [**2013** 4725](https://fedlex.data.admin.ch/eli/fga/2013/897), [6518](https://fedlex.data.admin.ch/eli/fga/2013/1136); [**2014** 4113](https://fedlex.data.admin.ch/eli/fga/2014/970)[4117](https://fedlex.data.admin.ch/eli/fga/2014/972)).
-[^14_übergangsbestimmung_zu_art_130_mehrwe-7]: Angenommen in der [Volksabstimmung vom 9. Febr. 2014](http://www.admin.ch/ch/d/pore/va/20140209/index.html), in Kraft seit 1. Jan. 2016 (BB vom 20. Juni 2013, BRB vom 13. Mai 2014, BRB vom 2. Juni 2014, BRB vom 6. Juni 2014 – [AS **2015** 645](https://fedlex.data.admin.ch/eli/oc/2015/104); [BBl **2010** 6637](https://fedlex.data.admin.ch/eli/fga/2010/1168); [**2012** 1577](https://fedlex.data.admin.ch/eli/fga/2012/305); [**2013** 4725](https://fedlex.data.admin.ch/eli/fga/2013/897), [6518](https://fedlex.data.admin.ch/eli/fga/2013/1136); [**2014** 4113](https://fedlex.data.admin.ch/eli/fga/2014/970)[4117](https://fedlex.data.admin.ch/eli/fga/2014/972)).
-[^15-1]: Aufgehoben in der [Volksabstimmung vom 4. März 2018](http://www.admin.ch/ch/d/pore/va/20180304/index.html), mit Wirkung seit 1. Jan. 2021 (BB vom 16. Juni 2017, BRB vom 13. Febr. 2019 – [AS **2019** 769](https://fedlex.data.admin.ch/eli/oc/2019/137); [BBl **2016** 6221](https://fedlex.data.admin.ch/eli/fga/2016/1193); [**2017** 4205](https://fedlex.data.admin.ch/eli/fga/2017/1059); [**2018** 2761](https://fedlex.data.admin.ch/eli/fga/2018/1088)).
+[^14_übergangsbestimmung_zu_art_130_mehrwe-6]: Angenommen in der [Volksabstimmung vom 9. Febr. 2014](http://www.admin.ch/ch/d/pore/va/20140209/index.html), in Kraft seit 1. Jan. 2016 (BB vom 20. Juni 2013, BRB vom 13. Mai 2014, BRB vom 2. Juni 2014, BRB vom 6. Juni 2014 – [AS **2015** 645](https://fedlex.data.admin.ch/eli/oc/2015/104); [BBl **2010** 6637](https://fedlex.data.admin.ch/eli/fga/2010/1168); [**2012** 1577](https://fedlex.data.admin.ch/eli/fga/2012/305); [**2013** 4725](https://fedlex.data.admin.ch/eli/fga/2013/897), [6518](https://fedlex.data.admin.ch/eli/fga/2013/1136); [**2014** 4113](https://fedlex.data.admin.ch/eli/fga/2014/970), [4117](https://fedlex.data.admin.ch/eli/fga/2014/972)).
+[^14_übergangsbestimmung_zu_art_130_mehrwe-7]: Angenommen in der [Volksabstimmung vom 9. Febr. 2014](http://www.admin.ch/ch/d/pore/va/20140209/index.html), in Kraft seit 1. Jan. 2016 (BB vom 20. Juni 2013, BRB vom 13. Mai 2014, BRB vom 2. Juni 2014, BRB vom 6. Juni 2014 – [AS **2015** 645](https://fedlex.data.admin.ch/eli/oc/2015/104); [BBl **2010** 6637](https://fedlex.data.admin.ch/eli/fga/2010/1168); [**2012** 1577](https://fedlex.data.admin.ch/eli/fga/2012/305); [**2013** 4725](https://fedlex.data.admin.ch/eli/fga/2013/897), [6518](https://fedlex.data.admin.ch/eli/fga/2013/1136); [**2014** 4113](https://fedlex.data.admin.ch/eli/fga/2014/970), [4117](https://fedlex.data.admin.ch/eli/fga/2014/972)).
+[^15-1]: Aufgehoben in der [Volksabstimmung vom 4. März 2018](http://www.admin.ch/ch/d/pore/va/20180304/index.html), mit Wirkung seit 1. Jan. 2021 (BB vom 16. Juni 2017, BRB vom 13. Febr. 2019 – [AS **2019** 769](https://fedlex.data.admin.ch/eli/oc/2019/137); [BBl **2016** 6221](https://fedlex.data.admin.ch/eli/fga/2016/1193), [**2017** 4205](https://fedlex.data.admin.ch/eli/fga/2017/1059); [**2018** 2761](https://fedlex.data.admin.ch/eli/fga/2018/1088)).
 
 #### 16.[^16-1] …
 
@@ -2450,9 +2471,48 @@ Die Ausführungsgesetzgebung zu Artikel 10*a* ist innert zweier Jahre nach desse
 
 Die Bundesversammlung verabschiedet die gesetzlichen Ausführungsbestimmungen innert drei Jahren seit Annahme von Artikel 118 Absatz 2 Buchstabe b durch Volk und Stände.
 
-Datum des Inkrafttretens: 1. Januar 2000[^14_übergangsbestimmung_zu_art_118_abs_2_-2]
+#### 15.[^15_übergangsbestimmungen_zu_art_129a_bes-1] Übergangsbestimmungen zu Art. 129a (Besondere Besteuerung grosser Unternehmensgruppen)
 
-[^14_übergangsbestimmung_zu_art_118_abs_2_-2]: BB vom 28. Sept. 1999 ([AS **1999** 2555](https://fedlex.data.admin.ch/eli/oc/1999/403); [BBl **1999** 7922](https://fedlex.data.admin.ch/eli/fga/1999/1_7922_7145_6784))
+[^15_übergangsbestimmungen_zu_art_129a_bes-1]: Angenommen in der [Volksabstimmung vom 18. Juni 2023](http://www.admin.ch/ch/d/pore/va/20230618/index.html), in Kraft seit 1. Jan. 2024 (BB vom 16. Dez. 2022, BRB vom 12. April 2023, BRB vom 28. Aug. 2023 – [AS **2023** 482](https://fedlex.data.admin.ch/eli/oc/2023/482); [BBl **2022** 1700](https://fedlex.data.admin.ch/eli/fga/2022/1700); [**2023** 970](https://fedlex.data.admin.ch/eli/fga/2023/970), [2015](https://fedlex.data.admin.ch/eli/fga/2023/2015)).
+
+<sup>1</sup> Der Bundesrat kann die bis zum Inkrafttreten der gesetzlichen Bestimmungen erforderlichen Vorschriften über die Mindestbesteuerung grosser Unternehmensgruppen erlassen.
+
+<sup>2</sup> Er beachtet dabei folgende Grundsätze:
+
+- a. Die Vorschriften gelten für die Geschäftseinheiten einer multinationalen Unternehmensgruppe, die einen konsolidierten jährlichen Umsatz von 750 Millionen Euro erreicht.
+- b. Unterschreiten die massgebenden Steuern der Geschäftseinheiten in der Schweiz oder einem anderen Steuerhoheitsgebiet gesamthaft die Mindestbesteuerung zum Satz von 15 Prozent der massgebenden Gewinne, so erhebt der Bund zum Ausgleich der Differenz zwischen dem effektiven Steuersatz und dem Mindeststeuersatz eine Ergänzungssteuer.
+- c. Massgebende Steuern sind insbesondere die in der Erfolgsrechnung der Geschäftseinheiten verbuchten direkten Steuern.
+- d. Massgebender Gewinn einer Geschäftseinheit ist der für die konsolidierte Jahresrechnung der Unternehmensgruppe nach einem anerkannten Rechnungslegungsstandard ermittelte Gewinn oder Verlust vor Herausrechnung der Transaktionen zwischen den Geschäftseinheiten und nach Berücksichtigung anderer Korrekturen; nicht berücksichtigt werden Gewinne und Verluste aus dem internationalen Seeverkehr.
+- e. Der effektive Steuersatz für ein Steuerhoheitsgebiet berechnet sich, indem die Summe der massgebenden Steuern aller Geschäftseinheiten in diesem Steuerhoheitsgebiet durch die Summe der massgebenden Gewinne dieser Geschäftseinheiten geteilt wird.
+- f. Die Ergänzungssteuer für ein Steuerhoheitsgebiet berechnet sich, indem der Gewinnüberschuss mit dem Ergänzungssteuersatz multipliziert wird.
+- g. Der Gewinnüberschuss in einem Steuerhoheitsgebiet ist die Summe der mass-gebenden Gewinne aller Geschäftseinheiten in diesem Steuerhoheitsgebiet nach dem zulässigen Abzug für materielle Vermögenswerte und Lohnkosten.
+- h. Der Ergänzungssteuersatz für ein Steuerhoheitsgebiet entspricht der positiven Differenz zwischen 15 Prozent und dem effektiven Steuersatz.
+- i. Bei einer Unterbesteuerung in der Schweiz wird die Ergänzungssteuer den inländischen Geschäftseinheiten im Verhältnis des Ausmasses zugerechnet, in dem sie die Unterbesteuerung mitverursacht haben.
+- j. Bei einer Unterbesteuerung in einem anderen Steuerhoheitsgebiet wird die Ergänzungssteuer primär der obersten inländischen Geschäftseinheit und sekundär allen inländischen Geschäftseinheiten zugerechnet.
+
+<sup>3</sup> Der Bundesrat kann ergänzende Vorschriften zur Umsetzung der Mindestbesteuerung erlassen, insbesondere über:
+
+- a. die Berücksichtigung besonderer Unternehmensverhältnisse;
+- b. die Abziehbarkeit der Ergänzungssteuer als Aufwand bei den Gewinnsteuern von Bund und Kantonen;
+- c. das Verfahren und die Rechtsmittel;
+- d. die Strafbestimmungen nach Massgabe des übrigen Steuerstrafrechts;
+- e. die Übergangsregelungen.
+
+<sup>4</sup> Sofern der Bundesrat es für die Umsetzung der Mindestbesteuerung als erforderlich erachtet, kann er von den Grundsätzen nach Absatz 2 abweichen. Er kann internationale Mustervorschriften und zugehörige Regelwerke für anwendbar erklären. Er kann diese Kompetenzen auf das Eidgenössische Finanzdepartement übertragen.
+
+<sup>5</sup> Die Vorschriften über die Ergänzungssteuer werden von den Kantonen unter Aufsicht der Eidgenössischen Steuerverwaltung vollzogen. Der Bundesrat kann eine Abgeltung für den administrativen Aufwand vorsehen, der beim Vollzug dieser Vorschriften entsteht.
+
+<sup>6</sup> Der Rohertrag der Ergänzungssteuer steht zu 75 Prozent den Kantonen zu, denen die Geschäftseinheiten steuerlich zugehörig sind. Die Kantone berücksichtigen die Gemeinden angemessen. Der Rohertrag der Ergänzungssteuer aus gewinnsteuerbefreiten Tätigkeiten von Geschäftseinheiten von Bund, Kantonen und Gemeinden steht dem jeweiligen Gemeinwesen zu.
+
+<sup>7</sup> Der Kantonsanteil am Rohertrag der Ergänzungssteuer wird im Rahmen des Finanz- und Lastenausgleichs als zusätzliche Steuereinnahme berücksichtigt.
+
+<sup>8</sup> Macht der Bundesrat von seiner Kompetenz in Absatz 1 Gebrauch, unterbreitet er dem Parlament innerhalb von sechs Jahren nach Inkrafttreten der Verordnung die gesetzlichen Bestimmungen über die Mindestbesteuerung grosser multinationaler Unternehmensgruppen.
+
+<sup>9</sup> Der Bund verwendet seinen Anteil am Rohertrag der Ergänzungssteuer, nach Abzug seiner durch die Ergänzungssteuer verursachten Mehrausgaben für den Finanz- und Lastenausgleich, zur zusätzlichen Förderung der Standortattraktivität der Schweiz.
+
+Datum des Inkrafttretens: 1. Januar 2000[^15_übergangsbestimmungen_zu_art_129a_bes-2]
+
+[^15_übergangsbestimmungen_zu_art_129a_bes-2]: BB vom 28. Sept. 1999 ([AS **1999** 2555](https://fedlex.data.admin.ch/eli/oc/1999/403); [BBl **1999** 7922](https://fedlex.data.admin.ch/eli/fga/1999/1_7922_7145_6784))
 
 ## Schlussbestimmungen des Bundesbeschlusses vom 18. Dezember 1998
 
@@ -2498,7 +2558,7 @@ IV
 
 ## Sachverzeichnis
 
-[^schlussbestimmungen_des_bundesbeschlusse-1]: [BS **1** 3; [AS **1949** 1511](https://fedlex.data.admin.ch/eli/oc/1949/1511_1614_1544); [**1951** 606](https://fedlex.data.admin.ch/eli/oc/1951/606_603_619); [**1957** 1027](https://fedlex.data.admin.ch/eli/oc/1957/1027_1041_1065); [**1958** 362](https://fedlex.data.admin.ch/eli/oc/1958/362_371_375), [768](https://fedlex.data.admin.ch/eli/oc/1958/768_798_804), [770](https://fedlex.data.admin.ch/eli/oc/1958/770_800_806); [**1959** 224](https://fedlex.data.admin.ch/eli/oc/1959/224_234_234), [912](https://fedlex.data.admin.ch/eli/oc/1959/912_942_933); [**1961** 476](https://fedlex.data.admin.ch/eli/oc/1961/476_486_498); [**1962** 749](https://fedlex.data.admin.ch/eli/oc/1962/749_783_803), [1637](https://fedlex.data.admin.ch/eli/oc/1962/1637_1695_1717), [1804](https://fedlex.data.admin.ch/eli/oc/1962/1804_1858_1888); [**1964** 97](https://fedlex.data.admin.ch/eli/oc/1964/97_93_93); [**1966** 1672](https://fedlex.data.admin.ch/eli/oc/1966/1672_1730_1714); [**1969** 1249](https://fedlex.data.admin.ch/eli/oc/1969/1249_1265_1267); [**1970** 1649](https://fedlex.data.admin.ch/eli/oc/1970/1649_1653_1653); [**1971** 325](https://fedlex.data.admin.ch/eli/oc/1971/325_329_329), [905](https://fedlex.data.admin.ch/eli/oc/1971/905_905_905), [907](https://fedlex.data.admin.ch/eli/oc/1971/907_907_907); [**1972** 1481](https://fedlex.data.admin.ch/eli/oc/1972/1481_1509_1681), [1484](https://fedlex.data.admin.ch/eli/oc/1972/1484_1512_1684); [**1973** 429](https://fedlex.data.admin.ch/eli/oc/1973/429_429_429), [1051](https://fedlex.data.admin.ch/eli/oc/1973/1051_1051_1049), [1455](https://fedlex.data.admin.ch/eli/oc/1973/1455_1455_1455); [**1974** 721](https://fedlex.data.admin.ch/eli/oc/1974/721_721_721); [**1975** 1205](https://fedlex.data.admin.ch/eli/oc/1975/1205_1205_1205); [**1976** 713](https://fedlex.data.admin.ch/eli/oc/1976/713_713_713), [715](https://fedlex.data.admin.ch/eli/oc/1976/715_715_715), [2003](https://fedlex.data.admin.ch/eli/oc/1976/2003_2003_2003); [**1977** 807](https://fedlex.data.admin.ch/eli/oc/1977/807_807_807), [1849](https://fedlex.data.admin.ch/eli/oc/1977/1849_1849_1849), [2228](https://fedlex.data.admin.ch/eli/oc/1977/2228_2228_2228), [2230](https://fedlex.data.admin.ch/eli/oc/1977/2230_2230_2230); [**1978** 212](https://fedlex.data.admin.ch/eli/oc/1978/212_212_212), [484](https://fedlex.data.admin.ch/eli/oc/1978/484_484_484), [1578](https://fedlex.data.admin.ch/eli/oc/1978/1578_1578_1578); [**1979** 678](https://fedlex.data.admin.ch/eli/oc/1979/678_678_678); [**1980** 380](https://fedlex.data.admin.ch/eli/oc/1980/380_380_380); [**1981** 1243](https://fedlex.data.admin.ch/eli/oc/1981/1243_1243_1243), [1244](https://fedlex.data.admin.ch/eli/oc/1981/1244_1244_1244); [**1982** 138](https://fedlex.data.admin.ch/eli/oc/1982/138_138_138); [**1983** 240](https://fedlex.data.admin.ch/eli/oc/1983/240_240_240), [444](https://fedlex.data.admin.ch/eli/oc/1983/444_444_444); [**1984** 290](https://fedlex.data.admin.ch/eli/oc/1984/290_290_290), [**1985** 150](https://fedlex.data.admin.ch/eli/oc/1985/150_150_150), [151](https://fedlex.data.admin.ch/eli/oc/1985/151_151_151), [658](https://fedlex.data.admin.ch/eli/oc/1985/658_658_658), [659](https://fedlex.data.admin.ch/eli/oc/1985/659_659_659), [1025](https://fedlex.data.admin.ch/eli/oc/1985/1025_1025_1025), [1026](https://fedlex.data.admin.ch/eli/oc/1985/1026_1026_1026), [1648](https://fedlex.data.admin.ch/eli/oc/1985/1648_1648_1648); [**1987** 282](https://fedlex.data.admin.ch/eli/oc/1987/282_282_282), [1125](https://fedlex.data.admin.ch/eli/oc/1987/1125_1125_1125); [**1988** 352](https://fedlex.data.admin.ch/eli/oc/1988/352_352_352); [**1991** 246](https://fedlex.data.admin.ch/eli/oc/1991/246_246_246), [247](https://fedlex.data.admin.ch/eli/oc/1991/247_247_247), [1122](https://fedlex.data.admin.ch/eli/oc/1991/1122_1122_1122); [**1992** 1578](https://fedlex.data.admin.ch/eli/oc/1992/1578_1578_1578), [1579](https://fedlex.data.admin.ch/eli/oc/1992/1579_1579_1579); [**1993** 3040](https://fedlex.data.admin.ch/eli/oc/1993/3040_3040_3040), [3041](https://fedlex.data.admin.ch/eli/oc/1993/3041_3041_3041); [**1994** 258](https://fedlex.data.admin.ch/eli/oc/1994/258_258_258), [263](https://fedlex.data.admin.ch/eli/oc/1994/263_263_263), [265](https://fedlex.data.admin.ch/eli/oc/1994/265_265_265), [267](https://fedlex.data.admin.ch/eli/oc/1994/267_267_267), [1096](https://fedlex.data.admin.ch/eli/oc/1994/1096_1096_1096), [1097](https://fedlex.data.admin.ch/eli/oc/1994/1097_1097_1097), [1099](https://fedlex.data.admin.ch/eli/oc/1994/1099_1099_1099), [1101](https://fedlex.data.admin.ch/eli/oc/1994/1101_1101_1101); [**1995** 1455](https://fedlex.data.admin.ch/eli/oc/1995/1455_1455_1455); [**1996** 1490](https://fedlex.data.admin.ch/eli/oc/1996/1490_1490_1490), [1491](https://fedlex.data.admin.ch/eli/oc/1996/1491_1491_1491), [1492](https://fedlex.data.admin.ch/eli/oc/1996/1492_1492_1492), [2502](https://fedlex.data.admin.ch/eli/oc/1996/2502_2502_2502); [**1998** 918](https://fedlex.data.admin.ch/eli/oc/1998/918_918_918), [2031](https://fedlex.data.admin.ch/eli/oc/1998/2031_2031_2031); [**1999** 741](https://fedlex.data.admin.ch/eli/oc/1999/110), [743](https://fedlex.data.admin.ch/eli/oc/1999/111), [1239](https://fedlex.data.admin.ch/eli/oc/1999/168), [1341](https://fedlex.data.admin.ch/eli/oc/1999/186)]
+[^schlussbestimmungen_des_bundesbeschlusse-1]: [BS **1** 3; [AS **1949** 1511](https://fedlex.data.admin.ch/eli/oc/1949/1511_1614_1544); [**1951** 606](https://fedlex.data.admin.ch/eli/oc/1951/606_603_619); [**1957** 1027](https://fedlex.data.admin.ch/eli/oc/1957/1027_1041_1065); [**1958** 362](https://fedlex.data.admin.ch/eli/oc/1958/362_371_375), [768](https://fedlex.data.admin.ch/eli/oc/1958/768_798_804), [770](https://fedlex.data.admin.ch/eli/oc/1958/770_800_806); [**1959** 224](https://fedlex.data.admin.ch/eli/oc/1959/224_234_234), [912](https://fedlex.data.admin.ch/eli/oc/1959/912_942_933); [**1961** 476](https://fedlex.data.admin.ch/eli/oc/1961/476_486_498); [**1962** 749](https://fedlex.data.admin.ch/eli/oc/1962/749_783_803), [1637](https://fedlex.data.admin.ch/eli/oc/1962/1637_1695_1717), [1804](https://fedlex.data.admin.ch/eli/oc/1962/1804_1858_1888); [**1964** 97](https://fedlex.data.admin.ch/eli/oc/1964/97_93_93); [**1966** 1672](https://fedlex.data.admin.ch/eli/oc/1966/1672_1730_1714); [**1969** 1249](https://fedlex.data.admin.ch/eli/oc/1969/1249_1265_1267); [**1970** 1649](https://fedlex.data.admin.ch/eli/oc/1970/1649_1653_1653); [**1971** 325](https://fedlex.data.admin.ch/eli/oc/1971/325_329_329), [905](https://fedlex.data.admin.ch/eli/oc/1971/905_905_905), [907](https://fedlex.data.admin.ch/eli/oc/1971/907_907_907); [**1972** 1481](https://fedlex.data.admin.ch/eli/oc/1972/1481_1509_1681), [1484](https://fedlex.data.admin.ch/eli/oc/1972/1484_1512_1684); [**1973** 429](https://fedlex.data.admin.ch/eli/oc/1973/429_429_429), [1051](https://fedlex.data.admin.ch/eli/oc/1973/1051_1051_1049), [1455](https://fedlex.data.admin.ch/eli/oc/1973/1455_1455_1455); [**1974** 721](https://fedlex.data.admin.ch/eli/oc/1974/721_721_721); [**1975** 1205](https://fedlex.data.admin.ch/eli/oc/1975/1205_1205_1205); [**1976** 713](https://fedlex.data.admin.ch/eli/oc/1976/713_713_713), [715](https://fedlex.data.admin.ch/eli/oc/1976/715_715_715), [2003](https://fedlex.data.admin.ch/eli/oc/1976/2003_2003_2003); [**1977** 807](https://fedlex.data.admin.ch/eli/oc/1977/807_807_807), [1849](https://fedlex.data.admin.ch/eli/oc/1977/1849_1849_1849), [2228](https://fedlex.data.admin.ch/eli/oc/1977/2228_2228_2228), [2230](https://fedlex.data.admin.ch/eli/oc/1977/2230_2230_2230); [**1978** 212](https://fedlex.data.admin.ch/eli/oc/1978/212_212_212), [484](https://fedlex.data.admin.ch/eli/oc/1978/484_484_484), [1578](https://fedlex.data.admin.ch/eli/oc/1978/1578_1578_1578); [**1979** 678](https://fedlex.data.admin.ch/eli/oc/1979/678_678_678); [**1980** 380](https://fedlex.data.admin.ch/eli/oc/1980/380_380_380); [**1981** 1243](https://fedlex.data.admin.ch/eli/oc/1981/1243_1243_1243), [1244](https://fedlex.data.admin.ch/eli/oc/1981/1244_1244_1244); [**1982** 138](https://fedlex.data.admin.ch/eli/oc/1982/138_138_138); [**1983** 240](https://fedlex.data.admin.ch/eli/oc/1983/240_240_240), [444](https://fedlex.data.admin.ch/eli/oc/1983/444_444_444); [**1984** 290](https://fedlex.data.admin.ch/eli/oc/1984/290_290_290); [**1985** 150](https://fedlex.data.admin.ch/eli/oc/1985/150_150_150), [151](https://fedlex.data.admin.ch/eli/oc/1985/151_151_151), [658](https://fedlex.data.admin.ch/eli/oc/1985/658_658_658), [659](https://fedlex.data.admin.ch/eli/oc/1985/659_659_659), [1025](https://fedlex.data.admin.ch/eli/oc/1985/1025_1025_1025), [1026](https://fedlex.data.admin.ch/eli/oc/1985/1026_1026_1026), [1648](https://fedlex.data.admin.ch/eli/oc/1985/1648_1648_1648); [**1987** 282](https://fedlex.data.admin.ch/eli/oc/1987/282_282_282), [1125](https://fedlex.data.admin.ch/eli/oc/1987/1125_1125_1125); [**1988** 352](https://fedlex.data.admin.ch/eli/oc/1988/352_352_352); [**1991** 246](https://fedlex.data.admin.ch/eli/oc/1991/246_246_246), [247](https://fedlex.data.admin.ch/eli/oc/1991/247_247_247), [1122](https://fedlex.data.admin.ch/eli/oc/1991/1122_1122_1122); [**1992** 1578](https://fedlex.data.admin.ch/eli/oc/1992/1578_1578_1578), [1579](https://fedlex.data.admin.ch/eli/oc/1992/1579_1579_1579); [**1993** 3040](https://fedlex.data.admin.ch/eli/oc/1993/3040_3040_3040), [3041](https://fedlex.data.admin.ch/eli/oc/1993/3041_3041_3041); [**1994** 258](https://fedlex.data.admin.ch/eli/oc/1994/258_258_258), [263](https://fedlex.data.admin.ch/eli/oc/1994/263_263_263), [265](https://fedlex.data.admin.ch/eli/oc/1994/265_265_265), [267](https://fedlex.data.admin.ch/eli/oc/1994/267_267_267), [1096](https://fedlex.data.admin.ch/eli/oc/1994/1096_1096_1096), [1097](https://fedlex.data.admin.ch/eli/oc/1994/1097_1097_1097), [1099](https://fedlex.data.admin.ch/eli/oc/1994/1099_1099_1099), [1101](https://fedlex.data.admin.ch/eli/oc/1994/1101_1101_1101); [**1995** 1455](https://fedlex.data.admin.ch/eli/oc/1995/1455_1455_1455); [**1996** 1490](https://fedlex.data.admin.ch/eli/oc/1996/1490_1490_1490), [1491](https://fedlex.data.admin.ch/eli/oc/1996/1491_1491_1491), [1492](https://fedlex.data.admin.ch/eli/oc/1996/1492_1492_1492), [2502](https://fedlex.data.admin.ch/eli/oc/1996/2502_2502_2502); [**1998** 918](https://fedlex.data.admin.ch/eli/oc/1998/918_918_918), [2031](https://fedlex.data.admin.ch/eli/oc/1998/2031_2031_2031); [**1999** 741](https://fedlex.data.admin.ch/eli/oc/1999/110), [743](https://fedlex.data.admin.ch/eli/oc/1999/111), [1239](https://fedlex.data.admin.ch/eli/oc/1999/168), [1341](https://fedlex.data.admin.ch/eli/oc/1999/186)]
 [^schlussbestimmungen_des_bundesbeschlusse-2]: Art. 105
 [^schlussbestimmungen_des_bundesbeschlusse-3]: Art. 86 Abs. 2
 [^schlussbestimmungen_des_bundesbeschlusse-4]: Siehe heute: Art. 139*b*
@@ -2841,6 +2901,7 @@ Berufe
 
 Besteuerung
 
+- – grosser Unternehmensgruppen 129*a*
 - – Grundsätze der 127
 - – Ausschluss der 134
 
@@ -4175,6 +4236,8 @@ Parteien
 - – Zivilrecht 122
 - – Strafrecht 123
 
+### Q
+
 ### R
 
 **Rabatte**, konjunkturstabilisierende 100
@@ -4700,7 +4763,10 @@ Unabhängigkeit
 
 **Unterhaltungsspiele** 196 Ziff. 8
 
-**Unternehmen**, marktmächtige 96
+**Unternehmen**
+
+- – grosse Unternehmesgruppen 129*a*
+- – marktmächtige 96
 
 Unterricht
 
@@ -5032,6 +5098,10 @@ Wirtschaft
 **Wohnungssuchende** 41
 
 **Würde** 7, 118*b*, 120
+
+### X
+
+### Y
 
 ### Z
 
