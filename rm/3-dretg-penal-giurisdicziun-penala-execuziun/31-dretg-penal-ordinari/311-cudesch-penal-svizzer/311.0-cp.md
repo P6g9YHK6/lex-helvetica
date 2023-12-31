@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Cudesch penal svizzer dals 21 da december 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20231206/rm"
-version_date: "2023-12-06"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20240101/rm"
+version_date: "2024-01-01"
 type: "Lescha federala"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Confederaziun, numnadamain en la correspundenza cun persunas da lingua rumantscha. La translaziun d’in decret federal serva a l’infurmaziun, n’ha dentant nagina validitad legala.
 
-dals 21 da december 1937 (versiun dal 6 da december 2023)
+dals 21 da december 1937 (versiun dal 1. da schaner 2024)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -1038,10 +1038,12 @@ Sch’il delinquent è pertutgà uschè fitg da las consequenzas directas da ses
 
 <sup>1</sup> Sch’in sentenzià ademplescha las premissas d’ina mesira terapeutica staziunara avant u durant l’expiaziun d’in chasti da detenziun u d’in internament tenor l’artitgel 64 alinea 1, po la dretgira ordinar posteriuramain questa mesira.[^art_65-1] Cumpetenta è la dretgira che ha pronunzià il chastì u che ha ordinà l’internament. L’execuziun d’in chasti restant vegn suspendida.
 
-<sup>2</sup> Sch’i resulta – durant l’expiaziun dal chasti da detenziun e sin basa da novs fatgs u da novas cumprovas – ch’in sentenzià ademplescha las premissas da l’internament e las ha ademplidas gia il mument da la condemnaziun, senza che la dretgira haja pudì avair enconuschientscha da quai, po la dretgira ordinar posteriuramain l’internament. La cumpetenza e la procedura sa drizzan tenor las reglas che valan per la revisiun.[^art_65-2]
+<sup>2</sup> Sch’i resulta – durant l’expiaziun dal chasti da detenziun e sin basa da novs fatgs u da novas cumprovas – ch’in sentenzià ademplescha las premissas da l’internament e las ha ademplidas gia il mument da la condemnaziun, senza che la dretgira haja pudì avair enconuschientscha da quai, po la dretgira ordinar posteriuramain l’internament. La cumpetenza e la procedura sa drizzan tenor las reglas che valan per la revisiun (art. 410–415 dal Cudesch da procedura penala[^art_65-2]).[^art_65-3][^art_65-4]
 
 [^art_65-1]: Versiun tenor la cifra I da la LF dals 21 da dec. 2007 (internament da delinquents privlus per vita duranta), en vigur dapi il 1. d’avust 2008 ([AS **2008** 2961](https://fedlex.data.admin.ch/eli/oc/2008/413); [BBl **2006** 889](https://fedlex.data.admin.ch/eli/fga/2006/104)).
-[^art_65-2]: Integrà tras la cifra I da la LF dals 24 da mars 2006 (correcturas concernent las sancziuns ed il register penal), en vigur dapi il 1. da schan. 2007 ([AS **2006** 3539](https://fedlex.data.admin.ch/eli/oc/2006/550); [BBl **2005** 4689](https://fedlex.data.admin.ch/eli/fga/2005/735)).
+[^art_65-2]: [SR **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
+[^art_65-3]: Versiun da la segunda frasa tenor la cifra 4 da l’agiunta 1 da la LF dals 17 da zer. 2022, en vigur dapi il 1. da schan. 2024 ([AS **2023** 468](https://fedlex.data.admin.ch/eli/oc/2023/468), [BBl **2019** 6697](https://fedlex.data.admin.ch/eli/fga/2019/2368)).
+[^art_65-4]: Integrà tras la cifra I da la LF dals 24 da mars 2006 (correcturas concernent las sancziuns ed il register penal), en vigur dapi il 1. da schan. 2007 ([AS **2006** 3539](https://fedlex.data.admin.ch/eli/oc/2006/550); [BBl **2005** 4689](https://fedlex.data.admin.ch/eli/fga/2005/735)).
 
 ###### Segunda secziun: Autras mesiras
 
@@ -1365,7 +1367,9 @@ Schʼil delinquent ha utilisà in vehichel a motor per commetter in crim u in de
 
 <sup>2</sup> La dretgira po desister dal tuttafatg u per part d’ina pretensiun d’indemnisaziun, sche quella fiss previsiblamain nunincassabla u impediss seriusamain la reintegraziun dal pertutgà.
 
-<sup>3</sup> En vista a l’execuziun d’ina pretensiun d’indemnisaziun po l’autoritad d’inquisiziun sequestrar valurs da facultad dal pertutgà. La sequestraziun na constituescha nagin privilegi a favur dal stadi en il rom da l’execuziun sfurzada da la pretensiun d’indemnisaziun.
+<sup>3</sup> …[^art_71-1]
+
+[^art_71-1]: Abolì tras la cifra 4 da l’agiunta 1 da la LF dals 17 da zer. 2022, cun effect dapi il 1. da schan. 2024 ([AS **2023** 468](https://fedlex.data.admin.ch/eli/oc/2023/468); [BBl **2019** 6697](https://fedlex.data.admin.ch/eli/fga/2019/2368)).
 
 ###### Confiscaziun da valurs da facultad d’ina organisaziun criminala u terroristica
 
@@ -2054,7 +2058,7 @@ Tgi che chaschuna la mort d’in uman tras negligientscha, vegn chastià cun in 
 
 <sup>4</sup> Ils chantuns designeschan las praticas ed ils ospitals che adempleschan las premissas per exequir en moda cumpetenta ina interrupziun da la gravidanza e per dar ina cussegliaziun detagliada.
 
-<sup>5</sup> Per intents statistics vegn ina interrupziun da la gravidanza annunziada a l’autoritad cumpetenta, observond l’anonimitad da la dunna pertutgada ed il secret medicinal.
+<sup>5</sup> Per intents statistics vegn ina interrupziun da la gravidanza annunziada a l’autoritad cumpetenta, observond l’anonimitad da la dunna pertutgada ed il secret medical.
 
 [^art_119-1]: Versiun tenor la cifra I da la LF dals 23 da mars 2001 (interrupziun da la gravidanza), en vigur dapi il 1. d’oct. 2002 ([AS **2002** 2989](https://fedlex.data.admin.ch/eli/oc/2002/429); BBl **1998** 3005 5376).
 
@@ -2748,7 +2752,9 @@ vegn chastià cun in chasti da detenziun da fin 3 onns u cun in chasti pecuniar.
 
 <sup>1</sup> Sch’il malfatg pertutga mo ina valur da facultad minima u sch’el chaschuna mo in pitschen donn, vegn il delinquent chastià, sin plant, cun multa.
 
-<sup>2</sup> Questa prescripziun na vala betg per l’enguladitsch qualifitgà (art. 139 cifras 2 e 3), per la rapina e per l’extorsiun.
+<sup>2</sup> Questa prescripziun na vala betg per l’enguladitsch qualifitgà (art. 139 cifras 2[^art_172ter-1] e 3), per la rapina e per l’extorsiun.
+
+[^art_172ter-1]: Quest numer é uss abolì.
 
 ### Terz titel: Acts chastiabels cunter l’onur e cunter la sfera secreta u privata[^terz_titel_acts_chastiabels_cunter_l_onu-1]
 
@@ -2927,12 +2933,10 @@ Tgi che fa abus d’in indriz da telecommunicaziun per inquietar u per mulestar 
 
 <sup>1</sup> Tgi che ordinescha u fa, cun l’explicita autorisaziun legala, la surveglianza da la correspundenza postala e dal traffic da telecommunicaziun d’ina persuna ubain fa diever d’apparats tecnics da surveglianza (art. 179<sup>bis</sup> ss.), n’è betg chastiabel, sch’el dumonda immediatamain l’approvaziun da la dretgira cumpetenta.
 
-<sup>2</sup> Las premissas per survegliar la correspundenza postala ed il traffic da telecommunicaziun e la procedura respectiva sa drizzan tenor la Lescha federala dals 18 da mars 2016[^art_179octies-2] davart la surveglianza da la correspundenza postala e dal traffic da telecommunicaziun u tenor il Cudesch da procedura penala[^art_179octies-3].[^art_179octies-4]
+<sup>2</sup> …[^art_179octies-2]
 
 [^art_179octies-1]: Integrà tras la cifra VII da la LF dals 23 da mars 1979 davart la protecziun da la sfera secreta persunala ([AS **1979** 1170](https://fedlex.data.admin.ch/eli/oc/1979/1170_1170_1170); [BBl **1976** I 529](https://fedlex.data.admin.ch/eli/fga/1976/1_529__)II 1569). Versiun tenor la cifra 1 da l’agiunta da la LF dals 6 d’oct. 2000 davart la surveglianza dal traffic da posta e da telecommunicaziun, en vigur dapi il 1. da schan. 2002 ([AS **2001** 3096](https://fedlex.data.admin.ch/eli/oc/2001/467); BBl **1998** 4241).
-[^art_179octies-2]: [SR **780.1**](https://fedlex.data.admin.ch/eli/cc/2018/31)
-[^art_179octies-3]: [SR **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
-[^art_179octies-4]: Versiun tenor la cifra I 1 da la LF dals 17 da dec. 2021 davart l’armonisaziun dal rom penal, en vigur dapi il 1. da fan. 2023 ([AS **2023** 259](https://fedlex.data.admin.ch/eli/oc/2023/259); [BBl **2018** 2827](https://fedlex.data.admin.ch/eli/fga/2018/1154)).
+[^art_179octies-2]: Abolì tras la cifra 2 da l’agiunta 1 da la LF dals 17 da zer. 2022, cun effect dapi il 1. da schan. 2024 ([AS **2023** 468](https://fedlex.data.admin.ch/eli/oc/2023/468); [BBl **2019** 6697](https://fedlex.data.admin.ch/eli/fga/2019/2368)).
 
 ##### Procuraziun nunautorisada da datas da persunas
 
@@ -3514,7 +3518,7 @@ Sch’il delinquent ha – per nausch caracter – chaschunà in grond donn, veg
 
 ##### Art. 235
 
-<sup>1.</sup> Tgi che tracta u fabritgescha pavel u meds da pavlar per animals da chasa intenziunadamain uschia, ch’els pericliteschan la sanadad dals animals, vegn chastià cun in chasti da detenziun da fin 3 onns u cun in chasti pecuniar.<br>
+<sup>1.</sup> Tgi che tracta u fabritgescha pavel u meds da pavlar per animals da chasa intenziunadamain uschia, ch’els pericliteschan la sanadad dals animals, vegn chastià cun in chasti da detenziun da fin 3 onns u cun in chasti pecuniar.
 
 Sch’il delinquent tracta u fabritgescha da professiun pavel che donnegia la sanadad, vegn el chastià cun in chasti da detenziun dad 1 mais fin 3 onns u cun in chasti pecuniar betg sut 30 taxas per di. En quests cas vegn publitgada la sentenzia penala.[^art_235-1]
 
@@ -3547,7 +3551,7 @@ Sch’il delinquent tracta u fabritgescha da professiun pavel che donnegia la sa
 
 Sch’il delinquent metta tras quai sapientivamain en privel il corp e la vita da blers umans, vegn el chastià cun in chasti da detenziun da fin 10 onns u cun in chasti pecuniar.[^art_237-1]
 
-<sup>2.</sup> Sch’il delinquent agescha per negligientscha, vegn el chastià cun in chasti da detenziun da fin 3 onns u cun in chasti pecuniar.**<br>**
+<sup>2.</sup> Sch’il delinquent agescha per negligientscha, vegn el chastià cun in chasti da detenziun da fin 3 onns u cun in chasti pecuniar.
 
 [^art_237-1]: Versiun tenor la cifra I 1 da la LF dals 17 da dec. 2021 davart l’armonisaziun dal rom penal, en vigur dapi il 1. da fan. 2023 ([AS **2023** 259](https://fedlex.data.admin.ch/eli/oc/2023/259); [BBl **2018** 2827](https://fedlex.data.admin.ch/eli/fga/2018/1154)).
 
@@ -4682,7 +4686,7 @@ vegn chastià cun in chasti da detenziun da fin 3 onns u cun in chasti pecuniar.
 
 <sup>1bis</sup> Medemamain vegn chastià tgi che sustira da la persecuziun penala averta a l’exteriur u da l’execuziun d’in chasti da detenziun u d’ina mesira tenor ils artitgels 59–61, 63 u 64 pronunziada a l’exteriur, ina persuna che vegn persequitada u ch’è vegnida sentenziada a l’exteriur d’in crim tenor l’artitgel 101.[^art_305-2]
 
-<sup>2</sup> Sch’il delinquent favurisescha ses confamigliars u in’autra persuna, cun la quala el ha ina relaziun persunala uschè stretga, che ses cumportament è perstgisabel, na vegn el betg chastià.[^art_305-3]**<br>**
+<sup>2</sup> Sch’il delinquent favurisescha ses confamigliars u in’autra persuna, cun la quala el ha ina relaziun persunala uschè stretga, che ses cumportament è perstgisabel, na vegn el betg chastià.[^art_305-3]
 
 [^art_305-1]: Versiun da la mesa frasa tenor la cifra II 2 da la LF dals 13 da dec. 2002, en vigur dapi il 1. da schan. 2007 ([AS **2006** 3459](https://fedlex.data.admin.ch/eli/oc/2006/549); BBl **1999** 1979).
 [^art_305-2]: Integrà tras la cifra I da la LF dals 9 d’oct. 1981 ([AS **1982** 1530](https://fedlex.data.admin.ch/eli/oc/1982/1530_1530_1530); [BBl **1980** I 1241](https://fedlex.data.admin.ch/eli/fga/1980/1_1241_1216_1032)). Versiun tenor la cifra II 2 da la LF dals 13 da dec. 2002, en vigur dapi il 1. da schan. 2007 ([AS **2006** 3459](https://fedlex.data.admin.ch/eli/oc/2006/549); BBl **1999** 1979).
@@ -4702,9 +4706,9 @@ Il cas è grev en spezial, cura ch’il delinquent:
 
 - a.[^art_305bis-8] agescha sco commember d’ina organisaziun criminala u terroristica (art. 260<sup>ter</sup>);
 - b. agescha sco commember d’ina banda ch’è s’unida cun l’intent da sa deditgar cuntinuadamain a la lavada da daners suspectus;
-- c. fa – tras lavada professiunala da daners suspectus – ina gronda svieuta u in gudogn considerabel.
+- c. fa – tras lavada professiunala da daners suspectus – ina gronda svieuta u in gudogn considerabel.<br>
 
-<sup>3.</sup> Il delinquent vegn er chastià, sch’il delict principal è vegnì commess a l’exteriur e sch’el è chastiabel er al lieu dal malfatg.[^art_305bis-9]**<br>**
+<sup>3.</sup> Il delinquent vegn er chastià, sch’il delict principal è vegnì commess a l’exteriur e sch’el è chastiabel er al lieu dal malfatg.[^art_305bis-9]
 
 [^art_305bis-1]: Integrà tras la cifra I da la LF dals 23 da mars 1990, en vigur dapi il 1. d’avust 1990 ([AS **1990** 1077](https://fedlex.data.admin.ch/eli/oc/1990/1077_1077_1077); [BBl **1989** II 1061](https://fedlex.data.admin.ch/eli/fga/1989/2_1061_961_837)).
 [^art_305bis-2]: Versiun tenor la cifra I 4 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il 1. da schan. 2016 ([AS **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [BBl **2014** 605](https://fedlex.data.admin.ch/eli/fga/2014/100)).

@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Swiss Criminal Code of 21 December 1937"
 short: "SCC"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20231206/en"
-version_date: "2023-12-06"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20240101/en"
+version_date: "2024-01-01"
 type: "Federal act"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 English is not an official language of the Swiss Confederation. This translation is provided for information purposes only and has no legal force.
 
-of 21 December 1937 (Status as of 6 December 2023)
+of 21 December 1937 (Status as of 1 January 2024)
 
 The Federal Assembly the Swiss Confederation,
 
@@ -1039,10 +1039,12 @@ a. the offender, by committing the offence, caused or intended to cause serious 
 
 <sup>1</sup> If an offender fulfils the requirements for an in-patient therapeutic measure in terms of Articles 59–61 before or during the execution of a custodial sentence or of indefinite incarceration in accordance with Article 64 paragraph 1, the court may order this measure retrospectively.[^art_65-1] The competent court is the court that imposed the sentence or ordered indefinite incarceration. The execution of any remainder of the sentence is deferred.
 
-<sup>2</sup> If during the execution of the custodial sentence, new information or evidence comes to light to the effect that the requirements for indefinite incarceration are fulfilled and already applied at the time of conviction although the court could not have had knowledge of this, the court may order indefinite incarceration retrospectively. Jurisdiction and procedure are determined by the rules that apply to re-opening a case.[^art_65-2]
+<sup>2</sup> If during the execution of the custodial sentence, new information or evidence comes to light to the effect that the requirements for indefinite incarceration are fulfilled and already applied at the time of conviction although the court could not have had knowledge of this, the court may order indefinite incarceration retrospectively. Jurisdiction and procedure are determined by the rules that apply to a review (Arts 410−415 Criminal Procedure Code[^art_65-2]).[^art_65-3][^art_65-4]
 
 [^art_65-1]: Amended by No I of the FA of 21 Dec. 2007 (Indefinite Incarceration of Extremely Dangerous Offenders), in force since 1 Aug. 2008 ([AS **2008** 2961](https://fedlex.data.admin.ch/eli/oc/2008/413)2964; [BBl **2006** 889](https://fedlex.data.admin.ch/eli/fga/2006/104)).
-[^art_65-2]: Inserted by No I of the FA of 24 March 2006 (Revision of the Law on Sanctions and the Register of Convictions), in force since 1 Jan. 2007 ([AS **2006** 3539](https://fedlex.data.admin.ch/eli/oc/2006/550)3544; [BBl **2005** 4689](https://fedlex.data.admin.ch/eli/fga/2005/735)).
+[^art_65-2]: [SR **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
+[^art_65-3]: Second sentence amended by Annex 1 No 4 of the FA of 17 June 2022, in force since 1 Jan. 2024 ([AS **2023** 468](https://fedlex.data.admin.ch/eli/oc/2023/468); [BBl **2019** 6697](https://fedlex.data.admin.ch/eli/fga/2019/2368)).
+[^art_65-4]: Inserted by No I of the FA of 24 March 2006 (Revision of the Law on Sanctions and the Register of Convictions), in force since 1 Jan. 2007 ([AS **2006** 3539](https://fedlex.data.admin.ch/eli/oc/2006/550)3544; [BBl **2005** 4689](https://fedlex.data.admin.ch/eli/fga/2005/735)).
 
 ###### Section Two: Other Measures
 
@@ -1366,7 +1368,9 @@ If the offender has used a motor vehicle in order to commit a felony or misdemea
 
 <sup>2</sup> The court may dismiss an equivalent claim in its entirety or in part if the claim is likely to be unrecoverable or if the claim would seriously hinder the rehabilitation of the person concerned.
 
-<sup>3</sup> The investigating authority may seize assets of the person concerned with a view to the enforcement of an equivalent claim. Such seizure does not accord the State preferential rights in the enforcement of the equivalent claim.
+<sup>3</sup> …[^art_71-1]
+
+[^art_71-1]: Repealed by Annex 1 No 4 of the FA of 17 June 2022, with effect from 1 Jan. 2024 ([AS **2023** 468](https://fedlex.data.admin.ch/eli/oc/2023/468); [BBl **2019** 6697](https://fedlex.data.admin.ch/eli/fga/2019/2368)).
 
 ###### Forfeiture of assets of a criminal or terrorist organisation
 
@@ -2752,7 +2756,9 @@ shall be liable to a custodial sentence not exceeding three years or to a moneta
 
 <sup>1</sup> Where the offence relates only to a minor asset value or where only a minor loss is incurred, the offender shall be liable on complaint to a fine.
 
-<sup>2</sup> This provision does not apply to aggravated theft (Art. 139 para. 2 and 3), robbery or extortion.
+<sup>2</sup> This provision does not apply to aggravated theft (Art. 139 para. 2[^art_172ter-1] and 3), robbery or extortion.
+
+[^art_172ter-1]: This number is now repealed.
 
 ### Title Three: Offences against Personal Honour and in Breach of Secrecy or Privacy[^title_three_offences_against_personal_ho-1]
 
@@ -2935,12 +2941,10 @@ Any person who uses a telecommunications installation in order to cause distress
 
 <sup>1</sup> Any person who, in the exercise of express statutory powers, orders or carries out the surveillance of the post or telecommunications of another or makes use of technical surveillance devices (Art. 179<sup>bis</sup> ff.) does not commit an offence provided that the approval of the appropriate court is obtained without delay.
 
-<sup>2</sup> The requirements for the surveillance of post or telecommunications and the procedure therefor is governed by the Federal Act of 18 March 2016[^art_179octies-2] on the Surveillance of Post and Telecommunications or by the Criminal Procedure Code[^art_179octies-3].[^art_179octies-4]
+<sup>2</sup> …[^art_179octies-2]
 
 [^art_179octies-1]: Inserted by No VII of the FA of 23 March 1979 on the Protection of Personal Privacy ([AS **1979** 1170](https://fedlex.data.admin.ch/eli/oc/1979/1170_1170_1170); [BBl **1976** I 529](https://fedlex.data.admin.ch/eli/fga/1976/1_529__)II 1569). Amended by Annex No 1 of the FA of 6 Oct. 2000 on the Surveillance of Post and Telecommunications, in force since 1 Jan. 2002 ([AS **2001** 3096](https://fedlex.data.admin.ch/eli/oc/2001/467); BBl **1998** 4241).
-[^art_179octies-2]: [SR **780.1**](https://fedlex.data.admin.ch/eli/cc/2018/31)
-[^art_179octies-3]: [SR **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
-[^art_179octies-4]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 ([AS **2023** 259](https://fedlex.data.admin.ch/eli/oc/2023/259); [BBl **2018** 2827](https://fedlex.data.admin.ch/eli/fga/2018/1154)).
+[^art_179octies-2]: Repealed by Annex 2 No 1 of the FA of 17 June 2022, with effect from 1 Jan. 2024 ([AS **2023** 468](https://fedlex.data.admin.ch/eli/oc/2023/468); [BBl **2019** 6697](https://fedlex.data.admin.ch/eli/fga/2019/2368)).
 
 ##### Obtaining personal data without authorisation
 
@@ -3550,8 +3554,6 @@ If the offender carries on a commercial operation to produce or treat animal fee
 <sup>3</sup> The products are forfeited. They may be rendered harmless or destroyed.
 
 [^art_236-1]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 ([AS **2023** 259](https://fedlex.data.admin.ch/eli/oc/2023/259); [BBl **2018** 2827](https://fedlex.data.admin.ch/eli/fga/2018/1154)).
-
-### Felonies and Misdemeanours against Public Traffic
 
 #### Disruption of public traffic
 
@@ -5682,7 +5684,7 @@ If an investigating authority establishes that pornographic articles (Art. 197 p
 
 [^art_364-1]: Repealed by Annex No 1 of the FA of 15 Dec. 2017 (Child Protection), with effect from 1 Jan. 2019 ([AS **2018** 2947](https://fedlex.data.admin.ch/eli/oc/2018/450); [BBl **2015** 3431](https://fedlex.data.admin.ch/eli/fga/2015/838)).
 
-### Title Six …
+### Title Six: …
 
 #### Art. 365–369[^art_365-1]
 
