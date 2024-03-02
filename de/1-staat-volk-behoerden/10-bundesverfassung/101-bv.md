@@ -3,8 +3,8 @@ sr: "101"
 title: "Bundesverfassung der Schweizerischen Eidgenossenschaft vom 18. April 1999"
 short: "BV"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20240101/de"
-version_date: "2024-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20240303/de"
+version_date: "2024-03-03"
 type: "Bundesbeschluss der dem obligatorschen Referendum untersteht"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,7 +13,7 @@ source_format: "xml"
 
 # Bundesverfassung der Schweizerischen Eidgenossenschaft
 
-vom 18. April 1999 (Stand am 1. Januar 2024)
+vom 18. April 1999 (Stand am 3. März 2024)
 
 **Präambel**
 
@@ -1221,14 +1221,14 @@ Die Gesetzgebung über Herstellung, Einfuhr, Reinigung und Verkauf gebrannter Wa
 
 <sup>4</sup> Er fördert in Zusammenarbeit mit den Kantonen die Selbstvorsorge namentlich durch Massnahmen der Steuer- und Eigentumspolitik.
 
-##### Art. 112 Alters‑, Hinterlassenen‑ und Invalidenversicherung
+##### Art. 112 Alters‑, Hinterlassenen‑ und Invalidenversicherung[^art_112-1]*
 
 <sup>1</sup> Der Bund erlässt Vorschriften über die Alters‑, Hinterlassenen- und Invalidenversicherung.
 
 <sup>2</sup> Er beachtet dabei folgende Grundsätze:
 
 - a. Die Versicherung ist obligatorisch.
-- a<sup>bis</sup>.[^art_112-1] Sie gewährt Geld- und Sachleistungen.
+- a<sup>bis</sup>.[^art_112-2] Sie gewährt Geld- und Sachleistungen.
 - b. Die Renten haben den Existenzbedarf angemessen zu decken.
 - c. Die Höchstrente beträgt maximal das Doppelte der Mindestrente.
 - d. Die Renten werden mindestens der Preisentwicklung angepasst.
@@ -1236,18 +1236,19 @@ Die Gesetzgebung über Herstellung, Einfuhr, Reinigung und Verkauf gebrannter Wa
 <sup>3</sup> Die Versicherung wird finanziert:
 
 - a. durch Beiträge der Versicherten, wobei die Arbeitgeberinnen und Arbeitgeber für ihre Arbeitnehmerinnen und Arbeitnehmer die Hälfte der Beiträge bezahlen;
-- b.[^art_112-2] durch Leistungen des Bundes.
+- b.[^art_112-3] durch Leistungen des Bundes.
 
-<sup>4</sup> Die Leistungen des Bundes betragen höchstens die Hälfte der Ausgaben.[^art_112-3]
+<sup>4</sup> Die Leistungen des Bundes betragen höchstens die Hälfte der Ausgaben.[^art_112-4]
 
 <sup>5</sup> Die Leistungen des Bundes werden in erster Linie aus dem Reinertrag der Tabaksteuer, der Steuer auf gebrannten Wassern und der Abgabe aus dem Betrieb von Spielbanken gedeckt.
 
-<sup>6</sup> …[^art_112-4]
+<sup>6</sup> …[^art_112-5]
 
-[^art_112-1]: Angenommen in der [Volksabstimmung vom 28. Nov. 2004](http://www.admin.ch/ch/d/pore/va/20041128/index.html), in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – [AS **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [BBl **2002** 2291](https://fedlex.data.admin.ch/eli/fga/2002/316); [**2003** 6591](https://fedlex.data.admin.ch/eli/fga/2003/1089); [**2005** 951](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^art_112-1]: <sup>*</sup> Mit Übergangsbestimmung.
 [^art_112-2]: Angenommen in der [Volksabstimmung vom 28. Nov. 2004](http://www.admin.ch/ch/d/pore/va/20041128/index.html), in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – [AS **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [BBl **2002** 2291](https://fedlex.data.admin.ch/eli/fga/2002/316); [**2003** 6591](https://fedlex.data.admin.ch/eli/fga/2003/1089); [**2005** 951](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 [^art_112-3]: Angenommen in der [Volksabstimmung vom 28. Nov. 2004](http://www.admin.ch/ch/d/pore/va/20041128/index.html), in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – [AS **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [BBl **2002** 2291](https://fedlex.data.admin.ch/eli/fga/2002/316); [**2003** 6591](https://fedlex.data.admin.ch/eli/fga/2003/1089); [**2005** 951](https://fedlex.data.admin.ch/eli/fga/2005/116)).
-[^art_112-4]: Aufgehoben in der [Volksabstimmung vom 28. Nov. 2004](http://www.admin.ch/ch/d/pore/va/20041128/index.html), mit Wirkung seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – [AS **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [BBl **2002** 2291](https://fedlex.data.admin.ch/eli/fga/2002/316); [**2003** 6591](https://fedlex.data.admin.ch/eli/fga/2003/1089); [**2005** 951](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^art_112-4]: Angenommen in der [Volksabstimmung vom 28. Nov. 2004](http://www.admin.ch/ch/d/pore/va/20041128/index.html), in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – [AS **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [BBl **2002** 2291](https://fedlex.data.admin.ch/eli/fga/2002/316); [**2003** 6591](https://fedlex.data.admin.ch/eli/fga/2003/1089); [**2005** 951](https://fedlex.data.admin.ch/eli/fga/2005/116)).
+[^art_112-5]: Aufgehoben in der [Volksabstimmung vom 28. Nov. 2004](http://www.admin.ch/ch/d/pore/va/20041128/index.html), mit Wirkung seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – [AS **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [BBl **2002** 2291](https://fedlex.data.admin.ch/eli/fga/2002/316); [**2003** 6591](https://fedlex.data.admin.ch/eli/fga/2003/1089); [**2005** 951](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
 ##### Art. 112*a*[^art_112a-1] Ergänzungsleistungen
 
@@ -2510,9 +2511,19 @@ Die Bundesversammlung verabschiedet die gesetzlichen Ausführungsbestimmungen in
 
 <sup>9</sup> Der Bund verwendet seinen Anteil am Rohertrag der Ergänzungssteuer, nach Abzug seiner durch die Ergänzungssteuer verursachten Mehrausgaben für den Finanz- und Lastenausgleich, zur zusätzlichen Förderung der Standortattraktivität der Schweiz.
 
-Datum des Inkrafttretens: 1. Januar 2000[^15_übergangsbestimmungen_zu_art_129a_bes-2]
+#### 16.[^16_übergangsbestimmung_zu_art_112_alters-1] Übergangsbestimmung zu Art. 112 (Alters-, Hinterlassenen- und Invalidenversicherung)
 
-[^15_übergangsbestimmungen_zu_art_129a_bes-2]: BB vom 28. Sept. 1999 ([AS **1999** 2555](https://fedlex.data.admin.ch/eli/oc/1999/403); [BBl **1999** 7922](https://fedlex.data.admin.ch/eli/fga/1999/1_7922_7145_6784))
+[^16_übergangsbestimmung_zu_art_112_alters-1]: Angenommen in der [Volksabstimmung vom 3. März 2024](http://www.admin.ch/ch/d/pore/va/20240303/index.html), in Kraft seit 3. März 2024 (BB vom 17. März 2023, BRB vom 7. Mai 2024 – [AS **2024** 197](https://fedlex.data.admin.ch/eli/oc/2024/197); [BBl **2021** 1505](https://fedlex.data.admin.ch/eli/fga/2021/1505); [**2022** 1485](https://fedlex.data.admin.ch/eli/fga/2022/1485); [**2023** 781](https://fedlex.data.admin.ch/eli/fga/2023/781); [**2024** 996](https://fedlex.data.admin.ch/eli/fga/2024/996)).
+
+<sup>1</sup> Bezügerinnen und Bezüger einer Altersrente haben Anspruch auf einen jährlichen Zuschlag in der Höhe eines Zwölftels ihrer jährlichen Rente.
+
+<sup>2</sup> Der Anspruch auf den jährlichen Zuschlag entsteht spätestens mit Beginn des zweiten Kalenderjahres, das der Annahme dieser Bestimmung durch Volk und Stände folgt.
+
+<sup>3</sup> Das Gesetz stellt sicher, dass der jährliche Zuschlag weder zu einer Reduktion der Ergänzungsleistungen noch zum Verlust des Anspruchs auf diese Leistungen führt.
+
+Datum des Inkrafttretens: 1. Januar 2000[^16_übergangsbestimmung_zu_art_112_alters-2]
+
+[^16_übergangsbestimmung_zu_art_112_alters-2]: BB vom 28. Sept. 1999 ([AS **1999** 2555](https://fedlex.data.admin.ch/eli/oc/1999/403); [BBl **1999** 7922](https://fedlex.data.admin.ch/eli/fga/1999/1_7922_7145_6784))
 
 ## Schlussbestimmungen des Bundesbeschlusses vom 18. Dezember 1998
 
@@ -2617,7 +2628,7 @@ Alpen Schutz vor Transitverkehr 84, 196
 
 **Alter** 8, 41
 
-**Alters-, Hinterlassenen- und Invaliden****vorsorge** 111
+**Alters-, Hinterlassenen- und Invaliden****vorsorge** 111, 197 Ziff. 16
 
 **Alters-, Hinterlassenen- und Invaliden****versicherung** 112–112*c*, 130
 
@@ -4340,7 +4351,7 @@ Referendum
 
 **Religionsgemeinschaften** 15, 72
 
-**Renten** 112, 196 Ziff. 10
+**Renten** 112, 196 Ziff. 10, 197 Ziff. 16
 
 **Reserven** in Gold 99
 
