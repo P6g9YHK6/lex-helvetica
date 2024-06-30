@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Codice penale svizzero del 21 dicembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20240101/it"
-version_date: "2024-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20240701/it"
+version_date: "2024-07-01"
 type: "Legge federale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -13,7 +13,7 @@ source_format: "xml"
 
 # Codice penale svizzero
 
-del 21 dicembre 1937 (Stato 1° gennaio 2024)
+del 21 dicembre 1937 (Stato 1° luglio 2024)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -80,7 +80,7 @@ Una pena o misura può essere inflitta soltanto per un fatto per cui la legge co
 
 <sup>1</sup> Il presente Codice si applica inoltre a chiunque si trova in Svizzera, non è estradato e ha commesso all’estero uno dei seguenti reati:
 
-- a.[^art_5-1] tratta di esseri umani (art. 182), coazione sessuale (art. 189), violenza carnale (art. 190), atti sessuali con persone incapaci di discernimento o inette a resistere (art. 191) o promovimento della prostituzione (art. 195), se la vittima è minore di diciotto anni;
+- a.[^art_5-1] tratta di esseri umani (art. 182), coazione sessuale (art. 189 cpv. 2 e 3), violenza carnale (art. 190 cpv. 2 e 3), atti sessuali con persone incapaci di discernimento o inette a resistere (art. 191) o promovimento della prostituzione (art. 195), se la vittima è minore di diciotto anni;
 - a<sup>bis</sup>.[^art_5-2] atti sessuali con persone dipendenti (art. 188) e atti sessuali con minorenni contro rimunerazione (art. 196);
 - b. atti sessuali con fanciulli (art. 187), se la vittima è minore di quattordici anni;
 - c.[^art_5-3] pornografia qualificata (art. 197 cpv. 3 e 4), se gli oggetti o le rappresentazioni vertono su atti sessuali con minorenni.
@@ -92,7 +92,7 @@ Una pena o misura può essere inflitta soltanto per un fatto per cui la legge co
 
 <sup>3</sup> Se, per il medesimo fatto, l’autore è stato condannato all’estero e vi ha scontato solo parzialmente la pena, il giudice computa la pena scontata all’estero in quella da pronunciare. Il giudice decide se una misura ordinata all’estero, ma all’estero solo parzialmente eseguita, debba essere continuata o computata nella pena inflitta in Svizzera.
 
-[^art_5-1]: Nuovo testo giusta l’art. 2 n. 1 del DF del 24 mar. 2006 che approva e traspone nel diritto svizzero il Prot. facoltativo del 25 mag. 2000 alla Conv. sui diritti del fanciullo concernente la vendita di fanciulli, la prostituzione infantile e la pedopornografia, in vigore dal 1° dic. 2006 ([RU **2006** 5437](https://fedlex.data.admin.ch/eli/oc/2006/823); [FF **2005** 2513](https://fedlex.data.admin.ch/eli/fga/2005/433)).
+[^art_5-1]: Nuovo testo giusta il n. I 1 della LF del 16 giu. 2023 sulla revisione del diritto penale in materia sessuale, in vigore dal 1° lug. 2024 ([RU **2024** 27](https://fedlex.data.admin.ch/eli/oc/2024/27); [FF **2018** 2345](https://fedlex.data.admin.ch/eli/fga/2018/1154); [**2022** 687](https://fedlex.data.admin.ch/eli/fga/2022/687), [1011](https://fedlex.data.admin.ch/eli/fga/2022/1011)).
 [^art_5-2]: Introdotta dall’all. n. 1 del DF del 27 set. 2013 (Convenzione di Lanzarote), in vigore dal 1° lug. 2014 ([RU **2014** 1159](https://fedlex.data.admin.ch/eli/oc/2014/248); [FF **2012** 6761](https://fedlex.data.admin.ch/eli/fga/2012/1181)).
 [^art_5-3]: Nuovo testo giusta l’all. n. 1 del DF del 27 set. 2013 (Convenzione di Lanzarote), in vigore dal 1° lug. 2014 ([RU **2014** 1159](https://fedlex.data.admin.ch/eli/oc/2014/248); [FF **2012** 6761](https://fedlex.data.admin.ch/eli/fga/2012/1181)).
 [^art_5-4]: [RS **0.101**](https://fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151)
@@ -432,7 +432,7 @@ Quando l’avente diritto presenta querela contro uno dei compartecipi al reato,
 
 [^art_34-1]: Nuovo testo giusta il n. I 1 della LF del 19 giu. 2015 (Modifica della disciplina delle sanzioni), in vigore dal 1° gen. 2018 ([RU **2016** 1249](https://fedlex.data.admin.ch/eli/oc/2016/249); [FF **2012** 4181](https://fedlex.data.admin.ch/eli/fga/2012/670)).
 [^art_34-2]: Nuovo testo giusta il n. I 1 della LF del 19 giu. 2015 (Modifica della disciplina delle sanzioni), in vigore dal 1° gen. 2018 ([RU **2016** 1249](https://fedlex.data.admin.ch/eli/oc/2016/249); [FF **2012** 4181](https://fedlex.data.admin.ch/eli/fga/2012/670)).
-[^art_34-3]: Nuovo testo del primo e del secondo per. giusta l’all. n. 5 della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_34-3]: Nuovo testo del secondo e del terzo per. giusta l’all. n. 5 della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 [^art_34-4]: Per. introdotto dall’all. n. 5 della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### Esazione
@@ -626,7 +626,7 @@ Il giudice computa nella pena il carcere preventivo scontato nell’ambito del p
 
 ###### Sezione 4: Dell’impunità nonché della sospensione e dell’abbandono del procedimento[^sezione_4_dell_impunità_nonché_della_sos-1]
 
-[^sezione_4_dell_impunità_nonché_della_sos-1]: Introdotto dal n. I 3 della LF del 14 dic. 2018 intesa a migliorare la protezione delle vittime di violenza, in vigore dal 1° lug. 2020 ([RU **2019** 2273](https://fedlex.data.admin.ch/eli/oc/2019/432); [FF **2017** 6267](https://fedlex.data.admin.ch/eli/fga/2017/2095)).
+[^sezione_4_dell_impunità_nonché_della_sos-1]: Nuovo testo giusta il n. I 3 della LF del 14 dic. 2018 intesa a migliorare la protezione delle vittime di violenza, in vigore dal 1° lug. 2020 ([RU **2019** 2273](https://fedlex.data.admin.ch/eli/oc/2019/432); [FF **2017** 6267](https://fedlex.data.admin.ch/eli/fga/2017/2095)).
 
 ###### 1. Motivi d’impunità.
 
@@ -696,7 +696,7 @@ Se l’autore è stato così duramente colpito dalle conseguenze dirette del suo
 
 [^art_55a-1]: Introdotto dal n. I della LF del 3 ott. 2003 (Perseguimento dei reati commessi tra coniugi o tra partner), in vigore dal 1° apr. 2004 ([RU **2004** 1403](https://fedlex.data.admin.ch/eli/oc/2004/176); [FF **2003** 1732](https://fedlex.data.admin.ch/eli/fga/2003/226), [1761](https://fedlex.data.admin.ch/eli/fga/2003/228)).
 [^art_55a-2]: Nuovo testo giusta il n. I 3 della LF del 14 dic. 2018 intesa a migliorare la protezione delle vittime di violenza, in vigore dal 1° lug. 2020 ([RU **2019** 2273](https://fedlex.data.admin.ch/eli/oc/2019/432); [FF **2017** 6267](https://fedlex.data.admin.ch/eli/fga/2017/2095)).
-[^art_55a-3]: Introdotto dal n. I della LF del 3 ott. 2003 (Perseguimento dei reati commessi tra coniugi o tra partner), in vigore dal 1° apr. 2004 ([RU **2004** 1403](https://fedlex.data.admin.ch/eli/oc/2004/176); [FF **2003** 1732](https://fedlex.data.admin.ch/eli/fga/2003/226), [1761](https://fedlex.data.admin.ch/eli/fga/2003/228)).
+[^art_55a-3]: Nuovo testo giusta il n. I della LF del 3 ott. 2003 (Perseguimento dei reati commessi tra coniugi o tra partner), in vigore dal 1° apr. 2004 ([RU **2004** 1403](https://fedlex.data.admin.ch/eli/oc/2004/176); [FF **2003** 1732](https://fedlex.data.admin.ch/eli/fga/2003/226), [1761](https://fedlex.data.admin.ch/eli/fga/2003/228)).
 [^art_55a-4]: Nuovo testo giusta il n. I 3 della LF del 14 dic. 2018 intesa a migliorare la protezione delle vittime di violenza, in vigore dal 1° lug. 2020 ([RU **2019** 2273](https://fedlex.data.admin.ch/eli/oc/2019/432); [FF **2017** 6267](https://fedlex.data.admin.ch/eli/fga/2017/2095)).
 [^art_55a-5]: Introdotto dal n. I 3 della LF del 14 dic. 2018 intesa a migliorare la protezione delle vittime di violenza, in vigore dal 1° lug. 2020 ([RU **2019** 2273](https://fedlex.data.admin.ch/eli/oc/2019/432); [FF **2017** 6267](https://fedlex.data.admin.ch/eli/fga/2017/2095)).
 [^art_55a-6]: Nuovo testo giusta il n. I 3 della LF del 14 dic. 2018 intesa a migliorare la protezione delle vittime di violenza, in vigore dal 1° lug. 2020 ([RU **2019** 2273](https://fedlex.data.admin.ch/eli/oc/2019/432); [FF **2017** 6267](https://fedlex.data.admin.ch/eli/fga/2017/2095)).
@@ -1071,7 +1071,7 @@ Se l’autore è stato così duramente colpito dalle conseguenze dirette del suo
 - e. truffa (art. 146 cpv. 1) a un’assicurazione sociale o all’aiuto sociale, ottenimento illecito di prestazioni di un’assicurazione sociale o dell’aiuto sociale (art. 148*a* cpv. 1);
 - f.[^art_66a-4] truffa (art. 146 cpv. 1), truffa in materia di prestazioni e di tasse (art. 14 cpv. 1–3 della legge federale del 22 marzo 1974[^art_66a-5] sul diritto penale amministrativo) o frode fiscale, appropriazione indebita d’imposte alla fonte o un altro reato nell’ambito dei tributi di diritto pubblico per il quale è comminata una pena detentiva massima di uno o più anni;
 - g. matrimonio forzato, unione domestica registrata forzata (art. 181*a*), tratta di esseri umani (art. 182), sequestro di persona e rapimento (art. 183), sequestro di persona e rapimento qualificati (art. 184), presa d’ostaggio (art. 185);
-- h.[^art_66a-6] atti sessuali con fanciulli (art. 187 n. 1), coazione sessuale (art. 189), violenza carnale (art. 190), atti sessuali con persone incapaci di discernimento o inette a resistere (art. 191), promovimento della prostituzione (art. 195), pornografia (art. 197 cpv. 4 secondo periodo);
+- h.[^art_66a-6] atti sessuali con fanciulli (art. 187 n. 1 e 1<sup>bis</sup>), atti sessuali con persone dipendenti (art. 188), coazione sessuale (art. 189 cpv. 2 e 3), violenza carnale (art. 190), atti sessuali con persone incapaci di discernimento o inette a resistere (art. 191), sfruttamento dello stato di bisogno o di dipendenza (art. 193), inganno circa il carattere sessuale di un atto (art. 193*a*), promovimento della prostituzione (art. 195), pornografia (art. 197 cpv. 4 secondo periodo);
 - i.[^art_66a-7] incendio intenzionale (art. 221 cpv. 1 e 2), esplosione intenzionale (art. 223 n. 1, primo comma), uso delittuoso di materie esplosive o gas velenosi (art. 224 cpv. 1), uso intenzionale senza fine delittuoso di materie esplosive o gas velenosi (art. 225 cpv. 1), fabbricazione, occultamento e trasporto di materie esplosive o gas velenosi (art. 226), pericolo dovuto all’energia nucleare, alla radioattività e a raggi ionizzanti (art. 226<sup>bis</sup>), atti preparatori punibili (art. 226<sup>ter</sup>), inondazione, franamento cagionati intenzionalmente (art. 227 n. 1, primo comma), danneggiamento intenzionale d’impianti elettrici, di opere idrauliche e di opere di premunizione (art. 228 n. 1, primo comma), violazione delle regole dell’arte edilizia (art. 229 cpv. 1), rimozione od omissione di apparecchi protettivi (art. 230 n. 1);
 - j.[^art_66a-8] pericoli causati intenzionalmente da organismi geneticamente modificati o patogeni (art. 230<sup>bis</sup> cpv. 1), propagazione di malattie dell’essere umano (art. 231), inquinamento intenzionale di acque potabili (art. 234 cpv. 1);
 - k.[^art_66a-9] perturbamento della circolazione pubblica (art. 237 n. 1);
@@ -1090,7 +1090,7 @@ Se l’autore è stato così duramente colpito dalle conseguenze dirette del suo
 [^art_66a-3]: Nuovo testo giusta il n. I 1 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 ([RU **2023** 259](https://fedlex.data.admin.ch/eli/oc/2023/259); [FF **2018** 2345](https://fedlex.data.admin.ch/eli/fga/2018/1154)).
 [^art_66a-4]: Nuovo testo giusta il n. I 1 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 ([RU **2023** 259](https://fedlex.data.admin.ch/eli/oc/2023/259); [FF **2018** 2345](https://fedlex.data.admin.ch/eli/fga/2018/1154)).
 [^art_66a-5]: [RS **313.0**](https://fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857)
-[^art_66a-6]: Correzione della CdR dell’AF del 28 nov. 2017, pubblicata il 12 dic. 2017, concerne soltanto il testo francese ([RU **2017** 7257](https://fedlex.data.admin.ch/eli/oc/2017/786)).
+[^art_66a-6]: Nuovo testo giusta il n. I 1 della LF del 16 giu. 2023 sulla revisione del diritto penale in materia sessuale, in vigore dal 1° lug. 2024 ([RU **2024** 27](https://fedlex.data.admin.ch/eli/oc/2024/27); [FF **2018** 2345](https://fedlex.data.admin.ch/eli/fga/2018/1154); [**2022** 687](https://fedlex.data.admin.ch/eli/fga/2022/687), [1011](https://fedlex.data.admin.ch/eli/fga/2022/1011)).
 [^art_66a-7]: Nuovo testo giusta il n. I 1 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 ([RU **2023** 259](https://fedlex.data.admin.ch/eli/oc/2023/259); [FF **2018** 2345](https://fedlex.data.admin.ch/eli/fga/2018/1154)).
 [^art_66a-8]: Nuovo testo giusta il n. I 1 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 ([RU **2023** 259](https://fedlex.data.admin.ch/eli/oc/2023/259); [FF **2018** 2345](https://fedlex.data.admin.ch/eli/fga/2018/1154)).
 [^art_66a-9]: Nuovo testo giusta il n. I 1 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 ([RU **2023** 259](https://fedlex.data.admin.ch/eli/oc/2023/259); [FF **2018** 2345](https://fedlex.data.admin.ch/eli/fga/2018/1154)).
@@ -1109,9 +1109,7 @@ Il giudice può espellere dal territorio svizzero per un tempo da tre a quindici
 
 [^art_66abis-1]: Introdotto dal n. I 1 della LF del 20 mar. 2015 (Attuazione dell’art. 121 cpv. 3–6 Cost. sull’espulsione di stranieri che commettono reati), in vigore dal 1° ott. 2016 ([RU **2016** 2329](https://fedlex.data.admin.ch/eli/oc/2016/380); [FF **2013** 5163](https://fedlex.data.admin.ch/eli/fga/2013/1078)).
 
-###### c. Disposizioni comuni.
-
-###### Recidiva
+###### c. Disposizioni comuni. Recidiva
 
 ###### Art. 66*b*[^art_66b-1]
 
@@ -1168,43 +1166,46 @@ Il giudice può espellere dal territorio svizzero per un tempo da tre a quindici
 
 - a. tratta di esseri umani (art. 182), se il reato è stato commesso a scopo di sfruttamento sessuale e la vittima è minorenne;
 - b. atti sessuali con fanciulli (art. 187), atti sessuali con persone dipendenti (art. 188) o atti sessuali con minorenni contro rimunerazione (art. 196);
-- c. coazione sessuale (art. 189), violenza carnale (art. 190), atti sessuali con persone incapaci di discernimento o inette a resistere (art. 191), atti sessuali con persone ricoverate, detenute od imputate (art. 192), sfruttamento dello stato di bisogno (art. 193), esibizionismo (art. 194), promovimento della prostituzione (art. 195) o molestie sessuali (art. 198), se la vittima è minorenne;
+- c.[^art_67-4] aggressione e coazione sessuali (art. 189), violenza carnale (art. 190), atti sessuali con persone incapaci di discernimento o inette a resistere (art. 191), sfruttamento dello stato di bisogno o di dipendenza (art. 193), inganno circa il carattere sessuale di un atto (art. 193*a*), esibizionismo (art. 194), promovimento della prostituzione (art. 195), condivisione indebita di contenuti sessuali non pubblici (art. 197*a*) o molestie sessuali (art. 198), se la vittima è minorenne;
   pornografia (art. 197):
   - 1. secondo l’articolo 197 capoverso 1 o 3,
-  - 2. secondo l’articolo 197 capoverso 4 o 5, se gli oggetti o le rappresentazioni vertono su atti sessuali con minorenni.[^art_67-4]
+  - 2. secondo l’articolo 197 capoverso 4 o 5, se gli oggetti o le rappresentazioni vertono su atti sessuali con minorenni.[^art_67-5]
 - d.
 
 <sup>4</sup> Se ad alcuno è stata inflitta una pena o una delle misure di cui agli articoli 59–61, 63 o 64 per aver commesso uno dei reati seguenti, il giudice gli interdice a vita l’esercizio di qualsiasi attività professionale o extraprofessionale organizzata implicante un contatto regolare con maggiorenni particolarmente vulnerabili nonché l’esercizio di qualsiasi attività professionale o extraprofessionale organizzata nel settore sanitario implicante un contatto diretto con i pazienti:
 
-  tratta di esseri umani (art. 182) a scopo di sfruttamento sessuale, coazione sessuale (art. 189), violenza carnale (art. 190), atti sessuali con persone incapaci di discernimento o inette a resistere (art. 191), atti sessuali con persone ricoverate, detenute od imputate (art. 192), sfruttamento dello stato di bisogno (art. 193), esibizionismo (art. 194), promovimento della prostituzione (art. 195) o molestie sessuali (art. 198), se la vittima è:
+  tratta di esseri umani (art. 182) a scopo di sfruttamento sessuale, aggressione e coazione sessuali (art. 189), violenza carnale (art. 190), atti sessuali con persone incapaci di discernimento o inette a resistere (art. 191), sfruttamento dello stato di bisogno o di dipendenza (art. 193), inganno circa il carattere sessuale di un atto (art. 193*a*), esibizionismo (art. 194), promovimento della prostituzione (art. 195), condivisione indebita di contenuti sessuali non pubblici (art. 197*a*) o molestie sessuali (art. 198), se la vittima è:
   - 1. un maggiorenne particolarmente vulnerabile,
   - 2. un maggiorenne non particolarmente vulnerabile, ma inetto a resistere, incapace di discernimento o non in grado di opporre resistenza a causa di una dipendenza fisica o psichica;
-- a.
+- a.[^art_67-6]
   pornografia (art. 197 cpv. 2 primo per., 4 o 5), se gli oggetti o le rappresentazioni vertono su:
   - 1. atti sessuali con maggiorenni particolarmente vulnerabili,
-  - 2. atti sessuali con maggiorenni non particolarmente vulnerabili, ma inetti a resistere, incapaci di discernimento o non in grado di opporre resistenza a causa di una dipendenza fisica o psichica.[^art_67-5]
+  - 2. atti sessuali con maggiorenni non particolarmente vulnerabili, ma inetti a resistere, incapaci di discernimento o non in grado di opporre resistenza a causa di una dipendenza fisica o psichica.[^art_67-7]
 - b.
 
 <sup>4bis</sup> Nei casi di esigua gravità, il giudice può, a titolo eccezionale, prescindere dalla pronuncia di un’interdizione di esercitare un’attività secondo il capoverso 3 o 4, se non appare necessaria per trattenere l’autore dal commettere nuovi reati analoghi a quelli che hanno determinato l’interdizione. Il giudice non può tuttavia prescindere dalla pronuncia di un’interdizione di esercitare un’attività:
 
-- a. in caso di tratta di esseri umani (art. 182), coazione sessuale (art. 189), violenza sessuale (art. 190), atti sessuali con persone incapaci di discernimento o inette a resistere (art. 191) o promovimento della prostituzione (art. 195); oppure
-- b. se l’autore è considerato pedofilo secondo i criteri di classificazione internazionalmente riconosciuti.[^art_67-6]
+- a.[^art_67-8] in caso di tratta di esseri umani (art. 182), coazione sessuale (art. 189 cpv. 2 e 3), violenza carnale (art. 190 cpv. 2 e 3), atti sessuali con persone incapaci di discernimento o inette a resistere (art. 191) o promovimento della prostituzione (art. 195); oppure
+- b. se l’autore è considerato pedofilo secondo i criteri di classificazione internazionalmente riconosciuti.[^art_67-9]
 
-<sup>5</sup> Se all’autore è inflitta nel medesimo procedimento una pena o misura per aver commesso più reati, il giudice stabilisce quale parte della pena o quale misura è inflitta per un reato passibile dellʼinterdizione di esercitare unʼattività. Tale parte della pena, la misura e il reato sono determinanti per stabilire se pronunciare un’interdizione di esercitare un’attività secondo il capoverso 1, 2, 2<sup>bis</sup>, 3 o 4. Le parti di pena inflitte per più reati passibili di interdizione sono addizionate. È possibile pronunciare più interdizioni di esercitare un’attività.[^art_67-7]
+<sup>5</sup> Se all’autore è inflitta nel medesimo procedimento una pena o misura per aver commesso più reati, il giudice stabilisce quale parte della pena o quale misura è inflitta per un reato passibile dellʼinterdizione di esercitare unʼattività. Tale parte della pena, la misura e il reato sono determinanti per stabilire se pronunciare un’interdizione di esercitare un’attività secondo il capoverso 1, 2, 2<sup>bis</sup>, 3 o 4. Le parti di pena inflitte per più reati passibili di interdizione sono addizionate. È possibile pronunciare più interdizioni di esercitare un’attività.[^art_67-10]
 
-<sup>6</sup> Il giudice può ordinare un’assistenza riabilitativa per la durata dell’interdizione.[^art_67-8]
+<sup>6</sup> Il giudice può ordinare un’assistenza riabilitativa per la durata dell’interdizione.[^art_67-11]
 
-<sup>7</sup> ...[^art_67-9]
+<sup>7</sup> ...[^art_67-12]
 
 [^art_67-1]: Nuovo testo giusta il n. I 1 della LF del 13 dic. 2013 sullʼinterdizione di esercitare unʼattività e sul divieto di avere contatti e di accedere ad aree determinate, in vigore dal 1° gen. 2015 ([RU **2014** 2055](https://fedlex.data.admin.ch/eli/oc/2014/355); [FF **2012** 7765](https://fedlex.data.admin.ch/eli/fga/2012/1575)).
 [^art_67-2]: Nuovo testo giusta il n. I 1 della LF del 19 giu. 2015 (Modifica della disciplina delle sanzioni), in vigore dal 1° gen. 2018 ([RU **2016** 1249](https://fedlex.data.admin.ch/eli/oc/2016/249); [FF **2012** 4181](https://fedlex.data.admin.ch/eli/fga/2012/670)).
 [^art_67-3]: Introdotto dal n. I 1 della LF del 16 mar. 2018 (Attuazione dell’art. 123*c* Cost), in vigore dal 1° gen. 2019 ([RU **2018** 3803](https://fedlex.data.admin.ch/eli/oc/2018/603); [FF **2016** 5509](https://fedlex.data.admin.ch/eli/fga/2016/1188)).
-[^art_67-4]: Nuovo testo giusta il n. I 1 della LF del 16 mar. 2018 (Attuazione dell’art. 123*c* Cost), in vigore dal 1° gen. 2019 ([RU **2018** 3803](https://fedlex.data.admin.ch/eli/oc/2018/603); [FF **2016** 5509](https://fedlex.data.admin.ch/eli/fga/2016/1188)).
+[^art_67-4]: Nuovo testo giusta il n. I 1 della LF del 16 giu. 2023 sulla revisione del diritto penale in materia sessuale, in vigore dal 1° lug. 2024 ([RU **2024** 27](https://fedlex.data.admin.ch/eli/oc/2024/27); [FF **2018** 2345](https://fedlex.data.admin.ch/eli/fga/2018/1154); [**2022** 687](https://fedlex.data.admin.ch/eli/fga/2022/687), [1011](https://fedlex.data.admin.ch/eli/fga/2022/1011)).
 [^art_67-5]: Nuovo testo giusta il n. I 1 della LF del 16 mar. 2018 (Attuazione dell’art. 123*c* Cost), in vigore dal 1° gen. 2019 ([RU **2018** 3803](https://fedlex.data.admin.ch/eli/oc/2018/603); [FF **2016** 5509](https://fedlex.data.admin.ch/eli/fga/2016/1188)).
-[^art_67-6]: Introdotto dal n. I 1 della LF del 16 mar. 2018 (Attuazione dell’art. 123*c* Cost), in vigore dal 1° gen. 2019 ([RU **2018** 3803](https://fedlex.data.admin.ch/eli/oc/2018/603); [FF **2016** 5509](https://fedlex.data.admin.ch/eli/fga/2016/1188)).
+[^art_67-6]: Nuovo testo giusta il n. I 1 della LF del 16 giu. 2023 sulla revisione del diritto penale in materia sessuale, in vigore dal 1° lug. 2024 ([RU **2024** 27](https://fedlex.data.admin.ch/eli/oc/2024/27); [FF **2018** 2345](https://fedlex.data.admin.ch/eli/fga/2018/1154); [**2022** 687](https://fedlex.data.admin.ch/eli/fga/2022/687), [1011](https://fedlex.data.admin.ch/eli/fga/2022/1011)).
 [^art_67-7]: Nuovo testo giusta il n. I 1 della LF del 16 mar. 2018 (Attuazione dell’art. 123*c* Cost), in vigore dal 1° gen. 2019 ([RU **2018** 3803](https://fedlex.data.admin.ch/eli/oc/2018/603); [FF **2016** 5509](https://fedlex.data.admin.ch/eli/fga/2016/1188)).
-[^art_67-8]: Nuovo testo giusta il n. I 1 della LF del 16 mar. 2018 (Attuazione dell’art. 123*c* Cost), in vigore dal 1° gen. 2019 ([RU **2018** 3803](https://fedlex.data.admin.ch/eli/oc/2018/603); [FF **2016** 5509](https://fedlex.data.admin.ch/eli/fga/2016/1188)).
-[^art_67-9]: Abrogato dal n. I 1 della LF del 16 mar. 2018 (Attuazione dell’art. 123*c* Cost), con effetto dal 1° gen. 2019 ([RU **2018** 3803](https://fedlex.data.admin.ch/eli/oc/2018/603); [FF **2016** 5509](https://fedlex.data.admin.ch/eli/fga/2016/1188)).
+[^art_67-8]: Nuovo testo giusta il n. I 1 della LF del 16 giu. 2023 sulla revisione del diritto penale in materia sessuale, in vigore dal 1° lug. 2024 ([RU **2024** 27](https://fedlex.data.admin.ch/eli/oc/2024/27); [FF **2018** 2345](https://fedlex.data.admin.ch/eli/fga/2018/1154); [**2022** 687](https://fedlex.data.admin.ch/eli/fga/2022/687), [1011](https://fedlex.data.admin.ch/eli/fga/2022/1011)).
+[^art_67-9]: Introdotto dal n. I 1 della LF del 16 mar. 2018 (Attuazione dell’art. 123*c* Cost), in vigore dal 1° gen. 2019 ([RU **2018** 3803](https://fedlex.data.admin.ch/eli/oc/2018/603); [FF **2016** 5509](https://fedlex.data.admin.ch/eli/fga/2016/1188)).
+[^art_67-10]: Nuovo testo giusta il n. I 1 della LF del 16 mar. 2018 (Attuazione dell’art. 123*c* Cost), in vigore dal 1° gen. 2019 ([RU **2018** 3803](https://fedlex.data.admin.ch/eli/oc/2018/603); [FF **2016** 5509](https://fedlex.data.admin.ch/eli/fga/2016/1188)).
+[^art_67-11]: Nuovo testo giusta il n. I 1 della LF del 16 mar. 2018 (Attuazione dell’art. 123*c* Cost), in vigore dal 1° gen. 2019 ([RU **2018** 3803](https://fedlex.data.admin.ch/eli/oc/2018/603); [FF **2016** 5509](https://fedlex.data.admin.ch/eli/fga/2016/1188)).
+[^art_67-12]: Abrogato dal n. I 1 della LF del 16 mar. 2018 (Attuazione dell’art. 123*c* Cost), con effetto dal 1° gen. 2019 ([RU **2018** 3803](https://fedlex.data.admin.ch/eli/oc/2018/603); [FF **2016** 5509](https://fedlex.data.admin.ch/eli/fga/2016/1188)).
 
 ###### Contenuto e portata
 
@@ -1474,7 +1475,8 @@ Di regola, il detenuto trascorre nel penitenziario il tempo di lavoro e di ripos
 
 - a. non vi è da attendersi che il condannato si dia alla fuga o commetta nuovi reati; e
 - b. il condannato svolge un lavoro, una formazione o un’occupazione regolari per almeno venti ore alla settimana.
-- <sup>2</sup> Il detenuto continua a svolgere il suo lavoro o la sua formazione od occupazione fuori del penitenziario, ma vi trascorre il tempo di riposo e il tempo libero.
+
+<sup>2</sup> Il detenuto continua a svolgere il suo lavoro o la sua formazione od occupazione fuori del penitenziario, ma vi trascorre il tempo di riposo e il tempo libero.
 
 <sup>3</sup> Anziché in un penitenziario, la semiprigionia può svolgersi in un reparto speciale di uno stabilimento adibito al carcere preventivo, purché il condannato sia debitamente assistito.
 
@@ -1508,7 +1510,8 @@ La segregazione cellulare, in forma di isolamento ininterrotto dagli altri deten
 - a. una pena detentiva non superiore a sei mesi;
 - b. una pena residua, risultante dal computo del carcere preventivo, non superiore a sei mesi; o
 - c. una pena pecuniaria o una multa.
-- <sup>2</sup> Le pene detentive sostitutive non possono essere eseguite in forma di lavoro di pubblica utilità.
+
+<sup>2</sup> Le pene detentive sostitutive non possono essere eseguite in forma di lavoro di pubblica utilità.
 
 <sup>3</sup> Il lavoro di pubblica utilità deve essere prestato a favore di istituzioni sociali, opere di interesse pubblico o persone bisognose. È prestato gratuitamente.
 
@@ -1748,7 +1751,11 @@ L’esecuzione di pene e misure può essere interrotta per gravi motivi.
 
 ###### Art. 94
 
-Le norme di condotta che il giudice o l’autorità preposta all’esecuzione delle pene può impartire al condannato per il periodo di prova concernono in particolare l’esercizio di una professione, la dimora, la guida di un veicolo a motore, la riparazione del danno nonché la cura medica e psicologica.
+<sup>1</sup> Le norme di condotta che il giudice o l’autorità preposta all’esecuzione delle pene può impartire al condannato per il periodo di prova concernono in particolare l’esercizio di una professione, la dimora, la guida di un veicolo a motore, la riparazione del danno nonché la cura medica e psicologica.
+
+<sup>2</sup> In caso di reati contro l*’*integrità sessuale, il condannato può essere obbligato a seguire un programma rieducativo.[^art_94-1]
+
+[^art_94-1]: Introdotto dal n. I 1 della LF del 16 giu. 2023 sulla revisione del diritto penale in materia sessuale, in vigore dal 1° lug. 2024 ([RU **2024** 27](https://fedlex.data.admin.ch/eli/oc/2024/27); [FF **2018** 2345](https://fedlex.data.admin.ch/eli/fga/2018/1154); [**2022** 687](https://fedlex.data.admin.ch/eli/fga/2022/687), [1011](https://fedlex.data.admin.ch/eli/fga/2022/1011)).
 
 ##### Disposizioni comuni
 
@@ -1791,14 +1798,14 @@ Per la durata del procedimento penale e dell’esecuzione della pena i Cantoni a
 - c. in 10 anni, se la pena massima comminata è una pena detentiva di tre anni;
 - d. in 7 anni, se la pena massima comminata è un’altra pena.[^art_97-1]
 
-<sup>2</sup> In caso di atti sessuali con fanciulli (art. 187) e persone dipendenti (art. 188), come pure di reati secondo gli articoli 111, 113, 122, 124, 182, 189–191, 195 e 197 capoverso 3 diretti contro persone minori di sedici anni, l’azione penale non si prescrive prima che la vittima abbia compiuto venticinque anni.[^art_97-2]
+<sup>2</sup> In caso di atti sessuali con fanciulli (art. 187), come pure di reati secondo gli articoli 111, 113, 122, 124, 182, 189–191, 193, 193*a*, 195 e 197 capoverso 3 diretti contro persone minori di sedici anni, l’azione penale non si prescrive prima che la vittima abbia compiuto i venticinque anni.[^art_97-2]
 
 <sup>3</sup> Se prima della scadenza del termine di prescrizione è stata pronunciata una sentenza di prima istanza, la prescrizione si estingue.
 
 <sup>4</sup> In caso di atti sessuali con fanciulli (art. 187) e minori dipendenti (art. 188), come pure di reati secondo gli articoli 111–113, 122, 182, 189–191 e 195 diretti contro persone minori di sedici anni, la prescrizione dell’azione penale è retta dai capoversi 1–3 se il reato è stato commesso prima dell’entrata in vigore della modifica del 5 ottobre 2001[^art_97-3] e il relativo termine di prescrizione non è ancora scaduto a tale data.[^art_97-4]
 
 [^art_97-1]: Nuovo testo giusta il n. I 1 della LF del 21 giu. 2013 (Prolungamento dei termini di prescrizione dell’azione penale), in vigore dal 1° gen. 2014 ([RU **2013** 4417](https://fedlex.data.admin.ch/eli/oc/2013/783); [FF **2012** 8119](https://fedlex.data.admin.ch/eli/fga/2012/1719)).
-[^art_97-2]: Nuovo testo giusta l’all. n. 1del DF del 27 set. 2013 (Convenzione di Lanzarote), in vigore dal 1° lug. 2014 ([RU **2014** 1159](https://fedlex.data.admin.ch/eli/oc/2014/248); [FF **2012** 6761](https://fedlex.data.admin.ch/eli/fga/2012/1181)).
+[^art_97-2]: Nuovo testo giusta il n. I 1 della LF del 16 giu. 2023 sulla revisione del diritto penale in materia sessuale, in vigore dal 1° lug. 2024 ([RU **2024** 27](https://fedlex.data.admin.ch/eli/oc/2024/27); [FF **2018** 2345](https://fedlex.data.admin.ch/eli/fga/2018/1154); [**2022** 687](https://fedlex.data.admin.ch/eli/fga/2022/687), [1011](https://fedlex.data.admin.ch/eli/fga/2022/1011)).
 [^art_97-3]: [[RU **2002** 2993](http://www.bk.admin.ch/ch/i/as/2002/2993.pdf)](https://fedlex.data.admin.ch/eli/oc/2002/430)
 [^art_97-4]: Nuovo testo giusta l’art. 2 n. 1 del DF del 24 mar. 2006 che approva e traspone nel diritto svizzero il Prot. facoltativo del 25 mag. 2000 alla Conv. sui diritti del fanciullo concernente la vendita di fanciulli, la prostituzione infantile e la pedopornografia, in vigore dal 1° dic. 2006 ([RU **2006** 5437](https://fedlex.data.admin.ch/eli/oc/2006/823); [FF **2005** 2513](https://fedlex.data.admin.ch/eli/fga/2005/433)).
 
@@ -1847,14 +1854,14 @@ La prescrizione decorre dal giorno in cui la sentenza acquista forza di cosa giu
 - b. i crimini contro l’umanità (art. 264*a* cpv. 1 e 2);
 - c. i crimini di guerra (art. 264*c* cpv. 1–3, 264*d* cpv. 1 e 2, 264*e* cpv. 1 e 2, 264*f*, 264*g* cpv. 1 e 2 e 264*h*);
 - d. i crimini che, come mezzi d’estorsione o coazione, mettono o minacciano di mettere in pericolo la vita e l’integrità fisica di molte persone, segnatamente con l’impiego di mezzi di distruzione di massa, lo scatenamento di una catastrofe o una presa d’ostaggio;[^art_101-1]
-- e.[^art_101-2] gli atti sessuali con fanciulli (art. 187 n. 1), la coazione sessuale (art. 189), la violenza carnale (art. 190), gli atti sessuali con persone incapaci di discernimento o inette a resistere (art. 191), gli atti sessuali con persone ricoverate, detenute od imputate (art. 192 cpv. 1) e lo sfruttamento dello stato di bisogno (art. 193 cpv. 1), se commessi su fanciulli minori di 12 anni.
+- e.[^art_101-2] gli atti sessuali con fanciulli (art. 187 n. 1 e 1<sup>bis</sup>), l’aggressione e la coazione sessuali (art. 189), la violenza carnale (art. 190), gli atti sessuali con persone incapaci di discernimento o inette a resistere (art. 191), lo sfruttamento dello stato di bisogno o di dipendenza (art. 193) e l’inganno circa il carattere sessuale di un atto (art. 193*a*), se commessi su fanciulli minori di dodici anni.
 
 <sup>2</sup> Il giudice può attenuare la pena nel caso in cui l’azione penale fosse caduta in prescrizione in applicazione degli articoli 97 e 98.
 
 <sup>3</sup> I capoversi 1 lettere a, c e d e 2 si applicano se il 1° gennaio 1983 l’azione penale o la pena non era ancora caduta in prescrizione secondo il diritto sino allora vigente. Il capoverso 1 lettera b si applica se al momento dell’entrata in vigore della modifica del 18 giugno 2010 della presente legge l’azione penale o la pena non era ancora caduta in prescrizione secondo il diritto sino allora vigente. Il capoverso 1 lettera e si applica se il 30 novembre 2008 l’azione penale o la pena non era ancora caduta in prescrizione secondo il diritto sino allora vigente.[^art_101-3][^art_101-4]
 
 [^art_101-1]: Nuovo testo giusta il n. I 1 della LF del 18 giu. 2010 sulla modifica di leggi federali per l’attuazione dello Statuto di Roma della Corte penale internazionale, in vigore dal 1° gen. 2011 ([RU **2010** 4963](https://fedlex.data.admin.ch/eli/oc/2010/704); [FF **2008** 3293](https://fedlex.data.admin.ch/eli/fga/2008/807)).
-[^art_101-2]: Introdotta dal n. I 1 della LF del 15 giu. 2012 (Imprescrittibilità dei reati sessuali o di pornografia commessi su fanciulli impuberi), in vigore dal 1° gen. 2013 ([RU **2012** 5951](https://fedlex.data.admin.ch/eli/oc/2012/696); [FF **2011** 5393](https://fedlex.data.admin.ch/eli/fga/2011/883)).
+[^art_101-2]: Introdotta dal n. I 1 della LF del 15 giu. 2012 (Imprescrittibilità dei reati sessuali o di pornografia commessi su fanciulli impuberi ([RU **2012** 5951](https://fedlex.data.admin.ch/eli/oc/2012/696); [FF **2011** 5393](https://fedlex.data.admin.ch/eli/fga/2011/883)). Nuovo testo giusta il n. I 1 della LF del 16 giu. 2023 sulla revisione del diritto penale in materia sessuale, in vigore dal 1° lug. 2024 ([RU **2024** 27](https://fedlex.data.admin.ch/eli/oc/2024/27); [FF **2018** 2345](https://fedlex.data.admin.ch/eli/fga/2018/1154); [**2022** 687](https://fedlex.data.admin.ch/eli/fga/2022/687), [1011](https://fedlex.data.admin.ch/eli/fga/2022/1011)).
 [^art_101-3]: Per. introdotto dal n. I 1 della LF del 15 giu. 2012 (Imprescrittibilità dei reati sessuali o di pornografia commessi su fanciulli impuberi), in vigore dal 1° gen. 2013 ([RU **2012** 5951](https://fedlex.data.admin.ch/eli/oc/2012/696); [FF **2011** 5393](https://fedlex.data.admin.ch/eli/fga/2011/883)).
 [^art_101-4]: Nuovo testo giusta il n. I 1 della LF del 18 giu. 2010 sulla modifica di leggi federali per l’attuazione dello Statuto di Roma della Corte penale internazionale, in vigore dal 1° gen. 2011 ([RU **2010** 4963](https://fedlex.data.admin.ch/eli/oc/2010/704); [FF **2008** 3293](https://fedlex.data.admin.ch/eli/fga/2008/807)).
 
@@ -2213,7 +2220,7 @@ Chiunque mette senza scrupoli in pericolo imminente la vita altrui, è punito co
 
 <sup>1</sup> Chiunque prende parte ad una rissa che ha per conseguenza la morte o la lesione di una persona, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
 
-<sup>2</sup> Non è punibile chi si limiti a respingere gli attacchi od a separare i contendenti.
+<sup>2</sup> Non è punibile chi si limiti a respingere gli attacchi od a separare i contendenti.**<br>**
 
 [^art_133-1]: Nuovo testo giusta il n. I della LF del 23 giu. 1989, in vigore dal 1° gen. 1990 ([RU **1989** 2449](https://fedlex.data.admin.ch/eli/oc/1989/2449_2449_2449); [FF **1985** II 901](https://fedlex.data.admin.ch/eli/fga/1985/2_1009_1021_901)).
 
@@ -2721,17 +2728,19 @@ il terzo che compie tali atti a vantaggio del debitore,
 
 [^art_171-1]: Abrogato dal n. I 1 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 ([RU **2023** 259](https://fedlex.data.admin.ch/eli/oc/2023/259); [FF **2018** 2345](https://fedlex.data.admin.ch/eli/fga/2018/1154)).
 
-#### 4. Disposizioni generali
-
-##### Art. 171<sup>bis </sup>[^art_171bis-1]
+###### Art. 171<sup>bis </sup>[^art_171bis-1]
 
 [^art_171bis-1]: Abrogato dal n. I 1 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 ([RU **2023** 259](https://fedlex.data.admin.ch/eli/oc/2023/259); [FF **2018** 2345](https://fedlex.data.admin.ch/eli/fga/2018/1154)).
 
-##### Art. 172[^art_172-1]
+#### 4. Disposizioni generali
+
+##### …
+
+###### Art. 172[^art_172-1]
 
 [^art_172-1]: Abrogato dal n. II 3 della LF del 13 dic. 2002, con effetto dal 1° gen. 2007 ([RU **2006** 3459](https://fedlex.data.admin.ch/eli/oc/2006/549); FF **1999** 1669).
 
-##### Art. 172<sup>bis </sup>[^art_172bis-1]
+###### Art. 172<sup>bis </sup>[^art_172bis-1]
 
 [^art_172bis-1]: Abrogato dal n. I della LF del 19 giu. 2015 (Modifica della disciplina delle sanzioni), con effetto 1° gen. 2018 ([RU **2016** 1249](https://fedlex.data.admin.ch/eli/oc/2016/249); [FF **2012** 4181](https://fedlex.data.admin.ch/eli/fga/2012/670)).
 
@@ -3032,7 +3041,7 @@ la salute della vittima è stata seriamente esposta a pericolo.
 
 <sup>3.</sup> In casi particolarmente gravi, segnatamente quando l’atto è diretto contro molte persone, il colpevole può essere punito con la pena detentiva a vita.
 
-4.[^art_185-2] Se il colpevole desiste dalla coazione e lascia libera la vittima, la pena può essere attenuata (art. 48*a*).
+<sup>4.</sup> Se il colpevole desiste dalla coazione e lascia libera la vittima, la pena può essere attenuata (art. 48*a*).[^art_185-2]
 
 <sup>5.</sup> È punibile anche chi commette il reato all’estero, se è arrestato in Svizzera e non è estradato. L’articolo 7 capoversi 4 e 5 è applicabile.[^art_185-3]
 
@@ -3063,11 +3072,11 @@ Chiunque, indebitamente e contro la volontà dell’avente diritto, s’introduc
 
 [^titolo_quinto_dei_reati_contro_l_integri-1]: Nuovo testo giusta il n. I del DAF del 21 giu. 1991, in vigore dal 1° ott. 1992 ([RU **1992** 1670](https://fedlex.data.admin.ch/eli/oc/1992/1670_1670_1670); [FF **1985** II 901](https://fedlex.data.admin.ch/eli/fga/1985/2_1009_1021_901)).
 
-#### 1. Esposizione a pericolo dello sviluppo di minorenni.
+#### 1. Atti sessuali con fanciulli[^1_atti_sessuali_con_fanciulli-1]
 
-##### Atti sessuali con fanciulli
+[^1_atti_sessuali_con_fanciulli-1]: Nuovo testo giusta il n. I 1 della LF del 16 giu. 2023 sulla revisione del diritto penale in materia sessuale, in vigore dal 1° lug. 2024 ([RU **2024** 27](https://fedlex.data.admin.ch/eli/oc/2024/27); [FF **2018** 2345](https://fedlex.data.admin.ch/eli/fga/2018/1154); [**2022** 687](https://fedlex.data.admin.ch/eli/fga/2022/687), [1011](https://fedlex.data.admin.ch/eli/fga/2022/1011)).
 
-###### Art. 187
+##### Art. 187
 
 <sup>1.</sup> Chiunque compie un atto sessuale con una persona minore di sedici anni,
 
@@ -3077,97 +3086,100 @@ coinvolge una tale persona in un atto sessuale,
 
 è punito con una pena detentiva sino a cinque anni o con una pena pecuniaria.
 
+1<sup>bis</sup>. Chiunque compie un atto sessuale con una persona minore di dodici anni o la induce a compiere un tale atto con un terzo o con un animale, è punito con una pena detentiva da uno a cinque anni.[^art_187-1]
+
 <sup>2.</sup> L’atto non è punibile se la differenza d’età tra le persone coinvolte non eccede i tre anni.
 
-<sup>3.</sup> Se il colpevole, al momento dellʼatto o del primo atto, non aveva ancora compiuto ventʼanni e sussistono circostanze particolari o se la vittima ha contratto con lui matrimonio o unʼunione domestica registrata, lʼautorità competente può prescindere dal procedimento penale, dal rinvio a giudizio o dalla punizione.[^art_187-1]
+<sup>3.</sup> Se il colpevole, al momento dell’atto o del primo atto, non aveva ancora compiuto i vent’anni e sussistono circostanze particolari, l’autorità competente può prescindere dal procedimento penale, dal rinvio a giudizio o dalla punizione.[^art_187-2]
 
 <sup>4.</sup> La pena è una pena detentiva sino a tre anni o una pena pecuniaria se il colpevole ha agito ritenendo erroneamente che la vittima avesse almeno sedici anni, benché usando la dovuta cautela gli fosse possibile evitare l’errore.
 
-5.[^art_187-2] ...
+<sup>5.</sup> ...[^art_187-3]
 
-6.[^art_187-3] ...
+<sup>6.</sup> ...[^art_187-4]
 
-[^art_187-1]: Nuovo testo giusta il n. I 1 della LF del 13 dic. 2013 sullʼinterdizione di esercitare unʼattività e sul divieto di avere contatti e di accedere ad aree determinate, in vigore dal 1° gen. 2015 ([RU **2014** 2055](https://fedlex.data.admin.ch/eli/oc/2014/355); [FF **2012** 7765](https://fedlex.data.admin.ch/eli/fga/2012/1575)).
-[^art_187-2]: Abrogato dal n. I della LF del 21 mar. 1997, con effetto dal 1° set. 1997 ([RU **1997** 1626](https://fedlex.data.admin.ch/eli/oc/1997/1626_1626_1626); [FF **1996** IV 1135](https://fedlex.data.admin.ch/eli/fga/1996/4_1318_1315_1135), 1139).
-[^art_187-3]: Introdotto dal n. I della LF del 21 mar. 1997 ([RU **1997** 1626](https://fedlex.data.admin.ch/eli/oc/1997/1626_1626_1626); [FF **1996** IV 1135](https://fedlex.data.admin.ch/eli/fga/1996/4_1318_1315_1135), 1139). Abrogato dal n. I della LF del 5 ott. 2001 (Prescrizione dell’azione penale in generale e in caso di reati sessuali commessi su fanciulli), con effetto dal 1° ott. 2002 ([RU **2002** 2993](https://fedlex.data.admin.ch/eli/oc/2002/430); [FF **2000** 2609](https://fedlex.data.admin.ch/eli/fga/2000/612)).
+[^art_187-1]: Introdotto dal n. I 1 della LF del 16 giu. 2023 sulla revisione del diritto penale in materia sessuale, in vigore dal 1° lug. 2024 ([RU **2024** 27](https://fedlex.data.admin.ch/eli/oc/2024/27); [FF **2018** 2345](https://fedlex.data.admin.ch/eli/fga/2018/1154); [**2022** 687](https://fedlex.data.admin.ch/eli/fga/2022/687), [1011](https://fedlex.data.admin.ch/eli/fga/2022/1011)).
+[^art_187-2]: Nuovo testo giusta il n. I 1 della LF del 16 giu. 2023 sulla revisione del diritto penale in materia sessuale, in vigore dal 1° lug. 2024 ([RU **2024** 27](https://fedlex.data.admin.ch/eli/oc/2024/27); [FF **2018** 2345](https://fedlex.data.admin.ch/eli/fga/2018/1154); [**2022** 687](https://fedlex.data.admin.ch/eli/fga/2022/687), [1011](https://fedlex.data.admin.ch/eli/fga/2022/1011)).
+[^art_187-3]: Abrogato dal n. I della LF del 21 mar. 1997, con effetto dal 1° set. 1997 ([RU **1997** 1626](https://fedlex.data.admin.ch/eli/oc/1997/1626_1626_1626); [FF **1996** IV 1135](https://fedlex.data.admin.ch/eli/fga/1996/4_1318_1315_1135), 1139).
+[^art_187-4]: Introdotto dal n. I della LF del 21 mar. 1997 ([RU **1997** 1626](https://fedlex.data.admin.ch/eli/oc/1997/1626_1626_1626); [FF **1996** IV 1135](https://fedlex.data.admin.ch/eli/fga/1996/4_1318_1315_1135), 1139). Abrogato dal n. I della LF del 5 ott. 2001 (Prescrizione dell’azione penale in generale e in caso di reati sessuali commessi su fanciulli), con effetto dal 1° ott. 2002 ([RU **2002** 2993](https://fedlex.data.admin.ch/eli/oc/2002/430); [FF **2000** 2609](https://fedlex.data.admin.ch/eli/fga/2000/612)).
+
+#### 2. Offese alla libertà e all’integrità sessuali
 
 ##### Atti sessuali con persone dipendenti
 
-###### Art. 188
+###### Art. 188[^art_188-1]
 
-<sup>1.</sup> Chiunque, profittando di rapporti di educazione, di fiducia, di lavoro o comunque di dipendenza, compie un atto sessuale con un minorenne di età superiore ai sedici anni,
+Chiunque, profittando di rapporti di educazione, di fiducia, di lavoro o comunque di dipendenza, compie un atto sessuale con un minorenne di almeno sedici anni di età,
 
 chiunque induce una tale persona ad un atto sessuale, profittando della dipendenza in cui essa si trova,
 
-è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
+è punito con una pena detentiva sino a cinque anni o con una pena pecuniaria.
 
-<sup>2.</sup> Se la vittima ha contratto successivamente matrimonio o un’unione domestica registrata con il colpevole, l’autorità competente può prescindere dal procedimento penale, dal rinvio a giudizio o dalla punizione.[^art_188-1]
+[^art_188-1]: Nuovo testo giusta il n. I 1 della LF del 16 giu. 2023 sulla revisione del diritto penale in materia sessuale, in vigore dal 1° lug. 2024 ([RU **2024** 27](https://fedlex.data.admin.ch/eli/oc/2024/27); [FF **2018** 2345](https://fedlex.data.admin.ch/eli/fga/2018/1154); [**2022** 687](https://fedlex.data.admin.ch/eli/fga/2022/687), [1011](https://fedlex.data.admin.ch/eli/fga/2022/1011)).
 
-[^art_188-1]: Nuovo testo giusta l’all. n. 18 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 ([RU **2005** 5685](https://fedlex.data.admin.ch/eli/oc/2005/782); [FF **2003** 1165](https://fedlex.data.admin.ch/eli/fga/2003/194)).
+##### Aggressione e coazione sessuali
 
-#### 2. Offese alla libertà ed all’onore sessuali.
+###### Art. 189[^art_189-1]
 
-##### Coazione sessuale
+<sup>1</sup> Chiunque, contro la volontà di una persona, le fa compiere o subire un atto sessuale, o a tale scopo sfrutta lo stato di choc di una persona, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
 
-###### Art. 189
+<sup>2</sup> Chiunque costringe una persona a compiere o subire un atto sessuale, segnatamente usando minaccia o violenza, esercitando pressioni psicologiche su di lei o rendendola inetta a resistere, è punito con una pena detentiva sino a dieci anni o con una pena pecuniaria.
 
-<sup>1</sup> Chiunque costringe una persona a subire un atto analogo alla congiunzione carnale o un altro atto sessuale, segnatamente usando minaccia o violenza, esercitando pressioni psicologiche su di lei o rendendola inetta a resistere, è punito con una pena detentiva sino a dieci anni o con una pena pecuniaria.
+<sup>3</sup> Se il colpevole secondo il capoverso 2 ha agito con crudeltà oppure se ha fatto uso di un’arma pericolosa o di un altro oggetto pericoloso, la pena è una pena detentiva non inferiore a un anno.
 
-<sup>2</sup> ...[^art_189-1]
-
-<sup>3</sup> Se il colpevole ha agito con crudeltà, segnatamente se ha fatto uso di un’arma pericolosa o di un altro oggetto pericoloso, la pena è una pena detentiva non inferiore a tre anni.[^art_189-2]
-
-[^art_189-1]: Abrogato dal n. I della LF del 3 ott. 2003 (Perseguimento dei reati commessi tra coniugi o tra partner), con effetto dal 1° apr. 2004 ([RU **2004** 1403](https://fedlex.data.admin.ch/eli/oc/2004/176); [FF **2003** 1732](https://fedlex.data.admin.ch/eli/fga/2003/226), [1761](https://fedlex.data.admin.ch/eli/fga/2003/228)).
-[^art_189-2]: Nuovo testo giusta il n. I della LF del 3 ott. 2003 (Perseguimento dei reati commessi tra coniugi o tra partner), in vigore dal 1° apr. 2004 ([RU **2004** 1403](https://fedlex.data.admin.ch/eli/oc/2004/176); [FF **2003** 1732](https://fedlex.data.admin.ch/eli/fga/2003/226), [1761](https://fedlex.data.admin.ch/eli/fga/2003/228)).
+[^art_189-1]: Nuovo testo giusta il n. I 1 della LF del 16 giu. 2023 sulla revisione del diritto penale in materia sessuale, in vigore dal 1° lug. 2024 ([RU **2024** 27](https://fedlex.data.admin.ch/eli/oc/2024/27); [FF **2018** 2345](https://fedlex.data.admin.ch/eli/fga/2018/1154); [**2022** 687](https://fedlex.data.admin.ch/eli/fga/2022/687), [1011](https://fedlex.data.admin.ch/eli/fga/2022/1011)).
 
 ##### Violenza carnale
 
-###### Art. 190
+###### Art. 190[^art_190-1]
 
-<sup>1</sup> Chiunque costringe una persona di sesso femminile a subire la congiunzione carnale, segnatamente usando minaccia o violenza, esercitando pressioni psicologiche su di lei o rendendola inetta a resistere, è punito con una pena detentiva da uno a dieci anni.
+<sup>1</sup> Chiunque, contro la volontà di una persona, le fa compiere o subire la congiunzione carnale o un atto analogo che implica una penetrazione corporale, o a tale scopo sfrutta lo stato di choc di una persona, è punito con una pena detentiva sino a cinque anni.
 
-<sup>2</sup> ...[^art_190-1]
+<sup>2</sup> Chiunque costringe una persona a compiere o subire la congiunzione carnale o un atto analogo che implica una penetrazione corporale, segnatamente usando minaccia o violenza, esercitando pressioni psicologiche su di lei o rendendola inetta a resistere, è punito con una pena detentiva da uno a dieci anni.
 
-<sup>3</sup> Se il colpevole ha agito con crudeltà, segnatamente se ha fatto uso di un’arma pericolosa o di un altro oggetto pericoloso, la pena è una pena detentiva non inferiore a tre anni.[^art_190-2]
+<sup>3</sup> Se il colpevole secondo il capoverso 2 ha agito con crudeltà oppure se ha fatto uso di un’arma pericolosa o di un altro oggetto pericoloso, la pena è una pena detentiva non inferiore a tre anni.
 
-[^art_190-1]: Abrogato dal n. I della LF del 3 ott. 2003 (Perseguimento dei reati commessi tra coniugi o tra partner), con effetto dal 1° apr. 2004 ([RU **2004** 1403](https://fedlex.data.admin.ch/eli/oc/2004/176); [FF **2003** 1732](https://fedlex.data.admin.ch/eli/fga/2003/226), [1761](https://fedlex.data.admin.ch/eli/fga/2003/228)).
-[^art_190-2]: Nuovo testo giusta il n. I della LF del 3 ott. 2003 (Perseguimento dei reati commessi tra coniugi o tra partner), in vigore dal 1° apr. 2004 ([RU **2004** 1403](https://fedlex.data.admin.ch/eli/oc/2004/176); [FF **2003** 1732](https://fedlex.data.admin.ch/eli/fga/2003/226), [1761](https://fedlex.data.admin.ch/eli/fga/2003/228)).
+[^art_190-1]: Nuovo testo giusta il n. I 1 della LF del 16 giu. 2023 sulla revisione del diritto penale in materia sessuale, in vigore dal 1° lug. 2024 ([RU **2024** 27](https://fedlex.data.admin.ch/eli/oc/2024/27); [FF **2018** 2345](https://fedlex.data.admin.ch/eli/fga/2018/1154); [**2022** 687](https://fedlex.data.admin.ch/eli/fga/2022/687), [1011](https://fedlex.data.admin.ch/eli/fga/2022/1011)).
 
 ##### Atti sessuali con persone incapaci di discernimento o inette a resistere
 
-###### Art. 191
+###### Art. 191[^art_191-1]
 
-Chiunque, conoscendone e sfruttandone lo stato, si congiunge carnalmente o compie un atto analogo alla congiunzione carnale o un altro atto sessuale con una persona incapace di discernimento od inetta a resistere, è punito con una pena detentiva sino a dieci anni o con una pena pecuniaria.
+Chiunque profitta del fatto che una persona è incapace di discernimento o inetta a resistere per farle compiere o subire la congiunzione carnale, un atto analogo o un altro atto sessuale, è punito con una pena detentiva sino a dieci anni o con una pena pecuniaria.
 
-##### Atti sessuali con persone ricoverate, detenute od imputate
+[^art_191-1]: Nuovo testo giusta il n. I 1 della LF del 16 giu. 2023 sulla revisione del diritto penale in materia sessuale, in vigore dal 1° lug. 2024 ([RU **2024** 27](https://fedlex.data.admin.ch/eli/oc/2024/27); [FF **2018** 2345](https://fedlex.data.admin.ch/eli/fga/2018/1154); [**2022** 687](https://fedlex.data.admin.ch/eli/fga/2022/687), [1011](https://fedlex.data.admin.ch/eli/fga/2022/1011)).
 
-###### Art. 192
+###### Art. 192[^art_192-1]
 
-<sup>1</sup> Chiunque, profittando di un rapporto di dipendenza, induce una persona ricoverata o collocata in uno stabilimento, detenuta, incarcerata o imputata, a commettere o a subire un atto sessuale, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
+[^art_192-1]: Abrogato dal n. I 1 della LF del 16 giu. 2023 sulla revisione del diritto penale in materia sessuale, con effetto dal 1° lug. 2024 ([RU **2024** 27](https://fedlex.data.admin.ch/eli/oc/2024/27); [FF **2018** 2345](https://fedlex.data.admin.ch/eli/fga/2018/1154); [**2022** 687](https://fedlex.data.admin.ch/eli/fga/2022/687), [1011](https://fedlex.data.admin.ch/eli/fga/2022/1011)).
 
-<sup>2</sup> Se la vittima ha contratto matrimonio o un’unione domestica registrata con il colpevole, l’autorità competente può prescindere dal procedimento penale, dal rinvio a giudizio o dalla punizione.[^art_192-1]
+##### Sfruttamento dello stato di bisogno o di dipendenza
 
-[^art_192-1]: Nuovo testo giusta l’all. n. 18 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 ([RU **2005** 5685](https://fedlex.data.admin.ch/eli/oc/2005/782); [FF **2003** 1165](https://fedlex.data.admin.ch/eli/fga/2003/194)).
+###### Art. 193[^art_193-1]
 
-##### Sfruttamento dello stato di bisogno
+Chiunque, sfruttandone lo stato di bisogno o profittando di rapporti di lavoro o comunque di dipendenza, determina una persona a compiere o a subire un atto sessuale, è punito con una pena detentiva sino a cinque anni o con una pena pecuniaria.
 
-###### Art. 193
+[^art_193-1]: Nuovo testo giusta il n. I 1 della LF del 16 giu. 2023 sulla revisione del diritto penale in materia sessuale, in vigore dal 1° lug. 2024 ([RU **2024** 27](https://fedlex.data.admin.ch/eli/oc/2024/27); [FF **2018** 2345](https://fedlex.data.admin.ch/eli/fga/2018/1154); [**2022** 687](https://fedlex.data.admin.ch/eli/fga/2022/687), [1011](https://fedlex.data.admin.ch/eli/fga/2022/1011)).
 
-<sup>1</sup> Chiunque, sfruttandone lo stato di bisogno o profittando di rapporti di lavoro o comunque di dipendenza, determina una persona a compiere o a subire un atto sessuale, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
+##### Inganno circa il carattere sessuale di un atto
 
-<sup>2</sup> Se la vittima ha contratto matrimonio o un’unione domestica registrata con il colpevole, l’autorità competente può prescindere dal procedimento penale, dal rinvio a giudizio o dalla punizione.[^art_193-1]
+###### Art. 193*a*[^art_193a-1]
 
-[^art_193-1]: Nuovo testo giusta l’all. n. 18 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 ([RU **2005** 5685](https://fedlex.data.admin.ch/eli/oc/2005/782); [FF **2003** 1165](https://fedlex.data.admin.ch/eli/fga/2003/194)).
+Chiunque nell’esercizio di un’attività professionale o extraprofessionale organizzata nel settore sanitario fa compiere o subire ad una persona un atto sessuale ingannandola circa il carattere dell’atto o sfruttandone l’errore relativo al carattere dell’atto, è punito con una pena detentiva sino a cinque anni o con una pena pecuniaria.
+
+[^art_193a-1]: Introdotto dal n. I 1 della LF del 16 giu. 2023 sulla revisione del diritto penale in materia sessuale, in vigore dal 1° lug. 2024 ([RU **2024** 27](https://fedlex.data.admin.ch/eli/oc/2024/27); [FF **2018** 2345](https://fedlex.data.admin.ch/eli/fga/2018/1154); [**2022** 687](https://fedlex.data.admin.ch/eli/fga/2022/687), [1011](https://fedlex.data.admin.ch/eli/fga/2022/1011)).
 
 ##### Esibizionismo
 
-###### Art. 194
+###### Art. 194[^art_194-1]
 
-<sup>1</sup> Chiunque compie un atto esibizionistico è punito, a querela di parte, con una pena pecuniaria.[^art_194-1]
+<sup>1</sup> Chiunque compie un atto esibizionistico è punito, a querela di parte, con la multa.
 
-<sup>2</sup> Se il colpevole si sottopone a trattamento medico, il procedimento penale può essere sospeso. Esso sarà ripreso se il colpevole si sarà sottratto al trattamento.
+<sup>2</sup> Nei casi gravi la pena è una pena pecuniaria. Il reato è punito a querela di parte.
 
-[^art_194-1]: Nuovo testo di parte del per. giusta il n. II 1 della LF del 19 giu. 2015 (Modifica della disciplina delle sanzioni), in vigore dal 1° gen. 2018 ([RU **2016** 1249](https://fedlex.data.admin.ch/eli/oc/2016/249); [FF **2012** 4181](https://fedlex.data.admin.ch/eli/fga/2012/670)).
+<sup>3</sup> Se l’imputato si sottopone a trattamento medico su ordine dell’autorità competente, il procedimento è abbandonato.
+
+[^art_194-1]: Nuovo testo giusta il n. I 1 della LF del 16 giu. 2023 sulla revisione del diritto penale in materia sessuale, in vigore dal 1° lug. 2024 ([RU **2024** 27](https://fedlex.data.admin.ch/eli/oc/2024/27); [FF **2018** 2345](https://fedlex.data.admin.ch/eli/fga/2018/1154); [**2022** 687](https://fedlex.data.admin.ch/eli/fga/2022/687), [1011](https://fedlex.data.admin.ch/eli/fga/2022/1011)).
 
 #### 3. Sfruttamento di atti sessuali.
 
@@ -3202,31 +3214,68 @@ Chiunque, in cambio di una rimunerazione o di una promessa di rimunerazione, com
 
 <sup>3</sup> Chiunque recluta un minorenne per farlo partecipare a una rappresentazione pornografica o lo induce a partecipare a una tale rappresentazione, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
 
-<sup>4</sup> Chiunque fabbrica, importa, tiene in deposito, mette in circolazione, propaganda, espone, offre, mostra, lascia o rende accessibili, acquista, si procura per via elettronica o in altro modo o possiede oggetti o rappresentazioni a tenore del capoverso 1, vertenti su atti sessuali con animali o atti violenti tra adulti o atti sessuali fittizi con minorenni, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria. Se gli oggetti o le rappresentazioni vertono su atti sessuali reali con minorenni, la pena è una pena detentiva sino a cinque anni o una pena pecuniaria.
+<sup>4</sup> Chiunque fabbrica, importa, tiene in deposito, mette in circolazione, propaganda, espone, offre, mostra, lascia o rende accessibili, acquista, si procura per via elettronica o in altro modo o possiede oggetti o rappresentazioni a tenore del capoverso 1, vertenti su atti sessuali con animali o atti sessuali fittizi con minorenni, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
 
-<sup>5</sup> Chiunque consuma o fabbrica per il proprio consumo, importa, tiene in deposito, acquista, si procura per via elettronica o in altro modo o possiede oggetti o rappresentazioni a tenore del capoverso 1, vertenti su atti sessuali con animali, atti violenti tra adulti o atti sessuali fittizi con minorenni, è punito con una pena detentiva sino a un anno o con una pena pecuniaria. Se gli oggetti o le rappresentazioni vertono su atti sessuali reali con minorenni, la pena è una pena detentiva sino a tre anni o una pena pecuniaria.
+Se gli oggetti o le rappresentazioni vertono su atti sessuali reali con minorenni, la pena è una pena detentiva sino a cinque anni o una pena pecuniaria.[^art_197-2]
+
+<sup>5</sup> Chiunque consuma o fabbrica per il proprio consumo, importa, tiene in deposito, acquista, si procura per via elettronica o in altro modo o possiede oggetti o rappresentazioni a tenore del capoverso 1, vertenti su atti sessuali con animali o atti sessuali fittizi con minorenni, è punito con una pena detentiva sino a un anno o con una pena pecuniaria.
+
+Se gli oggetti o le rappresentazioni vertono su atti sessuali reali con minorenni, la pena è una pena detentiva sino a tre anni o una pena pecuniaria.[^art_197-3]
 
 <sup>6</sup> Nel caso di reati a tenore dei capoversi 4 e 5 gli oggetti sono confiscati.
 
-<sup>7</sup> Se l’autore ha agito per fine di lucro, la pena detentiva è cumulata con una pena pecuniaria.
+<sup>7</sup> ...[^art_197-4]
 
-<sup>8</sup> Sono esenti da pena i minorenni di età superiore ai sedici anni che fabbricano, possiedono o consumano, con il loro consenso, oggetti o rappresentazioni a tenore del capoverso 1 che li raffigurano.
+<sup>8</sup> Chiunque fabbrica, possiede, consuma oggetti o rappresentazioni a tenore del capoverso 1 raffiguranti un minorenne o li rende accessibili al minorenne raffigurato, è esente da pena se:
+
+- a. il minorenne vi ha acconsentito;
+- b. la persona che fabbrica oggetti o rappresentazioni non dà o promette alcuna rimunerazione; e
+- c. la differenza d’età tra le persone coinvolte non eccede i tre anni.[^art_197-5]
+
+<sup>8bis</sup> Sono esenti da pena i minorenni che fabbricano, possiedono o consumano oggetti o rappresentazioni a tenore del capoverso 1 che li raffigurano o rendono accessibili tali oggetti o rappresentazioni ad un’altra persona con il suo consenso.
+
+La persona che possiede e consuma gli oggetti o le rappresentazioni che le sono resi accessibili è esente da pena se:
+
+- a. non dà o promette alcuna rimunerazione;
+- b. le persone coinvolte si conoscono personalmente; e
+- c. le persone coinvolte sono maggiorenni o, nel caso in cui almeno una persona sia minorenne, la differenza d’età non eccede i tre anni.[^art_197-6]
 
 <sup>9</sup> Gli oggetti o rappresentazioni a tenore dei capoversi 1–5 non sono considerati pornografici se hanno un valore culturale o scientifico degno di protezione.
 
 [^art_197-1]: Nuovo testo giusta l’all. n. 1 del DF del 27 set. 2013 (Convenzione di Lanzarote), in vigore dal 1° lug. 2014 ([RU **2014** 1159](https://fedlex.data.admin.ch/eli/oc/2014/248); [FF **2012** 6761](https://fedlex.data.admin.ch/eli/fga/2012/1181)).
+[^art_197-2]: Nuovo testo giusta il n. I 1 della LF del 16 giu. 2023 sulla revisione del diritto penale in materia sessuale, in vigore dal 1° lug. 2024 ([RU **2024** 27](https://fedlex.data.admin.ch/eli/oc/2024/27); [FF **2018** 2345](https://fedlex.data.admin.ch/eli/fga/2018/1154); [**2022** 687](https://fedlex.data.admin.ch/eli/fga/2022/687), [1011](https://fedlex.data.admin.ch/eli/fga/2022/1011)).
+[^art_197-3]: Nuovo testo giusta il n. I 1 della LF del 16 giu. 2023 sulla revisione del diritto penale in materia sessuale, in vigore dal 1° lug. 2024 ([RU **2024** 27](https://fedlex.data.admin.ch/eli/oc/2024/27); [FF **2018** 2345](https://fedlex.data.admin.ch/eli/fga/2018/1154); [**2022** 687](https://fedlex.data.admin.ch/eli/fga/2022/687), [1011](https://fedlex.data.admin.ch/eli/fga/2022/1011)).
+[^art_197-4]: Abrogato dal n. I 1 della LF del 16 giu. 2023 sulla revisione del diritto penale in materia sessuale, con effetto dal 1° lug. 2024 ([RU **2024** 27](https://fedlex.data.admin.ch/eli/oc/2024/27); [FF **2018** 2345](https://fedlex.data.admin.ch/eli/fga/2018/1154); [**2022** 687](https://fedlex.data.admin.ch/eli/fga/2022/687), [1011](https://fedlex.data.admin.ch/eli/fga/2022/1011)).
+[^art_197-5]: Nuovo testo giusta il n. I 1 della LF del 16 giu. 2023 sulla revisione del diritto penale in materia sessuale, in vigore dal 1° lug. 2024 ([RU **2024** 27](https://fedlex.data.admin.ch/eli/oc/2024/27); [FF **2018** 2345](https://fedlex.data.admin.ch/eli/fga/2018/1154); [**2022** 687](https://fedlex.data.admin.ch/eli/fga/2022/687), [1011](https://fedlex.data.admin.ch/eli/fga/2022/1011)).
+[^art_197-6]: Introdotto dal n. I 1 della LF del 16 giu. 2023 sulla revisione del diritto penale in materia sessuale, in vigore dal 1° lug. 2024 ([RU **2024** 27](https://fedlex.data.admin.ch/eli/oc/2024/27); [FF **2018** 2345](https://fedlex.data.admin.ch/eli/fga/2018/1154); [**2022** 687](https://fedlex.data.admin.ch/eli/fga/2022/687), [1011](https://fedlex.data.admin.ch/eli/fga/2022/1011)).
 
-#### 5. Contravvenzioni contro l’integrità sessuale.
+#### 5. Condivisione indebita di contenuti sessuali non pubblici
+
+##### Art. 197*a*[^art_197a-1]
+
+<sup>1</sup> Chiunque trasmette a terzi contenuti sessuali non pubblici, segnatamente scritti, registrazioni sonore o visive, immagini, oggetti o rappresentazioni senza il consenso della persona che vi è riconoscibile, è punito, a querela di parte, con una pena detentiva sino a un anno o con una pena pecuniaria.
+
+<sup>2</sup> Se l’autore ha reso pubblici i contenuti, la pena è una pena detentiva sino a tre anni o una pena pecuniaria.
+
+[^art_197a-1]: Introdotto dal n. I 1 della LF del 16 giu. 2023 sulla revisione del diritto penale in materia sessuale, in vigore dal 1° lug. 2024 ([RU **2024** 27](https://fedlex.data.admin.ch/eli/oc/2024/27); [FF **2018** 2345](https://fedlex.data.admin.ch/eli/fga/2018/1154); [**2022** 687](https://fedlex.data.admin.ch/eli/fga/2022/687), [1011](https://fedlex.data.admin.ch/eli/fga/2022/1011)).
+
+#### 6. Contravvenzioni contro l’integrità sessuale
 
 ##### Molestie sessuali
 
-###### Art. 198
+###### Art. 198[^art_198-1]
 
-Chiunque causa scandalo compiendo un atto sessuale in presenza di una persona che non se lo aspettava,
+<sup>1</sup> Chiunque causa scandalo compiendo un atto sessuale in presenza di una persona che non se lo aspettava,
 
-chiunque, mediante vie di fatto o, impudentemente, mediante parole, molesta sessualmente una persona,
+chiunque, mediante vie di fatto o, impudentemente, mediante parole, scritti o immagini, molesta sessualmente una persona,
 
 è punito, a querela di parte, con la multa.
+
+<sup>2</sup> L’autorità competente può obbligare l’imputato a seguire un programma rieducativo. Se l’imputato porta a termine il programma, il procedimento è abbandonato.
+
+<sup>3</sup> L’autorità competente decide in merito ai costi del procedimento e a eventuali pretese della parte civile.
+
+[^art_198-1]: Nuovo testo giusta il n. I 1 della LF del 16 giu. 2023 sulla revisione del diritto penale in materia sessuale, in vigore dal 1° lug. 2024 ([RU **2024** 27](https://fedlex.data.admin.ch/eli/oc/2024/27); [FF **2018** 2345](https://fedlex.data.admin.ch/eli/fga/2018/1154); [**2022** 687](https://fedlex.data.admin.ch/eli/fga/2022/687), [1011](https://fedlex.data.admin.ch/eli/fga/2022/1011)).
 
 ##### Esercizio illecito della prostituzione
 
@@ -3234,11 +3283,13 @@ chiunque, mediante vie di fatto o, impudentemente, mediante parole, molesta sess
 
 Chiunque infrange le prescrizioni cantonali su il luogo, il tempo o le modalità dell’esercizio della prostituzione, nonché contro molesti fenomeni concomitanti, è punito con la multa.
 
-#### 6. Reato collettivo
+#### 7. Reato collettivo
 
-##### Art. 200
+##### Art. 200[^art_200-1]
 
-Se un reato previsto nel presente titolo è stato commesso insieme da più persone, il giudice può aumentare la pena sino a una volta e mezzo quella comminata, ma senza andar oltre al massimo legale della specie di pena.
+Se un reato previsto nel presente titolo è stato commesso insieme da più persone, il giudice aumenta la pena. Non può tuttavia aumentare di oltre la metà il massimo della pena comminata. È in ogni modo vincolato al massimo legale della specie di pena.
+
+[^art_200-1]: Nuovo testo giusta il n. I 1 della LF del 16 giu. 2023 sulla revisione del diritto penale in materia sessuale, in vigore dal 1° lug. 2024 ([RU **2024** 27](https://fedlex.data.admin.ch/eli/oc/2024/27); [FF **2018** 2345](https://fedlex.data.admin.ch/eli/fga/2018/1154); [**2022** 687](https://fedlex.data.admin.ch/eli/fga/2022/687), [1011](https://fedlex.data.admin.ch/eli/fga/2022/1011)).
 
 ##### Art. 201 a 212[^art_201-1]
 
@@ -3869,7 +3920,7 @@ Chiunque vende, loca, dona, lascia a disposizione di terzi o procura per mediazi
 
 ##### Art. 260<sup>sexie</sup>*<sup>s </sup>*[^art_260sexies-1]
 
-È punito con una pena detentiva sino a cinque anni o con una pena pecuniaria chiunque, per commettere un atto di violenza criminale volto a intimidire la popolazione o a costringere uno Stato o un’organizzazione internazionale a fare o ad omettere un atto:
+<sup>1</sup> È punito con una pena detentiva sino a cinque anni o con una pena pecuniaria chiunque, per commettere un atto di violenza criminale volto a intimidire la popolazione o a costringere uno Stato o un’organizzazione internazionale a fare o ad omettere un atto:
 
 - a. recluta adepti per commettere un simile reato o per parteciparvi;
 - b. si fa istruire o istruisce sulla fabbricazione o l’utilizzo di armi, materie esplosive, materiali radioattivi, gas velenosi o altri apparecchi o sostanze pericolose al fine di commettere un simile reato o di parteciparvi; o
@@ -3969,7 +4020,7 @@ Chiunque, nell’intento di distruggere, del tutto o in parte, un gruppo naziona
 
 ##### f. Tortura
 
-##### g. Lesione dell’autodetermi- nazione sessuale
+##### g. Lesione dell’autodeterminazione sessuale
 
 ##### h. Deportazione o trasferimento forzato
 
@@ -3990,7 +4041,7 @@ Chiunque, nell’intento di distruggere, del tutto o in parte, un gruppo naziona
   - 2. si rifiuta di fornire informazioni sulla sorte di tale persona o sul luogo in cui questa si trova, su mandato di uno Stato o di un’organizzazione politica oppure in violazione di un obbligo legale;
 - e.
 - f. infligge a una persona di cui ha la custodia o il controllo grandi sofferenze o un grave danno al corpo o alla salute fisica o psichica;
-- g. stupra una persona di sesso femminile o, dopo che questa è stata resa gravida contro la sua volontà, la tiene sequestrata nell’intento di modificare la composizione etnica di una popolazione, costringe una persona a subire un atto sessuale di gravità analoga allo stupro o a prostituirsi, oppure la sottopone a sterilizzazione forzata;
+- g.[^art_264a-1] stupra una persona ai sensi dell’articolo 190 capoverso 2 o 3, le impone un atto di coazione sessuale ai sensi dell’articolo 189 capoverso 2 o 3 di gravità analoga, le fa compiere o subire un atto sessuale di gravità analoga, la costringe a prostituirsi o la sottopone a sterilizzazione forzata, oppure, dopo che questa è stata resa gravida contro la sua volontà, la tiene sequestrata nell’intento di modificare la composizione etnica di una popolazione;
 - h. deporta persone dalla regione nella quale si trovano legittimamente o le trasferisce con la forza in un altro luogo;
 - i. lede in modo grave i diritti fondamentali di un gruppo di persone non riconoscendo loro tali diritti, o privandole degli stessi, per motivi politici, razziali, etnici, religiosi, sociali o per altri motivi non ammessi dal diritto internazionale, in relazione a un reato previsto dal titolo dodicesimo<sup>bis</sup> o dodicesimo<sup>ter</sup> o ai fini dell’oppressione e dominazione sistematica di un gruppo razziale;
 - j. commette un altro atto di gravità paragonabile ai crimini indicati nel presente capoverso, che provoca a una persona grandi sofferenze o gravi danni al corpo o alla salute fisica o psichica,
@@ -4000,6 +4051,8 @@ Chiunque, nell’intento di distruggere, del tutto o in parte, un gruppo naziona
 <sup>2</sup> In casi particolarmente gravi, segnatamente se il reato è commesso nei confronti di molte persone o se l’autore agisce in modo crudele, il giudice può pronunciare la pena detentiva a vita.
 
 <sup>3</sup> Nei casi meno gravi rientranti nel campo d’applicazione del capoverso 1 lettere c–j il giudice non può pronunciare una pena detentiva inferiore a un anno.
+
+[^art_264a-1]: Nuovo testo giusta il n. I 1 della LF del 16 giu. 2023 sulla revisione del diritto penale in materia sessuale, in vigore dal 1° lug. 2024 ([RU **2024** 27](https://fedlex.data.admin.ch/eli/oc/2024/27); [FF **2018** 2345](https://fedlex.data.admin.ch/eli/fga/2018/1154); [**2022** 687](https://fedlex.data.admin.ch/eli/fga/2022/687), [1011](https://fedlex.data.admin.ch/eli/fga/2022/1011)).
 
 ### Titolo dodicesimo<sup>ter</sup>:[^titolo_dodicesimoter_crimini_di_guerra-1] Crimini di guerra
 
@@ -4063,15 +4116,17 @@ Gli articoli 264*d*–264*j* si applicano nel contesto di conflitti armati inter
 
 <sup>1</sup> Chiunque, nel contesto di un conflitto armato:
 
-- a. cagiona gravi danni al corpo oppure viola o mette gravemente in pericolo la salute fisica o psichica di una persona protetta dal diritto internazionale, sottoponendola a un trattamento medico che il suo stato di salute non rende necessario e che non è conforme ai principi medici generalmente riconosciuti;
-- b. stupra una persona di sesso femminile protetta dal diritto internazionale o, dopo che questa è stata resa gravida contro la sua volontà, la tiene sequestrata nell’intento di modificare la composizione etnica di una popolazione, la costringe a subire un atto sessuale di gravità analoga allo stupro o a prostituirsi, oppure la sottopone a sterilizzazione forzata;
-- c. sottopone una persona protetta dal diritto internazionale a un trattamento gravemente umiliante o degradante,
+- a. cagiona gravi danni al corpo oppure viola o mette gravemente in pericolo la salute fisica o psichica di una persona protetta dal diritto internazionale umanitario, sottoponendola a un trattamento medico che il suo stato di salute non rende necessario e che non è conforme ai principi medici generalmente riconosciuti;
+- b. stupra una persona protetta dal diritto internazionale umanitario ai sensi dell’articolo 190 capoverso 2 o 3, le impone un atto di coazione sessuale ai sensi dell’articolo 189 capoverso 2 o 3 di gravità analoga, le fa compiere o subire un atto sessuale di gravità analoga, la costringe a prostituirsi o la sottopone a sterilizzazione forzata, oppure, dopo che questa è stata resa gravida contro la sua volontà, la tiene sequestrata nell’intento di modificare la composizione etnica di una popolazione;
+- c. sottopone una persona protetta dal diritto internazionale umanitario a un trattamento gravemente umiliante o degradante,
 
-è punito con una pena detentiva non inferiore a tre anni.
+è punito con una pena detentiva non inferiore a tre anni.[^art_264e-1]
 
 <sup>2</sup> In casi particolarmente gravi, segnatamente se il reato è commesso nei confronti di molte persone o se l’autore agisce in modo crudele, il giudice può pronunciare la pena detentiva a vita.
 
 <sup>3</sup> Nei casi meno gravi il giudice non può pronunciare una pena detentiva inferiore a un anno.
+
+[^art_264e-1]: Nuovo testo giusta il n. I 1 della LF del 16 giu. 2023 sulla revisione del diritto penale in materia sessuale, in vigore dal 1° lug. 2024 ([RU **2024** 27](https://fedlex.data.admin.ch/eli/oc/2024/27); [FF **2018** 2345](https://fedlex.data.admin.ch/eli/fga/2018/1154); [**2022** 687](https://fedlex.data.admin.ch/eli/fga/2022/687), [1011](https://fedlex.data.admin.ch/eli/fga/2022/1011)).
 
 ##### c. Reclutamento e impiego di bambini-soldato
 
@@ -4272,7 +4327,7 @@ Chiunque sopprime, rimuove, rende irriconoscibili, altera o colloca falsamente u
 
 ###### Art. 269[^art_269-1]
 
-Chiunque penetra sul territorio svizzero contrariamente al diritto delle genti è punito con una pena detentiva o pecuniaria.**<br>**
+Chiunque penetra sul territorio svizzero contrariamente al diritto delle genti è punito con una pena detentiva o pecuniaria.
 
 [^art_269-1]: Nuovo testo giusta il n. I della LF del 5 ott. 1950, in vigore dal 5 gen. 1951 ([RU **1951** 1](https://fedlex.data.admin.ch/eli/oc/1951/1_1_1), 16; FF **1949** 613). Vedi anche [RU **57** 1408](https://fedlex.data.admin.ch/eli/oc/57/1328_1364_1408).
 
@@ -4691,7 +4746,7 @@ chiunque falsamente incolpa, presso l’autorità, sé medesimo di un atto punib
 
 ##### Art. 305<sup>bis</sup>[^art_305bis-1]
 
-1\. Chiunque compie un atto suscettibile di vanificare l’accertamento dell’origine, il ritrovamento o la confisca di valori patrimoniali sapendo o dovendo presumere che provengono da un crimine o da un delitto fiscale qualificato, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.[^art_305bis-2]
+<sup>1.</sup> Chiunque compie un atto suscettibile di vanificare l’accertamento dell’origine, il ritrovamento o la confisca di valori patrimoniali sapendo o dovendo presumere che provengono da un crimine o da un delitto fiscale qualificato, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.[^art_305bis-2]
 
 1<sup>bis</sup>. Sono considerati delitto fiscale qualificato i reati di cui all’articolo 186 della legge federale del 14 dicembre 1990[^art_305bis-3] sull’imposta federale diretta e all’articolo 59 capoverso 1 primo comma della legge federale del 14 dicembre 1990[^art_305bis-4] sull’armonizzazione delle imposte dirette dei Cantoni e dei Comuni, se le imposte sottratte ammontano a oltre 300 000 franchi per periodo fiscale.[^art_305bis-5]
 
@@ -5443,7 +5498,7 @@ Le autorità federali competenti hanno il diritto di comunicare dati personali s
 - a. le diverse categorie di interessati;
 - b. i dati personali fondati su fatti da quelli fondati su valutazioni personali.
 
-<sup>5</sup> L’obbligo di informare il destinatario non sussiste qualora le informazioni previste ai capoversi 3 o 4 risultino dai dati personali stessi o dalle circostanze.
+<sup>5</sup> L’obbligo di informare il destinatario non sussiste qualora le informazioni previste ai capoversi 3 o 4 risultino dai dati personali stessi o dalle circostanze.<br>
 
 [^art_349f-1]: Introdotto dal n. II 2 della LF del 28 set. 2018 che attua la direttiva (UE) 2016/680 relativa alla protezione delle persone fisiche con riguardo al trattamento dei dati personali a fini di prevenzione, indagine, accertamento e perseguimento di reati o esecuzione di sanzioni penali, in vigore dal 1° mar. 2019 ([RU **2019** 625](https://fedlex.data.admin.ch/eli/oc/2019/111); [FF **2017** 5939](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
@@ -5494,17 +5549,17 @@ Le autorità federali competenti hanno il diritto di comunicare dati personali s
 
 [^a_competenza-1]: Nuovo testo giusta l’all. 1 n. II 8 del Codice di procedura penale del 5 ott. 2007, in vigore dal 1° gen. 2011 ([RU **2010** 1881](https://fedlex.data.admin.ch/eli/oc/2010/267); [FF **2006** 989](https://fedlex.data.admin.ch/eli/fga/2006/124)).
 
-##### b. Compiti[^b_compiti-1]
-
-[^b_compiti-1]: Nuovo testo giusta l’all. 1 n. II 8 del Codice di procedura penale del 5 ott. 2007, in vigore dal 1° gen. 2011 ([RU **2010** 1881](https://fedlex.data.admin.ch/eli/oc/2010/267); [FF **2006** 989](https://fedlex.data.admin.ch/eli/fga/2006/124)).
-
 ###### Art. 350
 
 <sup>1</sup> L’Ufficio federale di polizia assume i compiti di ufficio centrale nazionale ai sensi degli statuti dell’Organizzazione internazionale di polizia criminale (INTERPOL).
 
 <sup>2</sup> Esso è competente a mediare scambi d’informazioni tra le autorità federali e cantonali preposte al perseguimento penale, da un canto, e gli uffici centrali nazionali di altri Stati e il Segretariato generale di INTERPOL, dall’altro.
 
-**Art. 351**
+##### b. Compiti[^b_compiti-1]
+
+[^b_compiti-1]: Nuovo testo giusta l’all. 1 n. II 8 del Codice di procedura penale del 5 ott. 2007, in vigore dal 1° gen. 2011 ([RU **2010** 1881](https://fedlex.data.admin.ch/eli/oc/2010/267); [FF **2006** 989](https://fedlex.data.admin.ch/eli/fga/2006/124)).
+
+###### Art. 351
 
 <sup>1</sup> L’Ufficio federale di polizia trasmette le informazioni di polizia criminale destinate al perseguimento di reati e all’esecuzione di pene e di misure.
 
@@ -5512,7 +5567,7 @@ Le autorità federali competenti hanno il diritto di comunicare dati personali s
 
 <sup>3</sup> Esso può trasmettere informazioni destinate alla ricerca di persone scomparse o all’identificazione di sconosciuti.
 
-<sup>4</sup> Onde prevenire o chiarire reati, l’Ufficio federale di polizia può ricevere informazioni da privati o fornire informazioni a privati, se ciò è nell’interesse delle persone coinvolte ed esse hanno dato il loro consenso o le circostanze permettono di presumere tale consenso.
+<sup>4</sup> Onde prevenire o chiarire reati, l’Ufficio federale di polizia può ricevere informazioni da privati o fornire informazioni a privati, se ciò è nell’interesse delle persone coinvolte ed esse hanno dato il loro consenso o le circostanze permettono di presumere tale consenso.<br>
 
 ##### c. Protezione dei dati[^c_protezione_dei_dati-1]
 
@@ -5538,9 +5593,9 @@ Le autorità federali competenti hanno il diritto di comunicare dati personali s
 
 La Confederazione può accordare a INTERPOL aiuti finanziari e indennità.
 
-##### 3. Collaborazione a scopo d’identificazione di persone
+#### 3. Collaborazione a scopo d’identificazione di persone
 
-###### Art. 354[^art_354-1]
+##### Art. 354[^art_354-1]
 
 <sup>1</sup> Il Dipartimento federale competente registra e memorizza i dati segnaletici di natura biometrica rilevati e trasmessigli da autorità cantonali, federali o estere nell’ambito di perseguimenti penali o nello svolgimento di altri compiti legali. Tali dati possono essere confrontati fra loro allo scopo di identificare una persona ricercata o sconosciuta.
 
