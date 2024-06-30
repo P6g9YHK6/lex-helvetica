@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Swiss Criminal Code of 21 December 1937"
 short: "SCC"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20240101/en"
-version_date: "2024-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20240701/en"
+version_date: "2024-07-01"
 type: "Federal act"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 English is not an official language of the Swiss Confederation. This translation is provided for information purposes only and has no legal force.
 
-of 21 December 1937 (Status as of 1 January 2024)
+of 21 December 1937 (Status as of 1 July 2024)
 
 The Federal Assembly the Swiss Confederation,
 
@@ -84,10 +84,10 @@ A penalty or measure may only be imposed for an act that has been expressly decl
 
 <sup>1</sup> This Code also applies to any person who is in Switzerland, is not being extradited and has committed any of the following offences abroad:
 
-- a.[^art_5-1] trafficking in human beings (Art. 182), indecent assault (Art. 189), rape (Art. 190), sexual acts with a person incapable of proper judgment or resistance (Art. 191) or encouraging prostitution (Art. 195) if the victim was less than 18 years of age;
+- a.[^art_5-1] trafficking in human beings (Art. 182), indecent assault (Art. 189 paras 2 and 3), rape (Art. 190 paras 2 and 3), abuse of persons incapable of proper judgment or resistance (Art. 191) or encouraging prostitution (Art. 195) if the victim was less than 18 years of age;
 - a<sup>bis</sup>.[^art_5-2] sexual acts with dependent persons (Art. 188) and sexual acts with minors against payment (Art. 196);
 - b. sexual acts with children (Art. 187) if the victim was less than 14 years of age;
-- c.[^art_5-3] aggravated pornography (Art. 197 para. 3 and 4) if the items or performances depict sexual acts with minors.
+- c.[^art_5-3] aggravated pornography (Art. 197 para. 3 and 4) if the items or recordings depict sexual acts with minors.
 
 <sup>2</sup> Unless the offence involves a gross violation of the principles of the Federal Constitution and the ECHR[^art_5-4], the person concerned is not liable to further prosecution in Switzerland for the offence if:
 
@@ -96,7 +96,7 @@ A penalty or measure may only be imposed for an act that has been expressly decl
 
 <sup>3</sup> If the person concerned has been convicted of the offence abroad and if the sentence imposed abroad has been partly served, the court shall take the part served into account in the sentence to be imposed. The court decides whether a measure ordered abroad but only partly executed there must be continued or taken into account in the sentence imposed in Switzerland.
 
-[^art_5-1]: Amended by Art. 2 No 1 of the FedD of 24 March 2006 on the Approval and Implementation of the Optional Protocol of 25 May 2000 to the Convention on the Rights of the Child, on the Sale of Children, Child Prostitution and Child Pornography, in force since 1 Dec. 2006 ([AS **2006** 5437](https://fedlex.data.admin.ch/eli/oc/2006/823)5440; [BBl **2005** 2807](https://fedlex.data.admin.ch/eli/fga/2005/433)).
+[^art_5-1]: Amended by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 ([AS **2024** 27](https://fedlex.data.admin.ch/eli/oc/2024/27); [BBl **2018** 2827](https://fedlex.data.admin.ch/eli/fga/2018/1154); [**2022** 687](https://fedlex.data.admin.ch/eli/fga/2022/687), [1011](https://fedlex.data.admin.ch/eli/fga/2022/1011)).
 [^art_5-2]: Inserted by Annex No 1 of the FedD of 27 Sept. 2013 (Lanzarote Convention), in force since 1 July 2014 ([AS **2014** 1159](https://fedlex.data.admin.ch/eli/oc/2014/248); [BBl **2012** 7571](https://fedlex.data.admin.ch/eli/fga/2012/1181)).
 [^art_5-3]: Amended by Annex No 1 of the FedD of 27 Sept. 2013 (Lanzarote Convention), in force since 1 July 2014 ([AS **2014** 1159](https://fedlex.data.admin.ch/eli/oc/2014/248); [BBl **2012** 7571](https://fedlex.data.admin.ch/eli/fga/2012/1181)).
 [^art_5-4]: [SR **0.101**](https://fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151)
@@ -444,7 +444,7 @@ If an entitled person files a complaint against one person who participated in t
 
 ###### Art. 35
 
-<sup>1</sup> The executive authority shall specify that the offender make payment within a period of between one and six months.[^art_35-1] It may stipulate payment by instalments and on request may extend the period allowed.
+<sup>1</sup> The executive authority shall specify that the offender make payment within a period of between one and six months.[^art_35-1] It may stipulate payment by instalments and on request may extend the period allowed.<br>
 
 <sup>2</sup> If there is justified suspicion that the offender will fail to pay the monetary penalty, the executive authority may request immediate payment or the provision of security.
 
@@ -595,7 +595,7 @@ The court shall reduce the sentence if:
 - b. the offender was seriously provoked by the conduct of the person suffering injury;
 - c. the offender acted in a state of extreme emotion that was excusable in the circumstances or while under serious psychological stress;
 - d. the offender has shown genuine remorse, and in particular has made reparation for the injury, damage or loss caused, insofar as this may reasonably be expected of him;
-- e. the need for punishment has been substantially reduced due to the time that has elapsed since the offence and the offender has been of good conduct in this period.
+- e. the need for punishment has been substantially reduced due to the time that has elapsed since the offence and the offender has been of good conduct in this period.<br>
 
 ###### Effect
 
@@ -619,7 +619,7 @@ The court shall reduce the sentence if:
 
 ###### Art. 50
 
-Where a judgment must be justified, the court shall also specify the circumstances taken into account in determining the sentence and their weighting.
+Where a judgment must be justified, the court shall also specify the circumstances taken into account in determining the sentence and their weighting.**<br>**
 
 ###### 5. Taking account of time spend on remand
 
@@ -659,7 +659,7 @@ If the offender has made reparation for the loss, damage or injury or made every
 
 ###### Art. 54
 
-If the offender is so seriously affected by the immediate consequences of his act that a penalty would be inappropriate, the responsible authorities shall refrain from prosecuting him, bringing him to court or punishing him.
+If the offender is so seriously affected by the immediate consequences of his act that a penalty would be inappropriate, the responsible authorities shall refrain from prosecuting him, bringing him to court or punishing him.**<br>**
 
 ###### 2. General provisions
 
@@ -818,7 +818,7 @@ If the offender is so seriously affected by the immediate consequences of his ac
 
 <sup>4</sup> The deprivation of liberty associated with the measure amounts to a maximum of four years. In the event of the recall to custody following release on parole, it may not exceed a maximum of six years. The measure must be revoked when the offender reaches the age of 30.
 
-<sup>5</sup> If the offender was convicted of an offence committed before he was 18 years of age, the measure may be implemented in an institution for minors.
+<sup>5</sup> If the offender was convicted of an offence committed before he was 18 years of age, the measure may be implemented in an institution for minors.**<br>**
 
 ###### Parole
 
@@ -964,8 +964,7 @@ If the offender is so seriously affected by the immediate consequences of his ac
 
 <sup>1bis</sup> The court shall order lifelong incarceration if the offender has committed murder, intentional homicide, serious assault, robbery, rape, indecent assault, false imprisonment or abduction, hostage-taking, enforced disappearance of persons, trafficking in human beings, genocide, or a felony under the heading of crimes against humanity or war crimes (Title Twelve) and if the following requirements are met:[^art_64-2]
 
-a. the offender, by committing the offence, caused or intended to cause serious detriment to the physical, psychological or sexual integrity of another person.
-
+- a. the offender, by committing the offence, caused or intended to cause serious detriment to the physical, psychological or sexual integrity of another person.
 - b. There is a high probability that the offender will commit one of these felonies again.
 - c. The offender is assessed as being permanently untreatable, as the treatment offers no long-term prospect of success.[^art_64-3]
 
@@ -1011,7 +1010,7 @@ a. the offender, by committing the offence, caused or intended to cause serious 
 - a. a report from the institution board;
 - b. an independent specialist assessment in terms of Article 56 paragraph 4;
 - c. its hearing of a committee in accordance with Article 62*d* paragraph 2;
-- d. its hearing of the offender.
+- d. its hearing of the offender.**<br>**
 
 [^art_64b-1]: Amended by No I of the FA of 24 March 2006 (Revision of the Law on Sanctions and the Register of Convictions), in force since 1 Jan. 2007 ([AS **2006** 3539](https://fedlex.data.admin.ch/eli/oc/2006/550)3544; [BBl **2005** 4689](https://fedlex.data.admin.ch/eli/fga/2005/735)).
 
@@ -1075,8 +1074,8 @@ a. the offender, by committing the offence, caused or intended to cause serious 
 - e. fraud (Art. 146 para. 1) related to social insurance or social assistance, unlawful claims for social insurance or social assistance benefits (Art. 148*a* para. 1);
 - f.[^art_66a-4] fraud (Art. 146 para. 1), fraud in relation to administrative services and charges (Art. 14 para. 1–3 of the Federal Act of 22 March 1974[^art_66a-5] on Administrative Criminal Law) or tax fraud, misappropriation of taxes deducted at source or any other offence related to public charges that carries a maximum penalty of a one-year custodial sentence or more;
 - g. forced marriage, forced registered partnership (Art. 181*a*), trafficking in human beings (Art. 182), false imprisonment and abduction (Art. 183), aggravated false imprisonment and abduction (Art. 184), hostage taking (Art. 185);
-- h.[^art_66a-6] sexual acts with children (Art. 187 para. 1), indecent assault (Art. 189), rape (Art. 190), sexual acts with persons incapable of judgement or resistance (Art. 191), encouraging prostitution (Art. 195), pornography (Art. 197 para. 4 second sentence);
-- i.[^art_66a-7] arson (Art. 221 para. 1 and 2), wilfully causing an explosion (Art. 223 para. 1 no 1), misuse of explosives and toxic gases with criminal intent (Art. 224 para. 1), wilfully causing danger without criminal intent (Art. 225 para. 1), manufacture, concealment and transport of explosives and toxic gases (Art. 226), causing danger by means of nuclear energy, radioactivity and ionising radiation (Art. 226<sup>bis</sup>), preparatory offences (Art. 226<sup>ter</sup>), wilfully causing a flood or collapse (Art. 227 para. 1 no 1), criminal damage to electrical installations, and hydraulic or protective structures (Art. 228 no 1 para. 1), breach of construction regulations (Art. 229 Abs. 1), removal or non-installation of safety devices (Art. 230 Ziff. 1);
+- h.[^art_66a-6] sexual acts with children (Art. 187 nos 1 and 1<sup>bis</sup>), sexual acts with dependent persons (Art. 188), indecent assault (Art. 189 paras 2 and 3), rape (Art. 190), sexual acts with persons incapable of proper judgement or resistance (Art. 191), exploitation of a person in a position of need or of dependency (Art. 193), deception as to the sexual character of an act (Art. 193*a*), encouraging prostitution (Art. 195), pornography (Art. 197 para. 4 second sentence);
+- i.[^art_66a-7] arson (Art. 221 para. 1 and 2), wilfully causing an explosion (Art. 223 para. 1 no 1), misuse of explosives and toxic gases with criminal intent (Art. 224 para. 1), wilfully causing danger without criminal intent (Art. 225 para. 1), manufacture, concealment and transport of explosives and toxic gases (Art. 226), causing danger by means of nuclear energy, radioactivity and ionising radiation (Art. 226<sup>bis</sup>), preparatory offences (Art. 226<sup>ter</sup>), wilfully causing a flood or collapse (Art. 227 para. 1 no 1), criminal damage to electrical installations, and hydraulic or protective structures (Art. 228 no 1 para. 1), breach of construction regulations (Art. 229 para. 1), removal or non-installation of safety devices (Art. 230 Ziff. 1);
 - j.[^art_66a-8] wilfully causing danger by means of genetically modified or pathogenic organisms (Art. 230<sup>bis</sup> para. 1), transmission of human diseases (Art. 231), wilful contamination of drinking water (Art. 234 para. 1);
 - k.[^art_66a-9] disruption of public traffic (Art. 237 no 1);
 - l.[^art_66a-10] acts preparatory to the commission of an offence (Art. 260<sup>bis</sup> para. 1 and 3), participation in or support for a criminal or terrorist organisation (Art. 260<sup>ter</sup>), endangering public safety with weapons (Art. 260<sup>quater</sup>), financing terrorism (Art. 260<sup>quinquies</sup>) or recruiting, training and travelling with a view to committing a terrorist offence (Art. 260<sup>sexies</sup>);
@@ -1094,7 +1093,7 @@ a. the offender, by committing the offence, caused or intended to cause serious 
 [^art_66a-3]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 ([AS **2023** 259](https://fedlex.data.admin.ch/eli/oc/2023/259); [BBl **2018** 2827](https://fedlex.data.admin.ch/eli/fga/2018/1154)).
 [^art_66a-4]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 ([AS **2023** 259](https://fedlex.data.admin.ch/eli/oc/2023/259); [BBl **2018** 2827](https://fedlex.data.admin.ch/eli/fga/2018/1154)).
 [^art_66a-5]: [SR **313.0**](https://fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857)
-[^art_66a-6]: The correction by the Federal Assembly Drafting Committee dated 28 Nov. 2017, published on 12 Dec. 2017 relates only to the French text ([AS **2017** 7257](https://fedlex.data.admin.ch/eli/oc/2017/786)).
+[^art_66a-6]: Amended by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 ([AS **2024** 27](https://fedlex.data.admin.ch/eli/oc/2024/27); [BBl **2018** 2827](https://fedlex.data.admin.ch/eli/fga/2018/1154); [**2022** 687](https://fedlex.data.admin.ch/eli/fga/2022/687), [1011](https://fedlex.data.admin.ch/eli/fga/2022/1011)).
 [^art_66a-7]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 ([AS **2023** 259](https://fedlex.data.admin.ch/eli/oc/2023/259); [BBl **2018** 2827](https://fedlex.data.admin.ch/eli/fga/2018/1154)).
 [^art_66a-8]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 ([AS **2023** 259](https://fedlex.data.admin.ch/eli/oc/2023/259); [BBl **2018** 2827](https://fedlex.data.admin.ch/eli/fga/2018/1154)).
 [^art_66a-9]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 ([AS **2023** 259](https://fedlex.data.admin.ch/eli/oc/2023/259); [BBl **2018** 2827](https://fedlex.data.admin.ch/eli/fga/2018/1154)).
@@ -1170,43 +1169,46 @@ The court may expel a foreign national from Switzerland for 3–15 years if he i
 
 - a. trafficking in human beings (Art. 182) where the offence was committed for the purpose of the sexual exploitation of a minor;
 - b. sexual acts with children (Art. 187), sexual acts with dependent persons (Art. 188) or sexual acts with minors against payment (Art. 196);
-- c. indecent assault (Art. 189), rape (Art. 190), sexual acts with persons incapable of judgement or resistance (Art. 191), sexual acts with persons in institutional care, prisoners and persons on remand (Art. 192), exploitation of a person in a position of need or dependency (Art. 193), indecent conduct (Art. 194), encouraging prostitution (Art. 195) or sexual harassment (Art. 198), where the offence is committed against or in front of a minor;
+- c.[^art_67-4] sexual abuse and indecent assault (Art. 189), rape (Art. 190), abuse of a person incapable of proper judgement or resistance (Art. 191), exploitation of a person in a position of need or dependency (Art. 193), deception as to the sexual character of an act (Art. 193*a*), indecent conduct (Art. 194), encouraging prostitution (Art. 195), unauthorised passing on of private sexual content (Art. 197*a*) or sexual harassment (Art. 198), where the offence is committed against or in front of a minor;
   pornography (Art. 197):
   - 1. under Article 197 paragraph 1 or 3,
-  - 2. under Article 197 paragraph 4 or 5, where the content of the items or performances involved sexual acts with minors.[^art_67-4]
+  - 2. under Article 197 paragraph 4 or 5, where the content of the items or recordings involved sexual acts with minors.[^art_67-5]
 - d.
 
 <sup>4</sup> If a person receives a sentence or is made subject to a measure under Articles 59–61, 63 or 64 for any of the following offences, the court shall prohibit him from carrying on any professional activity or organised non-professional activity that involves regular contact with especially vulnerable adult persons, as well as any professional activity or organised non-professional activity in the health sector that involves direct contact with patients:
 
-  trafficking in human beings (Art. 182) for the purpose of sexual exploitation, indecent assault (Art. 189), rape (Art. 190), sexual acts with persons incapable of judgement or resistance (Art. 191), sexual acts with persons in institutional care, prisoners and persons on remand (Art. 192), exploitation of a person in a position of need or dependency (Art. 193), indecent conduct (Art. 194), encouraging prostitution (Art. 195) or sexual harassment (Art. 198), where the offence is committed against or in front of:
+  trafficking in human beings (Art. 182) where the offence was committed for the purpose of the sexual exploitation, sexual abuse and indecent assault (Art. 189), rape (Art. 190), sexual acts with persons incapable of proper judgement or resistance (Art. 191), exploitation of a person in a position of need or dependency (Art. 193), deception as to the sexual character of an act (Art. 193*a*), indecent conduct (Art. 194), encouraging prostitution (Art. 195), unauthorised passing on of private sexual content (Art. 197*a*) or sexual harassment (Art. 198), where the offence is committed against or in front of:[^art_67-6]
   - 1. an especially vulnerable adult victim, or
   - 2. an adult victim who is not especially vulnerable, but who was incapable of resistance or of judgement or who was unable to defend him- or herself as a result of physical or psychological dependence;
 - a.
-  pornography (Art. 197 para. 2 first sentence and para. 4 or 5), where the items or performances had the following content:
+  pornography (Art. 197 para. 2 first sentence and para. 4 or 5), where the items or recordings had the following content:
   - 1. sexual acts with especially vulnerable adult victims, or
-  - 2. sexual acts with adult victims who are not especially vulnerable, but who were incapable of resistance or of judgement or who were unable to defend themselves as a result of physical or psychological dependence.[^art_67-5]
+  - 2. sexual acts with adult victims who are not especially vulnerable, but who were incapable of resistance or of judgement or who were unable to defend themselves as a result of physical or psychological dependence.[^art_67-7]
 - b.
 
-<sup>4bis</sup> By way of exception, the court may refrain from imposing a prohibition order under paragraph 3 or 4 in particularly minor cases if a prohibition order of this type does not appear necessary to prevent the offender from committing further offences of the same type. The court may not refrain from imposing a prohibition order if the offender:
+<sup>4bis</sup> By way of exception, the court may choose not to impose a prohibition order under paragraph 3 or 4 in particularly minor cases if a prohibition order of this type does not appear necessary to prevent the offender from committing further offences of the same type. A prohibition order is however mandatory if the offender:
 
-- a. has been convicted of trafficking in human beings (Art. 182), indecent assault (Art. 189), rape (Art. 190), sexual acts with persons incapable of judgement or resistance (Art. 191) or encouraging prostitution (Art. 195); or
-- b. is a paedophile in accordance with the internationally recognised classification criteria.[^art_67-6]
+- a.[^art_67-8] has been convicted of trafficking in human beings (Art. 182), indecent assault (Art. 189 paras 2 and 3), rape (Art. 190 paras 2 and 3), sexual acts with persons incapable of proper judgement or resistance (Art. 191) or encouraging prostitution (Art. 195); or
+- b. is a paedophile in accordance with the internationally recognised classification criteria.[^art_67-9]
 
-<sup>5</sup> If the offender receives a sentence or is made subject to a measure for two or more offences in the same proceedings, the court shall specify what portion of the sentence or which measure applies to an offence that entails an activity prohibition order. This portion of the sentence, the measure and the offence are decisive in determining whether an activity prohibition order under paragraph 1, 2, 2<sup>bis</sup>, 3 or 4 is imposed. The sentence portions for two or more relevant offences are added together. More than one activity prohibition order may be imposed.[^art_67-7]
+<sup>5</sup> If the offender receives a sentence or is made subject to a measure for two or more offences in the same proceedings, the court shall specify what portion of the sentence or which measure applies to an offence that entails an activity prohibition order. This portion of the sentence, the measure and the offence are decisive in determining whether an activity prohibition order under paragraph 1, 2, 2<sup>bis</sup>, 3 or 4 is imposed. The sentence portions for two or more relevant offences are added together. More than one activity prohibition order may be imposed.[^art_67-10]
 
-<sup>6</sup> The court may order probation assistance for the duration of the prohibition orders.[^art_67-8]
+<sup>6</sup> The court may order probation assistance for the duration of the prohibition orders.[^art_67-11]
 
-<sup>7</sup> ...[^art_67-9]
+<sup>7</sup> ...[^art_67-12]
 
 [^art_67-1]: Amended by No I 1 of the FA of 13 Dec. 2013 on Activity Prohibition Orders and Contact Prohibition and Exclusion Orders, in force since 1 Jan. 2015 ([AS **2014** 2055](https://fedlex.data.admin.ch/eli/oc/2014/355); [BBl **2012** 8819](https://fedlex.data.admin.ch/eli/fga/2012/1575)).
 [^art_67-2]: Amended by No I 1 of the FA of 19 June 2015 (Amendments to the Law of Criminal Sanctions), in force since 1 Jan. 2018 ([AS **2016** 1249](https://fedlex.data.admin.ch/eli/oc/2016/249); [BBl **2012** 4721](https://fedlex.data.admin.ch/eli/fga/2012/670)).
 [^art_67-3]: Inserted by No I 1 of the FA of 16 March 2018 (Implementation of Art. 123*c* Cst.), in force since 1 Jan. 2019 ([AS **2018** 3803](https://fedlex.data.admin.ch/eli/oc/2018/603); [BBl **2016** 6115](https://fedlex.data.admin.ch/eli/fga/2016/1188)).
-[^art_67-4]: Amended by No I 1 of the FA of 16 March 2018 (Implementation of Art. 123*c* Cst.), in force since 1 Jan. 2019 ([AS **2018** 3803](https://fedlex.data.admin.ch/eli/oc/2018/603); [BBl **2016** 6115](https://fedlex.data.admin.ch/eli/fga/2016/1188)).
+[^art_67-4]: Amended by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 ([AS **2024** 27](https://fedlex.data.admin.ch/eli/oc/2024/27); [BBl **2018** 2827](https://fedlex.data.admin.ch/eli/fga/2018/1154); [**2022** 687](https://fedlex.data.admin.ch/eli/fga/2022/687), [1011](https://fedlex.data.admin.ch/eli/fga/2022/1011)).
 [^art_67-5]: Amended by No I 1 of the FA of 16 March 2018 (Implementation of Art. 123*c* Cst.), in force since 1 Jan. 2019 ([AS **2018** 3803](https://fedlex.data.admin.ch/eli/oc/2018/603); [BBl **2016** 6115](https://fedlex.data.admin.ch/eli/fga/2016/1188)).
-[^art_67-6]: Inserted by No I 1 of the FA of 16 March 2018 (Implementation of Art. 123*c* Cst.), in force since 1 Jan. 2019 ([AS **2018** 3803](https://fedlex.data.admin.ch/eli/oc/2018/603); [BBl **2016** 6115](https://fedlex.data.admin.ch/eli/fga/2016/1188)).
+[^art_67-6]: Amended by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 ([AS **2024** 27](https://fedlex.data.admin.ch/eli/oc/2024/27); [BBl **2018** 2827](https://fedlex.data.admin.ch/eli/fga/2018/1154); [**2022** 687](https://fedlex.data.admin.ch/eli/fga/2022/687), [1011](https://fedlex.data.admin.ch/eli/fga/2022/1011)).
 [^art_67-7]: Amended by No I 1 of the FA of 16 March 2018 (Implementation of Art. 123*c* Cst.), in force since 1 Jan. 2019 ([AS **2018** 3803](https://fedlex.data.admin.ch/eli/oc/2018/603); [BBl **2016** 6115](https://fedlex.data.admin.ch/eli/fga/2016/1188)).
-[^art_67-8]: Amended by No I 1 of the FA of 16 March 2018 (Implementation of Art. 123*c* Cst.), in force since 1 Jan. 2019 ([AS **2018** 3803](https://fedlex.data.admin.ch/eli/oc/2018/603); [BBl **2016** 6115](https://fedlex.data.admin.ch/eli/fga/2016/1188)).
-[^art_67-9]: Repealed by No I 1 of the FA of 16 March 2018 (Implementation of Art. 123*c* Cst.), with effect from 1 Jan. 2019 ([AS **2018** 3803](https://fedlex.data.admin.ch/eli/oc/2018/603); [BBl **2016** 6115](https://fedlex.data.admin.ch/eli/fga/2016/1188)).
+[^art_67-8]: Amended by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 ([AS **2024** 27](https://fedlex.data.admin.ch/eli/oc/2024/27); [BBl **2018** 2827](https://fedlex.data.admin.ch/eli/fga/2018/1154); [**2022** 687](https://fedlex.data.admin.ch/eli/fga/2022/687), [1011](https://fedlex.data.admin.ch/eli/fga/2022/1011)).
+[^art_67-9]: Inserted by No I 1 of the FA of 16 March 2018 (Implementation of Art. 123*c* Cst.), in force since 1 Jan. 2019 ([AS **2018** 3803](https://fedlex.data.admin.ch/eli/oc/2018/603); [BBl **2016** 6115](https://fedlex.data.admin.ch/eli/fga/2016/1188)).
+[^art_67-10]: Amended by No I 1 of the FA of 16 March 2018 (Implementation of Art. 123*c* Cst.), in force since 1 Jan. 2019 ([AS **2018** 3803](https://fedlex.data.admin.ch/eli/oc/2018/603); [BBl **2016** 6115](https://fedlex.data.admin.ch/eli/fga/2016/1188)).
+[^art_67-11]: Amended by No I 1 of the FA of 16 March 2018 (Implementation of Art. 123*c* Cst.), in force since 1 Jan. 2019 ([AS **2018** 3803](https://fedlex.data.admin.ch/eli/oc/2018/603); [BBl **2016** 6115](https://fedlex.data.admin.ch/eli/fga/2016/1188)).
+[^art_67-12]: Repealed by No I 1 of the FA of 16 March 2018 (Implementation of Art. 123*c* Cst.), with effect from 1 Jan. 2019 ([AS **2018** 3803](https://fedlex.data.admin.ch/eli/oc/2018/603); [BBl **2016** 6115](https://fedlex.data.admin.ch/eli/fga/2016/1188)).
 
 ###### Content and scope
 
@@ -1464,7 +1466,7 @@ The prison inmate normally spends his working, rest and leisure time in the inst
 
 <sup>2</sup> In day release employment, the prison inmate works outside the institution and spends his rest and leisure time in the institution. The change to day release employment normally takes place following an appropriate period spent in an open institution or the open section of a secure institution. Work outside the institution may also include housework and caring for children.
 
-<sup>3</sup> If the prison inmate proves himself to be of good behaviour in day release employment, the further execution of the sentence takes the form of external accommodation and day release employment. Here the prison inmate lives and works outside the institution, but remains under the supervision of the executive authority.
+<sup>3</sup> If the prison inmate proves himself to be of good behaviour in day release employment, the further execution of the sentence takes the form of external accommodation and day release employment. Here the prison inmate lives and works outside the institution, but remains under the supervision of the executive authority.<br>
 
 ###### Semi-detention
 
@@ -1748,9 +1750,13 @@ The execution of sentences and measures may be interrupted for good cause.
 
 ##### Conduct orders
 
-###### Art. 94
+###### Art. 94[^art_94-1]
 
-The conduct orders that the court or the executive authority may impose on the offender for duration of the probationary period relate in particular to the practice of a profession, place of residence, driving motor vehicles, reparation and medical and psychological therapy.
+<sup>1</sup> The conduct orders that the court or the executive authority may impose on the offender for duration of the probationary period relate in particular to the practice of a profession, place of residence, driving motor vehicles, reparation and medical and psychological therapy.
+
+<sup>2</sup> In the case of offences against sexual integrity, the offender may be required to attend a course.
+
+[^art_94-1]: Amended by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 ([AS **2024** 27](https://fedlex.data.admin.ch/eli/oc/2024/27); [BBl **2018** 2827](https://fedlex.data.admin.ch/eli/fga/2018/1154); [**2022** 687](https://fedlex.data.admin.ch/eli/fga/2022/687), [1011](https://fedlex.data.admin.ch/eli/fga/2022/1011)).
 
 ##### General provisions
 
@@ -1793,14 +1799,14 @@ The cantons shall guarantee the provision of social assistance for the duration 
 - c. 10 years if the offence carries a custodial sentence of three years;
 - d. seven years if the offence carries a different penalty.[^art_97-1]
 
-<sup>2</sup> In the case of sexual acts with children (Art. 187) and dependent persons (Art. 188) and in the case offences under Articles 111, 113, 122, 124, 182, 189–191, 195 and 197 paragraph 3 involving a child under 16, the limitation period in each case runs at least until the victim has attained the age of 25.[^art_97-2]
+<sup>2</sup> In the case of sexual acts with children (Art. 187) and in the case offences under Articles 111, 113, 122, 124, 182, 189–191, 193, 193*a*, 195 and 197 paragraph 3 involving a child under 16, the limitation period in each case runs at least until the victim has attained the age of 25.[^art_97-2]
 
 <sup>3</sup> If a judgment is issued by a court of first instance before expiry of the limitation period, the time limit no longer applies.
 
 <sup>4</sup> The limitation of the right to prosecute in the case of sexual acts with children (Art. 187) and dependent minors (Art. 188) and offences under Articles 111–113, 122, 182, 189–191 and 195 involving a child under 16 is governed by paragraphs 1–3 if the offence was committed before the amendment of 5 October 2001[^art_97-3] came into force and the limitation of the right to prosecute had not yet taken effect.[^art_97-4]
 
 [^art_97-1]: Amended by No I 1 of the FA of 21 June 2013 (Extension of Prosecution Time Limits), in force since 1 Jan. 2014 ([AS **2013** 4417](https://fedlex.data.admin.ch/eli/oc/2013/783); [BBl **2012** 9253](https://fedlex.data.admin.ch/eli/fga/2012/1719)).
-[^art_97-2]: Amended by Annex No 1 of the FedD of 27 Sept. 2013 (Lanzarote Convention), in force since 1 July 2014 ([AS **2014** 1159](https://fedlex.data.admin.ch/eli/oc/2014/248); [BBl **2012** 7571](https://fedlex.data.admin.ch/eli/fga/2012/1181)).
+[^art_97-2]: Amended by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 ([AS **2024** 27](https://fedlex.data.admin.ch/eli/oc/2024/27); [BBl **2018** 2827](https://fedlex.data.admin.ch/eli/fga/2018/1154); [**2022** 687](https://fedlex.data.admin.ch/eli/fga/2022/687), [1011](https://fedlex.data.admin.ch/eli/fga/2022/1011)).
 [^art_97-3]: [AS **2002** 2993](https://fedlex.data.admin.ch/eli/oc/2002/430)
 [^art_97-4]: Amended by Art. 2 No 1 of the FedD of 24 March 2006 on the Approval and Implementation of the Optional Protocol of 25 May 2000 to the Convention on the Rights of the Child, on the Sale of Children, Child Prostitution and Child Pornography, in force since 1 Dec. 2006 ([AS **2006** 5437](https://fedlex.data.admin.ch/eli/oc/2006/823)5440; [BBl **2005** 2807](https://fedlex.data.admin.ch/eli/fga/2005/433)).
 
@@ -1848,14 +1854,14 @@ The limitation period begins on the day on which the judgment becomes legally en
 - a. genocide (Art. 264);
 - b. crimes against humanity (Art. 264*a* para. 1 and 2);
 - c. war crimes (Art. 264*c* para. 1–3, 264*d* para. 1 and 2, 264*e* para. 1 and 2, 264*f*, 264*g* para. 1 and 2 and 264*h*);
-- d. felonies that have caused or threatened to cause danger to life and limb to a large number of persons as a method of extortion or duress, in particular through the use of means of mass destruction, the causing of catastrophes, or as part of a hostage taking offence.
-- e.[^art_101-1] sexual acts with children (Art. 187 No 1), indecent assault (Art. 189), rape (Art. 190), sexual acts with persons incapable of judgement or resistance (Art. 191), sexual acts with persons in institutional care, prisoners and persons on remand (Art. 192 para. 1) and exploitation of a person in a position of need or dependency (Art. 193 para. 1) if committed against children under the age of 12.[^art_101-2]
+- d. felonies that have caused or threatened to cause danger to life and limb to a large number of persons as a method of extortion or duress, in particular through the use of means of mass destruction, the causing of catastrophes, or as part of a hostage taking offence;
+- e.[^art_101-1] sexual acts with children (Art. 187 Nos 1 and 1<sup>bis</sup>), sexual abuse and indecent assault (Art. 189), rape (Art. 190), sexual acts with persons incapable of proper judgement or resistance (Art. 191), exploitation of a person in a position of need or dependency (Art. 193) and deception as to the sexual character of an act (Art. 193*a*) if committed against children under the age of 12.[^art_101-2]
 
 <sup>2</sup> If the right to prosecute the offence would have become time barred had Articles 97 and 98 applied, the court may in its discretion impose a more lenient penalty.
 
 <sup>3</sup> Paragraphs 1 letters a, c and d and paragraph 2 apply if the right to prosecute or execute the sentence had not become time barred by 1 January 1983 in accordance with the law applicable until that point in time. Paragraph 1 letter b applies if the right to prosecute or execute the penalty has not become time barred under the previous law when the Amendment of 18 June 2010 to this Code comes into force. Paragraph 1 letter e applies if the prosecution or the sentence has not become time barred by 30 November 2008 in accordance with the law applicable until that point in time.[^art_101-3][^art_101-4]
 
-[^art_101-1]: Inserted by No I 1 of the FA of 15 June 2012 (Non-applicability of Limitation to Sexual or Pornography Offences against Prepubescent Children), in force since 1 Jan. 2013 ([AS **2012** 5951](https://fedlex.data.admin.ch/eli/oc/2012/696); [BBl **2011** 5977](https://fedlex.data.admin.ch/eli/fga/2011/883)).
+[^art_101-1]: Inserted by No I 1 of the FA of 15 June 2012 (Non-applicability of Limitation to Sexual or Pornography Offences against Prepubescent Children), ([AS **2012** 5951](https://fedlex.data.admin.ch/eli/oc/2012/696); [BBl **2011** 5977](https://fedlex.data.admin.ch/eli/fga/2011/883)). Amended by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 ([AS **2024** 27](https://fedlex.data.admin.ch/eli/oc/2024/27); [BBl **2018** 2827](https://fedlex.data.admin.ch/eli/fga/2018/1154); [**2022** 687](https://fedlex.data.admin.ch/eli/fga/2022/687), [1011](https://fedlex.data.admin.ch/eli/fga/2022/1011)).
 [^art_101-2]: Amended by No I 1 of the FA of 18 June 2010 on the Amendment of Federal Legislation in Implementation of the Rome Statue of the International Criminal Court, in force since 1 Jan. 2011 ([AS **2010** 4963](https://fedlex.data.admin.ch/eli/oc/2010/704); [BBl **2008** 3863](https://fedlex.data.admin.ch/eli/fga/2008/807)).
 [^art_101-3]: Third sentence inserted by No I 1 of the FA of 15 June 2012 (Non-applicability of Limitation to Sexual or Pornography Offences against Prepubescent Children), in force since 1 Jan. 2013 ([AS **2012** 5951](https://fedlex.data.admin.ch/eli/oc/2012/696); [BBl **2011** 5977](https://fedlex.data.admin.ch/eli/fga/2011/883)).
 [^art_101-4]: Amended by No I 1 of the FA of 18 June 2010 on the Amendment of Federal Legislation in Implementation of the Rome Statue of the International Criminal Court, in force since 1 Jan. 2011 ([AS **2010** 4963](https://fedlex.data.admin.ch/eli/oc/2010/704); [BBl **2008** 3863](https://fedlex.data.admin.ch/eli/fga/2008/807)).
@@ -2346,7 +2352,7 @@ Any person who for his own or another's benefit unlawfully uses financial assets
 
 <sup>2</sup> If the offender acts for his own or for another's unlawful gain, a custodial sentence not exceeding five years or to monetary penalty shall be imposed.
 
-##### Unauthorised obtaining of data
+##### Data theft
 
 ###### Art. 143
 
@@ -2690,7 +2696,7 @@ Any debtor who, in the knowledge of his inability to pay and with a view to show
 
 ###### Art. 168[^art_168-1]
 
-<sup>1</sup> Any person who:
+Any person who:
 
 - a. gives or promises a creditor or his representative special advantages in order to obtain his vote at the creditors' meeting or on the creditors' committee, or to obtain his consent to or rejection of a judicial composition agreement;
 - b. gives or promises the administrator in bankruptcy, a member of the bankruptcy administration, the Commissioner, or the liquidator special advantages in order to influence his decisions;
@@ -2742,11 +2748,13 @@ shall be liable to a custodial sentence not exceeding three years or to a moneta
 
 #### 4. General provisions
 
-##### Art. 172[^art_172-1]
+##### …
+
+###### Art. 172[^art_172-1]
 
 [^art_172-1]: Repealed by No II 3 of the FA of 13 Dec. 2002, with effect from 1 Jan. 2007 ([AS **2006** 3459](https://fedlex.data.admin.ch/eli/oc/2006/549)3535; BBl **1999** 1979).
 
-##### Art. 172<sup>bis</sup>[^art_172bis-1]
+###### Art. 172<sup>bis</sup>[^art_172bis-1]
 
 [^art_172bis-1]: Repealed by No I 1 of the FA of 19 June 2015 (Amendments to the Law of Criminal Sanctions), with effect from 1 Jan. 2018 ([AS **2016** 1249](https://fedlex.data.admin.ch/eli/oc/2016/249); [BBl **2012** 4721](https://fedlex.data.admin.ch/eli/fga/2012/670)).
 
@@ -2756,7 +2764,7 @@ shall be liable to a custodial sentence not exceeding three years or to a moneta
 
 <sup>1</sup> Where the offence relates only to a minor asset value or where only a minor loss is incurred, the offender shall be liable on complaint to a fine.
 
-<sup>2</sup> This provision does not apply to aggravated theft (Art. 139 para. 2[^art_172ter-1] and 3), robbery or extortion.
+<sup>2</sup> This provision does not apply to aggravated theft (Art. 139 nos 2[^art_172ter-1] and 3), robbery or extortion.
 
 [^art_172ter-1]: This number is now repealed.
 
@@ -3088,111 +3096,115 @@ Any person who, against the will of the lawful occupants enters a building, an a
 
 [^title_five_offences_against_sexual_integ-1]: Amended by No 1 of the FA of 21 June 1991, in force since 1 Oct. 1992 ([AS **1992** 1670](https://fedlex.data.admin.ch/eli/oc/1992/1670_1670_1670)1678; [BBl **1985** II 1009](https://fedlex.data.admin.ch/eli/fga/1985/2_1009_1021_901)).
 
-#### 1. Endangering the development of minors
+#### 1. Sexual acts with children[^1_sexual_acts_with_children-1]
 
-##### Sexual acts with children
+[^1_sexual_acts_with_children-1]: Amended by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 ([AS **2024** 27](https://fedlex.data.admin.ch/eli/oc/2024/27); [BBl **2018** 2827](https://fedlex.data.admin.ch/eli/fga/2018/1154); [**2022** 687](https://fedlex.data.admin.ch/eli/fga/2022/687), [1011](https://fedlex.data.admin.ch/eli/fga/2022/1011)).
 
-###### Art. 187
+##### Art. 187
 
 <sup>1.</sup> Any person who engages in a sexual act with a child under 16 years of age, or,
 
-incites a child to commit such an activity, or
+incites a child to commit such an act, or
 
-involves a child in a sexual act,
+involves a child in a such an act,
 
-shall be liable to a custodial sentence not exceeding five years or to a monetary penalty.
+shall be liable to a custodial sentence not exceeding five years or to a monetary penalty.[^art_187-1]
 
-<sup>2.</sup> No penalty may be imposed if the difference in age between the persons involved is three years or less.
+1<sup>bis</sup>. If the child is under the age of 12 and if the offender engages in a sexual act with the child or causes the child to engage in a sexual act with another person or with an animal, a custodial sentence of between one and five years shall be imposed.[^art_187-2]
 
-<sup>3.</sup> If the offender has not reached the age of 20 at the time of the act or the first of the acts, and if there are special circumstances, or if the child is the spouse or registered partner of the offender, the responsible authority may dispense with prosecution, referral to the court or the imposition of a penalty.[^art_187-1]
+<sup>2.</sup> No penalty may be imposed if the difference in age between the persons involved does not exceed three years.
 
-<sup>4.</sup> If the offender acts under the misconception that the child is 16 years of age or older, but he would not have made this error had he exercised due care, a custodial sentence not exceeding three years or a monetary penalty shall be imposed.
+<sup>3.</sup> If the offender has not reached the age of 20 at the time of the act or the first of the acts, and if there are special circumstances, the responsible authority may dispense with prosecution, referral to court or the imposition of a penalty.[^art_187-3]
 
-<sup>5.</sup> ...[^art_187-2]
+<sup>4.</sup> If the offender acts under the misconception that the child is 16 years of age or older, but they would not have made this error had they exercised due care, a custodial sentence not exceeding three years or a monetary penalty shall be imposed.
 
-<sup>6.</sup> ...[^art_187-3]
+<sup>5.</sup> ...[^art_187-4]
 
-[^art_187-1]: Amended by No I 1 of the FA of 13 Dec. 2013 on Activity Prohibition Orders and Contact Prohibition and Exclusion Orders, in force since 1 Jan. 2015 ([AS **2014** 2055](https://fedlex.data.admin.ch/eli/oc/2014/355); [BBl **2012** 8819](https://fedlex.data.admin.ch/eli/fga/2012/1575)).
-[^art_187-2]: Repealed by No I of the FA of 21 March 1997, with effect from 1 Sept. 1997 ([AS **1997** 1626](https://fedlex.data.admin.ch/eli/oc/1997/1626_1626_1626); [BBl **1996** IV 1318](https://fedlex.data.admin.ch/eli/fga/1996/4_1318_1315_1135)1322).
-[^art_187-3]: Inserted by No I of the FA of 21 March 1997 ([AS **1997** 1626](https://fedlex.data.admin.ch/eli/oc/1997/1626_1626_1626); [BBl **1996** IV 1318](https://fedlex.data.admin.ch/eli/fga/1996/4_1318_1315_1135)1322). Repealed by No I of the FA of 5 Oct. 2001 (Limitation of Right to Prosecute in general and in cases of Sexual Offences against Children), with effect from 1 Oct. 2002 ([AS **2002** 2993](https://fedlex.data.admin.ch/eli/oc/2002/430); [BBl **2000** 2943](https://fedlex.data.admin.ch/eli/fga/2000/612)).
+<sup>6.</sup> ...[^art_187-5]
+
+[^art_187-1]: Amended by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 ([AS **2024** 27](https://fedlex.data.admin.ch/eli/oc/2024/27); [BBl **2018** 2827](https://fedlex.data.admin.ch/eli/fga/2018/1154); [**2022** 687](https://fedlex.data.admin.ch/eli/fga/2022/687), [1011](https://fedlex.data.admin.ch/eli/fga/2022/1011)).
+[^art_187-2]: Inserted by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 ([AS **2024** 27](https://fedlex.data.admin.ch/eli/oc/2024/27); [BBl **2018** 2827](https://fedlex.data.admin.ch/eli/fga/2018/1154); [**2022** 687](https://fedlex.data.admin.ch/eli/fga/2022/687), [1011](https://fedlex.data.admin.ch/eli/fga/2022/1011)).
+[^art_187-3]: Amended by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 ([AS **2024** 27](https://fedlex.data.admin.ch/eli/oc/2024/27); [BBl **2018** 2827](https://fedlex.data.admin.ch/eli/fga/2018/1154); [**2022** 687](https://fedlex.data.admin.ch/eli/fga/2022/687), [1011](https://fedlex.data.admin.ch/eli/fga/2022/1011)).
+[^art_187-4]: Repealed by No I of the FA of 21 March 1997, with effect from 1 Sept. 1997 ([AS **1997** 1626](https://fedlex.data.admin.ch/eli/oc/1997/1626_1626_1626); [BBl **1996** IV 1318](https://fedlex.data.admin.ch/eli/fga/1996/4_1318_1315_1135)1322).
+[^art_187-5]: Inserted by No I of the FA of 21 March 1997 ([AS **1997** 1626](https://fedlex.data.admin.ch/eli/oc/1997/1626_1626_1626); [BBl **1996** IV 1318](https://fedlex.data.admin.ch/eli/fga/1996/4_1318_1315_1135)1322). Repealed by No I of the FA of 5 Oct. 2001 (Limitation of Right to Prosecute in general and in cases of Sexual Offences against Children), with effect from 1 Oct. 2002 ([AS **2002** 2993](https://fedlex.data.admin.ch/eli/oc/2002/430); [BBl **2000** 2943](https://fedlex.data.admin.ch/eli/fga/2000/612)).
+
+#### 2. Offences against sexual liberty and integrity.
 
 ##### Sexual acts with dependent persons
 
-###### Art. 188
+###### Art. 188[^art_188-1]
 
-<sup>1.</sup> Any person who commits a sexual act by exploiting his or her relationship with a minor over the age of 16 who is dependent on him due to a relationship arising from the minor's education, care or employment or another form of dependent relationship,
+Any person who commits a sexual act by exploiting his or her relationship with a minor of at least 16 years of age who is dependent on them due to a relationship arising from the minor's education, care or employment or another form of dependent relationship,
 
 any person who encourages such a minor to commit a sexual act by exploiting such a relationship,
 
-shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
+shall be liable to a custodial sentence not exceeding five years or to a monetary penalty.
 
-<sup>2.</sup> If the minor is the spouse or registered partner of the offender, the responsible authority may dispense with prosecution, referral to the court or the imposition of a penalty.[^art_188-1]
+[^art_188-1]: Amended by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 ([AS **2024** 27](https://fedlex.data.admin.ch/eli/oc/2024/27); [BBl **2018** 2827](https://fedlex.data.admin.ch/eli/fga/2018/1154); [**2022** 687](https://fedlex.data.admin.ch/eli/fga/2022/687), [1011](https://fedlex.data.admin.ch/eli/fga/2022/1011)).
 
-[^art_188-1]: Amended by Annex No 18 of the Same-Sex Partnership Act of 18 June 2004, in force since 1 Jan. 2007 ([AS **2005** 5685](https://fedlex.data.admin.ch/eli/oc/2005/782); [BBl **2003** 1288](https://fedlex.data.admin.ch/eli/fga/2003/194)).
+##### Sexual abuse and indecent assault
 
-#### 2. Offences against sexual liberty and honour
+###### Art. 189[^art_189-1]
 
-##### Indecent assault
+<sup>1</sup> Any person who, against the will of another person, performs a sexual act on that person or has that person perform such an act on them or who exploits that person’s state of shock to that end shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
-###### Art. 189
+<sup>2</sup> Any person who uses threats, force or psychological pressure on another person or makes that other person incapable of resistance in order to compel that person to carry out or tolerate a sexual act shall be liable to a custodial sentence not exceeding ten years or to a monetary penalty.
 
-<sup>1</sup> Any person who uses threats, force or psychological pressure on another person or makes that other person incapable of resistance in order to compel him or her to tolerate a sexual act similar to intercourse or any other sexual act shall be liable to a custodial sentence not exceeding ten years or to a monetary penalty.
+<sup>3</sup> If the offender acts with cruelty, and if in particular they make use of an offensive weapon or any other dangerous object, the penalty is a custodial sentence of not less than one year.
 
-<sup>2</sup> ...[^art_189-1]
-
-<sup>3</sup> If the offender acts with cruelty, and if in particular he makes use of an offensive weapon or any other dangerous object, the penalty is a custodial sentence of not less than three years.[^art_189-2]
-
-[^art_189-1]: Repealed by No I of the FA of 3 Oct. 2003 (Prosecution of Offences within Marriage or Registered Partnerships), with effect from 1 April 2004 ([AS **2004** 1403](https://fedlex.data.admin.ch/eli/oc/2004/176)1407; [BBl **2003** 1909](https://fedlex.data.admin.ch/eli/fga/2003/226)[1937](https://fedlex.data.admin.ch/eli/fga/2003/228)).
-[^art_189-2]: Amended by No I of the FA of 3 Oct. 2003 (Prosecution of Offences within Marriage or Registered Partnerships), in force since 1 April 2004 ([AS **2004** 1403](https://fedlex.data.admin.ch/eli/oc/2004/176)1407; [BBl **2003** 1909](https://fedlex.data.admin.ch/eli/fga/2003/226)[1937](https://fedlex.data.admin.ch/eli/fga/2003/228)).
+[^art_189-1]: Amended by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 ([AS **2024** 27](https://fedlex.data.admin.ch/eli/oc/2024/27); [BBl **2018** 2827](https://fedlex.data.admin.ch/eli/fga/2018/1154); [**2022** 687](https://fedlex.data.admin.ch/eli/fga/2022/687), [1011](https://fedlex.data.admin.ch/eli/fga/2022/1011)).
 
 ##### Rape
 
-###### Art. 190
+###### Art. 190[^art_190-1]
 
-<sup>1</sup> Any person who forces a person of the female sex by threats or violence, psychological pressure or by being made incapable of resistance to submit to sexual intercourse shall be liable to a custodial sentence of from one to ten years.
+<sup>1</sup> Any person who, against the will of another person, has sexual intercourse with that person, commits an act with that person similar to sexual intercourse involving penetration of the body, or who has that person perform such an act or who exploits that person’s state of shock to that end shall be liable to a custodial sentence not exceeding five years.
 
-<sup>2</sup> ...[^art_190-1]
+<sup>2</sup> Any person who forces another person to engage in or tolerate sexual intercourse or an act similar to sexual intercourse involving penetration of the body by using threats or violence, psychological pressure or by being made incapable of resistance shall be liable to a custodial sentence of from one to ten years.
 
-<sup>3</sup> If the offender acts with cruelty, and if in particular he makes use of an offensive weapon or any other dangerous object, the penalty is a custodial sentence of not less than three years.[^art_190-2]
+<sup>3</sup> If the offender in paragraph 2 acts with cruelty, and if they make use of an offensive weapon or any other dangerous object, the penalty shall be a custodial sentence of not less than three years.
 
-[^art_190-1]: Repealed by No I of the FA of 3 Oct. 2003 (Prosecution of Offences within Marriage or Registered Partnerships), with effect from 1 April 2004 ([AS **2004** 1403](https://fedlex.data.admin.ch/eli/oc/2004/176)1407; [BBl **2003** 1909](https://fedlex.data.admin.ch/eli/fga/2003/226)[1937](https://fedlex.data.admin.ch/eli/fga/2003/228)).
-[^art_190-2]: Amended by No I of the FA of 3 Oct. 2003 (Prosecution of Offences within Marriage or Registered Partnerships), in force since 1 April 2004 ([AS **2004** 1403](https://fedlex.data.admin.ch/eli/oc/2004/176)1407; [BBl **2003** 1909](https://fedlex.data.admin.ch/eli/fga/2003/226)[1937](https://fedlex.data.admin.ch/eli/fga/2003/228)).
+[^art_190-1]: Amended by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 ([AS **2024** 27](https://fedlex.data.admin.ch/eli/oc/2024/27); [BBl **2018** 2827](https://fedlex.data.admin.ch/eli/fga/2018/1154); [**2022** 687](https://fedlex.data.admin.ch/eli/fga/2022/687), [1011](https://fedlex.data.admin.ch/eli/fga/2022/1011)).
 
-##### Sexual acts with persons incapable of judgement or resistance
+##### Abuse of persons incapable of proper judgement or resistance
 
-###### Art. 191
+###### Art. 191[^art_191-1]
 
-Any person who, in the knowledge that another person is incapable of judgement or resistance, has sexual intercourse with, or commits an act similar to sexual intercourse or any other sexual act on that person shall be liable to a custodial sentence not exceeding ten years or to a monetary penalty.
+Any person who has sexual intercourse with, or commits an act similar to sexual intercourse or any other sexual act with a person who is incapable of proper judgement or resistance shall be liable to a custodial sentence not exceeding ten years or to a monetary penalty.
 
-##### Sexual acts with persons in institutional care, prisoners and persons on remand
+[^art_191-1]: Amended by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 ([AS **2024** 27](https://fedlex.data.admin.ch/eli/oc/2024/27); [BBl **2018** 2827](https://fedlex.data.admin.ch/eli/fga/2018/1154); [**2022** 687](https://fedlex.data.admin.ch/eli/fga/2022/687), [1011](https://fedlex.data.admin.ch/eli/fga/2022/1011)).
 
-###### Art. 192
+###### Art. 192[^art_192-1]
 
-<sup>1</sup> Any person who, by abusing a dependent relationship with a person in institutional care, an inmate of an institution, a prisoner, a detainee or a person on remand, induces the dependent person to commit or submit to a sexual act, shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
-
-<sup>2</sup> If the person harmed is the spouse or registered partner of the offender, the responsible authority may dispense with prosecution, referral to the court or the imposition of a penalty.[^art_192-1]
-
-[^art_192-1]: Amended by Annex No 18 of the Same-Sex Partnership Act of 18 June 2004, in force since 1 Jan. 2007 ([AS **2005** 5685](https://fedlex.data.admin.ch/eli/oc/2005/782); [BBl **2003** 1288](https://fedlex.data.admin.ch/eli/fga/2003/194)).
+[^art_192-1]: Repealed by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, with effect from 1 July 2024 ([AS **2024** 27](https://fedlex.data.admin.ch/eli/oc/2024/27); [BBl **2018** 2827](https://fedlex.data.admin.ch/eli/fga/2018/1154); [**2022** 687](https://fedlex.data.admin.ch/eli/fga/2022/687), [1011](https://fedlex.data.admin.ch/eli/fga/2022/1011)).
 
 ##### Exploitation of a person in a position of need or dependency
 
-###### Art. 193
+###### Art. 193[^art_193-1]
 
-<sup>1</sup> Any person who induces another to commit or submit to a sexual act by exploiting a position of need or a dependent relationship based on employment or another dependent relationship shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
+Any person who induces another to commit or submit to a sexual act by exploiting a position of need or a dependent relationship based on employment or another dependent relationship shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
-<sup>2</sup> If the person harmed is the spouse or registered partner of the offender, the responsible authority may dispense with prosecution, referral to the court or the imposition of a penalty.[^art_193-1]
+[^art_193-1]: Amended by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 ([AS **2024** 27](https://fedlex.data.admin.ch/eli/oc/2024/27); [BBl **2018** 2827](https://fedlex.data.admin.ch/eli/fga/2018/1154); [**2022** 687](https://fedlex.data.admin.ch/eli/fga/2022/687), [1011](https://fedlex.data.admin.ch/eli/fga/2022/1011)).
 
-[^art_193-1]: Amended by Annex No 18 of the Same-Sex Partnership Act of 18 June 2004, in force since 1 Jan. 2007 ([AS **2005** 5685](https://fedlex.data.admin.ch/eli/oc/2005/782); [BBl **2003** 1288](https://fedlex.data.admin.ch/eli/fga/2003/194)).
+##### Deception as to the sexual character of an act
+
+###### Art. 193*a*[^art_193a-1]
+
+Any person who, in exercising a professional or organised extra-professional activity in the health sector, performs a sexual act on a person or has a person perform a sexual act on them and deceives them as to the nature of the act or exploits their misconception about the nature of the act shall be liable to a custodial sentence not exceeding five years or to a monetary penalty.
+
+[^art_193a-1]: Inserted by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 ([AS **2024** 27](https://fedlex.data.admin.ch/eli/oc/2024/27); [BBl **2018** 2827](https://fedlex.data.admin.ch/eli/fga/2018/1154); [**2022** 687](https://fedlex.data.admin.ch/eli/fga/2022/687), [1011](https://fedlex.data.admin.ch/eli/fga/2022/1011)).
 
 ##### Indecent conduct
 
-###### Art. 194
+###### Art. 194[^art_194-1]
 
-<sup>1</sup> Any person who engages in an act of indecent conduct shall be liable on complaint to a monetary penalty.[^art_194-1]
+<sup>1</sup> Any person who engages in an act of indecent conduct shall be liable on complaint to a fine.
 
-<sup>2</sup> If the offender undergoes medical treatment, the criminal proceedings may be suspended. They may be resumed if the offender refuses to continue treatment.
+<sup>2</sup> In serious cases, a monetary penalty shall be imposed. The offence shall be prosecuted on complaint.
 
-[^art_194-1]: Penalties revised by No II 1 of the FA of 19 June 2015 (Amendment to the Law on Criminal Sanctions), in force since 1 Jan. 2018 ([AS **2016** 1249](https://fedlex.data.admin.ch/eli/oc/2016/249); [BBl **2012** 4721](https://fedlex.data.admin.ch/eli/fga/2012/670)).
+<sup>3</sup> If the accused undergoes medical treatment as ordered by the competent authority, the criminal proceedings shall be discontinued.
+
+[^art_194-1]: Amended by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 ([AS **2024** 27](https://fedlex.data.admin.ch/eli/oc/2024/27); [BBl **2018** 2827](https://fedlex.data.admin.ch/eli/fga/2018/1154); [**2022** 687](https://fedlex.data.admin.ch/eli/fga/2022/687), [1011](https://fedlex.data.admin.ch/eli/fga/2022/1011)).
 
 #### 3. Exploitation of sexual acts
 
@@ -3200,12 +3212,12 @@ Any person who, in the knowledge that another person is incapable of judgement o
 
 ###### Art. 195[^art_195-1]
 
-Any person who
+Any person who:
 
-- a. induces a minor into prostitution or encourages a minor in his or her prostitution with the intention of securing a financial advantage
-- b. induces a person into prostitution by exploiting his or her dependence or a financial advantage,
-- c. restricts the freedom to act of a prostitute by supervising him or her in the course of his or her activities or by exercising control over the location, time, volume or other aspects of his or her work as a prostitute or,
-- d. makes a person remain a prostitute against his or her will,
+- a. induces a minor into prostitution or encourages a minor to engage in prostitution with the intention of securing a financial advantage
+- b. induces a person into prostitution by exploiting that person’s dependency or with the intention of securing a financial advantage,
+- c. restricts the freedom to act of a prostitute by supervising them in the course of their activities or by exercising control over the location, time, volume or other aspects of their work as a prostitute or,
+- d. makes a person remain a prostitute against their will,
 
 shall be liable to a custodial sentence not exceeding ten years or to a monetary penalty.
 
@@ -3225,35 +3237,72 @@ Any person who carries out sexual acts with a minor or induces a minor to carry 
 
 <sup>1</sup> Any person who offers, shows, passes on or makes accessible to a person under the age of 16 pornographic documents, sound or visual recordings, depictions or other items of a similar nature or pornographic performances, or broadcasts any of the same on radio or television shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
-<sup>2.</sup> Any person who exhibits in public items or performances as described in paragraph 1 above or shows or otherwise offers the same unsolicited to others shall be liable to a fine. Any person who, in advance, draws the attention of visitors to private exhibitions or performances to their pornographic character does not commit an offence.
+<sup>2.</sup> Any person who exhibits in public items or recordings as described in paragraph 1 above or shows or otherwise offers the same unsolicited to others shall be liable to a fine. Any person who, in advance, draws the attention of visitors to private exhibitions or performances to their pornographic character does not commit an offence.
 
 <sup>3</sup> Any person who recruits or causes a minor to participate in a pornographic performance shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
-<sup>4</sup> Any person who produces, imports, stores, markets, advertises, exhibits, offers, shows, passes on or makes accessible to others, acquires, or procures or possesses via electronic media or otherwise items or performances as described in paragraph 1 above that contain sexual acts involving animals, acts of violence involving adults or non-genuine sexual acts with minors shall be liable to a custodial sentence not exceeding three years or to a monetary penalty. If the items or performances contain genuine sexual acts with minors, the penalty is a custodial sentence not exceeding five years or a monetary penalty.
+<sup>4</sup> Any person who produces, imports, stores, markets, advertises, exhibits, offers, shows, passes on or makes accessible to others, acquires, or procures or possesses via electronic media or otherwise items or recordings as described in paragraph 1 above that contain sexual acts involving animals or non-genuine sexual acts with minors shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
-<sup>5</sup> Any person who consumes or who for his or her own consumption produces, imports, stores, acquires or procures or possesses via electronic media or otherwise items or performances as described in paragraph 1 above that contain sexual acts involving animals, acts of violence involving adults or non-genuine sexual acts with minors shall be liable to a custodial sentence not exceeding one year or to a monetary penalty. If the items or performances contain genuine sexual acts with minors, a custodial sentence not exceeding three years or a monetary penalty shall be imposed.
+If the items or recordings contain genuine sexual acts with minors, the penalty is a custodial sentence not exceeding five years or a monetary penalty.[^art_197-2]
 
-<sup>6</sup> In the case offences under paragraphs 4 and 5, the items shall be forfeited.
+<sup>5</sup> Any person who consumes or who for their own consumption produces, imports, stores, acquires or procures or possesses via electronic media or otherwise items or recordings as described in paragraph 1 above that contain sexual acts involving animals or non-genuine sexual acts with minors shall be liable to a custodial sentence not exceeding one year or to a monetary penalty.
 
-<sup>7</sup> If the offender acts for financial gain, the custodial sentence must be combined with a monetary penalty.
+If the items or recordings contain genuine sexual acts with minors, a custodial sentence not exceeding three years or a monetary penalty shall be imposed.[^art_197-3]
 
-<sup>8</sup> Minors over the age of 16 are not liable to any penalty if by mutual consent they produce items or performances as described in paragraph 1 above that involve each other, or possess or consume such items or performances.
+<sup>6</sup> In the case of offences under paragraphs 4 and 5, the items shall be forfeited.
+
+<sup>7</sup> …[^art_197-4]
+
+<sup>8</sup> Any person who produces, possesses or consumes items or recordings as described in paragraph 1 above involving a minor or makes such items or recordings accessible to the person shown shall not commit an offence provided:
+
+- a. the minor has consented;
+- b. the person producing the image or performance does not make or promise to make any payment therefor; and
+- c. the difference in age between the participants does not exceed three years.[^art_197-5]
+
+<sup>8bis</sup> It shall not be an offence for a minor to produce, possess or consume items or recordings as described in paragraph 1 or to make the same accessible to another person with that person’s consent.
+
+The person who makes these items or recordings accessible shall not commit an offence by possessing and consuming them provided:
+
+- a. they do not make or promise to make payment therefor;
+- b. the participants know each other; and
+- c. the participants are adults or, if at least one of them is a minor, the difference in age between them does not exceed three years.[^art_197-6]
 
 <sup>9</sup> Items or recordings as described in paragraphs 1–5 above are not regarded as pornographic if they have a cultural or scientific value that justifies their protection by law.
 
 [^art_197-1]: Amended by Annex No 1 of the FedD of 27 Sept. 2013 (Lanzarote Convention), in force since 1 July 2014 ([AS **2014** 1159](https://fedlex.data.admin.ch/eli/oc/2014/248); [BBl **2012** 7571](https://fedlex.data.admin.ch/eli/fga/2012/1181)).
+[^art_197-2]: Amended by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 ([AS **2024** 27](https://fedlex.data.admin.ch/eli/oc/2024/27); [BBl **2018** 2827](https://fedlex.data.admin.ch/eli/fga/2018/1154); [**2022** 687](https://fedlex.data.admin.ch/eli/fga/2022/687), [1011](https://fedlex.data.admin.ch/eli/fga/2022/1011)).
+[^art_197-3]: Amended by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 ([AS **2024** 27](https://fedlex.data.admin.ch/eli/oc/2024/27); [BBl **2018** 2827](https://fedlex.data.admin.ch/eli/fga/2018/1154); [**2022** 687](https://fedlex.data.admin.ch/eli/fga/2022/687), [1011](https://fedlex.data.admin.ch/eli/fga/2022/1011)).
+[^art_197-4]: Repealed by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, with effect from 1 July 2024 ([AS **2024** 27](https://fedlex.data.admin.ch/eli/oc/2024/27); [BBl **2018** 2827](https://fedlex.data.admin.ch/eli/fga/2018/1154); [**2022** 687](https://fedlex.data.admin.ch/eli/fga/2022/687), [1011](https://fedlex.data.admin.ch/eli/fga/2022/1011)).
+[^art_197-5]: Amended by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 ([AS **2024** 27](https://fedlex.data.admin.ch/eli/oc/2024/27); [BBl **2018** 2827](https://fedlex.data.admin.ch/eli/fga/2018/1154); [**2022** 687](https://fedlex.data.admin.ch/eli/fga/2022/687), [1011](https://fedlex.data.admin.ch/eli/fga/2022/1011)).
+[^art_197-6]: Inserted by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 ([AS **2024** 27](https://fedlex.data.admin.ch/eli/oc/2024/27); [BBl **2018** 2827](https://fedlex.data.admin.ch/eli/fga/2018/1154); [**2022** 687](https://fedlex.data.admin.ch/eli/fga/2022/687), [1011](https://fedlex.data.admin.ch/eli/fga/2022/1011)).
 
-#### 5. Contraventions against sexual integrity
+#### 5. Unauthorised passing on of private sexual content
+
+##### Art. 197*a*[^art_197a-1]
+
+<sup>1</sup> Any person who passes on private sexual content, in particular documents, sound or visual recordings, depictions or other items or performances, without the consent of the person recognisable therein, shall on complaint be liable to a custodial sentence not exceeding one year or to a monetary penalty.
+
+<sup>2</sup> If the offender has published the content, a custodial sentence not exceeding three years or a monetary penalty shall be imposed.
+
+[^art_197a-1]: Inserted by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 ([AS **2024** 27](https://fedlex.data.admin.ch/eli/oc/2024/27); [BBl **2018** 2827](https://fedlex.data.admin.ch/eli/fga/2018/1154); [**2022** 687](https://fedlex.data.admin.ch/eli/fga/2022/687), [1011](https://fedlex.data.admin.ch/eli/fga/2022/1011)).
+
+#### 6. Contraventions against sexual integrity
 
 ##### Sexual harassment
 
-###### Art. 198
+###### Art. 198[^art_198-1]
 
-Any person who causes offence by performing a sexual act in the presence of another who does not expect it,
+<sup>1</sup> Any person who causes offence by performing a sexual act in the presence of another who does not expect it,
 
-any person who sexually harasses another physically or through the use of indecent language,
+any person who sexually harasses another physically or through the use of indecent language, writings or images
 
 shall be liable on complaint to a fine.
+
+<sup>2</sup> The competent authority may require the person concerned to attend a course. If they complete the required course successfully, the proceedings shall be discontinued.
+
+<sup>3</sup> The competent authority shall decide on the procedural costs and on any claims made by the civil party.
+
+[^art_198-1]: Amended by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 ([AS **2024** 27](https://fedlex.data.admin.ch/eli/oc/2024/27); [BBl **2018** 2827](https://fedlex.data.admin.ch/eli/fga/2018/1154); [**2022** 687](https://fedlex.data.admin.ch/eli/fga/2022/687), [1011](https://fedlex.data.admin.ch/eli/fga/2022/1011)).
 
 ##### Unauthorised practice of prostitution
 
@@ -3261,11 +3310,13 @@ shall be liable on complaint to a fine.
 
 Any person who violates the cantonal regulations on the permitted locations or times at which prostitution may be practised or the manner in which it may be practised, or on the prevention of related public nuisance shall be liable to a fine.
 
-#### 6. Joint commission
+#### 7. Joint commission
 
-##### Art. 200
+##### Art. 200[^art_200-1]
 
-Where any person commits an offence under this Title jointly with one or more others, the court may increase the penalty imposed, but may not exceed the standard maximum penalty for the offence by more than an additional half. The court, in imposing the penalty, is bound by the statutory maximum penalty for the type offence in question.
+Where any person commits an offence under this Title jointly with one or more others, the court shall increase the penalty imposed, but may not exceed the standard maximum penalty for the offence by more than an additional half. The court, in imposing the penalty, is bound by the statutory maximum penalty for the type offence in question.
+
+[^art_200-1]: Amended by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 ([AS **2024** 27](https://fedlex.data.admin.ch/eli/oc/2024/27); [BBl **2018** 2827](https://fedlex.data.admin.ch/eli/fga/2018/1154); [**2022** 687](https://fedlex.data.admin.ch/eli/fga/2022/687), [1011](https://fedlex.data.admin.ch/eli/fga/2022/1011)).
 
 ##### Art. 201–212[^art_201-1]
 
@@ -3349,7 +3400,7 @@ Any person who removes a minor from or refuses to return a minor to the person h
 
 <sup>2</sup> If the offender wilfully endangers the life and limb of others, the penalty is a custodial sentence of not less than three years.
 
-<sup>3</sup> If the damage caused is minor, the penalty may be reduced to a custodial sentence of up to three years or to a monetary penalty.
+<sup>3</sup> If the damage caused is minor, the penalty may be reduced to a custodial sentence of up to three years or to a monetary penalty.<br>
 
 #### Negligent arson
 
@@ -3555,6 +3606,8 @@ If the offender carries on a commercial operation to produce or treat animal fee
 
 [^art_236-1]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 ([AS **2023** 259](https://fedlex.data.admin.ch/eli/oc/2023/259); [BBl **2018** 2827](https://fedlex.data.admin.ch/eli/fga/2018/1154)).
 
+### Title Nine: Felonies and Misdemeanours against Public Traffic
+
 #### Disruption of public traffic
 
 ##### Art. 237
@@ -3563,7 +3616,7 @@ If the offender carries on a commercial operation to produce or treat animal fee
 
 If the offender thus knowingly endangers the life and limb of a large number of people, a custodial sentence not exceeding ten years or a monetary penalty shall be imposed.[^art_237-1]
 
-<sup>2.</sup> If the offence is committed through negligence, a custodial sentence not exceeding three years or a monetary penalty shall be imposed.
+<sup>2.</sup> If the offence is committed through negligence, a custodial sentence not exceeding three years or a monetary penalty shall be imposed.<br>
 
 [^art_237-1]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 ([AS **2023** 259](https://fedlex.data.admin.ch/eli/oc/2023/259); [BBl **2018** 2827](https://fedlex.data.admin.ch/eli/fga/2018/1154)).
 
@@ -3766,9 +3819,9 @@ shall be liable to a custodial sentence not exceeding five years or to a monetar
 
 ##### Art. 254
 
-1 Any person who damages, destroys, conceals or misappropriates a document over which he has no exclusive right of disposal, with a view to causing financial loss or damage to the rights of another or in order to obtain an unlawful advantage for himself or another shall be liable to a custodial sentence not exceeding five years or to a monetary penalty.
+<sup>1</sup> Any person who damages, destroys, conceals or misappropriates a document over which he has no exclusive right of disposal, with a view to causing financial loss or damage to the rights of another or in order to obtain an unlawful advantage for himself or another shall be liable to a custodial sentence not exceeding five years or to a monetary penalty.
 
-2 The suppression of documents to the detriment of a relative or family member is prosecuted only on complaint.
+<sup>2</sup> The suppression of documents to the detriment of a relative or family member is prosecuted only on complaint.
 
 #### Official foreign documents
 
@@ -3902,12 +3955,13 @@ Any person who sells, hires, gifts, hands over or procures firearms, weapons pro
 
 ##### Art. 260<sup>sexies</sup>[^art_260sexies-1]
 
-<sup>1</sup> Any person who, with a view to committing a violent felony aimed at intimidating the population or coercing a State or an international organisation to act or refrain from acting,
+<sup>1</sup> Any person who, with a view to committing a violent felony aimed at intimidating the population or coercing a State or an international organisation to act or refrain from acting:
 
 - a. recruits another person to commit or participate in such an offence;
 - b. accepts training or trains others in the manufacture or use of weapons, explosives, radioactive materials, poisonous gases or other devices or dangerous substances for the purpose of committing or participating in the commission of such an offence; or
 - c. travels abroad with the intention of committing, participating in or training for such an offence
-- shall be liable to a custodial sentence not exceeding five years or to a monetary penalty.
+
+shall be liable to a custodial sentence not exceeding five years or to a monetary penalty.
 
 <sup>2</sup> The same penalty shall apply to any person who collects or provides assets with the intention of financing a journey in accordance with paragraph 1 letter c, or any person who organises or recruits others to make such a journey.
 
@@ -3980,7 +4034,7 @@ shall be liable to a custodial sentence not exceeding three years or to a moneta
 
 ##### Art. 264
 
-<sup>1</sup> The penalty is a custodial sentence of life or a custodial sentence of not less than ten years for any person who with the intent to destroy, in whole or in part, a group of persons characterised by their nationality, race, religion or ethnic, social or political affiliation:
+The penalty is a custodial sentence of life or a custodial sentence of not less than ten years for any person who with the intent to destroy, in whole or in part, a group of persons characterised by their nationality, race, religion or ethnic, social or political affiliation:
 
 - a. kills members of such a group, or seriously harms them physically or mentally;
 - b. inflicts living conditions on members of such a group that are calculated to bring about its total or partial destruction;
@@ -4022,7 +4076,7 @@ shall be liable to a custodial sentence not exceeding three years or to a moneta
   - 2. on behalf of or with the acquiescence of a State or political organisation or in violation of a legal duty refuses to give information on the fate or whereabouts of the person concerned;
 - e.
 - f. inflicts severe pain or suffering or serious injury, whether physical or mental, on a person in his or her custody or under his or her control;
-- g. rapes a person of the female gender or, after she has been forcibly made pregnant, confines her unlawfully with the intent of affecting the ethnic composition of a population, forces a person to tolerate a sexual act of comparable severity or forces a person into prostitution or to be sterilised;
+- g.[^art_264a-1] commits rape in accordance with Article 190 paragraph 2 or 3 or an indecent assault in accordance with Article 189 paragraph 2 or 3 of comparable severity on a person, abuses that person by committing a sexual act of comparable severity, or forces a person into prostitution or to be sterilised or, after she has been forcibly made pregnant, confines her unlawfully with the intent of affecting the ethnic composition of a population;
 - h. expels or by other coercive acts displaces persons from an area in which they are lawfully present;
 - i. in violation of international law and for political, racist, ethnic, religious, social or other reasons, severely denies or deprives a group of people of fundamental rights in connection with an offence under Title Twelve<sup>bis</sup> or Title Twelve<sup>ter</sup> or for the purpose of the systematic oppression or domination of an ethnic group;
 - j. commits any other act of a comparable seriousness to the felonies mentioned in this paragraph and thereby causes severe pain or suffering or serious injury, whether physical or mental, to a person.
@@ -4030,6 +4084,8 @@ shall be liable to a custodial sentence not exceeding three years or to a moneta
 <sup>2</sup> In especially serious cases, and in particular where the offence affects a number of persons or the offender acts in a cruel manner, a custodial sentence of life may be imposed.
 
 <sup>3</sup> In less serious cases under paragraph 1 letters c–j, a custodial sentence of not less than one year may be imposed.
+
+[^art_264a-1]: Amended by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 ([AS **2024** 27](https://fedlex.data.admin.ch/eli/oc/2024/27); [BBl **2018** 2827](https://fedlex.data.admin.ch/eli/fga/2018/1154); [**2022** 687](https://fedlex.data.admin.ch/eli/fga/2022/687), [1011](https://fedlex.data.admin.ch/eli/fga/2022/1011)).
 
 ### Title Twelve<sup>ter</sup>:[^title_twelveter_war_crimes-1] War Crimes
 
@@ -4090,12 +4146,14 @@ Articles 264*d*–264*j* apply in connection with international armed conflicts 
 <sup>1</sup> The penalty is a custodial sentence of not less than three years for any person who, in connection with an armed conflict:
 
 - a. causes severe pain or suffering or serious injury or danger, whether physical or mental, to a person protected by international humanitarian law by subjecting that person to a medical procedure that is not justified by the state of his or her health and which does comply with generally recognised medical principles;
-- b. rapes a person of the female gender protected by international humanitarian law or, after she has been forcibly made pregnant, confines her unlawfully with the intent of affecting the ethnic composition of a population, forces a person to tolerate a sexual act of comparable severity or forces a person protected by international humanitarian law into prostitution or to be sterilised;
+- b.[^art_264e-1] commits rape in accordance with Article 190 paragraph 2 or 3 or an indecent assault in accordance with Article 189 paragraph 2 or 3 of comparable severity on a person protected by international humanitarian law, abuses that person by committing a sexual act of comparable severity, or forces that person into prostitution or to be sterilised or, after she has been forcibly made pregnant, confines her unlawfully with the intent of affecting the ethnic composition of a population;
 - c. subjects a person protected by international humanitarian law to especially humiliating and degrading treatment.
 
 <sup>2</sup> In especially serious cases, and in particular where the offence affects a number of persons or the offender acts in a cruel manner, a custodial sentence of life may be imposed.
 
 <sup>3</sup> In less serious cases, a custodial sentence of not less than one year may be imposed.
+
+[^art_264e-1]: Amended by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 ([AS **2024** 27](https://fedlex.data.admin.ch/eli/oc/2024/27); [BBl **2018** 2827](https://fedlex.data.admin.ch/eli/fga/2018/1154); [**2022** 687](https://fedlex.data.admin.ch/eli/fga/2022/687), [1011](https://fedlex.data.admin.ch/eli/fga/2022/1011)).
 
 ##### c. Recruitment and use of child soldiers
 
@@ -4245,9 +4303,9 @@ endangering the independence of the Confederation by bringing about the interfer
 
 shall be liable to a custodial sentence of not less than one year.
 
-2.[^art_266-1] Any person who enters into a relationship with the government of a foreign state or its agents with the aim of bringing about a war against the Confederation shall be liable to a custodial sentence of not less than three years.
+<sup>2.</sup> Any person who enters into a relationship with the government of a foreign state or its agents with the aim of bringing about a war against the Confederation shall be liable to a custodial sentence of not less than three years.
 
-In serious cases a life sentence may be imposed.
+In serious cases a life sentence may be imposed.[^art_266-1]
 
 [^art_266-1]: Amended by No I of the FA of 5 Oct. 1950, in force since 5 Jan. 1951 ([AS **1951** 1](https://fedlex.data.admin.ch/eli/oc/1951/1_1_1)16; BBl **1949** 1 1249).
 
@@ -4257,7 +4315,7 @@ In serious cases a life sentence may be imposed.
 
 <sup>1</sup> Any person who with a view to bringing about or supporting foreign operations or activities directed against the security of Switzerland, contacts a foreign state, foreign parties, or other foreign organisations or their agents, or issues or disseminates false or distorted information shall be liable to a custodial sentence not exceeding five years or to a monetary penalty.
 
-<sup>2</sup> In serious cases, a custodial sentence of not less than one year shall be imposed.[^art_266bis-2]
+<sup>2</sup> In serious cases, a custodial sentence of not less than one year shall be imposed.[^art_266bis-2]<br>
 
 [^art_266bis-1]: Inserted by No I of the FA of 5 Oct. 1950, in force since 5 Jan. 1951 ([AS **1951** 1](https://fedlex.data.admin.ch/eli/oc/1951/1_1_1)16; [BBl **1949** I 1249](https://fedlex.data.admin.ch/eli/fga/1949/1_1249_1233_613)).
 [^art_266bis-2]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 ([AS **2023** 259](https://fedlex.data.admin.ch/eli/oc/2023/259); [BBl **2018** 2827](https://fedlex.data.admin.ch/eli/fga/2018/1154)).
@@ -4570,9 +4628,11 @@ Any person who fails to comply with an official order that has been issued to hi
 [^art_293-1]: Amended by No I of the FA of 16 June 2017 (Publication of Official Secret Proceedings), in force since 1 March 2018 ([AS **2018** 567](https://fedlex.data.admin.ch/eli/oc/2018/76); [BBl **2016** 7329](https://fedlex.data.admin.ch/eli/fga/2016/1580)[7575](https://fedlex.data.admin.ch/eli/fga/2016/1624)).
 [^art_293-2]: Inserted by No I of the FA of 10 Oct. 1997 ([AS **1998** 852](https://fedlex.data.admin.ch/eli/oc/1998/852_852_852); [BBl **1996** IV 525](https://fedlex.data.admin.ch/eli/fga/1996/4_525_533_449)). Amended by No I of the FA of 16 June 2017 (Publication of Official Secret Proceedings), in force since 1 March 2018 ([AS **2018** 567](https://fedlex.data.admin.ch/eli/oc/2018/76); [BBl **2016** 7329](https://fedlex.data.admin.ch/eli/fga/2016/1580)[7575](https://fedlex.data.admin.ch/eli/fga/2016/1624)).
 
+#### Breach of an activity prohibition order or a contact prohibition and exclusion order
+
 ##### Art. 294[^art_294-1]
 
-Any person who carries on an activity that he is prohibited from carrying on by a prohibition order under Article 67 hereof, Article 50 of the Military Criminal Code of 13 June 1927[^art_294-2] (MCC) or Article 16*a* JCLA[^art_294-3] shall be liable to a custodial sentence not exceeding one year or monetary penalty.
+<sup>1</sup> Any person who carries on an activity that he is prohibited from carrying on by a prohibition order under Article 67 hereof, Article 50 of the Military Criminal Code of 13 June 1927[^art_294-2] (MCC) or Article 16*a* JCLA[^art_294-3] shall be liable to a custodial sentence not exceeding one year or monetary penalty.
 
 <sup>2</sup> Any person who contacts or approaches one or more specific persons or persons in a specific group or is present in a specific location when he is prohibited from doing so by a contact prohibition and exclusion order under Article 67*b* hereof, Article 50*b* MCC or Article 16*a* JCLA shall be liable to a custodial sentence not exceeding one year or monetary penalty.
 
@@ -4671,7 +4731,7 @@ any person who otherwise carries out malicious acts with the intention of causin
 
 shall be liable to a custodial sentence not exceeding five years or to a monetary penalty.
 
-<sup>2.</sup> If the false accusation relates to a contravention, a custodial sentence not exceeding one year or a monetary penalty shall be imposed.
+<sup>2.</sup> If the false accusation relates to a contravention, a custodial sentence not exceeding one year or a monetary penalty shall be imposed.<br>
 
 [^art_303-1]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 ([AS **2023** 259](https://fedlex.data.admin.ch/eli/oc/2023/259); [BBl **2018** 2827](https://fedlex.data.admin.ch/eli/fga/2018/1154)).
 
@@ -4776,7 +4836,7 @@ A serious case is constituted, in particular, where the offender:
 
 <sup>1</sup> If the offender makes his false accusation (Art. 303), false report of an offence (Art. 304) or a false statement (Art. 306 and 307) of his own accord and before it has caused any legal detriment to others, the court may reduce the sentence (Art. 48*a*) or waive a penalty.
 
-<sup>2</sup> The offender shall not be liable to a penalty if he has made a false statement (Art. 306 und 307) because:
+<sup>2</sup> The offender shall not be liable to a penalty if he has made a false statement (Art. 306 and 307) because:
 
 - a. by testifying truthfully, he would risk prosecution; or
 - b. by testifying truthfully, a relative or another person to whom he is so closely related that his conduct is excusable would risk prosecution.
@@ -4845,7 +4905,7 @@ Any public official who with a view to his own or another's gain levies taxes, f
 
 ##### Art. 314[^art_314-1]
 
-Any member of an authority or public official who, in the course of a legal transaction and with a view to obtaining an unlawful advantage for himself or another, damages the public interests that he has a duty to safeguard shall be liable to a custodial sentence not exceeding five years or to a monetary penalty.
+Any member of an authority or public official who, in the course of a legal transaction and with a view to obtaining an unlawful advantage for himself or another, damages the public interests that he has a duty to safeguard shall be liable to a custodial sentence not exceeding five years or to a monetary penalty.<br>
 
 [^art_314-1]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 ([AS **2023** 259](https://fedlex.data.admin.ch/eli/oc/2023/259); [BBl **2018** 2827](https://fedlex.data.admin.ch/eli/fga/2018/1154)).
 
@@ -5040,9 +5100,9 @@ shall be liable to a custodial sentence not exceeding five years or to a monetar
 
 #### 3. Bribery of private individuals
 
-#### Bribery
+##### Bribery
 
-##### Art. 322<sup>octies</sup>[^art_322octies-1]
+###### Art. 322<sup>octies</sup>[^art_322octies-1]
 
 <sup>1.</sup> Any person who offers, promises or gives an employee, partner, agent or any other auxiliary of a third party in the private sector an undue advantage for that person or a third party in order that the person carries out or fails to carry out an act in connection with his official activities which is contrary to his duties or dependent on his discretion shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
@@ -5350,15 +5410,15 @@ If reference is made in federal legislation to provisions being amended or repea
 
 [^title_four_administrative_assistance_on_-1]: Amended by Annex 1 No II 8 of the Criminal Procedure Code of 5 Oct. 2007, in force since 1 Jan. 2011 ([AS **2010** 1881](https://fedlex.data.admin.ch/eli/oc/2010/267); [BBl **2006** 1085](https://fedlex.data.admin.ch/eli/fga/2006/124)).
 
-##### Art. 349[^art_349-1]
+#### Art. 349[^art_349-1]
 
 [^art_349-1]: Repealed by Annex 1 No 5 of the FA of 13 June 2008 on the Federal Police Information System, with effect from 5 Dec. 2008 ([AS **2008** 4989](https://fedlex.data.admin.ch/eli/oc/2008/698); [BBl **2006** 5061](https://fedlex.data.admin.ch/eli/fga/2006/611)).
 
 #### 1. Protection of personal data.
 
-#### a. Legal basis
+##### a. Legal basis
 
-##### Art. 349*a*[^art_349a-1]
+###### Art. 349*a*[^art_349a-1]
 
 The competent federal authorities may only disclose personal data if there is a legal basis for doing so under Article 36 paragraph 1 of the Data Protection Act of 25 September 2020[^art_349a-2] (FADP) or if:[^art_349a-3]
 
@@ -5450,7 +5510,7 @@ The competent federal authorities may only disclose personal data if there is a 
 
 <sup>1</sup> The competent authority shall correct incorrect personal data without delay.
 
-<sup>2</sup> It shall notify the authority which transmitted the data, made them available or disclosed them of the correction without delay.
+<sup>2</sup> It shall notify the authority which transmitted the data, made them available or disclosed them of the correction without delay.<br>
 
 <sup>3</sup> It shall inform the recipient whether the data it has disclosed are up-to-date and reliable.
 
@@ -5513,7 +5573,7 @@ The competent federal authorities may only disclose personal data if there is a 
 
 <sup>1</sup> The Federal Office of Police carries out the duties of a National Central Bureau in terms of the Constitution and General Regulations of the International Criminal Police Organization (INTERPOL).
 
-<sup>2</sup> It is responsible for coordinating the exchange of information between the federal and cantonal prosecution services on the one hand and the National Central Bureaus of other states and the General Secretariat of INTERPOL on the other.
+<sup>2</sup> It is responsible for coordinating the exchange of information between the federal and cantonal prosecution services on the one hand and the National Central Bureaus of other states and the General Secretariat of INTERPOL on the other.<br>
 
 ##### b. Tasks[^b_tasks-1]
 
@@ -5608,7 +5668,7 @@ The Confederation may provide financial aid and make payments to INTERPOL.
 
 ###### Art. 355*a*[^art_355a-1]
 
-<sup>1</sup> fedpol and the Federal Intelligence Service (FIS) may pass on personal data, including sensitive personal data to the European Police Office (Europol).[^art_355a-2]
+<sup>1</sup> fedpol and the Federal Intelligence Service (FIS) may pass on personal data, including sensitive personal data to the European Police Office (Europol).[^art_355a-2]<br>
 
 <sup>2</sup> The passing on of such data is subject in particular to the requirements of Articles 3 and 10–13 of the Agreement of 24 September 2004[^art_355a-3] between the Swiss Confederation and the European Police Office.
 
@@ -5632,9 +5692,11 @@ The Federal Council is authorised to agree with Europol amendments to the scope 
 [^art_355b-1]: Inserted by Art. 2 of the FedD of 7 Oct. 2005 on the Approval and Implementation of the Agreement between Switzerland and Europol, in force since 1 April 2006 ([AS **2006** 1017](https://fedlex.data.admin.ch/eli/oc/2006/180)1018; [BBl **2005** 983](https://fedlex.data.admin.ch/eli/fga/2005/131)).
 [^art_355b-2]: SR **0.360.268.2**
 
-#### 5<sup>bis</sup>. Cooperation under the Schengen Association Agreement. Jurisdiction
+#### 5<sup>bis</sup>. Cooperation under the Schengen Association Agreement.
 
-##### Art. 355*c*[^art_355c-1]
+##### Jurisdiction
+
+###### Art. 355*c*[^art_355c-1]
 
 The federal and cantonal police authorities shall implement the provisions of the Schengen Association Agreement[^art_355c-2] in accordance with domestic law.
 
