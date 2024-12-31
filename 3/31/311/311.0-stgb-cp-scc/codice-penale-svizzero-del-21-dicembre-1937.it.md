@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Codice penale svizzero del 21 dicembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20240701/it"
-version_date: "2024-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20250101/it"
+version_date: "2025-01-01"
 type: "Legge federale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -13,7 +13,7 @@ source_format: "xml"
 
 # Codice penale svizzero
 
-del 21 dicembre 1937 (Stato 1° luglio 2024)
+21 dicembre 1937 (Stato 1° gennaio 2025)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -432,8 +432,8 @@ Quando l’avente diritto presenta querela contro uno dei compartecipi al reato,
 
 [^art_34-1]: Nuovo testo giusta il n. I 1 della LF del 19 giu. 2015 (Modifica della disciplina delle sanzioni), in vigore dal 1° gen. 2018 ([RU **2016** 1249](https://fedlex.data.admin.ch/eli/oc/2016/249); [FF **2012** 4181](https://fedlex.data.admin.ch/eli/fga/2012/670)).
 [^art_34-2]: Nuovo testo giusta il n. I 1 della LF del 19 giu. 2015 (Modifica della disciplina delle sanzioni), in vigore dal 1° gen. 2018 ([RU **2016** 1249](https://fedlex.data.admin.ch/eli/oc/2016/249); [FF **2012** 4181](https://fedlex.data.admin.ch/eli/fga/2012/670)).
-[^art_34-3]: Nuovo testo del secondo e del terzo per. giusta l’all. n. 5 della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_34-4]: Per. introdotto dall’all. n. 5 della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_34-3]: Nuovo testo giusta l’all. n. 5 della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_34-4]: Introdotto dall’all. n. 5 della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### Esazione
 
@@ -1213,7 +1213,7 @@ Il giudice può espellere dal territorio svizzero per un tempo da tre a quindici
 
 <sup>1</sup> Sono considerate attività professionali ai sensi dellʼarticolo 67 le attività svolte nellʼesercizio, a titolo principale o accessorio, di una professione, di unʼindustria o di un commercio. Sono considerate attività extraprofessionali organizzate le attività svolte senza scopo di lucro o senza prevalente scopo di lucro nellʼambito di unʼassociazione o di unʼaltra organizzazione.
 
-<sup>2</sup> Lʼinterdizione ai sensi dellʼarticolo 67 vieta allʼautore di esercitare attività a titolo indipendente o in veste di organo di una persona giuridica o di una società commerciale, nonché di mandatario o rappresentante di terzi, come pure di farle esercitare da una persona sottoposta alle sue istruzioni.
+<sup>2</sup> Lʼinterdizione ai sensi dellʼarticolo 67 vieta allʼautore di esercitare attività a titolo indipendente o in veste di organo di una persona giuridica o di una società commerciale o in un’altra funzione da iscrivere nel registro di commercio, nonché di mandatario o rappresentante di terzi, come pure di farle esercitare da una persona sottoposta alle sue istruzioni.[^art_67a-2]
 
 <sup>3</sup> Se sussiste il rischio che lʼautore abusi della sua attività per commettere reati anche se sottoposto alle istruzioni e al controllo di un superiore o di un sorvegliante, lʼinterdizione verte sulla totalità dellʼattività considerata.
 
@@ -1232,13 +1232,14 @@ Il giudice può espellere dal territorio svizzero per un tempo da tre a quindici
   - 8. il trasporto,
   - 9. la vendita e il prestito diretti di oggetti destinati specificamente ai minorenni o ad altre persone particolarmente vulnerabili, nonché l’attività di intermediario diretto in tale vendita o prestito, se essa rappresenta l’attività principale della persona in questione;
 - a.
-- b. altre attività, esercitate soprattutto o regolarmente in istituti che offrono servizi di cui alla lettera a; sono eccettuate le attività per le quali è certo che, a causa della loro ubicazione o del loro orario, non possono implicare alcun contatto con minorenni o altre persone particolarmente vulnerabili.[^art_67a-2]
+- b. altre attività, esercitate soprattutto o regolarmente in istituti che offrono servizi di cui alla lettera a; sono eccettuate le attività per le quali è certo che, a causa della loro ubicazione o del loro orario, non possono implicare alcun contatto con minorenni o altre persone particolarmente vulnerabili.[^art_67a-3]
 
-<sup>6</sup> Sono considerate particolarmente vulnerabili le persone che, a causa dell’età, di una malattia o di una deficienza fisica, mentale o psichica di lunga durata, dipendono dall’aiuto di terzi nelle attività della vita quotidiana o nella determinazione della loro esistenza.[^art_67a-3]
+<sup>6</sup> Sono considerate particolarmente vulnerabili le persone che, a causa dell’età, di una malattia o di una deficienza fisica, mentale o psichica di lunga durata, dipendono dall’aiuto di terzi nelle attività della vita quotidiana o nella determinazione della loro esistenza.[^art_67a-4]
 
 [^art_67a-1]: Nuovo testo giusta il n. I 1 della LF del 13 dic. 2013 sullʼinterdizione di esercitare unʼattività e sul divieto di avere contatti e di accedere ad aree determinate, in vigore dal 1° gen. 2015 ([RU **2014** 2055](https://fedlex.data.admin.ch/eli/oc/2014/355); [FF **2012** 7765](https://fedlex.data.admin.ch/eli/fga/2012/1575)).
-[^art_67a-2]: Introdotto dal n. I 1 della LF del 16 mar. 2018 (Attuazione dell’art. 123*c* Cost), in vigore dal 1° gen. 2019 ([RU **2018** 3803](https://fedlex.data.admin.ch/eli/oc/2018/603); [FF **2016** 5509](https://fedlex.data.admin.ch/eli/fga/2016/1188)).
+[^art_67a-2]: Nuovo testo giusta il n. I 3 della LF del 18 mar. 2022 sulla lotta contro l’abuso del fallimento, in vigore dal 1° gen. 2025 ([RU **2023** 628](https://fedlex.data.admin.ch/eli/oc/2023/628); [FF **2019** 4321](https://fedlex.data.admin.ch/eli/fga/2019/1847)).
 [^art_67a-3]: Introdotto dal n. I 1 della LF del 16 mar. 2018 (Attuazione dell’art. 123*c* Cost), in vigore dal 1° gen. 2019 ([RU **2018** 3803](https://fedlex.data.admin.ch/eli/oc/2018/603); [FF **2016** 5509](https://fedlex.data.admin.ch/eli/fga/2016/1188)).
+[^art_67a-4]: Introdotto dal n. I 1 della LF del 16 mar. 2018 (Attuazione dell’art. 123*c* Cost), in vigore dal 1° gen. 2019 ([RU **2018** 3803](https://fedlex.data.admin.ch/eli/oc/2018/603); [FF **2016** 5509](https://fedlex.data.admin.ch/eli/fga/2016/1188)).
 
 ###### b. Divieto di avere contatti e di accedere ad aree determinate
 
@@ -1940,7 +1941,7 @@ Le disposizioni della parte prima del presente Codice si applicano anche alle co
 
 ##### Art. 108[^art_108-1]
 
-[^art_108-1]: Per ragioni di tecnica legislativa, l’art. é privo di contenuto. Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl ; [RS **171.10**](https://fedlex.data.admin.ch/eli/cc/2003/510)).
+[^art_108-1]: Per ragioni di tecnica legislativa, l’art. é privo di contenuto. Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; [RS **171.10**](https://fedlex.data.admin.ch/eli/cc/2003/510)).
 
 #### Prescrizione
 
@@ -2220,7 +2221,7 @@ Chiunque mette senza scrupoli in pericolo imminente la vita altrui, è punito co
 
 <sup>1</sup> Chiunque prende parte ad una rissa che ha per conseguenza la morte o la lesione di una persona, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
 
-<sup>2</sup> Non è punibile chi si limiti a respingere gli attacchi od a separare i contendenti.**<br>**
+<sup>2</sup> Non è punibile chi si limiti a respingere gli attacchi od a separare i contendenti.
 
 [^art_133-1]: Nuovo testo giusta il n. I della LF del 23 giu. 1989, in vigore dal 1° gen. 1990 ([RU **1989** 2449](https://fedlex.data.admin.ch/eli/oc/1989/2449_2449_2449); [FF **1985** II 901](https://fedlex.data.admin.ch/eli/fga/1985/2_1009_1021_901)).
 
@@ -2527,7 +2528,7 @@ Chiunque induce l’autorità preposta al registro di commercio a iscrivere un f
 
 è punito con una pena detentiva sino a tre anni o con una pena pecuniaria, eccetto che l’atto sia passibile di una pena più grave in virtù di un’altra disposizione.
 
-<sup>2.</sup> Se il colpevole fa mestiere di tali operazioni, è punito con una pena detentiva sino a cinque anni o con una pena pecuniaria, eccetto che l’atto sia passibile di una pena più grave in virtù di un’altra disposizione.[^art_155-1]<br>
+<sup>2.</sup> Se il colpevole fa mestiere di tali operazioni, è punito con una pena detentiva sino a cinque anni o con una pena pecuniaria, eccetto che l’atto sia passibile di una pena più grave in virtù di un’altra disposizione.[^art_155-1]
 
 [^art_155-1]: Nuovo testo giusta il n. I 1 della LF del 3 ott. 2008 concernente l’attuazione delle Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009 ([RU **2009** 361](https://fedlex.data.admin.ch/eli/oc/2009/64); [FF **2007** 5687](https://fedlex.data.admin.ch/eli/fga/2007/938)).
 
@@ -2980,11 +2981,12 @@ Chiunque, usando violenza o minaccia di grave danno contro una persona, o intral
 
 ##### Art. 181*a*[^art_181a-1]
 
-<sup>1</sup> Chiunque, usando violenza o minaccia di grave danno contro una persona, o intralciando in altro modo la libertà d’agire di lei, la costringe a contrarre un matrimonio o un’unione domestica registrata, è punito con una pena detentiva sino a cinque anni o con una pena pecuniaria.
+<sup>1</sup> Chiunque, usando violenza o minaccia di grave danno contro una persona, o intralciando in altro modo la libertà d’agire di lei, la costringe a contrarre un matrimonio civile o religioso o un’unione domestica registrata, è punito con una pena detentiva sino a cinque anni o con una pena pecuniaria.[^art_181a-2]
 
 <sup>2</sup> È punibile anche chi commette il reato all’estero, se si trova in Svizzera e non è estradato. È applicabile l’articolo 7 capoversi 4 e 5.
 
 [^art_181a-1]: Introdotto dal n. I 6 della LF del 15 giu. 2012 sulle misure contro i matrimoni forzati, in vigore dal 1° lug. 2013 ([RU **2013** 1035](https://fedlex.data.admin.ch/eli/oc/2013/226); [FF **2011** 1987](https://fedlex.data.admin.ch/eli/fga/2011/292)).
+[^art_181a-2]: Nuovo testo giusta il l’all. n. 5 della LF del 14 giu. 2024 (Misure contro i matrimoni con minorenni), in vigore dal 1° gen. 2025 ([RU **2024** 590](https://fedlex.data.admin.ch/eli/oc/2024/590); [FF **2023** 2127](https://fedlex.data.admin.ch/eli/fga/2023/2127)).
 
 #### Tratta di esseri umani
 
@@ -3768,7 +3770,7 @@ fa uso, a scopo di inganno, di uno scritto di questa natura,
 
 abusa, a scopo di inganno, di scritti autentici di questa natura non destinati a lui,
 
-è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.<br>
+è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
 
 [^art_252-1]: Nuovo testo giusta il n. I della LF del 17 giu. 1994, in vigore dal 1° gen. 1995 ([RU **1994** 2290](https://fedlex.data.admin.ch/eli/oc/1994/2290_2290_2290); [FF **1991** II 797](https://fedlex.data.admin.ch/eli/fga/1991/2_969_933_797)).
 
@@ -5157,6 +5159,8 @@ Sono puniti con la multa:
 
 #### Inosservanza delle norme legali sulla contabilità
 
+#### Inosservanza delle disposizioni concernenti la relazione sui pagamenti a favore di enti statali
+
 ##### Art. 325
 
 Chiunque intenzionalmente o per negligenza non ottempera all’obbligo imposto dalla legge di tenere regolarmente i libri di commercio,
@@ -5165,17 +5169,15 @@ chiunque intenzionalmente o per negligenza non ottempera all’obbligo imposto d
 
 è punito con la multa.
 
-#### Inosservanza delle disposizioni concernenti la relazione sui pagamenti a favore di enti statali
-
-##### Art. 325<sup>bis </sup>[^art_325bis-1]
+**Art. 325**<sup>bis </sup>[^art_325-1]
 
 È punito con la multa chiunque intenzionalmente:
 
-- a. fornisce false indicazioni nella relazione sui pagamenti a favore di enti statali di cui all’articolo 964*d* CO[^art_325bis-2] oppure omette in tutto o in parte di presentare tale relazione;
+- a. fornisce false indicazioni nella relazione sui pagamenti a favore di enti statali di cui all’articolo 964*d* CO[^art_325-2] oppure omette in tutto o in parte di presentare tale relazione;
 - b. viene meno all’obbligo di tenere e conservare le relazioni sui pagamenti a favore di enti statali conformemente all’articolo 964*h* CO.
 
-[^art_325bis-1]: Introdotto dal n. III 2 della LF del 19 giu. 2020 (controprogetto indiretto all’iniziativa popolare «Per imprese responsabili – a tutela dell’essere umano e dell’ambiente»), in vigore dal 1° gen. 2022 ([RU **2021** 846](https://fedlex.data.admin.ch/eli/oc/2021/846); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_325bis-2]: [RS **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
+[^art_325-1]: Introdotto dal n. III 2 della LF del 19 giu. 2020 (controprogetto indiretto all’iniziativa popolare «Per imprese responsabili – a tutela dell’essere umano e dell’ambiente»), in vigore dal 1° gen. 2022 ([RU **2021** 846](https://fedlex.data.admin.ch/eli/oc/2021/846); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_325-2]: [RS **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
 
 #### Inosservanza delle disposizioni concernenti altre relazioni
 
@@ -5498,7 +5500,7 @@ Le autorità federali competenti hanno il diritto di comunicare dati personali s
 - a. le diverse categorie di interessati;
 - b. i dati personali fondati su fatti da quelli fondati su valutazioni personali.
 
-<sup>5</sup> L’obbligo di informare il destinatario non sussiste qualora le informazioni previste ai capoversi 3 o 4 risultino dai dati personali stessi o dalle circostanze.<br>
+<sup>5</sup> L’obbligo di informare il destinatario non sussiste qualora le informazioni previste ai capoversi 3 o 4 risultino dai dati personali stessi o dalle circostanze.
 
 [^art_349f-1]: Introdotto dal n. II 2 della LF del 28 set. 2018 che attua la direttiva (UE) 2016/680 relativa alla protezione delle persone fisiche con riguardo al trattamento dei dati personali a fini di prevenzione, indagine, accertamento e perseguimento di reati o esecuzione di sanzioni penali, in vigore dal 1° mar. 2019 ([RU **2019** 625](https://fedlex.data.admin.ch/eli/oc/2019/111); [FF **2017** 5939](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
@@ -5567,7 +5569,7 @@ Le autorità federali competenti hanno il diritto di comunicare dati personali s
 
 <sup>3</sup> Esso può trasmettere informazioni destinate alla ricerca di persone scomparse o all’identificazione di sconosciuti.
 
-<sup>4</sup> Onde prevenire o chiarire reati, l’Ufficio federale di polizia può ricevere informazioni da privati o fornire informazioni a privati, se ciò è nell’interesse delle persone coinvolte ed esse hanno dato il loro consenso o le circostanze permettono di presumere tale consenso.<br>
+<sup>4</sup> Onde prevenire o chiarire reati, l’Ufficio federale di polizia può ricevere informazioni da privati o fornire informazioni a privati, se ciò è nell’interesse delle persone coinvolte ed esse hanno dato il loro consenso o le circostanze permettono di presumere tale consenso.
 
 ##### c. Protezione dei dati[^c_protezione_dei_dati-1]
 
