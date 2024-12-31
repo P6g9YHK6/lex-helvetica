@@ -3,8 +3,8 @@ sr: "220"
 title: "Federal Act of 30 March 1911 on the Amendment of the Swiss Civil Code (Part Five: The Code of Obligations)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20240101/en"
-version_date: "2024-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20250101/en"
+version_date: "2025-01-01"
 type: "Federal act"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -17,7 +17,7 @@ English is not an official language of the Swiss Confederation. This translation
 
 (Part Five: The Code of Obligations)
 
-of 30 March 1911 (Status as of 1 January 2024)
+of 30 March 1911 (Status as of 1 January 2025)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -179,7 +179,7 @@ Where the law requires that a contract be done in writing, the requirement also 
 
 <sup>3</sup> The signature of a blind person is binding only if it has been duly certified or if it is proved that he was aware of the terms of the document at the time of signing.
 
-[^art_14-1]: [SR **943.03**](https://fedlex.data.admin.ch/eli/cc/2016/752)
+[^art_14-1]: [SR **943.03**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11301)
 [^art_14-2]: Inserted by Annex No 2 to the FA of 19 Dec. 2003 on Electronic Signatures ([AS **2004** 5085](https://fedlex.data.admin.ch/eli/oc/2004/788); [BBl **2001** 5679](https://fedlex.data.admin.ch/eli/fga/2001/889)). Amended by Annex No II 4 of the FA of 18 March 2016 on Electronic Signatures, in force since 1 Jan. 2017 ([AS **2016** 4651](https://fedlex.data.admin.ch/eli/oc/2016/752); [BBl **2014** 1001](https://fedlex.data.admin.ch/eli/fga/2014/171)).
 
 ###### d. Mark in lieu of signature
@@ -439,9 +439,9 @@ The special provisions governing the authority of agents and governing bodies of
 <sup>3</sup> In the event of significant change to the purchasing power of the national currency, the Federal Council shall adjust the sum indicated in para. 1 let. b accordingly.
 
 [^art_40a-1]: Inserted by No I of the FA of 5 Oct. 1990, in force since 1 July 1991 ([AS **1991** 846](https://fedlex.data.admin.ch/eli/oc/1991/846_846_846); [BBl **1986** II 354](https://fedlex.data.admin.ch/eli/fga/1986/2_354_360_231)).
-[^art_40a-2]: [SR **950.1**](https://fedlex.data.admin.ch/eli/cc/2019/758)
+[^art_40a-2]: [SR **950.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11500)
 [^art_40a-3]: Amended by No II of the FA of 19 June 2020, in force since 1 Jan. 2022 ([AS **2020** 4969](https://fedlex.data.admin.ch/eli/oc/2020/884); [BBl **2017** 5089](https://fedlex.data.admin.ch/eli/fga/2017/1303)).
-[^art_40a-4]: [SR **221.229.1**](https://fedlex.data.admin.ch/eli/cc/24/719_735_717)
+[^art_40a-4]: [SR **221.229.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5912)
 [^art_40a-5]: Inserted by No II of the FA of 19 June 2020, in force since 1 Jan. 2022 ([AS **2020** 4969](https://fedlex.data.admin.ch/eli/oc/2020/884); [BBl **2017** 5089](https://fedlex.data.admin.ch/eli/fga/2017/1303)).
 
 ###### II. General principle
@@ -465,7 +465,7 @@ A customer may revoke his offer to enter into a contract or his acceptance of su
 
 The customer has no right of revocation:
 
-- a. if he expressly requested the contractual negotiations;
+- if he expressly requested the contractual negotiations;
 - b. if he declared his offer or acceptance at a stand at a market or trade fair.
 
 [^art_40c-1]: Inserted by No I of the FA of 5 Oct. 1990 ([AS **1991** 846](https://fedlex.data.admin.ch/eli/oc/1991/846_846_846); [BBl **1986** II 354](https://fedlex.data.admin.ch/eli/fga/1986/2_354_360_231)). Amended by No I of the FA of 18 June 1993, in force since 1 Jan. 1994 ([AS **1993** 3120](https://fedlex.data.admin.ch/eli/oc/1993/3120_3120_3120); BBl **1993** I 757).
@@ -719,7 +719,7 @@ In cases of homicide or personal injury, the court may award the victim of perso
 <sup>3</sup> The Federal Council defines the security precautions to be taken pursuant to paragraph 2.
 
 [^art_59a-1]: Inserted by Annex No 2 to the FA of 19 Dec. 2003 on Electronic Signatures ([AS **2004** 5085](https://fedlex.data.admin.ch/eli/oc/2004/788); [BBl **2001** 5679](https://fedlex.data.admin.ch/eli/fga/2001/889)). Amended by Annex No II 4 of the FA of 18 March 2016 on Electronic Signatures, in force since 1 Jan. 2017 ([AS **2016** 4651](https://fedlex.data.admin.ch/eli/oc/2016/752); [BBl **2014** 1001](https://fedlex.data.admin.ch/eli/fga/2014/171)).
-[^art_59a-2]: [SR **943.03**](https://fedlex.data.admin.ch/eli/cc/2016/752)
+[^art_59a-2]: [SR **943.03**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11301)
 
 ##### G. Prescription[^g_prescription-1]
 
@@ -913,7 +913,7 @@ The term ‘half-month’ has the same meaning as a time limit of fifteen days; 
 
 <sup>2</sup> Any agreement to the contrary is unaffected.
 
-[^art_78-1]: In relation to the statutory time limits under federal law and the time limits fixed by authorities by virtue of federal law, Saturday is now regarded as equivalent to a public holiday (Art. 1 of the FA of 21 June 1963 on the Application of Limitation Periods to Saturdays; [SR **173.110.3**](https://fedlex.data.admin.ch/eli/cc/1963/819_815_843)).
+[^art_78-1]: In relation to the statutory time limits under federal law and the time limits fixed by authorities by virtue of federal law, Saturday is now regarded as equivalent to a public holiday (Art. 1 of the FA of 21 June 1963 on the Application of Limitation Periods to Saturdays; [SR **173.110.3**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5588)).
 
 ###### III. Performance during business hours
 
@@ -1085,8 +1085,8 @@ The obligor is entitled to deposit his performance or to withdraw from the contr
 
 <sup>2</sup> The procedure for debt enforcement is governed by the provisions of the Federal Act of 11 April 1889[^art_97-1] on Debt Collection and Bankruptcy and the Civil Procedure Code of 19 December 2008[^art_97-2] (CPC).[^art_97-3]
 
-[^art_97-1]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
-[^art_97-2]: [SR **272**](https://fedlex.data.admin.ch/eli/cc/2010/262)
+[^art_97-1]: [SR **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
+[^art_97-2]: [SR **272**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6136)
 [^art_97-3]: Amended by Annex 1 No II 5 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 ([AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 
 ###### 2. Obligation to act or refrain from action
@@ -1918,7 +1918,7 @@ Where the law envisages special provisions governing the assignment of claims, t
 <sup>4</sup> The takeover by assignment of assets or businesses of commercial enterprises, cooperatives, associations, foundations or sole proprietorships registered in the commercial register is governed by the provisions of the Mergers Act of 3 October 2003[^art_181-2].[^art_181-3]
 
 [^art_181-1]: Amended by Annex No 2 to the Mergers Act of 3 Oct. 2003, in force since 1 July 2004 ([AS **2004** 2617](https://fedlex.data.admin.ch/eli/oc/2004/320); [BBl **2000** 4337](https://fedlex.data.admin.ch/eli/fga/2000/921)).
-[^art_181-2]: [SR **221.301**](https://fedlex.data.admin.ch/eli/cc/2004/320)
+[^art_181-2]: [SR **221.301**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5917)
 [^art_181-3]: Inserted by Annex No 2 to the Mergers Act of 3 Oct. 2003 ([AS **2004** 2617](https://fedlex.data.admin.ch/eli/oc/2004/320); [BBl **2000** 4337](https://fedlex.data.admin.ch/eli/fga/2000/921)). Amended by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 ([AS **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [BBl **2002** 3148](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3969](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 ##### VI. ...
@@ -2038,7 +2038,7 @@ Unless otherwise provided by agreement or custom, the seller bears the costs of 
 <sup>2</sup> In the event of failure to serve the third-party notice for reasons not attributable to the seller, he is released from his warranty obligation to the extent that he can prove that the outcome would have been more favourable had the third-party notice been served promptly.
 
 [^art_193-1]: Amended by Annex 1 No II 5 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 ([AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914)).
-[^art_193-2]: [SR **272**](https://fedlex.data.admin.ch/eli/cc/2010/262)
+[^art_193-2]: [SR **272**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6136)
 
 ###### b. Surrender of object without court decision
 
@@ -2080,7 +2080,7 @@ Unless otherwise provided by agreement or custom, the seller bears the costs of 
 In the case of objects of cultural heritage within the meaning of Article 2 paragraph 1 of the Cultural Property Transfer Act of 20 June 2003[^art_196a-2], actions for breach of warranty of title prescribe one year after the buyer discovered the defect of title but in any event 30 years after the contract was concluded.
 
 [^art_196a-1]: Inserted by Art. 32 No 2 of the Cultural Property Transfer Act of 20 June 2003, in force since 1 June 2005 ([AS **2005** 1869](https://fedlex.data.admin.ch/eli/oc/2005/317); [BBl **2002** 535](https://fedlex.data.admin.ch/eli/fga/2002/93)).
-[^art_196a-2]: [SR **444.1**](https://fedlex.data.admin.ch/eli/cc/2005/317)
+[^art_196a-2]: [SR **444.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/7147)
 
 ###### III. Warranty of quality and fitness
 
@@ -2225,7 +2225,7 @@ Where the seller has wilfully misled the buyer, liability for breach of warranty
 <sup>6</sup> The seller may not invoke the prescriptive period if it is proved that he wilfully misled the buyer. The foregoing does not apply to the 30-year period under paragraph 3.
 
 [^art_210-1]: Amended by No I of the FA of 16 March 2012 (Prescription of Guarantee Claims. Extension and Coordination), in force since 1 Jan. 2013 ([AS **2012** 5415](https://fedlex.data.admin.ch/eli/oc/2012/621); [BBl **2011** 2889](https://fedlex.data.admin.ch/eli/fga/2011/424)[3903](https://fedlex.data.admin.ch/eli/fga/2011/597)).
-[^art_210-2]: [SR **444.1**](https://fedlex.data.admin.ch/eli/cc/2005/317)
+[^art_210-2]: [SR **444.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/7147)
 
 ##### C. Obligations of the buyer
 
@@ -2355,7 +2355,7 @@ A person wishing to exercise his right of pre-emption must give notice of his in
 The Federal Act of 4 October 1991[^art_218-2] on Rural Land Rights applies to the sale of agricultural properties.
 
 [^art_218-1]: Amended by Art. 92 No 2 of the FA of 4 Oct. 1991 on Rural Land Rights, in force since 1 Jan. 1994 ([AS **1993** 1410](https://fedlex.data.admin.ch/eli/oc/1993/1410_1410_1410); [BBl **1988** III 953](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
-[^art_218-2]: [SR **211.412.11**](https://fedlex.data.admin.ch/eli/cc/1993/1410_1410_1410)
+[^art_218-2]: [SR **211.412.11**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5757)
 
 ##### D. Warranty
 
@@ -2941,7 +2941,7 @@ Where a third party claims a right over the object that is incompatible with the
 The procedure is governed by the CPO[^art_259i-2].
 
 [^art_259i-1]: Amended by Annex 1 No II 5 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 ([AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914)).
-[^art_259i-2]: [SR **272**](https://fedlex.data.admin.ch/eli/cc/2010/262)
+[^art_259i-2]: [SR **272**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6136)
 
 ##### H. Renovations and modifications
 
@@ -3428,7 +3428,7 @@ Unless the decision on extension or the extension agreement stipulates otherwise
 
 <sup>5</sup> Where the competent authority rejects a request made by the tenant relating to challenging termination, it must examine ex officio whether the lease may be extended.[^art_273-3]
 
-[^art_273-1]: [SR **272**](https://fedlex.data.admin.ch/eli/cc/2010/262)
+[^art_273-1]: [SR **272**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6136)
 [^art_273-2]: Amended by Annex 1 No II 5 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 ([AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 [^art_273-3]: Amended by Annex 1 No II 5 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 ([AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 
@@ -3460,11 +3460,11 @@ Unless the decision on extension or the extension agreement stipulates otherwise
 
 <sup>2</sup> All agreements to the contrary are void.
 
-#### Section Four:[^section_four-1] ...
+#### Section Four: ...
 
-[^section_four-1]: Repealed by Annex 1 No II 5 of the Civil Procedure Code of 19 Dec. 2008, with effect from 1 Jan. 2011 ([AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914)).
+##### Art. 274–274*g*[^art_274-1]
 
-##### Art. 274–274*g*
+[^art_274-1]: Repealed by Annex 1 No II 5 of the Civil Procedure Code of 19 Dec. 2008, with effect from 1 Jan. 2011 ([AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 
 ### Title Eight<sup>bis</sup>:[^title_eightbis_the_usufructuary_lease-1] The Usufructuary Lease
 
@@ -3494,7 +3494,7 @@ The provisions governing usufructuary leases of residential and commercial premi
 
 <sup>2</sup> In other respects the Code of Obligations applies with the exception of the provisions governing leases of residential and commercial premises.[^art_276a-2]
 
-[^art_276a-1]: [SR **221.213.2**](https://fedlex.data.admin.ch/eli/cc/1986/926_926_926)
+[^art_276a-1]: [SR **221.213.2**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5866)
 [^art_276a-2]: Amended by Annex 1 No II 5 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 ([AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 
 #### B. Inventory
@@ -3791,7 +3791,7 @@ The lessor of commercial premises has the same right of lien in respect of the r
 The procedure is governed by the CPO[^art_301-2].
 
 [^art_301-1]: Amended by Annex 1 No II 5 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 ([AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914)).
-[^art_301-2]: [SR **272**](https://fedlex.data.admin.ch/eli/cc/2010/262)
+[^art_301-2]: [SR **272**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6136)
 
 #### R. Livestock lease
 
@@ -4081,7 +4081,7 @@ The employee must carry out the contractually assumed tasks in person, unless ot
 
 <sup>3</sup> Shares in business results are payable as soon as the results are determined, but not later than six months after the end of the financial year.
 
-<sup>4</sup> If an employee is in hardship and requests an advance against salary due for work already performed, the employer must advance such sum as may reasonably be expected of him.<br>
+<sup>4</sup> If an employee is in hardship and requests an advance against salary due for work already performed, the employer must advance such sum as may reasonably be expected of him.
 
 ###### 2. Withholding of salary
 
@@ -4150,7 +4150,7 @@ The employee must carry out the contractually assumed tasks in person, unless ot
 <sup>2</sup> Any assignment or pledge of future salary claims as security for other obligations is void.
 
 [^art_325-1]: Amended by No I of the FA of 14 Dec. 1990, in force since 1 July 1991 ([AS **1991** 974](https://fedlex.data.admin.ch/eli/oc/1991/974_974_974); [BBl **1989** III 1233](https://fedlex.data.admin.ch/eli/fga/1989/3_1233__), [**1990** I 120](https://fedlex.data.admin.ch/eli/fga/1990/1_120_108_103)).
-[^art_325-2]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_325-2]: [SR **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 
 ###### V. Piece work
 
@@ -4244,10 +4244,10 @@ The employee must carry out the contractually assumed tasks in person, unless ot
 
 ###### Art. 328*b*[^art_328b-1]
 
-The employer may handle data concerning the employee only to the extent that such data concern the employee’s suitability for his job or are necessary for the performance of the employment contract. In all other respects, the provisions of the Data Protection Act of 25 September 2020[^art_328b-2] apply.[^art_328b-3]
+The employer may handle data concerning the employee only to the extent that such data concern the employee’s suitability for his job or are necessary for the performance of the employment contract. In all other respects, the provisions of the Data Protection Act of 25 September 2020[^art_328b-2] apply.[^art_328b-3]<br>
 
 [^art_328b-1]: Inserted by Annex No 2 to the FA of 19 June 1992 on Data Protection, in force since 1 July 1993 ([AS **1993** 1945](https://fedlex.data.admin.ch/eli/oc/1993/1945_1945_1945); [BBl **1988** II 413](https://fedlex.data.admin.ch/eli/fga/1988/2_413_421_353)).
-[^art_328b-2]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_328b-2]: [SR **235.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5993)
 [^art_328b-3]: Second sentence amended by Annex 1 No II 18 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
 ###### VIII. Days off work, holidays, and leave
@@ -4264,7 +4264,7 @@ The employer may handle data concerning the employee only to the extent that suc
 
 <sup>3</sup> In addition, he must allow the employee the customary hours and days off work and, once notice has been given to terminate the employment relationship, the time required to seek other employment.
 
-<sup>4</sup> When determining time off work, due account is to be taken of the interests of both employer and employee.<br>
+<sup>4</sup> When determining time off work, due account is to be taken of the interests of both employer and employee.
 
 ###### 2. Holidays
 
@@ -4302,7 +4302,7 @@ The employer may handle data concerning the employee only to the extent that suc
 [^art_329b-1]: Amended by Art. 117 of the FA of 25 June 1982 on Unemployment Insurance, in force since 1 Jan. 1984 ([AS **1982** 2184](https://fedlex.data.admin.ch/eli/oc/1982/2184_2184_2184), [**1983** 1204](https://fedlex.data.admin.ch/eli/oc/1983/1204_1204_1204); [BBl **1980** III 489](https://fedlex.data.admin.ch/eli/fga/1980/3_489_485_469)).
 [^art_329b-2]: Amended by Art. 13 of the FA of 6 Oct. 1989 on Youth Work, in force since 1 Jan. 1991 ([AS **1990** 2007](https://fedlex.data.admin.ch/eli/oc/1990/2007_2007_2007); [BBl **1988** I 825](https://fedlex.data.admin.ch/eli/fga/1988/1_825_777_641)).
 [^art_329b-3]: Amended by Annex No 1 of the FA of 17 March 2023 (Daily Allowance for the Surviving Parent), in force since 1 Jan. 2024 ([AS **2023** 680](https://fedlex.data.admin.ch/eli/oc/2023/680); [BBl **2022** 2515](https://fedlex.data.admin.ch/eli/fga/2022/2515), [2742](https://fedlex.data.admin.ch/eli/fga/2022/2742)).
-[^art_329b-4]: Amended by Annex No 1 of the FA of 1 Oct. 2021, in force since 1 Jan. 2023 ([AS **2022** 468](https://fedlex.data.admin.ch/eli/oc/2022/468); [BBl **2019** 7095](https://fedlex.data.admin.ch/eli/fga/2019/2553), [7303](https://fedlex.data.admin.ch/eli/fga/2019/2640)).
+[^art_329b-4]: Inserted by Annex No 1 of the FA of 1 Oct. 2021, in force since 1 Jan. 2023 ([AS **2022** 468](https://fedlex.data.admin.ch/eli/oc/2022/468); [BBl **2019** 7095](https://fedlex.data.admin.ch/eli/fga/2019/2553), [7303](https://fedlex.data.admin.ch/eli/fga/2019/2640)).
 [^art_329b-5]: Amended by No II 1 of the FA of 20 Dec. 2019 on Improving the Compatibility of Work and Caring for Family Members, in force since 1 July 2021 ([AS **2020** 4525](https://fedlex.data.admin.ch/eli/oc/2020/799); [BBl **2019** 4103](https://fedlex.data.admin.ch/eli/fga/2019/1504)).
 [^art_329b-6]: Inserted by No I of the FA of 16 Dec. 1983, in force since 1 July 1984 ([AS **1984** 580](https://fedlex.data.admin.ch/eli/oc/1984/580_580_580); [BBl **1982** III 201](https://fedlex.data.admin.ch/eli/fga/1982/3_201_177_161)).
 
@@ -4373,7 +4373,7 @@ The employer may handle data concerning the employee only to the extent that suc
 
 ###### b. In the event of the mother’s death
 
-###### Art. 329*g*<sup>bis </sup>[^art_329gbis-1]
+###### Art. 329*g*<sup>bis</sup>[^art_329gbis-1]
 
 <sup>1</sup> If the mother dies on the day of the birth or during the 14 weeks thereafter, the other parent is entitled to leave of 14 weeks; this leave must be taken on consecutive days from the date of the death.
 
@@ -4406,7 +4406,7 @@ An employee is entitled to paid leave for the time he or she spends caring for a
 <sup>5</sup> The employer must be informed immediately about the arrangements made for taking the leave and about any changes to these arrangements.
 
 [^art_329i-1]: Inserted by No II 1 of the FA of 20 Dec. 2019 on Improving the Compatibility of Work and Caring for Family Members, in force since 1 July 2021 ([AS **2020** 4525](https://fedlex.data.admin.ch/eli/oc/2020/799); [BBl **2019** 4103](https://fedlex.data.admin.ch/eli/fga/2019/1504)).
-[^art_329i-2]: [SR **834.1**](https://fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050)
+[^art_329i-2]: [SR **834.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/10262)
 
 ###### 8. Adoption leave
 
@@ -4421,7 +4421,7 @@ An employee is entitled to paid leave for the time he or she spends caring for a
 <sup>4</sup> It may be taken in full weeks or on a day-to-day basis.
 
 [^art_329j-1]: Inserted by Annex No 1 of the FA of 1 Oct. 2021, in force since 1 Jan. 2023 ([AS **2022** 468](https://fedlex.data.admin.ch/eli/oc/2022/468); [BBl **2019** 7095](https://fedlex.data.admin.ch/eli/fga/2019/2553), [7303](https://fedlex.data.admin.ch/eli/fga/2019/2640)).
-[^art_329j-2]: [SR **834.1**](https://fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050)
+[^art_329j-2]: [SR **834.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/10262)
 
 ###### IX. Other duties
 
@@ -4457,7 +4457,7 @@ An employee is entitled to paid leave for the time he or she spends caring for a
 - d. the salary and any additional benefits;
 - e. the length of the working week.
 
-<sup>2</sup> In the event of changes to the contractual elements that are subject to the duty of information pursuant to paragraph 1 during the employment relationship, the employee must be informed of such changes in writing within one month of their entry into force.
+<sup>2</sup> In the event of changes to the contractual elements that are subject to the duty of information pursuant to paragraph 1 during the employment relationship, the employee must be informed of such changes in writing within one month of their entry into force.<br>
 
 [^art_330b-1]: Inserted by Art. 2 No 2 of the FA of 17 Dec. 2004 approving and implementing the Protocol relating to the extension of the Agreement between the European Community and its Member States, of the one part, and the Swiss Confederation, of the other, on the free movement of persons to new EU member states and approving the revision of the accompanying measures on the free movement of persons, in force since 1 April 2006 ([AS **2006** 979](https://fedlex.data.admin.ch/eli/oc/2006/178); [BBl **2004** 5891](https://fedlex.data.admin.ch/eli/fga/2004/1081)[6565](https://fedlex.data.admin.ch/eli/fga/2004/1105)).
 
@@ -4538,7 +4538,7 @@ Occupational benefits schemes may make reservations on medical grounds in relati
 [^art_331d-1]: Inserted by No II of the FA of 17 Dec. 1993 on the Promotion of Home Ownership using Occupational Pension Benefits, in force since 1 Jan. 1995 ([AS **1994** 2372](https://fedlex.data.admin.ch/eli/oc/1994/2372_2372_2372); [BBl **1992** VI 237](https://fedlex.data.admin.ch/eli/fga/1992/6_237_229_209)).
 [^art_331d-2]: Second sentence amended by Annex No 1 of the FA of 19 June 2015 (Pension Equality on Divorce), in force since 1 Jan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
 [^art_331d-3]: Amended by Annex No 11 to the Same-Sex Partnership Act of 18 June 2004, in force since 1 Jan. 2007 ([AS **2005** 5685](https://fedlex.data.admin.ch/eli/oc/2005/782); [BBl **2003** 1288](https://fedlex.data.admin.ch/eli/fga/2003/194)).
-[^art_331d-4]: [SR **831.40**](https://fedlex.data.admin.ch/eli/cc/1983/797_797_797)
+[^art_331d-4]: [SR **831.40**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/10094)
 [^art_331d-5]: Amended by Annex No 1 of the FA of 19 June 2015 (Pension Equality on Divorce), in force since 1 Jan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
 
 ###### 2. Early withdrawal
@@ -4563,11 +4563,11 @@ Occupational benefits schemes may make reservations on medical grounds in relati
 
 [^art_331e-1]: Inserted by No II of the FA of 17 Dec. 1993 on the Promotion of Home Ownership using Occupational Pension Benefits, in force since 1 Jan. 1995 ([AS **1994** 2372](https://fedlex.data.admin.ch/eli/oc/1994/2372_2372_2372); [BBl **1992** VI 237](https://fedlex.data.admin.ch/eli/fga/1992/6_237_229_209)).
 [^art_331e-2]: Amended by Annex No 1 of the FA of 19 June 2015 (Pension Equality on Divorce), in force since 1 Jan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
-[^art_331e-3]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
-[^art_331e-4]: [SR **272**](https://fedlex.data.admin.ch/eli/cc/2010/262)
-[^art_331e-5]: [SR **831.42**](https://fedlex.data.admin.ch/eli/cc/1994/2386_2386_2386)
+[^art_331e-3]: [SR **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
+[^art_331e-4]: [SR **272**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6136)
+[^art_331e-5]: [SR **831.42**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/10100)
 [^art_331e-6]: Amended by Annex 1 of the FA of 19 June 2015 (Pension Equality on Divorce), in force since 1 Jan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
-[^art_331e-7]: [SR **831.40**](https://fedlex.data.admin.ch/eli/cc/1983/797_797_797)
+[^art_331e-7]: [SR **831.40**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/10094)
 [^art_331e-8]: Amended by Annex No 1 of the FA of 19 June 2015 (Pension Equality on Divorce), in force since 1 Jan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
 
 ###### 3. Restrictions if the benefits scheme has a cover deficit
@@ -5232,7 +5232,7 @@ An apprenticeship contract is a contract whereby the employer undertakes to prov
 
 <sup>3</sup> Article 34 of the Federal Act of 2 April 1908[^art_348b-1] on Insurance Policies is reserved.
 
-[^art_348b-1]: [SR **221.229.1**](https://fedlex.data.admin.ch/eli/cc/24/719_735_717)
+[^art_348b-1]: [SR **221.229.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5912)
 
 ###### III. Special obligations of the employer
 
@@ -5727,7 +5727,7 @@ Article 332: paragraph 4 (remuneration for inventions);
 
 Article 333: paragraph 3 (liability in the event of transfer of employment relationships);
 
-Article 335*c*: (notice periods)[^art_362-12]
+Article 335*c*: paragraph 3 (notice periods)[^art_362-12]
 
 Article 335*i*: (duty to negotiate in order to conclude a social plan)[^art_362-13]
 
@@ -6226,7 +6226,7 @@ If it is anticipated that the mandator will become permanently incapable of judg
 
 Actions taken by the mandatee before he became aware of the termination of the mandate are binding on the mandator or his heir as if the contract had still been in force.
 
-#### <sup>Section One</sup><sup><sup>bis</sup></sup> <sup>:</sup>[^section_onebis_the_marriage_or_partnersh-1] The Marriage or Partnership Brokerage Mandate
+#### <sup>Section One</sup><sup>bis</sup> <sup>:</sup>[^section_onebis_the_marriage_or_partnersh-1] The Marriage or Partnership Brokerage Mandate
 
 [^section_onebis_the_marriage_or_partnersh-1]: Inserted by Annex No 2 to the FA of 26 June 1998, in force since 1 Jan. 2000 ([AS **1999** 1118](https://fedlex.data.admin.ch/eli/oc/1999/149); [BBl **1996** I 1](https://fedlex.data.admin.ch/eli/fga/1996/1_1_1_1)).
 
@@ -6305,7 +6305,7 @@ The contract must be done in writing and contain the following information:
 
 <sup>2</sup> When processing the mandator’s personal data, the mandatee is bound by a duty of discretion; the provisions of the Data Protection Act of 25 September 2020[^art_406g-1] apply.[^art_406g-2]
 
-[^art_406g-1]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_406g-1]: [SR **235.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5993)
 [^art_406g-2]: Amended by Annex 1 No II 18 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
 ##### G. Reduction
@@ -6464,7 +6464,7 @@ The cantons reserve the right to enact special regulations governing stockbroker
 
 <sup>3</sup> Articles 34 and 44 paragraph 3 of the Federal Act of 2 April 1908 on Insurance Policies[^art_418e-1] are reserved.
 
-[^art_418e-1]: [SR **221.229.1**](https://fedlex.data.admin.ch/eli/cc/24/719_735_717)
+[^art_418e-1]: [SR **221.229.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5912)
 
 ##### D. Obligations of the principal
 
@@ -7638,7 +7638,7 @@ The life annuity agreement is valid only if done in writing.
 
 The provisions of this Code governing life annuity agreements do not apply to life annuity agreements subject to the Federal Act of 2 April 1908[^art_520-1] on Insurance Policies, with the exception of the provision governing withdrawal of annuity entitlements.
 
-[^art_520-1]: [SR **221.229.1**](https://fedlex.data.admin.ch/eli/cc/24/719_735_717)
+[^art_520-1]: [SR **221.229.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5912)
 
 #### B. Lifetime maintenance agreement
 
@@ -8130,7 +8130,7 @@ A registered attorney or commercial agent may be appointed to manage the busines
 
 <sup>3</sup> The rights of partnership creditors in the event of the bankruptcy of a partner are governed by the Debt Collection and Bankruptcy Act of 11 April 1889[^art_571-1].
 
-[^art_571-1]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_571-1]: [SR **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 
 ##### D. Position of personal creditors of partners
 
@@ -8314,19 +8314,19 @@ On completion of the liquidation, the liquidators apply to have the partnership�
 
 ##### B. Special cases
 
-##### C. Interruption
-
 ###### Art. 592
 
 <sup>1</sup> The five-year prescriptive period may not be invoked against a creditor seeking satisfaction solely from undivided partnership assets.
 
 <sup>2</sup> Where a partner takes over the partnership’s business with all its assets and liabilities, he may not invoke the five-year prescriptive period against its creditors. By contrast, for partners who have left the partnership, the five-year prescriptive period is replaced by the three-year prescriptive period in accordance with the principles governing assumption of debt; the same applies in the event that a third party takes over the partnership’s business with all its assets and liabilities.[^art_592-1]
 
-**Art. 593**
+[^art_592-1]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+
+##### C. Interruption
+
+###### Art. 593
 
 An interruption of the prescriptive period as against an ongoing partnership or another partner does not interrupt the prescriptive period as against a departing partner.
-
-[^art_592-1]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ### Title Twenty-Five: The Limited Partnership
 
@@ -8577,7 +8577,7 @@ In the event of the bankruptcy of a limited partner, neither the partnership’s
 
 <sup>2</sup> A share capital in the foreign currency required for business operations is also permitted. At the time of foundation, this must have a value equivalent to at least 100,000 francs. If the share capital is in a foreign currency, the accounts must be kept and financial reports must be filed in the same currency. The Federal Council shall specify which currencies are permitted.
 
-<sup>3</sup> The general meeting may resolve to change the currency of the share capital at the start of any financial year. In such an event, the board of directors shall amend the articles of association. It shall establish that the requirements of paragraph 2 have been met, and specify the exchange rate applied. The resolutions of the general meeting and of the board of directors must be done as a public deed.
+<sup>3</sup> The general meeting may resolve to change the currency of the share capital at the start of any financial year. In such an event, the board of directors shall amend the articles of association. It shall establish that the requirements of paragraph 2 have been met, and specify the exchange rate applied. The resolutions of the general meeting and of the board of directors must be done as a public deed.<br>
 
 [^art_621-1]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
@@ -8603,7 +8603,7 @@ In the event of the bankruptcy of a limited partner, neither the partnership’s
 
 <sup>5</sup> If share certificates are issued, they must be signed by at least one member of the board of directors.[^art_622-8]
 
-[^art_622-1]: [SR **957.1**](https://fedlex.data.admin.ch/eli/cc/2009/450)
+[^art_622-1]: [SR **957.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11624)
 [^art_622-2]: Amended by No I 1 of the FA of 25. Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Feb. 2021 ([AS **2021** 33](https://fedlex.data.admin.ch/eli/oc/2021/33); [BBl **2020** 233](https://fedlex.data.admin.ch/eli/fga/2020/16)).
 [^art_622-3]: Inserted by No I 1 of the FA of 21 June 2019 on the Implementation of the Recommendations of the Global Forum on Transparency and the Exchange of Information for Tax Purposes ([AS **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [BBl **2019** 279](https://fedlex.data.admin.ch/eli/fga/2019/18)). Amended by No I 1 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Feb. 2021 ([AS **2021** 33](https://fedlex.data.admin.ch/eli/oc/2021/33); [BBl **2020** 233](https://fedlex.data.admin.ch/eli/fga/2020/16)).
 [^art_622-4]: Inserted by No I 1 of the FA of 21 June 2019 on the Implementation of the Recommendations of the Global Forum on Transparency and the Exchange of Information for Tax Purposes, in force since 1 Nov. 2019 ([AS **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [BBl **2019** 279](https://fedlex.data.admin.ch/eli/fga/2019/18)).
@@ -8659,7 +8659,7 @@ In the event of the bankruptcy of a limited partner, neither the partnership’s
 - 3. the principles on the duties and responsibilities of the remuneration committee;
 - 4. the details of the vote of the general meeting on the remuneration of the board of directors, the executive board and of the board of advisors.[^art_626-5]
 
-<sup>3</sup> Other undertakings in terms of paragraph 2 number 1 do not include undertakings that are controlled by the company or that control the company.[^art_626-6]<br>
+<sup>3</sup> Other undertakings in terms of paragraph 2 number 1 do not include undertakings that are controlled by the company or that control the company.[^art_626-6]
 
 [^art_626-1]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 ([AS **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [BBl **1983** II 745](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 [^art_626-2]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
@@ -8704,7 +8704,7 @@ In the event of the bankruptcy of a limited partner, neither the partnership’s
 The share subscription is valid only where:
 
 - 1. the number, nominal value, type, class and issue price of the shares are specified;
-- 2. an unconditional commitment is given to pay up the capital corresponding to the issue price.<br>
+- 2. an unconditional commitment is given to pay up the capital corresponding to the issue price.
 
 [^art_630-1]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 ([AS **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [BBl **1983** II 745](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 
@@ -8752,7 +8752,7 @@ The share subscription is valid only where:
 <sup>3</sup> Money contributions are payments in the currency of the share capital and payments in freely convertible currencies that are different from that of the share capital.
 
 [^art_633-1]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_633-2]: [SR **952.0**](https://fedlex.data.admin.ch/eli/cc/51/117_121_129)
+[^art_633-2]: [SR **952.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11561)
 
 ###### b. Contributions in kind
 
@@ -8832,7 +8832,7 @@ If special privileges are granted on foundation to the founding members or other
 
 ##### F. Entry in the commercial register
 
-##### I. Company[^i_company-1]
+###### I. Company[^i_company-1]
 
 [^i_company-1]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
@@ -9001,7 +9001,7 @@ Unless the law provides otherwise, capital contributions must be made in accorda
 
 <sup>2</sup> The equity capital used to meet the amount of the increase is shown:
 
-- 1. in the annual accounts as approved by the general meeting and audited by a licensed auditor; or
+- 1. in the annual accounts as approved by the general meeting and audited by a licensed auditor; or <br>
 - 2. in an interim account audited by a licensed auditor, provided the balance sheet date at the time of the resolution of the general meeting is more than six months in the past.[^art_652d-2]
 
 <sup>3</sup> The articles of association must indicate that the capital increase was made by converting freely disposable equity capital.[^art_652d-3]
@@ -9070,14 +9070,16 @@ Shares issued prior to entering the capital increase in the commercial register 
 
 ###### Art. 653[^art_653-1]
 
-<sup>1</sup> The general meeting resolve to create contingent capital by granting shareholders, creditors of bonds or similar debt instruments, employees, members of the board of directors of the company or another company in the group or third parties the right to subscribe for new shares (conversion and option rights).<sup>2</sup> The share capital automatically increases whenever and to the extent that such conversion or option rights are exercised and the contribution obligations are discharged by payment or offsetting.
+<sup>1</sup> The general meeting resolve to create contingent capital by granting shareholders, creditors of bonds or similar debt instruments, employees, members of the board of directors of the company or another company in the group or third parties the right to subscribe for new shares (conversion and option rights).
+
+<sup>2</sup> The share capital automatically increases whenever and to the extent that such conversion or option rights are exercised and the contribution obligations are discharged by payment or offsetting.
 
 <sup>3</sup> The provisions on increasing the share capital from contingent capital also apply *mutatis mutandis* in the event that conversion and acquisition requirements are imposed.
 
 <sup>4</sup> The foregoing paragraphs are subject to the regulations of the Banking Act of 8 November 1934[^art_653-2] on reserve capital.
 
 [^art_653-1]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_653-2]: [SR **952.0**](https://fedlex.data.admin.ch/eli/cc/51/117_121_129)
+[^art_653-2]: [SR **952.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11561)
 
 ###### 2. Restrictions
 
@@ -9159,7 +9161,7 @@ Shares issued prior to entering the capital increase in the commercial register 
 
 [^art_653e-1]: Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 ([AS **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [BBl **1983** II 745](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 [^art_653e-2]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_653e-3]: [SR **952.0**](https://fedlex.data.admin.ch/eli/cc/51/117_121_129)
+[^art_653e-3]: [SR **952.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11561)
 [^art_653e-4]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### b. Audit confirmation
@@ -9283,7 +9285,7 @@ The resolution of the general meeting on reducing the share capital must be done
 
 ###### Art. 653*p*[^art_653p-1]
 
-<sup>1</sup> If the share capital is reduced in order to partly or fully correct a situation of negative net worth caused by losses and if a licensed audit expert confirms to the general meeting that the amount of the capital reduction does not exceed the amount of the negative net worth, the provisions relating to an ordinary capital reduction on securing claims, the interim account, the audit confirmation and the declarations of the board of directors do not apply.<sup>2</sup> The resolution of the general meeting shall contain the information specified in Article 653*n*. It shall make reference to the result of the audit report and amend the articles of association.
+<sup>1</sup> If the share capital is reduced in order to partly or fully correct a situation of negative net worth caused by losses and if a licensed audit expert confirms to the general meeting that the amount of the capital reduction does not exceed the amount of the negative net worth, the provisions relating to an ordinary capital reduction on securing claims, the interim account, the audit confirmation and the declarations of the board of directors do not apply.
 
 <sup>2</sup> The resolution of the general meeting shall contain the information specified in Article 653*n*. It shall make reference to the result of the audit report and amend the articles of association.
 
@@ -9378,7 +9380,7 @@ The resolution of the general meeting on reducing the share capital must be done
 
 ###### V. Preference shares
 
-###### <sup><sup>1. </sup></sup> <sup><sup>Require</sup></sup><sup>-</sup><sup><sup>ments</sup></sup>[^1_require_ments-1]
+###### <sup>1. </sup> <sup>Require</sup>-<sup>ments</sup>[^1_require_ments-1]
 
 [^1_require_ments-1]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
@@ -9388,7 +9390,7 @@ The resolution of the general meeting on reducing the share capital must be done
 
 <sup>2</sup> Where a company has issued preference shares, further preference shares conferring preferential rights over the existing preference shares may be issued only with the consent of both a special meeting of the adversely affected holders of the existing preference shares and of a general meeting of all shareholders, unless otherwise provided in the articles of association.
 
-<sup>3</sup> The same applies to any proposal to vary or cancel preferential rights attached to the preference shares that were conferred pursuant to the articles of association.
+<sup>3</sup> The same applies to any proposal to vary or cancel preferential rights attached to the preference shares that were conferred pursuant to the articles of association.<br>
 
 ###### Art. 655[^art_655-1]
 
@@ -9527,7 +9529,7 @@ The articles of association may grant participation certificate holders the righ
 
 <sup>2</sup> The articles of association may provide that shareholders may subscribe only to shares and participation certificate holders only to participation certificates where the share capital and the participation capital are to be increased simultaneously in the same proportions.
 
-<sup>3</sup> Where only the participation capital or only the share capital is to be increased or one is to be increased by a greater proportion, the subscription rights must be allocated so that shareholders and participation certificate holders may retain their relative participations in the overall capital.
+<sup>3</sup> Where only the participation capital or only the share capital is to be increased or one is to be increased by a greater proportion, the subscription rights must be allocated so that shareholders and participation certificate holders may retain their relative participations in the overall capital.<br>
 
 [^art_656g-1]: Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 ([AS **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [BBl **1983** II 745](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 
@@ -9589,9 +9591,9 @@ The articles of association may grant participation certificate holders the righ
 
 <sup>2</sup> The controlling company must show a separate amount equivalent to the acquisition value of these shares for the shares in accordance with paragraph 1 as statutory retained earnings.
 
-**Section Two: Rights and Obligations of Shareholders**
-
 [^art_659b-1]: Inserted by No I of the FA of 4 Oct. 1991 ([AS **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [BBl **1983** II 745](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+
+#### Section Two: Rights and Obligations of Shareholders
 
 ##### A. Entitlement to a share of the profits and proceeds of liquidation
 
@@ -9628,6 +9630,8 @@ Unless the articles of association provide otherwise, the share of the profits a
 ###### Art. 663*a* and 663*b*[^art_663a-1]
 
 [^art_663a-1]: Inserted by No I of the FA of 4 Oct. 1991 ([AS **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [BBl **1983** II 745](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Repealed by No I 1 of the FA of 23 Dec. 2011 (Financial Reporting Law), with effect from 1 Jan. 2013 ([AS **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [BBl **2008** 1589](https://fedlex.data.admin.ch/eli/fga/2008/416)).
+
+##### B. …
 
 ###### Art. 663*b*<sup>bis</sup>[^art_663bbis-1]
 
@@ -9751,7 +9755,7 @@ Unless the articles of association provide otherwise, the share of the profits a
 
 <sup>2</sup> The external auditor must review the interim account before the general meeting passes the resolution. No audit is required if the company is not required to have its annual accounts reviewed by an external auditor in a limited audit. The audit may be dispensed with if all the shareholders agree to paying the interim dividend and the creditors’ claims are not put at risk thereby.
 
-<sup>3</sup> The provisions governing dividends apply (Art. 660 para. 1 and 3, 661, 671–674, 675 para. 2, 677, 678, 731 and 958*e*).<br>
+<sup>3</sup> The provisions governing dividends apply (Art. 660 para. 1 and 3, 661, 671–674, 675 para. 2, 677, 678, 731 and 958*e*).
 
 [^art_675a-1]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
@@ -9763,7 +9767,7 @@ Unless the articles of association provide otherwise, the share of the profits a
 
 <sup>1</sup> The shareholders may be paid interest out of the investment account for the time required to prepare and build up the company prior to commencement of full operations. The articles of association must stipulate the latest time by which payment of such interest must cease.
 
-<sup>2</sup> If the company is expanded by means of an issue of new shares, the resolution concerning the capital increase may provide for a specified amount of interest to be paid on the new shares from the investment account until a precisely defined date, which must be no later than the date on which the new operational facility commences operations.
+<sup>2</sup> If the company is expanded by means of an issue of new shares, the resolution concerning the capital increase may provide for a specified amount of interest to be paid on the new shares from the investment account until a precisely defined date, which must be no later than the date on which the new operational facility commences operations.<br>
 
 ###### IV. Shares of profits paid to board members[^iv_shares_of_profits_paid_to_board_membe-1]
 
@@ -9818,7 +9822,7 @@ Shares of the profit may be paid to members of the board of directors only out o
 [^art_679-1]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 ([AS **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [BBl **1983** II 745](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 [^art_679-2]: Repealed by Annex of the FA of 21 June 2013, with effect from 1 Jan. 2014 ([AS **2013** 4111](https://fedlex.data.admin.ch/eli/oc/2013/757); [BBl **2010** 6455](https://fedlex.data.admin.ch/eli/fga/2010/1144)).
 
-##### F. . Shareholder’s duty to contribute
+##### F. Shareholder’s duty to contribute
 
 ###### I. Object
 
@@ -9873,6 +9877,18 @@ Shares of the profit may be paid to members of the board of directors only out o
 <sup>2</sup> Transfer by means of transaction may also be effected by handing over the endorsed share certificate to the acquirer.
 
 [^art_684-1]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 ([AS **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [BBl **1983** II 745](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+
+###### III. In the case of overindebted companies that do not operate as a business and have no assets
+
+###### Art. 684*a*[^art_684a-1]
+
+<sup>1</sup> If a company no longer operates as a business, no longer has any disposable assets and is overindebted, the transfer of shares is null and void.
+
+<sup>2</sup> If the commercial register office in connection with a notification reasonably suspects such a share transfer, it shall request the company to submit its current signed and, if the company has an auditor, audited annual accounts. If the company fails to comply with this request or if the annual accounts confirm the suspicion, the commercial register office shall refuse the requested entry.
+
+<sup>3</sup> Article 934 remains reserved.
+
+[^art_684a-1]: Inserted by No I 1 of the FA of 18 March 2022 on Combating Abuse of Bankruptcy Procedures, in force since 1 Jan. 2025 ([AS **2023** 628](https://fedlex.data.admin.ch/eli/oc/2023/628); [BBl **2019** 5193](https://fedlex.data.admin.ch/eli/fga/2019/1847)).
 
 ##### H. Restricted transferability
 
@@ -10131,8 +10147,8 @@ After hearing the parties involved the company may delete entries in the share r
 <sup>3</sup> Institutions subject to the Federal Act of 8 November 1934[^art_689e-2] on Banks and Savings Banks and financial institutions in accordance with the Financial Institutions Act of 15 June 2018[^art_689e-3] are deemed to be custodians acting as representatives.
 
 [^art_689e-1]: Inserted by No I of the FA of 4 Oct. 1991 ([AS **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [BBl **1983** II 745](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_689e-2]: [SR **952.0**](https://fedlex.data.admin.ch/eli/cc/51/117_121_129)
-[^art_689e-3]: [SR **954.1**](https://fedlex.data.admin.ch/eli/cc/2018/801)
+[^art_689e-2]: [SR **952.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11561)
+[^art_689e-3]: [SR **954.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11589)
 
 ###### e. Disclosure
 
@@ -10152,7 +10168,7 @@ After hearing the parties involved the company may delete entries in the share r
 
 <sup>1</sup> Where a share is owned collectively, the beneficiaries of the rights it confers may exercise such rights only through a joint representative.
 
-<sup>2</sup> In the case of the usufruct of a share, such rights are represented by the usufructuary; the usufructuary is liable in damages to the owner for any failure to take due account of the latter’s interests when exercising them.<br>
+<sup>2</sup> In the case of the usufruct of a share, such rights are represented by the usufructuary; the usufructuary is liable in damages to the owner for any failure to take due account of the latter’s interests when exercising them.
 
 ###### II. Unauthorised participation
 
@@ -10333,7 +10349,7 @@ Where information or inspection is wholly or partly refused or made impossible, 
 
 ###### 7. Costs of the special investigation
 
-###### Art. 697*h*<sup>bis </sup>[^art_697hbis-1]
+###### Art. 697*h*<sup>bis</sup>[^art_697hbis-1]
 
 <sup>1</sup> The company shall bear the costs of the special investigation. It shall also make any advance payments of costs due.
 
@@ -10373,7 +10389,7 @@ Where information or inspection is wholly or partly refused or made impossible, 
 
 <sup>1</sup> The company shall keep a register of the beneficial owners that have been notified to the company.
 
-<sup>2</sup> This register shall contain the first name and surname and the address of the beneficial owners.
+<sup>2</sup> This register shall contain the first name and surname and the address of the beneficial owners.<br>
 
 <sup>3</sup> The documents on which notice under Article 697*j* are based must be retained for ten years following the person’s deletion from the register.
 
@@ -10408,8 +10424,8 @@ Where information or inspection is wholly or partly refused or made impossible, 
 <sup>3</sup> The articles of association may regulate the details, in particular by reference to arbitration regulations. They shall in any event ensure that persons who may be directly affected by the legal consequences of the arbitral award are notified of the instigation and conclusion of the proceedings and may participate in appointing the arbitral tribunal and in the proceedings as an intervening party.
 
 [^art_697n-1]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_697n-2]: [SR **272**](https://fedlex.data.admin.ch/eli/cc/2010/262)
-[^art_697n-3]: [SR **291**](https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776)
+[^art_697n-2]: [SR **272**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6136)
+[^art_697n-3]: [SR **291**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6186)
 
 #### Section Three Organisation of the Company Limited by Shares
 
@@ -10467,7 +10483,7 @@ Where information or inspection is wholly or partly refused or made impossible, 
 
 <sup>4</sup> Their request that the meeting be convened must be made in writing. The items on the agenda and motions must be included in the request.
 
-<sup>5</sup> Where the board of directors fails to grant such a request within a reasonable time, but at the most within 60 days, the requesting parties may request the court to order that the meeting be convened. <br>
+<sup>5</sup> Where the board of directors fails to grant such a request within a reasonable time, but at the most within 60 days, the requesting parties may request the court to order that the meeting be convened.
 
 [^art_699-1]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
@@ -10657,7 +10673,7 @@ The board of directors may provide that shareholders who are not present at the 
 <sup>1</sup> A resolution by the general meeting requires at least two-thirds of the votes represented and a majority of the nominal value of shares represented for each of the following:
 
 - 1. any amendment of the company’s objects;
-- 2. the consolidation of shares, unless the consent of all the shareholders concerned is required;<br>
+- 2. the consolidation of shares, unless the consent of all the shareholders concerned is required;
 - 3. a capital increase from equity capital, in return for contributions in kind or by offset with a claim, and the granting of special privileges;
 - 4. the restriction or cancellation of the subscription right;
 - 5. the introduction of contingent capital, the introduction of a capital band or the creation of reserve capital in accordance with Article 12 of the Banking Act of 8 November 1934[^art_704-2];
@@ -10673,12 +10689,12 @@ The board of directors may provide that shareholders who are not present at the 
 - 15. dispensing with the designation of an independent voting representative for conducting a virtual general meeting in the case of companies whose shares are not listed on a stock exchange;
 - 16. the dissolution of the company.[^art_704-3]
 
-<sup>2</sup> Provisions of the articles of association which stipulate that larger majorities than those prescribed by law are required in order to make certain resolutions may themselves be introduced, amended or repealed only with the majority specified.[^art_704-4]<br>
+<sup>2</sup> Provisions of the articles of association which stipulate that larger majorities than those prescribed by law are required in order to make certain resolutions may themselves be introduced, amended or repealed only with the majority specified.[^art_704-4]
 
 <sup>3</sup> Registered shareholders who did not vote in favour of a resolution to amend the company’s objects or to introduce shares with preferential right to vote are not bound by restrictions on the transferability of their shares imposed by the articles of association for the six months following publication of such resolutions in the Swiss Official Gazette of Commerce.
 
 [^art_704-1]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 ([AS **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [BBl **1983** II 745](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
-[^art_704-2]: [SR **952.0**](https://fedlex.data.admin.ch/eli/cc/51/117_121_129)
+[^art_704-2]: [SR **952.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11561)
 [^art_704-3]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 [^art_704-4]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
@@ -10706,7 +10722,7 @@ No resolutions may be passed on motions relating to agenda items for which due n
 
 <sup>1</sup> The general meeting may remove any persons that it has elected.[^art_705-1]
 
-<sup>2</sup> The claims for compensation of persons thus dismissed are reserved.
+<sup>2</sup> The claims for compensation of persons thus dismissed are reserved.<br>
 
 [^art_705-1]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
@@ -10720,7 +10736,7 @@ No resolutions may be passed on motions relating to agenda items for which due n
 
 <sup>1</sup> The board of directors and every shareholder may challenge resolutions of the general meeting which violate the law or the articles of association by bringing action against the company before the court.
 
-<sup>2</sup> In particular, challenges may be brought against resolutions which
+<sup>2</sup> In particular, challenges may be brought against resolutions which:
 
 - 1. remove or restrict the rights of shareholders in breach of the law or the articles of association;
 - 2. remove or restrict the rights of shareholders in an improper manner;
@@ -10738,11 +10754,11 @@ No resolutions may be passed on motions relating to agenda items for which due n
 
 ###### Art. 706*a*[^art_706a-1]
 
-<sup>1</sup> The right to challenge shall lapse if the action is not brought within two months of the general meeting.<br>
+<sup>1</sup> The right to challenge shall lapse if the action is not brought within two months of the general meeting.
 
 <sup>2</sup> Where the board of directors is the claimant, the court shall appoint a representative for the company.
 
-<sup>3</sup> …[^art_706a-2]
+<sup>3</sup> …[^art_706a-2]<br>
 
 [^art_706a-1]: Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 ([AS **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [BBl **1983** II 745](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 [^art_706a-2]: Repealed by Annex 1 No II 5 of the Civil Procedure Code of 19 Dec. 2008, with effect from 1 Jan. 2011 ([AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914)).
@@ -10777,7 +10793,7 @@ In particular, resolutions of the general meeting shall be void if they:
 
 <sup>2</sup> …[^art_707-2]
 
-<sup>3</sup> Where a legal entity or commercial company holds an equity participation in the company, it is not eligible as such to serve as a member of the board of directors; however, its representative may be elected in its stead.<br>
+<sup>3</sup> Where a legal entity or commercial company holds an equity participation in the company, it is not eligible as such to serve as a member of the board of directors; however, its representative may be elected in its stead.
 
 [^art_707-1]: Amended by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 ([AS **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [BBl **2002** 3148](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3969](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 [^art_707-2]: Repealed by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), with effect from 1 Jan. 2008 ([AS **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [BBl **2002** 3148](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3969](https://fedlex.data.admin.ch/eli/fga/2004/680)).
@@ -10926,7 +10942,7 @@ Any member of the board of directors may request that the chair convene a meetin
 
 <sup>3</sup> The organisational regulations shall regulate the management of the company’s business, stipulate the bodies required to carry this out, define their duties and, in particular, regulate the company’s internal reporting.
 
-<sup>4</sup> On request, the board of directors shall issue information in writing or electronically concerning the organisation of the business management to shareholders and company creditors with a demonstrable interest warranting protection.
+<sup>4</sup> On request, the board of directors shall issue information in writing or electronically concerning the organisation of the business management to shareholders and company creditors with a demonstrable interest warranting protection.<br>
 
 <sup>5</sup> Where management of the company’s business has not been delegated, it is the responsibility of all the members of the board of directors.
 
@@ -10952,7 +10968,7 @@ Any member of the board of directors may request that the chair convene a meetin
 
 <sup>1</sup> The members of the board of directors and the executive board shall inform the board of directors immediately and comprehensively of any conflicts of interest affecting them.
 
-<sup>2</sup> The board of directors shall take the measures required to safeguard the company’s interests.<br>
+<sup>2</sup> The board of directors shall take the measures required to safeguard the company’s interests.
 
 [^art_717a-1]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
@@ -10979,7 +10995,7 @@ Any member of the board of directors may request that the chair convene a meetin
 
 <sup>1</sup> The persons with authority to represent the company may carry out any legal acts on behalf of the company that are consistent with the company’s objects.
 
-<sup>2</sup> Any restriction of such authority shall have no effect against bona fide third parties; any provisions governing exclusive representation of the principal place of business or a branch office or governing joint representation of the company that are entered in the commercial register are exceptions to this rule.<br>
+<sup>2</sup> Any restriction of such authority shall have no effect against bona fide third parties; any provisions governing exclusive representation of the principal place of business or a branch office or governing joint representation of the company that are entered in the commercial register are exceptions to this rule.
 
 [^art_718a-1]: Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 ([AS **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733), [BBl **1983** II 745](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 
@@ -11009,7 +11025,7 @@ The persons with authority to represent the company must sign by appending their
 
 ###### Art. 721[^art_721-1]
 
-The board of directors may appoint registered attorneys and other commercial agents.
+The board of directors may appoint registered attorneys and other commercial agents.<br>
 
 [^art_721-1]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 ([AS **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [BBl **1983** II 745](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 
@@ -11075,7 +11091,7 @@ The company shall be liable for any loss or damage caused by unauthorised acts c
 <sup>6</sup> The board of directors and the external auditor or the licensed auditor shall act with the required urgency.
 
 [^art_725b-1]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_725b-2]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_725b-2]: [SR **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 
 ###### 4. Revaluation of immovable property and participations
 
@@ -11140,13 +11156,18 @@ The company shall be liable for any loss or damage caused by unauthorised acts c
 
 <sup>1</sup> If the requirements for an ordinary audit are not met, the company must have its annual accounts reviewed by an external auditor in a limited audit.
 
-<sup>2</sup> With the consent of all the shareholders, a limited audit may be dispensed with if the company does not have more than ten full-time employees on annual average.
+<sup>2</sup> With the consent of all the shareholders, a limited audit may be dispensed with if the company does not have more than ten full-time employees on annual average. Dispensing with the audit is only permitted for future financial years and notification thereof must be given to the commercial register office before the start of the financial year.[^art_727a-1]
+
+<sup>2bis</sup> The annual accounts for the most recently completed financial year must be enclosed with notification to the commercial register that the audit is being dispensed with.[^art_727a-2]
 
 <sup>3</sup> The board of directors may request the shareholders in writing for their consent. It may set a period of at least 20 days for reply and give notice that failure to reply will be regarded as consent.
 
 <sup>4</sup> If the shareholders have dispensed with a limited audit, this also applies for subsequent years. Any shareholder has however the right, at the latest 10 days before the general meeting, to request a limited audit. In such an event, the general meeting must appoint the external auditor.
 
 <sup>5</sup> The board of directors shall amend the articles of association to the extent required and apply to the commercial register for the deletion or the registration of the external auditor.
+
+[^art_727a-1]: Second sentence inserted by No I 1 of the FA of 18 March 2022 on Combating Abuse of Bankruptcy Procedures, in force since 1 Jan. 2025 ([AS **2023** 628](https://fedlex.data.admin.ch/eli/oc/2023/628); [BBl **2019** 5193](https://fedlex.data.admin.ch/eli/fga/2019/1847)).
+[^art_727a-2]: Inserted by No I 1 of the FA of 18 March 2022 on Combating Abuse of Bankruptcy Procedures, in force since 1 Jan. 2025 ([AS **2023** 628](https://fedlex.data.admin.ch/eli/oc/2023/628); [BBl **2019** 5193](https://fedlex.data.admin.ch/eli/fga/2019/1847)).
 
 ###### II. Requirements for the external auditor
 
@@ -11158,7 +11179,7 @@ The company shall be liable for any loss or damage caused by unauthorised acts c
 
 <sup>2</sup> Other companies that are required to have an ordinary audit must appoint as external auditor a licensed audit expert in terms of the Auditor Oversight Act of 16 December 2005. They must also arrange for audits that must be carried out in terms of the statutory provisions by a licensed auditor to be carried out by a licensed audit expert.
 
-[^art_727b-1]: [SR **221.302**](https://fedlex.data.admin.ch/eli/cc/2007/533)
+[^art_727b-1]: [SR **221.302**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5919)
 
 ###### 2. In a limited audit
 
@@ -11166,7 +11187,7 @@ The company shall be liable for any loss or damage caused by unauthorised acts c
 
 Companies that are required to have a limited audit must appoint as external auditor a licensed auditor in terms of the Auditor Oversight Act of 16 December 2005[^art_727c-1].
 
-[^art_727c-1]: [SR **221.302**](https://fedlex.data.admin.ch/eli/cc/2007/533)
+[^art_727c-1]: [SR **221.302**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5919)
 
 ###### III. Ordinary audit
 
@@ -11768,7 +11789,7 @@ Founder members, members of the board of directors and all persons involved in e
 
 ###### Art. 755[^art_755-1]
 
-All persons engaged in auditing the annual and consolidated accounts, the company’s foundation, a capital increase or a capital reduction are liable both to the company and to the individual shareholders and creditors for the losses arising from any intentional or negligent breach of their duties.
+<sup>1</sup> All persons engaged in auditing the annual and consolidated accounts, the company’s foundation, a capital increase or a capital reduction are liable both to the company and to the individual shareholders and creditors for the losses arising from any intentional or negligent breach of their duties.
 
 <sup>2</sup> If the audit is conducted by a public audit office or by one of its employees, the relevant public authority is liable. Legal action against persons involved in the audit is governed by public law.[^art_755-2]
 
@@ -11777,7 +11798,7 @@ All persons engaged in auditing the annual and consolidated accounts, the compan
 
 ##### B. Damage to the company
 
-##### I. Claims outside insolvency
+###### I. Claims outside insolvency
 
 ###### Art. 756[^art_756-1]
 
@@ -11801,7 +11822,7 @@ All persons engaged in auditing the annual and consolidated accounts, the compan
 <sup>4</sup> In assessing the damage to the company, the claims of the company’s creditors that have been subordinated to those of all other creditors shall not be included.[^art_757-3]
 
 [^art_757-1]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 ([AS **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [BBl **1983** II 745](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
-[^art_757-2]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_757-2]: [SR **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 [^art_757-3]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### III. Effect of the resolution of release
@@ -12225,6 +12246,14 @@ The resolution of the members’ general meeting or the managing directors on an
 
 <sup>2</sup> If the members’ general meeting fails to refuse consent to the assignment within six months of its receipt, consent is deemed to have been granted.
 
+###### d. In the case of overindebted companies that do not operate as a business and have no assets
+
+###### Art. 787*a*[^art_787a-1]
+
+The provisions of the law on companies limited by shares apply accordingly to the assignment of capital contributions in overindebted companies that do not operate as a business and have no disposable assets.
+
+[^art_787a-1]: Inserted by No I 1 of the FA of 18 March 2022 on Combating Abuse of Bankruptcy Procedures, in force since 1 Jan. 2025 ([AS **2023** 628](https://fedlex.data.admin.ch/eli/oc/2023/628); [BBl **2019** 5193](https://fedlex.data.admin.ch/eli/fga/2019/1847)).
+
 ###### 2. Special forms of acquisition
 
 ###### Art. 788
@@ -12336,7 +12365,7 @@ The company is liable for its obligations to the extent of the company assets on
 
 ###### I. Additional financial contributions
 
-##### 1. Principle and amount
+###### 1. Principle and amount
 
 ###### Art. 795
 
@@ -12796,7 +12825,7 @@ The provisions of the law on companies limited by shares on imminent insolvency,
 
 ##### B. Resignation of company members
 
-##### I. Resignation
+###### I. Resignation
 
 ###### Art. 822
 
@@ -12920,7 +12949,7 @@ The articles of association must contain provisions concerning:
 
 - 1.[^art_832-1] the business name and seat of the cooperative;
 - 2. the objects of the cooperative;
-- 3\. and 4.[^art_832-2] …
+- 3. and 4.[^art_832-2] …
 - 5.[^art_832-3] the form of the cooperative’s communications with its members.
 
 [^art_832-1]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
@@ -13032,7 +13061,7 @@ A resolution of the general assembly or the board on an amendment of the article
 
 <sup>2</sup> Insurance policies concluded by a licensed insurance cooperative with its members are subject to the Federal Act of 2 April 1908[^art_841-1] on Insurance Policies in the same manner as insurance policies concluded with third parties.
 
-[^art_841-1]: [SR **221.229.1**](https://fedlex.data.admin.ch/eli/cc/24/719_735_717)
+[^art_841-1]: [SR **221.229.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5912)
 
 #### Section Three: Loss of Membership
 
@@ -13162,9 +13191,11 @@ The members all have equal rights and obligations, unless the law makes an excep
 
 The rights of members to participate in the affairs of the cooperative, in particular with regard to the management of its business and the promotion of the cooperative’s interests, are exercised by taking part in the general assembly of members or, where prescribed by law, in ballots.
 
-###### II. Control by the members 1. Notice of the annual report[^ii_control_by_the_members_1_notice_of_th-1]
+###### II. Control by the members
 
-[^ii_control_by_the_members_1_notice_of_th-1]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+###### 1. Notice of the annual report[^1_notice_of_the_annual_report-1]
+
+[^1_notice_of_the_annual_report-1]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### Art. 856
 
@@ -13355,7 +13386,7 @@ Any provisions made in the articles of association which limit liability to a sp
 
 <sup>4</sup> The procedure is determined by Federal Council ordinance.[^art_873-2]
 
-[^art_873-1]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_873-1]: [SR **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 [^art_873-2]: Amended by No II 10 of the FA of 20 March 2008 on the Formal Revision of Federal Legislation, in force since 1 Aug. 2008 ([AS **2008** 3437](https://fedlex.data.admin.ch/eli/oc/2008/447)3452; [BBl **2007** 6121](https://fedlex.data.admin.ch/eli/fga/2007/885)).
 
 ###### f. Amendment of liability provisions
@@ -13737,11 +13768,11 @@ The rules of the law on companies limited by shares apply *mutatis mutandis* to 
 
 ###### Art. 907[^art_907-1]
 
-<sup>1</sup> In the case of cooperatives in which the members are personally liable or liable to make additional capital contributions, the external auditor must verify that the membership list[^art_907-2] has been kept correctly. If the cooperative has no external auditor, the board must arrange for the membership list[^art_907-3] to be verified by a licensed auditor.
+In the case of cooperatives in which the members are personally liable or liable to make additional capital contributions, the external auditor must verify that the membership list[^art_907-2] has been kept correctly. If the cooperative has no external auditor, the board must arrange for the membership list[^art_907-3] to be verified by a licensed auditor.
 
 [^art_907-1]: Amended by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 ([AS **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [BBl **2002** 3148](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3969](https://fedlex.data.admin.ch/eli/fga/2004/680)).
-[^art_907-2]: Revised by the Federal Assembly Drafting Committee (Art. 58 para. 1 ParlA; [SR **171.10**](https://fedlex.data.admin.ch/eli/cc/2003/510)).
-[^art_907-3]: Revised by the Federal Assembly Drafting Committee (Art. 58 para. 1 ParlA; [SR **171.10**](https://fedlex.data.admin.ch/eli/cc/2003/510)).
+[^art_907-2]: Revised by the Federal Assembly Drafting Committee (Art. 58 para. 1 ParlA; [SR **171.10**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4991)).
+[^art_907-3]: Revised by the Federal Assembly Drafting Committee (Art. 58 para. 1 ParlA; [SR **171.10**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4991)).
 
 ##### D. Defects in organisation
 
@@ -13955,19 +13986,37 @@ Accession to a cooperative union may not bring with it any obligations for the m
 
 <sup>2</sup> Unless the law provides otherwise, federal and cantonal courts and administrative authorities shall notify the commercial register offices of facts that require registration, amendment or deletion in the commercial register.
 
+<sup>2bis</sup> The federal supervisory authority for the commercial register shall ensure that the central database on persons does not contain entries that are incompatible with any activity prohibition order under Article 67 des Criminal Code[^art_928a-1], Article 50 of the Military Criminal Code of 13 June 1927[^art_928a-2] or Article 16*a* paragraph 1 of the Juvenile Criminal Law Act of 20 June 2003[^art_928a-3]. It shall in particular verify whether activity prohibition orders notified in accordance with Article 64*a* of the Criminal Records Register Act of 17 June 2016[^art_928a-4] are compatible with the functions entered in the central database for persons.[^art_928a-5]
+
+<sup>2ter</sup> If they establish incompatibility, they shall inform the cantonal commercial register office concerned.[^art_928a-6]
+
+<sup>2quater</sup> The cantonal commercial register office shall request the legal entity to take the required measures.[^art_928a-7]
+
 <sup>3</sup> Information and notifications are provided free of charge.
+
+[^art_928a-1]: [SR **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
+[^art_928a-2]: [SR **321.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6242)
+[^art_928a-3]: [SR **311.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6207)
+[^art_928a-4]: [SR **330**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6257)
+[^art_928a-5]: Inserted by No I 1 of the FA of 18 March 2022 on Combating Abuse of Bankruptcy Procedures, in force since 1 Jan. 2025 ([AS **2023** 628](https://fedlex.data.admin.ch/eli/oc/2023/628); [BBl **2019** 5193](https://fedlex.data.admin.ch/eli/fga/2019/1847)).
+[^art_928a-6]: Inserted by No I 1 of the FA of 18 March 2022 on Combating Abuse of Bankruptcy Procedures, in force since 1 Jan. 2025 ([AS **2023** 628](https://fedlex.data.admin.ch/eli/oc/2023/628); [BBl **2019** 5193](https://fedlex.data.admin.ch/eli/fga/2019/1847)).
+[^art_928a-7]: Inserted by No I 1 of the FA of 18 March 2022 on Combating Abuse of Bankruptcy Procedures, in force since 1 Jan. 2025 ([AS **2023** 628](https://fedlex.data.admin.ch/eli/oc/2023/628); [BBl **2019** 5193](https://fedlex.data.admin.ch/eli/fga/2019/1847)).
 
 #### C. Central databases
 
 ##### Art. 928*b*
 
-<sup>1</sup> The Federal Supervisory Authority operates the central databases on the legal entities and persons recorded in the cantonal registers. The central databases allow the registered legal entities and persons to be found, and their data to be linked and differentiated.
+<sup>1</sup> The federal supervisory authority for the commercial register operates the central databases on the legal entities and persons recorded in the cantonal registers.[^art_928b-1] The central databases allow the registered legal entities and persons to be found, and their data to be linked and differentiated.
 
-<sup>2</sup> The Federal Supervisory Authority is responsible for compiling the data for the central database on legal entities. It shall make the public data on legal entities available online free of charge for individual queries.
+<sup>2</sup> The federal supervisory authority for the commercial register is responsible for compiling the data for the central database on legal entities.[^art_928b-2] It shall make the public data on legal entities available online free of charge for individual queries.
 
-<sup>3</sup> The commercial register offices are responsible for compiling the data for the central database on persons.
+<sup>3</sup> The commercial register offices are responsible for compiling the data for the central database on persons. The federal supervisory authority for the commercial register shall make the data on natural persons available free of charge on the internet for individual queries.[^art_928b-3]
 
 <sup>4</sup> The Confederationis responsible for the security of the information systems and the legality of the data processing.
+
+[^art_928b-1]: Amended by No I 1 of the FA of 18 March 2022 on Combating Abuse of Bankruptcy Procedures, in force since 1 Jan. 2025 ([AS **2023** 628](https://fedlex.data.admin.ch/eli/oc/2023/628); [BBl **2019** 5193](https://fedlex.data.admin.ch/eli/fga/2019/1847)).
+[^art_928b-2]: Amended by No I 1 of the FA of 18 March 2022 on Combating Abuse of Bankruptcy Procedures, in force since 1 Jan. 2025 ([AS **2023** 628](https://fedlex.data.admin.ch/eli/oc/2023/628); [BBl **2019** 5193](https://fedlex.data.admin.ch/eli/fga/2019/1847)).
+[^art_928b-3]: Second sentence inserted by No I 1 of the FA of 18 March 2022 on Combating Abuse of Bankruptcy Procedures, in force since 1 Jan. 2025 ([AS **2023** 628](https://fedlex.data.admin.ch/eli/oc/2023/628); [BBl **2019** 5193](https://fedlex.data.admin.ch/eli/fga/2019/1847)).
 
 #### D. OASI number[^d_oasi_number_and_personal_number-1] and personal number
 
@@ -13999,7 +14048,7 @@ Accession to a cooperative union may not bring with it any obligations for the m
 
 The legal entities entered in the commercial register registered are assigned a business identification number in accordance with the Federal Act of 18 June 2010[^art_930-1] on the Business Identification Number.
 
-[^art_930-1]: [SR **431.03**](https://fedlex.data.admin.ch/eli/cc/2010/705)
+[^art_930-1]: [SR **431.03**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6953)
 
 ##### III. Obligation to register and voluntary registration
 
@@ -14031,7 +14080,7 @@ The legal entities entered in the commercial register registered are assigned a 
 
 ##### V. Ex officio deletion
 
-###### 1. Legal entities without business operations and without assets
+###### 1. Legal entities that do not operate as a business and that have no assets
 
 ###### Art. 934
 
@@ -14126,7 +14175,7 @@ The commercial register authorities shall verify whether the legal requirements 
 
 <sup>3</sup> In the case of foundations and legal entities that are subject to supervision under the Collective Investment Schemes Act of 23 June 2006[^art_939-1], the matter shall be referred to the supervisory authority.
 
-[^art_939-1]: [SR **951.31**](https://fedlex.data.admin.ch/eli/cc/2006/822)
+[^art_939-1]: [SR **951.31**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11533)
 
 #### H. Fixed penalties
 
@@ -14159,7 +14208,9 @@ Any person who is served by the commercial register office with a request to ful
 
 <sup>2</sup> Each canton shall designate a higher court as the sole appellate authority.
 
-<sup>3</sup> The cantonal courts shall give notice of their decisions to the commercial register office without delay and shall also give notice thereof to the federal oversight authority.
+<sup>3</sup> The cantonal courts shall give notice of their decisions to the commercial register office without delay and shall also give notice thereof to the federal oversight authority for the commercial register.[^art_942-1]
+
+[^art_942-1]: Amended by No I 1 of the FA of 18 March 2022 on Combating Abuse of Bankruptcy Procedures, in force since 1 Jan. 2025 ([AS **2023** 628](https://fedlex.data.admin.ch/eli/oc/2023/628); [BBl **2019** 5193](https://fedlex.data.admin.ch/eli/fga/2019/1847)).
 
 #### K. Ordinance
 
@@ -14266,7 +14317,7 @@ The business names of a commercial enterprise or a cooperatives must be clearly 
 
 ###### Art. 954
 
-The previous business name may be retained where the name of the business owner or partner contained therein has been changed by operation of law or by the competent authority.
+The previous business name may be retained where the name of the business owner or partner contained therein has been changed by operation of law or by the competent authority.<br>
 
 #### B. Obligation to use business and other names
 
@@ -14328,7 +14379,7 @@ The registration of a business name does not relieve the persons entitled to use
 
 <sup>3</sup> For undertakings in accordance with paragraph 2, recognised accounting principles apply *mutatis mutandis*.
 
-[^art_957-1]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_957-1]: [SR **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 
 ##### B. Accounting
 
@@ -14868,7 +14919,7 @@ The cash flow statement presents separately changes in cash and cash equivalents
 - 1. to which paragraph 1 applies; or
 - 2. that must prepare an equivalent report under foreign law.
 
-[^art_964a-1]: [SR **221.302**](https://fedlex.data.admin.ch/eli/cc/2007/533)
+[^art_964a-1]: [SR **221.302**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5919)
 
 ##### B. Purpose and content of the report
 
@@ -15157,11 +15208,11 @@ The special provisions governing negotiable securities, such as bills of exchang
 [^art_973c-1]: Inserted by Annex No 3 of the Uncertificated Securities Act of 3 Oct. 2008, in force since 1 Jan. 2010 ([AS **2009** 3577](https://fedlex.data.admin.ch/eli/oc/2009/450); [BBl **2006** 9315](https://fedlex.data.admin.ch/eli/fga/2006/1228)).
 [^art_973c-2]: Amended by No I 1 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Feb. 2021 ([AS **2021** 33](https://fedlex.data.admin.ch/eli/oc/2021/33); [BBl **2020** 233](https://fedlex.data.admin.ch/eli/fga/2020/16)).
 
+##### H. Ledger-based securities
+
 ###### I. Establishment
 
 ###### Art. 973*d*[^art_973d-1]
-
-H. Ledger-based securities
 
 <sup>1</sup> A ledger-based security is a right which, in accordance with an agreement between the parties:
 
@@ -15203,7 +15254,7 @@ H. Ledger-based securities
 
 <sup>1</sup> The transfer of the ledger-based security is subject to the provisions of the registration agreement.
 
-<sup>2</sup> If the creditor of a ledger-based security is declared bankrupt, if his or her property is distrained or if a debt restructuring moratorium is authorised, the creditor's decisions regarding ledger-based securities are legally binding and effective against third parties, provided that they
+<sup>2</sup> If the creditor of a ledger-based security is declared bankrupt, if his or her property is distrained or if a debt restructuring moratorium is authorised, the creditor's decisions regarding ledger-based securities are legally binding and effective against third parties, provided that they:
 
 - 1. were made beforehand;
 - 2. have become irrevocable under the rules of the securities ledger or another trading facility; and
@@ -15228,7 +15279,7 @@ H. Ledger-based securities
 - 2. the pledging of ledger-based securities is governed by the provisions on liens on debts and other rights as applicable for certificated securities (Arts. 899–906 of the CC).
 
 [^art_973g-1]: Inserted by No I 1 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Feb. 2021 ([AS **2021** 33](https://fedlex.data.admin.ch/eli/oc/2021/33); [BBl **2020** 233](https://fedlex.data.admin.ch/eli/fga/2020/16)).
-[^art_973g-2]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_973g-2]: [SR **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 
 ###### V. Cancellation
 
@@ -15244,7 +15295,7 @@ H. Ledger-based securities
 
 ###### Art. 973*i*[^art_973i-1]
 
-The obligor under a ledger-based security or a right that is offered as such must inform each acquirer of:
+<sup>1</sup> The obligor under a ledger-based security or a right that is offered as such must inform each acquirer of:
 
 - 1. the content of the ledger-based security;
 - 2. the mode of operation of the securities ledger and the measures taken in accordance with Article 973*d* paragraphs 2 and 3 to protect the operation and integrity of the ledger.
@@ -15540,7 +15591,7 @@ Where a bill of exchange that was incomplete when it was negotiated is completed
 
 <sup>1</sup> The endorsement transfers all rights arising from the bill of exchange.
 
-<sup>2</sup> If it is a blank endorsement, the bearer may
+<sup>2</sup> If it is a blank endorsement, the bearer may:
 
 - 1. add his name or the name of another person to the endorsement;
 - 2. endorse the bill further by blank endorsement or endorsement to a specified person;
@@ -15712,15 +15763,7 @@ The holder or any person merely in possession of the bill of exchange may presen
 
 ###### Art. 1023
 
-1 A bill of exchange may be drawn:
-
-on sight;
-
-for a specified time after sight;
-
-for a specified time after drawing;
-
-on a specified date.
+<sup>1</sup> A bill of exchange may be drawn:<br>on sight;<br>for a specified time after sight;<br>for a specified time after drawing;<br>on a specified date.
 
 <sup>2</sup> Bills of exchange with other maturity dates or with several consecutive maturity dates are void.
 
@@ -16327,7 +16370,7 @@ Where the court is satisfied that the applicant was in possession of the bill of
 
 <sup>2</sup> Where the last day of a time limit within which such an action must be taken falls on a Sunday or a public holiday[^art_1081-1], the time limit is extended to include the next working day. Holidays falling within the time limit are included when computing it.
 
-[^art_1081-1]: In relation to the statutory time limits under federal law and the time limits fixed by authorities by virtue of federal law, Saturday is now regarded as equivalent to a public holiday (Art. 1 of the FA of 21 June 1963 on the Application of Limitation Periods to Saturdays; [SR **173.110.3**](https://fedlex.data.admin.ch/eli/cc/1963/819_815_843)).
+[^art_1081-1]: In relation to the statutory time limits under federal law and the time limits fixed by authorities by virtue of federal law, Saturday is now regarded as equivalent to a public holiday (Art. 1 of the FA of 21 June 1963 on the Application of Limitation Periods to Saturdays; [SR **173.110.3**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5588)).
 
 ###### b. Computing time limits
 
@@ -16448,8 +16491,8 @@ A promissory note contains:
 - 3. the due date;
 - 4. the place of payment;
 - 5. the name of the person to whom or to whose order payment is to be made;
-- 7. the date on which and place at which the note is made;
-- 8. the maker’s signature.
+- 6. the date on which and place at which the note is made;
+- 7. the maker’s signature.
 
 ###### 2. Required content lacking
 
@@ -16516,7 +16559,7 @@ A cheque contains:
 - 3. the name of the person who is to pay (drawee);
 - 4. the place of payment;
 - 5. the date and the place of issue;
-- 8. the drawer’s signature.
+- 6. the drawer’s signature.
 
 ###### 2. Required content lacking
 
@@ -16768,7 +16811,7 @@ A drawee honouring a cheque transferred by endorsement is obliged to check that 
 
 <sup>2</sup> The same applies in the event that the bearer cannot obtain the account credit from the drawee as a result of measures taken pursuant to the Federal Act of 8 November 1934 on Banks and Savings Banks[^art_1126-1].
 
-[^art_1126-1]: [SR **952.0**](https://fedlex.data.admin.ch/eli/cc/51/117_121_129)
+[^art_1126-1]: [SR **952.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11561)
 
 ###### c. Bearer’s rights in the event of refusal of account credit or settlement
 
@@ -16849,7 +16892,7 @@ Cheques may be issued in several identical duplicates if they are not made out t
 
 For the purposes of this Section, the term ‘banker’ is understood to mean any institution subject to the Federal Act of 8 November 1934[^art_1135-1] on Banks and Savings Banks.
 
-[^art_1135-1]: [SR **952.0**](https://fedlex.data.admin.ch/eli/cc/51/117_121_129)
+[^art_1135-1]: [SR **952.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11561)
 
 ###### 2. Setting time limits
 
@@ -16863,7 +16906,7 @@ For the purposes of this Section, the term ‘banker’ is understood to mean an
 
 Holidays falling within the time limit are included when computing it.
 
-[^art_1136-1]: In relation to the statutory time limits under federal law and the time limits fixed by authorities by virtue of federal law, Saturday is now regarded as equivalent to a public holiday (Art. 1 of the FA of 21 June 1963 on the Application of Limitation Periods to Saturdays; [SR **173.110.3**](https://fedlex.data.admin.ch/eli/cc/1963/819_815_843)).
+[^art_1136-1]: In relation to the statutory time limits under federal law and the time limits fixed by authorities by virtue of federal law, Saturday is now regarded as equivalent to a public holiday (Art. 1 of the FA of 21 June 1963 on the Application of Limitation Periods to Saturdays; [SR **173.110.3**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5588)).
 
 ###### b. Computing time limits
 
@@ -16895,9 +16938,9 @@ When computing the time limits envisaged in this law, the day on which they comm
 
 ###### a. Law of the place of issue
 
-###### Art. 1040
+###### Art. 1140
 
-<sup>1</sup> The effects of cheque declarations are determined pursuant to the law of the country in whose territory such declarations were signed.
+The effects of cheque declarations are determined pursuant to the law of the country in whose territory such declarations were signed.
 
 ###### b. Law of the place of payment
 
@@ -17011,7 +17054,7 @@ Where a payment instruction is not designated as a bill of exchange in the text 
 
 The provisions of the Debt Collection and Bankruptcy Act of 11 April 1889[^art_1150-1] governing the enforcement of bills of exchange do not apply to payment instructions to order.
 
-[^art_1150-1]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_1150-1]: [SR **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 
 ###### II. Promise to pay to order
 
@@ -17023,7 +17066,7 @@ The provisions of the Debt Collection and Bankruptcy Act of 11 April 1889[^art_1
 
 <sup>3</sup> The provisions of the Debt Collection and Bankruptcy Act of 11 April 1889[^art_1151-1] governing the enforcement of bills of exchange do not apply to promises to pay to order.
 
-[^art_1151-1]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_1151-1]: [SR **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 
 ##### C. Other endorsable securities
 
@@ -17039,9 +17082,9 @@ The provisions of the Debt Collection and Bankruptcy Act of 11 April 1889[^art_1
 
 ##### A. Requirements
 
-##### . In general[^in_general-1]
+###### I. In general[^i_in_general-1]
 
-[^in_general-1]: Inserted by No I 1 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Feb. 2021 ([AS **2021** 33](https://fedlex.data.admin.ch/eli/oc/2021/33); [BBl **2020** 233](https://fedlex.data.admin.ch/eli/fga/2020/16)).
+[^i_in_general-1]: Amended by No I 1 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Feb. 2021 ([AS **2021** 33](https://fedlex.data.admin.ch/eli/oc/2021/33); [BBl **2020** 233](https://fedlex.data.admin.ch/eli/fga/2020/16)).
 
 ###### Art. 1153
 
@@ -17209,7 +17252,7 @@ Documents of title to goods issued by a warehouse keeper or carrier as negotiabl
 
 <sup>4</sup> Where the borrower abuses the right to obtain a stay of enforcement, at the request of a bond creditor it may be lifted by the higher cantonal composition authority.
 
-[^art_1166-1]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_1166-1]: [SR **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 
 ###### III. Holding the meeting
 
@@ -17390,7 +17433,7 @@ Any resolution within the meaning of Articles 1180 and 1181 which contravenes th
 
 <sup>2</sup> The provisions governing the community of creditors apply to creditors holding bonds secured by a charge, to the extent that any restriction of their creditors’ rights is to be imposed above and beyond the effects of the composition proceedings.
 
-[^art_1184-1]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_1184-1]: [SR **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 
 ###### III. Bonds issued by railway or inland waterways transport companies
 
@@ -17426,10 +17469,10 @@ The Federal Council is charged with making arrangements to publicise this Code o
 
 ## Final Provisions to the Amendment of 23 March 1962[^final_provisions_to_the_amendment_of_23_-1]
 
-[^transitional_provisions_to_the_federal_a-1]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233). The amendment below is inserted in the said enactment.
+[^transitional_provisions_to_the_federal_a-1]: [SR **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703). The amendment below is inserted in the said enactment.
 [^transitional_provisions_to_the_federal_a-2]: The amendments may be consulted under [AS **27** 317](https://fedlex.data.admin.ch/eli/oc/27/317_321_377).
 [^transitional_provisions_to_the_federal_a-3]: [BS **1** 173; [AS **1962** 789](https://fedlex.data.admin.ch/eli/oc/1962/789_827_848)Art. 11 para. 3, [**1978** 712](https://fedlex.data.admin.ch/eli/oc/1978/712_712_712)Art. 89 No b]
-[^final_provisions_to_the_amendment_of_23_-1]: Inserted by No II of the FA of 23 March 1962, in force since 1 Jan. 1963 ([AS **1962** 1047](https://fedlex.data.admin.ch/eli/oc/1962/1047_1082_1085)1056; [BBl **1960** I 523](https://fedlex.data.admin.ch/eli/fga/1960/1_523_537_282)).
+[^final_provisions_to_the_amendment_of_23_-1]: [AS **1962** 1047](https://fedlex.data.admin.ch/eli/oc/1962/1047_1082_1085)1056; [BBl **1960** I 523](https://fedlex.data.admin.ch/eli/fga/1960/1_523_537_282)
 
 ### A. Preferential payments on bankruptcy
 
@@ -17465,7 +17508,7 @@ The Federal Council determines the date on which this Act enters into force.
 
 ## Transitional Provisions to the Amendment of 16 December 2005[^transitional_provisions_to_the_amendment-1]
 
-[^transitional_provisions_to_the_amendment-1]: Inserted by No III of the FA of 16. Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; [BBl **2002** 3148](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3969](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^transitional_provisions_to_the_amendment-1]: [AS **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [BBl **2002** 3148](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3969](https://fedlex.data.admin.ch/eli/fga/2004/680)
 
 ### A. General rule
 
@@ -17573,7 +17616,7 @@ The provision in this amendment applies from the first financial year beginning 
 
 <sup>2</sup> The provisions of the Amendment of 23 December 2011 apply to existing undertakings from the date on which it comes into force.
 
-[^art_1-2]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_1-2]: [SR **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 
 ### B. Commercial accounting and financial reporting
 
@@ -17599,7 +17642,7 @@ The provision in this amendment applies from the first financial year beginning 
 
 <sup>2</sup> The provisions of the Amendment of 12 December 2014 apply to existing companies on coming into force.
 
-[^art_1-3]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_1-3]: [SR **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 
 ### B. Adapting articles of association and regulations
 
@@ -17629,7 +17672,7 @@ The provision in this amendment applies from the first financial year beginning 
 
 <sup>2</sup> The provisions of the Amendment of 25. September 2015 apply to existing legal entities on coming into force.
 
-[^art_1-4]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_1-4]: [SR **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 
 ### B. Amendment of registered business names
 
@@ -17655,7 +17698,7 @@ If the business name of a general or limited partnership or partnership limited 
 
 <sup>2</sup> The new law shall apply to existing legal entities on its coming into force.
 
-[^art_1-5]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_1-5]: [SR **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 
 ### B. Registration obligation for public institutions
 
@@ -17675,7 +17718,7 @@ Public institutions established before the new law comes into force and which pr
 
 <sup>2</sup> The provisions of the Amendment of 21 June 2019 apply on its commencement to existing companies.
 
-[^art_1-6]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_1-6]: [SR **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 
 ### B. Reporting exceptions to the commercial register office
 
@@ -17756,7 +17799,7 @@ Articles 4–8 apply to companies that have no equity securities listed on a sto
 
 <sup>2</sup> The provisions of the new law become applicable to existing companies when it comes into force.
 
-[^art_1-7]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_1-7]: [SR **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 
 ### B. Amendment of articles of association and regulations
 
@@ -17804,7 +17847,7 @@ Articles 964*d*–964*h* apply for the first time to the financial year that beg
 
 The provisions of Section 6 and Section 8 of Title 32 apply for the first time to the financial year that begins one year after the Amendment of 19 June 2020 comes into force.
 
-## Final Provisions to Title Eight and Title Eight<sup>bis </sup>[^final_provisions_to_title_eight_and_titl-1]
+## Final Provisions to Title Eight and Title Eight<sup>bis</sup>[^final_provisions_to_title_eight_and_titl-1]
 
 [^final_provisions_to_title_eight_and_titl-1]: Inserted by No II of the FA of 15 Dec. 1989, in force since 1 July 1990 ([AS **1990** 802](https://fedlex.data.admin.ch/eli/oc/1990/802_802_802); [BBl **1985** I 1389](https://fedlex.data.admin.ch/eli/fga/1985/1_1389_1369_1201)).
 
@@ -17896,17 +17939,17 @@ The following provisions are repealed on the commencement of this Act:
 - 12. Art. 64[^art_6-11] and 72 paragraph 2 letter *a* of the Employment Act of 13 March 1964[^art_6-12].
 
 [^art_6-1]: [BS **8** 281; [AS **1959** 858](https://fedlex.data.admin.ch/eli/oc/1959/858_888_876); [**1964** 965](https://fedlex.data.admin.ch/eli/oc/1964/965_961_981)No I–III; **1968** 64; **1977** 2249 No I, 611; **1978** 1836 Annex No 4; **1982** 196, 1676 Annex No 1, 2184 Art. 114; **1990** 1091; **1991** 362 No II, 412; **1992** 288 Annex No 37, 2350; **1995** 511. [AS **1995** 1328](https://fedlex.data.admin.ch/eli/oc/1995/1328_1328_1328)Annex No 1]
-[^art_6-2]: [SR **821.41**](https://fedlex.data.admin.ch/eli/cc/30/535_539_517)
+[^art_6-2]: [SR **821.41**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9878)
 [^art_6-3]: [BS **8** 229; [AS **1951** 1231](https://fedlex.data.admin.ch/eli/oc/1951/1231_1239_1273)Art. 14 para. 2, [**1966** 57](https://fedlex.data.admin.ch/eli/oc/1966/57_57_57)Art. 68. [AS **1983** 108](https://fedlex.data.admin.ch/eli/oc/1983/108_108_108)Art. 21 No 3]
 [^art_6-4]: [BS **2** 776; [AS **1966** 57](https://fedlex.data.admin.ch/eli/oc/1966/57_57_57)Art. 69]
 [^art_6-5]: [AS **1949** II 1293]
 [^art_6-6]: [[AS **1953** 1073](https://fedlex.data.admin.ch/eli/oc/1953/1073_1095_1133); [**1954** 1364](https://fedlex.data.admin.ch/eli/oc/1954/1364_1399_1426)Art. 1; [**1958** 659](https://fedlex.data.admin.ch/eli/oc/1958/659_688_688); [**1959** 588](https://fedlex.data.admin.ch/eli/oc/1959/588_610_590); [**1960** 1279](https://fedlex.data.admin.ch/eli/oc/1960/1279_1334_1335); [**1962** 203](https://fedlex.data.admin.ch/eli/oc/1962/203_205_207), [1144](https://fedlex.data.admin.ch/eli/oc/1962/1144_1185_1191)Art. 14, [1412](https://fedlex.data.admin.ch/eli/oc/1962/1412_1463_1472); [**1967** 722](https://fedlex.data.admin.ch/eli/oc/1967/722_766_760); [**1968** 92](https://fedlex.data.admin.ch/eli/oc/1968/92_92_95); [**1974** 763](https://fedlex.data.admin.ch/eli/oc/1974/763_763_763); [**1975** 1088](https://fedlex.data.admin.ch/eli/oc/1975/1088_1088_1088); [**1977** 2249](https://fedlex.data.admin.ch/eli/oc/1977/2249_2249_2249)No I, 921, 942, [931](https://fedlex.data.admin.ch/eli/oc/1977/931_931_931); [**1979** 2058](https://fedlex.data.admin.ch/eli/oc/1979/2058_2060_2060); [**1982** 1676](https://fedlex.data.admin.ch/eli/oc/1982/1676_1676_1676)Annex No 6; [**1988** 640](https://fedlex.data.admin.ch/eli/oc/1988/640_640_640); [**1989** 504](https://fedlex.data.admin.ch/eli/oc/1989/504_504_504)Art. 33 lett. c; [**1991** 362](https://fedlex.data.admin.ch/eli/oc/1991/362_362_362)No II 51, [857](https://fedlex.data.admin.ch/eli/oc/1991/857_857_857)Annex No 25, [2611](https://fedlex.data.admin.ch/eli/oc/1991/2611_2611_2611); [**1992** 1860](https://fedlex.data.admin.ch/eli/oc/1992/1860_1860_1860)Art. 75 No 5, [1986](https://fedlex.data.admin.ch/eli/oc/1992/1986_1986_1986)Art. 36 para. 1; [**1993** 1410](https://fedlex.data.admin.ch/eli/oc/1993/1410_1410_1410)Art. 92 No 4, [1571](https://fedlex.data.admin.ch/eli/oc/1993/1571_1571_1571), [2080](https://fedlex.data.admin.ch/eli/oc/1993/2080_2080_2080)Annex No 11; [**1994** 28](https://fedlex.data.admin.ch/eli/oc/1994/28_28_28); [**1995** 1469](https://fedlex.data.admin.ch/eli/oc/1995/1469_1469_1469)Art. 59 No 3, [1837](https://fedlex.data.admin.ch/eli/oc/1995/1837_1837_1837), [3517](https://fedlex.data.admin.ch/eli/oc/1995/3517_3517_3517)No I 2; [**1996** 2588](https://fedlex.data.admin.ch/eli/oc/1996/2588_2588_2588)Annex No 2, [2783](https://fedlex.data.admin.ch/eli/oc/1996/2783_2783_2783); [**1997** 1187](https://fedlex.data.admin.ch/eli/oc/1997/1187_1187_1187), [1190](https://fedlex.data.admin.ch/eli/oc/1997/1190_1190_1190); [**1998** 1822](https://fedlex.data.admin.ch/eli/oc/1998/1822_1822_1822). [AS **1998** 3033](https://fedlex.data.admin.ch/eli/oc/1998/3033_3033_3033)Annex lett. c]
-[^art_6-7]: [SR **834.1**](https://fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050). Now: Federal Act on Compensation for Loss of Earnings for Persons on Military Service or Maternity Leave (Loss of Earnings Compensation Act, LECA).
-[^art_6-8]: [SR **221.215.311**](https://fedlex.data.admin.ch/eli/cc/1956/1543_1645_1658)
+[^art_6-7]: [SR **834.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/10262). Now: Federal Act on Compensation for Loss of Earnings for Persons on Military Service or Maternity Leave (Loss of Earnings Compensation Act, LECA).
+[^art_6-8]: [SR **221.215.311**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5888)
 [^art_6-9]: [[AS **1962** 1089](https://fedlex.data.admin.ch/eli/oc/1962/1089_1127_1131); [**1964** 487](https://fedlex.data.admin.ch/eli/oc/1964/487_483_485)Art. 22 para. 2 No b;[**1968** 1025](https://fedlex.data.admin.ch/eli/oc/1968/1025_1065_981)Art. 35; [**1969** 310](https://fedlex.data.admin.ch/eli/oc/1969/310_318_319)No III; **1971** 751; [**1978** 50](https://fedlex.data.admin.ch/eli/oc/1978/50_50_50), [570](https://fedlex.data.admin.ch/eli/oc/1978/570_570_); [**1985** 1649](https://fedlex.data.admin.ch/eli/oc/1985/1649_1649_1649); [**1990** 1882](https://fedlex.data.admin.ch/eli/oc/1990/1882_1882_1882)Annex No 7; [**1992** 288](https://fedlex.data.admin.ch/eli/oc/1992/288_288_288)Annex No 22; **1993** 2043 Annex No 3; [**1994** 2626](https://fedlex.data.admin.ch/eli/oc/1994/2626_2626_2626)Art. 71]
 [^art_6-10]: [[AS **1965** 321](https://fedlex.data.admin.ch/eli/oc/1965/321_325_321), [428](https://fedlex.data.admin.ch/eli/oc/1965/428__); [**1968** 86](https://fedlex.data.admin.ch/eli/oc/1968/86_87_89); [**1972** 1681](https://fedlex.data.admin.ch/eli/oc/1972/1681_1709_1885); [**1975** 1078](https://fedlex.data.admin.ch/eli/oc/1975/1078_1078_1078)No III; [**1977** 2249](https://fedlex.data.admin.ch/eli/oc/1977/2249_2249_2249)No I 331. [AS **1979** 1687](https://fedlex.data.admin.ch/eli/oc/1979/1687_1687_1687)Art. 75]
 [^art_6-11]: This Art. has now been repealed.
-[^art_6-12]: [SR **822.11**](https://fedlex.data.admin.ch/eli/cc/1966/57_57_57)
+[^art_6-12]: [SR **822.11**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9884)
 
 ### Amendment of legal relations governed by the old law
 
@@ -17974,7 +18017,7 @@ The Federal Council determines the commencement date of this Act.
 
 ## Final and Transitional Provisions to Titles XXIV‑XXXIII[^final_and_transitional_provisions_to_tit-2]
 
-[^transitional_provisions_to_title_xx-2]: [SR **631.0**](https://fedlex.data.admin.ch/eli/cc/2007/249)
+[^transitional_provisions_to_title_xx-2]: [SR **631.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/7812)
 [^transitional_provisions_to_title_xx-3]: Amended by Annex No 2 of the Customs Act of 18 March 2005, in force since 1 May 2007 ([AS **2007** 1411](https://fedlex.data.admin.ch/eli/oc/2007/249); [BBl **2004** 567](https://fedlex.data.admin.ch/eli/fga/2004/129)).
 [^final_and_transitional_provisions_to_tit-2]: Inserted by the Federal Act of 18 Dec. 1936, in force since 1 July 1937 ([AS **53** 185](https://fedlex.data.admin.ch/eli/oc/53/185_185_189); [BBl **1928** I 205](https://fedlex.data.admin.ch/eli/fga/1928/1_205_233_253), [**1932** I 217](https://fedlex.data.admin.ch/eli/fga/1932/1_217__)).
 
@@ -17984,7 +18027,7 @@ The Federal Council determines the commencement date of this Act.
 
 The provisions of the Final Title of the Civil Code[^art_1-10] also apply to this Act.
 
-[^art_1-10]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_1-10]: [SR **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 
 ### B. Adaptation of existing companies to the new law
 
@@ -18063,7 +18106,7 @@ Savings bank and deposit account books, and savings and deposit certificates iss
 
 ###### Art. 10
 
-Shares that were issued before this Act comes into force may
+Shares that were issued before this Act comes into force may:
 
 - 1. continue to have a nominal value of less than 100 francs;
 - 2. be reduced in nominal value to less than 100 francs in the event of a reduction in the basic capital within three years of this Act coming into force.
@@ -18113,7 +18156,7 @@ The Ordinance of 20 February 1918[^art_13-2] relating to the community of bond c
 
 The provisions of the Banking Act of 8 November 1934[^art_16-1] are reserved.
 
-[^art_16-1]: [SR **952.0**](https://fedlex.data.admin.ch/eli/cc/51/117_121_129)
+[^art_16-1]: [SR **952.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11561)
 
 #### II. Amendment of individual provisions
 
@@ -18153,7 +18196,7 @@ On the entry into force of this Act, the federal private law provisions that are
 
 The Final Title of the Civil Code[^art_1-11] applies to this Act.
 
-[^art_1-11]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_1-11]: [SR **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 
 ### B. Amendment in accordance with the new law
 
@@ -18223,15 +18266,13 @@ The Federal Council shall determine the commencement date.
 
 [^final_provisions_to_the_second_section_o-1]: Inserted by No II of the FA of 1. April 1949, in force since 1 Jan. 1950 (AS **1949** I 791; [BBl **1947** III 869](https://fedlex.data.admin.ch/eli/fga/1947/3_869_905_)).
 
-- 1. ...[^final_provisions_to_the_second_section_o-2]
-- 2. ...[^final_provisions_to_the_second_section_o-3]
+- 1. and 2. ...[^final_provisions_to_the_second_section_o-2]
 - 3. The resolutions of the community of creditors passed under the previous law remain valid under the new law.
 - For resolutions passed after this Act comes into force, the provisions of the new law apply.
 - However, if a borrower has already been granted facilitations under the previous law by resolutions of the community of creditors that are equivalent or correspond to those provided for in Article 1170, appropriate account must be taken thereof in the application of this provision.
 - In all other respects, the Final and Transitional Provisions of the Federal Act of 18 December 1936 on the Revision of Titles XXIV–XXXIII of the Code of Obligations apply.
-- 4. On commencement of this Act, contradictory provisions, and in particular the Ordinance of the Federal Council of 20 February 1918[^final_provisions_to_the_second_section_o-4] on the Community of Bond Creditors, are repealed.
+- 4. On commencement of this Act, contradictory provisions, and in particular the Ordinance of the Federal Council of 20 February 1918[^final_provisions_to_the_second_section_o-3] on the Community of Bond Creditors, are repealed.
 - 5. The Federal Council shall determine the commencement date of this Act.
 
 [^final_provisions_to_the_second_section_o-2]: The amendments may be consulted under AS **1949** I 791.
-[^final_provisions_to_the_second_section_o-3]: The amendments may be consulted under AS **1949** I 791.
-[^final_provisions_to_the_second_section_o-4]: [[AS **34** 231](https://fedlex.data.admin.ch/eli/oc/34/231_231_249); [**35** 297](https://fedlex.data.admin.ch/eli/oc/35/297_301_396); [**36** 623](https://fedlex.data.admin.ch/eli/oc/36/623_637_599), [893](https://fedlex.data.admin.ch/eli/oc/36/893_913_933)]
+[^final_provisions_to_the_second_section_o-3]: [[AS **34** 231](https://fedlex.data.admin.ch/eli/oc/34/231_231_249); [**35** 297](https://fedlex.data.admin.ch/eli/oc/35/297_301_396); [**36** 623](https://fedlex.data.admin.ch/eli/oc/36/623_637_599), [893](https://fedlex.data.admin.ch/eli/oc/36/893_913_933)]

@@ -3,8 +3,8 @@ sr: "220"
 title: "Legge federale del 30 marzo 1911 di complemento del Codice civile svizzero (Libro quinto: Diritto delle obbligazioni)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20240101/it"
-version_date: "2024-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20250101/it"
+version_date: "2025-01-01"
 type: "Legge federale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (Libro quinto: Diritto delle obbligazioni)
 
-del 30 marzo 1911 (Stato 1° gennaio 2024)
+del 30 marzo 1911 (Stato 1° gennaio 2025)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -97,7 +97,7 @@ Quando la natura particolare del negozio o le circostanze non importino un’acc
 
 <sup>3</sup> Se l’invio di una cosa non ordinata è manifestamente dovuto a un errore, il destinatario deve informarne il mittente.
 
-[^art_6a-1]: Introdotto dal n. I della LF del 5 ott. 1990, in vigore dal 1° lug. 1991 ([RU **1991** 846](https://fedlex.data.admin.ch/eli/oc/1991/846_846_846); [FF **1986** II 231](https://fedlex.data.admin.ch/eli/fga/1986/2_354_360_231)).
+[^art_6a-1]: Introdotto dalla cifra I della LF del 5 ott. 1990, in vigore dal 1° lug. 1991 ([RU **1991** 846](https://fedlex.data.admin.ch/eli/oc/1991/846_846_846); [FF **1986** II 231](https://fedlex.data.admin.ch/eli/fga/1986/2_354_360_231)).
 
 ###### 4. Proposta senza impegno e proposta pubblica
 
@@ -157,7 +157,7 @@ Quando la legge prescrive per un contratto la forma scritta, questa s’intende 
 
 ###### Art. 13
 
-<sup>1</sup> Il contratto pel quale la legge prescrive la forma scritta deve essere firmato da tutti i contraenti, che mediante il medesimo rimangono obbligati.
+<sup>1</sup> Il contratto per il quale la legge prescrive la forma scritta deve essere firmato da tutti i contraenti, che mediante il medesimo rimangono obbligati.
 
 <sup>2</sup> …[^art_13-1]
 
@@ -175,8 +175,8 @@ Quando la legge prescrive per un contratto la forma scritta, questa s’intende 
 
 <sup>3</sup> La firma apposta da un cieco è valida solo quando sia autenticata, o sia provato che al momento della sottoscrizione egli conosceva il tenore del documento.
 
-[^art_14-1]: [RS **943.03**](https://fedlex.data.admin.ch/eli/cc/2016/752)
-[^art_14-2]: Introdotto dall’all. n. 2 della LF del 19 dic. 2003 sulla firma elettronica ([RU **2004** 5085](https://fedlex.data.admin.ch/eli/oc/2004/788); [FF **2001** 5109](https://fedlex.data.admin.ch/eli/fga/2001/889)). Nuovo testo giusta l’all. n. II 4 della L del 18 mar. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 ([RU **2016** 4651](https://fedlex.data.admin.ch/eli/oc/2016/752); [FF **2014** 913](https://fedlex.data.admin.ch/eli/fga/2014/171)).
+[^art_14-1]: [RS **943.03**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11301)
+[^art_14-2]: Introdotto dall’all. n. 2 della LF del 19 dic. 2003 sulla firma elettronica ([RU **2004** 5085](https://fedlex.data.admin.ch/eli/oc/2004/788); [FF **2001** 5109](https://fedlex.data.admin.ch/eli/fga/2001/889)). Nuovo testo giusta l’all. cifra II n. 4 della L del 18 mar. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 ([RU **2016** 4651](https://fedlex.data.admin.ch/eli/oc/2016/752); [FF **2014** 913](https://fedlex.data.admin.ch/eli/fga/2014/171)).
 
 ###### d. Sostitutivo della firma
 
@@ -361,7 +361,7 @@ Le disposizioni relative all’errore sono applicabili per analogia, se nella co
 
 <sup>3</sup> Il mandante che ha fatto conoscere in termini espressi o con fatti concludenti le facoltà da lui conferite, non può opporre ai terzi di buona fede la revoca totale o parziale, ove non l’abbia loro parimente fatta conoscere.
 
-[^art_34-1]: Nuovo testo giusta il n. II art. 1 n. 1 della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 ([RU **1971** 1461](https://fedlex.data.admin.ch/eli/oc/1971/1465_1461_1461); [FF **1968** II 177](https://fedlex.data.admin.ch/eli/fga/1968/2___177)). Vedi le disp. fin. e trans. tit. X, alla fine del presente Codice.
+[^art_34-1]: Nuovo testo giusta la cifra II art. 1 n. 1 della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 ([RU **1971** 1461](https://fedlex.data.admin.ch/eli/oc/1971/1465_1461_1461); [FF **1968** II 177](https://fedlex.data.admin.ch/eli/fga/1968/2___177)). Vedi le disp. fin. e trans. tit. X, alla fine del presente Codice.
 
 ###### b. Effetti della morte, dell’incapacità ecc.
 
@@ -434,11 +434,11 @@ Rimangono ferme le disposizioni speciali per ciò che riguarda il mandato dei ra
 
 <sup>3</sup> Nel caso di modificazione importante del potere d’acquisto della moneta, il Consiglio federale adegua in modo corrispondente l’importo indicato nel capoverso 1 lettera b.
 
-[^art_40a-1]: Introdotto dal n. I della LF del 5 ott. 1990, in vigore dal 1° lug. 1991 ([RU **1991** 846](https://fedlex.data.admin.ch/eli/oc/1991/846_846_846); [FF **1986** II 231](https://fedlex.data.admin.ch/eli/fga/1986/2_354_360_231)).
-[^art_40a-2]: [RS **950.1**](https://fedlex.data.admin.ch/eli/cc/2019/758)
-[^art_40a-3]: Nuovo testo giusta il n. II della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 ([RU **2020** 4969](https://fedlex.data.admin.ch/eli/oc/2020/884); [FF **2017** 4401](https://fedlex.data.admin.ch/eli/fga/2017/1303)).
-[^art_40a-4]: [RS **221.229.1**](https://fedlex.data.admin.ch/eli/cc/24/719_735_717)
-[^art_40a-5]: Introdotto dal n. II della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 ([RU **2020** 4969](https://fedlex.data.admin.ch/eli/oc/2020/884); [FF **2017** 4401](https://fedlex.data.admin.ch/eli/fga/2017/1303)).
+[^art_40a-1]: Introdotto dalla cifra I della LF del 5 ott. 1990, in vigore dal 1° lug. 1991 ([RU **1991** 846](https://fedlex.data.admin.ch/eli/oc/1991/846_846_846); [FF **1986** II 231](https://fedlex.data.admin.ch/eli/fga/1986/2_354_360_231)).
+[^art_40a-2]: [RS **950.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11500)
+[^art_40a-3]: Nuovo testo giusta la cifra II della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 ([RU **2020** 4969](https://fedlex.data.admin.ch/eli/oc/2020/884); [FF **2017** 4401](https://fedlex.data.admin.ch/eli/fga/2017/1303)).
+[^art_40a-4]: [RS **221.229.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5912)
+[^art_40a-5]: Introdotto dalla cifra II della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 ([RU **2020** 4969](https://fedlex.data.admin.ch/eli/oc/2020/884); [FF **2017** 4401](https://fedlex.data.admin.ch/eli/fga/2017/1303)).
 
 ###### II. Principio
 
@@ -451,10 +451,10 @@ Il cliente può revocare la sua proposta di conclusione del contratto o la sua d
 - c. nel corso di una manifestazione pubblicitaria collegata ad un’escursione o ad un’analoga occasione;
 - d.[^art_40b-4] per telefono o con un mezzo analogo di telecomunicazione vocale istantanea.
 
-[^art_40b-1]: Introdotto dal n. I della LF del 5 ott. 1990, in vigore dal 1° lug. 1991 ([RU **1991** 846](https://fedlex.data.admin.ch/eli/oc/1991/846_846_846); [FF **1986** II 231](https://fedlex.data.admin.ch/eli/fga/1986/2_354_360_231)).
-[^art_40b-2]: Nuovo testo giusta il n. I della LF del 19 giu. 2015 (Revisione del diritto di revoca), in vigore dal 1° gen. 2016 ([RU **2015** 4107](https://fedlex.data.admin.ch/eli/oc/2015/689); [FF **2014** 863](https://fedlex.data.admin.ch/eli/fga/2014/139)[2677](https://fedlex.data.admin.ch/eli/fga/2014/549)).
-[^art_40b-3]: Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1994 ([RU **1993** 3120](https://fedlex.data.admin.ch/eli/oc/1993/3120_3120_3120); [FF **1993** I 609](https://fedlex.data.admin.ch/eli/fga/1993/1_805_757_609)).
-[^art_40b-4]: Introdotta dal n. I della LF del 19 giu. 2015 (Revisione del diritto di revoca), in vigore dal 1° gen. 2016 ([RU **2015** 4107](https://fedlex.data.admin.ch/eli/oc/2015/689); [FF **2014** 863](https://fedlex.data.admin.ch/eli/fga/2014/139)[2677](https://fedlex.data.admin.ch/eli/fga/2014/549)).
+[^art_40b-1]: Introdotto dalla cifra I della LF del 5 ott. 1990, in vigore dal 1° lug. 1991 ([RU **1991** 846](https://fedlex.data.admin.ch/eli/oc/1991/846_846_846); [FF **1986** II 231](https://fedlex.data.admin.ch/eli/fga/1986/2_354_360_231)).
+[^art_40b-2]: Nuovo testo giusta la cifra I della LF del 19 giu. 2015 (Revisione del diritto di revoca), in vigore dal 1° gen. 2016 ([RU **2015** 4107](https://fedlex.data.admin.ch/eli/oc/2015/689); [FF **2014** 863](https://fedlex.data.admin.ch/eli/fga/2014/139)[2677](https://fedlex.data.admin.ch/eli/fga/2014/549)).
+[^art_40b-3]: Nuovo testo giusta la cifra I della LF del 18 giu. 1993, in vigore dal 1° gen. 1994 ([RU **1993** 3120](https://fedlex.data.admin.ch/eli/oc/1993/3120_3120_3120); [FF **1993** I 609](https://fedlex.data.admin.ch/eli/fga/1993/1_805_757_609)).
+[^art_40b-4]: Introdotta dalla cifra I della LF del 19 giu. 2015 (Revisione del diritto di revoca), in vigore dal 1° gen. 2016 ([RU **2015** 4107](https://fedlex.data.admin.ch/eli/oc/2015/689); [FF **2014** 863](https://fedlex.data.admin.ch/eli/fga/2014/139)[2677](https://fedlex.data.admin.ch/eli/fga/2014/549)).
 
 ###### III. Eccezioni
 
@@ -465,7 +465,7 @@ Il cliente non ha diritto di revoca se:
 - a. ha lui stesso promosso le trattative;
 - b. ha fatto la sua dichiarazione a uno stand di mercato o di fiera.
 
-[^art_40c-1]: Introdotto dal n. I della LF del 5 ott. 1990 ([RU **1991** 846](https://fedlex.data.admin.ch/eli/oc/1991/846_846_846); [FF **1986** II 231](https://fedlex.data.admin.ch/eli/fga/1986/2_354_360_231)). Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1994 ([RU **1993** 3120](https://fedlex.data.admin.ch/eli/oc/1993/3120_3120_3120); [FF **1993** I 609](https://fedlex.data.admin.ch/eli/fga/1993/1_805_757_609)).
+[^art_40c-1]: Introdotto dalla cifra I della LF del 5 ott. 1990 ([RU **1991** 846](https://fedlex.data.admin.ch/eli/oc/1991/846_846_846); [FF **1986** II 231](https://fedlex.data.admin.ch/eli/fga/1986/2_354_360_231)). Nuovo testo giusta la cifra I della LF del 18 giu. 1993, in vigore dal 1° gen. 1994 ([RU **1993** 3120](https://fedlex.data.admin.ch/eli/oc/1993/3120_3120_3120); [FF **1993** I 609](https://fedlex.data.admin.ch/eli/fga/1993/1_805_757_609)).
 
 ###### IV. Obbligo d’informare dell’offerente
 
@@ -477,9 +477,9 @@ Il cliente non ha diritto di revoca se:
 
 <sup>3</sup> Le informazioni devono essere fornite al cliente in modo che questi ne abbia conoscenza al momento in cui propone il contratto o lo accetta.[^art_40d-3]
 
-[^art_40d-1]: Introdotto dal n. I della LF del 5 ott. 1990 ([RU **1991** 846](https://fedlex.data.admin.ch/eli/oc/1991/846_846_846); [FF **1986** II 231](https://fedlex.data.admin.ch/eli/fga/1986/2_354_360_231)). Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1994 ([RU **1993** 3120](https://fedlex.data.admin.ch/eli/oc/1993/3120_3120_3120); [FF **1993** I 609](https://fedlex.data.admin.ch/eli/fga/1993/1_805_757_609)).
-[^art_40d-2]: Nuovo testo giusta il n. I della LF del 19 giu. 2015 (Revisione del diritto di revoca), in vigore dal 1° gen. 2016 ([RU **2015** 4107](https://fedlex.data.admin.ch/eli/oc/2015/689); [FF **2014** 863](https://fedlex.data.admin.ch/eli/fga/2014/139)[2677](https://fedlex.data.admin.ch/eli/fga/2014/549)).
-[^art_40d-3]: Nuovo testo giusta il n. I della LF del 19 giu. 2015 (Revisione del diritto di revoca), in vigore dal 1° gen. 2016 ([RU **2015** 4107](https://fedlex.data.admin.ch/eli/oc/2015/689); [FF **2014** 863](https://fedlex.data.admin.ch/eli/fga/2014/139)[2677](https://fedlex.data.admin.ch/eli/fga/2014/549)).
+[^art_40d-1]: Introdotto dalla cifra I della LF del 5 ott. 1990 ([RU **1991** 846](https://fedlex.data.admin.ch/eli/oc/1991/846_846_846); [FF **1986** II 231](https://fedlex.data.admin.ch/eli/fga/1986/2_354_360_231)). Nuovo testo giusta la cifra I della LF del 18 giu. 1993, in vigore dal 1° gen. 1994 ([RU **1993** 3120](https://fedlex.data.admin.ch/eli/oc/1993/3120_3120_3120); [FF **1993** I 609](https://fedlex.data.admin.ch/eli/fga/1993/1_805_757_609)).
+[^art_40d-2]: Nuovo testo giusta la cifra I della LF del 19 giu. 2015 (Revisione del diritto di revoca), in vigore dal 1° gen. 2016 ([RU **2015** 4107](https://fedlex.data.admin.ch/eli/oc/2015/689); [FF **2014** 863](https://fedlex.data.admin.ch/eli/fga/2014/139)[2677](https://fedlex.data.admin.ch/eli/fga/2014/549)).
+[^art_40d-3]: Nuovo testo giusta la cifra I della LF del 19 giu. 2015 (Revisione del diritto di revoca), in vigore dal 1° gen. 2016 ([RU **2015** 4107](https://fedlex.data.admin.ch/eli/oc/2015/689); [FF **2014** 863](https://fedlex.data.admin.ch/eli/fga/2014/139)[2677](https://fedlex.data.admin.ch/eli/fga/2014/549)).
 
 ###### V. Revoca
 
@@ -498,10 +498,10 @@ Il cliente non ha diritto di revoca se:
 
 <sup>4</sup> Il termine è osservato se il cliente comunica la revoca all’offerente, o consegna la dichiarazione di revoca alla posta, entro l’ultimo giorno del termine.[^art_40e-4]
 
-[^art_40e-1]: Introdotto dal n. I della LF del 5 ott. 1990 ([RU **1991** 846](https://fedlex.data.admin.ch/eli/oc/1991/846_846_846); [FF **1986** II 231](https://fedlex.data.admin.ch/eli/fga/1986/2_354_360_231)). Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1994 ([RU **1993** 3120](https://fedlex.data.admin.ch/eli/oc/1993/3120_3120_3120); [FF **1993** I 609](https://fedlex.data.admin.ch/eli/fga/1993/1_805_757_609)).
-[^art_40e-2]: Nuovo testo giusta il n. I della LF del 19 giu. 2015 (Revisione del diritto di revoca), in vigore dal 1° gen. 2016 ([RU **2015** 4107](https://fedlex.data.admin.ch/eli/oc/2015/689); [FF **2014** 863](https://fedlex.data.admin.ch/eli/fga/2014/139)[2677](https://fedlex.data.admin.ch/eli/fga/2014/549)).
-[^art_40e-3]: Nuovo testo giusta il n. I della LF del 19 giu. 2015 (Revisione del diritto di revoca), in vigore dal 1° gen. 2016 ([RU **2015** 4107](https://fedlex.data.admin.ch/eli/oc/2015/689); [FF **2014** 863](https://fedlex.data.admin.ch/eli/fga/2014/139)[2677](https://fedlex.data.admin.ch/eli/fga/2014/549)).
-[^art_40e-4]: Nuovo testo giusta il n. I della LF del 19 giu. 2015 (Revisione del diritto di revoca), in vigore dal 1° gen. 2016 ([RU **2015** 4107](https://fedlex.data.admin.ch/eli/oc/2015/689); [FF **2014** 863](https://fedlex.data.admin.ch/eli/fga/2014/139)[2677](https://fedlex.data.admin.ch/eli/fga/2014/549)).
+[^art_40e-1]: Introdotto dalla cifra I della LF del 5 ott. 1990 ([RU **1991** 846](https://fedlex.data.admin.ch/eli/oc/1991/846_846_846); [FF **1986** II 231](https://fedlex.data.admin.ch/eli/fga/1986/2_354_360_231)). Nuovo testo giusta la cifra I della LF del 18 giu. 1993, in vigore dal 1° gen. 1994 ([RU **1993** 3120](https://fedlex.data.admin.ch/eli/oc/1993/3120_3120_3120); [FF **1993** I 609](https://fedlex.data.admin.ch/eli/fga/1993/1_805_757_609)).
+[^art_40e-2]: Nuovo testo giusta la cifra I della LF del 19 giu. 2015 (Revisione del diritto di revoca), in vigore dal 1° gen. 2016 ([RU **2015** 4107](https://fedlex.data.admin.ch/eli/oc/2015/689); [FF **2014** 863](https://fedlex.data.admin.ch/eli/fga/2014/139)[2677](https://fedlex.data.admin.ch/eli/fga/2014/549)).
+[^art_40e-3]: Nuovo testo giusta la cifra I della LF del 19 giu. 2015 (Revisione del diritto di revoca), in vigore dal 1° gen. 2016 ([RU **2015** 4107](https://fedlex.data.admin.ch/eli/oc/2015/689); [FF **2014** 863](https://fedlex.data.admin.ch/eli/fga/2014/139)[2677](https://fedlex.data.admin.ch/eli/fga/2014/549)).
+[^art_40e-4]: Nuovo testo giusta la cifra I della LF del 19 giu. 2015 (Revisione del diritto di revoca), in vigore dal 1° gen. 2016 ([RU **2015** 4107](https://fedlex.data.admin.ch/eli/oc/2015/689); [FF **2014** 863](https://fedlex.data.admin.ch/eli/fga/2014/139)[2677](https://fedlex.data.admin.ch/eli/fga/2014/549)).
 
 ###### 2. Conseguenze
 
@@ -515,11 +515,11 @@ Il cliente non ha diritto di revoca se:
 
 <sup>4</sup> Il cliente non deve all’offerente nessun’altra indennità.
 
-[^art_40f-1]: Introdotto dal n. I della LF del 5 ott. 1990, in vigore dal 1° lug. 1991 ([RU **1991** 846](https://fedlex.data.admin.ch/eli/oc/1991/846_846_846); [FF **1986** II 231](https://fedlex.data.admin.ch/eli/fga/1986/2_354_360_231)).
+[^art_40f-1]: Introdotto dalla cifra I della LF del 5 ott. 1990, in vigore dal 1° lug. 1991 ([RU **1991** 846](https://fedlex.data.admin.ch/eli/oc/1991/846_846_846); [FF **1986** II 231](https://fedlex.data.admin.ch/eli/fga/1986/2_354_360_231)).
 
 ###### Art. 40*g*[^art_40g-1]
 
-[^art_40g-1]: Introdotto dal n. I della LF del 5 ott. 1990 ([RU **1991** 846](https://fedlex.data.admin.ch/eli/oc/1991/846_846_846); [FF **1986** II 231](https://fedlex.data.admin.ch/eli/fga/1986/2_354_360_231)). Abrogato dall’all. n. 5 della LF del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 ([RU **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); FF **1999** III 2427).
+[^art_40g-1]: Introdotto dalla cifra I della LF del 5 ott. 1990 ([RU **1991** 846](https://fedlex.data.admin.ch/eli/oc/1991/846_846_846); [FF **1986** II 231](https://fedlex.data.admin.ch/eli/fga/1986/2_354_360_231)). Abrogato dall’all. n. 5 della LF del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 ([RU **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); FF **1999** III 2427).
 
 #### Capo secondo: Delle obbligazioni derivanti da atti illeciti
 
@@ -543,7 +543,7 @@ Il cliente non ha diritto di revoca se:
 
 <sup>3</sup> Per gli animali domestici non tenuti a scopo patrimoniale o lucrativo, le spese di cura possono essere fatte valere adeguatamente come danno anche quando eccedono il valore dell’animale.[^art_42-1]
 
-[^art_42-1]: Introdotto dal n. II della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore dal 1° apr. 2003 ([RU **2003** 463](https://fedlex.data.admin.ch/eli/oc/2003/100); [FF **2002** 3734](https://fedlex.data.admin.ch/eli/fga/2002/591)[5207](https://fedlex.data.admin.ch/eli/fga/2002/895)).
+[^art_42-1]: Introdotto dalla cifra II della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore dal 1° apr. 2003 ([RU **2003** 463](https://fedlex.data.admin.ch/eli/oc/2003/100); [FF **2002** 3734](https://fedlex.data.admin.ch/eli/fga/2002/591)[5207](https://fedlex.data.admin.ch/eli/fga/2002/895)).
 
 ###### III. Fissazione del risarcimento
 
@@ -555,7 +555,7 @@ Il cliente non ha diritto di revoca se:
 
 <sup>2</sup> Se il risarcimento è pronunciato nella forma di una rendita, il debitore deve contemporaneamente essere condannato a fornire garanzia.
 
-[^art_43-1]: Introdotto dal n. II della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore dal 1° apr. 2003 ([RU **2003** 463](https://fedlex.data.admin.ch/eli/oc/2003/100); [FF **2002** 3734](https://fedlex.data.admin.ch/eli/fga/2002/591)[5207](https://fedlex.data.admin.ch/eli/fga/2002/895)).
+[^art_43-1]: Introdotto dalla cifra II della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore dal 1° apr. 2003 ([RU **2003** 463](https://fedlex.data.admin.ch/eli/oc/2003/100); [FF **2002** 3734](https://fedlex.data.admin.ch/eli/fga/2002/591)[5207](https://fedlex.data.admin.ch/eli/fga/2002/895)).
 
 ###### IV. Motivi di riduzione
 
@@ -607,7 +607,7 @@ Nel caso di morte di un uomo o di lesione corporale, il giudice, tenuto conto de
 
 <sup>2</sup> Il giudice può anche sostituire o aggiungere a questa indennità un altro modo di riparazione.
 
-[^art_49-1]: Nuovo testo giusta il n. II 1 della LF del 16 dic. 1983, in vigore dal 1° lug. 1985 ([RU **1984** 778](https://fedlex.data.admin.ch/eli/oc/1984/778_778_778); [FF **1982** II 628](https://fedlex.data.admin.ch/eli/fga/1982/2_636_661_628)).
+[^art_49-1]: Nuovo testo giusta la cifra II n. 1 della LF del 16 dic. 1983, in vigore dal 1° lug. 1985 ([RU **1984** 778](https://fedlex.data.admin.ch/eli/oc/1984/778_778_778); [FF **1982** II 628](https://fedlex.data.admin.ch/eli/fga/1982/2_636_661_628)).
 
 ###### VI. Responsabilità di più persone
 
@@ -663,7 +663,7 @@ Nel caso di morte di un uomo o di lesione corporale, il giudice, tenuto conto de
 
 <sup>2</sup> Il padrone ha diritto di regresso verso l’autore del danno, in quanto questi sia pure tenuto al risarcimento.
 
-[^art_55-1]: Nuovo testo giusta il n. II art. 1 n. 2 della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 ([RU **1971** 1461](https://fedlex.data.admin.ch/eli/oc/1971/1465_1461_1461); [FF **1968** II 177](https://fedlex.data.admin.ch/eli/fga/1968/2___177)). Vedi le disp. fin. e trans. tit. X, alla fine del presente Codice.
+[^art_55-1]: Nuovo testo giusta la cifra II art. 1 n. 2 della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 ([RU **1971** 1461](https://fedlex.data.admin.ch/eli/oc/1971/1465_1461_1461); [FF **1968** II 177](https://fedlex.data.admin.ch/eli/fga/1968/2___177)). Vedi le disp. fin. e trans. tit. X, alla fine del presente Codice.
 
 ##### D. Responsabilità per animali
 
@@ -715,8 +715,8 @@ Nel caso di morte di un uomo o di lesione corporale, il giudice, tenuto conto de
 
 <sup>3</sup> Il Consiglio federale definisce le misure di sicurezza ai sensi del capoverso 2.
 
-[^art_59a-1]: Introdotto dall’all. n. 2 della L del 19 dic. 2003 sulla firma elettronica ([RU **2004** 5085](https://fedlex.data.admin.ch/eli/oc/2004/788); [FF **2001** 5109](https://fedlex.data.admin.ch/eli/fga/2001/889)). Nuovo testo giusta l’all. n. II 4 della L del 18 mar. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 ([RU **2016** 4651](https://fedlex.data.admin.ch/eli/oc/2016/752); [FF **2014** 913](https://fedlex.data.admin.ch/eli/fga/2014/171)).
-[^art_59a-2]: [RS **943.03**](https://fedlex.data.admin.ch/eli/cc/2016/752)
+[^art_59a-1]: Introdotto dall’all. n. 2 della L del 19 dic. 2003 sulla firma elettronica ([RU **2004** 5085](https://fedlex.data.admin.ch/eli/oc/2004/788); [FF **2001** 5109](https://fedlex.data.admin.ch/eli/fga/2001/889)). Nuovo testo giusta l’all. cifra II n. 4 della L del 18 mar. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 ([RU **2016** 4651](https://fedlex.data.admin.ch/eli/oc/2016/752); [FF **2014** 913](https://fedlex.data.admin.ch/eli/fga/2014/171)).
+[^art_59a-2]: [RS **943.03**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11301)
 
 ##### G. Prescrizione[^g_prescrizione-1]
 
@@ -732,9 +732,9 @@ Nel caso di morte di un uomo o di lesione corporale, il giudice, tenuto conto de
 
 <sup>3</sup> Qualora l’atto illecito abbia fatto nascere un credito verso il danneggiato, questi può rifiutare il pagamento anche dopo prescritta l’azione derivata dall’atto illecito.
 
-[^art_60-1]: Nuovo testo giusta il n. I della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 ([RU **2018** 5343](https://fedlex.data.admin.ch/eli/oc/2018/807), [**2019** 2107](https://fedlex.data.admin.ch/eli/oc/2019/389); [FF **2014** 211](https://fedlex.data.admin.ch/eli/fga/2014/65)).
-[^art_60-2]: Introdotto dal n. I della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 ([RU **2018** 5343](https://fedlex.data.admin.ch/eli/oc/2018/807); [FF **2014** 211](https://fedlex.data.admin.ch/eli/fga/2014/65)).
-[^art_60-3]: Nuovo testo giusta il n. I della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 ([RU **2018** 5343](https://fedlex.data.admin.ch/eli/oc/2018/807); [FF **2014** 211](https://fedlex.data.admin.ch/eli/fga/2014/65)).
+[^art_60-1]: Nuovo testo giusta la cifra I della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 ([RU **2018** 5343](https://fedlex.data.admin.ch/eli/oc/2018/807), [**2019** 2107](https://fedlex.data.admin.ch/eli/oc/2019/389); [FF **2014** 211](https://fedlex.data.admin.ch/eli/fga/2014/65)).
+[^art_60-2]: Introdotto dalla cifra I della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 ([RU **2018** 5343](https://fedlex.data.admin.ch/eli/oc/2018/807); [FF **2014** 211](https://fedlex.data.admin.ch/eli/fga/2014/65)).
+[^art_60-3]: Nuovo testo giusta la cifra I della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 ([RU **2018** 5343](https://fedlex.data.admin.ch/eli/oc/2018/807); [FF **2014** 211](https://fedlex.data.admin.ch/eli/fga/2014/65)).
 
 ##### H. Responsabilità di pubblici funzionari ed impiegati[^h_responsabilità_di_pubblici_funzionari_-1]
 
@@ -768,7 +768,7 @@ Nel caso di morte di un uomo o di lesione corporale, il giudice, tenuto conto de
 
 <sup>3</sup> È riservata la ripetizione dell’indebito a termini della legge federale dell’11 aprile 1889[^art_63-1] sulla esecuzione e sul fallimento.
 
-[^art_63-1]: [RS **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_63-1]: [RS **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 
 ##### B. Estensione della restituzione
 
@@ -800,7 +800,7 @@ Non vi ha luogo a ripetizione di ciò che fu dato intenzionalmente per uno scopo
 
 <sup>2</sup> Se l’arricchimento consiste in un credito verso il danneggiato, questi può rifiutarne il pagamento anche dopo prescritta l’azione d’indebito.
 
-[^art_67-1]: Nuovo testo giusta il n. I della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 ([RU **2018** 5343](https://fedlex.data.admin.ch/eli/oc/2018/807); [FF **2014** 211](https://fedlex.data.admin.ch/eli/fga/2014/65)).
+[^art_67-1]: Nuovo testo giusta la cifra I della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 ([RU **2018** 5343](https://fedlex.data.admin.ch/eli/oc/2018/807); [FF **2014** 211](https://fedlex.data.admin.ch/eli/fga/2014/65)).
 
 ### Titolo secondo: Degli effetti delle obbligazioni
 
@@ -912,7 +912,7 @@ L’espressione «mezzo mese» equivale al termine di 15 giorni, i quali si cont
 
 <sup>2</sup> È riservata ogni diversa pattuizione.
 
-[^art_78-1]: Nei termini legali di diritto federale e in quelli stabiliti in virtù dello stesso, il sabato è ora parificato a un giorno festivo riconosciuto ufficialmente (art. 1 della LF del 21 giu. 1963 sulla decorrenza dei termini nei giorni di sabato – [RS **173.110.3**](https://fedlex.data.admin.ch/eli/cc/1963/819_815_843)).
+[^art_78-1]: Nei termini legali di diritto federale e in quelli stabiliti in virtù dello stesso, il sabato è ora parificato a un giorno festivo riconosciuto ufficialmente (art. 1 della LF del 21 giu. 1963 sulla decorrenza dei termini nei giorni di sabato – [RS **173.110.3**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5588)).
 
 ###### III. Ore consuete degli affari
 
@@ -1084,9 +1084,9 @@ Se l’adempimento della prestazione dovuta non può aver luogo né in confronto
 
 <sup>2</sup> L’esecuzione è regolata dalle disposizioni della legge federale dell’11 aprile 1889[^art_97-1] sull’esecuzione e sul fallimento e dal Codice di procedura civile del 19 dicembre 2008[^art_97-2] (CPC).[^art_97-3]
 
-[^art_97-1]: [RS **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
-[^art_97-2]: [RS **272**](https://fedlex.data.admin.ch/eli/cc/2010/262)
-[^art_97-3]: Nuovo testo giusta l’all. 1 n. II 5 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 ([RU **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6593](https://fedlex.data.admin.ch/eli/fga/2006/914)).
+[^art_97-1]: [RS **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
+[^art_97-2]: [RS **272**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6136)
+[^art_97-3]: Nuovo testo giusta l’all. 1 cifra II n. 5 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 ([RU **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6593](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 
 ###### 2. Per le obbligazioni di fare e non fare
 
@@ -1130,7 +1130,7 @@ Se l’adempimento della prestazione dovuta non può aver luogo né in confronto
 
 <sup>3</sup> Se però chi rinuncia si trovi al servizio dell’altra parte, o la responsabilità consegua dall’esercizio di una industria sottoposta a pubblica concessione, la rinuncia può farsi al più per la responsabilità derivante da colpa leggera.
 
-[^art_101-1]: Nuovo testo giusta il n. II art. 1 n. 3 della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 ([RU **1971** 1461](https://fedlex.data.admin.ch/eli/oc/1971/1465_1461_1461); [FF **1968** II 177](https://fedlex.data.admin.ch/eli/fga/1968/2___177)). Vedi le disp. fin. e trans. tit. X, alla fine del presente Codice.
+[^art_101-1]: Nuovo testo giusta la cifra II art. 1 n. 3 della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 ([RU **1971** 1461](https://fedlex.data.admin.ch/eli/oc/1971/1465_1461_1461); [FF **1968** II 177](https://fedlex.data.admin.ch/eli/fga/1968/2___177)). Vedi le disp. fin. e trans. tit. X, alla fine del presente Codice.
 
 ##### B. Mora del debitore
 
@@ -1337,7 +1337,7 @@ Chi si è obbligato a vantaggio di un terzo non può compensare questo debito co
 
 <sup>2</sup> L’inammissibilità o la revocabilità della compensazione nel caso di fallimento del debitore sono regolate dalla legge federale dell’11 aprile 1889[^art_123-1] sulla esecuzione e sul fallimento.
 
-[^art_123-1]: [RS **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_123-1]: [RS **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 
 ##### II. Effetti della compensazione
 
@@ -1385,7 +1385,7 @@ Si prescrivono col decorso di cinque anni le azioni:
 - 2. per somministrazioni di viveri, pensioni vittuarie e debiti di osteria;
 - 3.[^art_128-1] per lavori d’artigiani, vendita di merce al minuto, cura medica, funzioni d’avvocato, procuratore e notaio, rapporti di lavoro di lavoratori.
 
-[^art_128-1]: Nuovo testo giusta il n. II art. 1 n. 4 della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 ([RU **1971** 1461](https://fedlex.data.admin.ch/eli/oc/1971/1465_1461_1461); [FF **1968** II 177](https://fedlex.data.admin.ch/eli/fga/1968/2___177)). Vedi le disp. fin. e trans. tit. X, alla fine del presente Codice.
+[^art_128-1]: Nuovo testo giusta la cifra II art. 1 n. 4 della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 ([RU **1971** 1461](https://fedlex.data.admin.ch/eli/oc/1971/1465_1461_1461); [FF **1968** II 177](https://fedlex.data.admin.ch/eli/fga/1968/2___177)). Vedi le disp. fin. e trans. tit. X, alla fine del presente Codice.
 
 ###### 2*a*. Vent’anni
 
@@ -1393,7 +1393,7 @@ Si prescrivono col decorso di cinque anni le azioni:
 
 L’azione di risarcimento o di riparazione per morte di un uomo o lesione corporale derivanti da colpa contrattuale si prescrive in tre anni dal giorno in cui il danneggiato ha avuto conoscenza del danno, ma in ogni caso in 20 anni dal giorno in cui il fatto dannoso è stato commesso o è cessato.
 
-[^art_128a-1]: Introdotto dal n. I della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 ([RU **2018** 5343](https://fedlex.data.admin.ch/eli/oc/2018/807); [FF **2014** 211](https://fedlex.data.admin.ch/eli/fga/2014/65)).
+[^art_128a-1]: Introdotto dalla cifra I della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 ([RU **2018** 5343](https://fedlex.data.admin.ch/eli/oc/2018/807); [FF **2014** 211](https://fedlex.data.admin.ch/eli/fga/2014/65)).
 
 ###### 3. Invariabilità dei termini
 
@@ -1456,10 +1456,10 @@ Prescritto il credito principale, sono insieme prescritti gli interessi e le alt
 [^art_134-1]: Nuovo testo giusta l’all. n. 1 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 ([RU **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [FF **2014** 489](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 [^art_134-2]: Nuovo testo giusta l’all. n. 10 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 ([RU **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6391](https://fedlex.data.admin.ch/eli/fga/2006/899)).
 [^art_134-3]: Introdotto dall’all. n. 11 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 ([RU **2005** 5685](https://fedlex.data.admin.ch/eli/oc/2005/782); [FF **2003** 1165](https://fedlex.data.admin.ch/eli/fga/2003/194)).
-[^art_134-4]: Nuovo testo giusta il n. II art. 1 n. 5 della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 ([RU **1971** 1461](https://fedlex.data.admin.ch/eli/oc/1971/1465_1461_1461); [FF **1968** II 177](https://fedlex.data.admin.ch/eli/fga/1968/2___177)). Vedi le disp. fin. e trans. tit. X, alla fine del presente Codice.
-[^art_134-5]: Nuovo testo giusta il n. I della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 ([RU **2018** 5343](https://fedlex.data.admin.ch/eli/oc/2018/807); [FF **2014** 211](https://fedlex.data.admin.ch/eli/fga/2014/65)).
-[^art_134-6]: Introdotta dal n. I della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 ([RU **2018** 5343](https://fedlex.data.admin.ch/eli/oc/2018/807); [FF **2014** 211](https://fedlex.data.admin.ch/eli/fga/2014/65)).
-[^art_134-7]: Introdotta dal n. I della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 ([RU **2018** 5343](https://fedlex.data.admin.ch/eli/oc/2018/807); [FF **2014** 211](https://fedlex.data.admin.ch/eli/fga/2014/65)).
+[^art_134-4]: Nuovo testo giusta la cifra II art. 1 n. 5 della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 ([RU **1971** 1461](https://fedlex.data.admin.ch/eli/oc/1971/1465_1461_1461); [FF **1968** II 177](https://fedlex.data.admin.ch/eli/fga/1968/2___177)). Vedi le disp. fin. e trans. tit. X, alla fine del presente Codice.
+[^art_134-5]: Nuovo testo giusta la cifra I della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 ([RU **2018** 5343](https://fedlex.data.admin.ch/eli/oc/2018/807); [FF **2014** 211](https://fedlex.data.admin.ch/eli/fga/2014/65)).
+[^art_134-6]: Introdotta dalla cifra I della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 ([RU **2018** 5343](https://fedlex.data.admin.ch/eli/oc/2018/807); [FF **2014** 211](https://fedlex.data.admin.ch/eli/fga/2014/65)).
+[^art_134-7]: Introdotta dalla cifra I della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 ([RU **2018** 5343](https://fedlex.data.admin.ch/eli/oc/2018/807); [FF **2014** 211](https://fedlex.data.admin.ch/eli/fga/2014/65)).
 
 ##### IV. Interruzione della prescrizione
 
@@ -1472,7 +1472,7 @@ La prescrizione è interrotta:
 - 1. mediante riconoscimento del debito per parte del debitore, in ispecie mediante il pagamento di interessi o di acconti e la dazione di pegni o fideiussioni;
 - 2.[^art_135-1] mediante atti di esecuzione, istanza di conciliazione, azione o eccezione davanti a un tribunale statale o arbitrale, nonché mediante insinuazione nel fallimento.
 
-[^art_135-1]: Nuovo testo giusta l’all. 1 n. II 5 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 ([RU **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6593](https://fedlex.data.admin.ch/eli/fga/2006/914)).
+[^art_135-1]: Nuovo testo giusta l’all. 1 cifra II n. 5 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 ([RU **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6593](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 
 ###### 2. Effetti della interruzione fra coobbligati
 
@@ -1486,7 +1486,7 @@ La prescrizione è interrotta:
 
 <sup>4</sup> L’interruzione nei confronti dell’assicuratore vale anche nei confronti del debitore e viceversa, purché sussista un diritto di credito diretto verso l’assicuratore.
 
-[^art_136-1]: Nuovo testo giusta il n. I della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 ([RU **2018** 5343](https://fedlex.data.admin.ch/eli/oc/2018/807); [FF **2014** 211](https://fedlex.data.admin.ch/eli/fga/2014/65)).
+[^art_136-1]: Nuovo testo giusta la cifra I della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 ([RU **2018** 5343](https://fedlex.data.admin.ch/eli/oc/2018/807); [FF **2014** 211](https://fedlex.data.admin.ch/eli/fga/2014/65)).
 
 ###### 3. Principio di un nuovo termine
 
@@ -1508,7 +1508,7 @@ La prescrizione è interrotta:
 
 <sup>3</sup> Quando l’interruzione ha luogo mediante insinuazione nel fallimento, la nuova prescrizione comincia dal momento nel quale, a norma della procedura sul fallimento, si può nuovamente far valere il credito.
 
-[^art_138-1]: Nuovo testo giusta l’all. 1 n. II 5 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 ([RU **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6593](https://fedlex.data.admin.ch/eli/fga/2006/914)).
+[^art_138-1]: Nuovo testo giusta l’all. 1 cifra II n. 5 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 ([RU **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6593](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 
 ##### V. Prescrizione del diritto di regresso
 
@@ -1516,7 +1516,7 @@ La prescrizione è interrotta:
 
 Quando più debitori siano responsabili solidalmente, il diritto di regresso del debitore che ha soddisfatto il creditore si prescrive in tre anni dal giorno in cui il debitore ha soddisfatto il creditore e gli è noto il condebitore.
 
-[^art_139-1]: Nuovo testo giusta il n. I della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 ([RU **2018** 5343](https://fedlex.data.admin.ch/eli/oc/2018/807); [FF **2014** 211](https://fedlex.data.admin.ch/eli/fga/2014/65)).
+[^art_139-1]: Nuovo testo giusta la cifra I della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 ([RU **2018** 5343](https://fedlex.data.admin.ch/eli/oc/2018/807); [FF **2014** 211](https://fedlex.data.admin.ch/eli/fga/2014/65)).
 
 ##### VI. Credito con pegno mobiliare
 
@@ -1526,7 +1526,7 @@ L’esistenza di un pegno mobiliare non esclude la prescrizione di un credito, m
 
 ##### VII. Rinuncia all’eccezione di prescrizione[^vii_rinuncia_all_eccezione_di_prescrizio-1]
 
-[^vii_rinuncia_all_eccezione_di_prescrizio-1]: Nuovo testo giusta il n. I della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 ([RU **2018** 5343](https://fedlex.data.admin.ch/eli/oc/2018/807); [FF **2014** 211](https://fedlex.data.admin.ch/eli/fga/2014/65)).
+[^vii_rinuncia_all_eccezione_di_prescrizio-1]: Nuovo testo giusta la cifra I della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 ([RU **2018** 5343](https://fedlex.data.admin.ch/eli/oc/2018/807); [FF **2014** 211](https://fedlex.data.admin.ch/eli/fga/2014/65)).
 
 ###### Art. 141
 
@@ -1540,9 +1540,9 @@ L’esistenza di un pegno mobiliare non esclude la prescrizione di un credito, m
 
 <sup>4</sup> La rinuncia fatta dal debitore è opponibile all’assicuratore e viceversa, purché sussista un diritto di credito diretto verso l’assicuratore.[^art_141-3]
 
-[^art_141-1]: Nuovo testo giusta il n. I della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 ([RU **2018** 5343](https://fedlex.data.admin.ch/eli/oc/2018/807); [FF **2014** 211](https://fedlex.data.admin.ch/eli/fga/2014/65)).
-[^art_141-2]: Introdotto dal n. I della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 ([RU **2018** 5343](https://fedlex.data.admin.ch/eli/oc/2018/807); [FF **2014** 211](https://fedlex.data.admin.ch/eli/fga/2014/65)).
-[^art_141-3]: Introdotto dal n. I della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 ([RU **2018** 5343](https://fedlex.data.admin.ch/eli/oc/2018/807); [FF **2014** 211](https://fedlex.data.admin.ch/eli/fga/2014/65)).
+[^art_141-1]: Nuovo testo giusta la cifra I della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 ([RU **2018** 5343](https://fedlex.data.admin.ch/eli/oc/2018/807); [FF **2014** 211](https://fedlex.data.admin.ch/eli/fga/2014/65)).
+[^art_141-2]: Introdotto dalla cifra I della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 ([RU **2018** 5343](https://fedlex.data.admin.ch/eli/oc/2018/807); [FF **2014** 211](https://fedlex.data.admin.ch/eli/fga/2014/65)).
+[^art_141-3]: Introdotto dalla cifra I della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 ([RU **2018** 5343](https://fedlex.data.admin.ch/eli/oc/2018/807); [FF **2014** 211](https://fedlex.data.admin.ch/eli/fga/2014/65)).
 
 ##### VIII. Non opponibile d’ufficio
 
@@ -1702,7 +1702,7 @@ La condizione diretta allo scopo di promuovere un atto od una omissione illecita
 
 ###### Art. 159[^art_159-1]
 
-[^art_159-1]: Abrogato dal n. II art. 6 n. 1 della LF del 25 giu. 1971, con effetto dal 1° gen. 1972 ([RU **1971** 1461](https://fedlex.data.admin.ch/eli/oc/1971/1465_1461_1461); [FF **1968** II 177](https://fedlex.data.admin.ch/eli/fga/1968/2___177)). Vedi le disp. fin. e trans. tit. X, alla fine del presente Codice.
+[^art_159-1]: Abrogato dalla cifra II art. 6 n. 1 della LF del 25 giu. 1971, con effetto dal 1° gen. 1972 ([RU **1971** 1461](https://fedlex.data.admin.ch/eli/oc/1971/1465_1461_1461); [FF **1968** II 177](https://fedlex.data.admin.ch/eli/fga/1968/2___177)). Vedi le disp. fin. e trans. tit. X, alla fine del presente Codice.
 
 ##### C. Pena convenzionale
 
@@ -1734,7 +1734,7 @@ La condizione diretta allo scopo di promuovere un atto od una omissione illecita
 
 <sup>2</sup> …[^art_162-1]
 
-[^art_162-1]: Abrogato dall’all. 2 n. II 2 della LF del 23 mar. 2001 sul credito al consumo, con effetto dal 1° gen. 2003 ([RU **2002** 3846](https://fedlex.data.admin.ch/eli/oc/2002/593); [FF **1999** III 2697](https://fedlex.data.admin.ch/eli/fga/1999/1_3155_2879_2697)).
+[^art_162-1]: Abrogato dall’all. 2 cifra II n. 2 della LF del 23 mar. 2001 sul credito al consumo, con effetto dal 1° gen. 2003 ([RU **2002** 3846](https://fedlex.data.admin.ch/eli/oc/2002/593); [FF **1999** III 2697](https://fedlex.data.admin.ch/eli/fga/1999/1_3155_2879_2697)).
 
 ###### II. Ammontare, nullità e riduzione della pena
 
@@ -1919,8 +1919,8 @@ Rimangono riservate le speciali disposizioni che la legge stabilisce per la tras
 <sup>4</sup> L’assunzione del patrimonio o dell’azienda di società commerciali, società cooperative, associazioni, fondazioni o imprese individuali iscritte nel registro di commercio è retta dalle disposizioni della legge del 3 ottobre 2003[^art_181-2] sulla fusione.[^art_181-3]
 
 [^art_181-1]: Nuovo testo giusta l’all. n. 2 della LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 ([RU **2004** 2617](https://fedlex.data.admin.ch/eli/oc/2004/320); [FF **2000** 3765](https://fedlex.data.admin.ch/eli/fga/2000/921)).
-[^art_181-2]: [RS **221.301**](https://fedlex.data.admin.ch/eli/cc/2004/320)
-[^art_181-3]: Introdotto dall’all. n. 2 della LF del 3 ott. 2003 sulla fusione ([RU **2004** 2617](https://fedlex.data.admin.ch/eli/oc/2004/320); [FF **2000** 3765](https://fedlex.data.admin.ch/eli/fga/2000/921)). Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^art_181-2]: [RS **221.301**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5917)
+[^art_181-3]: Introdotto dall’all. n. 2 della LF del 3 ott. 2003 sulla fusione ([RU **2004** 2617](https://fedlex.data.admin.ch/eli/oc/2004/320); [FF **2000** 3765](https://fedlex.data.admin.ch/eli/fga/2000/921)). Nuovo testo giusta la cifra I n. 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 ##### VI. …
 
@@ -2038,8 +2038,8 @@ Salvo patto od uso contrario, le spese della consegna e particolarmente quelle d
 
 <sup>2</sup> Quando si sia omessa la denuncia della lite, e ciò non sia imputabile al venditore, questi è prosciolto dall’obbligo della garanzia, in quanto possa provare che la lite avrebbe avuto un esito più favorevole ove gli fosse stata denunciata in tempo.
 
-[^art_193-1]: Nuovo testo giusta l’all. 1 n. II 5 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 ([RU **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6593](https://fedlex.data.admin.ch/eli/fga/2006/914)).
-[^art_193-2]: [RS **272**](https://fedlex.data.admin.ch/eli/cc/2010/262)
+[^art_193-1]: Nuovo testo giusta l’all. 1 cifra II n. 5 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 ([RU **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6593](https://fedlex.data.admin.ch/eli/fga/2006/914)).
+[^art_193-2]: [RS **272**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6136)
 
 ###### b. Riconoscimento del diritto del terzo senza sentenza
 
@@ -2081,7 +2081,7 @@ Salvo patto od uso contrario, le spese della consegna e particolarmente quelle d
 Per i beni culturali ai sensi dell’articolo 2 capoverso 1 della legge del 20 giugno 2003[^art_196a-2] sul trasferimento dei beni culturali l’azione di garanzia in caso di evizione si prescrive in un anno dopo che il compratore ha scoperto il vizio, ma in ogni caso in 30 anni dopo la conclusione del contratto.
 
 [^art_196a-1]: Introdotto dall’art. 32 n. 2 della L del 20 giu. 2003 sul trasferimento dei beni culturali, in vigore dal 1° giu. 2005 ([RU **2005** 1869](https://fedlex.data.admin.ch/eli/oc/2005/317); [FF **2002** 457](https://fedlex.data.admin.ch/eli/fga/2002/93)).
-[^art_196a-2]: [RS **444.1**](https://fedlex.data.admin.ch/eli/cc/2005/317)
+[^art_196a-2]: [RS **444.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/7147)
 
 ###### III. Garanzia pei difetti della cosa
 
@@ -2225,8 +2225,8 @@ Il venditore che abbia intenzionalmente ingannato il compratore non può invocar
 
 <sup>6</sup> Il venditore non può invocare la prescrizione ove sia provato che ha intenzionalmente ingannato il compratore. La presente disposizione non si applica al termine di 30 anni di cui al capoverso 3.
 
-[^art_210-1]: Nuovo testo giusta il n. I della LF del 16 mar. 2012 (Prescrizione della garanzia per i difetti. Prolungamento e coordinamento), in vigore dal 1° gen. 2013 ([RU **2012** 5415](https://fedlex.data.admin.ch/eli/oc/2012/621); [FF **2011** 2629](https://fedlex.data.admin.ch/eli/fga/2011/424)[3547](https://fedlex.data.admin.ch/eli/fga/2011/597)).
-[^art_210-2]: [RS **444.1**](https://fedlex.data.admin.ch/eli/cc/2005/317)
+[^art_210-1]: Nuovo testo giusta la cifra I della LF del 16 mar. 2012 (Prescrizione della garanzia per i difetti. Prolungamento e coordinamento), in vigore dal 1° gen. 2013 ([RU **2012** 5415](https://fedlex.data.admin.ch/eli/oc/2012/621); [FF **2011** 2629](https://fedlex.data.admin.ch/eli/fga/2011/424)[3547](https://fedlex.data.admin.ch/eli/fga/2011/597)).
+[^art_210-2]: [RS **444.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/7147)
 
 ##### C. Obblighi del compratore
 
@@ -2288,8 +2288,8 @@ Il venditore che abbia intenzionalmente ingannato il compratore non può invocar
 
 <sup>3</sup> I patti di prelazione che non fissano il prezzo sono validi nella forma scritta.[^art_216-2]
 
-[^art_216-1]: Nuovo testo giusta il. n. II della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 ([RU **1993** 1404](https://fedlex.data.admin.ch/eli/oc/1993/1404_1404_1404); [FF **1988** III 821](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
-[^art_216-2]: Nuovo testo giusta il. n. II della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 ([RU **1993** 1404](https://fedlex.data.admin.ch/eli/oc/1993/1404_1404_1404); [FF **1988** III 821](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
+[^art_216-1]: Nuovo testo giusta il. cifra II della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 ([RU **1993** 1404](https://fedlex.data.admin.ch/eli/oc/1993/1404_1404_1404); [FF **1988** III 821](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
+[^art_216-2]: Nuovo testo giusta il. cifra II della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 ([RU **1993** 1404](https://fedlex.data.admin.ch/eli/oc/1993/1404_1404_1404); [FF **1988** III 821](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
 
 ##### A<sup>bis</sup>. Durata e annotazione
 
@@ -2297,7 +2297,7 @@ Il venditore che abbia intenzionalmente ingannato il compratore non può invocar
 
 I diritti di prelazione e di ricupera possono essere convenuti per una durata di 25 anni al massimo, i diritti di compera per dieci anni al massimo, ed essere annotati nel registro fondiario.
 
-[^art_216a-1]: Introdotto dal. n. II della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 ([RU **1993** 1404](https://fedlex.data.admin.ch/eli/oc/1993/1404_1404_1404); [FF **1988** III 821](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
+[^art_216a-1]: Introdotto dal. cifra II della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 ([RU **1993** 1404](https://fedlex.data.admin.ch/eli/oc/1993/1404_1404_1404); [FF **1988** III 821](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
 
 ##### A<sup>ter</sup>. Trasmissibilità per successione e cessione
 
@@ -2307,7 +2307,7 @@ I diritti di prelazione e di ricupera possono essere convenuti per una durata di
 
 <sup>2</sup> La cessione ammessa per contratto deve avere la stessa forma di quella richiesta per la costituzione del diritto.
 
-[^art_216b-1]: Introdotto dal. n. II della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 ([RU **1993** 1404](https://fedlex.data.admin.ch/eli/oc/1993/1404_1404_1404); [FF **1988** III 821](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
+[^art_216b-1]: Introdotto dal. cifra II della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 ([RU **1993** 1404](https://fedlex.data.admin.ch/eli/oc/1993/1404_1404_1404); [FF **1988** III 821](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
 
 ##### A<sup>quater</sup>. Diritti di prelazione
 
@@ -2319,7 +2319,7 @@ I diritti di prelazione e di ricupera possono essere convenuti per una durata di
 
 <sup>2</sup> Non costituiscono casi di prelazione segnatamente l’attribuzione a un erede nella divisione successoria, l’incanto forzato e l’acquisto per l’adempimento di un compito pubblico.
 
-[^art_216c-1]: Introdotto dal. n. II della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 ([RU **1993** 1404](https://fedlex.data.admin.ch/eli/oc/1993/1404_1404_1404); [FF **1988** III 821](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
+[^art_216c-1]: Introdotto dal. cifra II della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 ([RU **1993** 1404](https://fedlex.data.admin.ch/eli/oc/1993/1404_1404_1404); [FF **1988** III 821](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
 
 ###### II. Effetti del caso di prelazione, condizioni
 
@@ -2331,7 +2331,7 @@ I diritti di prelazione e di ricupera possono essere convenuti per una durata di
 
 <sup>3</sup> Salvo clausola contraria del patto di prelazione, il titolare del diritto di prelazione può acquistare il fondo alle condizioni che il venditore ha convenuto con il terzo.
 
-[^art_216d-1]: Introdotto dal. n. II della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 ([RU **1993** 1404](https://fedlex.data.admin.ch/eli/oc/1993/1404_1404_1404); [FF **1988** III 821](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
+[^art_216d-1]: Introdotto dal. cifra II della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 ([RU **1993** 1404](https://fedlex.data.admin.ch/eli/oc/1993/1404_1404_1404); [FF **1988** III 821](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
 
 ###### III. Esercizio, perenzione
 
@@ -2339,7 +2339,7 @@ I diritti di prelazione e di ricupera possono essere convenuti per una durata di
 
 Il titolare del diritto di prelazione, se intende esercitare il suo diritto, deve farlo valere entro tre mesi nei confronti del venditore o, se il diritto è annotato nel registro fondiario, nei confronti del proprietario. Il termine decorre dal giorno nel quale il titolare ha avuto conoscenza della conclusione del contratto e del suo contenuto.
 
-[^art_216e-1]: Introdotto dal. n. II della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 ([RU **1993** 1404](https://fedlex.data.admin.ch/eli/oc/1993/1404_1404_1404); [FF **1988** III 821](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
+[^art_216e-1]: Introdotto dal. cifra II della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 ([RU **1993** 1404](https://fedlex.data.admin.ch/eli/oc/1993/1404_1404_1404); [FF **1988** III 821](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
 
 ##### B. Vendita sotto condizione e riserva della proprietà
 
@@ -2356,7 +2356,7 @@ Il titolare del diritto di prelazione, se intende esercitare il suo diritto, dev
 L’alienazione di fondi agricoli è inoltre retta dalla legge federale del 4 ottobre 1991[^art_218-2] sul diritto fondiario rurale.
 
 [^art_218-1]: Nuovo testo giusta l’art. 92 n.2 della LF del 4 ott. 1991 sul diritto fondiario rurale, in vigore dal 1° gen. 1994 ([RU **1993** 1410](https://fedlex.data.admin.ch/eli/oc/1993/1410_1410_1410); [FF **1988** III 821](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
-[^art_218-2]: [RS **211.412.11**](https://fedlex.data.admin.ch/eli/cc/1993/1410_1410_1410)
+[^art_218-2]: [RS **211.412.11**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5757)
 
 ##### D. Garanzia
 
@@ -2420,41 +2420,41 @@ Nel rimanente, alla vendita dei fondi si applicano per analogia le disposizioni 
 
 ###### Art. 226[^art_226-1]
 
-[^art_226-1]: Abrogato dal n. I della LF del 23 mar. 1962, con effetto dal 1° gen. 1963 ([RU **1962** 1085](https://fedlex.data.admin.ch/eli/oc/1962/1047_1082_1085); FF **1962** 593).
+[^art_226-1]: Abrogato dalla cifra I della LF del 23 mar. 1962, con effetto dal 1° gen. 1963 ([RU **1962** 1085](https://fedlex.data.admin.ch/eli/oc/1962/1047_1082_1085); FF **1962** 593).
 
 ##### C. …
 
 ###### Art. 226*a* a 226*d*[^art_226a-1]
 
-[^art_226a-1]: Introdotti dal n. I della LF del 23 mar. 1962 ([RU **1962** 1085](https://fedlex.data.admin.ch/eli/oc/1962/1047_1082_1085); FF **1962** 593). Abrogati all’all. 2 n. II 2 della LF del 23 mar. 2001 sul credito al consumo, con effetto dal 1° gen. 2003 ([RU **2002** 3846](https://fedlex.data.admin.ch/eli/oc/2002/593); [FF **1999** III 2697](https://fedlex.data.admin.ch/eli/fga/1999/1_3155_2879_2697)).
+[^art_226a-1]: Introdotti dalla cifra I della LF del 23 mar. 1962 ([RU **1962** 1085](https://fedlex.data.admin.ch/eli/oc/1962/1047_1082_1085); FF **1962** 593). Abrogati all’all. 2 cifra II n. 2 della LF del 23 mar. 2001 sul credito al consumo, con effetto dal 1° gen. 2003 ([RU **2002** 3846](https://fedlex.data.admin.ch/eli/oc/2002/593); [FF **1999** III 2697](https://fedlex.data.admin.ch/eli/fga/1999/1_3155_2879_2697)).
 
 ###### Art. 226*e*[^art_226e-1]
 
-[^art_226e-1]: Introdotto dal n. I della LF del 23 mar. 1962 ([RU **1962** 1085](https://fedlex.data.admin.ch/eli/oc/1962/1047_1082_1085); FF **1962** 593). Abrogato dal n. I della LF del 14 dic. 1990, con effetto dal 1° lug. 1991 ([RU **1991** 974](https://fedlex.data.admin.ch/eli/oc/1991/974_974_974); [FF **1989** III 1121](https://fedlex.data.admin.ch/eli/fga/1989/3___1121), [**1990** I 103](https://fedlex.data.admin.ch/eli/fga/1990/1_120_108_103)).
+[^art_226e-1]: Introdotto dalla cifra I della LF del 23 mar. 1962 ([RU **1962** 1085](https://fedlex.data.admin.ch/eli/oc/1962/1047_1082_1085); FF **1962** 593). Abrogato dal cifra I della LF del 14 dic. 1990, con effetto dal 1° lug. 1991 ([RU **1991** 974](https://fedlex.data.admin.ch/eli/oc/1991/974_974_974); [FF **1989** III 1121](https://fedlex.data.admin.ch/eli/fga/1989/3___1121), [**1990** I 103](https://fedlex.data.admin.ch/eli/fga/1990/1_120_108_103)).
 
 ###### Art. 226*f* a 226*k*[^art_226f-1]
 
-[^art_226f-1]: Introdotti dal n. I della LF del 23 mar. 1962 ([RU **1962** 1085](https://fedlex.data.admin.ch/eli/oc/1962/1047_1082_1085); FF **1962** 593). Abrogati dall’all. 2 n. II 2 della LF del 23 mar. 2001 sul credito al consumo, con effetto dal 1° gen. 2003 ([RU **2002** 3846](https://fedlex.data.admin.ch/eli/oc/2002/593); [FF **1999** III 2697](https://fedlex.data.admin.ch/eli/fga/1999/1_3155_2879_2697)).
+[^art_226f-1]: Introdotti dalla cifra I della LF del 23 mar. 1962 ([RU **1962** 1085](https://fedlex.data.admin.ch/eli/oc/1962/1047_1082_1085); FF **1962** 593). Abrogati dall’all. 2 cifra II n. 2 della LF del 23 mar. 2001 sul credito al consumo, con effetto dal 1° gen. 2003 ([RU **2002** 3846](https://fedlex.data.admin.ch/eli/oc/2002/593); [FF **1999** III 2697](https://fedlex.data.admin.ch/eli/fga/1999/1_3155_2879_2697)).
 
 ###### Art. 226*l*[^art_226l-1]
 
-[^art_226l-1]: Introdotto dal n. I della LF del 23 mar. 1962 ([RU **1962** 1085](https://fedlex.data.admin.ch/eli/oc/1962/1047_1082_1085); FF **1962** 593). Abrogato dall’all. n. 5 della LF del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 ([RU **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); FF **1999** III 2427).
+[^art_226l-1]: Introdotto dalla cifra I della LF del 23 mar. 1962 ([RU **1962** 1085](https://fedlex.data.admin.ch/eli/oc/1962/1047_1082_1085); FF **1962** 593). Abrogato dall’all. n. 5 della LF del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 ([RU **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); FF **1999** III 2427).
 
 ###### Art. 226*m*[^art_226m-1]
 
-[^art_226m-1]: Introdotto dal n. I della LF del 23 mar. 1962 ([RU **1962** 1085](https://fedlex.data.admin.ch/eli/oc/1962/1047_1082_1085); FF **1962** 593). Per gli art. 226*f* a 226*k* vedi l’art. 3 disp. fin. mod. 23 mar. 1962, alla fine del presente Codice. Abrogato dall’all. 2 n. II 2 della LF del 23 mar. 2001, con effetto dal 1° gen. 2003 ([RU **2002** 3846](https://fedlex.data.admin.ch/eli/oc/2002/593); [FF **1999** III 2697](https://fedlex.data.admin.ch/eli/fga/1999/1_3155_2879_2697)).
+[^art_226m-1]: Introdotto dalla cifra I della LF del 23 mar. 1962 ([RU **1962** 1085](https://fedlex.data.admin.ch/eli/oc/1962/1047_1082_1085); FF **1962** 593). Per gli art. 226*f* a 226*k* vedi l’art. 3 disp. fin. mod. 23 mar. 1962, alla fine del presente Codice. Abrogato dall’all. 2 cifra II n. 2 della LF del 23 mar. 2001, con effetto dal 1° gen. 2003 ([RU **2002** 3846](https://fedlex.data.admin.ch/eli/oc/2002/593); [FF **1999** III 2697](https://fedlex.data.admin.ch/eli/fga/1999/1_3155_2879_2697)).
 
 ###### Art. 227[^art_227-1]
 
-[^art_227-1]: Abrogato dal n. I della LF del 23 mar. 1962, con effetto dal 1° gen. 1963 ([RU **1962** 1085](https://fedlex.data.admin.ch/eli/oc/1962/1047_1082_1085); FF **1962** 593).
+[^art_227-1]: Abrogato dalla cifra I della LF del 23 mar. 1962, con effetto dal 1° gen. 1963 ([RU **1962** 1085](https://fedlex.data.admin.ch/eli/oc/1962/1047_1082_1085); FF **1962** 593).
 
 ###### Art. 227*a* a 227*i*[^art_227a-1]
 
-[^art_227a-1]: Introdotti dal n. I della LF del 23 mar. 1962 ([RU **1962** 1085](https://fedlex.data.admin.ch/eli/oc/1962/1047_1082_1085); FF **1962** 593). Abrogati dal n. I della LF del 13 dic. 2013 (Abrogazione delle disposizioni concernenti il contratto di vendita a rate anticipate), con effetto dal 1° lug. 2014 ([RU **2014** 869](https://fedlex.data.admin.ch/eli/oc/2014/184); [FF **2013** 3959](https://fedlex.data.admin.ch/eli/fga/2013/864)[5017](https://fedlex.data.admin.ch/eli/fga/2013/1039)).
+[^art_227a-1]: Introdotti dalla cifra I della LF del 23 mar. 1962 ([RU **1962** 1085](https://fedlex.data.admin.ch/eli/oc/1962/1047_1082_1085); FF **1962** 593). Abrogati dalla cifra I della LF del 13 dic. 2013 (Abrogazione delle disposizioni concernenti il contratto di vendita a rate anticipate), con effetto dal 1° lug. 2014 ([RU **2014** 869](https://fedlex.data.admin.ch/eli/oc/2014/184); [FF **2013** 3959](https://fedlex.data.admin.ch/eli/fga/2013/864)[5017](https://fedlex.data.admin.ch/eli/fga/2013/1039)).
 
 ###### Art. 228[^art_228-1]
 
-[^art_228-1]: Abrogato dal n. I della LF del 13 dic. 2013 (Abrogazione delle disposizioni concernenti il contratto di vendita a rate anticipate), con effetto dal 1° lug. 2014 ([RU **2014** 869](https://fedlex.data.admin.ch/eli/oc/2014/184); [FF **2013** 3959](https://fedlex.data.admin.ch/eli/fga/2013/864)[5017](https://fedlex.data.admin.ch/eli/fga/2013/1039)).
+[^art_228-1]: Abrogato dalla cifra I della LF del 13 dic. 2013 (Abrogazione delle disposizioni concernenti il contratto di vendita a rate anticipate), con effetto dal 1° lug. 2014 ([RU **2014** 869](https://fedlex.data.admin.ch/eli/oc/2014/184); [FF **2013** 3959](https://fedlex.data.admin.ch/eli/fga/2013/864)[5017](https://fedlex.data.admin.ch/eli/fga/2013/1039)).
 
 ##### D. Incanto
 
@@ -2683,7 +2683,7 @@ Quando il donatore si sia obbligato ad una prestazione periodica, l’obbligazio
 
 ### Titolo ottavo:[^titolo_ottavo_della_locazione-1] Della locazione
 
-[^titolo_ottavo_della_locazione-1]: Nuovo testo giusta il n. I della LF del 15 dic. 1989, in vigore dal 1° lug. 1990 ([RU **1990** 802](https://fedlex.data.admin.ch/eli/oc/1990/802_802_802); FF **1985** I 1202). Vedi anche le disp. fin. dei tit. VIII e VIII<sup>bis</sup> art. 5, alla fine del presente Codice.
+[^titolo_ottavo_della_locazione-1]: Nuovo testo giusta la cifra I della LF del 15 dic. 1989, in vigore dal 1° lug. 1990 ([RU **1990** 802](https://fedlex.data.admin.ch/eli/oc/1990/802_802_802); FF **1985** I 1202). Vedi anche le disp. fin. dei tit. VIII e VIII<sup>bis</sup> art. 5, alla fine del presente Codice.
 
 #### Capo primo: Disposizioni generali
 
@@ -2939,8 +2939,8 @@ Se un terzo fa valere sulla cosa un diritto incompatibile con quello del condutt
 
 La procedura è retta dal CPC[^art_259i-2].
 
-[^art_259i-1]: Nuovo testo giusta l’all. 1 n. II 5 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 ([RU **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6593](https://fedlex.data.admin.ch/eli/fga/2006/914)).
-[^art_259i-2]: [RS **272**](https://fedlex.data.admin.ch/eli/cc/2010/262)
+[^art_259i-1]: Nuovo testo giusta l’all. 1 cifra II n. 5 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 ([RU **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6593](https://fedlex.data.admin.ch/eli/fga/2006/914)).
+[^art_259i-2]: [RS **272**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6136)
 
 ##### H. Migliorie e modificazioni
 
@@ -3410,7 +3410,7 @@ Se la decisione di protrazione o le parti non dispongono altrimenti, il condutto
 
 ##### C. Termini e procedura[^c_termini_e_procedura-1]
 
-[^c_termini_e_procedura-1]: Nuovo testo giusta l’all. 1 n. II 5 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 ([RU **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6593](https://fedlex.data.admin.ch/eli/fga/2006/914)).
+[^c_termini_e_procedura-1]: Nuovo testo giusta l’all. 1 cifra II n. 5 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 ([RU **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6593](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 
 ###### Art. 273
 
@@ -3427,9 +3427,9 @@ Se la decisione di protrazione o le parti non dispongono altrimenti, il condutto
 
 <sup>5</sup> L’autorità competente, qualora respinga una richiesta del conduttore concernente la contestazione della disdetta, esamina d’ufficio se la locazione possa essere protratta.[^art_273-3]
 
-[^art_273-1]: [RS **272**](https://fedlex.data.admin.ch/eli/cc/2010/262)
-[^art_273-2]: Nuovo testo giusta l’all. 1 n. II 5 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 ([RU **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6593](https://fedlex.data.admin.ch/eli/fga/2006/914)).
-[^art_273-3]: Nuovo testo giusta l’all. 1 n. II 5 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 ([RU **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6593](https://fedlex.data.admin.ch/eli/fga/2006/914)).
+[^art_273-1]: [RS **272**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6136)
+[^art_273-2]: Nuovo testo giusta l’all. 1 cifra II n. 5 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 ([RU **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6593](https://fedlex.data.admin.ch/eli/fga/2006/914)).
+[^art_273-3]: Nuovo testo giusta l’all. 1 cifra II n. 5 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 ([RU **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6593](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 
 ##### D. Abitazioni familiari
 
@@ -3463,11 +3463,11 @@ Se la decisione di protrazione o le parti non dispongono altrimenti, il condutto
 
 ##### Art. 274 a 274*g*[^art_274-1]
 
-[^art_274-1]: Abrogati dall’all. 1 n. II 5 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 ([RU **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6593](https://fedlex.data.admin.ch/eli/fga/2006/914)).
+[^art_274-1]: Abrogati dall’all. 1 cifra II n. 5 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 ([RU **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6593](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 
 ### Titolo ottavo<sup>bis</sup>:[^titolo_ottavobis_dell_affitto-1] Dell’affitto
 
-[^titolo_ottavobis_dell_affitto-1]: Introdotto dal n. I della LF del 15 dic. 1989, in vigore dal 1° lug. 1990 ([RU **1990** 802](https://fedlex.data.admin.ch/eli/oc/1990/802_802_802); FF **1985** I 1202). Vedi anche le disp. fin. dei tit. VIII e VIII<sup>bis</sup> art. 5, alla fine del presente Codice.
+[^titolo_ottavobis_dell_affitto-1]: Introdotto dalla cifra I della LF del 15 dic. 1989, in vigore dal 1° lug. 1990 ([RU **1990** 802](https://fedlex.data.admin.ch/eli/oc/1990/802_802_802); FF **1985** I 1202). Vedi anche le disp. fin. dei tit. VIII e VIII<sup>bis</sup> art. 5, alla fine del presente Codice.
 
 #### A. Definizione e campo d’applicazione
 
@@ -3493,8 +3493,8 @@ Le disposizioni concernenti l’affitto di locali d’abitazione e commerciali s
 
 <sup>2</sup> Per il resto si applica il presente Codice, ad eccezione delle disposizioni concernenti l’affitto di locali d’abitazione e commerciali.[^art_276a-2]
 
-[^art_276a-1]: [RS **221.213.2**](https://fedlex.data.admin.ch/eli/cc/1986/926_926_926)
-[^art_276a-2]: Nuovo testo giusta l’all. 1 n. II 5 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 ([RU **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6593](https://fedlex.data.admin.ch/eli/fga/2006/914)).
+[^art_276a-1]: [RS **221.213.2**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5866)
+[^art_276a-2]: Nuovo testo giusta l’all. 1 cifra II n. 5 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 ([RU **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6593](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 
 #### B. Inventario
 
@@ -3789,8 +3789,8 @@ Per il fitto annuale scaduto e per quello in corso il locatore di locali commerc
 
 La procedura è retta dal CPC[^art_301-2].
 
-[^art_301-1]: Nuovo testo giusta l’all. 1 n. II 5 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 ([RU **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6593](https://fedlex.data.admin.ch/eli/fga/2006/914)).
-[^art_301-2]: [RS **272**](https://fedlex.data.admin.ch/eli/cc/2010/262)
+[^art_301-1]: Nuovo testo giusta l’all. 1 cifra II n. 5 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 ([RU **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6593](https://fedlex.data.admin.ch/eli/fga/2006/914)).
+[^art_301-2]: [RS **272**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6136)
 
 #### R. Affitto di bestiame e soccida
 
@@ -3938,7 +3938,7 @@ Un mutuo la cui restituzione non sia stata pattuita entro un dato termine, né d
 
 ### Titolo decimo:[^titolo_decimo_del_contratto_di_lavoro-1] Del contratto di lavoro
 
-[^titolo_decimo_del_contratto_di_lavoro-1]: Nuovo testo giusta il n. I della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 ([RU **1971** 1461](https://fedlex.data.admin.ch/eli/oc/1971/1465_1461_1461); [FF **1968** II 177](https://fedlex.data.admin.ch/eli/fga/1968/2___177)). Vedi le disp. fin. e trans. tit. X art. 7, alla fine del presente Codice.
+[^titolo_decimo_del_contratto_di_lavoro-1]: Nuovo testo giusta la cifra I della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 ([RU **1971** 1461](https://fedlex.data.admin.ch/eli/oc/1971/1465_1461_1461); [FF **1968** II 177](https://fedlex.data.admin.ch/eli/fga/1968/2___177)). Vedi le disp. fin. e trans. tit. X art. 7, alla fine del presente Codice.
 
 #### Capo primo: Del contratto individuale di lavoro
 
@@ -4038,7 +4038,7 @@ Il lavoratore deve prestare personalmente il lavoro stipulato, in quanto il cont
 
 <sup>3</sup> Se è convenuta una partecipazione agli utili dell’azienda, il datore di lavoro deve consegnare al lavoratore che lo richieda anche una copia del conto economico.[^art_322a-1]
 
-[^art_322a-1]: Nuovo testo giusta il n. I 3 della LF del 23 dic. 2011 (Diritto contabile), in vigore dal 1° gen. 2013 ([RU **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [FF **2008** 1321](https://fedlex.data.admin.ch/eli/fga/2008/416)).
+[^art_322a-1]: Nuovo testo giusta la cifra I n. 3 della LF del 23 dic. 2011 (Diritto contabile), in vigore dal 1° gen. 2013 ([RU **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [FF **2008** 1321](https://fedlex.data.admin.ch/eli/fga/2008/416)).
 
 ###### 3. Provvigione
 
@@ -4148,8 +4148,8 @@ Il lavoratore deve prestare personalmente il lavoro stipulato, in quanto il cont
 
 <sup>2</sup> Qualsiasi cessione o costituzione in pegno del salario futuro a garanzia di altri obblighi è nulla.
 
-[^art_325-1]: Nuovo testo giusta il n. I della LF del 14 dic. 1990, in vigore dal 1° lug. 1991 ([RU **1991** 974](https://fedlex.data.admin.ch/eli/oc/1991/974_974_974); [FF **1989** III 1121](https://fedlex.data.admin.ch/eli/fga/1989/3___1121), [**1990** I 103](https://fedlex.data.admin.ch/eli/fga/1990/1_120_108_103)).
-[^art_325-2]: [RS **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_325-1]: Nuovo testo giusta la cifra I della LF del 14 dic. 1990, in vigore dal 1° lug. 1991 ([RU **1991** 974](https://fedlex.data.admin.ch/eli/oc/1991/974_974_974); [FF **1989** III 1121](https://fedlex.data.admin.ch/eli/fga/1989/3___1121), [**1990** I 103](https://fedlex.data.admin.ch/eli/fga/1990/1_120_108_103)).
+[^art_325-2]: [RS **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 
 ###### V. Lavoro a cottimo
 
@@ -4246,14 +4246,14 @@ Il datore di lavoro può trattare dati concernenti il lavoratore soltanto in qua
 
 [^art_328b-1]: Introdotto dall’all. n. 2 della LF del 19 giu. 1992 sulla protezione dei dati, in vigore dal 1° lug. 1993 ([RU **1993** 1945](https://fedlex.data.admin.ch/eli/oc/1993/1945_1945_1945), [FF **1988** II 353](https://fedlex.data.admin.ch/eli/fga/1988/2_413_421_353)).
 [^art_328b-2]: Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC – [RU **1974** 1051](https://fedlex.data.admin.ch/eli/oc/1974/1051_1051_1051)).
-[^art_328b-3]: [RS **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
-[^art_328b-4]: Nuovo testo del per. giusta l’all. 1 n. II 18 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 ([RU **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 5939](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
+[^art_328b-3]: [RS **235.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5993)
+[^art_328b-4]: Nuovo testo del per. giusta l’all. 1 cifra II n. 18 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 ([RU **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 5939](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
 ###### VIII. Tempo libero, vacanze e congedo
 
 ###### 1. Tempo libero[^1_tempo_libero-1]
 
-[^1_tempo_libero-1]: Nuovo testo giusta il n. II 1 della LF del 20 dic. 2019 concernente il miglioramento della conciliabilità tra attività lucrativa e assistenza ai familiari, in vigore dal 1° lug. 2021 ([RU **2020** 4525](https://fedlex.data.admin.ch/eli/oc/2020/799); [FF **2019** 3381](https://fedlex.data.admin.ch/eli/fga/2019/1504)).
+[^1_tempo_libero-1]: Nuovo testo giusta la cifra II n. 1 della LF del 20 dic. 2019 concernente il miglioramento della conciliabilità tra attività lucrativa e assistenza ai familiari, in vigore dal 1° lug. 2021 ([RU **2020** 4525](https://fedlex.data.admin.ch/eli/oc/2020/799); [FF **2019** 3381](https://fedlex.data.admin.ch/eli/fga/2019/1504)).
 
 ###### Art. 329
 
@@ -4277,8 +4277,8 @@ Il datore di lavoro può trattare dati concernenti il lavoratore soltanto in qua
 
 <sup>3</sup> Per un anno incompleto di lavoro, le vacanze sono date proporzionalmente alla durata del rapporto di lavoro nell’anno considerato.
 
-[^art_329a-1]: Nuovo testo giusta il n. I della LF del 16 dic. 1983, in vigore dal 1° lug. 1984 ([RU **1984** 580](https://fedlex.data.admin.ch/eli/oc/1984/580_580_580); [FF **1982** III 161](https://fedlex.data.admin.ch/eli/fga/1982/3_201_177_161)).
-[^art_329a-2]: Abrogato dal n. I della LF del 16 dic. 1983, con effetto dal 1° lug. 1984 ([RU **1984** 580](https://fedlex.data.admin.ch/eli/oc/1984/580_580_580); [FF **1982** III 161](https://fedlex.data.admin.ch/eli/fga/1982/3_201_177_161)).
+[^art_329a-1]: Nuovo testo giusta la cifra I della LF del 16 dic. 1983, in vigore dal 1° lug. 1984 ([RU **1984** 580](https://fedlex.data.admin.ch/eli/oc/1984/580_580_580); [FF **1982** III 161](https://fedlex.data.admin.ch/eli/fga/1982/3_201_177_161)).
+[^art_329a-2]: Abrogato dalla cifra I della LF del 16 dic. 1983, con effetto dal 1° lug. 1984 ([RU **1984** 580](https://fedlex.data.admin.ch/eli/oc/1984/580_580_580); [FF **1982** III 161](https://fedlex.data.admin.ch/eli/fga/1982/3_201_177_161)).
 
 ###### b. Riduzione
 
@@ -4302,8 +4302,8 @@ Il datore di lavoro può trattare dati concernenti il lavoratore soltanto in qua
 [^art_329b-2]: Nuovo testo giusta l’art. 13 della L del 6 ott. 1989 sulle attività giovanili, in vigore dal 1° gen. 1991 ([RU **1990** 2007](https://fedlex.data.admin.ch/eli/oc/1990/2007_2007_2007); [FF **1988** I 641](https://fedlex.data.admin.ch/eli/fga/1988/1_825_777_641)).
 [^art_329b-3]: Nuovo testo giusta l’all. n. 1 della LF del 17 mar. 2023 (Indennità giornaliere per il genitore superstite), in vigore dal 1° gen. 2024 ([RU **2023** 680](https://fedlex.data.admin.ch/eli/oc/2023/680); [FF **2022** 2515](https://fedlex.data.admin.ch/eli/fga/2022/2515), [2742](https://fedlex.data.admin.ch/eli/fga/2022/2742)).
 [^art_329b-4]: Introdotta dall’all. n. 1 della LF del 1° ott. 2021, in vigore dal 1° gen. 2023 ([RU **2022** 468](https://fedlex.data.admin.ch/eli/oc/2022/468); [FF **2019** 5841](https://fedlex.data.admin.ch/eli/fga/2019/2553), [6005](https://fedlex.data.admin.ch/eli/fga/2019/2640)).
-[^art_329b-5]: Nuovo testo giusta il n. II 1 della LF del 20 dic. 2019 concernente il miglioramento della conciliabilità tra attività lucrativa e assistenza ai familiari, in vigore dal 1° lug. 2021 ([RU **2020** 4525](https://fedlex.data.admin.ch/eli/oc/2020/799); [FF **2019** 3381](https://fedlex.data.admin.ch/eli/fga/2019/1504)).
-[^art_329b-6]: Introdotto dal n. I della LF del 16 dic. 1983, in vigore dal 1° lug. 1984 ([RU **1984** 580](https://fedlex.data.admin.ch/eli/oc/1984/580_580_580); [FF **1982** III 161](https://fedlex.data.admin.ch/eli/fga/1982/3_201_177_161)).
+[^art_329b-5]: Nuovo testo giusta la cifra II n. 1 della LF del 20 dic. 2019 concernente il miglioramento della conciliabilità tra attività lucrativa e assistenza ai familiari, in vigore dal 1° lug. 2021 ([RU **2020** 4525](https://fedlex.data.admin.ch/eli/oc/2020/799); [FF **2019** 3381](https://fedlex.data.admin.ch/eli/fga/2019/1504)).
+[^art_329b-6]: Introdotto dalla cifra I della LF del 16 dic. 1983, in vigore dal 1° lug. 1984 ([RU **1984** 580](https://fedlex.data.admin.ch/eli/oc/1984/580_580_580); [FF **1982** III 161](https://fedlex.data.admin.ch/eli/fga/1982/3_201_177_161)).
 
 ###### c. Continuità e data
 
@@ -4313,7 +4313,7 @@ Il datore di lavoro può trattare dati concernenti il lavoratore soltanto in qua
 
 <sup>2</sup> Il datore di lavoro stabilisce la data delle vacanze considerando i desideri del lavoratore, per quanto sono compatibili con gli interessi dell’azienda e dell’economia domestica.
 
-[^art_329c-1]: Nuovo testo giusta il n. I della LF del 16 dic. 1983, in vigore dal 1° lug. 1984 ([RU **1984** 580](https://fedlex.data.admin.ch/eli/oc/1984/580_580_580); [FF **1982** III 161](https://fedlex.data.admin.ch/eli/fga/1982/3_201_177_161)).
+[^art_329c-1]: Nuovo testo giusta la cifra I della LF del 16 dic. 1983, in vigore dal 1° lug. 1984 ([RU **1984** 580](https://fedlex.data.admin.ch/eli/oc/1984/580_580_580); [FF **1982** III 161](https://fedlex.data.admin.ch/eli/fga/1982/3_201_177_161)).
 
 ###### d. Salario
 
@@ -4351,7 +4351,7 @@ Il datore di lavoro può trattare dati concernenti il lavoratore soltanto in qua
 <sup>3</sup> In caso di decesso dell’altro genitore nei sei mesi successivi alla nascita del figlio, la lavoratrice ha diritto a due settimane di congedo supplementare; tale congedo può essere preso in settimane o in giorni entro un termine quadro di sei mesi a decorrere dal giorno successivo al decesso.[^art_329f-3]
 
 [^art_329f-1]: Introdotto dall’all. n. 1 della LF del 3 ott. 2003, in vigore dal 1° lug. 2005 ([RU **2005** 1429](https://fedlex.data.admin.ch/eli/oc/2005/217); [FF **2002** 6713](https://fedlex.data.admin.ch/eli/fga/2002/1197), [**2003** 1014](https://fedlex.data.admin.ch/eli/fga/2003/169)[2529](https://fedlex.data.admin.ch/eli/fga/2003/381)).
-[^art_329f-2]: Introdotto dal n. II della LF del 18 dic. 2020, in vigore dal 1° lug. 2021 ([RU **2021** 288](https://fedlex.data.admin.ch/eli/oc/2021/288); [FF **2019** 137](https://fedlex.data.admin.ch/eli/fga/2019/9)).
+[^art_329f-2]: Introdotto dalla cifra II della LF del 18 dic. 2020, in vigore dal 1° lug. 2021 ([RU **2021** 288](https://fedlex.data.admin.ch/eli/oc/2021/288); [FF **2019** 137](https://fedlex.data.admin.ch/eli/fga/2019/9)).
 [^art_329f-3]: Introdotto dall’all. n. 1 della LF del 17 mar. 2023 (Indennità giornaliere per il genitore superstite), in vigore dal 1° gen. 2024 ([RU **2023** 680](https://fedlex.data.admin.ch/eli/oc/2023/680); [FF **2022** 2515](https://fedlex.data.admin.ch/eli/fga/2022/2515), [2742](https://fedlex.data.admin.ch/eli/fga/2022/2742)).
 
 ###### 5. Congedo per l’altro genitore
@@ -4369,7 +4369,7 @@ Il datore di lavoro può trattare dati concernenti il lavoratore soltanto in qua
 
 <sup>3</sup> Il congedo può essere preso in settimane o in giorni.
 
-[^art_329g-1]: Introdotto dal n. II 1 della LF del 20 dic. 2019 concernente il miglioramento della conciliabilità tra attività lucrativa e assistenza ai familiari ([RU **2020** 4525](https://fedlex.data.admin.ch/eli/oc/2020/799); [FF **2019** 3381](https://fedlex.data.admin.ch/eli/fga/2019/1504)). Nuovo testo giusta l’all. n. 1 della LF del 17 mar. 2023 (Indennità giornaliere per il genitore superstite), in vigore dal 1° gen. 2024 ([RU **2023** 680](https://fedlex.data.admin.ch/eli/oc/2023/680); [FF **2022** 2515](https://fedlex.data.admin.ch/eli/fga/2022/2515), [2742](https://fedlex.data.admin.ch/eli/fga/2022/2742)).
+[^art_329g-1]: Introdotto dalla cifra II n. 1 della LF del 20 dic. 2019 concernente il miglioramento della conciliabilità tra attività lucrativa e assistenza ai familiari ([RU **2020** 4525](https://fedlex.data.admin.ch/eli/oc/2020/799); [FF **2019** 3381](https://fedlex.data.admin.ch/eli/fga/2019/1504)). Nuovo testo giusta l’all. n. 1 della LF del 17 mar. 2023 (Indennità giornaliere per il genitore superstite), in vigore dal 1° gen. 2024 ([RU **2023** 680](https://fedlex.data.admin.ch/eli/oc/2023/680); [FF **2022** 2515](https://fedlex.data.admin.ch/eli/fga/2022/2515), [2742](https://fedlex.data.admin.ch/eli/fga/2022/2742)).
 
 ###### b. In caso di morte della madre
 
@@ -4389,7 +4389,7 @@ Il datore di lavoro può trattare dati concernenti il lavoratore soltanto in qua
 
 Il lavoratore ha diritto a un congedo pagato per il tempo necessario all’assistenza a un familiare o al partner con problemi di salute; il congedo ammonta tuttavia al massimo a tre giorni per evento e dieci giorni all’anno.
 
-[^art_329h-1]: Introdotto dal n. II 1 della LF del 20 dic. 2019 concernente il miglioramento della conciliabilità tra attività lucrativa e assistenza ai familiari, in vigore dal 1° gen. 2021 ([RU **2020** 4525](https://fedlex.data.admin.ch/eli/oc/2020/799); [FF **2019** 3381](https://fedlex.data.admin.ch/eli/fga/2019/1504)).
+[^art_329h-1]: Introdotto dalla cifra II n. 1 della LF del 20 dic. 2019 concernente il miglioramento della conciliabilità tra attività lucrativa e assistenza ai familiari, in vigore dal 1° gen. 2021 ([RU **2020** 4525](https://fedlex.data.admin.ch/eli/oc/2020/799); [FF **2019** 3381](https://fedlex.data.admin.ch/eli/fga/2019/1504)).
 
 ###### 7. Congedo di assistenza a un figlio con gravi problemi di salute dovuti a malattia o infortunio
 
@@ -4405,8 +4405,8 @@ Il lavoratore ha diritto a un congedo pagato per il tempo necessario all’assis
 
 <sup>5</sup> Il datore di lavoro deve essere informato senza indugio delle modalità di fruizione del congedo e di eventuali modifiche.
 
-[^art_329i-1]: Introdotto dal n. II 1 della LF del 20 dic. 2019 concernente il miglioramento della conciliabilità tra attività lucrativa e assistenza ai familiari, in vigore dal 1° lug. 2021 ([RU **2020** 4525](https://fedlex.data.admin.ch/eli/oc/2020/799); [FF **2019** 3381](https://fedlex.data.admin.ch/eli/fga/2019/1504)).
-[^art_329i-2]: [RS **834.1**](https://fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050)
+[^art_329i-1]: Introdotto dalla cifra II n. 1 della LF del 20 dic. 2019 concernente il miglioramento della conciliabilità tra attività lucrativa e assistenza ai familiari, in vigore dal 1° lug. 2021 ([RU **2020** 4525](https://fedlex.data.admin.ch/eli/oc/2020/799); [FF **2019** 3381](https://fedlex.data.admin.ch/eli/fga/2019/1504)).
+[^art_329i-2]: [RS **834.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/10262)
 
 ###### 8. Congedo di adozione
 
@@ -4421,7 +4421,7 @@ Il lavoratore ha diritto a un congedo pagato per il tempo necessario all’assis
 <sup>4</sup> Può essere preso in settimane o in giorni.
 
 [^art_329j-1]: Introdotta dall’all. n. 1 della LF del 1° ott. 2021, in vigore dal 1° gen. 2023 ([RU **2022** 468](https://fedlex.data.admin.ch/eli/oc/2022/468); [FF **2019** 5841](https://fedlex.data.admin.ch/eli/fga/2019/2553), [6005](https://fedlex.data.admin.ch/eli/fga/2019/2640)).
-[^art_329j-2]: [RS **834.1**](https://fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050)
+[^art_329j-2]: [RS **834.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/10262)
 
 ###### IX. Altri obblighi
 
@@ -4478,7 +4478,7 @@ Il lavoratore ha diritto a un congedo pagato per il tempo necessario all’assis
 <sup>5</sup> Su richiesta, il datore di lavoro deve fornire all’Ufficio centrale del 2° pilastro i dati di cui dispone adatti a reperire gli aventi diritto di averi dimenticati o gli istituti che gestiscono simili averi.[^art_331-2]
 
 [^art_331-1]: Nuovo testo giusta l’all. n. 2 della LF del 3 ott. 2003 (1**<sup>a</sup>** revisione della LPP), in vigore dal 1° gen. 2005 ([RU **2004** 1677](https://fedlex.data.admin.ch/eli/oc/2004/207); [FF **2000** 2416](https://fedlex.data.admin.ch/eli/fga/2000/556)).
-[^art_331-2]: Introdotto giusta il n. II 2 della LF del 18 dic. 1998, in vigore dal 1° mag. 1999 ([RU **1999** 1384](https://fedlex.data.admin.ch/eli/oc/1999/199); FF **1998** V 4409)
+[^art_331-2]: Introdotto giusta la cifra II n. 2 della LF del 18 dic. 1998, in vigore dal 1° mag. 1999 ([RU **1999** 1384](https://fedlex.data.admin.ch/eli/oc/1999/199); FF **1998** V 4409)
 
 ###### II. Inizio e fine della previdenza
 
@@ -4531,10 +4531,10 @@ Gli istituti di previdenza possono applicare riserve per motivi di salute per qu
 - a. gli scopi per i quali la costituzione in pegno è ammessa e il concetto di «proprietà di un’abitazione ad uso proprio»;
 - b. le condizioni da soddisfare per costituire in pegno quote di partecipazione a una cooperativa di costruzione di abitazioni o forme analoghe di partecipazione.
 
-[^art_331d-1]: Introdotto dal n. II della LF del 17 dic. 1993 sulla promozione della proprietà d’abitazioni mediante i fondi della previdenza professionale, in vigore dal 1° gen. 1995(RU **1994** 3272; [FF **1992** VI 209](https://fedlex.data.admin.ch/eli/fga/1992/6_237_229_209)).
+[^art_331d-1]: Introdotto dalla cifra II della LF del 17 dic. 1993 sulla promozione della proprietà d’abitazioni mediante i fondi della previdenza professionale, in vigore dal 1° gen. 1995(RU **1994** 3272; [FF **1992** VI 209](https://fedlex.data.admin.ch/eli/fga/1992/6_237_229_209)).
 [^art_331d-2]: Nuovo testo del per. giusta l’all. n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 ([RU **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [FF **2013** 4151](https://fedlex.data.admin.ch/eli/fga/2013/942)).
 [^art_331d-3]: Nuovo testo giusta l’all. n. 11 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 ([RU **2005** 5685](https://fedlex.data.admin.ch/eli/oc/2005/782); [FF **2003** 1165](https://fedlex.data.admin.ch/eli/fga/2003/194)).
-[^art_331d-4]: [RS **831.40**](https://fedlex.data.admin.ch/eli/cc/1983/797_797_797)
+[^art_331d-4]: [RS **831.40**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/10094)
 [^art_331d-5]: Nuovo testo giusta l’all. n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 ([RU **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [FF **2013** 4151](https://fedlex.data.admin.ch/eli/fga/2013/942)).
 
 ###### 2. Prelievo anticipato
@@ -4557,13 +4557,13 @@ Gli istituti di previdenza possono applicare riserve per motivi di salute per qu
 
 <sup>8</sup> Sono inoltre applicabili gli articoli 30*d*, 30*e*, 30*g* e 83*a* della legge federale del 25 giugno 1982[^art_331e-7] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità.[^art_331e-8]
 
-[^art_331e-1]: Introdotto dal n. II della LF del 17 dic. 1993 sulla promozione della proprietà d’abitazioni mediante i fondi della previdenza professionale, in vigore dal 1° gen. 1995 (RU **1994** 3272 2378; [FF **1992** VI 209](https://fedlex.data.admin.ch/eli/fga/1992/6_237_229_209)).
+[^art_331e-1]: Introdotto dalla cifra II della LF del 17 dic. 1993 sulla promozione della proprietà d’abitazioni mediante i fondi della previdenza professionale, in vigore dal 1° gen. 1995 (RU **1994** 3272 2378; [FF **1992** VI 209](https://fedlex.data.admin.ch/eli/fga/1992/6_237_229_209)).
 [^art_331e-2]: Nuovo testo giusta l’all. n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 ([RU **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [FF **2013** 4151](https://fedlex.data.admin.ch/eli/fga/2013/942)).
-[^art_331e-3]: [RS **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
-[^art_331e-4]: [RS **272**](https://fedlex.data.admin.ch/eli/cc/2010/262)
-[^art_331e-5]: [RS **831.42**](https://fedlex.data.admin.ch/eli/cc/1994/2386_2386_2386)
+[^art_331e-3]: [RS **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
+[^art_331e-4]: [RS **272**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6136)
+[^art_331e-5]: [RS **831.42**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/10100)
 [^art_331e-6]: Nuovo testo giusta l’all. n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 ([RU **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [FF **2013** 4151](https://fedlex.data.admin.ch/eli/fga/2013/942)).
-[^art_331e-7]: [RS **831.40**](https://fedlex.data.admin.ch/eli/cc/1983/797_797_797)
+[^art_331e-7]: [RS **831.40**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/10094)
 [^art_331e-8]: Nuovo testo giusta l’all. n. 1 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 ([RU **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [FF **2013** 4151](https://fedlex.data.admin.ch/eli/fga/2013/942)).
 
 ###### 3. Restrizioni in caso di copertura insufficiente dell’istituto di previdenza
@@ -4588,11 +4588,11 @@ Gli istituti di previdenza possono applicare riserve per motivi di salute per qu
 
 <sup>4</sup> Se l’invenzione o il design non sono lasciati al lavoratore, il datore di lavoro deve pagargli uno speciale equo compenso, determinato tenendo conto di tutte le circostanze, segnatamente il valore economico dell’invenzione rispettivamente del design, la cooperazione del datore di lavoro e dei suoi ausiliari, l’impiego degli impianti aziendali e le spese sopportate dal lavoratore nonché la sua situazione nell’azienda.
 
-[^art_332-1]: Nuovo testo giusta l’all. n. II 1 della L del 5 ott. 2001 sul design, in vigore dal 1° lug. 2002 ([RU **2002** 1456](https://fedlex.data.admin.ch/eli/oc/2002/226); [FF **2000** 2432](https://fedlex.data.admin.ch/eli/fga/2000/557)).
+[^art_332-1]: Nuovo testo giusta l’all. cifra II n. 1 della L del 5 ott. 2001 sul design, in vigore dal 1° lug. 2002 ([RU **2002** 1456](https://fedlex.data.admin.ch/eli/oc/2002/226); [FF **2000** 2432](https://fedlex.data.admin.ch/eli/fga/2000/557)).
 
 ###### Art. 332*a*[^art_332a-1]
 
-[^art_332a-1]: Abrogato dall’all. n. II 1 della L del 5 ott. 2001 sul design, con effetto dal 1° lug. 2002 ([RU **2002** 1456](https://fedlex.data.admin.ch/eli/oc/2002/226); [FF **2000** 2432](https://fedlex.data.admin.ch/eli/fga/2000/557)).
+[^art_332a-1]: Abrogato dall’all. cifra II n. 1 della L del 5 ott. 2001 sul design, con effetto dal 1° lug. 2002 ([RU **2002** 1456](https://fedlex.data.admin.ch/eli/oc/2002/226); [FF **2000** 2432](https://fedlex.data.admin.ch/eli/fga/2000/557)).
 
 ##### F. Trasferimento del rapporto di lavoro
 
@@ -4610,8 +4610,8 @@ Gli istituti di previdenza possono applicare riserve per motivi di salute per qu
 
 <sup>4</sup> Per altro, il datore di lavoro non può trasferire a un terzo i diritti derivanti dal rapporto di lavoro, in quanto il contrario non risulti da un accordo o dalle circostanze.
 
-[^art_333-1]: Nuovo testo giusta il n. I della LF del 17 dic. 1993, in vigore dal 1° mag. 1994 (RU **1993** 804; [FF **1993** I 609](https://fedlex.data.admin.ch/eli/fga/1993/1_805_757_609)).
-[^art_333-2]: Introdotto dal n. I della LF del 17 dic. 1993, in vigore dal 1° mag. 1994 (RU **1993** 804; [FF **1993** I 609](https://fedlex.data.admin.ch/eli/fga/1993/1_805_757_609)).
+[^art_333-1]: Nuovo testo giusta la cifra I della LF del 17 dic. 1993, in vigore dal 1° mag. 1994 (RU **1993** 804; [FF **1993** I 609](https://fedlex.data.admin.ch/eli/fga/1993/1_805_757_609)).
+[^art_333-2]: Introdotto dalla cifra I della LF del 17 dic. 1993, in vigore dal 1° mag. 1994 (RU **1993** 804; [FF **1993** I 609](https://fedlex.data.admin.ch/eli/fga/1993/1_805_757_609)).
 
 ###### 2. Consultazione dei rappresentanti dei lavoratori
 
@@ -4624,7 +4624,7 @@ Gli istituti di previdenza possono applicare riserve per motivi di salute per qu
 
 <sup>2</sup> Se, in seguito al trasferimento, sono previste misure che concernono i lavoratori, la rappresentanza di quest’ultimi o, in mancanza, i lavoratori medesimi devono essere consultati tempestivamente prima che tali misure siano decise.
 
-[^art_333a-1]: Introdotto dal n. I della LF del 17 dic. 1993, in vigore dal 1° mag. 1994 (RU **1993** 804; [FF **1993** I 609](https://fedlex.data.admin.ch/eli/fga/1993/1_805_757_609)).
+[^art_333a-1]: Introdotto dalla cifra I della LF del 17 dic. 1993, in vigore dal 1° mag. 1994 (RU **1993** 804; [FF **1993** I 609](https://fedlex.data.admin.ch/eli/fga/1993/1_805_757_609)).
 
 ###### 3. Trasferimento dell’azienda in caso di insolvenza
 
@@ -4646,7 +4646,7 @@ Se l’azienda o una parte di essa è trasferita a un terzo nel corso di una mor
 
 <sup>3</sup> Se stipulato per più di dieci anni, può, dopo dieci anni, essere disdetto in ogni tempo da ciascuna delle parti per la fine di un mese, con preavviso di sei mesi.
 
-[^art_334-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1988, in vigore dal 1° gen. 1989 ([RU **1988** 1472](https://fedlex.data.admin.ch/eli/oc/1988/1472_1472_1472); [FF **1984** II 494](https://fedlex.data.admin.ch/eli/fga/1984/2_551_574_494)).
+[^art_334-1]: Nuovo testo giusta la cifra I della LF del 18 mar. 1988, in vigore dal 1° gen. 1989 ([RU **1988** 1472](https://fedlex.data.admin.ch/eli/oc/1988/1472_1472_1472); [FF **1984** II 494](https://fedlex.data.admin.ch/eli/fga/1984/2_551_574_494)).
 
 ###### II. Rapporto di lavoro di durata indeterminata
 
@@ -4658,7 +4658,7 @@ Se l’azienda o una parte di essa è trasferita a un terzo nel corso di una mor
 
 <sup>2</sup> La parte che dà la disdetta deve, a richiesta dell’altra, motivarla per scritto.
 
-[^art_335-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1988, in vigore dal 1° gen. 1989 ([RU **1988** 1472](https://fedlex.data.admin.ch/eli/oc/1988/1472_1472_1472); [FF **1984** II 494](https://fedlex.data.admin.ch/eli/fga/1984/2_551_574_494)).
+[^art_335-1]: Nuovo testo giusta la cifra I della LF del 18 mar. 1988, in vigore dal 1° gen. 1989 ([RU **1988** 1472](https://fedlex.data.admin.ch/eli/oc/1988/1472_1472_1472); [FF **1984** II 494](https://fedlex.data.admin.ch/eli/fga/1984/2_551_574_494)).
 
 ###### 2. Termini di disdetta
 
@@ -4670,7 +4670,7 @@ Se l’azienda o una parte di essa è trasferita a un terzo nel corso di una mor
 
 <sup>2</sup> Tuttavia, se il datore di lavoro ha disdetto il rapporto di lavoro o ha manifestato l’intenzione di disdirlo per motivi economici, termini di disdetta più brevi possono essere stipulati a favore del lavoratore per accordo, contratto normale o contratto collettivo.
 
-[^art_335a-1]: Introdotto dal n. I della LF del 18 mar. 1988, in vigore dal 1° gen. 1989 ([RU **1988** 1472](https://fedlex.data.admin.ch/eli/oc/1988/1472_1472_1472); [FF **1984** II 494](https://fedlex.data.admin.ch/eli/fga/1984/2_551_574_494)).
+[^art_335a-1]: Introdotto dalla cifra I della LF del 18 mar. 1988, in vigore dal 1° gen. 1989 ([RU **1988** 1472](https://fedlex.data.admin.ch/eli/oc/1988/1472_1472_1472); [FF **1984** II 494](https://fedlex.data.admin.ch/eli/fga/1984/2_551_574_494)).
 
 ###### b. durante il tempo di prova
 
@@ -4682,7 +4682,7 @@ Se l’azienda o una parte di essa è trasferita a un terzo nel corso di una mor
 
 <sup>3</sup> Il tempo di prova, se viene effettivamente ridotto in seguito a malattia, infortunio o adempimento di un obbligo legale non assunto volontariamente, è prolungato di un periodo equivalente.
 
-[^art_335b-1]: Introdotto dal n. I della LF del 18 mar. 1988, in vigore dal 1° gen. 1989 ([RU **1988** 1472](https://fedlex.data.admin.ch/eli/oc/1988/1472_1472_1472); [FF **1984** II 494](https://fedlex.data.admin.ch/eli/fga/1984/2_551_574_494)).
+[^art_335b-1]: Introdotto dalla cifra I della LF del 18 mar. 1988, in vigore dal 1° gen. 1989 ([RU **1988** 1472](https://fedlex.data.admin.ch/eli/oc/1988/1472_1472_1472); [FF **1984** II 494](https://fedlex.data.admin.ch/eli/fga/1984/2_551_574_494)).
 
 ###### c. dopo il tempo di prova
 
@@ -4694,7 +4694,7 @@ Se l’azienda o una parte di essa è trasferita a un terzo nel corso di una mor
 
 <sup>3</sup> Se il datore di lavoro disdice il rapporto di lavoro e il lavoratore o la lavoratrice ha diritto a un congedo per l’altro genitore ai sensi dell’articolo 329*g* prima della fine del rapporto stesso, il termine di disdetta è prolungato del numero di giorni di congedo non ancora presi.[^art_335c-2]
 
-[^art_335c-1]: Introdotto dal n. I della LF del 18 mar. 1988, in vigore dal 1° gen. 1989 ([RU **1988** 1472](https://fedlex.data.admin.ch/eli/oc/1988/1472_1472_1472); [FF **1984** II 494](https://fedlex.data.admin.ch/eli/fga/1984/2_551_574_494)).
+[^art_335c-1]: Introdotto dalla cifra I della LF del 18 mar. 1988, in vigore dal 1° gen. 1989 ([RU **1988** 1472](https://fedlex.data.admin.ch/eli/oc/1988/1472_1472_1472); [FF **1984** II 494](https://fedlex.data.admin.ch/eli/fga/1984/2_551_574_494)).
 [^art_335c-2]: Introdotto dall’all. n. 1 della LF del 27 set. 2019 ([RU **2020** 4689](https://fedlex.data.admin.ch/eli/oc/2020/844); [FF **2019** 2815](https://fedlex.data.admin.ch/eli/fga/2019/1215)[3191](https://fedlex.data.admin.ch/eli/fga/2019/1398)). Nuovo testo giusta l’all. n. 1 della LF del 17 mar. 2023 (Indennità giornaliere per il genitore superstite), in vigore dal 1° gen. 2024 ([RU **2023** 680](https://fedlex.data.admin.ch/eli/oc/2023/680); [FF **2022** 2515](https://fedlex.data.admin.ch/eli/fga/2022/2515), [2742](https://fedlex.data.admin.ch/eli/fga/2022/2742)).
 
 ###### IIbis. Licenziamento collettivo
@@ -4709,7 +4709,7 @@ Per licenziamento collettivo si intendono le disdette date in un’azienda dal d
 - 2. almeno pari al 10 per cento del numero dei lavoratori negli stabilimenti che occupano abitualmente almeno 100 e meno di 300 lavoratori;
 - 3. almeno pari a 30 negli stabilimenti che occupano abitualmente almeno 300 lavoratori.
 
-[^art_335d-1]: Introdotto dal n. I della LF del 17 dic. 1993, in vigore dal 1° mag. 1994 (RU **1993** 804; [FF **1993** I 609](https://fedlex.data.admin.ch/eli/fga/1993/1_805_757_609)).
+[^art_335d-1]: Introdotto dalla cifra I della LF del 17 dic. 1993, in vigore dal 1° mag. 1994 (RU **1993** 804; [FF **1993** I 609](https://fedlex.data.admin.ch/eli/fga/1993/1_805_757_609)).
 
 ###### 2. Campo d’applicazione
 
@@ -4719,7 +4719,7 @@ Per licenziamento collettivo si intendono le disdette date in un’azienda dal d
 
 <sup>2</sup> Esse non si applicano in caso di cessazione dell’attività dell’azienda a seguito di decisione giudiziaria nonché in caso di licenziamenti collettivi a seguito di un fallimento o di un concordato con abbandono dell’attivo.[^art_335e-2]
 
-[^art_335e-1]: Introdotto dal n. I della LF del 17 dic. 1993, in vigore dal 1° mag. 1994 (RU **1993** 804; [FF **1993** I 609](https://fedlex.data.admin.ch/eli/fga/1993/1_805_757_609)).
+[^art_335e-1]: Introdotto dalla cifra I della LF del 17 dic. 1993, in vigore dal 1° mag. 1994 (RU **1993** 804; [FF **1993** I 609](https://fedlex.data.admin.ch/eli/fga/1993/1_805_757_609)).
 [^art_335e-2]: Nuovo testo giusta l’all. della LF del 21 giu. 2013, in vigore dal 1° gen. 2014 ([RU **2013** 4111](https://fedlex.data.admin.ch/eli/oc/2013/757); [FF **2010** 5667](https://fedlex.data.admin.ch/eli/fga/2010/1144)).
 
 ###### 3. Consultazione dei lavoratori
@@ -4739,7 +4739,7 @@ Per licenziamento collettivo si intendono le disdette date in un’azienda dal d
 
 <sup>4</sup> Il datore di lavoro trasmette all’ufficio cantonale del lavoro copia della comunicazione prevista dal capoverso 3.
 
-[^art_335f-1]: Introdotto dal n. I della LF del 17 dic. 1993, in vigore dal 1° mag. 1994 (RU **1993** 804; [FF **1993** I 609](https://fedlex.data.admin.ch/eli/fga/1993/1_805_757_609)).
+[^art_335f-1]: Introdotto dalla cifra I della LF del 17 dic. 1993, in vigore dal 1° mag. 1994 (RU **1993** 804; [FF **1993** I 609](https://fedlex.data.admin.ch/eli/fga/1993/1_805_757_609)).
 
 ###### 4. Procedura
 
@@ -4753,7 +4753,7 @@ Per licenziamento collettivo si intendono le disdette date in un’azienda dal d
 
 <sup>4</sup> Se il rapporto di lavoro è stato disdetto nel quadro di un licenziamento collettivo, esso cessa 30 giorni dopo la notifica all’ufficio cantonale del lavoro del progetto di licenziamento collettivo, a meno che, secondo le disposizioni contrattuali o legali, la disdetta non abbia effetto a una data successiva.
 
-[^art_335g-1]: Introdotto dal n. I della LF del 17 dic. 1993, in vigore dal 1° mag. 1994 (RU **1993** 804; [FF **1993** I 609](https://fedlex.data.admin.ch/eli/fga/1993/1_805_757_609)).
+[^art_335g-1]: Introdotto dalla cifra I della LF del 17 dic. 1993, in vigore dal 1° mag. 1994 (RU **1993** 804; [FF **1993** I 609](https://fedlex.data.admin.ch/eli/fga/1993/1_805_757_609)).
 
 ###### 5. Piano sociale
 
@@ -4830,10 +4830,10 @@ Le disposizioni sul piano sociale (art. 335*h*–335*j*) non si applicano ai lic
 
 <sup>3</sup> Nei casi previsti dal capoverso 2 lettera b, la tutela dei rappresentanti dei lavoratori il cui mandato sia cessato in seguito al trasferimento del rapporto di lavoro (art. 333) continua fino al momento in cui il mandato sarebbe cessato se non fosse sopravvenuto il trasferimento del rapporto di lavoro.[^art_336-4]
 
-[^art_336-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1988, in vigore dal 1° gen. 1989 ([RU **1988** 1472](https://fedlex.data.admin.ch/eli/oc/1988/1472_1472_1472); [FF **1984** II 494](https://fedlex.data.admin.ch/eli/fga/1984/2_551_574_494)).
+[^art_336-1]: Nuovo testo giusta la cifra I della LF del 18 mar. 1988, in vigore dal 1° gen. 1989 ([RU **1988** 1472](https://fedlex.data.admin.ch/eli/oc/1988/1472_1472_1472); [FF **1984** II 494](https://fedlex.data.admin.ch/eli/fga/1984/2_551_574_494)).
 [^art_336-2]: Nuovo testo giusta l’all. n. 3 della LF del 6 ott. 1995 sul servizio civile sostitutivo, in vigore dal 1° ott. 1996 ([RU **1996** 1445](https://fedlex.data.admin.ch/eli/oc/1996/1445_1445_1445); [FF **1994** III 1445](https://fedlex.data.admin.ch/eli/fga/1994/3_1609_1579_1445)).
-[^art_336-3]: Introdotto dal n. I della LF del 17 dic. 1993, in vigore dal 1° mag. 1994 (RU **1993** 804; [FF **1993** I 609](https://fedlex.data.admin.ch/eli/fga/1993/1_805_757_609)).
-[^art_336-4]: Introdotto dal n. I della LF del 17 dic. 1993, in vigore dal 1° mag. 1994 (RU **1993** 804; [FF **1993** I 609](https://fedlex.data.admin.ch/eli/fga/1993/1_805_757_609)).
+[^art_336-3]: Introdotto dalla cifra I della LF del 17 dic. 1993, in vigore dal 1° mag. 1994 (RU **1993** 804; [FF **1993** I 609](https://fedlex.data.admin.ch/eli/fga/1993/1_805_757_609)).
+[^art_336-4]: Introdotto dalla cifra I della LF del 17 dic. 1993, in vigore dal 1° mag. 1994 (RU **1993** 804; [FF **1993** I 609](https://fedlex.data.admin.ch/eli/fga/1993/1_805_757_609)).
 
 ###### b. Sanzione
 
@@ -4845,8 +4845,8 @@ Le disposizioni sul piano sociale (art. 335*h*–335*j*) non si applicano ai lic
 
 <sup>3</sup> Se la disdetta è abusiva perché data nel quadro di un licenziamento collettivo (art. 336 cpv. 2 lett. c), l’indennità non può superare l’equivalente di due mesi di salario del lavoratore.[^art_336a-2]
 
-[^art_336a-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1988, in vigore dal 1° gen. 1989 ([RU **1988** 1472](https://fedlex.data.admin.ch/eli/oc/1988/1472_1472_1472); [FF **1984** II 494](https://fedlex.data.admin.ch/eli/fga/1984/2_551_574_494)).
-[^art_336a-2]: Introdotto dal n. I della LF del 17 dic. 1993, in vigore dal 1° mag. 1994 (RU **1993** 804; [FF **1993** I 609](https://fedlex.data.admin.ch/eli/fga/1993/1_805_757_609)).
+[^art_336a-1]: Nuovo testo giusta la cifra I della LF del 18 mar. 1988, in vigore dal 1° gen. 1989 ([RU **1988** 1472](https://fedlex.data.admin.ch/eli/oc/1988/1472_1472_1472); [FF **1984** II 494](https://fedlex.data.admin.ch/eli/fga/1984/2_551_574_494)).
+[^art_336a-2]: Introdotto dalla cifra I della LF del 17 dic. 1993, in vigore dal 1° mag. 1994 (RU **1993** 804; [FF **1993** I 609](https://fedlex.data.admin.ch/eli/fga/1993/1_805_757_609)).
 
 ###### c. Procedura
 
@@ -4856,7 +4856,7 @@ Le disposizioni sul piano sociale (art. 335*h*–335*j*) non si applicano ai lic
 
 <sup>2</sup> Se l’opposizione è fatta validamente e le parti non si accordano per la continuazione del rapporto di lavoro, il destinatario della disdetta può far valere il diritto all’indennità. Il diritto decade se non è fatto valere mediante azione entro 180 giorni dalla cessazione del rapporto di lavoro.
 
-[^art_336b-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1988, in vigore dal 1° gen. 1989 ([RU **1988** 1472](https://fedlex.data.admin.ch/eli/oc/1988/1472_1472_1472); [FF **1984** II 494](https://fedlex.data.admin.ch/eli/fga/1984/2_551_574_494)).
+[^art_336b-1]: Nuovo testo giusta la cifra I della LF del 18 mar. 1988, in vigore dal 1° gen. 1989 ([RU **1988** 1472](https://fedlex.data.admin.ch/eli/oc/1988/1472_1472_1472); [FF **1984** II 494](https://fedlex.data.admin.ch/eli/fga/1984/2_551_574_494)).
 
 ###### 2. Disdetta in tempo inopportuno
 
@@ -4879,12 +4879,12 @@ Le disposizioni sul piano sociale (art. 335*h*–335*j*) non si applicano ai lic
 
 <sup>3</sup> Se per la cessazione di un rapporto di lavoro vale un giorno fisso, come la fine di un mese o di una settimana lavorativa, che non coincide con la scadenza del termine prorogato di disdetta, questo è protratto sino al giorno fisso immediatamente successivo.
 
-[^art_336c-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1988, in vigore dal 1° gen. 1989 ([RU **1988** 1472](https://fedlex.data.admin.ch/eli/oc/1988/1472_1472_1472); [FF **1984** II 494](https://fedlex.data.admin.ch/eli/fga/1984/2_551_574_494)).
+[^art_336c-1]: Nuovo testo giusta la cifra I della LF del 18 mar. 1988, in vigore dal 1° gen. 1989 ([RU **1988** 1472](https://fedlex.data.admin.ch/eli/oc/1988/1472_1472_1472); [FF **1984** II 494](https://fedlex.data.admin.ch/eli/fga/1984/2_551_574_494)).
 [^art_336c-2]: Nuovo testo giusta l’all. n. 3 della LF del 6 ott. 1995 sul servizio civile sostitutivo, in vigore dal 1° ott. 1996 ([RU **1996** 1445](https://fedlex.data.admin.ch/eli/oc/1996/1445_1445_1445); [FF **1994** III 1445](https://fedlex.data.admin.ch/eli/fga/1994/3_1609_1579_1445)).
 [^art_336c-3]: Rettificato dalla Commissione di redazione dell’AF (art. 33 LRC – [RU **1974** 1051](https://fedlex.data.admin.ch/eli/oc/1974/1051_1051_1051)).
-[^art_336c-4]: Introdotta dal n. II della LF del 18 dic. 2020, in vigore dal 1° lug. 2021 ([RU **2021** 288](https://fedlex.data.admin.ch/eli/oc/2021/288); [FF **2019** 137](https://fedlex.data.admin.ch/eli/fga/2019/9)).
+[^art_336c-4]: Introdotta dalla cifra II della LF del 18 dic. 2020, in vigore dal 1° lug. 2021 ([RU **2021** 288](https://fedlex.data.admin.ch/eli/oc/2021/288); [FF **2019** 137](https://fedlex.data.admin.ch/eli/fga/2019/9)).
 [^art_336c-5]: Introdotta dall’all. n. 1 della LF del 17 mar. 2023 (Indennità giornaliere per il genitore superstite), in vigore dal 1° gen. 2024 ([RU **2023** 680](https://fedlex.data.admin.ch/eli/oc/2023/680); [FF **2022** 2515](https://fedlex.data.admin.ch/eli/fga/2022/2515), [2742](https://fedlex.data.admin.ch/eli/fga/2022/2742)).
-[^art_336c-6]: Originaria lett. c<sup>bis </sup>e c<sup>ter</sup>. Introdotta dal n. II 1 della LF del 20 dic. 2019 concernente il miglioramento della conciliabilità tra attività lucrativa e assistenza ai familiari, in vigore dal 1° lug. 2021 ([RU **2020** 4525](https://fedlex.data.admin.ch/eli/oc/2020/799); [FF **2019** 3381](https://fedlex.data.admin.ch/eli/fga/2019/1504)).
+[^art_336c-6]: Originaria lett. c<sup>bis </sup>e c<sup>ter</sup>. Introdotta dalla cifra II n. 1 della LF del 20 dic. 2019 concernente il miglioramento della conciliabilità tra attività lucrativa e assistenza ai familiari, in vigore dal 1° lug. 2021 ([RU **2020** 4525](https://fedlex.data.admin.ch/eli/oc/2020/799); [FF **2019** 3381](https://fedlex.data.admin.ch/eli/fga/2019/1504)).
 [^art_336c-7]: Introdotta dall’all. n. 1 della LF del 17 mar. 2023 (Indennità giornaliere per il genitore superstite), in vigore dal 1° gen. 2024 ([RU **2023** 680](https://fedlex.data.admin.ch/eli/oc/2023/680); [FF **2022** 2515](https://fedlex.data.admin.ch/eli/fga/2022/2515), [2742](https://fedlex.data.admin.ch/eli/fga/2022/2742)).
 
 ###### b. da parte del lavoratore
@@ -4895,7 +4895,7 @@ Le disposizioni sul piano sociale (art. 335*h*–335*j*) non si applicano ai lic
 
 <sup>2</sup> L’articolo 336*c* capoversi 2 e 3 è applicabile per analogia.
 
-[^art_336d-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1988, in vigore dal 1° gen. 1989 ([RU **1988** 1472](https://fedlex.data.admin.ch/eli/oc/1988/1472_1472_1472)[FF **1984** II 494](https://fedlex.data.admin.ch/eli/fga/1984/2_551_574_494)).
+[^art_336d-1]: Nuovo testo giusta la cifra I della LF del 18 mar. 1988, in vigore dal 1° gen. 1989 ([RU **1988** 1472](https://fedlex.data.admin.ch/eli/oc/1988/1472_1472_1472)[FF **1984** II 494](https://fedlex.data.admin.ch/eli/fga/1984/2_551_574_494)).
 
 ###### IV. Risoluzione immediata
 
@@ -4911,7 +4911,7 @@ Le disposizioni sul piano sociale (art. 335*h*–335*j*) non si applicano ai lic
 
 <sup>3</sup> Sull’esistenza di tali cause, il giudice decide secondo il suo libero apprezzamento, ma in nessun caso può riconoscere come causa grave il fatto che il lavoratore sia stato impedito senza sua colpa di lavorare.
 
-[^art_337-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1988, in vigore dal 1° gen. 1989 ([RU **1988** 1472](https://fedlex.data.admin.ch/eli/oc/1988/1472_1472_1472); [FF **1984** II 494](https://fedlex.data.admin.ch/eli/fga/1984/2_551_574_494)).
+[^art_337-1]: Nuovo testo giusta la cifra I della LF del 18 mar. 1988, in vigore dal 1° gen. 1989 ([RU **1988** 1472](https://fedlex.data.admin.ch/eli/oc/1988/1472_1472_1472); [FF **1984** II 494](https://fedlex.data.admin.ch/eli/fga/1984/2_551_574_494)).
 
 ###### b. per insolvenza del datore di lavoro
 
@@ -4939,7 +4939,7 @@ In caso d’insolvenza del datore di lavoro, il lavoratore può recedere immedia
 
 <sup>3</sup> Il giudice può obbligare il datore di lavoro a versare al lavoratore un’indennità ch’egli stabilisce secondo il suo libero apprezzamento, tenuto conto di tutte le circostanze; l’indennità non può però superare l’equivalente di sei mesi di salario del lavoratore.
 
-[^art_337c-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1988, in vigore dal 1° gen. 1989 ([RU **1988** 1472](https://fedlex.data.admin.ch/eli/oc/1988/1472_1472_1472); [FF **1984** II 494](https://fedlex.data.admin.ch/eli/fga/1984/2_551_574_494)).
+[^art_337c-1]: Nuovo testo giusta la cifra I della LF del 18 mar. 1988, in vigore dal 1° gen. 1989 ([RU **1988** 1472](https://fedlex.data.admin.ch/eli/oc/1988/1472_1472_1472); [FF **1984** II 494](https://fedlex.data.admin.ch/eli/fga/1984/2_551_574_494)).
 
 ###### c. del mancato inizio o dell’abbandono ingiustificati dell’impiego
 
@@ -4953,8 +4953,8 @@ In caso d’insolvenza del datore di lavoro, il lavoratore può recedere immedia
 
 <sup>4</sup> …[^art_337d-2]
 
-[^art_337d-1]: Nuovo testo giusta il n. I della LF del 18 mar. 1988, in vigore dal 1° gen. 1989 ([RU **1988** 1472](https://fedlex.data.admin.ch/eli/oc/1988/1472_1472_1472); [FF **1984** II 494](https://fedlex.data.admin.ch/eli/fga/1984/2_551_574_494)).
-[^art_337d-2]: Abrogato dal n. I della LF del 18 mar. 1988, con effetto dal 1° gen. 1989 ([RU **1988** 1472](https://fedlex.data.admin.ch/eli/oc/1988/1472_1472_1472); FF **1984** 494).
+[^art_337d-1]: Nuovo testo giusta la cifra I della LF del 18 mar. 1988, in vigore dal 1° gen. 1989 ([RU **1988** 1472](https://fedlex.data.admin.ch/eli/oc/1988/1472_1472_1472); [FF **1984** II 494](https://fedlex.data.admin.ch/eli/fga/1984/2_551_574_494)).
+[^art_337d-2]: Abrogato dalla cifra I della LF del 18 mar. 1988, con effetto dal 1° gen. 1989 ([RU **1988** 1472](https://fedlex.data.admin.ch/eli/oc/1988/1472_1472_1472); FF **1984** 494).
 
 ###### V. Morte del datore di lavoro o del lavoratore
 
@@ -5087,17 +5087,17 @@ In caso d’insolvenza del datore di lavoro, il lavoratore può recedere immedia
 
 <sup>2</sup> Se le prescrizioni federali o cantonali concernenti il lavoro e la formazione professionale impongono al datore di lavoro o al lavoratore un obbligo di diritto pubblico, l’altra parte ha una azione di diritto civile per ottenere l’adempimento, in quanto l’obbligo possa essere oggetto di un contratto individuale di lavoro.
 
-[^art_342-1]: Nuovo testo giusta il n. II 2 della LF del 18 dic. 1998, in vigore dal 1° mag. 1999 ([RU **1999** 1384](https://fedlex.data.admin.ch/eli/oc/1999/199); FF **1998** V 4409).
+[^art_342-1]: Nuovo testo giusta la cifra II n. 2 della LF del 18 dic. 1998, in vigore dal 1° mag. 1999 ([RU **1999** 1384](https://fedlex.data.admin.ch/eli/oc/1999/199); FF **1998** V 4409).
 
 ###### Art. 343[^art_343-1]
 
-[^art_343-1]: Abrogato dall’all. 1 n. II 5 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 ([RU **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6593](https://fedlex.data.admin.ch/eli/fga/2006/914)).
+[^art_343-1]: Abrogato dall’all. 1 cifra II n. 5 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 ([RU **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6593](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 
 #### Capo secondo: Dei contratti individuali speciali di lavoro
 
 ##### A.[^a_del_contratto_di_tirocinio-1] Del contratto di tirocinio
 
-[^a_del_contratto_di_tirocinio-1]: Nuovo testo giusta l’all. n. II 3 della LF del 13 dic. 2002 sulla formazione professionale, in vigore dal 1° gen. 2004 ([RU **2003** 4557](https://fedlex.data.admin.ch/eli/oc/2003/674); [FF **2000** 4957](https://fedlex.data.admin.ch/eli/fga/2000/1232)).
+[^a_del_contratto_di_tirocinio-1]: Nuovo testo giusta l’all. cifra II n. 3 della LF del 13 dic. 2002 sulla formazione professionale, in vigore dal 1° gen. 2004 ([RU **2003** 4557](https://fedlex.data.admin.ch/eli/oc/2003/674); [FF **2000** 4957](https://fedlex.data.admin.ch/eli/fga/2000/1232)).
 
 ###### I. Definizione e formazione
 
@@ -5226,7 +5226,7 @@ Mediante il contratto di tirocinio, il datore di lavoro si obbliga a formare ade
 
 <sup>3</sup> È riservato l’articolo 34 della legge federale del 2 aprile 1908[^art_348b-1] sul contratto d’assicurazione.
 
-[^art_348b-1]: [RS **221.229.1**](https://fedlex.data.admin.ch/eli/cc/24/719_735_717)
+[^art_348b-1]: [RS **221.229.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5912)
 
 ###### III. Obblighi speciali del datore di lavoro
 
@@ -5513,7 +5513,7 @@ Il diritto imperativo federale e cantonale prevale sul contratto collettivo; non
 <sup>3</sup> Qualora le disposizioni sul salario minimo di un contratto normale di lavoro secondo il capoverso 1 siano ripetutamente violate o vi sia motivo di credere che al termine della durata di validità del contratto normale di lavoro possano verificarsi nuovi abusi secondo il capoverso 1, l’autorità competente può prolungare a tempo determinato la durata di validità del contratto normale di lavoro su proposta della Commissione tripartita di cui all’articolo 360*b*.[^art_360a-2]
 
 [^art_360a-1]: Introdotto dall’all. n. 2 della LF dell’8 ott. 1999 sui lavoratori distaccati in Svizzera, in vigore dal 1° lug. 2004 ([RU **2003** 1370](https://fedlex.data.admin.ch/eli/oc/2003/231); [FF **1999** 5092](https://fedlex.data.admin.ch/eli/fga/1999/1_6128_5440_5092)).
-[^art_360a-2]: Introdotto dal n. II della LF del 30 set. 2016, in vigore dal 1° apr. 2017 ([RU **2017** 2077](https://fedlex.data.admin.ch/eli/oc/2017/184); [FF **2015** 4809](https://fedlex.data.admin.ch/eli/fga/2015/1362)).
+[^art_360a-2]: Introdotto dalla cifra II della LF del 30 set. 2016, in vigore dal 1° apr. 2017 ([RU **2017** 2077](https://fedlex.data.admin.ch/eli/oc/2017/184); [FF **2015** 4809](https://fedlex.data.admin.ch/eli/fga/2015/1362)).
 
 ###### 2. Commissioni tripartite
 
@@ -5641,7 +5641,7 @@ articolo 350*a* capoverso 2 (obbligo di restituzione).[^art_361-5]
 [^art_361-2]: Abrogato dall’all. n. 2 della LF del 17 dic. 1993 sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità, con effetto dal 1° gen. 1995 ([RU **1994** 2386](https://fedlex.data.admin.ch/eli/oc/1994/2386_2386_2386); [FF **1992** III 477](https://fedlex.data.admin.ch/eli/fga/1992/3_533_529_477)).
 [^art_361-3]: Introdotto dall’all. della LF del 21 giu. 2013, in vigore dal 1° gen. 2014 ([RU **2013** 4111](https://fedlex.data.admin.ch/eli/oc/2013/757); [FF **2010** 5667](https://fedlex.data.admin.ch/eli/fga/2010/1144)).
 [^art_361-4]: Abrogato dall’all. n. 5 della LF del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 ([RU **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); FF **1999** III 2427).
-[^art_361-5]: Nuovo testo giusta il n. I della LF del 18 mar 1988, in vigore dal 1° gen. 1989 ([RU **1988** 1472](https://fedlex.data.admin.ch/eli/oc/1988/1472_1472_1472); [FF **1984** II 494](https://fedlex.data.admin.ch/eli/fga/1984/2_551_574_494)).
+[^art_361-5]: Nuovo testo giusta la cifra I della LF del 18 mar 1988, in vigore dal 1° gen. 1989 ([RU **1988** 1472](https://fedlex.data.admin.ch/eli/oc/1988/1472_1472_1472); [FF **1984** II 494](https://fedlex.data.admin.ch/eli/fga/1984/2_551_574_494)).
 
 ##### B. Disposizioni inderogabili a svantaggio del lavoratore
 
@@ -5776,18 +5776,18 @@ articolo 353*b* capoverso 1 (salario in caso di impedimento al lavoro).[^art_362
 [^art_362-1]: Introdotto dall’all. n. 2 della LF del 19 giu. 1993 sulla protezione dei dati, in vigore dal 1° lug. 1993 ([RU **1993** 1945](https://fedlex.data.admin.ch/eli/oc/1993/1945_1945_1945), [FF **1988** II 353](https://fedlex.data.admin.ch/eli/fga/1988/2_413_421_353)).
 [^art_362-2]: Introdotto dall’art. 13 della L del 6 ott. 1989 sulle attività giovanili, in vigore dal 1° gen. 1991 ([RU **1990** 2007](https://fedlex.data.admin.ch/eli/oc/1990/2007_2007_2007); [FF **1988** I 641](https://fedlex.data.admin.ch/eli/fga/1988/1_825_777_641)).
 [^art_362-3]: Introdotto dall’all. n. 1 della LF del 3 ott. 2003, in vigore dal 1° lug. 2005 ([RU **2005** 1429](https://fedlex.data.admin.ch/eli/oc/2005/217); [FF **2002** 6713](https://fedlex.data.admin.ch/eli/fga/2002/1197), [**2003** 1014](https://fedlex.data.admin.ch/eli/fga/2003/169)[2529](https://fedlex.data.admin.ch/eli/fga/2003/381)).
-[^art_362-4]: Introdotto dal n. II 1 della LF del 20 dic. 2019 concernente il miglioramento della conciliabilità tra attività lucrativa e assistenza ai familiari ([RU **2020** 4525](https://fedlex.data.admin.ch/eli/oc/2020/799); [FF **2019** 3381](https://fedlex.data.admin.ch/eli/fga/2019/1504)). Nuovo testo giusta l’all. n. 1 della LF del 17 mar. 2023 (Indennità giornaliere per il genitore superstite), in vigore dal 1° gen. 2024 ([RU **2023** 680](https://fedlex.data.admin.ch/eli/oc/2023/680); [FF **2022** 2515](https://fedlex.data.admin.ch/eli/fga/2022/2515), [2742](https://fedlex.data.admin.ch/eli/fga/2022/2742)).
+[^art_362-4]: Introdotto dalla cifra II n. 1 della LF del 20 dic. 2019 concernente il miglioramento della conciliabilità tra attività lucrativa e assistenza ai familiari ([RU **2020** 4525](https://fedlex.data.admin.ch/eli/oc/2020/799); [FF **2019** 3381](https://fedlex.data.admin.ch/eli/fga/2019/1504)). Nuovo testo giusta l’all. n. 1 della LF del 17 mar. 2023 (Indennità giornaliere per il genitore superstite), in vigore dal 1° gen. 2024 ([RU **2023** 680](https://fedlex.data.admin.ch/eli/oc/2023/680); [FF **2022** 2515](https://fedlex.data.admin.ch/eli/fga/2022/2515), [2742](https://fedlex.data.admin.ch/eli/fga/2022/2742)).
 [^art_362-5]: Introdotto dall’all. n. 1 della LF del 17 mar. 2023 (Indennità giornaliere per il genitore superstite), in vigore dal 1° gen. 2024 ([RU **2023** 680](https://fedlex.data.admin.ch/eli/oc/2023/680); [FF **2022** 2515](https://fedlex.data.admin.ch/eli/fga/2022/2515), [2742](https://fedlex.data.admin.ch/eli/fga/2022/2742)).
-[^art_362-6]: Introdotto dal n. II 1 della LF del 20 dic. 2019 concernente il miglioramento della conciliabilità tra attività lucrativa e assistenza ai familiari, in vigore dal 1° gen. 2021 ([RU **2020** 4525](https://fedlex.data.admin.ch/eli/oc/2020/799); [FF **2019** 3381](https://fedlex.data.admin.ch/eli/fga/2019/1504)).
-[^art_362-7]: Introdotto dal n. II 1 della LF del 20 dic. 2019 concernente il miglioramento della conciliabilità tra attività lucrativa e assistenza ai familiari, in vigore dal 1° lug. 2021 ([RU **2020** 4525](https://fedlex.data.admin.ch/eli/oc/2020/799); [FF **2019** 3381](https://fedlex.data.admin.ch/eli/fga/2019/1504)).
+[^art_362-6]: Introdotto dalla cifra II n. 1 della LF del 20 dic. 2019 concernente il miglioramento della conciliabilità tra attività lucrativa e assistenza ai familiari, in vigore dal 1° gen. 2021 ([RU **2020** 4525](https://fedlex.data.admin.ch/eli/oc/2020/799); [FF **2019** 3381](https://fedlex.data.admin.ch/eli/fga/2019/1504)).
+[^art_362-7]: Introdotto dalla cifra II n. 1 della LF del 20 dic. 2019 concernente il miglioramento della conciliabilità tra attività lucrativa e assistenza ai familiari, in vigore dal 1° lug. 2021 ([RU **2020** 4525](https://fedlex.data.admin.ch/eli/oc/2020/799); [FF **2019** 3381](https://fedlex.data.admin.ch/eli/fga/2019/1504)).
 [^art_362-8]: Introdotto dall’all. n. 1 della LF del 1° ott. 2021, in vigore dal 1° gen. 2023 ([RU **2022** 468](https://fedlex.data.admin.ch/eli/oc/2022/468); [FF **2019** 5841](https://fedlex.data.admin.ch/eli/fga/2019/2553), [6005](https://fedlex.data.admin.ch/eli/fga/2019/2640)).
 [^art_362-9]: Nuovo testo giusta l’all. n. 2 della LF del 17 dic. 1993 sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 1995 ([RU **1994** 2386](https://fedlex.data.admin.ch/eli/oc/1994/2386_2386_2386); [FF **1992** III 477](https://fedlex.data.admin.ch/eli/fga/1992/3_533_529_477)).
 [^art_362-10]: Abrogato dall’all. n. 2 della LF del 17 dic. 1993 sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità, con effetto dal 1° gen. 1995 ([RU **1994** 2386](https://fedlex.data.admin.ch/eli/oc/1994/2386_2386_2386); [FF **1992** III 477](https://fedlex.data.admin.ch/eli/fga/1992/3_533_529_477)).
-[^art_362-11]: Introdotto n. II 1 della LF del 20 dic. 2019 concernente il miglioramento della conciliabilità tra attività lucrativa e assistenza ai familiari, in vigore dal 1° gen. 2021 ([RU **2020** 4525](https://fedlex.data.admin.ch/eli/oc/2020/799); [FF **2019** 3381](https://fedlex.data.admin.ch/eli/fga/2019/1504)).
+[^art_362-11]: Introdotto cifra II n. 1 della LF del 20 dic. 2019 concernente il miglioramento della conciliabilità tra attività lucrativa e assistenza ai familiari, in vigore dal 1° gen. 2021 ([RU **2020** 4525](https://fedlex.data.admin.ch/eli/oc/2020/799); [FF **2019** 3381](https://fedlex.data.admin.ch/eli/fga/2019/1504)).
 [^art_362-12]: Introdotto dall’all. della LF del 21 giu. 2013, in vigore dal 1° gen. 2014 ([RU **2013** 4111](https://fedlex.data.admin.ch/eli/oc/2013/757); [FF **2010** 5667](https://fedlex.data.admin.ch/eli/fga/2010/1144)).
 [^art_362-13]: Introdotto dall’all. della LF del 21 giu. 2013, in vigore dal 1° gen. 2014 ([RU **2013** 4111](https://fedlex.data.admin.ch/eli/oc/2013/757); [FF **2010** 5667](https://fedlex.data.admin.ch/eli/fga/2010/1144)).
 [^art_362-14]: Ora: del datore di lavoro.
-[^art_362-15]: Nuovo testo giusta il n. I del DF del 18 mar. 1988, in vigore dal 1° gen. 1989 ([RU **1988** 1472](https://fedlex.data.admin.ch/eli/oc/1988/1472_1472_1472); [FF **1984** II 494](https://fedlex.data.admin.ch/eli/fga/1984/2_551_574_494)).
+[^art_362-15]: Nuovo testo giusta la cifra I del DF del 18 mar. 1988, in vigore dal 1° gen. 1989 ([RU **1988** 1472](https://fedlex.data.admin.ch/eli/oc/1988/1472_1472_1472); [FF **1984** II 494](https://fedlex.data.admin.ch/eli/fga/1984/2_551_574_494)).
 
 ### Titolo undecimo: Del contratto di appalto
 
@@ -5811,7 +5811,7 @@ L’appalto è un contratto per cui l’appaltatore si obbliga a compiere un’o
 
 <sup>3</sup> Egli deve provvedere a sue spese, in difetto di conclusione[^art_364-2] od uso contrario, i mezzi, gli strumenti e gli utensili necessari all’esecuzione dell’opera.
 
-[^art_364-1]: Nuovo testo giusta il n. II art. 1 n. 6 della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 ([RU **1971** 1461](https://fedlex.data.admin.ch/eli/oc/1971/1465_1461_1461); [FF **1968** II 177](https://fedlex.data.admin.ch/eli/fga/1968/2___177)).Vedi le disp. fin. e trans. tit. X, alla fine del presente Codice.
+[^art_364-1]: Nuovo testo giusta la cifra II art. 1 n. 6 della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 ([RU **1971** 1461](https://fedlex.data.admin.ch/eli/oc/1971/1465_1461_1461); [FF **1968** II 177](https://fedlex.data.admin.ch/eli/fga/1968/2___177)).Vedi le disp. fin. e trans. tit. X, alla fine del presente Codice.
 [^art_364-2]: Nel testo tedesco «Verabredung» e in quello francese «convention» ossia «convenzione».
 
 ###### 2. Riguardo alla materia
@@ -5878,7 +5878,7 @@ Il committente non può far valere i diritti accordatigli in caso di opera difet
 
 <sup>3</sup> Per il resto si applicano per analogia le norme relative alla prescrizione dei corrispondenti diritti del compratore.
 
-[^art_371-1]: Nuovo testo giusta il n. I della LF del 16 mar. 2012 (Prescrizione della garanzia per i difetti. Prolungamento e coordinamento), in vigore dal 1° gen. 2013 ([RU **2012** 5415](https://fedlex.data.admin.ch/eli/oc/2012/621); [FF **2011** 2629](https://fedlex.data.admin.ch/eli/fga/2011/424)[3547](https://fedlex.data.admin.ch/eli/fga/2011/597)).
+[^art_371-1]: Nuovo testo giusta la cifra I della LF del 16 mar. 2012 (Prescrizione della garanzia per i difetti. Prolungamento e coordinamento), in vigore dal 1° gen. 2013 ([RU **2012** 5415](https://fedlex.data.admin.ch/eli/oc/2012/621); [FF **2011** 2629](https://fedlex.data.admin.ch/eli/fga/2011/424)[3547](https://fedlex.data.admin.ch/eli/fga/2011/597)).
 
 ##### II. Obblighi del committente
 
@@ -6112,7 +6112,7 @@ Se il mandato concerne affari che il mandatario tratta in forza di nomina offici
 
 <sup>3</sup> Il mandatario abbisogna di una speciale autorizzazione per fare transazioni, accettare arbitrati, contrarre obbligazioni cambiarie, alienare o vincolare fondi e fare donazioni.[^art_396-1]
 
-[^art_396-1]: Nuovo testo giusta l’all. 1 n. II 5 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 ([RU **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6593](https://fedlex.data.admin.ch/eli/fga/2006/914)).
+[^art_396-1]: Nuovo testo giusta l’all. 1 cifra II n. 5 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 ([RU **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6593](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 
 ###### II. Obblighi del mandatario
 
@@ -6144,7 +6144,7 @@ Se il mandante è presumibilmente affetto da durevole incapacità di discernimen
 
 <sup>3</sup> Egli è tenuto ad eseguire personalmente il mandato, a meno che la sostituzione di un terzo non sia consentita od imposta dalle circostanze o ammessa dall’uso.
 
-[^art_398-1]: Nuovo testo giusta il n. II art. 1 n. 7 della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 ([RU **1971** 1461](https://fedlex.data.admin.ch/eli/oc/1971/1465_1461_1461); [FF **1968** II 177](https://fedlex.data.admin.ch/eli/fga/1968/2___177)). Vedi le disp. fin. e trans. tit. X, alla fine del presente Codice.
+[^art_398-1]: Nuovo testo giusta la cifra II art. 1 n. 7 della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 ([RU **1971** 1461](https://fedlex.data.admin.ch/eli/oc/1971/1465_1461_1461); [FF **1968** II 177](https://fedlex.data.admin.ch/eli/fga/1968/2___177)). Vedi le disp. fin. e trans. tit. X, alla fine del presente Codice.
 
 ###### b. In caso di subdelegazione
 
@@ -6268,8 +6268,8 @@ Per la sua validità il contratto necessita della forma scritta e deve contenere
 - 6.[^art_406d-2] il divieto per il mandatario di accettare un pagamento prima della scadenza del termine di 14 giorni;
 - 7. il diritto del mandante di disdire in ogni tempo e senza indennità il contratto, fatto salvo il risarcimento per disdetta in tempo inopportuno.
 
-[^art_406d-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2015 (Revisione del diritto di revoca), in vigore dal 1° gen. 2016 ([RU **2015** 4107](https://fedlex.data.admin.ch/eli/oc/2015/689); [FF **2014** 863](https://fedlex.data.admin.ch/eli/fga/2014/139)[2677](https://fedlex.data.admin.ch/eli/fga/2014/549)).
-[^art_406d-2]: Nuovo testo giusta il n. I della LF del 19 giu. 2015 (Revisione del diritto di revoca), in vigore dal 1° gen. 2016 ([RU **2015** 4107](https://fedlex.data.admin.ch/eli/oc/2015/689); [FF **2014** 863](https://fedlex.data.admin.ch/eli/fga/2014/139)[2677](https://fedlex.data.admin.ch/eli/fga/2014/549)).
+[^art_406d-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2015 (Revisione del diritto di revoca), in vigore dal 1° gen. 2016 ([RU **2015** 4107](https://fedlex.data.admin.ch/eli/oc/2015/689); [FF **2014** 863](https://fedlex.data.admin.ch/eli/fga/2014/139)[2677](https://fedlex.data.admin.ch/eli/fga/2014/549)).
+[^art_406d-2]: Nuovo testo giusta la cifra I della LF del 19 giu. 2015 (Revisione del diritto di revoca), in vigore dal 1° gen. 2016 ([RU **2015** 4107](https://fedlex.data.admin.ch/eli/oc/2015/689); [FF **2014** 863](https://fedlex.data.admin.ch/eli/fga/2014/139)[2677](https://fedlex.data.admin.ch/eli/fga/2014/549)).
 
 ##### D. Entrata in vigore, revoca, disdetta
 
@@ -6281,13 +6281,13 @@ Per la sua validità il contratto necessita della forma scritta e deve contenere
 
 <sup>3</sup> La disdetta richiede la forma scritta.
 
-[^art_406e-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2015 (Revisione del diritto di revoca), in vigore dal 1° gen. 2016 ([RU **2015** 4107](https://fedlex.data.admin.ch/eli/oc/2015/689); [FF **2014** 863](https://fedlex.data.admin.ch/eli/fga/2014/139)[2677](https://fedlex.data.admin.ch/eli/fga/2014/549)).
+[^art_406e-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2015 (Revisione del diritto di revoca), in vigore dal 1° gen. 2016 ([RU **2015** 4107](https://fedlex.data.admin.ch/eli/oc/2015/689); [FF **2014** 863](https://fedlex.data.admin.ch/eli/fga/2014/139)[2677](https://fedlex.data.admin.ch/eli/fga/2014/549)).
 
 ##### E. …
 
 ###### Art. 406*f*[^art_406f-1]
 
-[^art_406f-1]: Abrogato dal n. I della LF del 19 giu. 2015 (Revisione del diritto di revoca), con effetto dal 1° gen. 2016 ([RU **2015** 4107](https://fedlex.data.admin.ch/eli/oc/2015/689); [FF **2014** 863](https://fedlex.data.admin.ch/eli/fga/2014/139)[2677](https://fedlex.data.admin.ch/eli/fga/2014/549)).
+[^art_406f-1]: Abrogato dalla cifra I della LF del 19 giu. 2015 (Revisione del diritto di revoca), con effetto dal 1° gen. 2016 ([RU **2015** 4107](https://fedlex.data.admin.ch/eli/oc/2015/689); [FF **2014** 863](https://fedlex.data.admin.ch/eli/fga/2014/139)[2677](https://fedlex.data.admin.ch/eli/fga/2014/549)).
 
 ##### F. Informazione e protezione dei dati
 
@@ -6297,8 +6297,8 @@ Per la sua validità il contratto necessita della forma scritta e deve contenere
 
 <sup>2</sup> Nel trattamento dei dati personali del mandante, il mandatario è tenuto alla discrezione; sono fatte salve le disposizioni della legge federale del 25 settembre 2020[^art_406g-1] sulla protezione dei dati.[^art_406g-2]
 
-[^art_406g-1]: [RS **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
-[^art_406g-2]: Nuovo testo giusta l’all. 1 n. II 18 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 ([RU **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 5939](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
+[^art_406g-1]: [RS **235.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5993)
+[^art_406g-2]: Nuovo testo giusta l’all. 1 cifra II n. 18 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 ([RU **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 5939](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
 ##### G. Riduzione
 
@@ -6392,7 +6392,7 @@ Ove il mediatore, contrariamente ai patti, avesse agito anche nell’interesse d
 
 Se per indicare l’occasione di conchiudere un contratto individuale di lavoro od una vendita di fondi o per la mediazione di un tale contratto fu stipulata una mercede eccessiva, il giudice può ad istanza del debitore ridurla nella giusta misura.
 
-[^art_417-1]: Nuovo testo giusta il n. II art. 1 n. 8 della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 ([RU **1971** 1461](https://fedlex.data.admin.ch/eli/oc/1971/1465_1461_1461); [FF **1968** II 177](https://fedlex.data.admin.ch/eli/fga/1968/2___177)). Vedi le disp. fin. e trans. tit. X, alla fine del presente Codice.
+[^art_417-1]: Nuovo testo giusta la cifra II art. 1 n. 8 della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 ([RU **1971** 1461](https://fedlex.data.admin.ch/eli/oc/1971/1465_1461_1461); [FF **1968** II 177](https://fedlex.data.admin.ch/eli/fga/1968/2___177)). Vedi le disp. fin. e trans. tit. X, alla fine del presente Codice.
 
 ##### C. Riserva del diritto cantonale
 
@@ -6402,7 +6402,7 @@ Se per indicare l’occasione di conchiudere un contratto individuale di lavoro 
 
 #### Capo quarto: Del contratto d’agenzia[^capo_quarto_del_contratto_d_agenzia-1]
 
-[^capo_quarto_del_contratto_d_agenzia-1]: Introdotto dal n. I della LF del 4 feb. 1949, in vigore dal 1° gen. 1950 (RU **1949** I 815 821). Vedi le disp. fin. di questo capo (cap. IV tit. XIII), alla fine del presente Codice.
+[^capo_quarto_del_contratto_d_agenzia-1]: Introdotto dalla cifra I della LF del 4 feb. 1949, in vigore dal 1° gen. 1950 (RU **1949** I 815 821). Vedi le disp. fin. di questo capo (cap. IV tit. XIII), alla fine del presente Codice.
 
 ##### A. Norme generali
 
@@ -6414,7 +6414,7 @@ Se per indicare l’occasione di conchiudere un contratto individuale di lavoro 
 
 <sup>2</sup> Salvo convenzione contraria stipulata per iscritto, le disposizioni del presente capo si applicano parimente alle persone che esercitano l’attività di agente solo accessoriamente. Le disposizioni relative allo star del credere, al divieto di concorrenza ed allo scioglimento del contratto per cause gravi non possono essere eluse a detrimento dell’agente.
 
-[^art_418a-1]: Nuovo testo giusta il n. II art. 1 n. 9 della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 ([RU **1971** 1461](https://fedlex.data.admin.ch/eli/oc/1971/1465_1461_1461); [FF **1968** II 177](https://fedlex.data.admin.ch/eli/fga/1968/2___177)). Vedi le disp. fin. e trans. tit. X, alla fine del presente Codice.
+[^art_418a-1]: Nuovo testo giusta la cifra II art. 1 n. 9 della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 ([RU **1971** 1461](https://fedlex.data.admin.ch/eli/oc/1971/1465_1461_1461); [FF **1968** II 177](https://fedlex.data.admin.ch/eli/fga/1968/2___177)). Vedi le disp. fin. e trans. tit. X, alla fine del presente Codice.
 
 ###### II. Diritto applicabile
 
@@ -6456,7 +6456,7 @@ Se per indicare l’occasione di conchiudere un contratto individuale di lavoro 
 
 <sup>3</sup> Sono riservati gli articoli 34 e 44 capoverso 3 della legge federale del 2 aprile 1908[^art_418e-1] sul contratto d’assicurazione.
 
-[^art_418e-1]: [RS **221.229.1**](https://fedlex.data.admin.ch/eli/cc/24/719_735_717)
+[^art_418e-1]: [RS **221.229.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5912)
 
 ##### D. Obblighi del mandante
 
@@ -6941,7 +6941,7 @@ Il vetturale deve, non appena arrivare le merci, darne notizia al destinatario.
 
 <sup>3</sup> Sono riservate le disposizioni speciali sui contratti di trasporto con i fornitori di servizi postali, con le ferrovie e con i battelli a vapore.[^art_455-1]
 
-[^art_455-1]: Nuovo testo giusta l’all. n. II 2 della L del 7 dic. 2010 sulle poste, in vigore dal 1° ott. 2012 ([RU **2012** 4993](https://fedlex.data.admin.ch/eli/oc/2012/585); [FF **2009** 4493](https://fedlex.data.admin.ch/eli/fga/2009/917)).
+[^art_455-1]: Nuovo testo giusta l’all. cifra II n. 2 della L del 7 dic. 2010 sulle poste, in vigore dal 1° ott. 2012 ([RU **2012** 4993](https://fedlex.data.admin.ch/eli/oc/2012/585); [FF **2009** 4493](https://fedlex.data.admin.ch/eli/fga/2009/917)).
 
 #### D. Cooperazione d’una pubblica impresa di trasporto
 
@@ -7011,7 +7011,7 @@ Lo spedizioniere, che ricorre ad una pubblica impresa di trasporto per eseguire 
 
 ##### Art. 463[^art_463-1]
 
-[^art_463-1]: Abrogato dal n. II art. 6 n. l della LF del 25 giu. 1971, con effetto dal 1° gen. 1972 ([RU **1971** 1461](https://fedlex.data.admin.ch/eli/oc/1971/1465_1461_1461); [FF **1968** II 177](https://fedlex.data.admin.ch/eli/fga/1968/2___177)). Vedi le disp. fin. e trans. tit. X, alla fine del presente Codice.
+[^art_463-1]: Abrogato dalla cifra II art. 6 n. l della LF del 25 giu. 1971, con effetto dal 1° gen. 1972 ([RU **1971** 1461](https://fedlex.data.admin.ch/eli/oc/1971/1465_1461_1461); [FF **1968** II 177](https://fedlex.data.admin.ch/eli/fga/1968/2___177)). Vedi le disp. fin. e trans. tit. X, alla fine del presente Codice.
 
 #### D. Divieto di concorrenza
 
@@ -7269,7 +7269,7 @@ Se più persone, per tutelare i loro diritti, hanno depositato presso un terzo, 
 
 ### Titolo ventesimo: Della fideiussione[^titolo_ventesimo_della_fideiussione-1]
 
-[^titolo_ventesimo_della_fideiussione-1]: Nuovo testo giusta il n. I della LF del 10 dic. 1941, in vigore dal 1° lug. 1942 ([RU **58** 303](https://fedlex.data.admin.ch/eli/oc/58/279_279_303); FF **1940** 149). Vedi le disp. trans. di questo titolo alla fine del presente Codice.
+[^titolo_ventesimo_della_fideiussione-1]: Nuovo testo giusta la cifra I della LF del 10 dic. 1941, in vigore dal 1° lug. 1942 ([RU **58** 303](https://fedlex.data.admin.ch/eli/oc/58/279_279_303); FF **1940** 149). Vedi le disp. trans. di questo titolo alla fine del presente Codice.
 
 #### A. Requisiti
 
@@ -7315,7 +7315,7 @@ Se più persone, per tutelare i loro diritti, hanno depositato presso un terzo, 
 
 <sup>4</sup> Il presente articolo si applica per analogia ai partner registrati.[^art_494-2]
 
-[^art_494-1]: Abrogato dal n. I della LF del 17 giu. 2005 (Fideiussione. Consenso del coniuge), con effetto dal 1° dic. 2005 ([RU **2005** 5097](https://fedlex.data.admin.ch/eli/oc/2005/708); [FF **2004** 4383](https://fedlex.data.admin.ch/eli/fga/2004/884)[4393](https://fedlex.data.admin.ch/eli/fga/2004/886)).
+[^art_494-1]: Abrogato dalla cifra I della LF del 17 giu. 2005 (Fideiussione. Consenso del coniuge), con effetto dal 1° dic. 2005 ([RU **2005** 5097](https://fedlex.data.admin.ch/eli/oc/2005/708); [FF **2004** 4383](https://fedlex.data.admin.ch/eli/fga/2004/884)[4393](https://fedlex.data.admin.ch/eli/fga/2004/886)).
 [^art_494-2]: Nuovo testo giusta l’all. n. 11 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 ([RU **2005** 5685](https://fedlex.data.admin.ch/eli/oc/2005/782); [FF **2003** 1165](https://fedlex.data.admin.ch/eli/fga/2003/194)).
 
 #### B. Oggetto
@@ -7424,7 +7424,7 @@ Se più persone, per tutelare i loro diritti, hanno depositato presso un terzo, 
 
 <sup>4</sup> Qualora il creditore ricusi indebitamente di compiere questi atti o si sia spogliato in mala fede o per negligenza grave dei mezzi di prova esistenti o dei pegni e altre garanzie di cui è responsabile, il fideiussore è liberato. Egli può ripetere quanto ha pagato ed esigere il risarcimento del maggior danno.
 
-[^art_503-1]: Nuovo testo giusta il n. II art. 1 n. 12 della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 ([RU **1971** 1461](https://fedlex.data.admin.ch/eli/oc/1971/1465_1461_1461); [FF **1968** II 177](https://fedlex.data.admin.ch/eli/fga/1968/2___177)). Vedi le disp. fin. e trans. tit. X, alla fine del presente Codice.
+[^art_503-1]: Nuovo testo giusta la cifra II art. 1 n. 12 della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 ([RU **1971** 1461](https://fedlex.data.admin.ch/eli/oc/1971/1465_1461_1461); [FF **1968** II 177](https://fedlex.data.admin.ch/eli/fga/1968/2___177)). Vedi le disp. fin. e trans. tit. X, alla fine del presente Codice.
 
 ###### f. Obbligo del creditore di ricevere il pagamento
 
@@ -7628,7 +7628,7 @@ Per la validità del contratto di rendita vitalizia si richiede l’atto scritto
 
 Le disposizioni di questa legge sul contratto di rendita vitalizia non si applicano ai contratti di rendita vitalizia regolati dalla legge federale del 2 aprile 1908[^art_520-1] sul contratto di assicurazione, salvo quanto è prescritto circa la pignorabilità della rendita.
 
-[^art_520-1]: [RS **221.229.1**](https://fedlex.data.admin.ch/eli/cc/24/719_735_717)
+[^art_520-1]: [RS **221.229.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5912)
 
 #### B. Vitalizio
 
@@ -7966,7 +7966,7 @@ Se siffatta società non esercita un’impresa in forma commerciale, essa esiste
 
 La società dev’essere iscritta nel registro di commercio del luogo in cui ha sede.
 
-[^art_554-1]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^art_554-1]: Nuovo testo giusta la cifra I n. 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 ###### II. Rappresentanza
 
@@ -7994,7 +7994,7 @@ Delle disposizioni riguardanti la facoltà di rappresentare la società, possono
 
 ##### B. Presentazione dei conti[^b_presentazione_dei_conti-1]
 
-[^b_presentazione_dei_conti-1]: Nuovo testo giusta il n. I 3 della LF del 23 dic. 2011 (Diritto contabile), in vigore dal 1° gen. 2013 ([RU **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [FF **2008** 1321](https://fedlex.data.admin.ch/eli/fga/2008/416)).
+[^b_presentazione_dei_conti-1]: Nuovo testo giusta la cifra I n. 3 della LF del 23 dic. 2011 (Diritto contabile), in vigore dal 1° gen. 2013 ([RU **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [FF **2008** 1321](https://fedlex.data.admin.ch/eli/fga/2008/416)).
 
 ###### Art. 558
 
@@ -8004,7 +8004,7 @@ Delle disposizioni riguardanti la facoltà di rappresentare la società, possono
 
 <sup>3</sup> L’onorario stabilito contrattualmente per il lavoro d’un socio è considerato come un debito sociale nella determinazione degli utili e delle perdite.
 
-[^art_558-1]: Nuovo testo giusta il n. I 3 della LF del 23 dic. 2011 (Diritto contabile), in vigore dal 1° gen. 2013 ([RU **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [FF **2008** 1321](https://fedlex.data.admin.ch/eli/fga/2008/416)).
+[^art_558-1]: Nuovo testo giusta la cifra I n. 3 della LF del 23 dic. 2011 (Diritto contabile), in vigore dal 1° gen. 2013 ([RU **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [FF **2008** 1321](https://fedlex.data.admin.ch/eli/fga/2008/416)).
 
 ##### C. Diritto agli utili, agli interessi ed all’onorario
 
@@ -8016,8 +8016,8 @@ Delle disposizioni riguardanti la facoltà di rappresentare la società, possono
 
 <sup>3</sup> In quanto un socio non ritiri gli utili, gli interessi e l’onorario ai quali ha diritto, la sua quota sarà, dopo l’approvazione della relazione sulla gestione, accresciuta del loro importo, purché nessuno degli altri soci faccia opposizione.[^art_559-2]
 
-[^art_559-1]: Nuovo testo giusta il n. I 3 della LF del 23 dic. 2011 (Diritto contabile), in vigore dal 1° gen. 2013 ([RU **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [FF **2008** 1321](https://fedlex.data.admin.ch/eli/fga/2008/416)).
-[^art_559-2]: Nuovo testo giusta il n. I 3 della LF del 23 dic. 2011 (Diritto contabile), in vigore dal 1° gen. 2013 ([RU **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [FF **2008** 1321](https://fedlex.data.admin.ch/eli/fga/2008/416)).
+[^art_559-1]: Nuovo testo giusta la cifra I n. 3 della LF del 23 dic. 2011 (Diritto contabile), in vigore dal 1° gen. 2013 ([RU **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [FF **2008** 1321](https://fedlex.data.admin.ch/eli/fga/2008/416)).
+[^art_559-2]: Nuovo testo giusta la cifra I n. 3 della LF del 23 dic. 2011 (Diritto contabile), in vigore dal 1° gen. 2013 ([RU **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [FF **2008** 1321](https://fedlex.data.admin.ch/eli/fga/2008/416)).
 
 ##### D. Perdite
 
@@ -8119,7 +8119,7 @@ Per la nomina d’un procuratore o d’un rappresentante preposto all’esercizi
 
 <sup>3</sup> I diritti dei creditori della società nel fallimento del singolo socio sono determinati dalle disposizioni della legge federale dell’11 aprile 1889[^art_571-1] sulla esecuzione e sul fallimento.
 
-[^art_571-1]: [RS **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_571-1]: [RS **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 
 ##### D. Condizione dei creditori personali di un socio
 
@@ -8209,7 +8209,7 @@ L’uscita di un socio e la continuazione dell’impresa da parte di un singolo 
 
 In caso di lacune nell’organizzazione prescritta per la società in nome collettivo si applicano per analogia le disposizioni del diritto della società anonima.
 
-[^art_581a-1]: Introdotto dal n. I 2 della LF del 17 mar. 2017 (Diritto del registro di commercio), in vigore dal 1° gen. 2021 ([RU **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [FF **2015** 2849](https://fedlex.data.admin.ch/eli/fga/2015/956)).
+[^art_581a-1]: Introdotto dalla cifra I n. 2 della LF del 17 mar. 2017 (Diritto del registro di commercio), in vigore dal 1° gen. 2021 ([RU **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [FF **2015** 2849](https://fedlex.data.admin.ch/eli/fga/2015/956)).
 
 #### Capo quinto: Liquidazione
 
@@ -8265,7 +8265,7 @@ Gli eredi di un socio devono designare un comune mandatario che li rappresenti n
 
 <sup>2</sup> Se la liquidazione si protrae, i liquidatori devono allestire conti intermedi[^art_587-1] annuali.
 
-[^art_587-1]: Nuova espr. giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
+[^art_587-1]: Nuova espr. giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
 
 ###### II. Rimborso del capitale e ripartizione dell’avanzo
 
@@ -8309,7 +8309,7 @@ Terminata la liquidazione, i liquidatori devono far cancellare la ditta nel regi
 
 <sup>2</sup> Qualora l’impresa sia assunta con l’attivo ed il passivo da un socio, egli non può opporre ai creditori la prescrizione quinquennale. Invece, per gli altri soci, la prescrizione quinquennale è sostituita da quella triennale secondo le disposizioni sull’assunzione di debito; quest’ultima norma vale anche ove l’impresa sia assunta con l’attivo ed il passivo da un terzo.[^art_592-1]
 
-[^art_592-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_592-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ##### C. Interruzione
 
@@ -8341,7 +8341,7 @@ Se siffatta società non esercita un’impresa in forma commerciale, essa esiste
 
 ###### I. Luogo e conferimenti in natura[^i_luogo_e_conferimenti_in_natura-1]
 
-[^i_luogo_e_conferimenti_in_natura-1]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^i_luogo_e_conferimenti_in_natura-1]: Nuovo testo giusta la cifra I n. 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 ###### Art. 596
 
@@ -8351,8 +8351,8 @@ Se siffatta società non esercita un’impresa in forma commerciale, essa esiste
 
 <sup>3</sup> Ove il capitale accomandato non consista o consista solo parzialmente in contanti, il conferimento in natura ed il valore che gli è attribuito devono essere espressamente notificati all’ufficio del registro di commercio e menzionati nell’iscrizione.
 
-[^art_596-1]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
-[^art_596-2]: Abrogato dal n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), con effetto dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^art_596-1]: Nuovo testo giusta la cifra I n. 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^art_596-2]: Abrogato dalla cifra I n. 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), con effetto dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 ###### II. Requisiti formali
 
@@ -8388,7 +8388,7 @@ L’amministrazione della società è affidata al socio od ai soci illimitatamen
 
 <sup>3</sup> Egli ha il diritto di chiedere una copia del conto economico e del bilancio e di verificarne o di farne verificare l’esattezza da un perito indipendente, mediante l’esame dei libri e dei documenti contabili; in caso di contestazione, il perito è designato dal giudice.[^art_600-1]
 
-[^art_600-1]: Nuovo testo giusta il n. I 3 della LF del 23 dic. 2011 (Diritto contabile), in vigore dal 1° gen. 2013 ([RU **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [FF **2008** 1321](https://fedlex.data.admin.ch/eli/fga/2008/416)).
+[^art_600-1]: Nuovo testo giusta la cifra I n. 3 della LF del 23 dic. 2011 (Diritto contabile), in vigore dal 1° gen. 2013 ([RU **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [FF **2008** 1321](https://fedlex.data.admin.ch/eli/fga/2008/416)).
 
 ##### D. Partecipazione agli utili ed alle perdite
 
@@ -8438,7 +8438,7 @@ Ove la società abbia fatto affari prima di essere iscritta nel registro di comm
 
 ###### Art. 607[^art_607-1]
 
-[^art_607-1]: Abrogato dal n. I della LF del 25 set. 2015 (Diritto delle ditte commerciali), con effetto dal 1° lug. 2016 ([RU **2016** 1507](https://fedlex.data.admin.ch/eli/oc/2016/289); [FF **2014** 8039](https://fedlex.data.admin.ch/eli/fga/2014/2039)).
+[^art_607-1]: Abrogato dalla cifra I della LF del 25 set. 2015 (Diritto delle ditte commerciali), con effetto dal 1° lug. 2016 ([RU **2016** 1507](https://fedlex.data.admin.ch/eli/oc/2016/289); [FF **2014** 8039](https://fedlex.data.admin.ch/eli/fga/2014/2039)).
 
 ###### IV. Estensione della responsabilità
 
@@ -8474,7 +8474,7 @@ Ove la società abbia fatto affari prima di essere iscritta nel registro di comm
 
 <sup>2</sup> L’accomandante è tenuto a restituire gli interessi e gli utili indebitamente riscossi. Si applica inoltre l’articolo 64.[^art_611-1]
 
-[^art_611-1]: Nuovo testo giusta il n. I 3 della LF del 23 dic. 2011 (Diritto contabile), in vigore dal 1° gen. 2013 ([RU **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [FF **2008** 1321](https://fedlex.data.admin.ch/eli/fga/2008/416)).
+[^art_611-1]: Nuovo testo giusta la cifra I n. 3 della LF del 23 dic. 2011 (Diritto contabile), in vigore dal 1° gen. 2013 ([RU **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [FF **2008** 1321](https://fedlex.data.admin.ch/eli/fga/2008/416)).
 
 ###### VIII. Ingresso in una società
 
@@ -8556,7 +8556,7 @@ Nel fallimento dell’accomandante non spetta né ai creditori della società n�
 
 <sup>3</sup> È considerato azionista chiunque partecipa alla società con almeno un’azione.
 
-[^art_620-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_620-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ##### B. Capitale azionario
 
@@ -8568,7 +8568,7 @@ Nel fallimento dell’accomandante non spetta né ai creditori della società n�
 
 <sup>3</sup> L’assemblea generale può decidere di cambiare, all’inizio di un esercizio, la moneta in cui è espresso il capitale azionario. In tal caso il consiglio d’amministrazione modifica lo statuto. Accerta che le condizioni di cui al capoverso 2 siano adempiute e specifica il corso di conversione applicato. Le deliberazioni dell’assemblea generale e del consiglio d’amministrazione devono risultare da un atto pubblico.
 
-[^art_621-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_621-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ##### C. Azioni
 
@@ -8592,14 +8592,14 @@ Nel fallimento dell’accomandante non spetta né ai creditori della società n�
 
 <sup>5</sup> Se sono emessi titoli, questi sono firmati da almeno un membro del consiglio d’amministrazione.[^art_622-8]
 
-[^art_622-1]: [RS **957.1**](https://fedlex.data.admin.ch/eli/cc/2009/450)
-[^art_622-2]: Nuovo testo giusta il n. I 1 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 ([RU **2021** 33](https://fedlex.data.admin.ch/eli/oc/2021/33); [FF **2020** 221](https://fedlex.data.admin.ch/eli/fga/2020/16)).
-[^art_622-3]: Introdotto dal n. I 1 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali ([RU **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [FF **2019** 275](https://fedlex.data.admin.ch/eli/fga/2019/18)). Nuovo testo giusta il n. I 1 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 ([RU **2021** 33](https://fedlex.data.admin.ch/eli/oc/2021/33); [FF **2020** 221](https://fedlex.data.admin.ch/eli/fga/2020/16)).
-[^art_622-4]: Introdotto dal n. I 1 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° nov. 2019 ([RU **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [FF **2019** 275](https://fedlex.data.admin.ch/eli/fga/2019/18)).
-[^art_622-5]: Introdotto dal n. I 1 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° nov. 2019 ([RU **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [FF **2019** 275](https://fedlex.data.admin.ch/eli/fga/2019/18)).
-[^art_622-6]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_622-7]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_622-8]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_622-1]: [RS **957.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11624)
+[^art_622-2]: Nuovo testo giusta la cifra I n. 1 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 ([RU **2021** 33](https://fedlex.data.admin.ch/eli/oc/2021/33); [FF **2020** 221](https://fedlex.data.admin.ch/eli/fga/2020/16)).
+[^art_622-3]: Introdotto dalla cifra I n. 1 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali ([RU **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [FF **2019** 275](https://fedlex.data.admin.ch/eli/fga/2019/18)). Nuovo testo giusta la cifra I n. 1 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 ([RU **2021** 33](https://fedlex.data.admin.ch/eli/oc/2021/33); [FF **2020** 221](https://fedlex.data.admin.ch/eli/fga/2020/16)).
+[^art_622-4]: Introdotto dalla cifra I n. 1 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° nov. 2019 ([RU **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [FF **2019** 275](https://fedlex.data.admin.ch/eli/fga/2019/18)).
+[^art_622-5]: Introdotto dalla cifra I n. 1 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° nov. 2019 ([RU **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [FF **2019** 275](https://fedlex.data.admin.ch/eli/fga/2019/18)).
+[^art_622-6]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_622-7]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_622-8]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### II. Divisione e riunione
 
@@ -8609,8 +8609,8 @@ Nel fallimento dell’accomandante non spetta né ai creditori della società n�
 
 <sup>2</sup> Per la riunione di azioni non quotate in borsa occorre il consenso di tutti gli azionisti interessati.[^art_623-2]
 
-[^art_623-1]: Nuovo termine giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Di detta mod. è tenuto cono in tutte le disp. menzionate nella RU.
-[^art_623-2]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_623-1]: Nuovo termine giusta la cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Di detta mod. è tenuto cono in tutte le disp. menzionate nella RU.
+[^art_623-2]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### III. Prezzo di emissione
 
@@ -8618,17 +8618,17 @@ Nel fallimento dell’accomandante non spetta né ai creditori della società n�
 
 <sup>1</sup> Le azioni possono emettersi solo per il loro valore nominale o per somma superiore. Rimane riservata l’emissione di nuove azioni destinate a sostituire quelle annullate.
 
-<sup>2</sup> e <sup>3</sup> …[^art_624-1]
+<sup>2 e <sup>3</sup></sup> …[^art_624-1]
 
-[^art_624-1]: Abrogati dal n. I della LF del 4 ott. 1991, con effetto dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_624-1]: Abrogati dalla cifra I della LF del 4 ott. 1991, con effetto dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 
 ###### Art. 625[^art_625-1]
 
-[^art_625-1]: Abrogato dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), con effetto dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_625-1]: Abrogato dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), con effetto dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ##### D. Disposizioni statutarie richieste per legge[^d_disposizioni_statutarie_richieste_per_-1]
 
-[^d_disposizioni_statutarie_richieste_per_-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^d_disposizioni_statutarie_richieste_per_-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### Art. 626[^art_626-1]
 
@@ -8650,16 +8650,16 @@ Nel fallimento dell’accomandante non spetta né ai creditori della società n�
 
 <sup>3</sup> Le imprese controllate dalla società o che la controllano non sono considerate altre imprese secondo il capoverso 2 numero 1.[^art_626-6]
 
-[^art_626-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
-[^art_626-2]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_626-3]: Abrogati dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), con effetto dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_626-4]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_626-5]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_626-6]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_626-1]: Nuovo testo giusta la cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_626-2]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_626-3]: Abrogati dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), con effetto dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_626-4]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_626-5]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_626-6]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### Art. 627 e 628[^art_627-1]
 
-[^art_627-1]: Abrogati dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), con effetto dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_627-1]: Abrogati dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), con effetto dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ##### E. Costituzione
 
@@ -8667,7 +8667,7 @@ Nel fallimento dell’accomandante non spetta né ai creditori della società n�
 
 ###### 1. Contenuto[^1_contenuto-1]
 
-[^1_contenuto-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^1_contenuto-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### Art. 629[^art_629-1]
 
@@ -8682,10 +8682,10 @@ Nel fallimento dell’accomandante non spetta né ai creditori della società n�
 
 <sup>3</sup> Se il capitale azionario è espresso in una moneta estera o i conferimenti sono effettuati in una moneta diversa da quella del capitale azionario, l’atto pubblico deve indicare i corsi di conversione applicati.[^art_629-4]
 
-[^art_629-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
-[^art_629-2]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_629-3]: Introdotto dal n. I 2 della LF del 17 mar. 2017 (Diritto del registro di commercio) ([RU **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [FF **2015** 2849](https://fedlex.data.admin.ch/eli/fga/2015/956)). Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_629-4]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_629-1]: Nuovo testo giusta la cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_629-2]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_629-3]: Introdotto dalla cifra I n. 2 della LF del 17 mar. 2017 (Diritto del registro di commercio) ([RU **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [FF **2015** 2849](https://fedlex.data.admin.ch/eli/fga/2015/956)). Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_629-4]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### 2. Sottoscrizione delle azioni
 
@@ -8696,7 +8696,7 @@ Per essere valida, la sottoscrizione deve contenere:
 - 1. l’indicazione del numero, del valore nominale, della specie, della categoria e del prezzo d’emissione delle azioni;
 - 2. l’impegno incondizionato di effettuare un conferimento corrispondente al prezzo d’emissione.
 
-[^art_630-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_630-1]: Nuovo testo giusta la cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 
 ###### II. Documenti giustificativi
 
@@ -8713,8 +8713,8 @@ Per essere valida, la sottoscrizione deve contenere:
 - 5. i contratti riguardanti i conferimenti in natura;
 - 6.[^art_631-2] …
 
-[^art_631-1]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
-[^art_631-2]: Abrogato dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), con effetto dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_631-1]: Nuovo testo giusta la cifra I n. 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^art_631-2]: Abrogato dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), con effetto dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### III. Conferimenti
 
@@ -8726,8 +8726,8 @@ Per essere valida, la sottoscrizione deve contenere:
 
 <sup>2</sup> In ogni caso, la somma dei conferimenti effettuati non deve essere inferiore a 50 000 franchi. Se il capitale azionario è espresso in una moneta estera, i conferimenti effettuati devono corrispondere, all’atto della costituzione, a un controvalore di almeno 50 000 franchi.[^art_632-2]
 
-[^art_632-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
-[^art_632-2]: Per. introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_632-1]: Nuovo testo giusta la cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_632-2]: Per. introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### 2. Prestazione dei conferimenti
 
@@ -8741,8 +8741,8 @@ Per essere valida, la sottoscrizione deve contenere:
 
 <sup>3</sup> Sono considerati conferimenti in denaro i versamenti nella moneta in cui è espresso il capitale azionario, nonché i versamenti effettuati in una moneta liberamente convertibile diversa da quella del capitale azionario.
 
-[^art_633-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_633-2]: [RS **952.0**](https://fedlex.data.admin.ch/eli/cc/51/117_121_129)
+[^art_633-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_633-2]: [RS **952.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11561)
 
 ###### b. Conferimenti in natura
 
@@ -8761,7 +8761,7 @@ Per essere valida, la sottoscrizione deve contenere:
 
 <sup>4</sup> Lo statuto deve indicare l’oggetto e la stima del conferimento come pure il nome del conferente e le azioni emesse quale corrispettivo nonché eventuali altre controprestazioni della società. L’assemblea generale può abrogare le disposizioni statutarie dopo dieci anni.
 
-[^art_634-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_634-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### c. Compensazione di un credito
 
@@ -8773,7 +8773,7 @@ Per essere valida, la sottoscrizione deve contenere:
 
 <sup>3</sup> Lo statuto deve indicare l’importo del credito da compensare, il nome dell’azionista e le azioni che gli sono attribuite. L’assemblea generale può abrogare le disposizioni statutarie dopo dieci anni.
 
-[^art_634a-1]: Introdotto dal n. I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_634a-1]: Introdotto dalla cifra I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### d. Conferimenti ulteriori
 
@@ -8781,9 +8781,9 @@ Per essere valida, la sottoscrizione deve contenere:
 
 <sup>1</sup> Il consiglio d’amministrazione decide se devono essere richiesti conferimenti ulteriori relativi alle azioni non interamente liberate.
 
-<sup>2</sup> Il conferimento ulteriore può essere effettuato in denaro, in natura, mediante compensazione di un credito o mediante conversione di capitale proprio liberamente disponibile.<br>
+<sup>2</sup> Il conferimento ulteriore può essere effettuato in denaro, in natura, mediante compensazione di un credito o mediante conversione di capitale proprio liberamente disponibile.
 
-[^art_634b-1]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_634b-1]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### 3. Verifica dei conferimenti
 
@@ -8797,8 +8797,8 @@ I promotori danno in una relazione scritta ragguagli su:
 - 2. l’esistenza del debito e la sua compensabilità;
 - 3. le ragioni e l’adeguatezza dei vantaggi speciali accordati a promotori o ad altri.
 
-[^art_635-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
-[^art_635-2]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_635-1]: Nuovo testo giusta la cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_635-2]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### b. Attestazione di verifica
 
@@ -8806,7 +8806,7 @@ I promotori danno in una relazione scritta ragguagli su:
 
 Un revisore abilitato verifica la relazione sulla costituzione e attesta per scritto che è completa e conforme alla realtà.
 
-[^art_635a-1]: Introdotto dal n. I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^art_635a-1]: Introdotto dalla cifra I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Nuovo testo giusta la cifra I n. 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 ###### IV. Vantaggi speciali
 
@@ -8814,41 +8814,41 @@ Un revisore abilitato verifica la relazione sulla costituzione e attesta per scr
 
 Qualora, al momento della costituzione della società, siano pattuiti speciali vantaggi a favore dei promotori o di altre persone, lo statuto deve indicare i nomi dei beneficiari, nonché il contenuto e il valore di siffatti vantaggi.
 
-[^art_636-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_636-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### Art. 637 a 639[^art_637-1]
 
-[^art_637-1]: Abrogati dal n. I della LF del 4 ott. 1991, con effetto dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_637-1]: Abrogati dalla cifra I della LF del 4 ott. 1991, con effetto dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 
 ##### F. Iscrizione nel registro di commercio
 
 ###### I. Società[^i_società-1]
 
-[^i_società-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^i_società-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### Art. 640[^art_640-1]
 
 La società dev’essere iscritta nel registro di commercio del luogo in cui ha sede
 
-[^art_640-1]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^art_640-1]: Nuovo testo giusta la cifra I n. 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 ###### II. …
 
 ###### Art. 641[^art_641-1]
 
-[^art_641-1]: Abrogato dal n. I 2 della LF del 17 mar. 2017 (Diritto del registro di commercio), con effetto dal 1° gen. 2021 ([RU **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [FF **2015** 2849](https://fedlex.data.admin.ch/eli/fga/2015/956)).
+[^art_641-1]: Abrogato dalla cifra I n. 2 della LF del 17 mar. 2017 (Diritto del registro di commercio), con effetto dal 1° gen. 2021 ([RU **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [FF **2015** 2849](https://fedlex.data.admin.ch/eli/fga/2015/956)).
 
 ###### III. …
 
 ###### Art. 642[^art_642-1]
 
-[^art_642-1]: Abrogato dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), con effetto dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_642-1]: Abrogato dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), con effetto dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ##### G. Acquisto della personalità
 
 ###### I. Momento; mancanza dei requisiti[^i_momento_mancanza_dei_requisiti-1]
 
-[^i_momento_mancanza_dei_requisiti-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^i_momento_mancanza_dei_requisiti-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### Art. 643
 
@@ -8860,11 +8860,11 @@ La società dev’essere iscritta nel registro di commercio del luogo in cui ha 
 
 <sup>4</sup> L’azione si estingue se non è proposta al più tardi entro tre mesi dalla pubblicazione nel *Foglio ufficiale svizzero di commercio.*
 
-[^art_643-1]: Per. abrogato dal n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), con effetto dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^art_643-1]: Per. abrogato dalla cifra I n. 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), con effetto dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 ###### II. Nullità delle azioni emesse prima dell’iscrizione[^ii_nullità_delle_azioni_emesse_prima_del-1]
 
-[^ii_nullità_delle_azioni_emesse_prima_del-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^ii_nullità_delle_azioni_emesse_prima_del-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### Art. 644
 
@@ -8872,7 +8872,7 @@ La società dev’essere iscritta nel registro di commercio del luogo in cui ha 
 
 <sup>2</sup> Chi emette azioni prima dell’iscrizione risponde d’ogni danno derivato dall’emissione.<br>
 
-[^art_644-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_644-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### III. Obbligazioni assunte prima dell’iscrizione
 
@@ -8884,21 +8884,21 @@ La società dev’essere iscritta nel registro di commercio del luogo in cui ha 
 
 ###### Art. 646[^art_646-1]
 
-[^art_646-1]: Abrogato dal n. I della LF del 4 ott. 1991, con effetto dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_646-1]: Abrogato dalla cifra I della LF del 4 ott. 1991, con effetto dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 
 ##### H. Modificazione dello statuto[^h_modificazione_dello_statuto-1]
 
-[^h_modificazione_dello_statuto-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^h_modificazione_dello_statuto-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### Art. 647[^art_647-1]
 
 Ogni deliberazione dell’assemblea generale o del consiglio d’amministrazione che modifichi lo statuto deve risultare da un atto pubblico ed essere iscritta nel registro di commercio.
 
-[^art_647-1]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^art_647-1]: Nuovo testo giusta la cifra I n. 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 ###### Art. 648 e 649[^art_648-1]
 
-[^art_648-1]: Abrogati dal n. I della LF del 4 ott. 1991, con effetto dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_648-1]: Abrogati dalla cifra I della LF del 4 ott. 1991, con effetto dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 
 ##### I. Aumento e riduzione del capitale azionario
 
@@ -8925,19 +8925,19 @@ Ogni deliberazione dell’assemblea generale o del consiglio d’amministrazione
 
 <sup>3</sup> L’aumento del capitale deve essere notificato per l’iscrizione all’ufficio del registro di commercio entro sei mesi dalla deliberazione dell’assemblea generale; in caso contrario la deliberazione decade.
 
-[^art_650-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_650-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### Art. 651[^art_651-1]
 
-[^art_651-1]: Abrogato dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), con effetto dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_651-1]: Abrogato dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), con effetto dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### Art. 651*a*[^art_651a-1]
 
-[^art_651a-1]: Introdotto dal n. I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Abrogato dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), con effetto dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_651a-1]: Introdotto dalla cifra I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Abrogato dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), con effetto dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### 2. Sottoscrizione di azioni[^2_sottoscrizione_di_azioni-1]
 
-[^2_sottoscrizione_di_azioni-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^2_sottoscrizione_di_azioni-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### Art. 652[^art_652-1]
 
@@ -8947,17 +8947,17 @@ Ogni deliberazione dell’assemblea generale o del consiglio d’amministrazione
 
 <sup>3</sup> …[^art_652-3]
 
-[^art_652-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
-[^art_652-2]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_652-3]: Abrogato dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), con effetto dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_652-1]: Nuovo testo giusta la cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_652-2]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_652-3]: Abrogato dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), con effetto dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### Art. 652*a*[^art_652a-1]
 
-[^art_652a-1]: Introdotto dal n. I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Abrogato dall’all. n. 1 della L del 15 giu. 2018 sui servizi finanziari, con effetto dal 1° gen. 2020 ([RU **2019** 4417](https://fedlex.data.admin.ch/eli/oc/2019/758); [FF **2015** 7293](https://fedlex.data.admin.ch/eli/fga/2015/2141)).
+[^art_652a-1]: Introdotto dalla cifra I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Abrogato dall’all. n. 1 della L del 15 giu. 2018 sui servizi finanziari, con effetto dal 1° gen. 2020 ([RU **2019** 4417](https://fedlex.data.admin.ch/eli/oc/2019/758); [FF **2015** 7293](https://fedlex.data.admin.ch/eli/fga/2015/2141)).
 
 ###### 3. Diritto d’opzione e prezzo d’emissione[^3_diritto_d_opzione_e_prezzo_d_emissione-1]
 
-[^3_diritto_d_opzione_e_prezzo_d_emissione-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^3_diritto_d_opzione_e_prezzo_d_emissione-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### Art. 652*b*[^art_652b-1]
 
@@ -8969,23 +8969,23 @@ Ogni deliberazione dell’assemblea generale o del consiglio d’amministrazione
 
 <sup>4</sup> Nessuno dev’essere avvantaggiato o svantaggiato in modo incongruo dalla limitazione o soppressione del diritto d’opzione o dalla fissazione del prezzo d’emissione.[^art_652b-3]
 
-[^art_652b-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
-[^art_652b-2]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_652b-3]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_652b-1]: Introdotto dalla cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_652b-2]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_652b-3]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### 4. Prestazione dei conferimenti[^4_prestazione_dei_conferimenti-1]
 
-[^4_prestazione_dei_conferimenti-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^4_prestazione_dei_conferimenti-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### Art. 652*c*[^art_652c-1]
 
 Salvo disposizione contraria della legge, i conferimenti sono effettuati secondo le norme applicabili in caso di costituzione.<br>
 
-[^art_652c-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_652c-1]: Introdotto dalla cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 
 ###### 5. Aumento mediante capitale proprio[^5_aumento_mediante_capitale_proprio-1]
 
-[^5_aumento_mediante_capitale_proprio-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^5_aumento_mediante_capitale_proprio-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### Art. 652*d*[^art_652d-1]
 
@@ -8998,13 +8998,13 @@ Salvo disposizione contraria della legge, i conferimenti sono effettuati secondo
 
 <sup>3</sup> Se l’aumento di capitale è effettuato mediante conversione di capitale proprio liberamente disponibile, lo statuto deve segnalarlo.[^art_652d-3]
 
-[^art_652d-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
-[^art_652d-2]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_652d-3]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_652d-1]: Introdotto dalla cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_652d-2]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_652d-3]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### 6. Relazione sull’aumento del capitale[^6_relazione_sull_aumento_del_capitale-1]
 
-[^6_relazione_sull_aumento_del_capitale-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^6_relazione_sull_aumento_del_capitale-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### Art. 652*e*[^art_652e-1]
 
@@ -9016,12 +9016,12 @@ Il consiglio d’amministrazione dà in una relazione scritta ragguagli su:
 - 4. il rispetto della deliberazione dell’assemblea generale, in particolare per quanto concerne la limitazione o soppressione del diritto d’opzione e l’utilizzazione dei diritti d’opzione non esercitati o soppressi;
 - 5. le ragioni e l’adeguatezza dei vantaggi speciali accordati a singoli azionisti o ad altri.
 
-[^art_652e-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
-[^art_652e-2]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_652e-1]: Introdotto dalla cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_652e-2]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### 7. Attestazione di verifica[^7_attestazione_di_verifica-1]
 
-[^7_attestazione_di_verifica-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^7_attestazione_di_verifica-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### Art. 652*f*[^art_652f-1]
 
@@ -9029,8 +9029,8 @@ Il consiglio d’amministrazione dà in una relazione scritta ragguagli su:
 
 <sup>2</sup> L’attestazione di verifica non è necessaria se i conferimenti relativi al nuovo capitale azionario sono effettuati in denaro, il capitale azionario non è aumentato al fine di procedere ad un’assunzione di beni e i diritti d’opzione non sono limitati o soppressi.
 
-[^art_652f-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
-[^art_652f-2]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^art_652f-1]: Introdotto dalla cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_652f-2]: Nuovo testo giusta la cifra I n. 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 ###### 8. Modificazione dello statuto e accertamenti del consiglio d’amministrazione
 
@@ -9046,7 +9046,7 @@ Il consiglio d’amministrazione dà in una relazione scritta ragguagli su:
 
 <sup>2</sup> La deliberazione sulla modificazione dello statuto e gli accertamenti devono risultare da un atto pubblico. Il pubblico ufficiale menziona i singoli documenti su cui si fonda l’aumento del capitale e attesta che questi gli sono stati esibiti. Tali documenti devono essere acclusi all’atto pubblico.
 
-[^art_652g-1]: Introdotto dal n. I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_652g-1]: Introdotto dalla cifra I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### 9. Nullità delle azioni emesse prima dell’iscrizione
 
@@ -9054,7 +9054,7 @@ Il consiglio d’amministrazione dà in una relazione scritta ragguagli su:
 
 Le azioni emesse prima dell’iscrizione dell’aumento del capitale nel registro di commercio sono nulle; la nullità non influisce sugli obblighi derivanti dalla loro sottoscrizione.
 
-[^art_652h-1]: Introdotto dal n. I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_652h-1]: Introdotto dalla cifra I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### II. Aumento con capitale condizionale
 
@@ -9070,8 +9070,8 @@ Le azioni emesse prima dell’iscrizione dell’aumento del capitale nel registr
 
 <sup>4</sup> Sono fatte salve le disposizioni della legge dell’8 novembre 1934[^art_653-2] sulle banche concernenti il capitale convertibile.
 
-[^art_653-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_653-2]: [RS **952.0**](https://fedlex.data.admin.ch/eli/cc/51/117_121_129)
+[^art_653-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_653-2]: [RS **952.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11561)
 
 ###### 2. Limiti
 
@@ -9081,8 +9081,8 @@ Le azioni emesse prima dell’iscrizione dell’aumento del capitale nel registr
 
 <sup>2</sup> Il conferimento effettuato deve corrispondere almeno al valore nominale.
 
-[^art_653a-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
-[^art_653a-2]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_653a-1]: Introdotto dalla cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_653a-2]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### 3. Base statutaria
 
@@ -9105,11 +9105,11 @@ Le azioni emesse prima dell’iscrizione dell’aumento del capitale nel registr
 
 <sup>3</sup> Sono nulli i diritti di conversione o d’opzione accordati prima dell’iscrizione nel registro di commercio della disposizione statutaria sull’aumento del capitale con capitale condizionale.[^art_653b-5]
 
-[^art_653b-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
-[^art_653b-2]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_653b-3]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_653b-4]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_653b-5]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_653b-1]: Introdotto dalla cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_653b-2]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_653b-3]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_653b-4]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_653b-5]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### 4. Tutela degli azionisti
 
@@ -9126,7 +9126,7 @@ Le azioni emesse prima dell’iscrizione dell’aumento del capitale nel registr
 
 <sup>4</sup> La limitazione o la soppressione del diritto d’opzione o del diritto preferenziale di sottoscrizione non deve avvantaggiare o svantaggiare alcuno in modo incongruo.
 
-[^art_653c-1]: Introdotto dal n. I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_653c-1]: Introdotto dalla cifra I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### 5. Tutela dei titolari di un diritto di conversione o d’opzione
 
@@ -9136,8 +9136,8 @@ Le azioni emesse prima dell’iscrizione dell’aumento del capitale nel registr
 
 <sup>2</sup> I diritti di conversione o d’opzione possono essere pregiudicati per effetto di un aumento del capitale azionario, di un’emissione di nuovi diritti di conversione o di opzione o in altra guisa, soltanto se il prezzo di conversione è abbassato o una compensazione adeguata è accordata in altro modo ai titolari oppure se anche gli azionisti subiscono lo stesso pregiudizio.
 
-[^art_653d-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
-[^art_653d-2]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_653d-1]: Introdotto dalla cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_653d-2]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### 6. Attuazione dell’aumento
 
@@ -9151,10 +9151,10 @@ Le azioni emesse prima dell’iscrizione dell’aumento del capitale nel registr
 
 <sup>3</sup> I diritti dell’azionista nascono non appena sia stato adempiuto l’obbligo del conferimento.
 
-[^art_653e-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
-[^art_653e-2]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_653e-3]: [RS **952.0**](https://fedlex.data.admin.ch/eli/cc/51/117_121_129)
-[^art_653e-4]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_653e-1]: Introdotto dalla cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_653e-2]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_653e-3]: [RS **952.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11561)
+[^art_653e-4]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### b. Attestazione di verifica
 
@@ -9164,7 +9164,7 @@ Le azioni emesse prima dell’iscrizione dell’aumento del capitale nel registr
 
 <sup>2</sup> Il consiglio d’amministrazione può disporre che tale verifica sia eseguita anteriormente.
 
-[^art_653f-1]: Introdotto dal n. I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_653f-1]: Introdotto dalla cifra I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### c. Modificazione dello statuto e accertamenti del consiglio d’amministrazione
 
@@ -9181,11 +9181,11 @@ Le azioni emesse prima dell’iscrizione dell’aumento del capitale nel registr
 
 <sup>3</sup> La decisione relativa alla modificazione dello statuto e gli accertamenti devono risultare da un atto pubblico. Il pubblico ufficiale menziona i singoli documenti su cui si fonda l’aumento del capitale e attesta che questi gli sono stati esibiti. Tali documenti devono essere acclusi all’atto pubblico.
 
-[^art_653g-1]: Introdotto dal n. I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_653g-1]: Introdotto dalla cifra I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### Art. 653*h*[^art_653h-1]
 
-[^art_653h-1]: Introdotto dal n. I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Abrogato dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), con effetto dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_653h-1]: Introdotto dalla cifra I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Abrogato dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), con effetto dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### 7. Abrogazione
 
@@ -9199,7 +9199,7 @@ Le azioni emesse prima dell’iscrizione dell’aumento del capitale nel registr
 
 <sup>2</sup> Lo statuto può essere modificato soltanto se un perito revisore abilitato ha attestato per scritto questi fatti.
 
-[^art_653i-1]: Introdotto dal n. I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_653i-1]: Introdotto dalla cifra I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### III. Riduzione del capitale azionario
 
@@ -9217,7 +9217,7 @@ Le azioni emesse prima dell’iscrizione dell’aumento del capitale nel registr
 
 <sup>4</sup> La riduzione del capitale azionario deve essere notificata per l’iscrizione all’ufficio del registro di commercio entro sei mesi dalla deliberazione dell’assemblea generale; in caso contrario la deliberazione decade.
 
-[^art_653j-1]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_653j-1]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### b. Garanzia dei crediti
 
@@ -9229,7 +9229,7 @@ Le azioni emesse prima dell’iscrizione dell’aumento del capitale nel registr
 
 <sup>3</sup> L’obbligo di prestare garanzia si estingue se la società soddisfa il credito o prova che la riduzione del capitale azionario non compromette il soddisfacimento del credito. In presenza dell’attestazione di verifica, si presume che il soddisfacimento del credito non sia compromesso.
 
-[^art_653k-1]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_653k-1]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### c. Conto intermedio
 
@@ -9237,7 +9237,7 @@ Le azioni emesse prima dell’iscrizione dell’aumento del capitale nel registr
 
 Se la data di chiusura del bilancio precede di oltre sei mesi quella in cui l’assemblea generale delibera la riduzione del capitale, la società deve stilare un conto intermedio.
 
-[^art_653l-1]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_653l-1]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### d. Attestazione di verifica
 
@@ -9247,7 +9247,7 @@ Se la data di chiusura del bilancio precede di oltre sei mesi quella in cui l’
 
 <sup>2</sup> Se l’attestazione di verifica è già disponibile quando l’assemblea generale delibera sulla riduzione del capitale azionario, il consiglio d’amministrazione informa sull’esito della verifica. Il perito revisore abilitato deve presenziare all’assemblea generale, a meno che quest’ultima non abbia deciso all’unanimità di rinunciare alla sua presenza.
 
-[^art_653m-1]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_653m-1]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### e. Deliberazione dell’assemblea generale
 
@@ -9259,7 +9259,7 @@ La deliberazione dell’assemblea generale concernente la riduzione del capitale
 - 2. le modalità di esecuzione della riduzione del capitale azionario, specificando segnatamente se la riduzione è effettuata mediante la riduzione del valore nominale o la soppressione di azioni;
 - 3. l’impiego dell’ammontare della riduzione del capitale.
 
-[^art_653n-1]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_653n-1]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### f. Modificazione dello statuto e accertamenti del consiglio d’amministrazione; iscrizione nel registro di commercio
 
@@ -9271,7 +9271,7 @@ La deliberazione dell’assemblea generale concernente la riduzione del capitale
 
 <sup>3</sup> I mezzi resisi disponibili a seguito della riduzione del capitale possono essere distribuiti agli azionisti soltanto dopo che la riduzione è stata iscritta nel registro di commercio.
 
-[^art_653o-1]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_653o-1]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### 2. Riduzione del capitale in caso di bilancio in disavanzo
 
@@ -9281,7 +9281,7 @@ La deliberazione dell’assemblea generale concernente la riduzione del capitale
 
 <sup>2</sup> La deliberazione dell’assemblea generale contiene le indicazioni di cui all’articolo 653*n*. Fa riferimento all’esito della relazione di revisione e modifica lo statuto.
 
-[^art_653p-1]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_653p-1]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### 3. Riduzione e aumento simultanei
 
@@ -9295,7 +9295,7 @@ La deliberazione dell’assemblea generale concernente la riduzione del capitale
 
 <sup>3</sup> Il consiglio d’amministrazione non deve adeguare lo statuto se il numero e il valore nominale delle azioni, nonché l’ammontare dei conferimenti effettuati rimangono invariati.
 
-[^art_653q-1]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_653q-1]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### b. Soppressione delle azioni
 
@@ -9305,7 +9305,7 @@ La deliberazione dell’assemblea generale concernente la riduzione del capitale
 
 <sup>2</sup> All’atto dell’aumento del capitale azionario, gli azionisti hanno un diritto d’opzione di cui non possono essere privati.
 
-[^art_653r-1]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_653r-1]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### IV. Margine di variazione del capitale
 
@@ -9321,7 +9321,7 @@ La deliberazione dell’assemblea generale concernente la riduzione del capitale
 
 <sup>4</sup> Lo statuto può autorizzare il consiglio d’amministrazione a ridurre il capitale azionario soltanto se la società non ha rinunciato alla revisione limitata del conto annuale.
 
-[^art_653s-1]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_653s-1]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### 2. Basi statutarie
 
@@ -9342,7 +9342,7 @@ La deliberazione dell’assemblea generale concernente la riduzione del capitale
 
 <sup>2</sup> Scaduta la durata di validità dell’autorizzazione, il consiglio d’amministrazione abroga le disposizioni statutarie relative al margine di variazione del capitale.
 
-[^art_653t-1]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_653t-1]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### 3. Aumento e riduzione del capitale azionario entro il margine di variazione del capitale
 
@@ -9358,7 +9358,7 @@ La deliberazione dell’assemblea generale concernente la riduzione del capitale
 
 <sup>5</sup> Per il rimanente, si applicano per analogia le disposizioni concernenti l’aumento ordinario, l’aumento con capitale condizionale e la riduzione del capitale.
 
-[^art_653u-1]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_653u-1]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### 4. Aumento o riduzione del capitale azionario da parte dell’assemblea generale
 
@@ -9368,13 +9368,13 @@ La deliberazione dell’assemblea generale concernente la riduzione del capitale
 
 <sup>2</sup> Se l’assemblea generale decide di introdurre un capitale condizionale, il limite superiore e il limite inferiore del margine di variazione del capitale sono innalzati nella misura corrispondente all’aumento del capitale azionario. In luogo di quanto precede, l’assemblea generale può autorizzare in seguito il consiglio d’amministrazione ad aumentare il capitale con capitale condizionale, entro i limiti del margine di variazione esistente.
 
-[^art_653v-1]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_653v-1]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### V. Azioni privilegiate
 
 ###### 1. Condizioni[^1_condizioni-1]
 
-[^1_condizioni-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^1_condizioni-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### Art. 654
 
@@ -9386,11 +9386,11 @@ La deliberazione dell’assemblea generale concernente la riduzione del capitale
 
 ###### Art. 655[^art_655-1]
 
-[^art_655-1]: Abrogato dal n. I della LF del 4 ott. 1991, con effetto dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_655-1]: Abrogato dalla cifra I della LF del 4 ott. 1991, con effetto dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 
 ###### 2. Diritti inerenti alle azioni privilegiate[^2_diritti_inerenti_alle_azioni_privilegi-1]
 
-[^2_diritti_inerenti_alle_azioni_privilegi-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^2_diritti_inerenti_alle_azioni_privilegi-1]: Nuovo testo giusta la cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 
 ###### Art. 656
 
@@ -9402,7 +9402,7 @@ La deliberazione dell’assemblea generale concernente la riduzione del capitale
 
 ###### I. Nozione; disposizioni applicabili[^i_nozione_disposizioni_applicabili-1]
 
-[^i_nozione_disposizioni_applicabili-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^i_nozione_disposizioni_applicabili-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### Art. 656*a*[^art_656a-1]
 
@@ -9421,10 +9421,10 @@ La deliberazione dell’assemblea generale concernente la riduzione del capitale
 
 <sup>5</sup> Per la conversione di azioni in buoni di partecipazione occorre il consenso di tutti gli azionisti interessati.[^art_656a-4]
 
-[^art_656a-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
-[^art_656a-2]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_656a-3]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_656a-4]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_656a-1]: Introdotto dalla cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_656a-2]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_656a-3]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_656a-4]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### II. Capitale di partecipazione e capitale azionario
 
@@ -9458,7 +9458,7 @@ La deliberazione dell’assemblea generale concernente la riduzione del capitale
 - 1. il diritto di chiedere la convocazione dell’assemblea generale;
 - 2. il diritto di chiedere l’iscrizione di oggetti all’ordine del giorno e il diritto di proposta.
 
-[^art_656b-1]: Introdotto dal n. I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_656b-1]: Introdotto dalla cifra I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### III. Statuto giuridico del partecipante
 
@@ -9472,13 +9472,13 @@ La deliberazione dell’assemblea generale concernente la riduzione del capitale
 
 <sup>3</sup> Alle stesse condizioni previste per l’azionista, il partecipante ha diritto di chiedere l’istituzione di una verifica speciale. Se lo statuto non gli accorda diritti più ampi, il partecipante può chiedere per scritto all’assemblea generale di ottenere ragguagli, di consultare documenti o di istituire una verifica speciale.[^art_656c-3]
 
-[^art_656c-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
-[^art_656c-2]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_656c-3]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_656c-1]: Introdotto dalla cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_656c-2]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_656c-3]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### 2. Comunicazione della convocazione e informazione sulle deliberazioni dell’assemblea generale[^2_comunicazione_della_convocazione_e_inf-1]
 
-[^2_comunicazione_della_convocazione_e_inf-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^2_comunicazione_della_convocazione_e_inf-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### Art. 656*d*[^art_656d-1]
 
@@ -9486,8 +9486,8 @@ La deliberazione dell’assemblea generale concernente la riduzione del capitale
 
 <sup>2</sup> Ogni partecipante può chiedere che il verbale gli sia reso accessibile entro 30 giorni dall’assemblea generale.[^art_656d-2]
 
-[^art_656d-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
-[^art_656d-2]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_656d-1]: Introdotto dalla cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_656d-2]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### 3. Rappresentanza in seno al consiglio d’amministrazione
 
@@ -9495,7 +9495,7 @@ La deliberazione dell’assemblea generale concernente la riduzione del capitale
 
 Lo statuto può accordare ai partecipanti il diritto di avere un rappresentante nel consiglio d’amministrazione.
 
-[^art_656e-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_656e-1]: Introdotto dalla cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 
 ###### 4. Diritti patrimoniali
 
@@ -9511,7 +9511,7 @@ Lo statuto può accordare ai partecipanti il diritto di avere un rappresentante 
 
 <sup>4</sup> Salvo disposizione contraria dello statuto, i privilegi e i diritti sociali statutari dei partecipanti possono essere soppressi o limitati soltanto con il consenso di una speciale assemblea dei partecipanti interessati e dell’assemblea generale degli azionisti.
 
-[^art_656f-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_656f-1]: Introdotto dalla cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 
 ###### b. Diritti d’opzione
 
@@ -9523,11 +9523,11 @@ Lo statuto può accordare ai partecipanti il diritto di avere un rappresentante 
 
 <sup>3</sup> Se è aumentato solo il capitale di partecipazione o solo il capitale azionario, o se uno di essi è aumentato in misura maggiore dell’altro, i diritti d’opzione devono essere ripartiti in modo da permettere agli azionisti e ai partecipanti di conservare la proporzione del capitale complessivo che possedevano sino allora.
 
-[^art_656g-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_656g-1]: Introdotto dalla cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 
 ##### K. Buoni di partecipazione[^k_buoni_di_partecipazione-1]
 
-[^k_buoni_di_partecipazione-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^k_buoni_di_partecipazione-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### Art. 657[^art_657-1]
 
@@ -9541,11 +9541,11 @@ Lo statuto può accordare ai partecipanti il diritto di avere un rappresentante 
 
 <sup>5</sup> Buoni di godimento a favore dei promotori possono essere deliberati solo nei limiti stabiliti dallo statuto primitivo.
 
-[^art_657-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_657-1]: Nuovo testo giusta la cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 
 ###### Art. 658[^art_658-1]
 
-[^art_658-1]: Abrogato dal n. I della LF del 4 ott. 1991, con effetto dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_658-1]: Abrogato dalla cifra I della LF del 4 ott. 1991, con effetto dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 
 ##### L. Azioni proprie
 
@@ -9559,7 +9559,7 @@ Lo statuto può accordare ai partecipanti il diritto di avere un rappresentante 
 
 <sup>3</sup> Se le azioni sono acquistate nell’ambito di una restrizione della trasferibilità o di un’azione di scioglimento, il limite massimo è del 20 per cento. Nella misura in cui eccedono il 10 per cento del capitale azionario, le azioni proprie devono, nel termine di due anni, essere alienate o soppresse mediante una riduzione del capitale.
 
-[^art_659-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_659-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### II. Conseguenze dell’acquisto
 
@@ -9573,7 +9573,7 @@ Lo statuto può accordare ai partecipanti il diritto di avere un rappresentante 
 
 <sup>4</sup> La società è tenuta a iscrivere a bilancio, quale posta negativa del capitale proprio (art. 959*a* cpv. 2 n. 3 lett. e), un importo corrispondente al valore d’acquisto delle azioni proprie.
 
-[^art_659a-1]: Introdotto dal n. I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_659a-1]: Introdotto dalla cifra I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### III. Azioni proprie in seno al gruppo
 
@@ -9583,7 +9583,7 @@ Lo statuto può accordare ai partecipanti il diritto di avere un rappresentante 
 
 <sup>2</sup> Per le azioni di cui al capoverso 1, la società controllante è tenuta a costituire una riserva legale da utili a sé stante il cui ammontare corrisponda al loro valore d’acquisto.
 
-[^art_659b-1]: Introdotto dal n. I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_659b-1]: Introdotto dalla cifra I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 #### Capo secondo: Diritti ed obblighi degli azionisti
 
@@ -9599,7 +9599,7 @@ Lo statuto può accordare ai partecipanti il diritto di avere un rappresentante 
 
 <sup>3</sup> Sono salvi i privilegi accordati dallo statuto a determinate categorie di azioni.
 
-[^art_660-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_660-1]: Nuovo testo giusta la cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 
 ###### II. Computo
 
@@ -9609,57 +9609,57 @@ Salvo diversa disposizione dello statuto, le quote d’utili netti e d’avanzo 
 
 ###### Art. 662[^art_662-1]
 
-[^art_662-1]: Abrogato dal n. I 1 della LF del 23 dic. 2011 (Diritto contabile), con effetto dal 1° gen. 2013 ([RU **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [FF **2008** 1321](https://fedlex.data.admin.ch/eli/fga/2008/416)).
+[^art_662-1]: Abrogato dalla cifra I n. 1 della LF del 23 dic. 2011 (Diritto contabile), con effetto dal 1° gen. 2013 ([RU **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [FF **2008** 1321](https://fedlex.data.admin.ch/eli/fga/2008/416)).
 
 ###### Art. 662*a*[^art_662a-1]
 
-[^art_662a-1]: Introdotto dal n. I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Abrogato dal n. I 1 della LF del 23 dic. 2011 (Diritto contabile), con effetto dal 1° gen. 2013 ([RU **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [FF **2008** 1321](https://fedlex.data.admin.ch/eli/fga/2008/416)).
+[^art_662a-1]: Introdotto dalla cifra I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Abrogato dal n. I 1 della LF del 23 dic. 2011 (Diritto contabile), con effetto dal 1° gen. 2013 ([RU **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [FF **2008** 1321](https://fedlex.data.admin.ch/eli/fga/2008/416)).
 
 ###### Art. 663[^art_663-1]
 
-[^art_663-1]: Abrogato dal n. I 1 della LF del 23 dic. 2011 (Diritto contabile), con effetto dal 1° gen. 2013 ([RU **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [FF **2008** 1321](https://fedlex.data.admin.ch/eli/fga/2008/416)).
+[^art_663-1]: Abrogato dalla cifra I n. 1 della LF del 23 dic. 2011 (Diritto contabile), con effetto dal 1° gen. 2013 ([RU **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [FF **2008** 1321](https://fedlex.data.admin.ch/eli/fga/2008/416)).
 
 ###### Art. 663*a* e 663*b*[^art_663a-1]
 
-[^art_663a-1]: Introdotti dal n. I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Abrogati dal n. I 1 della LF del 23 dic. 2011 (Diritto contabile), con effetto dal 1° gen. 2013 ([RU **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [FF **2008** 1321](https://fedlex.data.admin.ch/eli/fga/2008/416)).
+[^art_663a-1]: Introdotti dalla cifra I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Abrogati dalla cifra I n. 1 della LF del 23 dic. 2011 (Diritto contabile), con effetto dal 1° gen. 2013 ([RU **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [FF **2008** 1321](https://fedlex.data.admin.ch/eli/fga/2008/416)).
 
 ##### B. …
 
-###### Art. 663*b*<sup>bis </sup>[^art_663bbis-1]
+###### Art. 663*b*<sup>bis</sup>[^art_663bbis-1]
 
-[^art_663bbis-1]: Introdotto dal n. I della LF del 7 ott. 2005 (trasparenza delle retribuzioni corrisposte ai membri del consiglio d’amministrazione e della direzione) ([RU **2006** 2629](https://fedlex.data.admin.ch/eli/oc/2006/401); [FF **2004** 3995](https://fedlex.data.admin.ch/eli/fga/2004/731)). Abrogato dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), con effetto dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_663bbis-1]: Introdotto dalla cifra I della LF del 7 ott. 2005 (trasparenza delle retribuzioni corrisposte ai membri del consiglio d’amministrazione e della direzione) ([RU **2006** 2629](https://fedlex.data.admin.ch/eli/oc/2006/401); [FF **2004** 3995](https://fedlex.data.admin.ch/eli/fga/2004/731)). Abrogato dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), con effetto dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### Art. 663*c*[^art_663c-1]
 
-[^art_663c-1]: Introdotto dal n. I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Abrogato dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), con effetto dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_663c-1]: Introdotto dalla cifra I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Abrogato dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), con effetto dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### Art. 663*d a* 663*h*[^art_663d-1]
 
-[^art_663d-1]: Introdotti dal n. I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Abrogato dal n. I 1 della LF del 23 dic. 2011 (Diritto contabile), con effetto dal 1° gen. 2013 ([RU **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [FF **2008** 1321](https://fedlex.data.admin.ch/eli/fga/2008/416)).
+[^art_663d-1]: Introdotti dalla cifra I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Abrogato dal n. I 1 della LF del 23 dic. 2011 (Diritto contabile), con effetto dal 1° gen. 2013 ([RU **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [FF **2008** 1321](https://fedlex.data.admin.ch/eli/fga/2008/416)).
 
 ###### Art. 664 e 665[^art_664-1]
 
-[^art_664-1]: Abrogati dal n. I 1 della LF del 23 dic. 2011 (Diritto contabile), con effetto dal 1° gen. ([RU **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [FF **2008** 1321](https://fedlex.data.admin.ch/eli/fga/2008/416)).
+[^art_664-1]: Abrogati dalla cifra I n. 1 della LF del 23 dic. 2011 (Diritto contabile), con effetto dal 1° gen. ([RU **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [FF **2008** 1321](https://fedlex.data.admin.ch/eli/fga/2008/416)).
 
 ###### Art. 665*a*[^art_665a-1]
 
-[^art_665a-1]: Introdotto dal n. I della LF del 4 ott. 1991([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Abrogato dal n. I 1 della LF del 23 dic. 2011 (Diritto contabile), con effetto dal 1° gen. 2013 ([RU **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [FF **2008** 1321](https://fedlex.data.admin.ch/eli/fga/2008/416)).
+[^art_665a-1]: Introdotto dalla cifra I della LF del 4 ott. 1991([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Abrogato dalla cifra I n. 1 della LF del 23 dic. 2011 (Diritto contabile), con effetto dal 1° gen. 2013 ([RU **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [FF **2008** 1321](https://fedlex.data.admin.ch/eli/fga/2008/416)).
 
 ###### Art. 666 e 667[^art_666-1]
 
-[^art_666-1]: Abrogati dal n. I 1 della LF del 23 dic. 2011 (Diritto contabile), con effetto dal 1° gen. 2013 ([RU **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [FF **2008** 1321](https://fedlex.data.admin.ch/eli/fga/2008/416)).
+[^art_666-1]: Abrogati dalla cifra I n. 1 della LF del 23 dic. 2011 (Diritto contabile), con effetto dal 1° gen. 2013 ([RU **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [FF **2008** 1321](https://fedlex.data.admin.ch/eli/fga/2008/416)).
 
 ###### Art. 668[^art_668-1]
 
-[^art_668-1]: Abrogato dal n. I della LF del 4 ott. 1991, con effetto dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_668-1]: Abrogato dalla cifra I della LF del 4 ott. 1991, con effetto dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 
 ###### Art. 669[^art_669-1]
 
-[^art_669-1]: Abrogato dal n. I 1 della LF del 23 dic. 2011 (Diritto contabile), con effetto dal 1° gen. 2013 ([RU **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [FF **2008** 1321](https://fedlex.data.admin.ch/eli/fga/2008/416)).
+[^art_669-1]: Abrogato dalla cifra I n. 1 della LF del 23 dic. 2011 (Diritto contabile), con effetto dal 1° gen. 2013 ([RU **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [FF **2008** 1321](https://fedlex.data.admin.ch/eli/fga/2008/416)).
 
 ###### Art. 670[^art_670-1]
 
-[^art_670-1]: Abrogato dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), con effetto dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_670-1]: Abrogato dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), con effetto dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ##### C. Riserve
 
@@ -9679,11 +9679,11 @@ Salvo diversa disposizione dello statuto, le quote d’utili netti e d’avanzo 
 
 <sup>4</sup> Nel calcolare i valori soglia secondo i capoversi 2 e 3 non può essere tenuto conto della riserva legale da utili per azioni proprie in seno al gruppo (art. 659*b*) né della riserva legale da utili risultante da rivalutazioni (art. 725*c*).
 
-[^art_671-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_671-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### Art. 671*a e* 671*b*[^art_671a-1]
 
-[^art_671a-1]: Introdotti dal n. I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Abrogati dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), con effetto dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_671a-1]: Introdotti dalla cifra I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Abrogati dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), con effetto dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### II. Riserva legale da utili
 
@@ -9695,7 +9695,7 @@ Salvo diversa disposizione dello statuto, le quote d’utili netti e d’avanzo 
 
 <sup>3</sup> Alla determinazione e all’impiego della riserva legale da utili si applica per analogia l’articolo 671 capoversi 2, 3 e 4.
 
-[^art_672-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_672-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### III. Riserve facoltative da utili
 
@@ -9707,7 +9707,7 @@ Salvo diversa disposizione dello statuto, le quote d’utili netti e d’avanzo 
 
 <sup>3</sup> L’assemblea generale delibera circa l’impiego delle riserve facoltative da utili; sono fatte salve le disposizioni sulla compensazione delle perdite.
 
-[^art_673-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_673-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### IV. Compensazione delle perdite
 
@@ -9722,13 +9722,13 @@ Salvo diversa disposizione dello statuto, le quote d’utili netti e d’avanzo 
 
 <sup>2</sup> Anziché essere compensate con la riserva legale da utili o con la riserva legale da capitale, le perdite rimanenti possono essere riportate in tutto o in parte nel nuovo conto annuale.
 
-[^art_674-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_674-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ##### D. Dividendi, interessi per il periodo d’avviamento e tantièmes
 
 ###### I. Dividendi[^i_dividendi-1]
 
-[^i_dividendi-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^i_dividendi-1]: Nuovo testo giusta la cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 
 ###### Art. 675
 
@@ -9738,8 +9738,8 @@ Salvo diversa disposizione dello statuto, le quote d’utili netti e d’avanzo 
 
 <sup>3</sup> I dividendi possono essere determinati soltanto dopo che alla riserva legale da utili e alle riserve facoltative da utili siano state assegnate le somme loro destinate.[^art_675-2]
 
-[^art_675-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
-[^art_675-2]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_675-1]: Nuovo testo giusta la cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_675-2]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### II. Acconti sui dividendi
 
@@ -9751,11 +9751,11 @@ Salvo diversa disposizione dello statuto, le quote d’utili netti e d’avanzo 
 
 <sup>3</sup> Si applicano inoltre le disposizioni sui dividendi (art. 660 cpv. 1 e 3, 661, 671–674, 675 cpv. 2, 677, 678, 731 e 958*e*).
 
-[^art_675a-1]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_675a-1]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### III. Interessi per il periodo d’avviamento[^iii_interessi_per_il_periodo_d_avviament-1]
 
-[^iii_interessi_per_il_periodo_d_avviament-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^iii_interessi_per_il_periodo_d_avviament-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### Art. 676
 
@@ -9765,13 +9765,13 @@ Salvo diversa disposizione dello statuto, le quote d’utili netti e d’avanzo 
 
 ###### IV. Partecipazione agli utili (tantièmes)[^iv_partecipazione_agli_utili_tantièmes-1]
 
-[^iv_partecipazione_agli_utili_tantièmes-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^iv_partecipazione_agli_utili_tantièmes-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### Art. 677[^art_677-1]
 
 Quote di utili possono essere attribuite agli amministratori solo se prelevate sull’utile risultante dal bilancio, dopo l’assegnazione alla riserva legale e la ripartizione, tra gli azionisti, di un dividendo del 5 per cento o della percentuale superiore che fosse prevista nello statuto.
 
-[^art_677-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_677-1]: Nuovo testo giusta la cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 
 ##### E. Restituzione di prestazioni
 
@@ -9791,7 +9791,7 @@ Quote di utili possono essere attribuite agli amministratori solo se prelevate s
 
 <sup>6</sup> Nel fallimento della società si applica per analogia l’articolo 757.
 
-[^art_678-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_678-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### II. Prescrizione
 
@@ -9801,11 +9801,11 @@ Quote di utili possono essere attribuite agli amministratori solo se prelevate s
 
 <sup>2</sup> Se il fatto commesso dal beneficiario costituisce un fatto punibile, l’azione di restituzione si prescrive al più presto alla scadenza del termine di prescrizione dell’azione penale. Se la prescrizione dell’azione penale si estingue a seguito di una sentenza penale di prima istanza, l’azione civile si prescrive al più presto in tre anni dalla comunicazione della sentenza.**<br>**
 
-[^art_678a-1]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_678a-1]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### III. Partecipazioni agli utili in caso di fallimento della società[^iii_partecipazioni_agli_utili_in_caso_di-1]
 
-[^iii_partecipazioni_agli_utili_in_caso_di-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^iii_partecipazioni_agli_utili_in_caso_di-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### Art. 679[^art_679-1]
 
@@ -9813,7 +9813,7 @@ Quote di utili possono essere attribuite agli amministratori solo se prelevate s
 
 <sup>2</sup> …[^art_679-2]
 
-[^art_679-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_679-1]: Nuovo testo giusta la cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 [^art_679-2]: Abrogato dall’all. della LF del 21 giu. 2013, con effetto dal 1° gen. 2014 ([RU **2013** 4111](https://fedlex.data.admin.ch/eli/oc/2013/757); [FF **2010** 5667](https://fedlex.data.admin.ch/eli/fga/2010/1144)).
 
 ##### F. Versamenti degli azionisti
@@ -9838,7 +9838,7 @@ Quote di utili possono essere attribuite agli amministratori solo se prelevate s
 
 <sup>3</sup> Lo statuto può anche comminare una pena convenzionale all’azionista moroso.
 
-[^art_681-1]: Nuovo termine giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Di detta mod. è tenuto cono in tutte le disp. menzionate nella RU.
+[^art_681-1]: Nuovo termine giusta la cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Di detta mod. è tenuto cono in tutte le disp. menzionate nella RU.
 
 ###### 2. Diffida al pagamento
 
@@ -9850,7 +9850,7 @@ Quote di utili possono essere attribuite agli amministratori solo se prelevate s
 
 <sup>3</sup> L’azionista moroso risponde verso la società della perdita da essa subita nell’emissione delle azioni destinate a sostituire quelle annullate.
 
-[^art_682-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_682-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ##### G. Emissione e trasferimento delle azioni
 
@@ -9870,7 +9870,19 @@ Quote di utili possono essere attribuite agli amministratori solo se prelevate s
 
 <sup>2</sup> Il trasferimento in virtù di un negozio giuridico può farsi mediante consegna all’acquirente del titolo girato.
 
-[^art_684-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_684-1]: Nuovo testo giusta la cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+
+###### III. Società oberate di debiti senza attività commerciale e senza attivi
+
+###### Art. 684*a*[^art_684a-1]
+
+<sup>1</sup> Il trasferimento di azioni è nullo se la società non esercita più un’attività commerciale, non ha più attivi realizzabili ed è oberata di debiti.
+
+<sup>2</sup> Se, in relazione a una notificazione, ha un sospetto fondato di un tale trasferimento di azioni, l’ufficio del registro di commercio intima alla società di produrre l’ultimo conto annuale firmato e, se la società ha designato un ufficio di revisione, l’ultimo conto annuale verificato. Se la società non dà seguito alla richiesta o se il conto annuale conferma il sospetto, l’ufficio del registro di commercio rifiuta l’iscrizione.
+
+<sup>3</sup> È fatto salvo l’articolo 934.
+
+[^art_684a-1]: Introdotto dalla cifra I n. 1 della LF del 18 mar. 2022 sulla lotta contro l’abuso del fallimento, in vigore dal 1° gen. 2025 ([RU **2023** 628](https://fedlex.data.admin.ch/eli/oc/2023/628); [FF **2019** 4321](https://fedlex.data.admin.ch/eli/fga/2019/1847)).
 
 ##### H. Limitazione della trasferibilità
 
@@ -9882,7 +9894,7 @@ Quote di utili possono essere attribuite agli amministratori solo se prelevate s
 
 <sup>2</sup> L’approvazione può essere rifiutata solo se la solvibilità dell’acquirente è dubbia e se non sono state fornite le garanzie chieste dalla società.
 
-[^art_685-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_685-1]: Nuovo testo giusta la cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 
 ###### II. Limitazione statutaria
 
@@ -9896,7 +9908,7 @@ Quote di utili possono essere attribuite agli amministratori solo se prelevate s
 
 <sup>3</sup> Se la società entra in liquidazione, la limitazione della trasferibilità decade.
 
-[^art_685a-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_685a-1]: Introdotto dalla cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 
 ###### 2. Azioni nominative non quotate in borsa
 
@@ -9918,7 +9930,7 @@ Quote di utili possono essere attribuite agli amministratori solo se prelevate s
 
 <sup>7</sup> Lo statuto non può stabilire condizioni che rendano più difficile la trasferibilità.
 
-[^art_685b-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_685b-1]: Introdotto dalla cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 [^art_685b-2]: Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC – [RU **1974** 1051](https://fedlex.data.admin.ch/eli/oc/1974/1051_1051_1051)).
 
 ###### b. Effetti
@@ -9931,7 +9943,7 @@ Quote di utili possono essere attribuite agli amministratori solo se prelevate s
 
 <sup>3</sup> L’approvazione si considera accordata se la società non respinge la relativa domanda entro tre mesi dalla ricezione o se la respinge a torto.
 
-[^art_685c-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_685c-1]: Introdotto dalla cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 
 ###### 3. Azioni nominative quotate in borsa
 
@@ -9945,8 +9957,8 @@ Quote di utili possono essere attribuite agli amministratori solo se prelevate s
 
 <sup>3</sup> Se azioni nominative quotate[^art_685d-3] in borsa sono state acquistate per successione, divisione ereditaria o in virtù del regime matrimoniale dei beni, l’acquirente non può essere rifiutato come azionista.
 
-[^art_685d-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
-[^art_685d-2]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_685d-1]: Introdotto dalla cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_685d-2]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 [^art_685d-3]: Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC – [RU **1974** 1051](https://fedlex.data.admin.ch/eli/oc/1974/1051_1051_1051)).
 
 ###### b. Obbligo di annunciare
@@ -9955,7 +9967,7 @@ Quote di utili possono essere attribuite agli amministratori solo se prelevate s
 
 Se azioni nominative quotate in borsa sono vendute in borsa, la banca dell’alienante annuncia senza indugio alla società il nome dell’alienante e il numero di azioni vendute.
 
-[^art_685e-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_685e-1]: Introdotto dalla cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 
 ###### c. Trasferimento dei diritti
 
@@ -9969,7 +9981,7 @@ Se azioni nominative quotate in borsa sono vendute in borsa, la banca dell’ali
 
 <sup>4</sup> Qualora l’acquirente venga illecitamente rifiutato come azionista, la società è tenuta a riconoscere a decorrere dalla decisione giudiziale il suo diritto di voto e gli altri diritti connessi con il diritto di voto. Essa è inoltre tenuta a risarcire l’acquirente per il danno cagionato in quanto non provi che non gli incombe nessuna colpa.
 
-[^art_685f-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_685f-1]: Introdotto dalla cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 
 ###### d. Termine di rifiuto
 
@@ -9977,7 +9989,7 @@ Se azioni nominative quotate in borsa sono vendute in borsa, la banca dell’ali
 
 Se la società non rifiuta il riconoscimento entro 20 giorni, l’acquirente è riconosciuto come azionista.
 
-[^art_685g-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_685g-1]: Introdotto dalla cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 
 ###### 4. Libro delle azioni
 
@@ -9997,10 +10009,10 @@ Se la società non rifiuta il riconoscimento entro 20 giorni, l’acquirente è 
 
 <sup>5</sup> I documenti giustificativi su cui si fonda l’iscrizione devono essere conservati per dieci anni dopo la cancellazione del proprietario o dell’usufruttuario dal libro delle azioni.[^art_686-4]
 
-[^art_686-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
-[^art_686-2]: Per. introdotto dal n. I 2 della LF del 12 dic. 2014 concernente l attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 ([RU **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 563](https://fedlex.data.admin.ch/eli/fga/2014/100)).
-[^art_686-3]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_686-4]: Introdotto dal n. I 2 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 ([RU **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 563](https://fedlex.data.admin.ch/eli/fga/2014/100)).
+[^art_686-1]: Nuovo testo giusta la cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_686-2]: Per. introdotto dalla cifra I n. 2 della LF del 12 dic. 2014 concernente l attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 ([RU **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 563](https://fedlex.data.admin.ch/eli/fga/2014/100)).
+[^art_686-3]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_686-4]: Introdotto dalla cifra I n. 2 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 ([RU **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 563](https://fedlex.data.admin.ch/eli/fga/2014/100)).
 
 ###### b. Cancellazione
 
@@ -10008,7 +10020,7 @@ Se la società non rifiuta il riconoscimento entro 20 giorni, l’acquirente è 
 
 Sentito l’interessato, la società può cancellare iscrizioni nel libro delle azioni, qualora siano state operate in base ad indicazioni errate dell’acquirente. Questi deve esserne immediatamente informato.
 
-[^art_686a-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_686a-1]: Introdotto dalla cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 
 ###### 5. Azioni nominative non interamente versate
 
@@ -10044,8 +10056,8 @@ Sentito l’interessato, la società può cancellare iscrizioni nel libro delle 
 
 <sup>2</sup> …[^art_689-2]
 
-[^art_689-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
-[^art_689-2]: Abrogato dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), con effetto dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_689-1]: Nuovo testo giusta la cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_689-2]: Abrogato dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), con effetto dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### 2. Legittimazione nei confronti della società
 
@@ -10059,10 +10071,10 @@ Sentito l’interessato, la società può cancellare iscrizioni nel libro delle 
 
 <sup>4</sup> Il consiglio d’amministrazione può prevedere altre forme di legittimazione nei confronti della società, salvo disposizione contraria dello statuto.[^art_689a-4]
 
-[^art_689a-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
-[^art_689a-2]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_689a-3]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_689a-4]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_689a-1]: Introdotto dalla cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_689a-2]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_689a-3]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_689a-4]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### 3. Rappresentanza dell’azionista
 
@@ -10080,7 +10092,7 @@ Sentito l’interessato, la società può cancellare iscrizioni nel libro delle 
 
 <sup>5</sup> Il rappresentante indipendente può essere una persona fisica o giuridica o una società di persone.
 
-[^art_689b-1]: Introdotto dal n. I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_689b-1]: Introdotto dalla cifra I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### b. Rappresentante indipendente nelle società le cui azioni sono quotate in borsa
 
@@ -10101,7 +10113,7 @@ Sentito l’interessato, la società può cancellare iscrizioni nel libro delle 
 
 <sup>6</sup> Le procure e le istruzioni possono essere conferite soltanto per la successiva assemblea generale. Possono essere conferite anche per via elettronica.
 
-[^art_689c-1]: Introdotto dal n. I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_689c-1]: Introdotto dalla cifra I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### c. Rappresentante indipendente e rappresentante appartenente a un organo societario nelle società le cui azioni non sono quotate in borsa
 
@@ -10115,7 +10127,7 @@ Sentito l’interessato, la società può cancellare iscrizioni nel libro delle 
 
 <sup>4</sup> L’articolo 689*c* capoverso 4 si applica sia al rappresentante indipendente, sia al rappresentante appartenente a un organo della società.
 
-[^art_689d-1]: Introdotto dal n. I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_689d-1]: Introdotto dalla cifra I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### d. Rappresen-tanza da parte di un depositario nelle società le cui azioni non sono quotate in borsa
 
@@ -10127,9 +10139,9 @@ Sentito l’interessato, la società può cancellare iscrizioni nel libro delle 
 
 <sup>3</sup> Sono considerati rappresentanti depositari gli istituti assoggettati alla legge dell’8 novembre 1934[^art_689e-2] sulle banche e gli istituti finanziari ai sensi della legge del 15 giugno 2018[^art_689e-3] sugli istituti finanziari.
 
-[^art_689e-1]: Introdotto dal n. I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_689e-2]: [RS **952.0**](https://fedlex.data.admin.ch/eli/cc/51/117_121_129)
-[^art_689e-3]: [RS **954.1**](https://fedlex.data.admin.ch/eli/cc/2018/801)
+[^art_689e-1]: Introdotto dalla cifra I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_689e-2]: [RS **952.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11561)
+[^art_689e-3]: [RS **954.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11589)
 
 ###### e. Comunicazione
 
@@ -10139,11 +10151,11 @@ Sentito l’interessato, la società può cancellare iscrizioni nel libro delle 
 
 <sup>2</sup> Il presidente comunica queste indicazioni all’assemblea generale globalmente per ogni modo di rappresentanza. Se, pur essendone richiesto da un azionista, non le fornisce, ogni azionista può impugnare le deliberazioni dell’assemblea generale convenendo in giudizio la società.
 
-[^art_689f-1]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_689f-1]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### 4. In caso di proprietà collettiva e d’usufrutto[^4_in_caso_di_proprietà_collettiva_e_d_us-1]
 
-[^4_in_caso_di_proprietà_collettiva_e_d_us-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^4_in_caso_di_proprietà_collettiva_e_d_us-1]: Nuovo testo giusta la cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 
 ###### Art. 690
 
@@ -10163,7 +10175,7 @@ Sentito l’interessato, la società può cancellare iscrizioni nel libro delle 
 
 <sup>3</sup> Qualora ad una deliberazione dell’assemblea generale abbiano cooperato persone, che non avevano il diritto di parteciparvi, ogni azionista, ancorché non si sia opposto alla loro partecipazione può contestare davanti al giudice la deliberazione in quanto la società convenuta non provi che la deliberazione stessa sarebbe stata presa anche senza tale cooperazione.
 
-[^art_691-1]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_691-1]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### III. Diritto di voto nell’assemblea generale
 
@@ -10177,7 +10189,7 @@ Sentito l’interessato, la società può cancellare iscrizioni nel libro delle 
 
 <sup>3</sup> …[^art_692-1]
 
-[^art_692-1]: Abrogato dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), con effetto dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_692-1]: Abrogato dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), con effetto dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### 2. Azioni con diritto di voto privilegiato
 
@@ -10194,9 +10206,9 @@ Sentito l’interessato, la società può cancellare iscrizioni nel libro delle 
 - 3. la deliberazione sulla proposta di istituire una verifica speciale;
 - 4.[^art_693-2] la deliberazione sulla promozione di un’azione di responsabilità.[^art_693-3]
 
-[^art_693-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
-[^art_693-2]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_693-3]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_693-1]: Nuovo testo giusta la cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_693-2]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_693-3]: Nuovo testo giusta la cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 
 ###### 3. Inizio del diritto di voto
 
@@ -10212,11 +10224,11 @@ Il diritto di voto nasce non appena sia versato sull’azione l’importo determ
 
 <sup>2</sup> …[^art_695-1]
 
-[^art_695-1]: Abrogato dal n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), con effetto dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^art_695-1]: Abrogato dalla cifra I n. 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), con effetto dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 ###### Art. 696[^art_696-1]
 
-[^art_696-1]: Abrogato dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), con effetto dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_696-1]: Abrogato dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), con effetto dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### IV. Diritto a ragguagli e diritto di consultazione
 
@@ -10232,7 +10244,7 @@ Il diritto di voto nasce non appena sia versato sull’azione l’importo determ
 
 <sup>4</sup> I ragguagli devono essere forniti nella misura in cui siano necessari per l’esercizio dei diritti dell’azionista e non compromettano segreti d’affari o altri interessi degni di protezione della società. Se i ragguagli vengono negati, la decisione dev’essere motivata per scritto.
 
-[^art_697-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_697-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### 2. Diritto di consultazione
 
@@ -10244,7 +10256,7 @@ Il diritto di voto nasce non appena sia versato sull’azione l’importo determ
 
 <sup>3</sup> La consultazione va accordata nella misura in cui sia necessaria per l’esercizio dei diritti dell’azionista e non comprometta segreti d’affari o altri interessi degni di protezione della società. Se la consultazione viene negata, la decisione dev’essere motivata per scritto.
 
-[^art_697a-1]: Introdotto dal n. I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_697a-1]: Introdotto dalla cifra I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### 3. Reiezione della domanda di ragguagli o di consultazione
 
@@ -10252,7 +10264,7 @@ Il diritto di voto nasce non appena sia versato sull’azione l’importo determ
 
 Se i ragguagli o la consultazione sono stati rifiutati in tutto o in parte o resi impossibili, entro 30 giorni gli azionisti possono chiedere al giudice di ordinare che i ragguagli siano forniti o la consultazione accordata.
 
-[^art_697b-1]: Introdotto dal n. I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_697b-1]: Introdotto dalla cifra I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### V. Diritto all’istituzione di una verifica speciale
 
@@ -10264,7 +10276,7 @@ Se i ragguagli o la consultazione sono stati rifiutati in tutto o in parte o res
 
 <sup>2</sup> Se l’assemblea generale accede alla proposta, la società od ogni azionista può, entro trenta giorni, chiedere al giudice di designare i periti incaricati di eseguire la verifica speciale.
 
-[^art_697c-1]: Introdotto dal n. I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_697c-1]: Introdotto dalla cifra I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### 2. In caso di rifiuto da parte dell’assemblea generale
 
@@ -10279,7 +10291,7 @@ Se i ragguagli o la consultazione sono stati rifiutati in tutto o in parte o res
 
 <sup>3</sup> Il giudice ordina la verifica speciale se i richiedenti rendono verosimile che promotori od organi hanno violato la legge o lo statuto e tale violazione è atta a danneggiare la società o gli azionisti.
 
-[^art_697d-1]: Introdotto dal n. I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_697d-1]: Introdotto dalla cifra I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### 3. Procedura giudiziaria
 
@@ -10289,7 +10301,7 @@ Se i ragguagli o la consultazione sono stati rifiutati in tutto o in parte o res
 
 <sup>2</sup> Se accoglie la richiesta, il giudice designa i periti indipendenti incaricati di eseguire la verifica speciale e delimita l’oggetto della stessa.
 
-[^art_697e-1]: Introdotto dal n. I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_697e-1]: Introdotto dalla cifra I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### 4. Esecuzione della verifica speciale
 
@@ -10303,7 +10315,7 @@ Se i ragguagli o la consultazione sono stati rifiutati in tutto o in parte o res
 
 <sup>4</sup> Essi devono mantenere il segreto.
 
-[^art_697f-1]: Introdotto dal n. I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_697f-1]: Introdotto dalla cifra I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### 5. Rapporto
 
@@ -10315,7 +10327,7 @@ Se i ragguagli o la consultazione sono stati rifiutati in tutto o in parte o res
 
 <sup>3</sup> Il giudice dà al consiglio d’amministrazione e ai richiedenti l’occasione di esprimersi sul rapporto appurato e di presentare domande complementari.
 
-[^art_697g-1]: Introdotto dal n. I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_697g-1]: Introdotto dalla cifra I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### 6. Deliberazione e comunicazione
 
@@ -10325,7 +10337,7 @@ Se i ragguagli o la consultazione sono stati rifiutati in tutto o in parte o res
 
 <sup>2</sup> Ogni azionista può, nell’anno seguente l’assemblea generale, esigere dalla società e a spese della medesima un esemplare del rapporto e delle osservazioni.
 
-[^art_697h-1]: Introdotto dal n. I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_697h-1]: Introdotto dalla cifra I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### 7. Spese della verifica speciale
 
@@ -10335,11 +10347,11 @@ Se i ragguagli o la consultazione sono stati rifiutati in tutto o in parte o res
 
 <sup>2</sup> Ove circostanze particolari lo giustifichino, il giudice può addossare le spese integralmente o in parte ai richiedenti.
 
-[^art_697hbis-1]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_697hbis-1]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### Art. 697*i*[^art_697i-1]
 
-[^art_697i-1]: Introdotto dal n. I 2 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012 ([RU **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 563](https://fedlex.data.admin.ch/eli/fga/2014/100)). Abrogato n. I 1 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, con effetto dal 1° mag. 2021 ([RU **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [FF **2019** 275](https://fedlex.data.admin.ch/eli/fga/2019/18)).
+[^art_697i-1]: Introdotto dalla cifra I n. 2 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012 ([RU **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 563](https://fedlex.data.admin.ch/eli/fga/2014/100)). Abrogato cifra I n. 1 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, con effetto dal 1° mag. 2021 ([RU **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [FF **2019** 275](https://fedlex.data.admin.ch/eli/fga/2019/18)).
 
 ##### K. Obbligo di annunciare dell’azionista
 
@@ -10357,11 +10369,11 @@ Se i ragguagli o la consultazione sono stati rifiutati in tutto o in parte o res
 
 <sup>5</sup> L’obbligo di annunciare non sussiste se le azioni rivestono la forma di titoli contabili e sono depositate presso un ente di custodia in Svizzera o iscritte nel registro principale. La società designa l’ente di custodia.
 
-[^art_697j-1]: Introdotto dal n. I 2 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, ([RU **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 563](https://fedlex.data.admin.ch/eli/fga/2014/100)). Nuovo testo giusta il n. dal n. I 1 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° nov. 2019 ([RU **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [FF **2019** 275](https://fedlex.data.admin.ch/eli/fga/2019/18)).
+[^art_697j-1]: Introdotto dalla cifra I n. 2 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, ([RU **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 563](https://fedlex.data.admin.ch/eli/fga/2014/100)). Nuovo testo giusta il n. dalla cifra I n. 1 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° nov. 2019 ([RU **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [FF **2019** 275](https://fedlex.data.admin.ch/eli/fga/2019/18)).
 
 ###### Art. 697*k*[^art_697k-1]
 
-[^art_697k-1]: Introdotto dal n. I 2 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012 ([RU **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 563](https://fedlex.data.admin.ch/eli/fga/2014/100)). Abrogato n. I 1 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, con effetto dal 1° mag. 2021 ([RU **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [FF **2019** 275](https://fedlex.data.admin.ch/eli/fga/2019/18)).
+[^art_697k-1]: Introdotto dalla cifra I n. 2 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012 ([RU **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 563](https://fedlex.data.admin.ch/eli/fga/2014/100)). Abrogato cifra I n. 1 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, con effetto dal 1° mag. 2021 ([RU **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [FF **2019** 275](https://fedlex.data.admin.ch/eli/fga/2019/18)).
 
 ###### II. Elenco degli aventi economicamente diritto
 
@@ -10375,11 +10387,11 @@ Se i ragguagli o la consultazione sono stati rifiutati in tutto o in parte o res
 
 <sup>4</sup> L’elenco deve essere tenuto in modo che sia possibile accedervi in ogni momento in Svizzera.
 
-[^art_697l-1]: Introdotto dal n. I 2 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012 ([RU **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 563](https://fedlex.data.admin.ch/eli/fga/2014/100)). Nuovo testo giusta il n. I 1 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° mag. 2021 ([RU **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [FF **2019** 275](https://fedlex.data.admin.ch/eli/fga/2019/18)).
+[^art_697l-1]: Introdotto dalla cifra I n. 2 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012 ([RU **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 563](https://fedlex.data.admin.ch/eli/fga/2014/100)). Nuovo testo giusta la cifra I n. 1 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° mag. 2021 ([RU **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [FF **2019** 275](https://fedlex.data.admin.ch/eli/fga/2019/18)).
 
 ###### III. Inosservanza degli obblighi di annunciare[^iii_inosservanza_degli_obblighi_di_annun-1]
 
-[^iii_inosservanza_degli_obblighi_di_annun-1]: Nuovo testo giusta il n. I 1 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° mag. 2021 ([RU **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [FF **2019** 275](https://fedlex.data.admin.ch/eli/fga/2019/18)).
+[^iii_inosservanza_degli_obblighi_di_annun-1]: Nuovo testo giusta la cifra I n. 1 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° mag. 2021 ([RU **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [FF **2019** 275](https://fedlex.data.admin.ch/eli/fga/2019/18)).
 
 ###### Art. 697*m*[^art_697m-1]
 
@@ -10391,7 +10403,7 @@ Se i ragguagli o la consultazione sono stati rifiutati in tutto o in parte o res
 
 <sup>4</sup> Il consiglio d’amministrazione provvede affinché nessun azionista eserciti i propri diritti in violazione degli obblighi di annunciare.
 
-[^art_697m-1]: Introdotto dal n. I 2 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 ([RU **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 563](https://fedlex.data.admin.ch/eli/fga/2014/100)).
+[^art_697m-1]: Introdotto dalla cifra I n. 2 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 ([RU **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 563](https://fedlex.data.admin.ch/eli/fga/2014/100)).
 [^art_697m-2]: Vedi anche la disp. trans. della mod del 12 dic. 2014 alla fine del presente testo.
 
 ##### L. Tribunale arbitrale
@@ -10404,9 +10416,9 @@ Se i ragguagli o la consultazione sono stati rifiutati in tutto o in parte o res
 
 <sup>3</sup> Lo statuto può disciplinare i dettagli, in particolare rinviando a un regolamento d’arbitrato. Provvede in ogni caso affinché le persone che possono essere direttamente interessate dagli effetti giuridici del lodo siano informate riguardo all’apertura e alla chiusura del procedimento e possano prendere parte alla costituzione del tribunale arbitrale e intervenire nel procedimento.
 
-[^art_697n-1]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_697n-2]: [RS **272**](https://fedlex.data.admin.ch/eli/cc/2010/262)
-[^art_697n-3]: [RS **291**](https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776)
+[^art_697n-1]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_697n-2]: [RS **272**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6136)
+[^art_697n-3]: [RS **291**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6186)
 
 #### Capo terzo: Organizzazione della società anonima
 
@@ -10437,15 +10449,15 @@ Se i ragguagli o la consultazione sono stati rifiutati in tutto o in parte o res
 - 3. l’elezione del rappresentante indipendente;
 - 4. il voto sulle retribuzioni del consiglio d’amministrazione, della direzione e del consiglio consultivo.[^art_698-9]
 
-[^art_698-1]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
-[^art_698-2]: Nuovo testo giusta il n. I 1 della LF del 23 dic. 2011 (Diritto contabile), in vigore dal 1° gen. 2013 ([RU **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [FF **2008** 1321](https://fedlex.data.admin.ch/eli/fga/2008/416)).
-[^art_698-3]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_698-4]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_698-5]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_698-6]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_698-7]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_698-8]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
-[^art_698-9]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_698-1]: Nuovo testo giusta la cifra I n. 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^art_698-2]: Nuovo testo giusta la cifra I n. 1 della LF del 23 dic. 2011 (Diritto contabile), in vigore dal 1° gen. 2013 ([RU **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [FF **2008** 1321](https://fedlex.data.admin.ch/eli/fga/2008/416)).
+[^art_698-3]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_698-4]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_698-5]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_698-6]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_698-7]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_698-8]: Nuovo testo giusta la cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_698-9]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### II. Convocazione e svolgimento dell’assemblea generale
 
@@ -10466,7 +10478,7 @@ Se i ragguagli o la consultazione sono stati rifiutati in tutto o in parte o res
 
 <sup>5</sup> Se il consiglio d’amministrazione non dà seguito alla domanda entro un congruo termine, comunque non eccedente 60 giorni, i richiedenti possono chiedere al giudice di ordinare la convocazione.
 
-[^art_699-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_699-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### 2. Comunica-zione della relazione sulla gestione
 
@@ -10476,7 +10488,7 @@ Se i ragguagli o la consultazione sono stati rifiutati in tutto o in parte o res
 
 <sup>2</sup> Se i documenti non sono accessibili per via elettronica, nell’anno successivo all’assemblea generale ogni azionista può chiedere alla società di inviargli la relazione sulla gestione nella versione approvata dall’assemblea generale e le relazioni di revisione.
 
-[^art_699a-1]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_699a-1]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### 3. Iscrizione di oggetti all’ordine del giorno e diritto di proposta
 
@@ -10495,7 +10507,7 @@ Se i ragguagli o la consultazione sono stati rifiutati in tutto o in parte o res
 
 <sup>5</sup> Nell’assemblea generale ogni azionista può presentare proposte concernenti gli oggetti all’ordine del giorno.
 
-[^art_699b-1]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_699b-1]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### 4. Contenuto della convocazione
 
@@ -10515,7 +10527,7 @@ Se i ragguagli o la consultazione sono stati rifiutati in tutto o in parte o res
 
 <sup>4</sup> Nella convocazione il consiglio d’amministrazione può presentare sommariamente gli oggetti all’ordine del giorno se mette a disposizione degli azionisti informazioni complementari secondo altre modalità.
 
-[^art_700-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_700-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### 5. Riunione di tutti gli azionisti e approvazione di una proposta
 
@@ -10527,7 +10539,7 @@ Se i ragguagli o la consultazione sono stati rifiutati in tutto o in parte o res
 
 <sup>3</sup> Un’assemblea generale può tenersi senza osservare le disposizioni sulla convocazione anche nel caso in cui le deliberazioni siano prese in forma scritta, sia questa su supporto cartaceo o elettronico, sempre che un azionista o un suo rappresentante non abbia chiesto la deliberazione orale.
 
-[^art_701-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_701-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### 6. Luogo dell’assemblea
 
@@ -10541,7 +10553,7 @@ Se i ragguagli o la consultazione sono stati rifiutati in tutto o in parte o res
 
 <sup>3</sup> L’assemblea generale può svolgersi simultaneamente in più luoghi. In tal caso, gli interventi dei partecipanti sono trasmessi in diretta audiovisiva in tutti i luoghi in cui si svolge l’assemblea.
 
-[^art_701a-1]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_701a-1]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### b. All’estero
 
@@ -10551,7 +10563,7 @@ Se i ragguagli o la consultazione sono stati rifiutati in tutto o in parte o res
 
 <sup>2</sup> Nelle società le cui azioni non sono quotate in borsa, il consiglio d’amministrazione può rinunciare a designare un rappresentante indipendente se tutti gli azionisti vi acconsentono.
 
-[^art_701b-1]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_701b-1]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### 7. Impiego di mezzi di comunicazione elettronici
 
@@ -10561,7 +10573,7 @@ Se i ragguagli o la consultazione sono stati rifiutati in tutto o in parte o res
 
 Il consiglio d’amministrazione può prevedere che gli azionisti che non sono presenti nel luogo in cui si svolge l’assemblea generale possano esercitare i loro diritti per via elettronica.
 
-[^art_701c-1]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_701c-1]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### b. Assemblea generale virtuale
 
@@ -10571,7 +10583,7 @@ Il consiglio d’amministrazione può prevedere che gli azionisti che non sono p
 
 <sup>2</sup> Nelle società le cui azioni non sono quotate in borsa, lo statuto può prevedere la possibilità di non designare un rappresentante indipendente.
 
-[^art_701d-1]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_701d-1]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### c. Condizioni per l’impiego di mezzi di comunicazione elettronici
 
@@ -10586,7 +10598,7 @@ Il consiglio d’amministrazione può prevedere che gli azionisti che non sono p
 - 3. ogni partecipante possa presentare proposte e prendere parte alle discussioni;
 - 4. l’esito delle votazioni non possa essere alterato.
 
-[^art_701e-1]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_701e-1]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### d. Problemi tecnici
 
@@ -10596,7 +10608,7 @@ Il consiglio d’amministrazione può prevedere che gli azionisti che non sono p
 
 <sup>2</sup> Le deliberazioni prese dall’assemblea generale prima dell’insorgere dei problemi tecnici restano valide.
 
-[^art_701f-1]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_701f-1]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### III. Misure preparatorie; processo verbale
 
@@ -10619,11 +10631,11 @@ Il consiglio d’amministrazione può prevedere che gli azionisti che non sono p
 
 <sup>5</sup> Nelle società le cui azioni sono quotate in borsa, le deliberazioni e i risultati delle nomine, comprensivi della ripartizione esatta dei voti, devono essere resi disponibili per via elettronica al più tardi 15 giorni dopo l’assemblea generale.[^art_702-5]
 
-[^art_702-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
-[^art_702-2]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_702-3]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_702-4]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_702-5]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_702-1]: Nuovo testo giusta la cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_702-2]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_702-3]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_702-4]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_702-5]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### IV. Diritto di esprimersi dei membri del consiglio di amministrazione e della direzione; diritto di presentare proposte del consiglio d’amministrazione
 
@@ -10633,7 +10645,7 @@ Il consiglio d’amministrazione può prevedere che gli azionisti che non sono p
 
 <sup>2</sup> Il consiglio d’amministrazione può inoltre presentare proposte sugli oggetti all’ordine del giorno.
 
-[^art_702a-1]: Introdotto dal n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali) ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)). Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_702a-1]: Introdotto dalla cifra I n. 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali) ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)). Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### V. Deliberazioni e nomine
 
@@ -10645,7 +10657,7 @@ Il consiglio d’amministrazione può prevedere che gli azionisti che non sono p
 
 <sup>2</sup> Lo statuto può prevedere che, in caso di parità, il voto del presidente sia preponderante.
 
-[^art_703-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_703-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### 2. Deliberazioni importanti
 
@@ -10674,10 +10686,10 @@ Il consiglio d’amministrazione può prevedere che gli azionisti che non sono p
 
 <sup>3</sup> I titolari di azioni nominative che non abbiano aderito ad una deliberazione concernente la modificazione dello scopo sociale o l’introduzione di azioni con diritto di voto privilegiato non sono vincolati, durante un periodo di sei mesi dalla pubblicazione di questa deliberazione nel «Foglio ufficiale svizzero di commercio», alle limitazioni statutarie della trasferibilità delle azioni.
 
-[^art_704-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
-[^art_704-2]: [RS **952.0**](https://fedlex.data.admin.ch/eli/cc/51/117_121_129)
-[^art_704-3]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_704-4]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_704-1]: Nuovo testo giusta la cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_704-2]: [RS **952.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11561)
+[^art_704-3]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_704-4]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### 3. Conversione di azioni al portatore in azioni nominative
 
@@ -10685,7 +10697,7 @@ Il consiglio d’amministrazione può prevedere che gli azionisti che non sono p
 
 La deliberazione dell’assemblea generale di convertire le azioni al portatore in azioni nominative può essere presa a maggioranza dei voti emessi. Lo statuto non può stabilire condizioni che rendano più difficile la conversione.<br>
 
-[^art_704a-1]: Introdotto dal n. I 2 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 ([RU **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 563](https://fedlex.data.admin.ch/eli/fga/2014/100)).
+[^art_704a-1]: Introdotto dalla cifra I n. 2 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 ([RU **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 563](https://fedlex.data.admin.ch/eli/fga/2014/100)).
 
 ###### 4. Iscrizione degli oggetti all’ordine del giorno
 
@@ -10693,11 +10705,11 @@ La deliberazione dell’assemblea generale di convertire le azioni al portatore 
 
 Nessuna deliberazione può essere presa su oggetti che non siano stati debitamente iscritti all’ordine del giorno; sono eccettuate le proposte di convocare un’assemblea generale straordinaria, di procedere a una verifica speciale e di designare un ufficio di revisione.
 
-[^art_704b-1]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_704b-1]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### VI. Diritto di revoca[^vi_diritto_di_revoca-1]
 
-[^vi_diritto_di_revoca-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^vi_diritto_di_revoca-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### Art. 705
 
@@ -10705,13 +10717,13 @@ Nessuna deliberazione può essere presa su oggetti che non siano stati debitamen
 
 <sup>2</sup> Rimangono riservate le azioni di risarcimento che spettassero alle persone revocate.
 
-[^art_705-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_705-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### VII. Diritto di contestare le deliberazioni dell’assemblea generale
 
 ###### 1. Legittimazione e motivi[^1_legittimazione_e_motivi-1]
 
-[^1_legittimazione_e_motivi-1]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^1_legittimazione_e_motivi-1]: Nuovo testo giusta la cifra I n. 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 ###### Art. 706
 
@@ -10724,12 +10736,12 @@ Nessuna deliberazione può essere presa su oggetti che non siano stati debitamen
 - 3. provocano per gli azionisti un’ineguaglianza di trattamento o un pregiudizio non giustificati dallo scopo della società;
 - 4. sopprimono lo scopo lucrativo della società senza il consenso di tutti gli azionisti.[^art_706-1]
 
-<sup>3</sup> e <sup>4</sup> …[^art_706-2]
+<sup>3 e <sup>4</sup></sup> …[^art_706-2]
 
 <sup>5</sup> L’annullamento per sentenza delle deliberazioni ha effetto per tutti gli azionisti.<br>
 
-[^art_706-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
-[^art_706-2]: Abrogati dal n. I della LF del 4 ott. 1991, con effetto dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_706-1]: Nuovo testo giusta la cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_706-2]: Abrogati dalla cifra I della LF del 4 ott. 1991, con effetto dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 
 ###### 2. Procedura
 
@@ -10741,12 +10753,12 @@ Nessuna deliberazione può essere presa su oggetti che non siano stati debitamen
 
 <sup>3</sup> …[^art_706a-2]
 
-[^art_706a-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
-[^art_706a-2]: Abrogato dall’all. 1 n. II 5 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 ([RU **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6593](https://fedlex.data.admin.ch/eli/fga/2006/914)).
+[^art_706a-1]: Introdotto dalla cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_706a-2]: Abrogato dall’all. 1 cifra II n. 5 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 ([RU **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6593](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 
 ###### VIII. Nullità[^viii_nullità-1]
 
-[^viii_nullità-1]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^viii_nullità-1]: Nuovo testo giusta la cifra I n. 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 ###### Art. 706*b*[^art_706b-1]
 
@@ -10756,17 +10768,17 @@ Sono nulle in particolare le deliberazioni dell’assemblea generale che:
 - 2. limitano i diritti di controllo degli azionisti oltre la misura ammessa dalla legge; o
 - 3. non rispettano le strutture fondamentali della società anonima o violano le disposizioni sulla protezione del capitale.
 
-[^art_706b-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_706b-1]: Introdotto dalla cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 
 ##### B. Il consiglio d’amministrazione[^b_il_consiglio_d_amministrazione-1]
 
-[^b_il_consiglio_d_amministrazione-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^b_il_consiglio_d_amministrazione-1]: Nuovo testo giusta la cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 
 ###### I. In genere
 
 ###### 1. Eleggibilità[^1_eleggibilità-1]
 
-[^1_eleggibilità-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^1_eleggibilità-1]: Nuovo testo giusta la cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 
 ###### Art. 707
 
@@ -10776,16 +10788,16 @@ Sono nulle in particolare le deliberazioni dell’assemblea generale che:
 
 <sup>3</sup> Le persone giuridiche e le società commerciali non possono, anche se azionisti, essere membri del consiglio d’amministrazione, ma sono eleggibili, in luogo d’esse, i loro rappresentanti.
 
-[^art_707-1]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
-[^art_707-2]: Abrogato dal n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), con effetto dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^art_707-1]: Nuovo testo giusta la cifra I n. 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^art_707-2]: Abrogato dalla cifra I n. 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), con effetto dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 ###### Art. 708[^art_708-1]
 
-[^art_708-1]: Abrogato dal n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), con effetto dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^art_708-1]: Abrogato dalla cifra I n. 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), con effetto dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 ###### 2. Rappresentanza di categorie e di gruppi di azionisti[^2_rappresentanza_di_categorie_e_di_grupp-1]
 
-[^2_rappresentanza_di_categorie_e_di_grupp-1]: Nuovo testo giusta il n. I 1 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^2_rappresentanza_di_categorie_e_di_grupp-1]: Nuovo testo giusta la cifra I n. 1 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 ###### Art. 709[^art_709-1]
 
@@ -10793,7 +10805,7 @@ Sono nulle in particolare le deliberazioni dell’assemblea generale che:
 
 <sup>2</sup> Lo statuto può prevedere disposizioni particolari a protezione delle minoranze o di singoli gruppi di azionisti.
 
-[^art_709-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_709-1]: Nuovo testo giusta la cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 
 ###### 3. Durata del mandato
 
@@ -10805,11 +10817,11 @@ Sono nulle in particolare le deliberazioni dell’assemblea generale che:
 
 <sup>3</sup> È ammessa la rielezione.
 
-[^art_710-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_710-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### Art. 711[^art_711-1]
 
-[^art_711-1]: Abrogato dal n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), con effetto dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^art_711-1]: Abrogato dalla cifra I n. 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), con effetto dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 ###### II. Organizzazione
 
@@ -10825,7 +10837,7 @@ Sono nulle in particolare le deliberazioni dell’assemblea generale che:
 
 <sup>4</sup> Se la carica di presidente è vacante, il consiglio d’amministrazione nomina un nuovo presidente per la rimanente durata del mandato. Lo statuto può prevedere altre regole per rimediare a questa lacuna nell’organizzazione.
 
-[^art_712-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_712-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### 2. Decisioni
 
@@ -10841,9 +10853,9 @@ Sono nulle in particolare le deliberazioni dell’assemblea generale che:
 
 <sup>3</sup> Sulle discussioni e decisioni è tenuto un processo verbale; questo è firmato dal presidente e dall’estensore.[^art_713-3]
 
-[^art_713-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
-[^art_713-2]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_713-3]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_713-1]: Nuovo testo giusta la cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_713-2]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_713-3]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### 3. Decisioni nulle
 
@@ -10851,7 +10863,7 @@ Sono nulle in particolare le deliberazioni dell’assemblea generale che:
 
 I motivi di nullità delle deliberazioni dell’assemblea generale si applicano per analogia alle decisioni del consiglio di amministrazione.
 
-[^art_714-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_714-1]: Nuovo testo giusta la cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 
 ###### 4. Diritto di convocazione
 
@@ -10859,7 +10871,7 @@ I motivi di nullità delle deliberazioni dell’assemblea generale si applicano 
 
 Ogni amministratore può esigere dal presidente, indicando i motivi, la convocazione immediata di una seduta.
 
-[^art_715-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_715-1]: Nuovo testo giusta la cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 
 ###### 5. Diritto di ottenere ragguagli e di consultare documenti
 
@@ -10877,7 +10889,7 @@ Ogni amministratore può esigere dal presidente, indicando i motivi, la convocaz
 
 <sup>6</sup> Rimangono salvi gli ordinamenti o le decisioni del consiglio d’amministrazione che ampliano il diritto degli amministratori di ottenere ragguagli e di consultare i documenti.**<br>**
 
-[^art_715a-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_715a-1]: Introdotto dalla cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 
 ###### III. Attribuzioni
 
@@ -10889,11 +10901,11 @@ Ogni amministratore può esigere dal presidente, indicando i motivi, la convocaz
 
 <sup>2</sup> Esso gestisce gli affari della società nella misura in cui non abbia delegato la gestione.
 
-[^art_716-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_716-1]: Nuovo testo giusta la cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 
 ###### 2. Attribuzioni intrasmissibili[^2_attribuzioni_intrasmissibili-1]
 
-[^2_attribuzioni_intrasmissibili-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^2_attribuzioni_intrasmissibili-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### Art. 716*a*[^art_716a-1]
 
@@ -10910,11 +10922,11 @@ Ogni amministratore può esigere dal presidente, indicando i motivi, la convocaz
 
 <sup>2</sup> Il consiglio d’amministrazione può attribuire la preparazione e l’esecuzione delle sue decisioni o la vigilanza su determinati affari a comitati di amministratori o a singoli amministratori. Provvede per un’adeguata informazione dei suoi membri.
 
-[^art_716a-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
-[^art_716a-2]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^art_716a-1]: Introdotto dalla cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_716a-2]: Nuovo testo giusta la cifra I n. 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 [^art_716a-3]: Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC – [RU **1974** 1051](https://fedlex.data.admin.ch/eli/oc/1974/1051_1051_1051)).
-[^art_716a-4]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_716a-5]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_716a-4]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_716a-5]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### 3. Delega della gestione
 
@@ -10930,13 +10942,13 @@ Ogni amministratore può esigere dal presidente, indicando i motivi, la convocaz
 
 <sup>5</sup> Nella misura in cui non sia stata delegata, la gestione è esercitata dagli amministratori congiuntamente.
 
-[^art_716b-1]: Introdotto dal n. I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_716b-1]: Introdotto dalla cifra I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### IV. Obbligo di diligenza e di fedeltà
 
 ###### 1. In genere[^1_in_genere-1]
 
-[^1_in_genere-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^1_in_genere-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### Art. 717[^art_717-1]
 
@@ -10944,7 +10956,7 @@ Ogni amministratore può esigere dal presidente, indicando i motivi, la convocaz
 
 <sup>2</sup> Devono trattare allo stesso modo gli azionisti che si trovano nella stessa situazione.
 
-[^art_717-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_717-1]: Nuovo testo giusta la cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 
 ###### 2. Conflitti d’interessi
 
@@ -10954,7 +10966,7 @@ Ogni amministratore può esigere dal presidente, indicando i motivi, la convocaz
 
 <sup>2</sup> Il consiglio d’amministrazione prende i provvedimenti necessari alla salvaguardia degli interessi della società.
 
-[^art_717a-1]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_717a-1]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### V. Rappresentanza
 
@@ -10970,8 +10982,8 @@ Ogni amministratore può esigere dal presidente, indicando i motivi, la convocaz
 
 <sup>4</sup> La società deve poter essere rappresentata da una persona domiciliata in Svizzera. Questa persona deve essere un membro del consiglio d’amministrazione o un direttore. Essa deve avere accesso al libro delle azioni e all’elenco di cui all’articolo 697*l*, sempre che l’elenco non sia tenuto da un intermediario finanziario.[^art_718-2]
 
-[^art_718-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
-[^art_718-2]: Introdotto dal n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)). Nuovo testo giusta il n. I 2 della LF del 12 dic. 2015 concernente l attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 ([RU **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 563](https://fedlex.data.admin.ch/eli/fga/2014/100)).
+[^art_718-1]: Nuovo testo giusta la cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_718-2]: Introdotto dalla cifra I n. 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)). Nuovo testo giusta la cifra I n. 2 della LF del 12 dic. 2015 concernente l attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 ([RU **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 563](https://fedlex.data.admin.ch/eli/fga/2014/100)).
 
 ###### 2. Estensione e limitazione
 
@@ -10981,7 +10993,7 @@ Ogni amministratore può esigere dal presidente, indicando i motivi, la convocaz
 
 <sup>2</sup> Una limitazione di questo potere di rappresentanza è senza effetto per i terzi di buona fede; sono eccettuate le clausole iscritte nel registro di commercio che regolano la rappresentanza esclusiva della sede principale o di una succursale o la rappresentanza in comune della società.
 
-[^art_718a-1]: Introdotto dal n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_718a-1]: Introdotto dalla cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 
 ###### 3. Contratti tra la società e il suo rappresentante
 
@@ -10989,11 +11001,11 @@ Ogni amministratore può esigere dal presidente, indicando i motivi, la convocaz
 
 Se all’atto della conclusione di un contratto la società è rappresentata dalla persona con cui conclude il contratto, questo dev’essere steso per scritto. Tale esigenza non si applica alle operazioni correnti per le quali la prestazione della società non supera 1000 franchi.**<br>**
 
-[^art_718b-1]: Introdotto dal n. I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^art_718b-1]: Introdotto dalla cifra I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Nuovo testo giusta la cifra I n. 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 ###### 4. Firma[^4_firma-1]
 
-[^4_firma-1]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^4_firma-1]: Nuovo testo giusta la cifra I n. 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 ###### Art. 719
 
@@ -11001,17 +11013,17 @@ Le persone autorizzate a rappresentare la società firmano per essa, aggiungendo
 
 ###### Art. 720[^art_720-1]
 
-[^art_720-1]: Abrogato dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), con effetto dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_720-1]: Abrogato dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), con effetto dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### 5. Procuratori e mandatari[^5_procuratori_e_mandatari-1]
 
-[^5_procuratori_e_mandatari-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^5_procuratori_e_mandatari-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### Art. 721[^art_721-1]
 
 Il consiglio d’amministrazione può nominare procuratori e altri mandatari.
 
-[^art_721-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_721-1]: Nuovo testo giusta la cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 
 ###### VI. Responsabilità per il fatto degli organi
 
@@ -11019,11 +11031,11 @@ Il consiglio d’amministrazione può nominare procuratori e altri mandatari.
 
 La società risponde del danno che una persona, a cui è affidata la sua gestione o rappresentanza, ha cagionato con atti illeciti commessi nell’esercizio d’incombenze sociali.
 
-[^art_722-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_722-1]: Nuovo testo giusta la cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 
 ###### Art. 723 e 724[^art_723-1]
 
-[^art_723-1]: Abrogati dal n. I della LF del 4 ott. 1991, con effetto dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_723-1]: Abrogati dalla cifra I della LF del 4 ott. 1991, con effetto dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 
 ###### VII. Rischio d’insolvenza, perdita di capitale ed eccedenza di debiti
 
@@ -11037,7 +11049,7 @@ La società risponde del danno che una persona, a cui è affidata la sua gestion
 
 <sup>3</sup> Il consiglio d’amministrazione interviene con la dovuta sollecitudine.
 
-[^art_725-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_725-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### 2. Perdita di capitale
 
@@ -11051,7 +11063,7 @@ La società risponde del danno che una persona, a cui è affidata la sua gestion
 
 <sup>4</sup> Il consiglio d’amministrazione e l’ufficio di revisione o il revisore abilitato intervengono con la dovuta sollecitudine.
 
-[^art_725a-1]: Introdotto dal n. I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_725a-1]: Introdotto dalla cifra I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### 3. Eccedenza di debiti
 
@@ -11072,8 +11084,8 @@ La società risponde del danno che una persona, a cui è affidata la sua gestion
 
 <sup>6</sup> Il consiglio d’amministrazione, l’ufficio di revisione o il revisore abilitato intervengono con la dovuta sollecitudine.
 
-[^art_725b-1]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_725b-2]: [RS **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_725b-1]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_725b-2]: [RS **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 
 ###### 4. Rivalutazione di fondi e partecipazioni
 
@@ -11085,11 +11097,11 @@ La società risponde del danno che una persona, a cui è affidata la sua gestion
 
 <sup>3</sup> La riserva di rivalutazione può essere sciolta soltanto mediante conversione in capitale azionario o in capitale di partecipazione e mediante rettifica di valore o alienazione degli attivi rivalutati.
 
-[^art_725c-1]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_725c-1]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### VIII. Revoca e sospensione[^viii_revoca_e_sospensione-1]
 
-[^viii_revoca_e_sospensione-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^viii_revoca_e_sospensione-1]: Nuovo testo giusta la cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 
 ###### Art. 726
 
@@ -11101,7 +11113,7 @@ La società risponde del danno che una persona, a cui è affidata la sua gestion
 
 ##### C.[^c_l_ufficio_di_revisione-1] L’ufficio di revisione
 
-[^c_l_ufficio_di_revisione-1]: Nuovo testo giusta il n. I 1 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^c_l_ufficio_di_revisione-1]: Nuovo testo giusta la cifra I n. 1 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 ###### I. Obbligo di revisione
 
@@ -11129,8 +11141,8 @@ La società risponde del danno che una persona, a cui è affidata la sua gestion
 
 <sup>3</sup> Se la legge non la esige, la revisione ordinaria del conto annuale può essere prevista nello statuto o decisa dall’assemblea generale.
 
-[^art_727-1]: Nuovo testo giusta il n. I della LF del 17 giu. 2011 (Norme sulla revisione), in vigore dal 1° gen. 2012 ([RU **2011** 5863](https://fedlex.data.admin.ch/eli/oc/2011/808); [FF **2008** 1321](https://fedlex.data.admin.ch/eli/fga/2008/416)). Vedi anche la disp. trans. di detta mod. alla fine del presente testo.
-[^art_727-2]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_727-1]: Nuovo testo giusta la cifra I della LF del 17 giu. 2011 (Norme sulla revisione), in vigore dal 1° gen. 2012 ([RU **2011** 5863](https://fedlex.data.admin.ch/eli/oc/2011/808); [FF **2008** 1321](https://fedlex.data.admin.ch/eli/fga/2008/416)). Vedi anche la disp. trans. di detta mod. alla fine del presente testo.
+[^art_727-2]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### 2. Revisione limitata
 
@@ -11138,13 +11150,18 @@ La società risponde del danno che una persona, a cui è affidata la sua gestion
 
 <sup>1</sup> Se non sono date le condizioni per una revisione ordinaria, la società fa verificare il conto annuale mediante revisione limitata effettuata da un ufficio di revisione.
 
-<sup>2</sup> Con il consenso di tutti gli azionisti si può rinunciare alla revisione limitata se la società presenta una media annua di posti a tempo pieno non superiore a 10.
+<sup>2</sup> Con il consenso di tutti gli azionisti si può rinunciare alla revisione limitata se la società presenta una media annua di posti a tempo pieno non superiore a 10. La rinuncia vale soltanto per gli esercizi futuri e deve essere notificata all’ufficio del registro di commercio prima dell’inizio dell’esercizio.[^art_727a-1]
+
+<sup>2bis</sup> All’iscrizione della rinuncia nel registro di commercio deve essere allegato il conto annuale dell’esercizio annuale precedente.[^art_727a-2]
 
 <sup>3</sup> Il consiglio d’amministrazione può chiedere agli azionisti di esprimere questo consenso per scritto. Può impartire loro un termine di almeno 20 giorni per rispondere e avvertirli che una mancata risposta sarà considerata consenso.
 
 <sup>4</sup> La rinuncia degli azionisti alla revisione limitata vale anche per gli anni successivi. Ciascun azionista ha tuttavia il diritto di chiedere una revisione limitata il più tardi dieci giorni prima dell’assemblea generale. In tal caso l’assemblea generale designa un ufficio di revisione.
 
 <sup>5</sup> Per quanto necessario, il consiglio d’amministrazione adegua lo statuto e comunica al registro di commercio la cancellazione o l’iscrizione dell’ufficio di revisione.
+
+[^art_727a-1]: Per. introdotto dalla cifra I n. 1 della LF del 18 mar. 2022 sulla lotta contro l’abuso del fallimento, in vigore dal 1° gen. 2025 ([RU **2023** 628](https://fedlex.data.admin.ch/eli/oc/2023/628); [FF **2019** 4321](https://fedlex.data.admin.ch/eli/fga/2019/1847)).
+[^art_727a-2]: Introdotto dalla cifra I n. 1 della LF del 18 mar. 2022 sulla lotta contro l’abuso del fallimento, in vigore dal 1° gen. 2025 ([RU **2023** 628](https://fedlex.data.admin.ch/eli/oc/2023/628); [FF **2019** 4321](https://fedlex.data.admin.ch/eli/fga/2019/1847)).
 
 ###### II. Requisiti per l’ufficio di revisione
 
@@ -11156,7 +11173,7 @@ La società risponde del danno che una persona, a cui è affidata la sua gestion
 
 <sup>2</sup> Le altre società soggette alla revisione ordinaria designano quale ufficio di revisione un perito revisore abilitato secondo le disposizioni della legge del 16 dicembre 2005 sui revisori. Esse fanno eseguire parimenti da un perito revisore abilitato le verifiche cui deve procedere, secondo le disposizioni legali, un revisore abilitato.
 
-[^art_727b-1]: [RS **221.302**](https://fedlex.data.admin.ch/eli/cc/2007/533)
+[^art_727b-1]: [RS **221.302**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5919)
 
 ###### 2. In caso di revisione limitata
 
@@ -11164,7 +11181,7 @@ La società risponde del danno che una persona, a cui è affidata la sua gestion
 
 Le società soggette alla revisione limitata designano quale ufficio di revisione un revisore abilitato secondo le disposizioni della legge del 16 dicembre 2005[^art_727c-1] sui revisori.
 
-[^art_727c-1]: [RS **221.302**](https://fedlex.data.admin.ch/eli/cc/2007/533)
+[^art_727c-1]: [RS **221.302**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5919)
 
 ###### III. Revisione ordinaria
 
@@ -11192,7 +11209,7 @@ Le società soggette alla revisione limitata designano quale ufficio di revision
 
 <sup>6</sup> Le disposizioni concernenti l’indipendenza si applicano anche alle imprese che sono controllate dalla società o dall’ufficio di revisione o che controllano la società o l’ufficio di revisione.[^art_728-1]
 
-[^art_728-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_728-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### 2. Attribuzioni dell’ufficio di revisione
 
@@ -11211,7 +11228,7 @@ Le società soggette alla revisione limitata designano quale ufficio di revision
 
 <sup>3</sup> La gestione del consiglio d’amministrazione non è oggetto della verifica da parte dell’ufficio di revisione.
 
-[^art_728a-1]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_728a-1]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### b. Relazione di revisione
 
@@ -11245,7 +11262,7 @@ Le società soggette alla revisione limitata designano quale ufficio di revision
 
 ###### 1. Indipendenza dell’ufficio di revisione[^1_indipendenza_dell_ufficio_di_revisione-1]
 
-[^1_indipendenza_dell_ufficio_di_revisione-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^1_indipendenza_dell_ufficio_di_revisione-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### Art. 729
 
@@ -11313,7 +11330,7 @@ Se la società è manifestamente oberata di debiti, l’ufficio di revisione ne 
 
 <sup>4</sup> L’assemblea generale può revocare l’ufficio di revisione soltanto per gravi motivi.[^art_730a-1]
 
-[^art_730a-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_730a-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### 3. Ragguagli e segreto
 
@@ -11353,7 +11370,7 @@ Se la società è manifestamente oberata di debiti, l’ufficio di revisione ne 
 
 ##### D.[^d_lacune_nell_organizzazione_della_socie-1] Lacune nell’organizzazione della società
 
-[^d_lacune_nell_organizzazione_della_socie-1]: Introdotto dal n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^d_lacune_nell_organizzazione_della_socie-1]: Introdotto dalla cifra I n. 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 ###### Art. 731*b*
 
@@ -11377,13 +11394,13 @@ Se la società è manifestamente oberata di debiti, l’ufficio di revisione ne 
 
 <sup>4</sup> Tosto che si accorgano che l’attivo non è sufficiente a coprire i debiti della società, i liquidatori incaricati di liquidare la società conformemente alle disposizioni sul fallimento devono darne notizia al giudice; questi pronuncerà il fallimento.[^art_731b-3]
 
-[^art_731b-1]: Nuovo testo giusta il n. II della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° gen. 2021, il n. 4 è in vigore dal 1° mag. 2021 ([RU **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583), [**2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [FF **2019** 275](https://fedlex.data.admin.ch/eli/fga/2019/18)
-[^art_731b-2]: Introdotto dal n. I della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° nov. 2019 ([RU **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [FF **2019** 275](https://fedlex.data.admin.ch/eli/fga/2019/18)).
-[^art_731b-3]: Introdotto dal n. I 2 della LF del 17 mar. 2017 (Diritto del registro di commercio), in vigore dal 1° gen. 2021 ([RU **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [FF **2015** 2849](https://fedlex.data.admin.ch/eli/fga/2015/956)).
+[^art_731b-1]: Nuovo testo giusta la cifra II della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° gen. 2021, il n. 4 è in vigore dal 1° mag. 2021 ([RU **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583), [**2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [FF **2019** 275](https://fedlex.data.admin.ch/eli/fga/2019/18)
+[^art_731b-2]: Introdotto dalla cifra I della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° nov. 2019 ([RU **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [FF **2019** 275](https://fedlex.data.admin.ch/eli/fga/2019/18)).
+[^art_731b-3]: Introdotto dalla cifra I n. 2 della LF del 17 mar. 2017 (Diritto del registro di commercio), in vigore dal 1° gen. 2021 ([RU **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [FF **2015** 2849](https://fedlex.data.admin.ch/eli/fga/2015/956)).
 
 #### Capo quarto:[^capo_quarto_retribuzioni_nelle_società_l-1] Retribuzioni nelle società le cui azioni sono quotate in borsa
 
-[^capo_quarto_retribuzioni_nelle_società_l-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023, art.734*f* il 1° gen. 2021 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^capo_quarto_retribuzioni_nelle_società_l-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023, art.734*f* il 1° gen. 2021 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ##### A. Campo d’applicazione
 
@@ -11583,8 +11600,8 @@ Sono vietate le retribuzioni a membri del consiglio d’amministrazione, della d
 
 <sup>2</sup> Nel caso dell’azione di scioglimento per gravi motivi il giudice può, anziché pronunciare lo scioglimento, ordinare un’altra soluzione adeguata e sopportabile per gli interessati.[^art_736-2]
 
-[^art_736-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_736-2]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_736-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_736-2]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### II. Iscrizione nel registro di commercio
 
@@ -11596,7 +11613,7 @@ Sono vietate le retribuzioni a membri del consiglio d’amministrazione, della d
 
 <sup>3</sup> Se è sciolta per altri motivi, la società notifica lo scioglimento all’ufficio del registro di commercio.
 
-[^art_737-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_737-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### III. Conseguenze
 
@@ -11620,7 +11637,7 @@ La società sciolta entra in liquidazione, tranne nei casi di fusione, di scissi
 
 ###### 1. Nomina[^1_nomina-1]
 
-[^1_nomina-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^1_nomina-1]: Nuovo testo giusta la cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 
 ###### Art. 740
 
@@ -11634,8 +11651,8 @@ La società sciolta entra in liquidazione, tranne nei casi di fusione, di scissi
 
 <sup>5</sup> In caso di fallimento, la liquidazione spetta all’amministrazione di questo in conformità delle norme sul fallimento. Gli organi della società conservano la facoltà di rappresentarla solo in quanto una rappresentanza da parte loro sia ancora necessaria.
 
-[^art_740-1]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
-[^art_740-2]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_740-1]: Nuovo testo giusta la cifra I n. 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^art_740-2]: Nuovo testo giusta la cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 
 ###### 2. Revoca
 
@@ -11645,7 +11662,7 @@ La società sciolta entra in liquidazione, tranne nei casi di fusione, di scissi
 
 <sup>2</sup> Ad istanza di un azionista il giudice può, quando esistano gravi motivi, revocare i liquidatori e, quando occorra, nominarne altri.
 
-[^art_741-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_741-1]: Nuovo testo giusta la cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 
 ###### III. Attribuzioni dei liquidatori
 
@@ -11691,9 +11708,9 @@ La società sciolta entra in liquidazione, tranne nei casi di fusione, di scissi
 
 <sup>3</sup> Si può procedere alla ripartizione già dopo tre mesi qualora un perito revisore abilitato confermi che i debiti sono estinti e dalle circostanze può essere dedotto che non è messo in pericolo alcun interesse di terzi.[^art_745-3]
 
-[^art_745-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
-[^art_745-2]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_745-3]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^art_745-1]: Nuovo testo giusta la cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_745-2]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_745-3]: Nuovo testo giusta la cifra I n. 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 ###### IV. Cancellazione nel registro di commercio
 
@@ -11709,7 +11726,7 @@ Terminata la liquidazione, i liquidatori devono notificare all’ufficio del reg
 
 <sup>2</sup> Il libro delle azioni e l’elenco devono essere tenuti in modo che sia possibile accedervi in ogni momento in Svizzera.
 
-[^art_747-1]: Nuovo testo giusta il n. I 2 della LF del 12 dic. 2015 concernente l attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 ([RU **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 563](https://fedlex.data.admin.ch/eli/fga/2014/100)).
+[^art_747-1]: Nuovo testo giusta la cifra I n. 2 della LF del 12 dic. 2015 concernente l attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 ([RU **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 563](https://fedlex.data.admin.ch/eli/fga/2014/100)).
 
 ##### C. Scioglimento senza liquidazione
 
@@ -11749,8 +11766,8 @@ I promotori, gli amministratori e tutti coloro che cooperano alla costituzione d
 - 2. facendo iscrivere, intenzionalmente o per negligenza, la società nel registro di commercio in base ad un’attestazione o a un documento contenenti indicazioni inesatte;
 - 3. contribuendo scientemente a far accettare sottoscrizioni da persone insolventi.
 
-[^art_753-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
-[^art_753-2]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_753-1]: Nuovo testo giusta la cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_753-2]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### III. Responsabilità per l’amministrazione, la gestione e la liquidazione
 
@@ -11760,7 +11777,7 @@ I promotori, gli amministratori e tutti coloro che cooperano alla costituzione d
 
 <sup>2</sup> Chi in modo lecito, delega a un altro organo l’adempimento di un’attribuzione è responsabile del danno da questo cagionato, in quanto non provi di aver adoperato tutta la diligenza richiesta dalle circostanze nello sceglierlo, nell’istruirlo e nel vigilarlo.
 
-[^art_754-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_754-1]: Nuovo testo giusta la cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 
 ###### IV. Responsabilità per la revisione
 
@@ -11770,8 +11787,8 @@ I promotori, gli amministratori e tutti coloro che cooperano alla costituzione d
 
 <sup>2</sup> Se la verifica è stata eseguita da un servizio pubblico di controllo delle finanze o da uno dei suoi membri, la responsabilità incombe all’ente pubblico preposto a tale servizio. Il regresso nei confronti delle persone che hanno partecipato alla verifica è retto dal diritto pubblico.[^art_755-2]
 
-[^art_755-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
-[^art_755-2]: Introdotto dal n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^art_755-1]: Nuovo testo giusta la cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_755-2]: Introdotto dalla cifra I n. 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 ##### B. Danno subito dalla società
 
@@ -11783,8 +11800,8 @@ I promotori, gli amministratori e tutti coloro che cooperano alla costituzione d
 
 <sup>2</sup> L’assemblea generale può deliberare che la società proponga l’azione di responsabilità. Può incaricare il consiglio d’amministrazione o un rappresentante di condurre la causa.[^art_756-2]
 
-[^art_756-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
-[^art_756-2]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_756-1]: Nuovo testo giusta la cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_756-2]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### II. Pretese nel fallimento
 
@@ -11798,9 +11815,9 @@ I promotori, gli amministratori e tutti coloro che cooperano alla costituzione d
 
 <sup>4</sup> Nel calcolare il danno subito dalla società non sono presi in considerazione i crediti dei creditori sociali che hanno accettato di essere relegati a un grado posteriore a quello di tutti gli altri creditori.[^art_757-3]
 
-[^art_757-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
-[^art_757-2]: [RS **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
-[^art_757-3]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_757-1]: Nuovo testo giusta la cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_757-2]: [RS **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
+[^art_757-3]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### III. Effetti del discarico
 
@@ -11810,8 +11827,8 @@ I promotori, gli amministratori e tutti coloro che cooperano alla costituzione d
 
 <sup>2</sup> Il diritto d’agire degli altri azionisti si estingue dodici mesi dopo la deliberazione di discarico. Il termine resta sospeso durante la procedura d’istituzione di una verifica speciale e durante l’esecuzione della verifica.[^art_758-2]
 
-[^art_758-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
-[^art_758-2]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_758-1]: Nuovo testo giusta la cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_758-2]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ##### C. Solidarietà e regresso
 
@@ -11823,7 +11840,7 @@ I promotori, gli amministratori e tutti coloro che cooperano alla costituzione d
 
 <sup>3</sup> Il regresso tra più responsabili è determinato dal giudice, tenuto conto di tutte le circostanze.
 
-[^art_759-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_759-1]: Nuovo testo giusta la cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 
 ##### D. Prescrizione
 
@@ -11833,8 +11850,8 @@ I promotori, gli amministratori e tutti coloro che cooperano alla costituzione d
 
 <sup>2</sup> Se il fatto dannoso commesso dalla persona responsabile costituisce un fatto punibile, l’azione di risarcimento si prescrive al più presto alla scadenza del termine di prescrizione dell’azione penale. Se la prescrizione dell’azione penale si estingue a seguito di una sentenza penale di prima istanza, l’azione civile si prescrive al più presto in tre anni dalla comunicazione della sentenza.
 
-[^art_760-1]: Nuovo testo giusta il n. I della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 ([RU **2018** 5343](https://fedlex.data.admin.ch/eli/oc/2018/807); [FF **2014** 211](https://fedlex.data.admin.ch/eli/fga/2014/65)).
-[^art_760-2]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_760-1]: Nuovo testo giusta la cifra I della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 ([RU **2018** 5343](https://fedlex.data.admin.ch/eli/oc/2018/807); [FF **2014** 211](https://fedlex.data.admin.ch/eli/fga/2014/65)).
+[^art_760-2]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### Art. 761[^art_761-1]
 
@@ -11854,9 +11871,9 @@ I promotori, gli amministratori e tutti coloro che cooperano alla costituzione d
 
 <sup>5</sup> Il diritto della corporazione di diritto pubblico di delegare una o più persone a rappresentarla nel consiglio d’amministrazione oppure di revocarle sussiste anche nelle società le cui azioni sono quotate in borsa.[^art_762-3]
 
-[^art_762-1]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
-[^art_762-2]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
-[^art_762-3]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_762-1]: Nuovo testo giusta la cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_762-2]: Nuovo testo giusta la cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^art_762-3]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 #### Capo ottavo: Istituti di diritto pubblico non soggetti alla presente legge
 
@@ -11890,7 +11907,7 @@ I promotori, gli amministratori e tutti coloro che cooperano alla costituzione d
 
 <sup>3</sup> Ogni cambiamento dei soci illimitatamente responsabili esige il consenso dei membri che rimangono a far parte dell’amministrazione ed una modificazione dello statuto.
 
-[^art_765-1]: Abrogato dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), con effetto dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_765-1]: Abrogato dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), con effetto dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ##### II. Annuenza a deliberazioni dell’assemblea generale
 
@@ -11948,7 +11965,7 @@ Le deliberazioni dell’assemblea generale riguardanti il cambiamento dello scop
 
 ### Titolo ventesimottavo:[^titolo_ventesimottavo_della_società_a_ga-1] Della società a garanzia limitata
 
-[^titolo_ventesimottavo_della_società_a_ga-1]: Nuovo testo giusta il n. I 2 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^titolo_ventesimottavo_della_società_a_ga-1]: Nuovo testo giusta la cifra I n. 2 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
 
 #### Capo primo: Disposizioni generali
 
@@ -11968,7 +11985,7 @@ Le deliberazioni dell’assemblea generale riguardanti il cambiamento dello scop
 
 <sup>2</sup> Il capitale sociale può essere espresso nella moneta estera più importante per l’attività dell’impresa. Le disposizioni del diritto della società anonima concernenti il capitale azionario in una moneta estera si applicano per analogia.
 
-[^art_773-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_773-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ##### C. Quote sociali
 
@@ -11978,7 +11995,7 @@ Le deliberazioni dell’assemblea generale riguardanti il cambiamento dello scop
 
 <sup>2</sup> Le quote sociali devono essere emesse almeno al valore nominale.
 
-[^art_774-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_774-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ##### D. Buoni di godimento
 
@@ -11990,7 +12007,7 @@ Lo statuto può prevedere l’emissione di buoni di godimento; le disposizioni d
 
 ###### Art. 775[^art_775-1]
 
-[^art_775-1]: Abrogato dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), con effetto dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_775-1]: Abrogato dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), con effetto dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ##### F. Statuto
 
@@ -12005,14 +12022,14 @@ Lo statuto deve contenere disposizioni sui punti seguenti:[^art_776-1]
 - 3. l’importo del capitale sociale nonché il numero e il valore nominale delle quote sociali;
 - 4.[^art_776-2] la forma delle comunicazioni della società ai soci.
 
-[^art_776-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_776-2]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_776-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_776-2]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### II. …
 
 ###### Art. 776*a*[^art_776a-1]
 
-[^art_776a-1]: Abrogato dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), con effetto dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_776a-1]: Abrogato dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), con effetto dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ##### G. Costituzione
 
@@ -12030,8 +12047,8 @@ Lo statuto deve contenere disposizioni sui punti seguenti:[^art_776-1]
 - 4. accettano l’obbligo statutario di effettuare versamenti suppletivi o di fornire prestazioni accessorie;
 - 5.[^art_777-2] non vi sono altri conferimenti in natura, compensazioni di crediti o vantaggi speciali oltre a quelli menzionati nei documenti giustificativi.
 
-[^art_777-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_777-2]: Introdotto dal n. I 2 della LF del 17 mar. 2017 (Diritto del registro di commercio) ([RU **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [FF **2015** 2849](https://fedlex.data.admin.ch/eli/fga/2015/956)). Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_777-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_777-2]: Introdotto dalla cifra I n. 2 della LF del 17 mar. 2017 (Diritto del registro di commercio) ([RU **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [FF **2015** 2849](https://fedlex.data.admin.ch/eli/fga/2015/956)). Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### II. Sottoscrizione delle quote sociali
 
@@ -12062,7 +12079,7 @@ Lo statuto deve contenere disposizioni sui punti seguenti:[^art_776-1]
 - 5. i contratti riguardanti i conferimenti in natura;
 - 6.[^art_777b-1] …
 
-[^art_777b-1]: Abrogato dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), con effetto dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_777b-1]: Abrogato dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), con effetto dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### IV. Conferimenti
 
@@ -12076,8 +12093,8 @@ Lo statuto deve contenere disposizioni sui punti seguenti:[^art_776-1]
 - 2.[^art_777c-2] *…*
 - 3. alla prestazione e alla verifica dei conferimenti.
 
-[^art_777c-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_777c-2]: Abrogato dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), con effetto dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_777c-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_777c-2]: Abrogato dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), con effetto dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ##### H. Iscrizione nel registro di commercio
 
@@ -12091,7 +12108,7 @@ La società deve essere iscritta nel registro di commercio del luogo in cui ha s
 
 ###### Art. 778*a*[^art_778a-1]
 
-[^art_778a-1]: Abrogato dal n. I 2 della LF del 17 mar. 2017 (Diritto del registro di commercio), con effetto dal 1° gen. 2021 ([RU **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [FF **2015** 2849](https://fedlex.data.admin.ch/eli/fga/2015/956)).
+[^art_778a-1]: Abrogato dalla cifra I n. 2 della LF del 17 mar. 2017 (Diritto del registro di commercio), con effetto dal 1° gen. 2021 ([RU **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [FF **2015** 2849](https://fedlex.data.admin.ch/eli/fga/2015/956)).
 
 ##### J. Acquisto della personalità
 
@@ -12121,7 +12138,7 @@ La società deve essere iscritta nel registro di commercio del luogo in cui ha s
 
 La deliberazione dell’assemblea dei soci o dei gerenti che modifichi lo statuto deve risultare da un atto pubblico ed essere iscritta nel registro di commercio.
 
-[^art_780-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_780-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ##### L. Aumento del capitale sociale
 
@@ -12144,8 +12161,8 @@ La deliberazione dell’assemblea dei soci o dei gerenti che modifichi lo statut
 - 5. alla modifica dello statuto e agli accertamenti dei gerenti;
 - 6. all’iscrizione dell’aumento del capitale sociale nel registro di commercio e alla nullità dei titoli emessi prima dell’iscrizione.
 
-[^art_781-1]: Nuovo testo giusta il n. I 2 della LF del 17 mar. 2017 (Diritto del registro di commercio), in vigore dal 1° gen. 2021 ([RU **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [FF **2015** 2849](https://fedlex.data.admin.ch/eli/fga/2015/956)).
-[^art_781-2]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_781-1]: Nuovo testo giusta la cifra I n. 2 della LF del 17 mar. 2017 (Diritto del registro di commercio), in vigore dal 1° gen. 2021 ([RU **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [FF **2015** 2849](https://fedlex.data.admin.ch/eli/fga/2015/956)).
+[^art_781-2]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ##### M. Riduzione del capitale sociale
 
@@ -12159,7 +12176,7 @@ La deliberazione dell’assemblea dei soci o dei gerenti che modifichi lo statut
 
 <sup>4</sup> Per il rimanente, si applicano per analogia le disposizioni del diritto della società anonima concernenti la riduzione del capitale azionario.
 
-[^art_782-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_782-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ##### N. Acquisto di quote sociali proprie
 
@@ -12197,7 +12214,7 @@ La deliberazione dell’assemblea dei soci o dei gerenti che modifichi lo statut
 
 <sup>2</sup> Il contratto di cessione deve rinviare agli stessi diritti e obblighi statutari cui rimanda l’atto di sottoscrizione delle quote sociali, salvo che l’acquirente sia già socio.[^art_785-1]
 
-[^art_785-1]: Nuovo testo giusta il n. I 2 della LF del 17 mar. 2017 (Diritto del registro di commercio), in vigore dal 1° gen. 2021 ([RU **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [FF **2015** 2849](https://fedlex.data.admin.ch/eli/fga/2015/956)).
+[^art_785-1]: Nuovo testo giusta la cifra I n. 2 della LF del 17 mar. 2017 (Diritto del registro di commercio), in vigore dal 1° gen. 2021 ([RU **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [FF **2015** 2849](https://fedlex.data.admin.ch/eli/fga/2015/956)).
 
 ###### b. Esigenze in materia di approvazione
 
@@ -12222,6 +12239,14 @@ La deliberazione dell’assemblea dei soci o dei gerenti che modifichi lo statut
 <sup>1</sup> La cessione di quote sociali subordinata all’approvazione dell’assemblea dei soci è efficace soltanto dal momento in cui tale approvazione è accordata.
 
 <sup>2</sup> L’approvazione si considera accordata se l’assemblea dei soci non la rifiuta entro sei mesi dalla ricezione della relativa domanda.
+
+###### d. Società oberate di debiti senza attività commerciale e senza attivi
+
+###### Art. 787*a*[^art_787a-1]
+
+Le disposizioni del diritto della società anonima si applicano per analogia alla cessione di quote sociali di società oberate di debiti senza attività commerciale e senza attivi realizzabili.
+
+[^art_787a-1]: Introdotto dalla cifra I n. 1 della LF del 18 mar. 2022 sulla lotta contro l’abuso del fallimento, in vigore dal 1° gen. 2025 ([RU **2023** 628](https://fedlex.data.admin.ch/eli/oc/2023/628); [FF **2019** 4321](https://fedlex.data.admin.ch/eli/fga/2019/1847)).
 
 ###### 2. Modi di acquisto particolari
 
@@ -12280,8 +12305,8 @@ La deliberazione dell’assemblea dei soci o dei gerenti che modifichi lo statut
 
 <sup>5</sup> I documenti giustificativi su cui si fonda l’iscrizione devono essere conservati per dieci anni a contare dalla cancellazione della persona dal libro delle quote.[^art_790-2]
 
-[^art_790-1]: Per. introdotto dal n. I 2 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 ([RU **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 563](https://fedlex.data.admin.ch/eli/fga/2014/100)).
-[^art_790-2]: Introdotto dal n. I 2 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 ([RU **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 563](https://fedlex.data.admin.ch/eli/fga/2014/100)).
+[^art_790-1]: Per. introdotto dalla cifra I n. 2 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 ([RU **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 563](https://fedlex.data.admin.ch/eli/fga/2014/100)).
+[^art_790-2]: Introdotto dalla cifra I n. 2 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 ([RU **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 563](https://fedlex.data.admin.ch/eli/fga/2014/100)).
 
 ###### III<sup>bis</sup>. Annuncio dell’avente economicamente diritto alle quote sociali
 
@@ -12297,7 +12322,7 @@ La deliberazione dell’assemblea dei soci o dei gerenti che modifichi lo statut
 
 <sup>5</sup> Le disposizioni del diritto della società anonima riguardanti l’elenco degli aventi economicamente diritto (art. 697*l*) e le conseguenze dell’inosservanza degli obblighi di annunciare (art. 697*m*) sono applicabili per analogia.
 
-[^art_790a-1]: Introdotto dal n. I 2 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012 ([RU **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 563](https://fedlex.data.admin.ch/eli/fga/2014/100)). Nuovo testo giusta il n. dal n. I 1 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° nov. 2019 ([RU **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [FF **2019** 275](https://fedlex.data.admin.ch/eli/fga/2019/18)).
+[^art_790a-1]: Introdotto dalla cifra I n. 2 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012 ([RU **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 563](https://fedlex.data.admin.ch/eli/fga/2014/100)). Nuovo testo giusta il n. dalla cifra I n. 1 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° nov. 2019 ([RU **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [FF **2019** 275](https://fedlex.data.admin.ch/eli/fga/2019/18)).
 
 ###### IV. Iscrizione nel registro di commercio
 
@@ -12305,7 +12330,7 @@ La deliberazione dell’assemblea dei soci o dei gerenti che modifichi lo statut
 
 I soci devono essere iscritti nel registro di commercio indicando il numero e il valore nominale delle loro quote sociali.
 
-[^art_791-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_791-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### V. Proprietà collettiva
 
@@ -12394,7 +12419,7 @@ I versamenti suppletivi effettuati possono essere rimborsati, in tutto o in part
 
 <sup>3</sup> L’oggetto e l’estensione degli obblighi di fornire prestazioni accessorie connesse a una quota sociale, come pure gli altri elementi che risultino essenziali secondo le circostanze, devono essere determinati nello statuto. Quest’ultimo può prevedere che i dettagli siano disciplinati in un regolamento dell’assemblea dei soci.
 
-<sup>4</sup> Gli obblighi statutari di effettuare pagamenti in denaro o di fornire altre prestazioni di carattere patrimoniale sono retti dalle disposizioni concernenti i versamenti suppletivi se sono volti a soddisfare un fabbisogno di capitale proprio della società e non è prevista alcuna controprestazione adeguata.
+<sup>4</sup> Gli obblighi statutari di effettuare pagamenti in denaro o di fornire altre prestazioni di carattere patrimoniale sono retti dalle disposizioni concernenti i versamenti suppletivi se sono volti a soddisfare un fabbisogno di capitale proprio della società e non è prevista alcuna controprestazione adeguata.<br>
 
 ###### III. Introduzione susseguente
 
@@ -12408,7 +12433,7 @@ L’introduzione susseguente e l’estensione di obblighi statutari di effettuar
 
 Le disposizioni del diritto della società anonima sul tribunale arbitrale sono applicabili per analogia.
 
-[^art_797a-1]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_797a-1]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ##### E. Dividendi, interessi e tantièmes
 
@@ -12416,11 +12441,11 @@ Le disposizioni del diritto della società anonima sul tribunale arbitrale sono 
 
 Le disposizioni del diritto della società anonima sui dividendi, gli acconti sui dividendi, gli interessi per il periodo d’avviamento e i tantièmes si applicano per analogia.
 
-[^art_798-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_798-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### Art. 798*a* *e* 798*b*[^art_798a-1]
 
-[^art_798a-1]: Abrogati dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), con effetto dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_798a-1]: Abrogati dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), con effetto dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ##### F. Quote sociali privilegiate
 
@@ -12440,7 +12465,7 @@ Le disposizioni del diritto della società anonima concernenti la restituzione d
 
 Le disposizioni del diritto della società anonima concernenti le riserve si applicano per analogia.
 
-[^art_801-1]: Nuovo testo giusta il n. I 3 della LF del 23 dic. 2011 (Diritto contabile), in vigore dal 1° gen. 2013 ([RU **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [FF **2008** 1321](https://fedlex.data.admin.ch/eli/fga/2008/416)).
+[^art_801-1]: Nuovo testo giusta la cifra I n. 3 della LF del 23 dic. 2011 (Diritto contabile), in vigore dal 1° gen. 2013 ([RU **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [FF **2008** 1321](https://fedlex.data.admin.ch/eli/fga/2008/416)).
 
 ##### J. Consegna della relazione sulla gestione
 
@@ -12462,7 +12487,7 @@ Le disposizioni del diritto della società anonima concernenti le riserve si app
 
 <sup>4</sup> In caso di rifiuto ingiustificato dell’assemblea dei soci, il giudice ordina, ad istanza del socio, che i ragguagli siano forniti o la consultazione autorizzata.
 
-[^art_802-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_802-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ##### L. Obbligo di fedeltà e divieto di concorrenza
 
@@ -12510,9 +12535,9 @@ Le disposizioni del diritto della società anonima concernenti le riserve si app
 
 <sup>3</sup> L’assemblea dei soci nomina i direttori, i procuratori e i mandatari. Lo statuto può conferire tale attribuzione anche ai gerenti.
 
-[^art_804-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_804-2]: Nuovo testo giusta il n. I 3 della LF del 23 dic. 2011 (Diritto contabile), in vigore dal 1° gen. 2013 ([RU **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [FF **2008** 1321](https://fedlex.data.admin.ch/eli/fga/2008/416)).
-[^art_804-3]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_804-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_804-2]: Nuovo testo giusta la cifra I n. 3 della LF del 23 dic. 2011 (Diritto contabile), in vigore dal 1° gen. 2013 ([RU **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [FF **2008** 1321](https://fedlex.data.admin.ch/eli/fga/2008/416)).
+[^art_804-3]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### II. Convocazione e svolgimento
 
@@ -12539,10 +12564,10 @@ Le disposizioni del diritto della società anonima concernenti le riserve si app
 - 8. alla rappresentanza dei soci;
 - 9. alla partecipazione abusiva.
 
-[^art_805-1]: Abrogato dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), con effetto dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_805-2]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_805-3]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_805-4]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_805-1]: Abrogato dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), con effetto dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_805-2]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_805-3]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_805-4]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### III. Diritto di voto
 
@@ -12622,9 +12647,9 @@ Il presidente dell’assemblea dei soci ha voto preponderante. Lo statuto può d
 
 <sup>2</sup> Le disposizioni statutarie che prevedono, per talune deliberazioni, una maggioranza superiore a quella prescritta dalla legge possono essere adottate, modificate o abrogate soltanto alla maggioranza prevista.[^art_808b-3]
 
-[^art_808b-1]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_808b-2]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_808b-3]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_808b-1]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_808b-2]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_808b-3]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### VI. Diritto di contestare le deliberazioni dell’assemblea dei soci
 
@@ -12668,8 +12693,8 @@ Al diritto di contestare le deliberazioni dell’assemblea dei soci si applicano
 - 2. provvedere per le comunicazioni ai soci;
 - 3. accertarsi che siano fatte le notificazioni necessarie all’ufficio del registro di commercio.
 
-[^art_810-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_810-2]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_810-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_810-2]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### III. Approvazione dell’assemblea dei soci
 
@@ -12714,8 +12739,8 @@ I gerenti e i terzi che si occupano della gestione devono trattare allo stesso m
 
 <sup>6</sup> …[^art_814-2]
 
-[^art_814-1]: Nuovo testo giusta il n. I 2 della LF del 12 dic. 2015 concernente l attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 ([RU **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 563](https://fedlex.data.admin.ch/eli/fga/2014/100)).
-[^art_814-2]: Abrogato dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), con effetto dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_814-1]: Nuovo testo giusta la cifra I n. 2 della LF del 12 dic. 2015 concernente l attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 ([RU **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 563](https://fedlex.data.admin.ch/eli/fga/2014/100)).
+[^art_814-2]: Abrogato dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), con effetto dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### VII. Revoca di gerenti; revoca del potere di rappresentanza
 
@@ -12763,7 +12788,7 @@ Le disposizioni del diritto della società anonima concernenti le lacune nell’
 
 Le disposizioni del diritto della società anonima concernenti il rischio d’insolvenza, la perdita di capitale e l’eccedenza di debiti, nonché la rivalutazione di fondi e di partecipazioni sono applicabili per analogia.
 
-[^art_820-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_820-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 #### Capo quarto: Scioglimento e uscita
 
@@ -12878,7 +12903,7 @@ Le disposizioni del diritto della società anonima concernenti la responsabilit�
 
 <sup>2</sup> Non è ammessa la costituzione di società cooperative con un capitale anticipatamente determinato.
 
-[^art_828-1]: Nuovo testo giusta il n. I 2 della LF del 17 mar. 2017 (Diritto del registro di commercio), in vigore dal 1° gen. 2021 ([RU **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [FF **2015** 2849](https://fedlex.data.admin.ch/eli/fga/2015/956)).
+[^art_828-1]: Nuovo testo giusta la cifra I n. 2 della LF del 17 mar. 2017 (Diritto del registro di commercio), in vigore dal 1° gen. 2021 ([RU **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [FF **2015** 2849](https://fedlex.data.admin.ch/eli/fga/2015/956)).
 
 ##### B. Società cooperative del diritto pubblico
 
@@ -12896,7 +12921,7 @@ Le unioni di persone del diritto pubblico, anche se perseguono scopi cooperativi
 
 La società cooperativa è costituita con un atto pubblico nel quale i promotori dichiarano di costituire una società cooperativa, ne stabiliscono lo statuto e ne designano gli organi.
 
-[^art_830-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_830-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### 2. Numero dei soci
 
@@ -12906,7 +12931,7 @@ La società cooperativa è costituita con un atto pubblico nel quale i promotori
 
 <sup>2</sup> Quando in seguito il numero dei soci scenda sotto questo minimo, si applicano per analogia le disposizioni del diritto della società anonima concernenti le lacune nell’organizzazione della società.[^art_831-1]
 
-[^art_831-1]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^art_831-1]: Nuovo testo giusta la cifra I n. 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 ###### II. Statuto
 
@@ -12921,9 +12946,9 @@ Lo statuto deve contenere disposizioni sui punti seguenti:
 - 3. e 4.[^art_832-2] …
 - 5.[^art_832-3] la forma delle comunicazioni della società ai soci.
 
-[^art_832-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_832-2]: Abrogati dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), con effetto dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_832-3]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_832-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_832-2]: Abrogati dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), con effetto dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_832-3]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### 2. Altre disposizioni
 
@@ -12940,9 +12965,9 @@ Non obbligano, se non sono contenute nello statuto, le disposizioni riguardanti:
 - 7. ogni limitazione o estensione nell’esercizio del diritto di voto;
 - 8.[^art_833-3] la determinazione e la destinazione dell’utile risultante dal bilancio e della liquidazione.
 
-[^art_833-1]: Abrogato dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), con effetto dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_833-2]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_833-3]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_833-1]: Abrogato dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), con effetto dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_833-2]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_833-3]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### III. Assemblea costitutiva
 
@@ -12956,7 +12981,7 @@ Non obbligano, se non sono contenute nello statuto, le disposizioni riguardanti:
 
 <sup>4</sup> Fino a che la società sia iscritta nel registro di commercio, la qualità di socio può acquistarsi solo mediante la firma dello statuto.
 
-[^art_834-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_834-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### IV. Iscrizione nel registro di commercio
 
@@ -12966,13 +12991,13 @@ Non obbligano, se non sono contenute nello statuto, le disposizioni riguardanti:
 
 La società dev’essere iscritta nel registro di commercio del luogo in cui ha sede.
 
-[^art_835-1]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^art_835-1]: Nuovo testo giusta la cifra I n. 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 ###### 2. …
 
 ###### Art. 836[^art_836-1]
 
-[^art_836-1]: Abrogato dal n. I 2 della LF del 17 mar. 2017 (Diritto del registro di commercio), con effetto dal 1° gen. 2021 ([RU **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [FF **2015** 2849](https://fedlex.data.admin.ch/eli/fga/2015/956)).
+[^art_836-1]: Abrogato dalla cifra I n. 2 della LF del 17 mar. 2017 (Diritto del registro di commercio), con effetto dal 1° gen. 2021 ([RU **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [FF **2015** 2849](https://fedlex.data.admin.ch/eli/fga/2015/956)).
 
 ###### 3. Elenco dei soci
 
@@ -12982,7 +13007,7 @@ La società dev’essere iscritta nel registro di commercio del luogo in cui ha 
 
 <sup>2</sup> I documenti giustificativi su cui si fonda l’iscrizione devono essere conservati per dieci anni a contare dalla cancellazione del socio dall’elenco.
 
-[^art_837-1]: Nuovo testo giusta il n. I 2 della LF del 12 dic. 2015 concernente l attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 ([RU **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 563](https://fedlex.data.admin.ch/eli/fga/2014/100)).
+[^art_837-1]: Nuovo testo giusta la cifra I n. 2 della LF del 12 dic. 2015 concernente l attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 ([RU **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 563](https://fedlex.data.admin.ch/eli/fga/2014/100)).
 
 ###### V. Acquisto della personalità
 
@@ -13000,7 +13025,7 @@ La società dev’essere iscritta nel registro di commercio del luogo in cui ha 
 
 La deliberazione dell’assemblea generale o dell’amministrazione che modifichi lo statuto deve risultare da un atto pubblico ed essere iscritta nel registro di commercio.
 
-[^art_838a-1]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_838a-1]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 #### Capo secondo: Acquisto della qualità di socio
 
@@ -13030,7 +13055,7 @@ La deliberazione dell’assemblea generale o dell’amministrazione che modifich
 
 <sup>2</sup> I contratti d’assicurazione conchiusi con i propri soci da una società di mutua assicurazione al beneficio d’una concessione sono sottoposti alle norme della legge del 2 aprile 1908[^art_841-1] sul contratto d’assicurazione nello stesso modo che quelli da essa conchiusi con terzi.
 
-[^art_841-1]: [RS **221.229.1**](https://fedlex.data.admin.ch/eli/cc/24/719_735_717)
+[^art_841-1]: [RS **221.229.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5912)
 
 #### Capo terzo: Perdita delle qualità di socio
 
@@ -13164,7 +13189,7 @@ I soci esercitano mediante partecipazione all’assemblea generale o, nei casi p
 
 ###### 1. Comunica-zione della relazione sulla gestione[^1_comunica_zione_della_relazione_sulla_g-1]
 
-[^1_comunica_zione_della_relazione_sulla_g-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^1_comunica_zione_della_relazione_sulla_g-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### Art. 856
 
@@ -13172,8 +13197,8 @@ I soci esercitano mediante partecipazione all’assemblea generale o, nei casi p
 
 <sup>2</sup> Se i documenti non sono accessibili per via elettronica, nell’anno successivo all’assemblea generale ogni socio può chiedere alla società di inviargli la relazione sulla gestione nella versione approvata dall’assemblea generale e la relazione di revisione.[^art_856-2]
 
-[^art_856-1]: Nuovo testo giusta il n. I 3 della LF del 23 dic. 2011 (Diritto contabile), in vigore dal 1° gen. 2013 ([RU **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [FF **2008** 1321](https://fedlex.data.admin.ch/eli/fga/2008/416)).
-[^art_856-2]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_856-1]: Nuovo testo giusta la cifra I n. 3 della LF del 23 dic. 2011 (Diritto contabile), in vigore dal 1° gen. 2013 ([RU **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [FF **2008** 1321](https://fedlex.data.admin.ch/eli/fga/2008/416)).
+[^art_856-2]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### 2. Ragguagli
 
@@ -13185,17 +13210,17 @@ I soci esercitano mediante partecipazione all’assemblea generale o, nei casi p
 
 <sup>3</sup> Il giudice può ordinare che la società dia al socio, mediante estratto autenticato dei libri o della corrispondenza, informazioni su fatti determinati importanti per l’esercizio del diritto di controllo. L’ordinanza non deve compromettere gl’interessi della società.
 
-<sup>4</sup> Il diritto di controllo dei soci non potrà essere tolto o menomato né dallo statuto né dalle deliberazioni d’un organo sociale.<br>
+<sup>4</sup> Il diritto di controllo dei soci non potrà essere tolto o menomato né dallo statuto né dalle deliberazioni d’un organo sociale.
 
 ###### III. Eventuali diritti sull’utile dell’esercizio[^iii_eventuali_diritti_sull_utile_dell_es-1]
 
-[^iii_eventuali_diritti_sull_utile_dell_es-1]: Nuova espr. giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
+[^iii_eventuali_diritti_sull_utile_dell_es-1]: Nuova espr. giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
 
 ###### 1. …
 
 ###### Art. 858[^art_858-1]
 
-[^art_858-1]: Abrogato dal n. I 3 della LF del 23 dic. 2011 (Diritto contabile), con effetto dal 1° gen. 2013 ([RU **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [FF **2008** 1321](https://fedlex.data.admin.ch/eli/fga/2008/416)).
+[^art_858-1]: Abrogato dalla cifra I n. 3 della LF del 23 dic. 2011 (Diritto contabile), con effetto dal 1° gen. 2013 ([RU **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [FF **2008** 1321](https://fedlex.data.admin.ch/eli/fga/2008/416)).
 
 ###### 2. Norme per la ripartizione
 
@@ -13219,7 +13244,7 @@ I soci esercitano mediante partecipazione all’assemblea generale o, nei casi p
 
 <sup>4</sup> …[^art_860-1]
 
-[^art_860-1]: Abrogato dall’all. n. II 1 della LF del 17 dic. 2004 sulla sorveglianza degli assicuratori, con effetto dal 1° gen. 2006 ([RU **2005** 5269](https://fedlex.data.admin.ch/eli/oc/2005/734); [FF **2003** 3233](https://fedlex.data.admin.ch/eli/fga/2003/577)).
+[^art_860-1]: Abrogato dall’all. cifra II n. 1 della LF del 17 dic. 2004 sulla sorveglianza degli assicuratori, con effetto dal 1° gen. 2006 ([RU **2005** 5269](https://fedlex.data.admin.ch/eli/oc/2005/734); [FF **2003** 3233](https://fedlex.data.admin.ch/eli/fga/2003/577)).
 
 ###### 4. Utile dell’esercizio nelle società cooperative di credito
 
@@ -13233,16 +13258,16 @@ I soci esercitano mediante partecipazione all’assemblea generale o, nei casi p
 
 ###### 5. Fondi di previdenza[^5_fondi_di_previdenza-1]
 
-[^5_fondi_di_previdenza-1]: Nuovo termine giusta il n. I lett. c della LF del 21 mar. 1958, in vigore dal 1° lug. 1958 ([RU **1958** 393](https://fedlex.data.admin.ch/eli/oc/1958/379_389_393); FF **1958** 266).
+[^5_fondi_di_previdenza-1]: Nuovo termine giusta la cifra I lett. c della LF del 21 mar. 1958, in vigore dal 1° lug. 1958 ([RU **1958** 393](https://fedlex.data.admin.ch/eli/oc/1958/379_389_393); FF **1958** 266).
 
 ###### Art. 862
 
 <sup>1</sup> Lo statuto può in ispecie prevedere la costituzione di fondi destinati a creare ed a sostenere istituzioni di previdenza[^art_862-1] a favore d’impiegati e d’operai dell’impresa o di soci.
 
-<sup>2</sup> a <sup>4</sup> …[^art_862-2]
+<sup>2 a <sup>4</sup></sup> …[^art_862-2]
 
-[^art_862-1]: Nuovo termine giusta il n. I lett. c della LF del 21 mar. 1958, in vigore dal 1° lug. 1958 ([RU **1958** 393](https://fedlex.data.admin.ch/eli/oc/1958/379_389_393); FF **1958** 266).
-[^art_862-2]: Abrogati dal n. I lett. b della LF del 21 mar. 1958, con effetto dal 1° lug. 1958 ([RU **1958** 393](https://fedlex.data.admin.ch/eli/oc/1958/379_389_393); FF **1958** 266).
+[^art_862-1]: Nuovo termine giusta la cifra I lett. c della LF del 21 mar. 1958, in vigore dal 1° lug. 1958 ([RU **1958** 393](https://fedlex.data.admin.ch/eli/oc/1958/379_389_393); FF **1958** 266).
+[^art_862-2]: Abrogati dalla cifra I lett. b della LF del 21 mar. 1958, con effetto dal 1° lug. 1958 ([RU **1958** 393](https://fedlex.data.admin.ch/eli/oc/1958/379_389_393); FF **1958** 266).
 
 ###### 6. Altre riserve
 
@@ -13254,9 +13279,9 @@ I soci esercitano mediante partecipazione all’assemblea generale o, nei casi p
 
 <sup>3</sup> Essa può parimente prelevare sopra gli utili dell’esercizio, anche quando ciò non sia previsto dallo statuto, somme per creare e sostenere istituzioni di previdenza[^art_863-1] a favore d’impiegati, d’operai o di soci ovvero destinate ad altri scopi di previdenza[^art_863-2]; questi prelevamenti soggiacciono alle norme riguardanti i fondi statutari di previdenza[^art_863-3].
 
-[^art_863-1]: Nuovo termine giusta il n. I lett. c della LF del 21 mar. 1958, in vigore dal 1° lug. 1958 ([RU **1958** 393](https://fedlex.data.admin.ch/eli/oc/1958/379_389_393); FF **1958** 266).
-[^art_863-2]: Nuovo termine giusta il n. I lett. c della LF del 21 mar. 1958, in vigore dal 1° lug. 1958 ([RU **1958** 393](https://fedlex.data.admin.ch/eli/oc/1958/379_389_393); FF **1958** 266).
-[^art_863-3]: Nuovo termine giusta il n. I lett. c della LF del 21 mar. 1958, in vigore dal 1° lug. 1958 ([RU **1958** 393](https://fedlex.data.admin.ch/eli/oc/1958/379_389_393); FF **1958** 266).
+[^art_863-1]: Nuovo termine giusta la cifra I lett. c della LF del 21 mar. 1958, in vigore dal 1° lug. 1958 ([RU **1958** 393](https://fedlex.data.admin.ch/eli/oc/1958/379_389_393); FF **1958** 266).
+[^art_863-2]: Nuovo termine giusta la cifra I lett. c della LF del 21 mar. 1958, in vigore dal 1° lug. 1958 ([RU **1958** 393](https://fedlex.data.admin.ch/eli/oc/1958/379_389_393); FF **1958** 266).
+[^art_863-3]: Nuovo termine giusta la cifra I lett. c della LF del 21 mar. 1958, in vigore dal 1° lug. 1958 ([RU **1958** 393](https://fedlex.data.admin.ch/eli/oc/1958/379_389_393); FF **1958** 266).
 
 ###### IV. Diritti sul patrimonio sociale
 
@@ -13360,8 +13385,8 @@ Non sono valide le disposizioni statutarie che limitano la responsabilità ad un
 
 <sup>4</sup> La procedura sarà stabilita da un’ordinanza del Consiglio federale.[^art_873-2]
 
-[^art_873-1]: [RS **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
-[^art_873-2]: Nuovo testo giusta il n. II 10 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° ago. 2008 ([RU **2008** 3437](https://fedlex.data.admin.ch/eli/oc/2008/447); [FF **2007** 5575](https://fedlex.data.admin.ch/eli/fga/2007/885)).
+[^art_873-1]: [RS **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
+[^art_873-2]: Nuovo testo giusta la cifra II n. 10 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° ago. 2008 ([RU **2008** 3437](https://fedlex.data.admin.ch/eli/oc/2008/447); [FF **2007** 5575](https://fedlex.data.admin.ch/eli/fga/2007/885)).
 
 ###### f. Modificazione delle disposizioni sulla responsabilità
 
@@ -13375,7 +13400,7 @@ Non sono valide le disposizioni statutarie che limitano la responsabilità ad un
 
 <sup>4</sup> La modificazione dello statuto che introduce o estende la responsabilità dei soci o il loro obbligo d’eseguire versamenti suppletivi giova a tutti i creditori dal momento della sua iscrizione.
 
-[^art_874-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_874-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### g. Responsabilità dei nuovi soci
 
@@ -13413,7 +13438,7 @@ Non sono valide le disposizioni statutarie che limitano la responsabilità ad un
 
 <sup>2</sup> Il regresso dei soci tra loro si prescrive in tre anni dal momento del pagamento per il quale è esercitato.[^art_878-1]
 
-[^art_878-1]: Nuovo testo giusta il n. I della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 ([RU **2018** 5343](https://fedlex.data.admin.ch/eli/oc/2018/807); [FF **2014** 211](https://fedlex.data.admin.ch/eli/fga/2014/65)).
+[^art_878-1]: Nuovo testo giusta la cifra I della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 ([RU **2018** 5343](https://fedlex.data.admin.ch/eli/oc/2018/807); [FF **2014** 211](https://fedlex.data.admin.ch/eli/fga/2014/65)).
 
 #### Capo quinto: Organizzazione della società
 
@@ -13435,11 +13460,11 @@ Non sono valide le disposizioni statutarie che limitano la responsabilità ad un
 - 4. il discarico all’amministrazione;
 - 5. le deliberazioni sopra le materie ad essa riservate dalla legge o dallo statuto.
 
-[^art_879-1]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
-[^art_879-2]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
-[^art_879-3]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_879-4]: Nuovo testo giusta il n. I 3 della LF del 23 dic. 2011 (Diritto contabile), in vigore dal 1° gen. 2013 ([RU **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [FF **2008** 1321](https://fedlex.data.admin.ch/eli/fga/2008/416)).
-[^art_879-5]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_879-1]: Nuovo testo giusta la cifra I n. 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^art_879-2]: Nuovo testo giusta la cifra I n. 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^art_879-3]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_879-4]: Nuovo testo giusta la cifra I n. 3 della LF del 23 dic. 2011 (Diritto contabile), in vigore dal 1° gen. 2013 ([RU **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [FF **2008** 1321](https://fedlex.data.admin.ch/eli/fga/2008/416)).
+[^art_879-5]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### II. Voto per corrispondenza
 
@@ -13507,7 +13532,7 @@ Nell’assemblea generale o nella votazione per corrispondenza ogni socio ha un 
 
 <sup>2</sup> …[^art_887-1]
 
-[^art_887-1]: Abrogato dal n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), con effetto dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^art_887-1]: Abrogato dalla cifra I n. 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), con effetto dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 ###### VII. Deliberazioni
 
@@ -13577,9 +13602,9 @@ Nell’assemblea generale o nella votazione per corrispondenza ogni socio ha un 
 
 ###### Art. 893*a*[^art_893a-1]
 
-Le disposizioni del diritto della società anonima concernenti il luogo di riunione e l’impiego di mezzi di comunicazione elettronici si applicano per analogia alla preparazione e allo svolgimento dell’assemblea generale.
+Le disposizioni del diritto della società anonima concernenti il luogo di riunione e l’impiego di mezzi di comunicazione elettronici si applicano per analogia alla preparazione e allo svolgimento dell’assemblea generale.<br>
 
-[^art_893a-1]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_893a-1]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ##### B. Amministrazione
 
@@ -13597,7 +13622,7 @@ Le disposizioni del diritto della società anonima concernenti il luogo di riuni
 
 ###### Art. 895[^art_895-1]
 
-[^art_895-1]: Abrogato dal n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), con effetto dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^art_895-1]: Abrogato dalla cifra I n. 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), con effetto dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 ###### II. Durata delle funzioni
 
@@ -13621,10 +13646,10 @@ Lo statuto può delegare una parte dei doveri e dei poteri dell’amministrazion
 
 <sup>1</sup> Lo statuto può autorizzare l’assemblea generale o l’amministrazione a delegare la gestione o parte di essa e la rappresentanza della società a uno o più gerenti, direttori od altre persone, anche non soci.
 
-<sup>2</sup> La società deve poter essere rappresentata da una persona domiciliata in Svizzera. Questa persona deve essere un amministratore, un gestore o un direttore. Essa deve avere accesso all’elenco dei soci di cui all’articolo 837.[^art_898-2]
+<sup>2</sup> La società deve poter essere rappresentata da una persona domiciliata in Svizzera. Questa persona deve essere un amministratore, un gestore o un direttore. Essa deve avere accesso all’elenco dei soci di cui all’articolo 837.[^art_898-2]<br>
 
-[^art_898-1]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
-[^art_898-2]: Nuovo testo giusta il n. I 2 della LF del 12 dic. 2015 concernente l attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 ([RU **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 563](https://fedlex.data.admin.ch/eli/fga/2014/100)).
+[^art_898-1]: Nuovo testo giusta la cifra I n. 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^art_898-2]: Nuovo testo giusta la cifra I n. 2 della LF del 12 dic. 2015 concernente l attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 ([RU **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 563](https://fedlex.data.admin.ch/eli/fga/2014/100)).
 
 ###### 2. Estensione e limitazione
 
@@ -13642,11 +13667,11 @@ Lo statuto può delegare una parte dei doveri e dei poteri dell’amministrazion
 
 Se all’atto della conclusione di un contratto la società è rappresentata dalla persona con cui conclude il contratto, questo dev’essere steso per scritto. Tale esigenza non si applica alle operazioni correnti per le quali la prestazione della società non supera 1000 franchi.
 
-[^art_899a-1]: Introdotto dal n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^art_899a-1]: Introdotto dalla cifra I n. 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 ###### 4. Firma[^4_firma-2]
 
-[^4_firma-2]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^4_firma-2]: Nuovo testo giusta la cifra I n. 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 ###### Art. 900
 
@@ -13656,7 +13681,7 @@ Le persone autorizzate a rappresentare la società cooperativa firmano per essa 
 
 ###### Art. 901[^art_901-1]
 
-[^art_901-1]: Abrogato dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), con effetto dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_901-1]: Abrogato dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), con effetto dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### V. Doveri
 
@@ -13677,7 +13702,7 @@ Le persone autorizzate a rappresentare la società cooperativa firmano per essa 
 - 2. della conformità alle disposizioni legali dell’allestimento della relazione sulla gestione e della relativa verifica da parte dell’ufficio di revisione;
 - 3. delle notificazioni all’ufficio del registro di commercio concernenti l’ammissione e l’uscita dei soci.[^art_902-1]
 
-[^art_902-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_902-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### 2. Restituzione di prestazioni
 
@@ -13685,7 +13710,7 @@ Le persone autorizzate a rappresentare la società cooperativa firmano per essa 
 
 Le disposizioni del diritto della società anonima si applicano per analogia alla restituzione di prestazioni.
 
-[^art_902a-1]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_902a-1]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### 3. Rischio di insolvenza, perdita di capitale ed eccedenza di debiti
 
@@ -13695,7 +13720,7 @@ Le disposizioni del diritto della società anonima si applicano per analogia all
 
 <sup>2</sup> Nelle società che hanno emesso certificati di quota si applicano inoltre per analogia le disposizioni del diritto della società anonima sulla perdita di capitale.
 
-[^art_903-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_903-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### VI. Restituzione di somme riscosse
 
@@ -13731,7 +13756,7 @@ Le disposizioni del diritto della società anonima si applicano per analogia all
 - 2. soci che rappresentano insieme almeno il 10 per cento del capitale sociale;
 - 3. soci personalmente responsabili o tenuti ad eseguire versamenti suppletivi.
 
-[^art_906-1]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^art_906-1]: Nuovo testo giusta la cifra I n. 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 ###### II. Verifica dell’elenco dei soci
 
@@ -13739,7 +13764,7 @@ Le disposizioni del diritto della società anonima si applicano per analogia all
 
 Qualora i soci siano personalmente responsabili o tenuti ad eseguire versamenti suppletivi, l’ufficio di revisione verifica se l’elenco dei soci è tenuto correttamente. Se la società cooperativa non dispone di un ufficio di revisione, l’amministrazione fa verificare l’elenco dei soci da un revisore abilitato.
 
-[^art_907-1]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^art_907-1]: Nuovo testo giusta la cifra I n. 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 ##### D. Lacune nell’organizzazione
 
@@ -13747,11 +13772,11 @@ Qualora i soci siano personalmente responsabili o tenuti ad eseguire versamenti 
 
 In caso di lacune nell’organizzazione della società cooperativa, si applicano per analogia le disposizioni del diritto della società anonima.
 
-[^art_908-1]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^art_908-1]: Nuovo testo giusta la cifra I n. 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 ###### Art. 909 e 910[^art_909-1]
 
-[^art_909-1]: Abrogati dal n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), con effetto dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^art_909-1]: Abrogati dalla cifra I n. 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), con effetto dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 #### Capo sesto: Scioglimento della società
 
@@ -13776,7 +13801,7 @@ La società cooperativa si scioglie:
 
 <sup>3</sup> Se è sciolta per altri motivi, la società notifica lo scioglimento all’ufficio del registro di commercio.
 
-[^art_912-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_912-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ##### C. Liquidazione. Ripartizione del patrimonio
 
@@ -13816,7 +13841,7 @@ La società cooperativa si scioglie:
 
 Tutte le persone incaricate dell’amministrazione, della gestione, della revisione o della liquidazione sono responsabili verso la società cooperativa del danno ad essa cagionato mediante la violazione, intenzionale o dovuta a negligenza, dei loro doveri.
 
-[^art_916-1]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^art_916-1]: Nuovo testo giusta la cifra I n. 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 ##### B. Verso la società, i soci e i creditori
 
@@ -13842,8 +13867,8 @@ Tutte le persone incaricate dell’amministrazione, della gestione, della revisi
 
 <sup>2</sup> Se il fatto dannoso commesso dalla persona responsabile costituisce un fatto punibile, l’azione di risarcimento si prescrive al più presto alla scadenza del termine di prescrizione dell’azione penale. Se la prescrizione dell’azione penale si estingue a seguito di una sentenza penale di prima istanza, l’azione civile si prescrive al più presto in tre anni dalla comunicazione della sentenza.
 
-[^art_919-1]: Nuovo testo giusta il n. I della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 ([RU **2018** 5343](https://fedlex.data.admin.ch/eli/oc/2018/807); [FF **2014** 211](https://fedlex.data.admin.ch/eli/fga/2014/65)).
-[^art_919-2]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_919-1]: Nuovo testo giusta la cifra I della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 ([RU **2018** 5343](https://fedlex.data.admin.ch/eli/oc/2018/807); [FF **2014** 211](https://fedlex.data.admin.ch/eli/fga/2014/65)).
+[^art_919-2]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ##### E. Nelle cooperative di credito e nelle società mutue d’assicurazione
 
@@ -13901,7 +13926,7 @@ L’ingresso d’una società cooperativa in una federazione non può avere per 
 
 <sup>3</sup> Il diritto di revocare gli amministratori ed i revisori designati dalla corporazione di diritto pubblico spetta soltanto a quest’ultima, la quale risponde, per siffatti amministratori e revisori, verso la società, i soci ed i creditori, salvo il regresso secondo il diritto federale o cantonale.
 
-[^art_926-1]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^art_926-1]: Nuovo testo giusta la cifra I n. 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 ## Parte quarta: Del registro di commercio, delle ditte commerciali e della contabilità commerciale[^parte_quarta_del_registro_di_commercio_d-1]
 
@@ -13909,7 +13934,7 @@ L’ingresso d’una società cooperativa in una federazione non può avere per 
 
 ### Titolo trentesimo:[^titolo_trentesimo_del_registro_di_commer-1] Del registro di commercio
 
-[^titolo_trentesimo_del_registro_di_commer-1]: Nuovo testo giusta il n. I 1 della LF del 17 mar. 2017 (Diritto del registro di commercio), in vigore dal 1° gen. 2021, gli art. 928*b* e 928*c* sono entrati in vigore il 1° apr. 2020 ([RU **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [FF **2015** 2849](https://fedlex.data.admin.ch/eli/fga/2015/956)).
+[^titolo_trentesimo_del_registro_di_commer-1]: Nuovo testo giusta la cifra I n. 1 della LF del 17 mar. 2017 (Diritto del registro di commercio), in vigore dal 1° gen. 2021, gli art. 928*b* e 928*c* sono entrati in vigore il 1° apr. 2020 ([RU **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [FF **2015** 2849](https://fedlex.data.admin.ch/eli/fga/2015/956)).
 
 #### A. Definizione e scopo
 
@@ -13952,19 +13977,37 @@ L’ingresso d’una società cooperativa in una federazione non può avere per 
 
 <sup>2</sup> Salvo disposizione contraria della legge, le autorità giudiziarie e amministrative della Confederazione e dei Cantoni comunicano agli uffici del registro di commercio i fatti che richiedono un’iscrizione, una modifica o una cancellazione.
 
-<sup>3</sup> Per le informazioni e le comunicazioni non sono dovuti emolumenti.
+<sup>2bis</sup> L’autorità federale di alta vigilanza sul registro di commercio provvede affinché la banca dati centrale delle persone non contenga iscrizioni incompatibili con l’interdizione di esercitare un’attività secondo l’articolo 67 del Codice penale[^art_928a-1], l’articolo 50 del Codice penale militare del 13 giugno 1927[^art_928a-2] o l’articolo 16*a* capoverso 1 del diritto penale minorile del 20 giugno 2003[^art_928a-3]. Esamina in particolare se le funzioni registrate nella banca dati centrale delle persone sono compatibili con le interdizioni di esercitare un’attività comunicate secondo l’articolo 64*a* della legge del 17 giugno 2016[^art_928a-4] sul casellario giudiziale.[^art_928a-5]
+
+<sup>2ter</sup> Se constata un’incompatibilità, informa il competente ufficio cantonale del registro di commercio.[^art_928a-6]
+
+<sup>2quater</sup> L’ufficio cantonale del registro di commercio intima all’ente giuridico di prendere le misure necessarie.[^art_928a-7]
+
+<sup>3</sup> Per le informazioni e le comunicazioni non sono dovuti emolumenti.**<br>**
+
+[^art_928a-1]: [RS **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
+[^art_928a-2]: [RS **321.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6242)
+[^art_928a-3]: [RS **311.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6207)
+[^art_928a-4]: [RS **330**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6257)
+[^art_928a-5]: Introdotto dalla cifra I n. 1 della LF del 18 mar. 2022 sulla lotta contro l’abuso del fallimento, in vigore dal 1° gen. 2025 ([RU **2023** 628](https://fedlex.data.admin.ch/eli/oc/2023/628); [FF **2019** 4321](https://fedlex.data.admin.ch/eli/fga/2019/1847)).
+[^art_928a-6]: Introdotto dalla cifra I n. 1 della LF del 18 mar. 2022 sulla lotta contro l’abuso del fallimento, in vigore dal 1° gen. 2025 ([RU **2023** 628](https://fedlex.data.admin.ch/eli/oc/2023/628); [FF **2019** 4321](https://fedlex.data.admin.ch/eli/fga/2019/1847)).
+[^art_928a-7]: Introdotto dalla cifra I n. 1 della LF del 18 mar. 2022 sulla lotta contro l’abuso del fallimento, in vigore dal 1° gen. 2025 ([RU **2023** 628](https://fedlex.data.admin.ch/eli/oc/2023/628); [FF **2019** 4321](https://fedlex.data.admin.ch/eli/fga/2019/1847)).
 
 #### C. Banche dati centrali
 
 ##### Art. 928*b*
 
-<sup>1</sup> L’autorità federale di alta vigilanza gestisce le banche dati centrali degli enti giuridici e delle persone iscritti nei registri dei Cantoni. Le banche dati centrali servono a distinguere e localizzare gli enti giuridici e le persone registrati, nonché a collegare tali dati.
+<sup>1</sup> L’autorità federale di alta vigilanza sul registro di commercio gestisce le banche dati centrali degli enti giuridici e delle persone iscritti nei registri dei Cantoni.[^art_928b-1] Le banche dati centrali servono a distinguere e localizzare gli enti giuridici e le persone registrati, nonché a collegare tali dati.
 
-<sup>2</sup> La registrazione dei dati nella banca dati centrale degli enti giuridici è di competenza dell’autorità federale di alta vigilanza. Quest’ultima provvede affinché i dati pubblici riguardanti gli enti giuridici siano gratuitamente accessibili per la consultazione individuale via Internet.
+<sup>2</sup> La registrazione dei dati nella banca dati centrale degli enti giuridici è di competenza dell’autorità federale di alta vigilanza sul registro di commercio.[^art_928b-2] Quest’ultima provvede affinché i dati pubblici riguardanti gli enti giuridici siano gratuitamente accessibili per la consultazione individuale via Internet.
 
-<sup>3</sup> La registrazione dei dati nella banca dati centrale delle persone spetta agli uffici del registro di commercio.
+<sup>3</sup> La registrazione dei dati nella banca dati centrale delle persone spetta agli uffici del registro di commercio. L’autorità federale di alta vigilanza sul registro di commercio provvede affinché i dati delle persone fisiche siano gratuitamente accessibili per la consultazione individuale via Internet.[^art_928b-3]
 
 <sup>4</sup> La Confederazione è responsabile della sicurezza dei sistemi d’informazione e della legalità del trattamento dei dati.
+
+[^art_928b-1]: Nuovo testo giusta la cifra I n. 1 della LF del 18 mar. 2022 sulla lotta contro l’abuso del fallimento, in vigore dal 1° gen. 2025 ([RU **2023** 628](https://fedlex.data.admin.ch/eli/oc/2023/628); [FF **2019** 4321](https://fedlex.data.admin.ch/eli/fga/2019/1847)).
+[^art_928b-2]: Nuovo testo giusta la cifra I n. 1 della LF del 18 mar. 2022 sulla lotta contro l’abuso del fallimento, in vigore dal 1° gen. 2025 ([RU **2023** 628](https://fedlex.data.admin.ch/eli/oc/2023/628); [FF **2019** 4321](https://fedlex.data.admin.ch/eli/fga/2019/1847)).
+[^art_928b-3]: Per. introdotto dalla cifra I n. 1 della LF del 18 mar. 2022 sulla lotta contro l’abuso del fallimento, in vigore dal 1° gen. 2025 ([RU **2023** 628](https://fedlex.data.admin.ch/eli/oc/2023/628); [FF **2019** 4321](https://fedlex.data.admin.ch/eli/fga/2019/1847)).
 
 #### D. Numero AVS[^d_numero_avs-1]
 
@@ -13996,7 +14039,7 @@ L’ingresso d’una società cooperativa in una federazione non può avere per 
 
 Agli enti giuridici iscritti nel registro di commercio è assegnato un numero d’identificazione delle imprese ai sensi della legge federale del 18 giugno 2010[^art_930-1] sul numero d’identificazione delle imprese.
 
-[^art_930-1]: [RS **431.03**](https://fedlex.data.admin.ch/eli/cc/2010/705)
+[^art_930-1]: [RS **431.03**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6953)
 
 ##### III. Iscrizione obbligatoria e iscrizione facoltativa
 
@@ -14038,7 +14081,7 @@ Agli enti giuridici iscritti nel registro di commercio è assegnato un numero d�
 
 <sup>3</sup> Se altri interessati fanno valere un interesse al mantenimento dell’iscrizione, l’ufficio del registro di commercio trasmette il caso al giudice per decisione.
 
-[^art_934-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_934-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### 2. In assenza di domicilio legale di imprese individuali o di succursali
 
@@ -14048,7 +14091,7 @@ Agli enti giuridici iscritti nel registro di commercio è assegnato un numero d�
 
 <sup>2</sup> Se una succursale di un’impresa la cui sede principale si trova in Svizzera non dispone più di un domicilio legale, l’ufficio del registro di commercio la cancella d’ufficio qualora la diffida della sede principale pubblicata tre volte nel Foglio ufficiale svizzero di commercio sia rimasta infruttuosa.
 
-[^art_934a-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_934a-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ##### VI. Reiscrizione
 
@@ -14123,7 +14166,7 @@ Le autorità del registro di commercio verificano se sono soddisfatte le condizi
 
 <sup>3</sup> Nel caso di fondazioni ed enti giuridici sottoposti a vigilanza secondo la legge del 23 giugno 2006[^art_939-1] sugli investimenti collettivi, l’affare è deferito all’autorità di vigilanza.
 
-[^art_939-1]: [RS **951.31**](https://fedlex.data.admin.ch/eli/cc/2006/822)
+[^art_939-1]: [RS **951.31**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11533)
 
 #### H. Ammende
 
@@ -14146,7 +14189,7 @@ L’ufficio del registro di commercio può punire con un’ammenda fino a 5000 f
 - 5. la prescrizione del diritto di riscuotere gli emolumenti;
 - 6. la quota degli emolumenti riscossi dai Cantoni da versare alla Confederazione.
 
-<sup>3</sup> Nel disciplinare gli emolumenti, il Consiglio federale osserva il principio di equivalenza e quello della copertura dei costi.
+<sup>3</sup> Nel disciplinare gli emolumenti, il Consiglio federale osserva il principio di equivalenza e quello della copertura dei costi.<br>
 
 #### J. Tutela giurisdizionale
 
@@ -14156,7 +14199,9 @@ L’ufficio del registro di commercio può punire con un’ammenda fino a 5000 f
 
 <sup>2</sup> Ogni Cantone designa un tribunale superiore come unica autorità giudiziaria di ricorso.
 
-<sup>3</sup> Le autorità giudiziarie cantonali comunicano senza indugio le loro decisioni all’ufficio del registro di commercio e le notificano all’autorità federale di alta vigilanza.
+<sup>3</sup> Le autorità giudiziarie cantonali comunicano senza indugio le loro decisioni all’ufficio del registro di commercio e le notificano all’autorità federale di alta vigilanza sul registro di commercio.[^art_942-1]
+
+[^art_942-1]: Nuovo testo giusta la cifra I n. 1 della LF del 18 mar. 2022 sulla lotta contro l’abuso del fallimento, in vigore dal 1° gen. 2025 ([RU **2023** 628](https://fedlex.data.admin.ch/eli/oc/2023/628); [FF **2019** 4321](https://fedlex.data.admin.ch/eli/fga/2019/1847)).
 
 #### K. Ordinanza
 
@@ -14192,7 +14237,7 @@ Il Consiglio federale emana le disposizioni d’esecuzione concernenti:
 
 ###### 1. Contenuto essenziale[^1_contenuto_essenziale-1]
 
-[^1_contenuto_essenziale-1]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^1_contenuto_essenziale-1]: Nuovo testo giusta la cifra I n. 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 ###### Art. 945
 
@@ -14202,11 +14247,11 @@ Il Consiglio federale emana le disposizioni d’esecuzione concernenti:
 
 <sup>3</sup> Non sono permesse aggiunte che accennino ad un rapporto di società.
 
-[^art_945-1]: Nuovo testo giusta il n. I della LF del 25 set. 2015 (Diritto delle ditte commerciali), in vigore dal 1° lug. 2016 ([RU **2016** 1507](https://fedlex.data.admin.ch/eli/oc/2016/289); [FF **2014** 8039](https://fedlex.data.admin.ch/eli/fga/2014/2039)).
+[^art_945-1]: Nuovo testo giusta la cifra I della LF del 25 set. 2015 (Diritto delle ditte commerciali), in vigore dal 1° lug. 2016 ([RU **2016** 1507](https://fedlex.data.admin.ch/eli/oc/2016/289); [FF **2014** 8039](https://fedlex.data.admin.ch/eli/fga/2014/2039)).
 
 ###### 2. Diritto esclusivo di usare la ditta iscritta[^2_diritto_esclusivo_di_usare_la_ditta_is-1]
 
-[^2_diritto_esclusivo_di_usare_la_ditta_is-1]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^2_diritto_esclusivo_di_usare_la_ditta_is-1]: Nuovo testo giusta la cifra I n. 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 ###### Art. 946
 
@@ -14218,11 +14263,11 @@ Il Consiglio federale emana le disposizioni d’esecuzione concernenti:
 
 ###### Art. 947 e 948[^art_947-1]
 
-[^art_947-1]: Abrogati dal n. I della LF del 25 set. 2015 (Diritto delle ditte commerciali), con effetto dal 1° lug. 2016 ([RU **2016** 1507](https://fedlex.data.admin.ch/eli/oc/2016/289); [FF **2014** 8039](https://fedlex.data.admin.ch/eli/fga/2014/2039)). Vedi anche le disp. trans. di detta mod. alla fine del presente testo
+[^art_947-1]: Abrogati dalla cifra I della LF del 25 set. 2015 (Diritto delle ditte commerciali), con effetto dal 1° lug. 2016 ([RU **2016** 1507](https://fedlex.data.admin.ch/eli/oc/2016/289); [FF **2014** 8039](https://fedlex.data.admin.ch/eli/fga/2014/2039)). Vedi anche le disp. trans. di detta mod. alla fine del presente testo
 
 ###### Art. 949[^art_949-1]
 
-[^art_949-1]: Abrogato dal n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), con effetto dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^art_949-1]: Abrogato dalla cifra I n. 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), con effetto dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 ##### III. Ditte sociali
 
@@ -14234,7 +14279,7 @@ Il Consiglio federale emana le disposizioni d’esecuzione concernenti:
 
 <sup>2</sup> Il Consiglio federale stabilisce le abbreviazioni della forma giuridica ammesse.
 
-[^art_950-1]: Nuovo testo giusta il n. I della LF del 25 set. 2015 (Diritto delle ditte commerciali), in vigore dal 1° lug. 2016 ([RU **2016** 1507](https://fedlex.data.admin.ch/eli/oc/2016/289); [FF **2014** 8039](https://fedlex.data.admin.ch/eli/fga/2014/2039)).
+[^art_950-1]: Nuovo testo giusta la cifra I della LF del 25 set. 2015 (Diritto delle ditte commerciali), in vigore dal 1° lug. 2016 ([RU **2016** 1507](https://fedlex.data.admin.ch/eli/oc/2016/289); [FF **2014** 8039](https://fedlex.data.admin.ch/eli/fga/2014/2039)).
 
 ###### 2. Diritto esclusivo di usare la ditta iscritta
 
@@ -14242,7 +14287,7 @@ Il Consiglio federale emana le disposizioni d’esecuzione concernenti:
 
 La ditta di una società commerciale o di una società cooperativa deve distinguersi chiaramente da ogni ditta, già iscritta in Svizzera, di società commerciali o società cooperative.
 
-[^art_951-1]: Nuovo testo giusta il n. I della LF del 25 set. 2015 (Diritto delle ditte commerciali), in vigore dal 1° lug. 2016 ([RU **2016** 1507](https://fedlex.data.admin.ch/eli/oc/2016/289); [FF **2014** 8039](https://fedlex.data.admin.ch/eli/fga/2014/2039)). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^art_951-1]: Nuovo testo giusta la cifra I della LF del 25 set. 2015 (Diritto delle ditte commerciali), in vigore dal 1° lug. 2016 ([RU **2016** 1507](https://fedlex.data.admin.ch/eli/oc/2016/289); [FF **2014** 8039](https://fedlex.data.admin.ch/eli/fga/2014/2039)). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
 
 ##### IV. Succursali
 
@@ -14256,7 +14301,7 @@ La ditta di una società commerciale o di una società cooperativa deve distingu
 
 ###### Art. 953[^art_953-1]
 
-[^art_953-1]: Abrogato dal n. I della LF del 25 set. 2015 (Diritto delle ditte commerciali), con effetto dal 1° lug. 2016 ([RU **2016** 1507](https://fedlex.data.admin.ch/eli/oc/2016/289); [FF **2014** 8039](https://fedlex.data.admin.ch/eli/fga/2014/2039)).
+[^art_953-1]: Abrogato dalla cifra I della LF del 25 set. 2015 (Diritto delle ditte commerciali), con effetto dal 1° lug. 2016 ([RU **2016** 1507](https://fedlex.data.admin.ch/eli/oc/2016/289); [FF **2014** 8039](https://fedlex.data.admin.ch/eli/fga/2014/2039)).
 
 ##### VI. Cambiamento di nome
 
@@ -14272,11 +14317,11 @@ La ditta precedente può essere conservata se il nome, in essa contenuto, del ti
 
 <sup>2</sup> È ammesso l’uso complementare di abbreviazioni, simboli, nomi commerciali, insegne o indicazioni analoghe.
 
-[^art_954a-1]: Introdotto dal n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^art_954a-1]: Introdotto dalla cifra I n. 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 #### C. Sorveglianza[^c_sorveglianza-1]
 
-[^c_sorveglianza-1]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^c_sorveglianza-1]: Nuovo testo giusta la cifra I n. 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 ##### Art. 955
 
@@ -14302,8 +14347,8 @@ L’iscrizione di una ditta nel registro di commercio non esenta l’avente diri
 
 ### Titolo trentesimosecondo:[^titolo_trentesimosecondo_della_contabili-1] Della contabilità commerciale, della presentazione dei conti nonché degli altri obblighi di trasparenza e di diligenza[^titolo_trentesimosecondo_della_contabili-2]
 
-[^titolo_trentesimosecondo_della_contabili-1]: Nuovo testo giusta il n. I 2 della LF del 23 dic. 2011 (Diritto contabile), in vigore dal 1° gen. 2013 ([RU **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [FF **2008** 1321](https://fedlex.data.admin.ch/eli/fga/2008/416)). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
-[^titolo_trentesimosecondo_della_contabili-2]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (controprogetto indiretto all’iniziativa popolare «Per imprese responsabili – a tutela dell’essere umano e dell’ambiente»), in vigore dal 1° gen. 2022 ([RU **2021** 846](https://fedlex.data.admin.ch/eli/oc/2021/846); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^titolo_trentesimosecondo_della_contabili-1]: Nuovo testo giusta la cifra I n. 2 della LF del 23 dic. 2011 (Diritto contabile), in vigore dal 1° gen. 2013 ([RU **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [FF **2008** 1321](https://fedlex.data.admin.ch/eli/fga/2008/416)). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
+[^titolo_trentesimosecondo_della_contabili-2]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (controprogetto indiretto all’iniziativa popolare «Per imprese responsabili – a tutela dell’essere umano e dell’ambiente»), in vigore dal 1° gen. 2022 ([RU **2021** 846](https://fedlex.data.admin.ch/eli/oc/2021/846); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 #### Capo primo: Disposizioni generali
 
@@ -14324,7 +14369,7 @@ L’iscrizione di una ditta nel registro di commercio non esenta l’avente diri
 
 <sup>3</sup> Alle imprese di cui al capoverso 2 si applicano per analogia i principi della tenuta regolare dei conti.
 
-[^art_957-1]: [RS **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_957-1]: [RS **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 
 ##### B. Contabilità
 
@@ -14380,7 +14425,7 @@ L’iscrizione di una ditta nel registro di commercio non esenta l’avente diri
 
 <sup>3</sup> Se i conti non sono redatti in franchi, il corso medio annuale è decisivo per stabilire il valore secondo il capoverso 2.[^art_958b-1]
 
-[^art_958b-1]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_958b-1]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### III. Principi della presentazione regolare dei conti
 
@@ -14425,7 +14470,7 @@ L’iscrizione di una ditta nel registro di commercio non esenta l’avente diri
 
 <sup>3</sup> Se l’impresa si avvale delle possibilità di rinuncia previste agli articoli 961*d* capoverso 1, 962 capoverso 3 o 963*a* capoverso 1 numero 2, la pubblicazione e la consultazione sono rette dalle disposizioni applicabili al proprio conto annuale.[^art_958e-1]
 
-[^art_958e-1]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_958e-1]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ##### E. Tenuta e conservazione dei libri
 
@@ -14441,7 +14486,7 @@ L’iscrizione di una ditta nel registro di commercio non esenta l’avente diri
 
 #### Capo secondo: Conto annuale e conto intermedio[^capo_secondo_conto_annuale_e_conto_inter-1]
 
-[^capo_secondo_conto_annuale_e_conto_inter-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^capo_secondo_conto_annuale_e_conto_inter-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ##### A. Bilancio
 
@@ -14511,10 +14556,10 @@ L’iscrizione di una ditta nel registro di commercio non esenta l’avente diri
 
 <sup>4</sup> I crediti e i debiti nei confronti dei partecipanti diretti o indiretti, degli organi e delle imprese nelle quali è detenuta direttamente o indirettamente una partecipazione devono essere indicati separatamente nel bilancio o nell’allegato.
 
-[^art_959a-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_959a-2]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_959a-3]: Introdotta dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_959a-4]: Introdotta dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_959a-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_959a-2]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_959a-3]: Introdotta dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_959a-4]: Introdotta dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ##### B. Conto economico; articolazione minima
 
@@ -14584,9 +14629,9 @@ L’iscrizione di una ditta nel registro di commercio non esenta l’avente diri
 
 <sup>4</sup> Le imprese debitrici di prestiti in obbligazioni devono indicare l’importo, il tasso d’interesse, la scadenza e le altre condizioni di tali prestiti.
 
-[^art_959c-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_959c-2]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_959c-3]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_959c-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_959c-2]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_959c-3]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ##### D. Valutazione
 
@@ -14671,7 +14716,7 @@ L’iscrizione di una ditta nel registro di commercio non esenta l’avente diri
 
 <sup>3</sup> Il conto intermedio va designato come tale. Deve essere firmato dal presidente dell’organo superiore di direzione o di amministrazione e dalla persona cui compete l’allestimento del conto intermedio in seno all’impresa.
 
-[^art_960f-1]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_960f-1]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 #### Capo terzo: Presentazione dei conti delle grandi imprese
 
@@ -14719,7 +14764,7 @@ Il conto dei flussi di tesoreria espone separatamente le variazioni di liquidit�
 
 ##### E. Agevolazioni[^e_agevolazioni-1]
 
-[^e_agevolazioni-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^e_agevolazioni-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### Art. 961*d*
 
@@ -14734,7 +14779,7 @@ Il conto dei flussi di tesoreria espone separatamente le variazioni di liquidit�
 - 2. il 10 per cento dei membri della società cooperativa o il 20 per cento di quelli dell’associazione;
 - 3. qualsiasi socio o membro personalmente responsabile o tenuto a effettuare versamenti suppletivi.
 
-[^art_961d-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_961d-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 #### Capo quarto: Chiusura contabile in base a una norma contabile riconosciuta
 
@@ -14813,8 +14858,8 @@ Il conto dei flussi di tesoreria espone separatamente le variazioni di liquidit�
 
 <sup>3</sup> Se i conti non sono redatti in franchi, la somma di bilancio e la cifra d’affari di cui al capoverso 1 numero 1 sono stabiliti rispettivamente in base al corso di conversione alla data della chiusura di bilancio e in base al corso medio annuale.[^art_963a-2]
 
-[^art_963a-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_963a-2]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_963a-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_963a-2]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ##### C. Norme contabili riconosciute
 
@@ -14838,7 +14883,7 @@ Il conto dei flussi di tesoreria espone separatamente le variazioni di liquidit�
 
 ###### Art. 964[^art_964-1]
 
-[^art_964-1]: Abrogato dal n. I della LF del 22 dic. 1999, con effetto dal 1° giu. 2002 ([RU **2002** 949](https://fedlex.data.admin.ch/eli/oc/2002/170); [FF **1999** 4457](https://fedlex.data.admin.ch/eli/fga/1999/1_5149_4753_4457)).
+[^art_964-1]: Abrogato dalla cifra I della LF del 22 dic. 1999, con effetto dal 1° giu. 2002 ([RU **2002** 949](https://fedlex.data.admin.ch/eli/oc/2002/170); [FF **1999** 4457](https://fedlex.data.admin.ch/eli/fga/1999/1_5149_4753_4457)).
 
 #### Capo sesto:[^capo_sesto_trasparenza_concernente_aspet-1] Trasparenza concernente aspetti extrafinanziari
 
@@ -14862,7 +14907,7 @@ Il conto dei flussi di tesoreria espone separatamente le variazioni di liquidit�
 - 1. cui è applicabile il capoverso 1; o
 - 2. tenuta in forza del diritto estero a presentare una relazione equivalente.
 
-[^art_964a-1]: [RS **221.302**](https://fedlex.data.admin.ch/eli/cc/2007/533)
+[^art_964a-1]: [RS **221.302**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5919)
 
 ##### B. Scopo e contenuto della relazione
 
@@ -14904,7 +14949,7 @@ Il conto dei flussi di tesoreria espone separatamente le variazioni di liquidit�
 
 #### Capo settimo:[^capo_settimo_trasparenza_nelle_imprese_d-1] Trasparenza nelle imprese del settore delle materie prime
 
-[^capo_settimo_trasparenza_nelle_imprese_d-1]: Originario Capo sesto, art. 964*a*–964*f*. Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2021 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)). Vedi anche l’art. 7 delle disp. trans. di detta mod. alla fine del presente testo.
+[^capo_settimo_trasparenza_nelle_imprese_d-1]: Originario Capo sesto, art. 964*a*–964*f*. Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2021 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)). Vedi anche l’art. 7 delle disp. trans. di detta mod. alla fine del presente testo.
 
 ##### A. Principio
 
@@ -14972,7 +15017,7 @@ Nell’ambito di un processo coordinato sul piano internazionale, il Consiglio f
 
 #### Capo ottavo:[^capo_ottavo_obblighi_di_diligenza_e_tras-1] Obblighi di diligenza e trasparenza in relazione a minerali e metalli originari di zone di conflitto e al lavoro minorile
 
-[^capo_ottavo_obblighi_di_diligenza_e_tras-1]: Introdotto dai n. I e III 1 della LF del 19 giu. 2020 (controprogetto indiretto all’iniziativa popolare «Per imprese responsabili – a tutela dell’essere umano e dell’ambiente»), in vigore dal 1° gen. 2022 ([RU **2021** 846](https://fedlex.data.admin.ch/eli/oc/2021/846); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)). Vedi anche la disp. trans. alla fine del presente testo.
+[^capo_ottavo_obblighi_di_diligenza_e_tras-1]: Introdotto dai cifra I e III 1 della LF del 19 giu. 2020 (controprogetto indiretto all’iniziativa popolare «Per imprese responsabili – a tutela dell’essere umano e dell’ambiente»), in vigore dal 1° gen. 2022 ([RU **2021** 846](https://fedlex.data.admin.ch/eli/oc/2021/846); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)). Vedi anche la disp. trans. alla fine del presente testo.
 
 ##### A. Principio
 
@@ -15108,7 +15153,7 @@ Rimangono riservate le norme particolari riguardanti le singole specie di titoli
 
 ###### I. Custodia collettiva di titoli di credito[^i_custodia_collettiva_di_titoli_di_credi-1]
 
-[^i_custodia_collettiva_di_titoli_di_credi-1]: Nuovo testo giusta il n. I 1 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 ([RU **2021** 33](https://fedlex.data.admin.ch/eli/oc/2021/33); [FF **2020** 221](https://fedlex.data.admin.ch/eli/fga/2020/16)).
+[^i_custodia_collettiva_di_titoli_di_credi-1]: Nuovo testo giusta la cifra I n. 1 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 ([RU **2021** 33](https://fedlex.data.admin.ch/eli/oc/2021/33); [FF **2020** 221](https://fedlex.data.admin.ch/eli/fga/2020/16)).
 
 ###### Art. 973*a*[^art_973a-1]
 
@@ -15132,7 +15177,7 @@ Rimangono riservate le norme particolari riguardanti le singole specie di titoli
 
 ###### III. Diritti valori semplici[^iii_diritti_valori_semplici-1]
 
-[^iii_diritti_valori_semplici-1]: Nuovo testo giusta il n. I 1 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 ([RU **2021** 33](https://fedlex.data.admin.ch/eli/oc/2021/33); [FF **2020** 221](https://fedlex.data.admin.ch/eli/fga/2020/16)).
+[^iii_diritti_valori_semplici-1]: Nuovo testo giusta la cifra I n. 1 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 ([RU **2021** 33](https://fedlex.data.admin.ch/eli/oc/2021/33); [FF **2020** 221](https://fedlex.data.admin.ch/eli/fga/2020/16)).
 
 ###### Art. 973*c*[^art_973c-1]
 
@@ -15145,7 +15190,7 @@ Rimangono riservate le norme particolari riguardanti le singole specie di titoli
 <sup>4</sup> Il trasferimento di diritti valori necessita di una dichiarazione scritta di cessione. La loro costituzione in pegno sottostà alle disposizioni concernenti il diritto di pegno sui crediti.
 
 [^art_973c-1]: Introdotto dall’all. n. 3 della L del 3 ott. 2008 sui titoli contabili, in vigore dal 1° gen. 2010 ([RU **2009** 3577](https://fedlex.data.admin.ch/eli/oc/2009/450); [FF **2006** 8533](https://fedlex.data.admin.ch/eli/fga/2006/1228)).
-[^art_973c-2]: Nuovo testo giusta il n. I 1 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 ([RU **2021** 33](https://fedlex.data.admin.ch/eli/oc/2021/33); [FF **2020** 221](https://fedlex.data.admin.ch/eli/fga/2020/16)).
+[^art_973c-2]: Nuovo testo giusta la cifra I n. 1 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 ([RU **2021** 33](https://fedlex.data.admin.ch/eli/oc/2021/33); [FF **2020** 221](https://fedlex.data.admin.ch/eli/fga/2020/16)).
 
 ##### H. Diritti valori registrati
 
@@ -15167,7 +15212,7 @@ Rimangono riservate le norme particolari riguardanti le singole specie di titoli
 
 <sup>3</sup> Il debitore garantisce che il registro di diritti valori sia organizzato in conformità con lo scopo di quest’ultimo. Garantisce in particolare che il registro funzioni in ogni momento nel modo stabilito nell’accordo sulla registrazione.
 
-[^art_973d-1]: Introdotto dal n. I 1 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 ([RU **2021** 33](https://fedlex.data.admin.ch/eli/oc/2021/33); [FF **2020** 221](https://fedlex.data.admin.ch/eli/fga/2020/16)).
+[^art_973d-1]: Introdotto dalla cifra I n. 1 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 ([RU **2021** 33](https://fedlex.data.admin.ch/eli/oc/2021/33); [FF **2020** 221](https://fedlex.data.admin.ch/eli/fga/2020/16)).
 
 ###### II. Effetti
 
@@ -15185,7 +15230,7 @@ Rimangono riservate le norme particolari riguardanti le singole specie di titoli
 - 2. gli spettano personalmente contro l’attuale creditore del diritto valore registrato; o
 - 3. sono dedotte dai suoi rapporti personali con un creditore anteriore del diritto valore registrato, quando quello attuale, acquistando il diritto valore registrato, abbia agito scientemente a danno del debitore.
 
-[^art_973e-1]: Introdotto dal n. I 1 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 ([RU **2021** 33](https://fedlex.data.admin.ch/eli/oc/2021/33); [FF **2020** 221](https://fedlex.data.admin.ch/eli/fga/2020/16)).
+[^art_973e-1]: Introdotto dalla cifra I n. 1 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 ([RU **2021** 33](https://fedlex.data.admin.ch/eli/oc/2021/33); [FF **2020** 221](https://fedlex.data.admin.ch/eli/fga/2020/16)).
 
 ###### III. Trasferimento
 
@@ -15201,7 +15246,7 @@ Rimangono riservate le norme particolari riguardanti le singole specie di titoli
 
 <sup>3</sup> Chi ha ricevuto in buona fede un titolo di credito prevale su chi ha ricevuto in buona fede, per lo stesso diritto, un diritto valore registrato.
 
-[^art_973f-1]: Introdotto dal n. I 1 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 ([RU **2021** 33](https://fedlex.data.admin.ch/eli/oc/2021/33); [FF **2020** 221](https://fedlex.data.admin.ch/eli/fga/2020/16)).
+[^art_973f-1]: Introdotto dalla cifra I n. 1 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 ([RU **2021** 33](https://fedlex.data.admin.ch/eli/oc/2021/33); [FF **2020** 221](https://fedlex.data.admin.ch/eli/fga/2020/16)).
 
 ###### IV. Garanzie
 
@@ -15217,8 +15262,8 @@ Rimangono riservate le norme particolari riguardanti le singole specie di titoli
 - 1. il diritto di ritenzione su diritti valori registrati è retto dalle disposizioni applicabili al diritto di ritenzione sulle cartevalori (art. 895–898 CC[^art_973g-2]);
 - 2. il diritto di pegno su diritti valori registrati è retto dalle disposizioni applicabili al diritto di pegno sui crediti e su altri diritti (art. 899–906 CC).
 
-[^art_973g-1]: Introdotto dal n. I 1 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 ([RU **2021** 33](https://fedlex.data.admin.ch/eli/oc/2021/33); [FF **2020** 221](https://fedlex.data.admin.ch/eli/fga/2020/16)).
-[^art_973g-2]: [RS **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_973g-1]: Introdotto dalla cifra I n. 1 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 ([RU **2021** 33](https://fedlex.data.admin.ch/eli/oc/2021/33); [FF **2020** 221](https://fedlex.data.admin.ch/eli/fga/2020/16)).
+[^art_973g-2]: [RS **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 
 ###### V. Ammortamento
 
@@ -15228,7 +15273,7 @@ Rimangono riservate le norme particolari riguardanti le singole specie di titoli
 
 <sup>2</sup> Le parti possono prevedere una procedura d’ammortamento più semplice, riducendo il numero delle pubbliche diffide o abbreviando i termini.
 
-[^art_973h-1]: Introdotto dal n. I 1 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 ([RU **2021** 33](https://fedlex.data.admin.ch/eli/oc/2021/33); [FF **2020** 221](https://fedlex.data.admin.ch/eli/fga/2020/16)).
+[^art_973h-1]: Introdotto dalla cifra I n. 1 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 ([RU **2021** 33](https://fedlex.data.admin.ch/eli/oc/2021/33); [FF **2020** 221](https://fedlex.data.admin.ch/eli/fga/2020/16)).
 
 ###### VI. Informazione e responsabilità
 
@@ -15243,7 +15288,7 @@ Rimangono riservate le norme particolari riguardanti le singole specie di titoli
 
 <sup>3</sup> Qualsiasi convenzione che escluda o limiti questa responsabilità è nulla.
 
-[^art_973i-1]: Introdotto dal n. I 1 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 ([RU **2021** 33](https://fedlex.data.admin.ch/eli/oc/2021/33); [FF **2020** 221](https://fedlex.data.admin.ch/eli/fga/2020/16)).
+[^art_973i-1]: Introdotto dalla cifra I n. 1 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 ([RU **2021** 33](https://fedlex.data.admin.ch/eli/oc/2021/33); [FF **2020** 221](https://fedlex.data.admin.ch/eli/fga/2020/16)).
 
 #### Capo secondo: Dei titoli nominativi
 
@@ -15349,7 +15394,7 @@ Qualora il giudice reputi che l’istante ha reso verosimili il possesso e la pe
 
 <sup>2</sup> In casi speciali il giudice può provvedere anche in altro modo ad un’opportuna pubblicità.
 
-[^art_984-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_984-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### 5. Effetti
 
@@ -15391,7 +15436,7 @@ Quando si tratti di biglietti di banca ed altri titoli al portatore, emessi in g
 
 Sono fatte salve le norme speciali riguardanti la cartella ipotecaria al portatore.
 
-[^art_989-1]: Nuovo testo giusta il n. II 2 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 ([RU **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 4845](https://fedlex.data.admin.ch/eli/fga/2007/756)).
+[^art_989-1]: Nuovo testo giusta la cifra II n. 2 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 ([RU **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 4845](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 #### Capo quarto: Della cambiale e del vaglia cambiario (pagherò)
 
@@ -15758,7 +15803,7 @@ La cambiale può, dal portatore o da un semplice detentore, essere presentata pe
 
 <sup>2</sup> La presentazione della cambiale ad una stanza di compensazione riconosciuta dalla Banca Nazionale Svizzera equivale a presentazione per il pagamento.[^art_1028-1]
 
-[^art_1028-1]: Nuovo testo giusta l’all. n. II 2 della L sulla Banca nazionale del 3 ott. 2003, in vigore dal 1° mag. 2004 ([RU **2004** 1985](https://fedlex.data.admin.ch/eli/oc/2004/221); [FF **2002** 5413](https://fedlex.data.admin.ch/eli/fga/2002/997)).
+[^art_1028-1]: Nuovo testo giusta l’all. cifra II n. 2 della L sulla Banca nazionale del 3 ott. 2003, in vigore dal 1° mag. 2004 ([RU **2004** 1985](https://fedlex.data.admin.ch/eli/oc/2004/221); [FF **2002** 5413](https://fedlex.data.admin.ch/eli/fga/2002/997)).
 
 ###### 2. Diritto alla quietanza. Pagamento parziale
 
@@ -16267,7 +16312,7 @@ Qualora siano resi verosimili il possesso e lo smarrimento della cambiale, il gi
 
 <sup>2</sup> In casi speciali il giudice può provvedere anche in altro modo ad un’opportuna pubblicità.
 
-[^art_1077-1]: Nuovo testo giusta il n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_1077-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### 4. Effetti
 
@@ -16307,8 +16352,8 @@ Qualora siano resi verosimili il possesso e lo smarrimento della cambiale, il gi
 
 <sup>2</sup> Se uno di questi atti deve essere fatto entro un termine il cui ultimo giorno è una domenica o un altro giorno riconosciuto dallo Stato come festivo[^art_1081-2], il termine è prorogato fino al primo giorno feriale successivo. I giorni festivi intermedi sono compresi nel computo del termine.
 
-[^art_1081-1]: Nei termini legali di diritto federale e in quelli stabiliti in virtù dello stesso, il sabato è ora parificato a un giorno festivo riconosciuto ufficialmente (art. 1 della LF del 21 giu. 1963 sulla decorrenza dei termini nei giorni di sabato – [RS **173.110.3**](https://fedlex.data.admin.ch/eli/cc/1963/819_815_843)).
-[^art_1081-2]: Nei termini legali di diritto federale e in quelli stabiliti in virtù dello stesso, il sabato è ora parificato a un giorno festivo riconosciuto ufficialmente (art. 1 della LF del 21 giu. 1963 sulla decorrenza dei termini nei giorni di sabato – [RS **173.110.3**](https://fedlex.data.admin.ch/eli/cc/1963/819_815_843)).
+[^art_1081-1]: Nei termini legali di diritto federale e in quelli stabiliti in virtù dello stesso, il sabato è ora parificato a un giorno festivo riconosciuto ufficialmente (art. 1 della LF del 21 giu. 1963 sulla decorrenza dei termini nei giorni di sabato – [RS **173.110.3**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5588)).
+[^art_1081-2]: Nei termini legali di diritto federale e in quelli stabiliti in virtù dello stesso, il sabato è ora parificato a un giorno festivo riconosciuto ufficialmente (art. 1 della LF del 21 giu. 1963 sulla decorrenza dei termini nei giorni di sabato – [RS **173.110.3**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5588)).
 
 ###### b. Computo dei termini
 
@@ -16659,7 +16704,7 @@ Se un assegno bancario è tratto fra due piazze che hanno calendari diversi, il 
 
 La presentazione d’un assegno bancario ad una stanza di compensazione riconosciuta dalla Banca Nazionale Svizzera equivale a presentazione per il pagamento.
 
-[^art_1118-1]: Nuovo testo giusta l’all. n. II 2 della L sulla Banca nazionale del 3 ott. 2003, in vigore dal 1° mag. 2004 ([RU **2004** 1985](https://fedlex.data.admin.ch/eli/oc/2004/221); [FF **2002** 5413](https://fedlex.data.admin.ch/eli/fga/2002/997)).
+[^art_1118-1]: Nuovo testo giusta l’all. cifra II n. 2 della L sulla Banca nazionale del 3 ott. 2003, in vigore dal 1° mag. 2004 ([RU **2004** 1985](https://fedlex.data.admin.ch/eli/oc/2004/221); [FF **2002** 5413](https://fedlex.data.admin.ch/eli/fga/2002/997)).
 
 ###### 5. Revoca
 
@@ -16751,7 +16796,7 @@ Il trattario che paga un assegno bancario trasferibile per girata è tenuto ad a
 
 <sup>2</sup> Lo stesso vale se il portatore non può disporre dei suoi fondi presso il trattario a seguito di misure ordinate in applicazione della legge federale dell’8 novembre 1934[^art_1126-1] su le banche e le casse di risparmio.
 
-[^art_1126-1]: [RS **952.0**](https://fedlex.data.admin.ch/eli/cc/51/117_121_129)
+[^art_1126-1]: [RS **952.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11561)
 
 ###### c. Diritti del portatore in caso di rifiuto dell’accreditamento, del giro o della compensazione
 
@@ -16832,7 +16877,7 @@ Ad eccezione degli assegni bancari al portatore, qualsiasi assegno bancario, eme
 
 Nel presente capo sotto il nome di «banchiere» si comprendono le ditte che soggiacciono alla legge federale dell’8 novembre 1934[^art_1135-1] su le banche e le casse di risparmio.
 
-[^art_1135-1]: [RS **952.0**](https://fedlex.data.admin.ch/eli/cc/51/117_121_129)
+[^art_1135-1]: [RS **952.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11561)
 
 ###### 2. Termini
 
@@ -16844,7 +16889,7 @@ Nel presente capo sotto il nome di «banchiere» si comprendono le ditte che sog
 
 <sup>2</sup> Se l’ultimo giorno del termine stabilito dalla legge per compiere atti relativi all’assegno bancario e in particolare per la presentazione, per levare il protesto o per ottenere un atto equivalente è una domenica o un altro giorno riconosciuto dallo Stato come festivo[^art_1136-1], il termine è prorogato fino al primo giorno feriale successivo. I giorni festivi intermedi sono compresi nel computo del termine.
 
-[^art_1136-1]: Nei termini legali di diritto federale e in quelli stabiliti in virtù dello stesso, il sabato è ora parificato a un giorno festivo riconosciuto ufficialmente (art. 1 della LF del 21 giu. 1963 sulla decorrenza dei termini nei giorni di sabato – [RS **173.110.3**](https://fedlex.data.admin.ch/eli/cc/1963/819_815_843)).
+[^art_1136-1]: Nei termini legali di diritto federale e in quelli stabiliti in virtù dello stesso, il sabato è ora parificato a un giorno festivo riconosciuto ufficialmente (art. 1 della LF del 21 giu. 1963 sulla decorrenza dei termini nei giorni di sabato – [RS **173.110.3**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5588)).
 
 ###### b. Computo dei termini
 
@@ -16940,7 +16985,7 @@ L’azione d’indebito arricchimento contro il trattario o contro il domiciliat
 
 Restano riservate le disposizioni speciali che reggono l’assegno[^art_1144-1] postale.
 
-[^art_1144-1]: Nuova denominazione giusta il n. II cpv. 2 della LF del 21 dic. 1966 che modifica quella sul servizio delle poste (RU **1967** 1567, disp. fin. mod. 21 dic. 1966; [FF **1966** I 811](https://fedlex.data.admin.ch/eli/fga/1966/1_1047_1071_811)).
+[^art_1144-1]: Nuova denominazione giusta la cifra II cpv. 2 della LF del 21 dic. 1966 che modifica quella sul servizio delle poste (RU **1967** 1567, disp. fin. mod. 21 dic. 1966; [FF **1966** I 811](https://fedlex.data.admin.ch/eli/fga/1966/1_1047_1071_811)).
 
 #### Capo sesto: Dei titoli affini alle cambiali e degli altri titoli all’ordine
 
@@ -16994,7 +17039,7 @@ Gli assegni, che nel loro contesto non sono denominati come cambiali, ma che son
 
 Le disposizioni della legge federale dell’11 aprile 1889[^art_1150-1] sulla esecuzione e sul fallimento riguardanti l’esecuzione cambiaria non sono applicabili all’assegno all’ordine.
 
-[^art_1150-1]: [RS **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_1150-1]: [RS **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 
 ###### II. Promesse di pagamento all’ordine
 
@@ -17006,7 +17051,7 @@ Le disposizioni della legge federale dell’11 aprile 1889[^art_1150-1] sulla es
 
 <sup>3</sup> Le disposizioni della legge federale dell’11 aprile 1889[^art_1151-1] sulla esecuzione e sul fallimento riguardanti l’esecuzione cambiaria non sono applicabili alle promesse di pagamento all’ordine.
 
-[^art_1151-1]: [RS **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_1151-1]: [RS **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 
 ##### C. Altri titoli girabili
 
@@ -17024,7 +17069,7 @@ Le disposizioni della legge federale dell’11 aprile 1889[^art_1150-1] sulla es
 
 ###### I. In generale[^i_in_generale-1]
 
-[^i_in_generale-1]: Nuovo testo giusta il n. I 1 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 ([RU **2021** 33](https://fedlex.data.admin.ch/eli/oc/2021/33); [FF **2020** 221](https://fedlex.data.admin.ch/eli/fga/2020/16)).
+[^i_in_generale-1]: Nuovo testo giusta la cifra I n. 1 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 ([RU **2021** 33](https://fedlex.data.admin.ch/eli/oc/2021/33); [FF **2020** 221](https://fedlex.data.admin.ch/eli/fga/2020/16)).
 
 ###### Art. 1153
 
@@ -17047,7 +17092,7 @@ I titoli rappresentanti merci, emessi come titoli di credito da un magazziniere 
 
 <sup>2</sup> La sottoscrizione dell’emittente non è necessaria se il titolo può essergli attribuito chiaramente in altro modo. L’ulteriore contenuto del titolo, compresi gli oneri che lo gravano, deve figurare nel registro di diritti valori o nei dati aggiuntivi a esso correlati.
 
-[^art_1153a-1]: Introdotto dal n. I 1 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 ([RU **2021** 33](https://fedlex.data.admin.ch/eli/oc/2021/33); [FF **2020** 221](https://fedlex.data.admin.ch/eli/fga/2020/16)).
+[^art_1153a-1]: Introdotto dalla cifra I n. 1 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 ([RU **2021** 33](https://fedlex.data.admin.ch/eli/oc/2021/33); [FF **2020** 221](https://fedlex.data.admin.ch/eli/fga/2020/16)).
 
 ##### B. Nota di pegno (warrant)
 
@@ -17075,7 +17120,7 @@ I titoli rappresentanti merci, emessi come titoli di credito da un magazziniere 
 
 #### Capo secondo: Della comunione degli obbligazionisti[^capo_secondo_della_comunione_degli_obbli-1]
 
-[^capo_secondo_della_comunione_degli_obbli-1]: Nuovo testo giusta il n. I della LF del 1° apr. 1949, in vigore dal 1° gen. 1950 (RU **1949** I 822 832). Vedi le disp. fin. di questo capo (cap. II tit. XXXIV), alla fine del presente Codice.
+[^capo_secondo_della_comunione_degli_obbli-1]: Nuovo testo giusta la cifra I della LF del 1° apr. 1949, in vigore dal 1° gen. 1950 (RU **1949** I 822 832). Vedi le disp. fin. di questo capo (cap. II tit. XXXIV), alla fine del presente Codice.
 
 ##### A. Requisiti
 
@@ -17177,8 +17222,8 @@ I titoli rappresentanti merci, emessi come titoli di credito da un magazziniere 
 
 <sup>4</sup> Se il debitore ha o aveva in Svizzera soltanto una stabile organizzazione, è imperativo il foro del luogo di questa stabile organizzazione.[^art_1165-2]
 
-[^art_1165-1]: Nuovo testo giusta l’all. 1 n. II 5 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 ([RU **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6593](https://fedlex.data.admin.ch/eli/fga/2006/914)).
-[^art_1165-2]: Nuovo testo giusta l’all. 1 n. II 5 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 ([RU **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6593](https://fedlex.data.admin.ch/eli/fga/2006/914)).
+[^art_1165-1]: Nuovo testo giusta l’all. 1 cifra II n. 5 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 ([RU **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6593](https://fedlex.data.admin.ch/eli/fga/2006/914)).
+[^art_1165-2]: Nuovo testo giusta l’all. 1 cifra II n. 5 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 ([RU **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6593](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 
 ###### 2. Moratoria
 
@@ -17192,7 +17237,7 @@ I titoli rappresentanti merci, emessi come titoli di credito da un magazziniere 
 
 <sup>4</sup> Qualora il debitore abusi della moratoria, l’autorità cantonale superiore competente in materia di concordato può revocarla, ad istanza d’un obbligazionista.
 
-[^art_1166-1]: [RS **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_1166-1]: [RS **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 
 ###### III. Riunione
 
@@ -17286,7 +17331,7 @@ Il Consiglio federale emana norme su la convocazione dell’assemblea degli obbl
 
 Una proposta relativa ai provvedimenti previsti nell’articolo 1170 non può essere presentata dal debitore né formare argomento di deliberazione nell’assemblea degli obbligazionisti, se non sulla base d’un conto di situazione il giorno dell’assemblea o sulla base di un bilancio regolarmente allestito per una data non anteriore a sei mesi e, qualora esista un ufficio di revisione, accertato conforme dallo stesso.
 
-[^art_1175-1]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^art_1175-1]: Nuovo testo giusta la cifra I n. 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 ###### 3. Approvazione
 
@@ -17373,7 +17418,7 @@ Contro le deliberazioni previste negli articoli 1180 e 1181 ogni obbligazionista
 
 <sup>2</sup> Le norme sulla comunione degli obbligazionisti si applicano agli obbligazionisti garantiti da pegno, in quanto i loro diritti fossero lesi in misura eccedente gli effetti del concordato.
 
-[^art_1184-1]: [RS **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_1184-1]: [RS **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 
 ###### III. Prestiti di imprese di strade ferrate o di navigazione
 
@@ -17407,7 +17452,7 @@ II. La presente legge entrerà in vigore col 1° gennaio 1912. Conforme alla leg
 
 ## Disposizioni finali della modificazione del 23 marzo 1962[^disposizioni_finali_della_modificazione_-1]
 
-[^disposizioni_transitorie_della_legge_fed-1]: [RS **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^disposizioni_transitorie_della_legge_fed-1]: [RS **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 [^disposizioni_transitorie_della_legge_fed-2]: Le mod. possono essere consultate alla [RU **27** 377](https://fedlex.data.admin.ch/eli/oc/27/317_321_377).
 [^disposizioni_transitorie_della_legge_fed-3]: [CS **1** 168; [RU **1962** 848](https://fedlex.data.admin.ch/eli/oc/1962/789_827_848)art. 11 cpv. 3. [RU **1978** 688](https://fedlex.data.admin.ch/eli/oc/1978/688_688_688)art. 89 lett. b]
 [^disposizioni_finali_della_modificazione_-1]: [RU **1962** 1085](https://fedlex.data.admin.ch/eli/oc/1962/1047_1082_1085); FF **1962** 593
@@ -17420,7 +17465,7 @@ Nell’articolo 219 della legge federale dell’11 aprile 1889[^art_1-1] sulla e
 
 …[^art_1-2]
 
-[^art_1-1]: [RS **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_1-1]: [RS **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 [^art_1-2]: La mod. può essere consultata alla [RU **1962** 1085](https://fedlex.data.admin.ch/eli/oc/1962/1047_1082_1085).
 
 ### B. Concorrenza sleale
@@ -17560,7 +17605,7 @@ Le disposizioni della presente modifica si applicano a partire dal primo eserciz
 
 <sup>2</sup> Dall’entrata in vigore della modifica del 23 dicembre 2011, le disposizioni della stessa si applicano anche alle imprese già esistenti.
 
-[^art_1-3]: [RS **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_1-3]: [RS **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 
 ### B. Contabilità commerciale e presentazione dei conti
 
@@ -17586,7 +17631,7 @@ Le disposizioni della presente modifica si applicano a partire dal primo eserciz
 
 <sup>2</sup> Dall’entrata in vigore della modifica del 12 dicembre 2014, le disposizioni della stessa si applicano anche alle società già esistenti.
 
-[^art_1-4]: [RS **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_1-4]: [RS **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 
 ### B. Adeguamento di statuti e regolamenti
 
@@ -17616,7 +17661,7 @@ Le disposizioni della presente modifica si applicano a partire dal primo eserciz
 
 <sup>2</sup> Dall’entrata in vigore della modifica del 25 settembre 2015, le disposizioni della stessa si applicano anche agli enti giuridici esistenti.
 
-[^art_1-5]: [RS **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_1-5]: [RS **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 
 ### B. Adeguamento delle ditte iscritte
 
@@ -17642,7 +17687,7 @@ Il diritto esclusivo di usare la ditta di una società in nome collettivo, in ac
 
 <sup>2</sup> Dalla sua entrata in vigore il nuovo diritto si applica agli enti giuridici esistenti.
 
-[^art_1-6]: [RS **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_1-6]: [RS **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 
 ### B. Obbligo d’iscrizione degli istituti di diritto pubblico
 
@@ -17662,7 +17707,7 @@ Gli istituti di diritto pubblico costituiti prima dell’entrata in vigore del n
 
 <sup>2</sup> Dall’entrata in vigore della modifica del 21 giugno 2019, le disposizioni della stessa si applicano anche alle società già esistenti.
 
-[^art_1-7]: [RS **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_1-7]: [RS **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 
 ### B. Annuncio dei casi eccezionali all’ufficio del registro di commercio
 
@@ -17733,7 +17778,7 @@ Gli articoli 4–8 si applicano a società che non hanno titoli di partecipazion
 
 ## Disposizioni transitorie della modifica del 19 giugno 2020[^disposizioni_transitorie_della_modifica_-6]
 
-[^disposizioni_transitorie_della_modifica_-6]: [RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2021** 846](https://fedlex.data.admin.ch/eli/oc/2021/846)n. III 1; [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)
+[^disposizioni_transitorie_della_modifica_-6]: [RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2021** 846](https://fedlex.data.admin.ch/eli/oc/2021/846)cifra III n. 1; [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)
 
 ### A. Regola generale
 
@@ -17743,7 +17788,7 @@ Gli articoli 4–8 si applicano a società che non hanno titoli di partecipazion
 
 <sup>2</sup> Dall’entrata in vigore della nuova legge, le disposizioni della stessa si applicano anche alle società già esistenti.
 
-[^art_1-8]: [RS **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_1-8]: [RS **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 
 ### B. Adeguamento dello statuto e dei regolamenti
 
@@ -17793,7 +17838,7 @@ Le disposizioni dei capi sesto e ottavo del titolo trentesimosecondo si applican
 
 ## Disposizioni finali dei titoli VIII e VIII<sup>bis</sup>[^disposizioni_finali_dei_titoli_viii_e_vi-1]
 
-[^disposizioni_finali_dei_titoli_viii_e_vi-1]: Introdotte dal n. II della LF del 15 dic. 1989, in vigore dal 1° lug. 1990 ([RU **1990** 802](https://fedlex.data.admin.ch/eli/oc/1990/802_802_802); FF **1985** I 1202).
+[^disposizioni_finali_dei_titoli_viii_e_vi-1]: Introdotte dalla cifra II della LF del 15 dic. 1989, in vigore dal 1° lug. 1990 ([RU **1990** 802](https://fedlex.data.admin.ch/eli/oc/1990/802_802_802); FF **1985** I 1202).
 
 ### Art. 1
 
@@ -17807,7 +17852,7 @@ La legge federale del 4 ottobre 1985[^art_2-3] sull’affitto agricolo è modifi
 
 …[^art_2-4]
 
-[^art_2-3]: [RS **221.213.2**](https://fedlex.data.admin.ch/eli/cc/1986/926_926_926)
+[^art_2-3]: [RS **221.213.2**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5866)
 [^art_2-4]: Le mod. possono essere consultate alla [RU **1990** 802](https://fedlex.data.admin.ch/eli/oc/1990/802_802_802).
 
 ### Art. 5
@@ -17824,7 +17869,7 @@ La legge federale del 4 ottobre 1985[^art_2-3] sull’affitto agricolo è modifi
 
 ## Disposizioni finali e transitorie del titolo X[^disposizioni_finali_e_transitorie_del_ti-1]
 
-[^disposizioni_finali_e_transitorie_del_ti-1]: Introdotte dal n. II della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 ([RU **1971** 1461](https://fedlex.data.admin.ch/eli/oc/1971/1465_1461_1461); [FF **1968** II 177](https://fedlex.data.admin.ch/eli/fga/1968/2___177)).
+[^disposizioni_finali_e_transitorie_del_ti-1]: Introdotte dalla cifra II della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 ([RU **1971** 1461](https://fedlex.data.admin.ch/eli/oc/1971/1465_1461_1461); [FF **1968** II 177](https://fedlex.data.admin.ch/eli/fga/1968/2___177)).
 
 ### Modificazione del CO
 
@@ -17885,18 +17930,18 @@ All’entrata in vigore della presente legge sono abrogati:
 - 11. gli articoli 20 capoverso 2 e 59 della legge federale del 20 settembre 1963[^art_6-10] sulla formazione professionale;
 - 12. gli articoli 64[^art_6-11] e 72 capoverso 2 lettera a della legge federale del 13 marzo 1964[^art_6-12] sul lavoro nell’industria, nell’artigianato e nel commercio (Legge sul lavoro).
 
-[^art_6-1]: [CS **8** 273; [RU **1959** 876](https://fedlex.data.admin.ch/eli/oc/1959/858_888_876); [**1964** 981](https://fedlex.data.admin.ch/eli/oc/1964/965_961_981); [**1968** 65](https://fedlex.data.admin.ch/eli/oc/1968/64_66_65); [**1977** 2249](https://fedlex.data.admin.ch/eli/oc/1977/2249_2249_2249)n. I, [611](https://fedlex.data.admin.ch/eli/oc/1977/611_611_611); **1978** 1837 all. n. 4; [**1982** 196](https://fedlex.data.admin.ch/eli/oc/1982/196_196_196); [1676](https://fedlex.data.admin.ch/eli/oc/1982/1676_1676_1676)all. n. 1, [2184](https://fedlex.data.admin.ch/eli/oc/1982/2184_2184_2184)art. 114; [**1990** 1091](https://fedlex.data.admin.ch/eli/oc/1990/1091_1091_1091); [**1991** 362](https://fedlex.data.admin.ch/eli/oc/1991/362_362_362)n. II 412; [**1992** 288](https://fedlex.data.admin.ch/eli/oc/1992/288_288_288)all. n. 37; [**1995** 511](https://fedlex.data.admin.ch/eli/oc/1995/511_511_511). [RU **1995** 1328](https://fedlex.data.admin.ch/eli/oc/1995/1328_1328_1328)all. n. 1]
-[^art_6-2]: [RS **821.41**](https://fedlex.data.admin.ch/eli/cc/30/535_539_517)
+[^art_6-1]: [CS **8** 273; [RU **1959** 876](https://fedlex.data.admin.ch/eli/oc/1959/858_888_876); [**1964** 981](https://fedlex.data.admin.ch/eli/oc/1964/965_961_981); [**1968** 65](https://fedlex.data.admin.ch/eli/oc/1968/64_66_65); [**1977** 2249](https://fedlex.data.admin.ch/eli/oc/1977/2249_2249_2249)cifra I, [611](https://fedlex.data.admin.ch/eli/oc/1977/611_611_611); **1978** 1837 all. n. 4; [**1982** 196](https://fedlex.data.admin.ch/eli/oc/1982/196_196_196); [1676](https://fedlex.data.admin.ch/eli/oc/1982/1676_1676_1676)all. n. 1, [2184](https://fedlex.data.admin.ch/eli/oc/1982/2184_2184_2184)art. 114; [**1990** 1091](https://fedlex.data.admin.ch/eli/oc/1990/1091_1091_1091); [**1991** 362](https://fedlex.data.admin.ch/eli/oc/1991/362_362_362)cifra II n. 412; [**1992** 288](https://fedlex.data.admin.ch/eli/oc/1992/288_288_288)all. n. 37; [**1995** 511](https://fedlex.data.admin.ch/eli/oc/1995/511_511_511). [RU **1995** 1328](https://fedlex.data.admin.ch/eli/oc/1995/1328_1328_1328)all. n. 1]
+[^art_6-2]: [RS **821.41**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9878)
 [^art_6-3]: [CS **8** 223; [RU **1951** 1273](https://fedlex.data.admin.ch/eli/oc/1951/1231_1239_1273)art. 14 cpv. 2, [**1966** 57](https://fedlex.data.admin.ch/eli/oc/1966/57_57_57)art. 68. [RU **1983** 108](https://fedlex.data.admin.ch/eli/oc/1983/108_108_108)art. 21 n. 3]
 [^art_6-4]: [CS **2** 763; [RU **1966** 57](https://fedlex.data.admin.ch/eli/oc/1966/57_57_57)art. 69]
 [^art_6-5]: [RU **1949** II 1117]
 [^art_6-6]: [[RU **1953** 1133](https://fedlex.data.admin.ch/eli/oc/1953/1073_1095_1133); [**1962** 1191](https://fedlex.data.admin.ch/eli/oc/1962/1144_1185_1191)art. 14; [**1967** 760](https://fedlex.data.admin.ch/eli/oc/1967/722_766_760); [**1968** 95](https://fedlex.data.admin.ch/eli/oc/1968/92_92_95); [**1974** 763](https://fedlex.data.admin.ch/eli/oc/1974/763_763_763); [**1975** 1204](https://fedlex.data.admin.ch/eli/oc/1975/__1204); [**1977** 2249](https://fedlex.data.admin.ch/eli/oc/1977/2249_2249_2249)I, 921, 942, [931](https://fedlex.data.admin.ch/eli/oc/1977/931_931_931); [**1979** 2060](https://fedlex.data.admin.ch/eli/oc/1979/2058_2060_2060); [**1982** 1676](https://fedlex.data.admin.ch/eli/oc/1982/1676_1676_1676)all. n. 6; [**1988** 640](https://fedlex.data.admin.ch/eli/oc/1988/640_640_640); [**1989** 504](https://fedlex.data.admin.ch/eli/oc/1989/504_504_504)art. 33 lett. c; [**1991** 362](https://fedlex.data.admin.ch/eli/oc/1991/362_362_362)II 51, [857](https://fedlex.data.admin.ch/eli/oc/1991/857_857_857)all. n. 25, [2611](https://fedlex.data.admin.ch/eli/oc/1991/2611_2611_2611); [**1992** 1986](https://fedlex.data.admin.ch/eli/oc/1992/1986_1986_1986)art. 36 cpv. 1 [1860](https://fedlex.data.admin.ch/eli/oc/1992/1860_1860_1860)art. 75 n. 5; [**1993** 1410](https://fedlex.data.admin.ch/eli/oc/1993/1410_1410_1410)art. 92 n. 4, [1571](https://fedlex.data.admin.ch/eli/oc/1993/1571_1571_1571), [2080](https://fedlex.data.admin.ch/eli/oc/1993/2080_2080_2080)all. n. 11; [**1994** 28](https://fedlex.data.admin.ch/eli/oc/1994/28_28_28); [**1995** 1469](https://fedlex.data.admin.ch/eli/oc/1995/1469_1469_1469)art. 59 n. 3, [1837](https://fedlex.data.admin.ch/eli/oc/1995/1837_1837_1837), [3517](https://fedlex.data.admin.ch/eli/oc/1995/3517_3517_3517)I 2; [**1996** 2588](https://fedlex.data.admin.ch/eli/oc/1996/2588_2588_2588)all. n. 2; [**1997** 1187](https://fedlex.data.admin.ch/eli/oc/1997/1187_1187_1187), [1190](https://fedlex.data.admin.ch/eli/oc/1997/1190_1190_1190); [**1998** 1822](https://fedlex.data.admin.ch/eli/oc/1998/1822_1822_1822)art. 15. RU **1988** 3033 all. lett. c]
-[^art_6-7]: [RS **843.1**](https://fedlex.data.admin.ch/eli/cc/1981/2088_2088_2088). Ora: LF sulle indennità di perdita di guadagno per chi presta servizio e in caso di maternità.
-[^art_6-8]: [RS **221.215.311**](https://fedlex.data.admin.ch/eli/cc/1956/1543_1645_1658)
-[^art_6-9]: [[RU **1962** 1131](https://fedlex.data.admin.ch/eli/oc/1962/1089_1127_1131); **1964** 486 art. 22 cpv. 2 lett. b; [**1968** 83](https://fedlex.data.admin.ch/eli/oc/1968/81_81_83), [981](https://fedlex.data.admin.ch/eli/oc/1968/1025_1065_981)art. 35; [**1969** 319](https://fedlex.data.admin.ch/eli/oc/1969/310_318_319)n. III; [**1971** 751](https://fedlex.data.admin.ch/eli/oc/1971/__751); [**1978** 50](https://fedlex.data.admin.ch/eli/oc/1978/50_50_50), [266](https://fedlex.data.admin.ch/eli/oc/1978/__266), [484](https://fedlex.data.admin.ch/eli/oc/1978/484_484_484); [**1985** 1649](https://fedlex.data.admin.ch/eli/oc/1985/1649_1649_1649); [**1990** 1882](https://fedlex.data.admin.ch/eli/oc/1990/1882_1882_1882)app. n. 7; [**1992** 288](https://fedlex.data.admin.ch/eli/oc/1992/288_288_288)all. n. 22; [**1993** 3043](https://fedlex.data.admin.ch/eli/oc/1993/3043_3043_3043)all. n. 3. [RU **1994** 2626](https://fedlex.data.admin.ch/eli/oc/1994/2626_2626_2626)art. 71].
-[^art_6-10]: [[RU **1965** 321](https://fedlex.data.admin.ch/eli/oc/1965/321_325_321); [**1968** 89](https://fedlex.data.admin.ch/eli/oc/1968/86_87_89); [**1972** 1885](https://fedlex.data.admin.ch/eli/oc/1972/1681_1709_1885); [**1975** 1078](https://fedlex.data.admin.ch/eli/oc/1975/1078_1078_1078)n. III; [RU **1977** 2249](https://fedlex.data.admin.ch/eli/oc/1977/2249_2249_2249)n. I, 331. [RU **1979** 1687](https://fedlex.data.admin.ch/eli/oc/1979/1687_1687_1687)art. 75]
+[^art_6-7]: [RS **843.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/10345). Ora: LF sulle indennità di perdita di guadagno per chi presta servizio e in caso di maternità.
+[^art_6-8]: [RS **221.215.311**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5888)
+[^art_6-9]: [[RU **1962** 1131](https://fedlex.data.admin.ch/eli/oc/1962/1089_1127_1131); **1964** 486 art. 22 cpv. 2 lett. b; [**1968** 83](https://fedlex.data.admin.ch/eli/oc/1968/81_81_83), [981](https://fedlex.data.admin.ch/eli/oc/1968/1025_1065_981)art. 35; [**1969** 319](https://fedlex.data.admin.ch/eli/oc/1969/310_318_319)cifra III; [**1971** 751](https://fedlex.data.admin.ch/eli/oc/1971/__751); [**1978** 50](https://fedlex.data.admin.ch/eli/oc/1978/50_50_50), [266](https://fedlex.data.admin.ch/eli/oc/1978/__266), [484](https://fedlex.data.admin.ch/eli/oc/1978/484_484_484); [**1985** 1649](https://fedlex.data.admin.ch/eli/oc/1985/1649_1649_1649); [**1990** 1882](https://fedlex.data.admin.ch/eli/oc/1990/1882_1882_1882)app. n. 7; [**1992** 288](https://fedlex.data.admin.ch/eli/oc/1992/288_288_288)all. n. 22; [**1993** 3043](https://fedlex.data.admin.ch/eli/oc/1993/3043_3043_3043)all. n. 3. [RU **1994** 2626](https://fedlex.data.admin.ch/eli/oc/1994/2626_2626_2626)art. 71].
+[^art_6-10]: [[RU **1965** 321](https://fedlex.data.admin.ch/eli/oc/1965/321_325_321); [**1968** 89](https://fedlex.data.admin.ch/eli/oc/1968/86_87_89); [**1972** 1885](https://fedlex.data.admin.ch/eli/oc/1972/1681_1709_1885); [**1975** 1078](https://fedlex.data.admin.ch/eli/oc/1975/1078_1078_1078)cifra III; [RU **1977** 2249](https://fedlex.data.admin.ch/eli/oc/1977/2249_2249_2249)cifra I, 331. [RU **1979** 1687](https://fedlex.data.admin.ch/eli/oc/1979/1687_1687_1687)art. 75]
 [^art_6-11]: Questo art. ha ora un nuovo testo.
-[^art_6-12]: [RS **822.11**](https://fedlex.data.admin.ch/eli/cc/1966/57_57_57)
+[^art_6-12]: [RS **822.11**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9884)
 
 ### Adattamento di rapporti giuridici sorti sotto il diritto anteriore
 
@@ -17907,7 +17952,7 @@ All’entrata in vigore della presente legge sono abrogati:
 <sup>2</sup> Le istituzioni di previdenza a favore del personale già esistenti al momento dell’entrata in vigore[^art_7-1] devono, al più tardi entro il 1° gennaio 1977, adattare i loro statuti o regolamenti alle disposizioni degli articoli 331*a*, 331*b* e 331*c* osservando le prescrizioni formali vigenti per simili modificazioni; con il 1° gennaio 1977 queste disposizioni sono applicabili a tutte le istituzioni di previdenza del personale.[^art_7-2]
 
 [^art_7-1]: 1° gen. 1972.
-[^art_7-2]: Nuovo testo giusta il n. I della LF del 25 giu. 1976, in vigore dal 1° gen. 1977 ([RU **1976** 1972](https://fedlex.data.admin.ch/eli/oc/1976/1972_1972_1972); [FF **1976** I 1245](https://fedlex.data.admin.ch/eli/fga/1976/1_1269_1273_1245)).
+[^art_7-2]: Nuovo testo giusta la cifra I della LF del 25 giu. 1976, in vigore dal 1° gen. 1977 ([RU **1976** 1972](https://fedlex.data.admin.ch/eli/oc/1976/1972_1972_1972); [FF **1976** I 1245](https://fedlex.data.admin.ch/eli/fga/1976/1_1269_1273_1245)).
 
 ### Entrata in vigore
 
@@ -17917,7 +17962,7 @@ Il Consiglio federale fissa la data dell’entrata in vigore della presente legg
 
 ## Disposizioni finali del capo quarto del titolo XIII[^disposizioni_finali_del_capo_quarto_del_-1]
 
-[^disposizioni_finali_del_capo_quarto_del_-1]: Introdotte dal n. II della LF del 4 feb. 1949, in vigore dal 1° gen. 1950 (RU **1949** I 815).
+[^disposizioni_finali_del_capo_quarto_del_-1]: Introdotte dalla cifra II della LF del 4 feb. 1949, in vigore dal 1° gen. 1950 (RU **1949** I 815).
 
 ### A. Regime transitorio
 
@@ -17945,7 +17990,7 @@ Il Consiglio federale fissa la data dell’entrata in vigore della presente legg
 
 ## Disposizioni transitorie del titolo XX[^disposizioni_transitorie_del_titolo_xx-1]
 
-[^disposizioni_transitorie_del_titolo_xx-1]: Introdotte dal n. II della LF del 10 dic. 1941, in vigore dal 1° lug. 1942 ([RU **58** 303](https://fedlex.data.admin.ch/eli/oc/58/279_279_303); FF **1940** 149).
+[^disposizioni_transitorie_del_titolo_xx-1]: Introdotte dalla cifra II della LF del 10 dic. 1941, in vigore dal 1° lug. 1942 ([RU **58** 303](https://fedlex.data.admin.ch/eli/oc/58/279_279_303); FF **1940** 149).
 
 <sup>1</sup> Le disposizioni del nuovo diritto sono applicabili a tutte le fideiussioni contratte dopo l’attuazione della presente legge.
 
@@ -17964,7 +18009,7 @@ Il Consiglio federale fissa la data dell’entrata in vigore della presente legg
 
 ## Disposizioni finali e transitorie dei titoli XXIV a XXXIII[^disposizioni_finali_e_transitorie_dei_ti-1]
 
-[^disposizioni_transitorie_del_titolo_xx-2]: [RS **631.0**](https://fedlex.data.admin.ch/eli/cc/2007/249)
+[^disposizioni_transitorie_del_titolo_xx-2]: [RS **631.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/7812)
 [^disposizioni_transitorie_del_titolo_xx-3]: Nuovo testo giusta l’all. n. 2 della L del 18 mar. 2005 sulle dogane, in vigore dal 1° mag. 2007 ([RU **2007** 1411](https://fedlex.data.admin.ch/eli/oc/2007/249); [FF **2004** 485](https://fedlex.data.admin.ch/eli/fga/2004/129)).
 [^disposizioni_finali_e_transitorie_dei_ti-1]: Introdotte dalla LF del 18 dic. 1936, in vigore dal 1° lug. 1937 ([RU **53** 189](https://fedlex.data.admin.ch/eli/oc/53/185_185_189); FF **1931** 539, **1932** 201).
 
@@ -17974,7 +18019,7 @@ Il Consiglio federale fissa la data dell’entrata in vigore della presente legg
 
 Le disposizioni del titolo finale del Codice civile svizzero del 10 dicembre 1907[^art_1-11] valgono anche per la presente legge.
 
-[^art_1-11]: [RS **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_1-11]: [RS **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 
 ### B. Adattamento al nuovo diritto delle società anteriori
 
@@ -18088,7 +18133,7 @@ Le disposizioni dell’ordinanza del 20 febbraio 1918[^art_13-2] concernente la 
 
 #### Art. 14[^art_14-3]
 
-[^art_14-3]: Abrogato dall’all. n. I lett. *c* della LF del 18 dic. 1987 sul diritto privato internazionale, con effetto dal 1° gen. 1989 ([RU **1988** 1776](https://fedlex.data.admin.ch/eli/oc/1988/1776_1776_1776); [FF **1983** I 239](https://fedlex.data.admin.ch/eli/fga/1983/1_263_255_239)).
+[^art_14-3]: Abrogato dall’all. cifra I lett. *c* della LF del 18 dic. 1987 sul diritto privato internazionale, con effetto dal 1° gen. 1989 ([RU **1988** 1776](https://fedlex.data.admin.ch/eli/oc/1988/1776_1776_1776); [FF **1983** I 239](https://fedlex.data.admin.ch/eli/fga/1983/1_263_255_239)).
 
 ### J. Modificazioni della legge sulla esecuzione e sul fallimento
 
@@ -18106,7 +18151,7 @@ Le disposizioni dell’ordinanza del 20 febbraio 1918[^art_13-2] concernente la 
 
 Rimangono riservate le norme della legge federale dell’8 novembre 1934[^art_16-1] su le banche e le casse di risparmio.
 
-[^art_16-1]: [RS **952.0**](https://fedlex.data.admin.ch/eli/cc/51/117_121_129)
+[^art_16-1]: [RS **952.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11561)
 
 #### II. Modificazione di alcune norme
 
@@ -18138,7 +18183,7 @@ Con l’attuazione della presente legge rimangono abrogate le disposizioni del d
 
 ## Disposizioni finali del titolo XXVI[^disposizioni_finali_del_titolo_xxvi-1]
 
-[^disposizioni_finali_del_titolo_xxvi-1]: Introdotte dal n. III della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
+[^disposizioni_finali_del_titolo_xxvi-1]: Introdotte dalla cifra III della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 
 ### A. Titolo finale del Codice civile
 
@@ -18146,7 +18191,7 @@ Con l’attuazione della presente legge rimangono abrogate le disposizioni del d
 
 Il titolo finale del Codice civile[^art_1-12] è applicabile parimenti alla presente legge.
 
-[^art_1-12]: [RS **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_1-12]: [RS **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 
 ### B. Adeguamento alla nuova disciplina legale
 
@@ -18216,7 +18261,7 @@ Il Consiglio federale determina l’entrata in vigore.
 
 ## Disposizioni finali del capo secondo del titolo XXXIV[^disposizioni_finali_del_capo_secondo_del-1]
 
-[^disposizioni_finali_del_capo_secondo_del-1]: Introdotte dal n. II della LF del 1° apr. 1949, in vigore dal 1° gen. 1950 (RU **1949** I 822).
+[^disposizioni_finali_del_capo_secondo_del-1]: Introdotte dalla cifra II della LF del 1° apr. 1949, in vigore dal 1° gen. 1950 (RU **1949** I 822).
 
 - 1. e 2. …[^disposizioni_finali_del_capo_secondo_del-2]
 - 3. Le decisioni della comunione votata durante il periodo di validità del precedente diritto rimangono valide con la introduzione delle nuove disposizioni legislative.

@@ -3,8 +3,8 @@ sr: "220"
 title: "Lescha federala dals 30 da mars 1911 davart la cumplettaziun dal cudesch civil svizzer (Tschintgavla part: Dretg d'obligaziuns)"
 short: "DO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20240101/rm"
-version_date: "2024-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20250101/rm"
+version_date: "2025-01-01"
 type: "Lescha federala"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Confederaziun, numnadamain en la correspundenza cun persunas da lingua rumantscha. La translaziun d’in decret federal serva a l’infurmaziun, n’ha dentant nagina validitad legala.
 
-dals 30 da mars 1911 (versiun dal 1. da schaner 2024)
+dals 30 da mars 1911 (versiun dal 1. da schaner 2025)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -177,7 +177,7 @@ Sche la lescha prescriva la furma scritta per in contract, vala questa prescripz
 
 <sup>3</sup> Per persunas tschorvas è la suttascripziun mo alura lianta, sch’ella è vegnida legalisada u sch’i vegn cumprovà ch’ellas han gì enconuschientscha dal cuntegn dal document il mument ch’ellas han suttascrit quel.
 
-[^art_14-1]: [SR **943.03**](https://fedlex.data.admin.ch/eli/cc/2016/752)
+[^art_14-1]: [SR **943.03**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11301)
 [^art_14-2]: Integrà tras la cifra 2 da l’agiunta da la LF dals 19 da dec. 2003 davart la signatura electronica ([AS **2004** 5085](https://fedlex.data.admin.ch/eli/oc/2004/788); [BBl **2001** 5679](https://fedlex.data.admin.ch/eli/fga/2001/889)). Versiun tenor la cifra II 4 da l’agiunta da la LF dals 18 da mars 2016 davart la signatura electronica, en vigur dapi il 1. da schan. 2017 ([AS **2016** 4651](https://fedlex.data.admin.ch/eli/oc/2016/752); [BBl **2014** 1001](https://fedlex.data.admin.ch/eli/fga/2014/171)).
 
 ###### d. Remplazzament da la suttascripziun
@@ -437,9 +437,9 @@ En quai che concerna il plainpudair da represchentants sco er d’organs da soci
 <sup>3</sup> Sche la capacitad da cumpra dals daners sa mida en moda essenziala, adatta il Cussegl federal correspundentamain l’import che vegn numnà en l’alinea 1 litera b.
 
 [^art_40a-1]: Integrà tras la cifra I da la LF dals 5 d’oct. 1990, en vigur dapi il 1. da fan. 1991 ([AS **1991** 846](https://fedlex.data.admin.ch/eli/oc/1991/846_846_846); BBl **1986** II354).
-[^art_40a-2]: [SR **950.1**](https://fedlex.data.admin.ch/eli/cc/2019/758)
+[^art_40a-2]: [SR **950.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11500)
 [^art_40a-3]: Versiun tenor la cifra II da la LF dals 19 da zer. 2020, en vigur dapi il 1. da schan. 2022 ([AS **2020** 4969](https://fedlex.data.admin.ch/eli/oc/2020/884); [BBl **2017** 5089](https://fedlex.data.admin.ch/eli/fga/2017/1303)).
-[^art_40a-4]: [SR **221.229.1**](https://fedlex.data.admin.ch/eli/cc/24/719_735_717)
+[^art_40a-4]: [SR **221.229.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5912)
 [^art_40a-5]: Integrà tras la cifra II da la LF dals 19 da zer. 2020, en vigur dapi il 1. da schan. 2022 ([AS **2020** 4969](https://fedlex.data.admin.ch/eli/oc/2020/884); [BBl **2017** 5089](https://fedlex.data.admin.ch/eli/fga/2017/1303)).
 
 ###### II. Princip
@@ -717,7 +717,7 @@ Sch’in uman vegn mazzà e sch’el subescha blessuras corporalas, po il dersch
 <sup>3</sup> Il Cussegl federal circumscriva las mesiras da segirezza en il senn da l’artitgel 2.
 
 [^art_59a-1]: Integrà tras la cifra 2 da l’agiunta da la LF dals 19 da dec. 2003 davart la signatura electronica ([AS **2004** 5085](https://fedlex.data.admin.ch/eli/oc/2004/788); [BBl **2001** 5679](https://fedlex.data.admin.ch/eli/fga/2001/889)). Versiun tenor la cifra II 4 da l’agiunta da la LF dals 18 da mars 2016 davart la signatura electronica, en vigur dapi il 1. da schan. 2017 ([AS **2016** 4651](https://fedlex.data.admin.ch/eli/oc/2016/752); [BBl **2014** 1001](https://fedlex.data.admin.ch/eli/fga/2014/171)).
-[^art_59a-2]: [SR **943.03**](https://fedlex.data.admin.ch/eli/cc/2016/752)
+[^art_59a-2]: [SR **943.03**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11301)
 
 ##### G. Surannaziun[^g_surannaziun-1]
 
@@ -911,7 +911,7 @@ La noziun «mez mais» vegn definida sco in temp da 15 dis che ston vegnir quint
 
 <sup>2</sup> Cunvegnas divergentas restan resalvadas.
 
-[^art_78-1]: Concernent il termin legal dal dretg federal e concernent ils termins che vegnan fixads da las autoritads confurm al dretg federal ha la sonda oz il medem status sco in firà renconuschì (art. 1 da la LF dals 21 da zer. 1963 davart il curs dals termins las sondas; [SR **173.110.3**](https://fedlex.data.admin.ch/eli/cc/1963/819_815_843)).
+[^art_78-1]: Concernent il termin legal dal dretg federal e concernent ils termins che vegnan fixads da las autoritads confurm al dretg federal ha la sonda oz il medem status sco in firà renconuschì (art. 1 da la LF dals 21 da zer. 1963 davart il curs dals termins las sondas; [SR **173.110.3**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5588)).
 
 ###### III. Adempliment durant las uras da fatschenta
 
@@ -1083,8 +1083,8 @@ Sch’ina obligaziun debitada na po betg vegnir ademplida vers il creditur ed er
 
 <sup>2</sup> L’execuziun suttastat a las disposiziuns da la Lescha federala dals 11 avrigl 1889[^art_97-1] davart la scussiun ed il concurs ed a la Procedura civila dals 19 december 2008[^art_97-2] (PC).[^art_97-3]
 
-[^art_97-1]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
-[^art_97-2]: [SR **272**](https://fedlex.data.admin.ch/eli/cc/2010/262)
+[^art_97-1]: [SR **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
+[^art_97-2]: [SR **272**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6136)
 [^art_97-3]: Versiun tenor la cifra II 5 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008, en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
 
 ###### 2. Obligaziuns da far u da betg far insatge
@@ -1332,7 +1332,7 @@ La persuna ch’è s’obligada a favur d’ina terza persuna na po betg scuntra
 
 ###### Art. 123
 
-En cas da concurs dal debitur pon ils crediturs scuntrar lur pretensiuns, er sche quellas n’èn betg anc scadidas, cun pretensius ch’il concursit ha vers els.
+<sup>1</sup> En cas da concurs dal debitur pon ils crediturs scuntrar lur pretensiuns, er sche quellas n’èn betg anc scadidas, cun pretensius ch’il concursit ha vers els.
 
 <sup>2</sup> L’exclusiun u la contestaziun da la scuntrada en cas da concurs dal debitur suttastat a las prescripziuns dal dretg da scussiun e da concurs.
 
@@ -1916,8 +1916,8 @@ Nua che la lescha prescriva disposiziuns spezialas per transferir pretensiuns, r
 <sup>4</sup> La surpigliada da la facultad u da la fatschenta da societads commerzialas, d’associaziuns, d’uniuns, da fundaziuns e d’interpresas singulas ch’èn inscrittas en il register da commerzi sa drizza tenor las prescripziuns da la Lescha dals 3 d’october 2003 davart la fusiun[^art_181-2].[^art_181-3]
 
 [^art_181-1]: Versiun tenor la cifra 2 da l’agiunta da la L dals 3 d’oct. 2003 davart la fusiun, en vigur dapi il 1. da fan. 2004 ([AS **2004** 2617](https://fedlex.data.admin.ch/eli/oc/2004/320); [BBl **2000** 4337](https://fedlex.data.admin.ch/eli/fga/2000/921)).
-[^art_181-2]: [SR **221.301**](https://fedlex.data.admin.ch/eli/cc/2004/320)
-[^art_181-3]: Versiun tenor la cifra 2 da l’agiunta da la L dals 3 d’oct. 2003 davart la fusiun ([AS **2004** 2617](https://fedlex.data.admin.ch/eli/oc/2004/320); [BBl **2000** 4337](https://fedlex.data.admin.ch/eli/fga/2000/921)). Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 ([AS **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [BBl **2002** 3148](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3969](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^art_181-2]: [SR **221.301**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5917)
+[^art_181-3]: Integrà tras la cifra 2 da l’agiunta da la L dals 3 d’oct. 2003 davart la fusiun ([AS **2004** 2617](https://fedlex.data.admin.ch/eli/oc/2004/320); [BBl **2000** 4337](https://fedlex.data.admin.ch/eli/fga/2000/921)). Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 ([AS **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [BBl **2002** 3148](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3969](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 ##### VI. ...
 
@@ -2036,7 +2036,7 @@ Sch’i n’exista betg ina cunvegna u ina isanza cuntraria, porta il vendider i
 <sup>2</sup> Sche la denunzia da la dispita è vegnida tralaschada dal vendider senza motiv, vegn quel deliberà da l’obligaziun da dar ina garanzia, uschenavant ch’el po cumprovar ch’i fiss stà pussaivel da cuntanscher in resultat pli favuraivel dal process, sche la dispita fiss vegnida denunziada a temp.
 
 [^art_193-1]: Versiun tenor la cifra II 5 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008, en vigur dapi il 1. da schan. 2011 ([AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914)).
-[^art_193-2]: [SR **272**](https://fedlex.data.admin.ch/eli/cc/2010/262)
+[^art_193-2]: [SR **272**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6136)
 
 ###### b. Renconuschientscha dal dretg d’ina terza persuna senza decisiun giudiziala
 
@@ -2078,7 +2078,7 @@ Sch’i n’exista betg ina cunvegna u ina isanza cuntraria, porta il vendider i
 Per bains culturals en il senn da l’artitgel 2 alinea 1 da la Lescha federala dals 20 da zercladur 2003[^art_196a-2] davart il transferiment internaziunal da bains culturals surannescha il plant sin garanzia areguard la privaziun 1 onn, suenter ch’il cumprader ha scuvrì la mancanza, en mintga cas dentant 30 onns suenter la conclusiun dal contract.
 
 [^art_196a-1]: Integrà tras l’art. 32 cifra 2 da la LF dals 20 da zer. 2003 davart il transferiment da bains culturals, en vigur dapi il 1. da zer. 2005 ([AS **2005** 1869](https://fedlex.data.admin.ch/eli/oc/2005/317); [BBl **2002** 535](https://fedlex.data.admin.ch/eli/fga/2002/93)).
-[^art_196a-2]: [SR **444.1**](https://fedlex.data.admin.ch/eli/cc/2005/317)
+[^art_196a-2]: [SR **444.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/7147)
 
 ###### III. Garanzia pervia da mancanzas da la chaussa
 
@@ -2223,7 +2223,7 @@ Sch’il vendider engiona intenziunadamain il cumprader, na datti betg ina restr
 <sup>6</sup> Il vendider na po betg far valair la surannaziun, sch’i vegn cumprovà ch’el haja engianà intenziunadamain il cumprader. Quai na vala betg per il termin da 30 onns tenor l’alinea 3.
 
 [^art_210-1]: Versiun tenor la cifra I da la LF dals 16 da mars 2012 (termins da surannaziun dals dretgs da garanzia; prolungaziun e coordinaziun), en vigur dapi il 1. da schan. 2013 ([AS **2012** 5415](https://fedlex.data.admin.ch/eli/oc/2012/621); [BBl **2011** 2889](https://fedlex.data.admin.ch/eli/fga/2011/424)[3903](https://fedlex.data.admin.ch/eli/fga/2011/597)).
-[^art_210-2]: [SR **444.1**](https://fedlex.data.admin.ch/eli/cc/2005/317)
+[^art_210-2]: [SR **444.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/7147)
 
 ##### C. Obligaziuns dal cumprader
 
@@ -2353,7 +2353,7 @@ Sch’il titular dal dretg da precumpra vul far diever da ses dretg, sto el far 
 Per l’alienaziun da bains immobigliars agriculs vala ultra da quai la Lescha federala dals 4 d’october 1991[^art_218-2] davart il dretg funsil puril.
 
 [^art_218-1]: Versiun tenor l’art. 92 cifra 2 da la LF dals 4 d’oct. 1991 davart il dretg funsil puril, en vigur dapi il 1. da schan. 1994 ([AS **1993** 1410](https://fedlex.data.admin.ch/eli/oc/1993/1410_1410_1410); [BBl **1988** III 953](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
-[^art_218-2]: [SR **211.412.11**](https://fedlex.data.admin.ch/eli/cc/1993/1410_1410_1410)
+[^art_218-2]: [SR **211.412.11**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5757)
 
 ##### D. Garanzia
 
@@ -2415,11 +2415,11 @@ Per la cumpra d’in bain immobigliar vegnan dal rest applitgadas correspundenta
 
 <sup>2</sup> La cumpra vala er sco acceptada, sch’il cumprader paja il pretsch dal tuttafatg u per part – e quai senza resalvas – u dispona da la chaussa en in’autra moda che quella ch’è necessaria per l’examinaziun.
 
-##### C. ...
-
 ###### Art. 226[^art_226-1]
 
 [^art_226-1]: Abolì tras la cifra I da la LF dals 23 da mars 1962, cun effect dapi il 1. da schan. 1963 ([AS **1962** 1047](https://fedlex.data.admin.ch/eli/oc/1962/1047_1082_1085); [BBl **1960** I 523](https://fedlex.data.admin.ch/eli/fga/1960/1_523_537_282)).
+
+##### C. ...
 
 ###### Art. 226*a*<sup>–</sup>226*d*[^art_226a-1]
 
@@ -2429,7 +2429,7 @@ Per la cumpra d’in bain immobigliar vegnan dal rest applitgadas correspundenta
 
 [^art_226e-1]: Integrà tras la cifra I da la LF dals 23 da mars 1962 ([AS **1962** 1047](https://fedlex.data.admin.ch/eli/oc/1962/1047_1082_1085); [BBl **1960** I 523](https://fedlex.data.admin.ch/eli/fga/1960/1_523_537_282)). Abolì tras la cifra I da la LF dals 14 da dec. 1990, cun effect dapi il 1. da fan. 1991 ([AS **1991** 974](https://fedlex.data.admin.ch/eli/oc/1991/974_974_974); [BBl **1989** III 1233](https://fedlex.data.admin.ch/eli/fga/1989/3_1233__), [**1990** I 120](https://fedlex.data.admin.ch/eli/fga/1990/1_120_108_103)).
 
-###### Art. 226*f* <sup>–</sup>226*k*[^art_226f-1]
+###### Art. 226*f–*226*k*[^art_226f-1]
 
 [^art_226f-1]: Integrà tras la cifra I da la LF dals 23 da mars 1962 ([AS **1962** 1047](https://fedlex.data.admin.ch/eli/oc/1962/1047_1082_1085); [BBl **1960** I 523](https://fedlex.data.admin.ch/eli/fga/1960/1_523_537_282)). Abolì tras la cifra II 1 da l’agiunta 2 da la LF dals 23 da mars 2001 davart credits da consum, cun effect dapi il 1. da schan. 2003 ([AS **2002** 3846](https://fedlex.data.admin.ch/eli/oc/2002/593); [BBl **1999** III 3155](https://fedlex.data.admin.ch/eli/fga/1999/1_3155_2879_2697)).
 
@@ -2939,7 +2939,7 @@ Sch’ina terza persuna fa valair in dretg sin la chaussa che na sa cumporta bet
 La procedura sa drizza tenor la Procedura civila[^art_259i-2].
 
 [^art_259i-1]: Versiun tenor la cifra II 5 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008, en vigur dapi il 1. da schan. 2011 ([AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914)).
-[^art_259i-2]: [SR **272**](https://fedlex.data.admin.ch/eli/cc/2010/262)
+[^art_259i-2]: [SR **272**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6136)
 
 ##### H. Renovaziuns e midadas
 
@@ -3426,7 +3426,7 @@ Sche la decisiun da prolungaziun u sche la cunvegna da prolungaziun na fixescha 
 
 <sup>5</sup> Sche l’autoritad responsabla refusa la contestaziun da la disditga tras il locatari, sto ella examinar uffizialmain, sche la relaziun da locaziun po vegnir prolungada.[^art_273-3]
 
-[^art_273-1]: [SR **272**](https://fedlex.data.admin.ch/eli/cc/2010/262)
+[^art_273-1]: [SR **272**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6136)
 [^art_273-2]: Versiun tenor la cifra II 5 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008, en vigur dapi il 1. da schan. 2011 ([AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 [^art_273-3]: Versiun tenor la cifra II 5 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008, en vigur dapi il 1. da schan. 2011 ([AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 
@@ -3492,7 +3492,7 @@ Las disposiziuns davart la fittanza da localitads d’abitar e da fatschenta val
 
 <sup>2</sup> Dal rest vala il Dretg d’obligaziuns, cun excepziun da las disposiziuns davart la fittanza da locals d’abitar e da fatschenta.[^art_276a-2]
 
-[^art_276a-1]: [SR **221.213.2**](https://fedlex.data.admin.ch/eli/cc/1986/926_926_926)
+[^art_276a-1]: [SR **221.213.2**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5866)
 [^art_276a-2]: Versiun tenor la cifra II 5 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008, en vigur dapi il 1. da schan. 2011 ([AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 
 #### B. Inventarisaziun
@@ -3789,7 +3789,7 @@ Per in tschains da fittanza scadì e per in tschains current ha l’affittader d
 La procedura sa drizza tenor la Procedura civila[^art_301-2].
 
 [^art_301-1]: Versiun tenor la cifra II 5 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008, en vigur dapi il 1. da schan. 2011 ([AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914)).
-[^art_301-2]: [SR **272**](https://fedlex.data.admin.ch/eli/cc/2010/262)
+[^art_301-2]: [SR **272**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6136)
 
 #### R. Fittanza ed affittaziun da muvel
 
@@ -4148,7 +4148,7 @@ Il lavurant sto prestar persunalmain la lavur ch’el ha surpiglià tras il cont
 <sup>2</sup> La cessiun e l’impegnaziun da pretensiuns da salari futuras per segirar autras obligaziuns èn nunvalaivlas.
 
 [^art_325-1]: Versiun tenor la cifra I da la LF dals 14 da dec. 1990, en vigur dapi il 1. da fan. 1991 ([AS **1991** 974](https://fedlex.data.admin.ch/eli/oc/1991/974_974_974); [BBl **1989** III 1233](https://fedlex.data.admin.ch/eli/fga/1989/3_1233__), [**1990** I 120](https://fedlex.data.admin.ch/eli/fga/1990/1_120_108_103)).
-[^art_325-2]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_325-2]: [SR **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 
 ###### V. Lavur en accord
 
@@ -4245,7 +4245,7 @@ Il lavurant sto prestar persunalmain la lavur ch’el ha surpiglià tras il cont
 Il patrun dastga mo elavurar datas davart il lavurant, sche questas datas concernan sia qualificaziun per la relaziun da lavur u èn necessarias per realisar il contract da lavur. Dal rest valan las disposiziuns da la Lescha federala dals 25 da settember 2020[^art_328b-2] davart la protecziun da datas.[^art_328b-3]
 
 [^art_328b-1]: Integrà tras la cifra 2 da l’agiunta da la LF dals 19 da zer. 1992 davart la protecziun da datas, en vigur dapi il 1. da fan. 1993 ([AS **1993** 1945](https://fedlex.data.admin.ch/eli/oc/1993/1945_1945_1945); [BBl **1988** II 413](https://fedlex.data.admin.ch/eli/fga/1988/2_413_421_353)).
-[^art_328b-2]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_328b-2]: [SR **235.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5993)
 [^art_328b-3]: Versiun da la segunda frasa tenor la cifra II 18 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
 ###### VIII. Temp liber, vacanzas e congedi
@@ -4300,7 +4300,7 @@ Il patrun dastga mo elavurar datas davart il lavurant, sche questas datas concer
 [^art_329b-1]: Versiun tenor l’art. 117 da la LF davart l’assicuranza cunter la dischoccupaziun, en vigur dapi il 1. da schan. 1984 ([AS **1982** 2184](https://fedlex.data.admin.ch/eli/oc/1982/2184_2184_2184); [BBl **1980** III 489](https://fedlex.data.admin.ch/eli/fga/1980/3_489_485_469)).
 [^art_329b-2]: Versiun tenor l’art. 13 da la LF dals 6 d’oct. 1989 davart la lavur cun giuvenils, en vigur dapi il 1. da schan. 1991 ([AS **1990** 2007](https://fedlex.data.admin.ch/eli/oc/1990/2007_2007_2007); [BBl **1988** I 825](https://fedlex.data.admin.ch/eli/fga/1988/1_825_777_641)).
 [^art_329b-3]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 17 da mars 2023 (diarias per il genitur survivent), en vigur dapi il 1. da schan. 2024 ([AS **2023** 680](https://fedlex.data.admin.ch/eli/oc/2023/680); [BBl **2022** 2515](https://fedlex.data.admin.ch/eli/fga/2022/2515), [2742](https://fedlex.data.admin.ch/eli/fga/2022/2742)).
-[^art_329b-4]: Versiun tenor la cifra 1 da l’agiunta da la LF dal 1. d’oct. 2021, en vigur dapi il 1. da schan. 2023 ([AS **2022** 468](https://fedlex.data.admin.ch/eli/oc/2022/468); [BBl **2019** 7095](https://fedlex.data.admin.ch/eli/fga/2019/2553), [7303](https://fedlex.data.admin.ch/eli/fga/2019/2640)).
+[^art_329b-4]: Integrà tras la cifra 1 da l’agiunta da la LF dal 1. d’oct. 2021, en vigur dapi il 1. da schan. 2023 ([AS **2022** 468](https://fedlex.data.admin.ch/eli/oc/2022/468); [BBl **2019** 7095](https://fedlex.data.admin.ch/eli/fga/2019/2553), [7303](https://fedlex.data.admin.ch/eli/fga/2019/2640)).
 [^art_329b-5]: Versiun tenor la cifra II 1 da la LF dals 20 da dec. 2019 davart la meglieraziun da la cumpatibilitad da l’activitad da gudogn cun la tgira da confamigliars, en vigur dapi il 1. da fan. 2021 ([AS **2020** 4525](https://fedlex.data.admin.ch/eli/oc/2020/799); [BBl **2019** 4103](https://fedlex.data.admin.ch/eli/fga/2019/1504)).
 [^art_329b-6]: Integrà tras la cifra I da la LF dals 16 da dec. 1983, en vigur dapi il 1. da fan. 1984 ([AS **1984** 580](https://fedlex.data.admin.ch/eli/oc/1984/580_580_580); BBl **1982** III201).
 
@@ -4404,7 +4404,7 @@ Il lavurant ha il dretg d’in congedi pajà per il temp ch’è necessari per a
 <sup>5</sup> Il patrun sto vegnir infurmà immediatamain davart las modalitads da la retratga dal congedi sco er davart eventualas midadas.
 
 [^art_329i-1]: Integrà tras la cifra II 1 da la LF dals 20 da dec. 2019 davart la meglieraziun da la cumpatibilitad da l’activitad da gudogn cun la tgira da confamigliars, en vigur dapi il 1. da fan. 2021 ([AS **2020** 4525](https://fedlex.data.admin.ch/eli/oc/2020/799); [BBl **2019** 4103](https://fedlex.data.admin.ch/eli/fga/2019/1504)).
-[^art_329i-2]: [SR **834.1**](https://fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050)
+[^art_329i-2]: [SR **834.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/10262)
 
 ###### 8. Congedi d’adopziun
 
@@ -4419,7 +4419,7 @@ Il lavurant ha il dretg d’in congedi pajà per il temp ch’è necessari per a
 <sup>4</sup> El po vegnir retratg per emna u per di.
 
 [^art_329j-1]: Integrà tras la cifra 1 da l’agiunta da la LF dal 1. d’oct. 2021, en vigur dapi il 1. da schan. 2023 ([AS **2022** 468](https://fedlex.data.admin.ch/eli/oc/2022/468); [BBl **2019** 7095](https://fedlex.data.admin.ch/eli/fga/2019/2553), [7303](https://fedlex.data.admin.ch/eli/fga/2019/2640)).
-[^art_329j-2]: [SR **834.1**](https://fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050)
+[^art_329j-2]: [SR **834.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/10262)
 
 ###### IX. Ulteriuras obligaziuns
 
@@ -4536,7 +4536,7 @@ Areguard las ristgas da mort e d’invaliditad dastgan las instituziuns da preve
 [^art_331d-1]: Integrà tras la cifra II da la LF dals 17 da dec. 1993 davart la promoziun da la proprietad d’abitaziuns cun meds da la prevenziun professiunala, en vigur dapi il 1. da schan. 1995 ([AS **1994** 2372](https://fedlex.data.admin.ch/eli/oc/1994/2372_2372_2372); [BBl **1992** VI 237](https://fedlex.data.admin.ch/eli/fga/1992/6_237_229_209)).
 [^art_331d-2]: Versiun da la segunda frasa tenor la cifra 1 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun da la prevenziun professiunala en cas da divorzi), en vigur dapi il 1. da schan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
 [^art_331d-3]: Versiun tenor la cifra 11 da l’agiunta da la L da partenadi dals 18 da zer. 2004, en vigur dapi il 1. da schan. 2007 ([AS **2005** 5685](https://fedlex.data.admin.ch/eli/oc/2005/782); [BBl **2003** 1288](https://fedlex.data.admin.ch/eli/fga/2003/194)).
-[^art_331d-4]: [SR **831.40**](https://fedlex.data.admin.ch/eli/cc/1983/797_797_797)
+[^art_331d-4]: [SR **831.40**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/10094)
 [^art_331d-5]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun da la prevenziun professiunala en cas da divorzi), en vigur dapi il 1. da schan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
 
 ###### 2. Retratga anticipada
@@ -4561,11 +4561,11 @@ Areguard las ristgas da mort e d’invaliditad dastgan las instituziuns da preve
 
 [^art_331e-1]: Integrà tras la cifra II da la LF dals 17 da dec. 1993 davart la promoziun da la proprietad d’abitaziuns cun meds da la prevenziun professiunala, en vigur dapi il 1. da schan. 1995 ([AS **1994** 2372](https://fedlex.data.admin.ch/eli/oc/1994/2372_2372_2372); [BBl **1992** VI 237](https://fedlex.data.admin.ch/eli/fga/1992/6_237_229_209)).
 [^art_331e-2]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun da la prevenziun professiunala en cas da divorzi), en vigur dapi il 1. da schan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
-[^art_331e-3]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
-[^art_331e-4]: [SR **272**](https://fedlex.data.admin.ch/eli/cc/2010/262)
-[^art_331e-5]: [SR **831.42**](https://fedlex.data.admin.ch/eli/cc/1994/2386_2386_2386)
+[^art_331e-3]: [SR **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
+[^art_331e-4]: [SR **272**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6136)
+[^art_331e-5]: [SR **831.42**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/10100)
 [^art_331e-6]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun da la prevenziun professiunala en cas da divorzi), en vigur dapi il 1. da schan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
-[^art_331e-7]: [SR **831.40**](https://fedlex.data.admin.ch/eli/cc/1983/797_797_797)
+[^art_331e-7]: [SR **831.40**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/10094)
 [^art_331e-8]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun da la prevenziun professiunala en cas da divorzi), en vigur dapi il 1. da schan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
 
 ###### 3. Restricziuns durant che l’instituziun da prevenziun n’è betg cuvrida suffizientamain
@@ -5230,7 +5230,7 @@ Tras il contract d’emprendissadi s’oblighescha il patrun da scolar l’empre
 
 <sup>3</sup> L’artitgel 34 da la Lescha federala dals 2 d’avrigl 1908[^art_348b-1] davart il contract d’assicuranza resta resalvà.
 
-[^art_348b-1]: [SR **221.229.1**](https://fedlex.data.admin.ch/eli/cc/24/719_735_717)
+[^art_348b-1]: [SR **221.229.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5912)
 
 ###### III. Obligaziuns spezialas dal patrun
 
@@ -5585,34 +5585,61 @@ Sch’in chantun decretescha in contract normal da lavur en applicaziun da l’a
 
 <sup>1</sup> Tras ina cunvegna, tras in contract normal u tras in contract collectiv da lavur na dastgi vegnir divergià da las suandantas disposiziuns ni a disfavur dal lavurant ni a disfavur dal patrun:
 
-- artitgel 321*c*: alinea 1 (lavur supplementara)
-- artitgel 323: alinea 4 (pajament anticipà)
-- artitgel 323*b*: alinea 2 (scuntrada cun cuntrapretensiuns)
-- artitgel 325: alinea 2 (cessiun ed impegnaziun da pretensiuns da salari)
-- artitgel 326: alinea 2 (assegnaziun da lavur)
-- artitgel 329*d*: alineas 2 e 3 (salari da vacanzas)
-- artitgel 331: alineas 1 e 2 (prestaziuns al provediment dal persunal)
-- artitgel 331*b*: (cessiun ed impegnaziun da pretensiuns da prestaziuns da provediment)[^art_361-1]
-- …[^art_361-2]
-- artitgel 334: alinea 3 (disditga d’ina relaziun da lavur da blers onns)
-- artitgel 335: (disditga da la relaziun da lavur)
-- artitgel 335*k*: (plan social durant ina procedura da concurs u d’accumodament)[^art_361-3]
-- artitgel 336: alinea 1 (disditga abusiva)
-- artitgel 336*a*: (indemnisaziun en cas d’ina disditga abusiva u nungiustifitgada)
-- artitgel 336*b*: (far valair l’indemnisaziun)
-- artitgel 336*d*: (disditga da temp maladattà tras il lavurant)
-- artitgel 337: alineas 1 e 2 (schliaziun immediata per motivs impurtants)
-- artitgel 337*b*: alinea 1 (consequenzas en cas da schliaziun giustifitgada)
-- artitgel 337*d*: (consequenzas, sch’il lavurant na cumpara betg a la lavur u banduna la lavur senza motivs giustifitgads)
-- artitgel 339: alinea 1 (pajament da las pretensiuns)
-- artitgel 339*a*: (restituziun)
-- artitgel 340*b*: alineas 1 e 2 (consequenzas dal surpassament dal scumond da concurrenza)
-- artitgel 342: alinea 2 (effects dal dretg public sin il dretg civil)
-- …[^art_361-4]
-- artitgel 346: (schliaziun anticipada dal contract d’emprendissadi)
-- artitgel 349*c*: alinea 3 (impediment da viagiar)
-- artitgel 350: (disditga speziala)
-- artitgel 350*a*: alinea 2 (restituziun).[^art_361-5]
+artitgel 321*c*: alinea 1 (lavur supplementara)
+
+artitgel 323: alinea 4 (pajament anticipà)
+
+artitgel 323*b*: alinea 2 (scuntrada cun cuntrapretensiuns)
+
+artitgel 325: alinea 2 (cessiun ed impegnaziun da pretensiuns da salari)
+
+artitgel 326: alinea 2 (assegnaziun da lavur)
+
+artitgel 329*d*: alineas 2 e 3 (salari da vacanzas)
+
+artitgel 331: alineas 1 e 2 (prestaziuns al provediment dal persunal)
+
+artitgel 331*b*: (cessiun ed impegnaziun da pretensiuns da prestaziuns da provediment)[^art_361-1]
+
+…[^art_361-2]
+
+artitgel 334: alinea 3 (disditga d’ina relaziun da lavur da blers onns)
+
+artitgel 335: (disditga da la relaziun da lavur)
+
+artitgel 335*k*: (plan social durant ina procedura da concurs u d’accumodament)[^art_361-3]
+
+artitgel 336: alinea 1 (disditga abusiva)
+
+artitgel 336*a*: (indemnisaziun en cas d’ina disditga abusiva u nungiustifitgada)
+
+artitgel 336*b*: (far valair l’indemnisaziun)
+
+artitgel 336*d*: (disditga da temp maladattà tras il lavurant)
+
+artitgel 337: alineas 1 e 2 (schliaziun immediata per motivs impurtants)
+
+artitgel 337*b*: alinea 1 (consequenzas en cas da schliaziun giustifitgada)
+
+artitgel 337*d*: (consequenzas, sch’il lavurant na cumpara betg a la lavur u banduna la lavur senza motivs giustifitgads)
+
+artitgel 339: alinea 1 (pajament da las pretensiuns)
+
+artitgel 339*a*: (restituziun)
+
+artitgel 340*b*: alineas 1 e 2 (consequenzas dal surpassament dal scumond da concurrenza)
+
+artitgel 342: alinea 2 (effects dal dretg public sin il dretg civil)
+
+…[^art_361-4]
+
+artitgel 346: (schliaziun anticipada dal contract d’emprendissadi)
+
+artitgel 349*c*: alinea 3 (impediment da viagiar)
+
+artitgel 350: (disditga speziala)
+
+artitgel 350*a*: alinea 2 (restituziun).[^art_361-5]
 
 <sup>2</sup> Cunvegnas e disposiziuns da contracts collectivs e da contracts normals da lavur che divergeschan da las prescripziuns numnadas qua survart a disfavur dal patrun u dal lavurant, èn nunvalaivlas.
 
@@ -5628,67 +5655,127 @@ Sch’in chantun decretescha in contract normal da lavur en applicaziun da l’a
 
 <sup>1</sup> Tras ina cunvegna, tras in contract normal da lavur u tras in contract collectiv da lavur na dastgi betg vegnir divergià da las suandantas disposiziuns a disfavur dal lavurant:[^art_362-1]
 
-- artitgel 321*e*: (responsabladad dal lavurant)
-- artitgel 322*a*: alineas 2 e 3 (participaziun al resultat da la fatschenta)
-- artitgel 322*b*: alineas 1 e 2 (cumenzament dal dretg da survegnir ina provisiun)
-- artitgel 322*c*: (rendaquint da la provisiun)
-- artitgel 323*b*: alinea 1 segunda frasa (rendaquint dal salari)
-- artitgel 324: (salari en cas da retard dal patrun)
-- artitgel 324*a*: alineas 1 e 3 (salari en cas da retard dal lavurant)
-- artitgel 324*b*: (salari en cas d’ina assicuranza obligatorica dal lavurant)
-- artitgel 326: alineas 1, 3 e 4 (lavur en accord)
-- artitgel 326*a*: (salari per la lavur en accord)
-- artitgel 327*a*: alinea 1 (indemnisaziun da las expensas en general)
-- artitgel 327*b*: alinea 1 (indemnisaziun da las expensas per l’utilisaziun d’in vehichel a motor)
-- artitgel 327*c*: alinea 2 (pajament anticipà per expensas)
-- artitgel 328: (protecziun da la persunalitad dal lavurant en general)
-- artitgel 328*a*: (protecziun da la persunalitad dal lavurant en la chasada dal patrun)
-- artitgel 328*b*: (protecziun da la persunalitad a chaschun da l’elavuraziun da datas da persunas)[^art_362-2]
-- artitgel 329: alineas 1, 2 e 3 (temp liber)
-- artitgel 329*a*: alineas 1 e 3 (durada da las vacanzas)
-- artitgel 329*b*: alineas 2 e 3 (reducziun da las vacanzas)
-- artitgel 329*c*: (coerenza e data da las vacanzas)
-- artitgel 329*d*: alinea 1 (salari da vacanzas)
-- artitgel 329*e*: alineas 1 e 3 (congedi per giuvenils)[^art_362-3]
-- artitgel 329*f*: (congedi da maternitad)[^art_362-4]
-- artitgel 329*g*: (congedi da l’auter genitur)[^art_362-5]
-- artitgel 329*g*<sup>bis</sup>: (congedi en cas da mort da la mamma)[^art_362-6]
-- artitgel 329*h*: (congedi per l’assistenza da confamigliars)[^art_362-7]
-- artitgel 329*i*: (congedi per tgirar in uffant cun grevs problems da la sanadad pervia da malsogna u d’accident)[^art_362-8]
-- artitgel 329*j*: (congedi d’adopziun)[^art_362-9]
-- artitgel 330: alineas 1, 3 e 4 (cauziun)
-- artitgel 330*a*: (attestat)
-- artitgel 331: alineas 3 e 4 (contribuziun ed obligaziun da dar infurmaziuns en connex cun il provediment dal persunal)
-- artitgel 331*a*: (cumenzament e fin dal provediment)[^art_362-10]
-- …[^art_362-11]
-- artitgel 332: alinea 4 (indemnisaziun en cas d’invenziuns)
-- artitgel 333: alinea 3 (responsabladad en cas d’in transferiment da la relaziun da lavur)
-- artitgel 335*c*: alinea 3 (termins da disditga)[^art_362-12]
-- artitgel 335*i*: (obligaziun da manar tractativas per concluder in plan social)[^art_362-13]
-- artitgel 335*j*: (fixaziun dal plan social tras ina dretgira da cumpromiss)[^art_362-14]
-- artitgel 336: alinea 2 (disditga abusiva tras il patrun)
-- artitgel 336*c*: (disditga da temp maladattà tras il patrun)
-- artitgel 337*a*: (schliaziun immediata pervia d’insolvenza dal patrun)
-- artitgel 337*c*: alinea 1 (consequenzas en cas da relaschada nungiustifitgada)
-- artitgel 338: (mort dal lavurant)
-- artitgel 338*a*: (mort dal patrun)
-- artitgel 339*b*: (premissas da l’indemnisaziun da partenza)
-- artitgel 339*d*: (prestaziuns da cumpensaziun)
-- artitgel 340: alinea 1 (premissas dal scumond da concurrenza)
-- artitgel 340*a*: alinea 1 (restricziun dal scumond da concurrenza)
-- artitgel 340*c*: (scrudada dal scumond da concurrenza)
-- artitgel 341: alinea 1 (nunpussaivladad da renunziar a la surannaziun)
-- artitgel 345*a*: (obligaziuns dal patrun d’emprendissadi[^art_362-15])
-- artitgel 346*a*: (attestat d’emprendissadi)
-- artitgel 349*a*: alinea 1 (salari dal viagiatur da commerzi)
-- artitgel 349*b*: alinea 3 (pajament da la provisiun)
-- artitgel 349*c*: alinea 1 (salari en cas d’impediment da viagiar)
-- artitgel 349*e*: alinea 1 (dretg da retenziun dal viagiatur da commerzi)
-- artitgel 350*a*: alinea 1 (provisiun a la fin da la relaziun da lavur)
-- artitgel 352*a*: alinea 3 (responsabladad dal lavurant a chasa)
-- artitgel 353: (collaudaziun dal product)
-- artitgel 353*a*: (pajament dal salari)
-- artitgel 353*b*: alinea 1 (salari en cas d’impediment da lavurar).[^art_362-16]
+artitgel 321*e*: (responsabladad dal lavurant)
+
+artitgel 322*a*: alineas 2 e 3 (participaziun al resultat da la fatschenta)
+
+artitgel 322*b*: alineas 1 e 2 (cumenzament dal dretg da survegnir ina provisiun)
+
+artitgel 322*c*: (rendaquint da la provisiun)
+
+artitgel 323*b*: alinea 1 segunda frasa (rendaquint dal salari)
+
+artitgel 324: (salari en cas da retard dal patrun)
+
+artitgel 324*a*: alineas 1 e 3 (salari en cas da retard dal lavurant)
+
+artitgel 324*b*: (salari en cas d’ina assicuranza obligatorica dal lavurant)
+
+artitgel 326: alineas 1, 3 e 4 (lavur en accord)
+
+artitgel 326*a*: (salari per la lavur en accord)
+
+artitgel 327*a*: alinea 1 (indemnisaziun da las expensas en general)
+
+artitgel 327*b*: alinea 1 (indemnisaziun da las expensas per l’utilisaziun d’in vehichel a motor)
+
+artitgel 327*c*: alinea 2 (pajament anticipà per expensas)
+
+artitgel 328: (protecziun da la persunalitad dal lavurant en general)
+
+artitgel 328*a*: (protecziun da la persunalitad dal lavurant en la chasada dal patrun)
+
+artitgel 328*b*: (protecziun da la persunalitad a chaschun da l’elavuraziun da datas da persunas)[^art_362-2]
+
+artitgel 329: alineas 1, 2 e 3 (temp liber)
+
+artitgel 329*a*: alineas 1 e 3 (durada da las vacanzas)
+
+artitgel 329*b*: alineas 2 e 3 (reducziun da las vacanzas)
+
+artitgel 329*c*: (coerenza e data da las vacanzas)
+
+artitgel 329*d*: alinea 1 (salari da vacanzas)
+
+artitgel 329*e*: alineas 1 e 3 (congedi per giuvenils)[^art_362-3]
+
+artitgel 329*f*: (congedi da maternitad)[^art_362-4]
+
+artitgel 329*g*: (congedi da l’auter genitur)[^art_362-5]
+
+artitgel 329*g*<sup>bis</sup>: (congedi en cas da mort da la mamma)[^art_362-6]
+
+artitgel 329*h*: (congedi per l’assistenza da confamigliars)[^art_362-7]
+
+artitgel 329*i*: (congedi per tgirar in uffant cun grevs problems da la sanadad pervia da malsogna u d’accident)[^art_362-8]
+
+artitgel 329*j*: (congedi d’adopziun)[^art_362-9]
+
+artitgel 330: alineas 1, 3 e 4 (cauziun)
+
+artitgel 330*a*: (attestat)
+
+artitgel 331: alineas 3 e 4 (contribuziun ed obligaziun da dar infurmaziuns en connex cun il provediment dal persunal)
+
+artitgel 331*a*: (cumenzament e fin dal provediment)[^art_362-10]
+
+…[^art_362-11]
+
+artitgel 332: alinea 4 (indemnisaziun en cas d’invenziuns)
+
+artitgel 333: alinea 3 (responsabladad en cas d’in transferiment da la relaziun da lavur)
+
+artitgel 335*c*: alinea 3 (termins da disditga)[^art_362-12]
+
+artitgel 335*i*: (obligaziun da manar tractativas per concluder in plan social)[^art_362-13]
+
+artitgel 335*j*: (fixaziun dal plan social tras ina dretgira da cumpromiss)[^art_362-14]
+
+artitgel 336: alinea 2 (disditga abusiva tras il patrun)
+
+artitgel 336*c*: (disditga da temp maladattà tras il patrun)
+
+artitgel 337*a*: (schliaziun immediata pervia d’insolvenza dal patrun)
+
+artitgel 337*c*: alinea 1 (consequenzas en cas da relaschada nungiustifitgada)
+
+artitgel 338: (mort dal lavurant)
+
+artitgel 338*a*: (mort dal patrun)
+
+artitgel 339*b*: (premissas da l’indemnisaziun da partenza)
+
+artitgel 339*d*: (prestaziuns da cumpensaziun)
+
+artitgel 340: alinea 1 (premissas dal scumond da concurrenza)
+
+artitgel 340*a*: alinea 1 (restricziun dal scumond da concurrenza)
+
+artitgel 340*c*: (scrudada dal scumond da concurrenza)
+
+artitgel 341: alinea 1 (nunpussaivladad da renunziar a la surannaziun)
+
+artitgel 345*a*: (obligaziuns dal patrun d’emprendissadi[^art_362-15])
+
+artitgel 346*a*: (attestat d’emprendissadi)
+
+artitgel 349*a*: alinea 1 (salari dal viagiatur da commerzi)
+
+artitgel 349*b*: alinea 3 (pajament da la provisiun)
+
+artitgel 349*c*: alinea 1 (salari en cas d’impediment da viagiar)
+
+artitgel 349*e*: alinea 1 (dretg da retenziun dal viagiatur da commerzi)
+
+artitgel 350*a*: alinea 1 (provisiun a la fin da la relaziun da lavur)
+
+artitgel 352*a*: alinea 3 (responsabladad dal lavurant a chasa)
+
+artitgel 353: (collaudaziun dal product)
+
+artitgel 353*a*: (pajament dal salari)
+
+artitgel 353*b*: alinea 1 (salari en cas d’impediment da lavurar).[^art_362-16]
 
 <sup>2</sup> Cunvegnas e disposiziuns da contracts collectivs e da contracts normals da lavur che divergeschan da las prescripziuns numnadas qua survart a disfavur dal lavurant, èn nunvalaivlas.
 
@@ -6216,7 +6303,7 @@ Il contract è mo valaivel, sch’el vegn fixà en scrit e sch’el cuntegna las
 
 <sup>2</sup> Tar l’elavuraziun da las datas persunalas dal mandant è il mandatari suttamess a l’obligaziun da la secretezza; las disposiziuns da la Lescha federala dals 25 da settember 2020[^art_406g-1] davart la protecziun da datas restan resalvadas.[^art_406g-2]
 
-[^art_406g-1]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_406g-1]: [SR **235.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5993)
 [^art_406g-2]: Versiun tenor la cifra II 18 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
 ##### G. Reducziun
@@ -6375,7 +6462,7 @@ I resta resalvà als chantuns da far prescripziuns spezialas davart las activita
 
 <sup>3</sup> Ils artitgels 34 e 44 alinea 3 da la Lescha federala dals 2 d’avrigl 1908[^art_418e-1] davart il contract d’assicuranza restan resalvads.
 
-[^art_418e-1]: [SR **221.229.1**](https://fedlex.data.admin.ch/eli/cc/24/719_735_717)
+[^art_418e-1]: [SR **221.229.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5912)
 
 ##### D. Obligaziuns dal mandant
 
@@ -7549,7 +7636,7 @@ Per esser valaivel sto il contract da renta vitalizia vegnir concludì en scrit.
 
 Las disposiziuns da questa lescha che concernan il contract da renta vitalizia na vegnan betg applitgadas per contracts da rentas vitalizias ch’èn suttamess a la Lescha federala dals 2 d’avrigl 1908[^art_520-1] davart il contract d’assicuranza; resalvada resta la prescripziun concernent la privaziun dal dretg da survegnir ina renta.
 
-[^art_520-1]: [SR **221.229.1**](https://fedlex.data.admin.ch/eli/cc/24/719_735_717)
+[^art_520-1]: [SR **221.229.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5912)
 
 #### B. Contract da vitalizi
 
@@ -8041,7 +8128,7 @@ Igl è pussaivel da dar la procura e da conceder in mandat commerzial per manar 
 
 <sup>3</sup> En cas d’in concurs dal singul societari sa drizzan ils dretgs dals crediturs da la societad tenor las prescripziuns da la Lescha federala dals 11 d’avrigl 1889[^art_571-1] davart scussiun e concurs.
 
-[^art_571-1]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_571-1]: [SR **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 
 ##### D. Posiziun dal creditur privat d’in societari
 
@@ -8514,7 +8601,7 @@ En il concurs dal commanditari n’han ni ils crediturs da la societad ni la soc
 
 <sup>5</sup> Sch’i vegnan emess titels, ston quels vegnir suttascrits d’almain in commember dal cussegl d’administraziun.[^art_622-8]
 
-[^art_622-1]: [SR **957.1**](https://fedlex.data.admin.ch/eli/cc/2009/450)
+[^art_622-1]: [SR **957.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11624)
 [^art_622-2]: Versiun tenor la cifra I 1 da la LF dals 25 da sett. 2020 davart l’adattaziun dal dretg federal als svilups da la tecnologia dals registers electronics distribuids, en vigur dapi il 1. da favr. 2021 ([AS **2021** 33](https://fedlex.data.admin.ch/eli/oc/2021/33); [BBl **2020** 233](https://fedlex.data.admin.ch/eli/fga/2020/16)).
 [^art_622-3]: Integrà tras la cifra I 1 da la LF dals 21 da zer. 2019 davart la realisaziun da las recumandaziuns dal Forum global per la transparenza ed il barat d’infurmaziuns per intents fiscals ([AS **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [BBl **2019** 279](https://fedlex.data.admin.ch/eli/fga/2019/18)). Versiun tenor la cifra I 1 da la LF dals 25 da sett. 2020 davart l’adattaziun dal dretg federal als svilups da la tecnologia dals registers electronics distribuids, en vigur dapi il 1. da favr. 2021 ([AS **2021** 33](https://fedlex.data.admin.ch/eli/oc/2021/33); [BBl **2020** 233](https://fedlex.data.admin.ch/eli/fga/2020/16)).
 [^art_622-4]: Integrà tras la cifra I 1 da la LF dals 21 da zer. 2019 davart la realisaziun da las recumandaziuns dal Forum global per la transparenza ed il barat d’infurmaziuns per intents fiscals, en vigur dapi il 1. da nov. 2019 ([AS **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [BBl **2019** 279](https://fedlex.data.admin.ch/eli/fga/2019/18)).
@@ -8663,7 +8750,7 @@ Per esser valaivla sto la suttascripziun cuntegnair:
 <sup>3</sup> Sco apports en daners valan pajaments en la valuta ch’è fixada per il chapital d’aczias, sco er pajaments en autras valutas libramain convertiblas en la valuta dal chapital d’aczias.
 
 [^art_633-1]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_633-2]: [SR **952.0**](https://fedlex.data.admin.ch/eli/cc/51/117_121_129)
+[^art_633-2]: [SR **952.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11561)
 
 ###### b. Apports en natiralias
 
@@ -8990,7 +9077,7 @@ Las aczias che vegnan emessas avant l’inscripziun da l’augment dal chapital 
 <sup>4</sup> Resalvadas restan las prescripziuns da la Lescha da bancas dals 8 da november 1934[^art_653-2] davart il chapital convertibel.
 
 [^art_653-1]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_653-2]: [SR **952.0**](https://fedlex.data.admin.ch/eli/cc/51/117_121_129)
+[^art_653-2]: [SR **952.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11561)
 
 ###### 2. Limitas
 
@@ -9072,7 +9159,7 @@ Las aczias che vegnan emessas avant l’inscripziun da l’augment dal chapital 
 
 [^art_653e-1]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 ([AS **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); BBl **1983** II745).
 [^art_653e-2]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_653e-3]: [SR **952.0**](https://fedlex.data.admin.ch/eli/cc/51/117_121_129)
+[^art_653e-3]: [SR **952.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11561)
 [^art_653e-4]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### b. Conferma da la controlla
@@ -9542,6 +9629,8 @@ Las quotas dal gudogn e dal retgav da la liquidaziun ston vegnir calculadas en l
 
 [^art_663a-1]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991 ([AS **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [BBl **1983** II 745](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Abolì tras la cifra I 1 da la LF dals 23 da dec. 2011 (dretg da rendaquint), cun effect dapi il 1. da schan. 2013 ([AS **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [BBl **2008** 1589](https://fedlex.data.admin.ch/eli/fga/2008/416)).
 
+##### B. …
+
 ###### Art. 663*b*<sup>bis </sup>[^art_663bbis-1]
 
 [^art_663bbis-1]: Integrà tras la cifra I da la LF dals 7 d’oct. 2005 (transparenza concernent las indemnisaziuns che vegnan pajadas als commembers dal cussegl d’administraziun e da la direcziun) ([AS **2006** 2629](https://fedlex.data.admin.ch/eli/oc/2006/401); [BBl **2004** 4471](https://fedlex.data.admin.ch/eli/fga/2004/731)). Abolì tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), cun effect dapi il 1. da schan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
@@ -9787,6 +9876,18 @@ Als commembers dal cussegl d’administraziun dastgan vegnir attribuidas quotas 
 
 [^art_684-1]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 ([AS **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); BBl **1983** II745).
 
+###### III. En cas da societads surdebitadas senza activitad commerziala e senza activas
+
+###### Art. 684*a*[^art_684a-1]
+
+<sup>1</sup> Sch’ina societad n’ha pli naginas activitads commerzialas e naginas activas utilisablas e sch’ella è surdebitada, è il transferiment d’aczias nunvalaivel.
+
+<sup>2</sup> Sche l’uffizi dal register da commerzi ha, en connex cun in’annunzia, in suspect motivà d’in tal transferiment d’aczias, supplitgescha el la societad d’inoltrar ses ultim quint annual suttascrit ed – en cas che la societad ha in post da revisiun – ses ultim quint annual controllà. Sche la societad na dat betg suatientscha a questa supplica u sch’il quint annual conferma il suspect, refusa l’uffizi dal register da commerzi l’inscripziun dumandada.
+
+<sup>3</sup> L’artitgel 934 resta resalvà.
+
+[^art_684a-1]: Integrà tras la cifra I 1 da la LF dals 18 da mars 2022 davart il cumbat cunter il concurs abusiv, en vigur dapi il 1. da schan. 2025 (AS; [BBl **2019** 5193](https://fedlex.data.admin.ch/eli/fga/2019/1847)).
+
 ##### H. Restricziun da la transferibilitad
 
 ###### I. Restricziun legala
@@ -9938,7 +10039,7 @@ Suenter avair tadlà il pertutgà po la societad stritgar inscripziuns en il reg
 
 <sup>4</sup> Uschè ditg che las aczias al num n’èn betg vegnidas pajadas cumplainamain, stoi vegnir inditgà sin mintga titel l’import ch’è effectivamain vegnì pajà.
 
-###### III. Certificat provisoric
+###### III. Certificats provisorics
 
 ###### Art. 688
 
@@ -10044,8 +10145,8 @@ Suenter avair tadlà il pertutgà po la societad stritgar inscripziuns en il reg
 <sup>3</sup> Sco depositaris valan ils instituts ch’èn suttamess a la Lescha federala dals 8 da november 1934[^art_689e-2] davart las bancas e cassas da spargn sco er ils instituts da finanzas tenor la Lescha federala dals 15 da zercladur 2018[^art_689e-3] davart ils instituts da finanzas.
 
 [^art_689e-1]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 ([AS **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [BBl **1983** II 745](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_689e-2]: [SR **952.0**](https://fedlex.data.admin.ch/eli/cc/51/117_121_129)
-[^art_689e-3]: [SR **954.1**](https://fedlex.data.admin.ch/eli/cc/2018/801)
+[^art_689e-2]: [SR **952.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11561)
+[^art_689e-3]: [SR **954.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11589)
 
 ###### e. Communicaziun
 
@@ -10321,8 +10422,8 @@ Sche las infurmaziuns u l’invista vegnan refusadas u impedidas dal tuttafatg u
 <sup>3</sup> Ils statuts pon reglar ils detagls, en spezial tras il renviament ad in urden da cumpromiss. En mintga cas garanteschan els che las persunas, che pon esser pertutgadas directamain dals effects giuridics da la sentenzia da cumpromiss, vegnian infurmadas davart l’introducziun e la terminaziun da la procedura e possian sa participar a la nominaziun da la dretgira da cumpromiss sco er intervegnir en la procedura.
 
 [^art_697n-1]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_697n-2]: [SR **272**](https://fedlex.data.admin.ch/eli/cc/2010/262)
-[^art_697n-3]: [SR **291**](https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776)
+[^art_697n-2]: [SR **272**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6136)
+[^art_697n-3]: [SR **291**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6186)
 
 #### Terz chapitel: Organisaziun da la societad anonima
 
@@ -10590,7 +10691,7 @@ Il cussegl d’administraziun po prevair che acziunaris possian exequir lur dret
 <sup>3</sup> Ils possessurs d’aczias al num che n’han betg approvà in conclus davart la midada da l’intent da la societad u davart l’introducziun d’aczias cun dretg da votar n’èn betg liads vi da las restricziuns statutaras da la transferibilitad da las aczias, e quai durant 6 mais suenter la publicaziun dal conclus en il Fegl uffizial svizzer da commerzi.
 
 [^art_704-1]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 ([AS **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); BBl **1983** II745).
-[^art_704-2]: [SR **952.0**](https://fedlex.data.admin.ch/eli/cc/51/117_121_129)
+[^art_704-2]: [SR **952.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11561)
 [^art_704-3]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 [^art_704-4]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
@@ -10987,7 +11088,7 @@ La societad è responsabla per il donn ch’ina persuna, ch’è incumbensada cu
 <sup>6</sup> Il cussegl d’administraziun ed il post da revisiun u il revisur admess ageschan cun la prescha duida.
 
 [^art_725b-1]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_725b-2]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_725b-2]: [SR **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 
 ###### 4. Revalitaziun da bains immobigliars e da participaziuns
 
@@ -11052,13 +11153,18 @@ La societad è responsabla per il donn ch’ina persuna, ch’è incumbensada cu
 
 <sup>1</sup> Sche las premissas per ina revisiun ordinaria n’èn betg dadas, sto la societad laschar far in post da revisiun ina controlla limitada da ses quint annual.
 
-<sup>2</sup> Cun il consentiment da tut ils acziunaris poi vegnir renunzià a la revisiun limitada, sche la societad n’ha betg dapli che 10 plazzas a temp cumplain en la media annuala.
+<sup>2</sup> Cun il consentiment da tut ils acziunaris poi vegnir renunzià a la revisiun limitada, sche la societad n’ha betg dapli che 10 plazzas a temp cumplain en la media annuala. La renunzia vala mo per onns da gestiun futurs e sto vegnir annunziada a l’uffizi dal register da commerzi avant il cumenzament da l’onn da gestiun.[^art_727a-1]
+
+<sup>2bis</sup> A l’annunzia da la renunzia en il register da commerzi sto vegnir agiuntà il quint annual da l’ultim onn da gestiun scadì.[^art_727a-2]
 
 <sup>3</sup> Il cussegl d’administraziun po dumandar il consentiment dals acziunaris en scrit. Per la resposta po el fixar in termin d’almain 20 dis e render attent che quai valia sco consentiment, sche la dumonda na vegnia betg respundida.
 
 <sup>4</sup> Sch’ils acziunaris han renunzià ad ina revisiun limitada, vala questa renunzia er per ils onns suandants. Mintga acziunari ha dentant il dretg da pretender in revisiun limitada il pli tard 10 dis avant la radunanza generala. En quest cas sto la radunanza generala eleger il post da revisiun.
 
 <sup>5</sup> Sche necessari adatta il cussegl d’administraziun ils statuts ed annunzia al register da commerzi l’extincziun u l’inscripziun dal post da revisiun.
+
+[^art_727a-1]: Integrà la segunda frasa tras la cifra I 1 da la LF dals 18 da mars 2022 davart il cumbat cunter il concurs abusiv, en vigur dapi il 1. da schan. 2025 ([AS **2023** 628](https://fedlex.data.admin.ch/eli/oc/2023/628); [BBl **2019** 5193](https://fedlex.data.admin.ch/eli/fga/2019/1847)).
+[^art_727a-2]: Integrà tras la cifra I 1 da la LF dals 18 da mars 2022 davart il cumbat cunter il concurs abusiv, en vigur dapi il 1. da schan. 2025 ([AS **2023** 628](https://fedlex.data.admin.ch/eli/oc/2023/628); [BBl **2019** 5193](https://fedlex.data.admin.ch/eli/fga/2019/1847)).
 
 ###### II. Pretensiuns al post da revisiun
 
@@ -11070,7 +11176,7 @@ La societad è responsabla per il donn ch’ina persuna, ch’è incumbensada cu
 
 <sup>2</sup> Las ulteriuras societads che han l’obligaziun da far ina revisiun ordinaria ston designar sco post da revisiun in expert da revisiun admess tenor las prescripziuns da la Lescha federala dals 16 da december 2005 davart la surveglianza da la revisiun. Las controllas che ston – tenor las prescripziuns legalas – vegnir fatgas d’in revisur admess, ston ellas medemamain laschar far d’in expert da revisiun admess.
 
-[^art_727b-1]: [SR **221.302**](https://fedlex.data.admin.ch/eli/cc/2007/533)
+[^art_727b-1]: [SR **221.302**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5919)
 
 ###### 2. En cas d’ina revisiun limitada
 
@@ -11078,7 +11184,7 @@ La societad è responsabla per il donn ch’ina persuna, ch’è incumbensada cu
 
 Las societads che han l’obligaziun da far ina revisiun limitada ston designar sco post da revisiun in revisur admess tenor las prescripziuns da la Lescha federala dals 16 da december 2005[^art_727c-1] davart la surveglianza da la revisiun.
 
-[^art_727c-1]: [SR **221.302**](https://fedlex.data.admin.ch/eli/cc/2007/533)
+[^art_727c-1]: [SR **221.302**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5919)
 
 ###### III. Revisiun ordinaria
 
@@ -11713,7 +11819,7 @@ Ils fundaturs, ils commembers dal cussegl d’administraziun e tut las persunas 
 <sup>4</sup> Las pretensiuns dals crediturs da la societad che han acceptà ch’els vegnian plazzads davos tut ils auters crediturs, na vegnan betg resguardadas per calcular il donn da la societad.[^art_757-3]
 
 [^art_757-1]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 ([AS **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); BBl **1983** II745).
-[^art_757-2]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_757-2]: [SR **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 [^art_757-3]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### III. Effect dal conclus da distgargia
@@ -12136,6 +12242,14 @@ Il conclus da la radunanza dals societaris u dals mainagestiun davart ina midada
 <sup>1</sup> Sche la cessiun da las quotas da basa suttastat a l’approvaziun da la radunanza dals societaris, va ella pir en vigur cun questa approvaziun.
 
 <sup>2</sup> L’approvaziun vala sco concedida, sche la radunanza dals societaris na refusa betg la dumonda dad approvar la cessiun entaifer 6 mais suenter sia entrada.
+
+###### d. En cas da societads surdebitadas senza activitad commerziala e senza activas
+
+###### Art. 787*a*[^art_787a-1]
+
+Per la cessiun da quotas da basa da societads surdebitadas senza activitad commerziala e senza activas utilisablas èn applitgablas correspundentamain las prescripziuns dal dretg d’aczias.
+
+[^art_787a-1]: Integrà tras la cifra I 1 da la LF dals 18 da mars 2022 davart il cumbat cunter il concurs abusiv, en vigur dapi il 1. da schan. 2025 ([AS **2023** 628](https://fedlex.data.admin.ch/eli/oc/2023/628); [BBl **2019** 5193](https://fedlex.data.admin.ch/eli/fga/2019/1847)).
 
 ###### 2. Modas spezialas d’acquisiziun
 
@@ -12944,7 +13058,7 @@ Il conclus da la radunanza generala u da l’administraziun davart ina midada da
 
 <sup>2</sup> Ils contracts d’assicuranza ch’ina associaziun d’assicuranza concessiunada ha fatg cun ses commembers èn suttamess a las disposiziuns da la Lescha federala dals 2 d’avrigl 1908[^art_841-1] davart il contract d’assicuranza en la medema maniera sco ils contracts d’assicuranza ch’ella ha fatg cun terzas persunas.
 
-[^art_841-1]: [SR **221.229.1**](https://fedlex.data.admin.ch/eli/cc/24/719_735_717)
+[^art_841-1]: [SR **221.229.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5912)
 
 #### Terz chapitel: Perdita da la commembranza
 
@@ -13269,8 +13383,8 @@ Disposiziuns dals statuts che restrenschan la responsabladad ad in tschert temp 
 
 <sup>4</sup> La procedura vegn reglada tras in’ordinaziun dal Cussegl federal.[^art_873-2]
 
-[^art_873-1]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
-[^art_873-2]: Versiun tenor la cifra II 10 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, en vigur dapi il 1. d'avust. 2008 ([AS **2008** 3437](https://fedlex.data.admin.ch/eli/oc/2008/447); [BBl **2007** 6121](https://fedlex.data.admin.ch/eli/fga/2007/885)).
+[^art_873-1]: [SR **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
+[^art_873-2]: Versiun tenor la cifra II 10 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, en vigur dapi il 1. d’avust. 2008 ([AS **2008** 3437](https://fedlex.data.admin.ch/eli/oc/2008/447); [BBl **2007** 6121](https://fedlex.data.admin.ch/eli/fga/2007/885)).
 
 ###### f. Midada da las disposiziuns da responsabladad
 
@@ -13654,8 +13768,8 @@ Per la restituziun da prestaziuns èn applitgablas analogamain las prescripziuns
 En cas d’associads che han ina responsabladad persunala u in’obligaziun da far in pajament supplementar sto il post da revisiun controllar, sch’il register d’associads[^art_907-2] vegn manà en moda correcta. Sche l’associaziun n’ha nagin post da revisiun, sto l’administraziun laschar controllar il register d’associads[^art_907-3] tras in revisur admess.
 
 [^art_907-1]: Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 ([AS **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [BBl **2002** 3148](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3969](https://fedlex.data.admin.ch/eli/fga/2004/680)).
-[^art_907-2]: Rectifitgà da la Cumissiun da redacziun da l’AF (art. 58 al. 1 LParl; [SR **171.10**](https://fedlex.data.admin.ch/eli/cc/2003/510)).
-[^art_907-3]: Rectifitgà da la Cumissiun da redacziun da l’AF (art. 58 al. 1 LParl; [SR **171.10**](https://fedlex.data.admin.ch/eli/cc/2003/510)).
+[^art_907-2]: Rectifitgà da la Cumissiun da redacziun da l’AF (art. 58 al. 1 LParl; [SR **171.10**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4991)).
+[^art_907-3]: Rectifitgà da la Cumissiun da redacziun da l’AF (art. 58 al. 1 LParl; [SR **171.10**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4991)).
 
 ##### D. Mancanzas en l’organisaziun
 
@@ -13869,19 +13983,37 @@ Per ils commembers da l’associaziun participanta na dastga la participaziun ad
 
 <sup>2</sup> Uschenavant che la lescha na prevesa nagut auter, communitgeschan las dretgiras e las autoritads administrativas da la Confederaziun e dals chantuns als uffizis dal register da commerzi ils fatgs che ston vegnir inscrits, midads u stizzads en il register da commerzi.
 
+<sup>2bis</sup> L’autoritad da surveglianza suprema da la Confederaziun per il register da commerzi procura, che la banca da datas centrala da las persunas na cuntegnia naginas inscripziuns ch’èn incumpatiblas cun il scumond d’activitad tenor l’artitgel 67 dal Cudesch penal[^art_928a-1], tenor l’artitgel 50 da la Lescha penala militara dals 13 da zercladur 1927[^art_928a-2] u tenor l’artitgel 16*a* alinea 1 dal Dretg penal per giuvenils dals 20 da zercladur 2003[^art_928a-3]. Ella controllescha en spezial, sch’ils scumonds d’activitad annunziads tenor l’artitgel 64*a* da la Lescha dals 17 da zercladur 2016[^art_928a-4] davart il register penal èn cumpatibels cun las funcziuns inscrittas en la banca da datas centrala da las persunas.[^art_928a-5]
+
+<sup>2ter</sup> Sch’ella constatescha ina incumpatibilitad, infurmescha ella l’uffizi chantunal dal register da commerzi cumpetent.[^art_928a-6]
+
+<sup>2quater</sup> L’uffizi chantunal dal register da commerzi supplitgescha l’unitad giuridica da prender las mesiras necessarias.[^art_928a-7]
+
 <sup>3</sup> Per las infurmaziuns e per las communicaziuns na vegnan incassadas naginas taxas.
+
+[^art_928a-1]: [SR **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
+[^art_928a-2]: [SR **321.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6242)
+[^art_928a-3]: [SR **311.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6207)
+[^art_928a-4]: [SR **330**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6257)
+[^art_928a-5]: Integrà tras la cifra I 1 da la LF dals 18 da mars 2022 davart il cumbat cunter il concurs abusiv, en vigur dapi il 1. da schan. 2025 ([AS **2023** 628](https://fedlex.data.admin.ch/eli/oc/2023/628); [BBl **2019** 5193](https://fedlex.data.admin.ch/eli/fga/2019/1847)).
+[^art_928a-6]: Integrà tras la cifra I 1 da la LF dals 18 da mars 2022 davart il cumbat cunter il concurs abusiv, en vigur dapi il 1. da schan. 2025 ([AS **2023** 628](https://fedlex.data.admin.ch/eli/oc/2023/628); [BBl **2019** 5193](https://fedlex.data.admin.ch/eli/fga/2019/1847)).
+[^art_928a-7]: Integrà tras la cifra I 1 da la LF dals 18 da mars 2022 davart il cumbat cunter il concurs abusiv, en vigur dapi il 1. da schan. 2025 ([AS **2023** 628](https://fedlex.data.admin.ch/eli/oc/2023/628); [BBl **2019** 5193](https://fedlex.data.admin.ch/eli/fga/2019/1847)).
 
 #### C. Bancas da datas centralas
 
 ##### Art. 928*b*
 
-<sup>1</sup> L’autoritad da surveglianza suprema da la Confederaziun maina las bancas da datas centralas davart las unitads giuridicas e davart las persunas ch’èn inscrittas en ils registers chantunals. Las bancas da datas centralas servan a colliar las datas sco er a differenziar ed a chattar las unitads giuridicas e las persunas inscrittas.
+<sup>1</sup> L’autoritad da surveglianza suprema da la Confederaziun per il register da commerzi maina las bancas da datas centralas davart las unitads giuridicas e davart las persunas ch’èn inscrittas en ils registers chantunals.[^art_928b-1] Las bancas da datas centralas servan a colliar las datas sco er a differenziar ed a chattar las unitads giuridicas e las persunas inscrittas.
 
-<sup>2</sup> La registraziun da las datas en la banca da datas centrala da las unitads giuridicas è chaussa da l’autoritad da surveglianza suprema da la Confederaziun. Quella renda accessiblas las datas publicas da las unitads giuridicas per consultaziuns singulas gratuitas en l’internet.
+<sup>2</sup> La registraziun da las datas en la banca da datas centrala da las unitads giuridicas è chaussa da l’autoritad da surveglianza suprema da la Confederaziun per il register da commerzi.[^art_928b-2] Quella renda accessiblas las datas publicas da las unitads giuridicas per consultaziuns singulas gratuitas en l’internet.
 
-<sup>3</sup> La registraziun da las datas en la banca da datas centrala da las persunas è chaussa dals uffizis dal register da commerzi.
+<sup>3</sup> La registraziun da las datas en la banca da datas centrala da las persunas è chaussa dals uffizis dal register da commerzi. L’autoritad da surveglianza suprema da la Confederaziun per il register da commerzi procura, che las datas da las persunas natiralas sajan accessiblas gratuitamain en l’internet per consultaziuns singulas.[^art_928b-3]
 
 <sup>4</sup> La Confederaziun è responsabla per la segirezza dals sistems d’infurmaziun e per la legalitad da l’elavuraziun da las datas.
+
+[^art_928b-1]: Versiun tenor la cifra I 1 da la LF dals 18 da mars 2022 davart il cumbat cunter il concurs abusiv, en vigur dapi il 1. da schan. 2025 ([AS **2023** 628](https://fedlex.data.admin.ch/eli/oc/2023/628); [BBl **2019** 5193](https://fedlex.data.admin.ch/eli/fga/2019/1847)).
+[^art_928b-2]: Versiun tenor la cifra I 1 da la LF dals 18 da mars 2022 davart il cumbat cunter il concurs abusiv, en vigur dapi il 1. da schan. 2025 ([AS **2023** 628](https://fedlex.data.admin.ch/eli/oc/2023/628); [BBl **2019** 5193](https://fedlex.data.admin.ch/eli/fga/2019/1847)).
+[^art_928b-3]: Integrà la segunda frasa tras la cifra I 1 da la LF dals 18 da mars 2022 davart il cumbat cunter il concurs abusiv, en vigur dapi il 1. da schan. 2025 ([AS **2023** 628](https://fedlex.data.admin.ch/eli/oc/2023/628); [BBl **2019** 5193](https://fedlex.data.admin.ch/eli/fga/2019/1847)).
 
 #### D. Numer da la AVS[^d_numer_da_la_avs_e_numer_persunal-1] e numer persunal
 
@@ -13913,7 +14045,7 @@ Per ils commembers da l’associaziun participanta na dastga la participaziun ad
 
 Las unitads giuridicas inscrittas en il register da commerzi survegnan in numer d’identificaziun d’interpresas tenor la Lescha federala dals 18 da zercladur 2010[^art_930-1] davart il numer d’identificaziun da las interpresas.
 
-[^art_930-1]: [SR **431.03**](https://fedlex.data.admin.ch/eli/cc/2010/705)
+[^art_930-1]: [SR **431.03**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6953)
 
 ##### III. Inscripziun obligatorica ed inscripziun facultativa
 
@@ -14040,7 +14172,7 @@ Las autoritads dal register da commerzi examineschan, sche las premissas giuridi
 
 <sup>3</sup> En cas da fundaziuns e d’unitads giuridicas ch’èn suttamessas a la surveglianza tenor la Lescha dals 23 da zercladur 2006[^art_939-1] davart las investiziuns collectivas, vegn la chaussa surdada a l’autoritad da surveglianza.
 
-[^art_939-1]: [SR **951.31**](https://fedlex.data.admin.ch/eli/cc/2006/822)
+[^art_939-1]: [SR **951.31**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11533)
 
 #### H. Multas disciplinaras
 
@@ -14073,7 +14205,9 @@ Tgi che vegn supplitgà da l’uffizi dal register da commerzi, sut la smanatsch
 
 <sup>2</sup> Mintga chantun designescha ina dretgira superiura sco instanza da recurs.
 
-<sup>3</sup> Las dretgiras chantunalas annunzian immediatamain lur decisiuns a l’uffizi dal register da commerzi e las communitgeschan a l’autoritad da surveglianza suprema da la Confederaziun.
+<sup>3</sup> Las dretgiras chantunalas annunzian immediatamain lur decisiuns a l’uffizi dal register da commerzi e las communitgeschan a l’autoritad da surveglianza suprema da la Confederaziun per il register da commerzi.[^art_942-1]
+
+[^art_942-1]: Versiun tenor la cifra I 1 da la LF dals 18 da mars 2022 davart il cumbat cunter il concurs abusiv, en vigur dapi il 1. da schan. 2025 ([AS **2023** 628](https://fedlex.data.admin.ch/eli/oc/2023/628); [BBl **2019** 5193](https://fedlex.data.admin.ch/eli/fga/2019/1847)).
 
 #### K. Ordinaziun
 
@@ -14198,7 +14332,7 @@ La firma vertenta po vegnir mantegnida, sch’il num dal possessur da la fatsche
 
 ##### Art. 955
 
-L’administratur dal register da commerzi è obligà d’uffizi d’intimar ils participads d’observar las disposiziuns davart la furmaziun d’ina firma.**<br>**
+L’administratur dal register da commerzi è obligà d’uffizi d’intimar ils participads d’observar las disposiziuns davart la furmaziun d’ina firma.
 
 #### D. Resalva d’autras prescripziuns federalas
 
@@ -14242,7 +14376,7 @@ Tras l’inscripziun d’ina firma na vegn la persuna autorisada betg deliberada
 
 <sup>3</sup> Per las interpresas tenor l’alinea 2 valan ils princips da la contabilitad regulara confurm al senn.
 
-[^art_957-1]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_957-1]: [SR **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 
 ##### B. Contabilitad
 
@@ -14782,7 +14916,7 @@ Il quint da la circulaziun dals daners preschenta mintgamai separadamain la mida
 - 1. per la quala l’alinea 1 è applitgabel; u
 - 2. che sto far in rapport equivalent tenor il dretg ester.
 
-[^art_964a-1]: [SR **221.302**](https://fedlex.data.admin.ch/eli/cc/2007/533)
+[^art_964a-1]: [SR **221.302**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5919)
 
 ##### B. Intent e cuntegn dal rapport
 
@@ -15140,7 +15274,7 @@ Resalvadas restan las prescripziuns spezialas davart las vaglias, sco en spezial
 - 2. il dretg da pegnar dretgs da valur inscrits tenor las disposiziuns davart il dretg da pegn che valan per pretensiuns e per auters dretgs (art. 899–906 CCS).
 
 [^art_973g-1]: Integrà tras la cifra I 1 da la LF dals 25 da sett. 2020 davart l’adattaziun dal dretg federal als svilups da la tecnologia dals registers electronics distribuids, en vigur dapi il 1. da favr. 2021 ([AS **2021** 33](https://fedlex.data.admin.ch/eli/oc/2021/33); [BBl **2020** 233](https://fedlex.data.admin.ch/eli/fga/2020/16)).
-[^art_973g-2]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_973g-2]: [SR **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 
 ###### V. Annullaziun
 
@@ -16231,7 +16365,7 @@ Sche la dretgira è da l’avis che la preschentaziun dal petent concernent l’
 
 <sup>2</sup> Sche l’ultim di d’in termin, entaifer il qual in da quests acts sto vegnir exequì, croda sin ina dumengia u sin in auter firà uffizial[^art_1081-1], vegn il termin prolungà fin al proxim lavurdi. Firads che han lieu en il decurs d’in termin vegnan dumbrads tar la calculaziun dal termin.
 
-[^art_1081-1]: Concernent ils termins legals dal dretg federal e concernent ils termins che vegnan fixads da las autoritads confurm al dretg federal ha la sonda oz il medem status sco in firà renconuschì (art. 1 da la LF dals 21 da zer. 1963 davart il curs dals termins las sondas; [SR **173.110.3**](https://fedlex.data.admin.ch/eli/cc/1963/819_815_843)).
+[^art_1081-1]: Concernent ils termins legals dal dretg federal e concernent ils termins che vegnan fixads da las autoritads confurm al dretg federal ha la sonda oz il medem status sco in firà renconuschì (art. 1 da la LF dals 21 da zer. 1963 davart il curs dals termins las sondas; [SR **173.110.3**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5588)).
 
 ###### b. Calculaziun dals termins
 
@@ -16646,7 +16780,7 @@ Il trassà, che paja in schec ch’è transferibel tras in indossament, è oblig
 
 <sup>2</sup> Il medem vala, sch’il possessur na po betg disponer da sia bunificaziun tar il trassà en consequenza da mesiras ch’èn vegnidas prendidas sin fundament da la Lescha federala dals 8 da november 1934 davart las bancas e cassas da spargn[^art_1126-1].
 
-[^art_1126-1]: [SR **952.0**](https://fedlex.data.admin.ch/eli/cc/51/117_121_129)
+[^art_1126-1]: [SR **952.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11561)
 
 ###### c. Dretgs dal possessur en cas da refusa da la bunificaziun u da la gulivaziun
 
@@ -16727,7 +16861,7 @@ Schecs che n’èn betg emess sin il possessur e ch’èn pajabels en in auter p
 
 Cun la noziun «banchier» en quest chapitel èn manegiadas las firmas che suttastattan a la Lescha dals 8 da november 1934[^art_1135-1] davart las bancas.
 
-[^art_1135-1]: [SR **952.0**](https://fedlex.data.admin.ch/eli/cc/51/117_121_129)
+[^art_1135-1]: [SR **952.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11561)
 
 ###### 2. Disposiziuns concernent ils termins
 
@@ -16741,7 +16875,7 @@ Cun la noziun «banchier» en quest chapitel èn manegiadas las firmas che sutta
 
 Firads che han lieu en il decurs d’in termin vegnan dumbrads tar la calculaziun dal termin.
 
-[^art_1136-1]: Concernent ils termins legals dal dretg federal e concernent ils termins che vegnan fixads da las autoritads confurm al dretg federal ha la sonda oz il medem status sco in firà renconuschì (art. 1 da la LF dals 21 da zer. 1963 davart il curs dals termins las sondas; [SR **173.110.3**](https://fedlex.data.admin.ch/eli/cc/1963/819_815_843)).
+[^art_1136-1]: Concernent ils termins legals dal dretg federal e concernent ils termins che vegnan fixads da las autoritads confurm al dretg federal ha la sonda oz il medem status sco in firà renconuschì (art. 1 da la LF dals 21 da zer. 1963 davart il curs dals termins las sondas; [SR **173.110.3**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5588)).
 
 ###### b. Calculaziun dals termins
 
@@ -16889,7 +17023,7 @@ Assegnaziuns che n’èn betg designadas en il titel sco cambialas, ma ch’èn 
 
 Las disposiziuns da la Lescha federala dals 11 d’avrigl 1889[^art_1150-1] davart scussiun e concurs che concernan la scussiun da cambialas na vegnan betg applitgadas per l’assegnaziun a l’ordra.
 
-[^art_1150-1]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_1150-1]: [SR **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 
 ###### II. Empermischun da pajar a l’ordra
 
@@ -16901,7 +17035,7 @@ Las disposiziuns da la Lescha federala dals 11 d’avrigl 1889[^art_1150-1] dava
 
 <sup>3</sup> Las disposiziuns da la Lescha federala dals 11 d’avrigl 1889[^art_1151-1] davart scussiun e concurs che concernan la scussiun da cambialas na vegnan betg applitgadas per l’empermischun da pajar a l’ordra.
 
-[^art_1151-1]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_1151-1]: [SR **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 
 ##### C. Auters titels indossabels
 
@@ -16919,7 +17053,7 @@ Las disposiziuns da la Lescha federala dals 11 d’avrigl 1889[^art_1150-1] dava
 
 ###### I. En general[^i_en_general-1]
 
-[^i_en_general-1]: Integrà tras la cifra I 1 da la LF dals 25 da sett. 2020 davart l’adattaziun dal dretg federal als svilups da la tecnologia dals registers electronics distribuids, en vigur dapi il 1. da favr. 2021 ([AS **2021** 33](https://fedlex.data.admin.ch/eli/oc/2021/33); [BBl **2020** 233](https://fedlex.data.admin.ch/eli/fga/2020/16)).
+[^i_en_general-1]: Versiun tenor la cifra I 1 da la LF dals 25 da sett. 2020 davart l’adattaziun dal dretg federal als svilups da la tecnologia dals registers electronics distribuids, en vigur dapi il 1. da favr. 2021 ([AS **2021** 33](https://fedlex.data.admin.ch/eli/oc/2021/33); [BBl **2020** 233](https://fedlex.data.admin.ch/eli/fga/2020/16)).
 
 ###### Art. 1153
 
@@ -17087,7 +17221,7 @@ Ils titels da martganzia che vegnan emess d’in possessur d’in magasin u d’
 
 <sup>4</sup> Sch’il debitur fa in diever abusiv dal dretg da prorogaziun, po l’autoritad chantunala superiura da relasch revocar la prorogaziun sin dumonda d’in creditur d’in emprest.
 
-[^art_1166-1]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_1166-1]: [SR **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 
 ###### III. Reuniun
 
@@ -17268,7 +17402,7 @@ Conclus en il senn dals artitgels 1180 e 1181 che violeschan la lescha u las cun
 
 <sup>2</sup> Per ils crediturs d’emprests ch’èn garantids tras pegns – uschenavant che lur dretgs da creditur duain esser suttamess a restricziuns pli rigurusas che quai che muntan ils effects da la procedura da relasch – vegnan applitgadas las disposiziuns davart la cuminanza da crediturs.
 
-[^art_1184-1]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_1184-1]: [SR **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 
 ###### III. Emprests d’interpresas da viafier u da navigaziun
 
@@ -17304,10 +17438,10 @@ Il Cussegl federal è incumbensà da publitgar questa lescha sin basa da las dis
 
 ## Disposiziuns finalas da la midada dals 23 da mars 1962[^disposiziuns_finalas_da_la_midada_dals_2-1]
 
-[^disposiziuns_transitoricas_da_la_lescha_-1]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^disposiziuns_transitoricas_da_la_lescha_-1]: [SR **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 [^disposiziuns_transitoricas_da_la_lescha_-2]: Las modificaziuns pon vegnir consultadas en la [AS **27** 317](https://fedlex.data.admin.ch/eli/oc/27/317_321_377).
 [^disposiziuns_transitoricas_da_la_lescha_-3]: [BS **1** 173; [AS **1962** 789](https://fedlex.data.admin.ch/eli/oc/1962/789_827_848)art. 11 al. 3, [**1978** 712](https://fedlex.data.admin.ch/eli/oc/1978/712_712_712)art. 89 lit. b]
-[^disposiziuns_finalas_da_la_midada_dals_2-1]: Integrà tras la cifra II da la LF dals 23 da mars 1962, en vigur dapi il 1. da schan. 1963 ([AS **1962** 1047](https://fedlex.data.admin.ch/eli/oc/1962/1047_1082_1085); [BBl **1960** I 523](https://fedlex.data.admin.ch/eli/fga/1960/1_523_537_282)).
+[^disposiziuns_finalas_da_la_midada_dals_2-1]: [AS **1962** 1047](https://fedlex.data.admin.ch/eli/oc/1962/1047_1082_1085); [BBl **1960** I 523](https://fedlex.data.admin.ch/eli/fga/1960/1_523_537_282)
 
 ### A. Privilegi da concurs
 
@@ -17343,7 +17477,7 @@ Il Cussegl federal fixescha il termin che questa lescha entra en vigur.
 
 ## Disposiziuns transitoricas da la midada dals 16 da december 2005[^disposiziuns_transitoricas_da_la_midada_-1]
 
-[^disposiziuns_transitoricas_da_la_midada_-1]: Integrà tras la cifra III da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 ([AS **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [BBl **2002** 3148](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3969](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^disposiziuns_transitoricas_da_la_midada_-1]: [AS **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [BBl **2002** 3148](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3969](https://fedlex.data.admin.ch/eli/fga/2004/680)
 
 ### A. Regla generala
 
@@ -17451,7 +17585,7 @@ La disposiziun da questa midada vala a partir da l’emprim onn da gestiun che c
 
 <sup>2</sup> A partir dal mument che las disposiziuns da la midada dals 23 da december 2011 entran en vigur, èn ellas applitgablas per las interpresas existentas.
 
-[^art_1-2]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_1-2]: [SR **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 
 ### B. Contabilitad commerziala e rendaquint
 
@@ -17477,7 +17611,7 @@ La disposiziun da questa midada vala a partir da l’emprim onn da gestiun che c
 
 <sup>2</sup> A partir dal mument che las disposiziuns da la midada dals 12 da december 2014 entran en vigur, èn ellas applitgablas per las societads existentas.
 
-[^art_1-3]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_1-3]: [SR **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 
 ### B. Adattaziun dals statuts e dals reglaments
 
@@ -17507,7 +17641,7 @@ La disposiziun da questa midada vala a partir da l’emprim onn da gestiun che c
 
 <sup>2</sup> A partir dal mument che las disposiziuns da la midada dals 25 da settember 2015 entran en vigur, èn ellas applitgablas per las unitads giuridicas existentas.
 
-[^art_1-4]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_1-4]: [SR **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 
 ### B. Adattaziun da firmas inscrittas
 
@@ -17533,7 +17667,7 @@ Sche la firma d’ina societad collectiva, d’ina societad commanditara u d’i
 
 <sup>2</sup> Per unitads giuridicas existentas vegn applitgà il dretg nov, cur ch’el entra en vigur.
 
-[^art_1-5]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_1-5]: [SR **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 
 ### B. Obligaziun d’inscriver instituts da dretg public
 
@@ -17553,7 +17687,7 @@ Ils instituts da dretg public ch’èn vegnids constituids avant l’entrada en 
 
 <sup>2</sup> A partir dal mument che las disposiziuns da la midada dals 21 da zercladur 2019 entran en vigur, èn ellas applitgablas per las societads existentas.
 
-[^art_1-6]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_1-6]: [SR **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 
 ### B. Annunzia dals cas excepziunals a l’uffizi dal register da commerzi
 
@@ -17634,7 +17768,7 @@ Ils artitgels 4–8 valan per societads che n’han betg quotà titels da partic
 
 <sup>2</sup> Il mument ch’il dretg nov entra en vigur èn sias disposiziuns applitgablas per las societads existentas.
 
-[^art_1-7]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_1-7]: [SR **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 
 ### B. Adattaziun dals statuts e dals reglaments
 
@@ -17774,17 +17908,17 @@ Cun l’entrada en vigur da questa lescha vegnan abolids:
 - 12. ils artitgels 64[^art_6-11] e 72 alinea 2 litera *a* da la Lescha federala dals 13 da mars 1964[^art_6-12] davart la lavur en l’industria, en il mastergn ed en il commerzi.
 
 [^art_6-1]: [BS **8** 281; [AS **1959** 858](https://fedlex.data.admin.ch/eli/oc/1959/858_888_876); [**1964** 965](https://fedlex.data.admin.ch/eli/oc/1964/965_961_981)cifras I–III, **1968** 64; **1977** 2249 cifra I 611; **1978** 1836 agiunta cifra 4; **1982** 196, 1676 agiunta cifra 1, 2184 art. 114; **1990** 1091; **1991** 362 cifra II 412; **1992** 288 agiunta cifra 37, 2350; **1995** 511. [AS **1995** 1328](https://fedlex.data.admin.ch/eli/oc/1995/1328_1328_1328)agiunta cifra 1]
-[^art_6-2]: [SR **821.41**](https://fedlex.data.admin.ch/eli/cc/30/535_539_517)
+[^art_6-2]: [SR **821.41**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9878)
 [^art_6-3]: [BS **8** 229; [AS **1951** 1231](https://fedlex.data.admin.ch/eli/oc/1951/1231_1239_1273)art. 14 al. 2; [**1966** 57](https://fedlex.data.admin.ch/eli/oc/1966/57_57_57)art. 68. [AS **1983** 108](https://fedlex.data.admin.ch/eli/oc/1983/108_108_108)art. 21 cifra 3]
 [^art_6-4]: [BS **2** 776; [AS **1966** 57](https://fedlex.data.admin.ch/eli/oc/1966/57_57_57)art. 69]
 [^art_6-5]: [AS **1949** II 1293]
 [^art_6-6]: [[AS **1953** 1073](https://fedlex.data.admin.ch/eli/oc/1953/1073_1095_1133); [**1954** 1364](https://fedlex.data.admin.ch/eli/oc/1954/1364_1399_1426)art. 1; [**1958** 659](https://fedlex.data.admin.ch/eli/oc/1958/659_688_688); [**1959** 588](https://fedlex.data.admin.ch/eli/oc/1959/588_610_590); [**1960** 1279](https://fedlex.data.admin.ch/eli/oc/1960/1279_1334_1335); [**1962** 203](https://fedlex.data.admin.ch/eli/oc/1962/203_205_207), [1144](https://fedlex.data.admin.ch/eli/oc/1962/1144_1185_1191)art. 14, [1412](https://fedlex.data.admin.ch/eli/oc/1962/1412_1463_1472); [**1967** 722](https://fedlex.data.admin.ch/eli/oc/1967/722_766_760); [**1968** 92](https://fedlex.data.admin.ch/eli/oc/1968/92_92_95); [**1974** 763](https://fedlex.data.admin.ch/eli/oc/1974/763_763_763); [**1975** 1088](https://fedlex.data.admin.ch/eli/oc/1975/1088_1088_1088); [**1977** 2249](https://fedlex.data.admin.ch/eli/oc/1977/2249_2249_2249)cifra I, 921, 942, [931](https://fedlex.data.admin.ch/eli/oc/1977/931_931_931); [**1979** 2058](https://fedlex.data.admin.ch/eli/oc/1979/2058_2060_2060); [**1982** 1676](https://fedlex.data.admin.ch/eli/oc/1982/1676_1676_1676)agiunta cifra 6; [**1988** 640](https://fedlex.data.admin.ch/eli/oc/1988/640_640_640); [**1989** 504](https://fedlex.data.admin.ch/eli/oc/1989/504_504_504)art. 33 lit. c; [**1991** 362](https://fedlex.data.admin.ch/eli/oc/1991/362_362_362)cifra II 51; [857](https://fedlex.data.admin.ch/eli/oc/1991/857_857_857)agiunta cifra 25; [2611](https://fedlex.data.admin.ch/eli/oc/1991/2611_2611_2611); [**1992** 1860](https://fedlex.data.admin.ch/eli/oc/1992/1860_1860_1860)art. 75 cifra 5, [1986](https://fedlex.data.admin.ch/eli/oc/1992/1986_1986_1986)art. 36 al. 1; [**1993** 1410](https://fedlex.data.admin.ch/eli/oc/1993/1410_1410_1410)art. 92 cifra 4, [1571](https://fedlex.data.admin.ch/eli/oc/1993/1571_1571_1571), [2080](https://fedlex.data.admin.ch/eli/oc/1993/2080_2080_2080)agiunta cifra 11; [**1994** 28](https://fedlex.data.admin.ch/eli/oc/1994/28_28_28); [**1995** 1469](https://fedlex.data.admin.ch/eli/oc/1995/1469_1469_1469)art. 59 cifra 3, [1837](https://fedlex.data.admin.ch/eli/oc/1995/1837_1837_1837), [3517](https://fedlex.data.admin.ch/eli/oc/1995/3517_3517_3517)cifra I 2; [**1996** 2588](https://fedlex.data.admin.ch/eli/oc/1996/2588_2588_2588)agiunta cifra 2, [2783](https://fedlex.data.admin.ch/eli/oc/1996/2783_2783_2783); [**1997** 1187](https://fedlex.data.admin.ch/eli/oc/1997/1187_1187_1187), [1190](https://fedlex.data.admin.ch/eli/oc/1997/1190_1190_1190); [**1998** 1822](https://fedlex.data.admin.ch/eli/oc/1998/1822_1822_1822). [AS **1998** 3033](https://fedlex.data.admin.ch/eli/oc/1998/3033_3033_3033)agiunta lit. c]
-[^art_6-7]: [SR **834.1**](https://fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050). Ussa: LF davart l’urden da cumpensaziun dal gudogn per persunas che prestan servetsch ed en cas d’ina maternitad (L davart l’urden da cumpensaziun dal gudogn, LCG).
-[^art_6-8]: [SR **221.215.311**](https://fedlex.data.admin.ch/eli/cc/1956/1543_1645_1658)
+[^art_6-7]: [SR **834.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/10262). Ussa: LF davart l’urden da cumpensaziun dal gudogn per persunas che prestan servetsch ed en cas d’ina maternitad (L davart l’urden da cumpensaziun dal gudogn, LCG).
+[^art_6-8]: [SR **221.215.311**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5888)
 [^art_6-9]: [[AS **1962** 1089](https://fedlex.data.admin.ch/eli/oc/1962/1089_1127_1131); [**1964** 487](https://fedlex.data.admin.ch/eli/oc/1964/487_483_485)art. 22 al. 2 lit. b;[**1968** 1025](https://fedlex.data.admin.ch/eli/oc/1968/1025_1065_981)art. 35; [**1969** 310](https://fedlex.data.admin.ch/eli/oc/1969/310_318_319)cifra III; **1971** 751; [**1978** 50](https://fedlex.data.admin.ch/eli/oc/1978/50_50_50), [570](https://fedlex.data.admin.ch/eli/oc/1978/570_570_); [**1985** 1649](https://fedlex.data.admin.ch/eli/oc/1985/1649_1649_1649); [**1990** 1882](https://fedlex.data.admin.ch/eli/oc/1990/1882_1882_1882)agiunta cifra 7; [**1992** 288](https://fedlex.data.admin.ch/eli/oc/1992/288_288_288)agiunta cifra 22; **1993** 2043 agiunta cifra 3; [**1994** 2626](https://fedlex.data.admin.ch/eli/oc/1994/2626_2626_2626)art. 71]
 [^art_6-10]: [[AS **1965** 321](https://fedlex.data.admin.ch/eli/oc/1965/321_325_321), [428](https://fedlex.data.admin.ch/eli/oc/1965/428__); [**1968** 86](https://fedlex.data.admin.ch/eli/oc/1968/86_87_89); [**1972** 1681](https://fedlex.data.admin.ch/eli/oc/1972/1681_1709_1885); [**1975** 1078](https://fedlex.data.admin.ch/eli/oc/1975/1078_1078_1078)cifra III; [**1977** 2249](https://fedlex.data.admin.ch/eli/oc/1977/2249_2249_2249)cifra I 331. [AS **1979** 1687](https://fedlex.data.admin.ch/eli/oc/1979/1687_1687_1687)art. 75]
 [^art_6-11]: Quest artitgel è ussa abolì.
-[^art_6-12]: [SR **822.11**](https://fedlex.data.admin.ch/eli/cc/1966/57_57_57)
+[^art_6-12]: [SR **822.11**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9884)
 
 ### Adattaziun da relaziuns giuridicas ch’èn naschidas sut il dretg vegl
 
@@ -17852,7 +17986,7 @@ Il Cussegl federal fixescha il termin che questa lescha entra en vigur.
 
 ## Disposiziuns finalas e transitoricas dal ventgaquatteravel fin al trentatraisavel titel[^disposiziuns_finalas_e_transitoricas_dal-2]
 
-[^disposiziuns_transitoricas_dal_ventgavel-2]: [SR **631.0**](https://fedlex.data.admin.ch/eli/cc/2007/249)
+[^disposiziuns_transitoricas_dal_ventgavel-2]: [SR **631.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/7812)
 [^disposiziuns_transitoricas_dal_ventgavel-3]: Versiun tenor la cifra 2 da l’agiunta da la L da dazi dals 18 da mars 2005, en vigur dapi il 1. da matg 2007 ([AS **2007** 1411](https://fedlex.data.admin.ch/eli/oc/2007/249); [BBl **2004** 567](https://fedlex.data.admin.ch/eli/fga/2004/129)).
 [^disposiziuns_finalas_e_transitoricas_dal-2]: Integrà tras la LF dals 18 da dec. 1936 ([AS **53** 185](https://fedlex.data.admin.ch/eli/oc/53/185_185_189); [BBl **1928** I 205](https://fedlex.data.admin.ch/eli/fga/1928/1_205_233_253), **1932** I217).
 
@@ -17862,7 +17996,7 @@ Il Cussegl federal fixescha il termin che questa lescha entra en vigur.
 
 Las prescripziuns dal titel final dal Cudesch civil svizzer[^art_1-10] vegnan er applitgadas per questa lescha.
 
-[^art_1-10]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_1-10]: [SR **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 
 ### B. Adattaziun da veglias societads al dretg nov
 
@@ -17991,7 +18125,7 @@ Las disposiziuns da l’Ordinaziun dals 20 da favrer 1918[^art_13-2] davart la c
 
 Las prescripziuns da la Lescha federala dals 8 da november 1934[^art_16-1] davart las bancas e cassas da spargn restan resalvadas.
 
-[^art_16-1]: [SR **952.0**](https://fedlex.data.admin.ch/eli/cc/51/117_121_129)
+[^art_16-1]: [SR **952.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11561)
 
 #### II. Midadas da singulas prescripziuns
 
@@ -18031,7 +18165,7 @@ Cun l’entrada en vigur da questa lescha vegnan abolidas las disposiziuns dal d
 
 Il titel final dal Cudesch civil svizzer[^art_1-11] vala per questa lescha.
 
-[^art_1-11]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_1-11]: [SR **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 
 ### B. Adattaziuns al dretg nov
 
