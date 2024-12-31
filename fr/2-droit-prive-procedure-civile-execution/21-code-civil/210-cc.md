@@ -3,8 +3,8 @@ sr: "210"
 title: "Code civil suisse du 10 décembre 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20240101/fr"
-version_date: "2024-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20250101/fr"
+version_date: "2025-01-01"
 type: "Loi fédérale"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -13,7 +13,7 @@ source_format: "xml"
 
 # Code civil suisse
 
-du 10 décembre 1907 (État le 1<sup>er</sup> janvier 2024)
+du 10 décembre 1907 (État le 1<sup>er</sup> janvier 2025)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -21,7 +21,7 @@ vu l’art. 64 de la constitution[^preamble-1],[^preamble-2] <br>vu le message d
 
 décrète:
 
-[^preamble-1]: [RS **1** 3]. À la disp. mentionnée correspond actuellement l’art. 122 de la Cst. du 18 avr. 1999 ([RS **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)).
+[^preamble-1]: [[RS **1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4713)3]. À la disp. mentionnée correspond actuellement l’art. 122 de la Cst. du 18 avr. 1999 ([RS **101**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4715)).
 [^preamble-2]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 24 mars 2000 sur les fors, en vigueur depuis le 1<sup>er</sup> janv. 2001 ([RO **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); FF **1999** 2591).
 [^preamble-3]: [FF **1904** IV 1](https://fedlex.data.admin.ch/eli/fga/1904/4_1_1_), [**1907** VI 402](https://fedlex.data.admin.ch/eli/fga/1907/6__402_)
 
@@ -448,7 +448,7 @@ Le domicile des majeurs sous curatelle de portée générale est au siège de l�
 
 <sup>2</sup> …[^art_28l-2]
 
-<sup>3</sup> et <sup>4</sup> …[^art_28l-3]
+<sup>3 et <sup>4</sup></sup> …[^art_28l-3]
 
 [^art_28l-1]: Introduit par le ch. I de la LF du 16 déc. 1983, en vigueur depuis le 1<sup>er</sup> juil. 1985 ([RO **1984** 778](https://fedlex.data.admin.ch/eli/oc/1984/778_778_778); [FF **1982** II 661](https://fedlex.data.admin.ch/eli/fga/1982/2_636_661_628)).
 [^art_28l-2]: Abrogé par l’annexe ch. 2 de la LF du 24 mars 2000 sur les fors, avec effet au 1<sup>er</sup> janv. 2001 ([RO **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); FF **1999** 2591).
@@ -666,22 +666,26 @@ Les autorités de l’état civil rectifient d’office les inexactitudes résul
 - 7.[^art_43a-13] le service fédéral compétent pour la tenue du registre central des assurés prévu à l’art. 71, al. 4, let. a, de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^art_43a-14];
 - 8.[^art_43a-15] les services fédéraux compétents pour la tenue du registre des Suisses de l’étranger prévu à l’art. 4, al. 1, de la loi fédérale du 24 mars 2000 sur le traitement des données personnelles au Département fédéral des affaires étrangères[^art_43a-16].
 
+<sup>5</sup> Le service fédéral compétent pour la tenue du système d’information prévu à l’art. 21*a* de la loi fédérale du 25 septembre 1952 sur les allocations pour perte de gain[^art_43a-17] peut accéder en ligne aux données nécessaires à l’établissement de l’existence des liens de filiation.[^art_43a-18]
+
 [^art_43a-1]: Introduit par le ch. I de la LF du 5 oct. 2001 (Tenue informatisée des registres de l’état civil), en vigueur depuis le 1<sup>er</sup> juil. 2004 ([RO **2004** 2911](https://fedlex.data.admin.ch/eli/oc/2004/361); [FF **2001** 1537](https://fedlex.data.admin.ch/eli/fga/2001/407)).
 [^art_43a-2]: Introduit par le ch. I 3 de la LF du 15 juin 2012 concernant les mesures de lutte contre les mariages forcés, en vigueur depuis le 1<sup>er</sup> juil. 2013 ([RO **2013** 1035](https://fedlex.data.admin.ch/eli/oc/2013/226); [FF **2011** 2045](https://fedlex.data.admin.ch/eli/fga/2011/292)).
-[^art_43a-3]: [RS **143.1**](https://fedlex.data.admin.ch/eli/cc/2002/441)
+[^art_43a-3]: [RS **143.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4903)
 [^art_43a-4]: Nouvelle teneur selon l’annexe 1 ch. 4 de la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 ([RO **2008** 4989](https://fedlex.data.admin.ch/eli/oc/2008/698); [FF **2006** 4819](https://fedlex.data.admin.ch/eli/fga/2006/611)).
-[^art_43a-5]: [RS **361**](https://fedlex.data.admin.ch/eli/cc/2008/698)
+[^art_43a-5]: [RS **361**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6307)
 [^art_43a-6]: Nouvelle teneur selon l’annexe 1 ch. 2 de la L du 17 juin 2016 sur le casier judiciaire, en vigueur depuis le 23 janv. 2023 ([RO **2022** 600](https://fedlex.data.admin.ch/eli/oc/2022/600); [FF **2014** 5525](https://fedlex.data.admin.ch/eli/fga/2014/1229)).
-[^art_43a-7]: [RS **330**](https://fedlex.data.admin.ch/eli/cc/2022/600)
+[^art_43a-7]: [RS **330**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6257)
 [^art_43a-8]: Office fédéral de la police
 [^art_43a-9]: Introduit par l’annexe ch. II 4 de la LF du 25 sept. 2015 sur le renseignement, en vigueur depuis le 1<sup>er</sup> sept. 2017 ([RO **2017** 4095](https://fedlex.data.admin.ch/eli/oc/2017/494); [FF **2014** 2029](https://fedlex.data.admin.ch/eli/fga/2014/407)).
-[^art_43a-10]: [RS **121**](https://fedlex.data.admin.ch/eli/cc/2017/494)
+[^art_43a-10]: [RS **121**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4758)
 [^art_43a-11]: Introduit par le ch. I 1 de la LF du 15 déc. 2017 (Enregistrement de l’état civil et registre foncier), en vigueur depuis le 1<sup>er</sup> janv. 2019 ([RO **2018** 4017](https://fedlex.data.admin.ch/eli/oc/2018/649); [FF **2014** 3395](https://fedlex.data.admin.ch/eli/fga/2014/785)).
-[^art_43a-12]: [RS **431.02**](https://fedlex.data.admin.ch/eli/cc/2006/619)
+[^art_43a-12]: [RS **431.02**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6950)
 [^art_43a-13]: Introduit par le ch. I 1 de la LF du 15 déc. 2017 (Enregistrement de l’état civil et registre foncier), en vigueur depuis le 1<sup>er</sup> janv. 2019 ([RO **2018** 4017](https://fedlex.data.admin.ch/eli/oc/2018/649); [FF **2014** 3395](https://fedlex.data.admin.ch/eli/fga/2014/785)).
-[^art_43a-14]: [RS **831.10**](https://fedlex.data.admin.ch/eli/cc/63/837_843_843)
+[^art_43a-14]: [RS **831.10**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/10002)
 [^art_43a-15]: Introduit par le ch. I 1 de la LF du 15 déc. 2017 (Enregistrement de l’état civil et registre foncier), en vigueur depuis le 1<sup>er</sup> janv. 2019 ([RO **2018** 4017](https://fedlex.data.admin.ch/eli/oc/2018/649); [FF **2014** 3395](https://fedlex.data.admin.ch/eli/fga/2014/785)).
-[^art_43a-16]: [RS **235.2**](https://fedlex.data.admin.ch/eli/cc/2021/650)
+[^art_43a-16]: [RS **235.2**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6021)
+[^art_43a-17]: [RS **834.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/10262)
+[^art_43a-18]: Introduit par l’annexe ch. 1 de la LF du 14 juin 2024 (Numérisation dans le régime des APG), en vigueur depuis le 1<sup>er</sup> janv. 2025 ([RO **2024** 681](https://fedlex.data.admin.ch/eli/oc/2024/681); [FF **2023** 2245](https://fedlex.data.admin.ch/eli/fga/2023/2245)).
 
 ##### B. Organisation
 
@@ -755,7 +759,7 @@ Les autorités de l’état civil rectifient d’office les inexactitudes résul
 
 <sup>3</sup> La loi du 14 mars 1958 sur la responsabilité[^art_46-1] s’applique aux personnes engagées par la Confédération.
 
-[^art_46-1]: [RS **170.32**](https://fedlex.data.admin.ch/eli/cc/1958/1413_1483_1489)
+[^art_46-1]: [RS **170.32**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4971)
 
 ###### III. Mesures disciplinaires
 
@@ -793,7 +797,7 @@ Les autorités de l’état civil rectifient d’office les inexactitudes résul
 - 3. les communications et l’établissement d’extraits des registres.[^art_48-5]
 
 [^art_48-1]: Nouvelle expression selon l’annexe ch. 2 de la LF du 18 déc. 2020 (Utilisation systématique du numéro AVS par les autorités), en vigueur depuis le 1<sup>er</sup> janv. 2022 ([RO **2021** 758](https://fedlex.data.admin.ch/eli/oc/2021/758); [FF **2019** 6955](https://fedlex.data.admin.ch/eli/fga/2019/2681)). Il n’a été tenu compte de cette mod. que dans les disp. mentionnées au RO.
-[^art_48-2]: [RS **831.10**](https://fedlex.data.admin.ch/eli/cc/63/837_843_843)
+[^art_48-2]: [RS **831.10**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/10002)
 [^art_48-3]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 23 juin 2006 sur l’harmonisation de registres, en vigueur depuis le 1<sup>er</sup> janv. 2008 ([RO **2006** 4165](https://fedlex.data.admin.ch/eli/oc/2006/619); [FF **2006** 439](https://fedlex.data.admin.ch/eli/fga/2006/49)).
 [^art_48-4]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1<sup>er</sup> janv. 2017 ([RO **2016** 689](https://fedlex.data.admin.ch/eli/oc/2016/132);[FF **2013** 3265](https://fedlex.data.admin.ch/eli/fga/2013/823)).
 [^art_48-5]: Introduit par le ch. I de la LF du 5 oct. 2001 (Tenue informatisée des registres de l’état civil), en vigueur depuis le 1<sup>er</sup> juil. 2004 ([RO **2004** 2911](https://fedlex.data.admin.ch/eli/oc/2004/361); [FF **2001** 1537](https://fedlex.data.admin.ch/eli/fga/2001/407)).
@@ -1025,7 +1029,7 @@ Tout sociétaire est de par la loi privé de son droit de vote dans les décisio
 La direction tient les livres de l’association. Les dispositions du code des obligations[^art_69a-2] relatives à la comptabilité commerciale et à la présentation des comptes sont applicables par analogie.
 
 [^art_69a-1]: Introduit par l’annexe ch. 1 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce; [RO **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2949](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3745](https://fedlex.data.admin.ch/eli/fga/2004/680)). Nouvelle teneur selon l’annexe ch. 1 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [FF **2008** 1407](https://fedlex.data.admin.ch/eli/fga/2008/416)).
-[^art_69a-2]: [RS **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
+[^art_69a-2]: [RS **220**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5818)
 
 ###### III. Organe de révision
 
@@ -1044,7 +1048,7 @@ La direction tient les livres de l’association. Les dispositions du code des o
 <sup>4</sup> Dans les autres cas, les statuts et l’assemblée générale peuvent organiser le contrôle librement.
 
 [^art_69b-1]: Introduit par l’annexe ch. 1 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1<sup>er</sup> janv. 2008 ([RO **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2949](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3745](https://fedlex.data.admin.ch/eli/fga/2004/680)).
-[^art_69b-2]: [RS **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
+[^art_69b-2]: [RS **220**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5818)
 
 ###### IV. Carences dans l’organisation de l’association
 
@@ -1201,7 +1205,7 @@ L’acte de fondation indique les organes de celle-ci et son mode d’administra
 L’organe suprême de la fondation tient les livres de la fondation. Les dispositions du code des obligations[^art_83a-2] relatives à la comptabilité commerciale et à la présentation des comptes sont applicables par analogie.
 
 [^art_83a-1]: Introduit par le ch. I de la LF du 8 oct. 2004 (Droit des fondations; [RO **2005** 4545](https://fedlex.data.admin.ch/eli/oc/2005/591); [FF **2003** 7425](https://fedlex.data.admin.ch/eli/fga/2003/1402)[7463](https://fedlex.data.admin.ch/eli/fga/2003/1404)). Nouvelle teneur selon l’annexe ch. 1 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [FF **2008** 1407](https://fedlex.data.admin.ch/eli/fga/2008/416)).
-[^art_83a-2]: [RS **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
+[^art_83a-2]: [RS **220**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5818)
 
 ###### III. Organe de révision
 
@@ -1218,7 +1222,7 @@ L’organe suprême de la fondation tient les livres de la fondation. Les dispos
 <sup>4</sup> Lorsque la fondation est tenue à un contrôle restreint, l’autorité de surveillance peut exiger un contrôle ordinaire, si cela est nécessaire pour révéler l’état du patrimoine et les résultats de la fondation.
 
 [^art_83b-1]: Introduit par le ch. I de la LF du 8 oct. 2004 (Droit des fondations; [RO **2005** 4545](https://fedlex.data.admin.ch/eli/oc/2005/591); [FF **2003** 7425](https://fedlex.data.admin.ch/eli/fga/2003/1402)[7463](https://fedlex.data.admin.ch/eli/fga/2003/1404)). Nouvelle teneur selon l’annexe ch. 1 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1<sup>er</sup> janv. 2008 ([RO **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2949](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3745](https://fedlex.data.admin.ch/eli/fga/2004/680)).
-[^art_83b-2]: [RS **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
+[^art_83b-2]: [RS **220**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5818)
 
 ###### 2. Rapports avec l’autorité de surveillance
 
@@ -1282,7 +1286,7 @@ L’organe de révision transmet à l’autorité de surveillance une copie du r
 L’organe suprême de la fondation communique tous les ans à l’autorité de surveillance séparément le montant global des indemnités au sens de l’art. 734*a*, al. 2, du code des obligations[^art_84b-2] qui lui ont été versées directement ou indirectement ainsi qu’à l’éventuelle direction.<br>
 
 [^art_84b-1]: Introduit par le ch. I de la LF du 8 oct. 2004 (Droit des fondations; [RO **2005** 4545](https://fedlex.data.admin.ch/eli/oc/2005/591); [FF **2003** 7425](https://fedlex.data.admin.ch/eli/fga/2003/1402)[7463](https://fedlex.data.admin.ch/eli/fga/2003/1404)). Nouvelle teneur selon l’annexe ch. 1 de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1<sup>er</sup> janv. 2023 ([RO **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 353](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_84b-2]: [RS **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
+[^art_84b-2]: [RS **220**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5818)
 
 ##### D. Modification
 
@@ -1326,7 +1330,7 @@ L’autorité fédérale ou cantonale compétente peut, sur la proposition de l�
 
 [^art_86a-1]: Introduit par le ch. I de la LF du 8 oct. 2004 (Droit des fondations), en vigueur depuis le 1<sup>er</sup> janv. 2006 ([RO **2005** 4545](https://fedlex.data.admin.ch/eli/oc/2005/591); [FF **2003** 7425](https://fedlex.data.admin.ch/eli/fga/2003/1402)[7463](https://fedlex.data.admin.ch/eli/fga/2003/1404)).
 [^art_86a-2]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021 (Renforcer l’attractivité de la Suisse pour les fondations), en vigueur depuis le 1<sup>er</sup> janv. 2024 ([RO **2022** 452](https://fedlex.data.admin.ch/eli/oc/2022/452), [FF **2021** 485](https://fedlex.data.admin.ch/eli/fga/2021/485), [1169](https://fedlex.data.admin.ch/eli/fga/2021/1169)).
-[^art_86a-3]: [RS **642.11**](https://fedlex.data.admin.ch/eli/cc/1991/1184_1184_1184)
+[^art_86a-3]: [RS **642.11**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/8175)
 [^art_86a-4]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021 (Renforcer l’attractivité de la Suisse pour les fondations), en vigueur depuis le 1<sup>er</sup> janv. 2024 ([RO **2022** 452](https://fedlex.data.admin.ch/eli/oc/2022/452), [FF **2021** 485](https://fedlex.data.admin.ch/eli/fga/2021/485), [1169](https://fedlex.data.admin.ch/eli/fga/2021/1169)).
 [^art_86a-5]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021 (Renforcer l’attractivité de la Suisse pour les fondations), en vigueur depuis le 1<sup>er</sup> janv. 2024 ([RO **2022** 452](https://fedlex.data.admin.ch/eli/oc/2022/452), [FF **2021** 485](https://fedlex.data.admin.ch/eli/fga/2021/485), [1169](https://fedlex.data.admin.ch/eli/fga/2021/1169)).
 [^art_86a-6]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021 (Renforcer l’attractivité de la Suisse pour les fondations), en vigueur depuis le 1<sup>er</sup> janv. 2024 ([RO **2022** 452](https://fedlex.data.admin.ch/eli/oc/2022/452), [FF **2021** 485](https://fedlex.data.admin.ch/eli/fga/2021/485), [1169](https://fedlex.data.admin.ch/eli/fga/2021/1169)).
@@ -1449,15 +1453,19 @@ L’autorité fédérale ou cantonale compétente ou l’autorité de surveillan
 
 - 1. elles administrent leur fortune de manière à garantir la sécurité des placements, un rendement raisonnable et à disposer des liquidités nécessaires à l’exécution de leurs tâches;
 - 2. l’autorité de surveillance décide, sur demande du conseil de fondation, de la liquidation partielle des fonds patronaux de prévoyance à prestations discrétionnaires;
-- 3. elles tiennent compte, par analogie, des principes de l’égalité de traitement et de l’adéquation.[^art_89a-29]
+- 3. elles tiennent compte, par analogie, des principes de l’égalité de traitement et de l’adéquation;
+  elles peuvent:
+  - – contribuer au financement d’autres institutions de prévoyance en faveur du personnel,
+  - – allouer des prestations dans des situations de détresse, de maladie, d’accident, d’invalidité ou de chômage, ou pour des mesures de formation et de formation continue, de conciliation de la vie familiale et de la vie professionnelle ainsi que de promotion de la santé et de prévention; dans ces cas, les art. 80, 81, al. 1, et 83 LPP sont également applicables.[^art_89a-30]
+- 4.[^art_89a-29]
 
 [^art_89a-1]: Introduit par le ch. II de la LF du 21 mars 1958, en vigueur depuis le 1<sup>er</sup> juil. 1958 ([RO **1958** 389](https://fedlex.data.admin.ch/eli/oc/1958/379_389_393); [FF **1956** II 845](https://fedlex.data.admin.ch/eli/fga/1956/2_825_845_)). Jusqu’à l’entrée en vigueur de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation) le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114)): art. 89<sup>bis</sup>.
-[^art_89a-2]: [RS **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
+[^art_89a-2]: [RS **220**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5818)
 [^art_89a-3]: Nouvelle teneur selon le ch. II art. 2 ch. 1 de la LF du 25 juin 1971, en vigueur depuis le 1<sup>er</sup> janv. 1972 ([RO **1971** 1461](https://fedlex.data.admin.ch/eli/oc/1971/1465_1461_1461); [FF **1967** II 249](https://fedlex.data.admin.ch/eli/fga/1967/2_241_249_177)).
 [^art_89a-4]: Nouvelle teneur selon le ch. II art. 2 ch. 1 de la LF du 25 juin 1971, en vigueur depuis le 1<sup>er</sup> janv. 1972 ([RO **1971** 1461](https://fedlex.data.admin.ch/eli/oc/1971/1465_1461_1461); [FF **1967** II 249](https://fedlex.data.admin.ch/eli/fga/1967/2_241_249_177)).
 [^art_89a-5]: Abrogé par le ch. III de la LF du 21 juin 1996, avec effet au 1<sup>er</sup> janv. 1997 ([RO **1996** 3067](https://fedlex.data.admin.ch/eli/oc/1996/3067_3067_3067); [FF **1996** I 516](https://fedlex.data.admin.ch/eli/fga/1996/1_564_516_493)533).
-[^art_89a-6]: [RS **831.42**](https://fedlex.data.admin.ch/eli/cc/1994/2386_2386_2386)
-[^art_89a-7]: [RS **831.40**](https://fedlex.data.admin.ch/eli/cc/1983/797_797_797)
+[^art_89a-6]: [RS **831.42**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/10100)
+[^art_89a-7]: [RS **831.40**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/10094)
 [^art_89a-8]: Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015 (Fondations de prévoyance en faveur du personnel), en vigueur depuis le 1<sup>er</sup> avr. 2016 ([RO **2016** 935](https://fedlex.data.admin.ch/eli/oc/2016/163); [FF **2014** 5929](https://fedlex.data.admin.ch/eli/fga/2014/1295)[6399](https://fedlex.data.admin.ch/eli/fga/2014/1500)).
 [^art_89a-9]: Nouvelle teneur selon le ch. II 1 de la LF du 11 déc. 2009 (Mesures destinées à faciliter la participation des travailleurs âgés au marché du travail), en vigueur depuis le 1<sup>er</sup> janv. 2011 ([RO **2010** 4427](https://fedlex.data.admin.ch/eli/oc/2010/622); [FF **2007** 5381](https://fedlex.data.admin.ch/eli/fga/2007/788)).
 [^art_89a-10]: Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015 (Fondations de prévoyance en faveur du personnel), en vigueur depuis le 1<sup>er</sup> avr. 2016 ([RO **2016** 935](https://fedlex.data.admin.ch/eli/oc/2016/163); [FF **2014** 5929](https://fedlex.data.admin.ch/eli/fga/2014/1295)[6399](https://fedlex.data.admin.ch/eli/fga/2014/1500)).
@@ -1479,11 +1487,12 @@ L’autorité fédérale ou cantonale compétente ou l’autorité de surveillan
 [^art_89a-26]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1<sup>er</sup> janv. 2023 ([RO **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 353](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 [^art_89a-27]: Introduit par le 1 de la LF du 25 juin 1982 sur la prévoyance professionnelle, vieillesse, survivants et invalidité ([RO **1983** 797](https://fedlex.data.admin.ch/eli/oc/1983/797_797_797); [FF **1976** I 117](https://fedlex.data.admin.ch/eli/fga/1976/1_149_117_113)). Nouvelle teneur selon l’annexe ch. 1 de la LF du 3 oct. 2003 (1<sup>re</sup> révision LPP), ch. 6, 7, 10 à 12, 14 ( à l’exception de l’art. 66 al. 4), 15, 17 à 20 et 23 en vigueur depuis le 1<sup>er</sup> avr. 2004, ch. 3 à 5, 8 et 9 13 14 (art. 66 al. 4), 16 en vigueur depuis le 1<sup>er</sup> janv. 2005, ch. 1, 21 et 22 en vigueur depuis le 1<sup>er</sup> janv. 2006 ([RO **2004** 1677](https://fedlex.data.admin.ch/eli/oc/2004/207); [FF **2000** 2495](https://fedlex.data.admin.ch/eli/fga/2000/555)).
 [^art_89a-28]: Introduit par le ch. I de la LF du 25 sept. 2015 (Fondations de prévoyance en faveur du personnel), en vigueur depuis le 1<sup>er</sup> avr. 2016 ([RO **2016** 935](https://fedlex.data.admin.ch/eli/oc/2016/163); [FF **2014** 5929](https://fedlex.data.admin.ch/eli/fga/2014/1295)[6399](https://fedlex.data.admin.ch/eli/fga/2014/1500)).
-[^art_89a-29]: Introduit par le ch. I de la LF du 25 sept. 2015 (Fondations de prévoyance en faveur du personnel), en vigueur depuis le 1<sup>er</sup> avr. 2016 ([RO **2016** 935](https://fedlex.data.admin.ch/eli/oc/2016/163); [FF **2014** 5929](https://fedlex.data.admin.ch/eli/fga/2014/1295)[6399](https://fedlex.data.admin.ch/eli/fga/2014/1500)).
+[^art_89a-29]: Introduit par le ch. I de la LF du 14 juin 2024 (Prestations des fondations patronales de bienfaisance), en vigueur depuis le 1<sup>er</sup> janv. 2025 ([RO **2024** 676](https://fedlex.data.admin.ch/eli/oc/2024/676); [FF **2023** 2077](https://fedlex.data.admin.ch/eli/fga/2023/2077), [2481](https://fedlex.data.admin.ch/eli/fga/2023/2481)).
+[^art_89a-30]: Introduit par le ch. I de la LF du 25 sept. 2015 (Fondations de prévoyance en faveur du personnel), en vigueur depuis le 1<sup>er</sup> avr. 2016 ([RO **2016** 935](https://fedlex.data.admin.ch/eli/oc/2016/163); [FF **2014** 5929](https://fedlex.data.admin.ch/eli/fga/2014/1295)[6399](https://fedlex.data.admin.ch/eli/fga/2014/1500)).
 
 ### Titre deuxième<sup>bis</sup>:[^titre_deuxièmebis_des_fonds_recueillis-1] Des fonds recueillis
 
-[^titre_deuxièmebis_des_fonds_recueillis-1]: Introduit par le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)). Rectifié par la CdR de l’Ass. féd. (art. 58, al. 1, LParl; [RS **171.10**](https://fedlex.data.admin.ch/eli/cc/2003/510)).
+[^titre_deuxièmebis_des_fonds_recueillis-1]: Introduit par le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)). Rectifié par la CdR de l’Ass. féd. (art. 58, al. 1, LParl; [RS **171.10**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4991)).
 
 #### A. Défaut d’administration
 
@@ -1519,11 +1528,11 @@ L’autorité fédérale ou cantonale compétente ou l’autorité de surveillan
 
 <sup>1</sup> Les fiançailles se forment par la promesse de mariage.
 
-<sup>2</sup> Elles n’obligent le fiancé mineur que si son représentant légal y a consenti.[^art_90-1]
+<sup>2</sup> …[^art_90-1]
 
 <sup>3</sup> La loi n’accorde pas d’action pour contraindre au mariage le fiancé qui s’y refuse.
 
-[^art_90-1]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)).
+[^art_90-1]: Abrogé par le ch. I de la LF du 14 juin 2024 (Mesures de lutte contre les mariages avec un mineur), avec effet au 1<sup>er</sup> janv. 2025 ([RO **2024** 590](https://fedlex.data.admin.ch/eli/oc/2024/590); [FF **2023** 2127](https://fedlex.data.admin.ch/eli/fga/2023/2127)).
 
 ###### B. Rupture des fiançailles
 
@@ -1681,11 +1690,13 @@ Le Conseil fédéral et les cantons, dans le cadre de leur compétence, édicten
 
 ###### Art. 104
 
-Le mariage célébré par un officier de l’état civil ne peut être annulé qu’à raison de l’un des motifs prévus dans le présent chapitre.
+Le mariage célébré par un officier de l’état civil ne peut être annulé qu’à raison de l’un des motifs prévus dans le présent chapitre.<br>
 
 ###### B. Causes absolues
 
-###### I. Cas
+###### I. Causes générales[^i_causes_générales-1]
+
+[^i_causes_générales-1]: Nouvelle teneur selon le ch. I de la LF du 14 juin 2024 (Mesures de lutte contre les mariages avec un mineur), en vigueur depuis le 1<sup>er</sup> janv. 2025 ([RO **2024** 590](https://fedlex.data.admin.ch/eli/oc/2024/590); [FF **2023** 2127](https://fedlex.data.admin.ch/eli/fga/2023/2127)).
 
 ###### Art. 105
 
@@ -1696,29 +1707,47 @@ Le mariage doit être annulé:
 - 3.[^art_105-2] lorsque le mariage était prohibé en raison de la nature d’un lien de parenté;
 - 4.[^art_105-3] lorsque l’un des époux ne veut pas fonder une communauté conjugale mais éluder les dispositions sur l’admission et le séjour des étrangers;
 - 5.[^art_105-4] lorsque le mariage a été conclu en violation de la libre volonté d’un des époux;
-- 6.[^art_105-5] lorsque l’un des époux est mineur, à moins que son intérêt supérieur ne commande de maintenir le mariage.
+- 6.[^art_105-5] …
 
 [^art_105-1]: Nouvelle teneur selon le ch. I de la LF du 18 déc. 2020 (Mariage pour tous), en vigueur depuis le 1<sup>er</sup> juil. 2022 ([RO **2021** 747](https://fedlex.data.admin.ch/eli/oc/2021/747); [FF **2019** 8127](https://fedlex.data.admin.ch/eli/fga/2019/2985); [**2020** 1223](https://fedlex.data.admin.ch/eli/fga/2020/273)).
 [^art_105-2]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1<sup>er</sup> janv. 2006 ([RO **2005** 5685](https://fedlex.data.admin.ch/eli/oc/2005/782); [FF **2003** 1192](https://fedlex.data.admin.ch/eli/fga/2003/194)).
 [^art_105-3]: Introduit par l’annexe ch. II 4 de la LF du 16 déc. 2005 sur les étrangers, en vigueur depuis le 1<sup>er</sup> janv. 2008 ([RO **2007** 5437](https://fedlex.data.admin.ch/eli/oc/2007/758); [FF **2002** 3469](https://fedlex.data.admin.ch/eli/fga/2002/541)).
 [^art_105-4]: Introduit par le ch. I 3 de la LF du 15 juin 2012 concernant les mesures de lutte contre les mariages forcés, en vigueur depuis le 1<sup>er</sup> juil. 2013 ([RO **2013** 1035](https://fedlex.data.admin.ch/eli/oc/2013/226); [FF **2011** 2045](https://fedlex.data.admin.ch/eli/fga/2011/292)).
-[^art_105-5]: Introduit par le ch. I 3 de la LF du 15 juin 2012 concernant les mesures de lutte contre les mariages forcés, en vigueur depuis le 1<sup>er</sup> juil. 2013 ([RO **2013** 1035](https://fedlex.data.admin.ch/eli/oc/2013/226); [FF **2011** 2045](https://fedlex.data.admin.ch/eli/fga/2011/292)).
+[^art_105-5]: Introduit par le ch. I 3 de la LF du 15 juin 2012 concernant les mesures de lutte contre les mariages forcés ([RO **2013** 1035](https://fedlex.data.admin.ch/eli/oc/2013/226); [FF **2011** 2045](https://fedlex.data.admin.ch/eli/fga/2011/292)). Abrogé par le ch. I de la LF du 14 juin 2024 (Mesures de lutte contre les mariages avec un mineur), avec effet le 1<sup>er</sup> janv. 2025 ([RO **2024** 590](https://fedlex.data.admin.ch/eli/oc/2024/590); [FF **2023** 2127](https://fedlex.data.admin.ch/eli/fga/2023/2127)).
 
-###### II. Action
+###### II. Minorité d’un des époux
+
+###### Art. 105*a*[^art_105a-1]
+
+<sup>1</sup> Le mariage doit être annulé par le juge lorsque l’un des époux était mineur au moment de la célébration et qu’il n’a pas encore atteint l’âge de 25 ans au moment où l’action en annulation du mariage est intentée.
+
+<sup>2</sup> Le mariage doit toutefois être maintenu:
+
+- 1. lorsque l’époux concerné est encore mineur et que le juge conclut à titre exceptionnel que son intérêt prépondérant commande de maintenir le mariage et que cela correspond à sa libre volonté, ou<br>
+- 2. lorsque l’époux concerné est devenu majeur et que le juge conclut que c’est de son plein gré qu’il déclare vouloir maintenir le mariage.
+
+[^art_105a-1]: Introduit par le ch. I de la LF du 14 juin 2024 (Mesures de lutte contre les mariages avec un mineur), en vigueur depuis le 1<sup>er</sup> janv. 2025 ([RO **2024** 590](https://fedlex.data.admin.ch/eli/oc/2024/590); [FF **2023** 2127](https://fedlex.data.admin.ch/eli/fga/2023/2127)).
+
+###### III. Action[^iii_action-1]
+
+[^iii_action-1]: Nouvelle teneur selon le ch. I de la LF du 14 juin 2024 (Mesures de lutte contre les mariages avec un mineur), en vigueur depuis le 1<sup>er</sup> janv. 2025 ([RO **2024** 590](https://fedlex.data.admin.ch/eli/oc/2024/590); [FF **2023** 2127](https://fedlex.data.admin.ch/eli/fga/2023/2127)).
 
 ###### Art. 106
 
-<sup>1</sup> L’action est intentée d’office par l’autorité cantonale compétente du domicile des époux; elle peut l’être également par toute personne intéressée. Dans la mesure où cela est compatible avec leurs attributions, les autorités fédérales ou cantonales informent l’autorité compétente pour intenter action lorsqu’elles ont des raisons de croire qu’un mariage est entaché d’un vice entraînant la nullité.[^art_106-1]
+<sup>1</sup> L’action en annulation du mariage est intentée d’office par l’autorité cantonale compétente du domicile des époux; elle peut l’être également par toute personne intéressée. Si les autorités fédérales ou cantonales ont des raisons de penser que le mariage doit être annulé, elles en informent l’autorité compétente pour intenter action, dans la mesure où cela est compatible avec leurs attributions.[^art_106-1]
 
 <sup>2</sup> L’annulation d’un mariage déjà dissous ne se poursuit pas d’office; elle peut néanmoins être demandée par toute personne intéressée.
 
-<sup>3</sup> L’action peut être intentée en tout temps.
+<sup>3</sup> L’action peut être intentée en tout temps. Si elle vise à annuler le mariage parce que l’un des époux était mineur au moment de sa célébration, elle doit être intentée avant que l’époux concerné ait atteint l’âge de 25 ans.[^art_106-2]
 
-[^art_106-1]: Phrase introduite par le ch. I 3 de la LF du 15 juin 2012 concernant les mesures de lutte contre les mariages forcés, en vigueur depuis le 1<sup>er</sup> juil. 2013 ([RO **2013** 1035](https://fedlex.data.admin.ch/eli/oc/2013/226); [FF **2011** 2045](https://fedlex.data.admin.ch/eli/fga/2011/292)).
+[^art_106-1]: Nouvelle teneur selon le ch. I de la LF du 14 juin 2024 (Mesures de lutte contre les mariages avec un mineur), en vigueur depuis le 1<sup>er</sup> janv. 2025 ([RO **2024** 590](https://fedlex.data.admin.ch/eli/oc/2024/590); [FF **2023** 2127](https://fedlex.data.admin.ch/eli/fga/2023/2127)).
+[^art_106-2]: Phrase introduite par le ch. I de la LF du 14 juin 2024 (Mesures de lutte contre les mariages avec un mineur), en vigueur depuis le 1<sup>er</sup> janv. 2025 ([RO **2024** 590](https://fedlex.data.admin.ch/eli/oc/2024/590); [FF **2023** 2127](https://fedlex.data.admin.ch/eli/fga/2023/2127)).
 
 ###### C. Causes relatives
 
-###### I. Cas
+###### I. Causes[^i_causes-1]
+
+[^i_causes-1]: Nouvelle teneur selon le ch. I de la LF du 14 juin 2024 (Mesures de lutte contre les mariages avec un mineur), en vigueur depuis le 1<sup>er</sup> janv. 2025 ([RO **2024** 590](https://fedlex.data.admin.ch/eli/oc/2024/590); [FF **2023** 2127](https://fedlex.data.admin.ch/eli/fga/2023/2127)).
 
 ###### Art. 107
 
@@ -1735,9 +1764,11 @@ Un époux peut demander l’annulation du mariage:
 
 ###### Art. 108
 
-<sup>1</sup> Le demandeur doit intenter l’action dans le délai de six mois à compter du jour où il a découvert la cause d’annulation ou de celui où la menace a été écartée, mais en tout cas dans les cinq ans qui suivent la célébration du mariage.
+<sup>1</sup> Le demandeur doit intenter l’action dans le délai de six mois à compter du jour où il a découvert la cause d’annulation, mais en tout cas dans les cinq ans qui suivent la célébration du mariage.[^art_108-1]
 
 <sup>2</sup> Les héritiers n’ont pas qualité pour agir; un héritier peut toutefois poursuivre la procédure déjà ouverte au moment du décès.
+
+[^art_108-1]: Nouvelle teneur selon le ch. I de la LF du 14 juin 2024 (Mesures de lutte contre les mariages avec un mineur), en vigueur depuis le 1<sup>er</sup> janv. 2025 ([RO **2024** 590](https://fedlex.data.admin.ch/eli/oc/2024/590); [FF **2023** 2127](https://fedlex.data.admin.ch/eli/fga/2023/2127)).
 
 ###### D. Effets du jugement
 
@@ -1887,10 +1918,10 @@ Les prétentions de prévoyance professionnelle acquises durant le mariage et ju
 
 <sup>2</sup> L’al. 1 ne s’applique pas aux versements uniques issus de biens propres de par la loi.
 
-<sup>3</sup> Les prestations de sortie à partager se calculent conformément aux art. 15 à 17 et 22*a* ou 22*b* de la loi du 17 décembre 1993 sur le libre passage[^art_123-2].
+<sup>3</sup> Les prestations de sortie à partager se calculent conformément aux art. 15 à 17 et 22*a* ou 22*b* de la loi du 17 décembre 1993 sur le libre passage[^art_123-2].<br>
 
 [^art_123-1]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1<sup>er</sup> janv. 2017 ([RO **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [FF **2013** 4341](https://fedlex.data.admin.ch/eli/fga/2013/942)).
-[^art_123-2]: [RS **831.42**](https://fedlex.data.admin.ch/eli/cc/1994/2386_2386_2386)
+[^art_123-2]: [RS **831.42**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/10100)
 
 ###### III. Partage en cas de perception d’une rente d’invalidité avant l’âge de référence réglementaire[^iii_partage_en_cas_de_perception_d_une_r-1]
 
@@ -1905,7 +1936,7 @@ Les prétentions de prévoyance professionnelle acquises durant le mariage et ju
 <sup>3</sup> Le Conseil fédéral détermine quels sont les cas dans lesquels le montant visé à l’al. 1 ne peut pas être utilisé pour le partage parce que la rente d’invalidité est réduite pour cause de surindemnisation.
 
 [^art_124-1]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1<sup>er</sup> janv. 2017 ([RO **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [FF **2013** 4341](https://fedlex.data.admin.ch/eli/fga/2013/942)).
-[^art_124-2]: [RS **831.42**](https://fedlex.data.admin.ch/eli/cc/1994/2386_2386_2386)
+[^art_124-2]: [RS **831.42**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/10100)
 
 ###### IV. Partage en cas de perception d’une rente d’invalidité après l’âge de référence réglementaire ou d’une rente de vieillesse
 
@@ -3068,7 +3099,7 @@ Lorsqu’un bien est en copropriété, un époux peut, à la dissolution du rég
 <sup>2</sup> Si l’épouse de la mère décède ou est déclarée disparue, elle est considérée comme parent de l’enfant si l’insémination a eu lieu avant son décès ou avant le moment où elle était en danger de mort ou avant celui de la réception des dernières nouvelles la concernant.
 
 [^art_255a-1]: Introduit par le ch. I de la LF du 18 déc. 2020 (Mariage pour tous), en vigueur depuis le 1<sup>er</sup> juil. 2022 ([RO **2021** 747](https://fedlex.data.admin.ch/eli/oc/2021/747); [FF **2019** 8127](https://fedlex.data.admin.ch/eli/fga/2019/2985); [**2020** 1223](https://fedlex.data.admin.ch/eli/fga/2020/273)).
-[^art_255a-2]: [RS **810.11**](https://fedlex.data.admin.ch/eli/cc/2000/554)
+[^art_255a-2]: [RS **810.11**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9229)
 
 ###### B. Désaveu de la parentalité de l’époux
 
@@ -3088,7 +3119,7 @@ Lorsqu’un bien est en copropriété, un époux peut, à la dissolution du rég
 <sup>3</sup> Le mari ne peut intenter l’action s’il a consenti à la conception par un tiers. La loi fédérale du 18 décembre 1998 sur la procréation médicalement assistée[^art_256-2] est réservée en ce qui concerne l’action en désaveu de l’enfant[^art_256-3]
 
 [^art_256-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
-[^art_256-2]: [RS **810.11**](https://fedlex.data.admin.ch/eli/cc/2000/554)
+[^art_256-2]: [RS **810.11**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9229)
 [^art_256-3]: Nouvelle teneur selon l’art. 39 de la LF du 18 déc. 1998 sur la procréation médicalement assistée, en vigueur depuis le 1<sup>er</sup> janv. 2001 ([RO **2000** 3055](https://fedlex.data.admin.ch/eli/oc/2000/554); [FF **1996** III 197](https://fedlex.data.admin.ch/eli/fga/1996/3_205_197_189)).
 
 ###### II. Moyen
@@ -3807,7 +3838,7 @@ Les père et mère et l’enfant se doivent mutuellement l’aide, les égards e
 
 <sup>1</sup> L’enfant peut agir contre son père et sa mère, ou contre les deux ensemble, afin de leur réclamer l’entretien pour l’avenir et pour l’année qui précède l’ouverture de l’action.
 
-<sup>2</sup> et <sup>3</sup> …[^art_279-2]
+<sup>2 et <sup>3</sup></sup> …[^art_279-2]
 
 [^art_279-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 [^art_279-2]: Abrogés par l’annexe ch. 2 de la LF du 24 mars 2000 sur les fors, avec effet au 1<sup>er</sup> janv. 2001 ([RO **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); FF **1999** 2591).
@@ -4399,7 +4430,7 @@ L’autorité de protection de l’enfant prononce le retrait de l’autorité p
 <sup>2</sup> Les personnes soumises au secret professionnel en vertu du code pénal[^art_314c-2] ont elles aussi le droit d’aviser l’autorité lorsque l’intérêt de l’enfant le justifie. Cette disposition ne s’applique pas aux auxiliaires soumis au secret professionnel en vertu du code pénal.
 
 [^art_314c-1]: Introduit par le ch. I de la LF du 15 déc. 2017 (Protection de l’enfant), en vigueur depuis le 1<sup>er</sup> janv. 2019 ([RO **2018** 2947](https://fedlex.data.admin.ch/eli/oc/2018/450); [FF **2015** 3111](https://fedlex.data.admin.ch/eli/fga/2015/838)).
-[^art_314c-2]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^art_314c-2]: [RS **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
 
 ###### 6. Obligation d’aviser l’autorité
 
@@ -4415,7 +4446,7 @@ L’autorité de protection de l’enfant prononce le retrait de l’autorité p
 <sup>3</sup> Les cantons peuvent prévoir d’autres obligations d’aviser l’autorité.
 
 [^art_314d-1]: Introduit par le ch. I de la LF du 15 déc. 2017 (Protection de l’enfant), en vigueur depuis le 1<sup>er</sup> janv. 2019 ([RO **2018** 2947](https://fedlex.data.admin.ch/eli/oc/2018/450); [FF **2015** 3111](https://fedlex.data.admin.ch/eli/fga/2015/838)).
-[^art_314d-2]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^art_314d-2]: [RS **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
 
 ###### 7. Collaboration et assistance administrative
 
@@ -4430,8 +4461,8 @@ L’autorité de protection de l’enfant prononce le retrait de l’autorité p
 <sup>4</sup> Les autorités administratives et les tribunaux fournissent les documents nécessaires, établissent les rapports officiels et communiquent les informations requises, à moins que des intérêts dignes de protection ne s’y opposent.<br>
 
 [^art_314e-1]: Introduit par le ch. I de la LF du 15 déc. 2017 (Protection de l’enfant), en vigueur depuis le 1<sup>er</sup> janv. 2019 ([RO **2018** 2947](https://fedlex.data.admin.ch/eli/oc/2018/450); [FF **2015** 3111](https://fedlex.data.admin.ch/eli/fga/2015/838)).
-[^art_314e-2]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
-[^art_314e-3]: [RS **935.61**](https://fedlex.data.admin.ch/eli/cc/2002/153)
+[^art_314e-2]: [RS **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
+[^art_314e-3]: [RS **935.61**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11119)
 
 ###### VII. For et compétence
 
@@ -4954,7 +4985,7 @@ L’indivision cesse:
 
 <sup>3</sup> Si le mandataire accepte le mandat, l’autorité de protection de l’adulte le rend attentif aux devoirs découlant des règles du code des obligations[^art_363-1] sur le mandat et lui remet un document qui fait état de ses compétences.
 
-[^art_363-1]: [RS **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
+[^art_363-1]: [RS **220**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5818)
 
 ###### D. Interprétation et complètement
 
@@ -4972,7 +5003,7 @@ Le mandataire peut demander à l’autorité de protection de l’adulte d’int
 
 <sup>3</sup> En cas de conflit d’intérêts, les pouvoirs du mandataire prennent fin de plein droit.
 
-[^art_365-1]: [RS **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
+[^art_365-1]: [RS **220**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5818)
 
 ###### F. Rémunération et frais
 
@@ -5076,7 +5107,7 @@ Le mandataire peut demander à l’autorité de protection de l’adulte d’int
 
 Les dispositions du code des obligations[^art_375-1] sur le mandat sont applicables par analogie à l’exercice du pouvoir de représentation.
 
-[^art_375-1]: [RS **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
+[^art_375-1]: [RS **220**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5818)
 
 ###### C. Intervention de l’autorité de protection de l’adulte
 
@@ -5471,7 +5502,7 @@ Le curateur met à la libre disposition de la personne concernée des montants a
 
 <sup>3</sup> Lorsque l’exécution des tâches qui lui sont confiées l’exige, il doit informer des tiers de l’existence d’une curatelle.
 
-[^art_413-1]: [RS **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
+[^art_413-1]: [RS **220**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5818)
 
 ###### H. Faits nouveaux
 
@@ -5907,7 +5938,7 @@ Si nécessaire, l’autorité de protection de l’adulte ordonne la représenta
 <sup>2</sup> En cas de changement de l’autorité de protection de l’adulte compétente, il incombe à la nouvelle autorité de communiquer les mesures dont la personne concernée fait l’objet.
 
 [^art_449c-1]: Nouvelle teneur selon ch. I de la LF du 16 déc. 2016 (Communication des mesures de protection de l’adulte), en vigueur depuis le 1<sup>er</sup> janv. 2024 ([RO **2023** 84](https://fedlex.data.admin.ch/eli/oc/2023/84); [FF **2016** 4979](https://fedlex.data.admin.ch/eli/fga/2016/1115), [4993](https://fedlex.data.admin.ch/eli/fga/2016/1117)).
-[^art_449c-2]: [RS **143.1**](https://fedlex.data.admin.ch/eli/cc/2002/441)
+[^art_449c-2]: [RS **143.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4903)
 
 ###### Sous-chapitre II: Devant l’instance judiciaire de recours
 
@@ -6045,7 +6076,7 @@ En outre, si les cantons n’en disposent pas autrement, les dispositions de la 
 
 <sup>3</sup> Lorsque la personne a été lésée du fait qu’une mesure à caractère durable a été ordonnée ou exécutée, la prescription de l’action contre le canton ne court pas avant que la mesure n’ait pris fin ou qu’elle n’ait été transférée à un autre canton.
 
-[^art_455-1]: [RS **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
+[^art_455-1]: [RS **220**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5818)
 [^art_455-2]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1<sup>er</sup> janv. 2020 ([RO **2018** 5343](https://fedlex.data.admin.ch/eli/oc/2018/807); [FF **2014** 221](https://fedlex.data.admin.ch/eli/fga/2014/65)).
 [^art_455-3]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1<sup>er</sup> janv. 2020 ([RO **2018** 5343](https://fedlex.data.admin.ch/eli/oc/2018/807); [FF **2014** 221](https://fedlex.data.admin.ch/eli/fga/2014/65)).
 
@@ -6055,7 +6086,7 @@ En outre, si les cantons n’en disposent pas autrement, les dispositions de la 
 
 La responsabilité du mandataire pour cause d’inaptitude, de l’époux ou du partenaire enregistré de la personne incapable de discernement ou de la personne habilitée à la représenter dans le domaine médical, lorsqu’ils n’agissent pas en qualité de curateurs, se détermine selon les dispositions du code des obligations[^art_456-1] applicables au mandat.
 
-[^art_456-1]: [RS **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
+[^art_456-1]: [RS **220**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5818)
 
 ## Livre troisième: Des successions
 
@@ -7699,7 +7730,7 @@ Les immeubles doivent être imputés sur les parts héréditaires à la valeur v
 La reprise et l’imputation des entreprises et des immeubles agricoles sont régies par la loi fédérale du 4 octobre 1991 sur le droit foncier rural[^art_619-2].
 
 [^art_619-1]: Nouvelle teneur selon l’art. 92 ch. 1 de la LF du 4 oct. 1991 sur le droit foncier rural, en vigueur depuis le 1<sup>er</sup> janv. 1994 ([RO **1993** 1410](https://fedlex.data.admin.ch/eli/oc/1993/1410_1410_1410); [FF **1988** III 889](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
-[^art_619-2]: [RS **211.412.11**](https://fedlex.data.admin.ch/eli/cc/1993/1410_1410_1410)
+[^art_619-2]: [RS **211.412.11**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5757)
 
 ###### Art. 620 à 625[^art_620-1]
 
@@ -8111,7 +8142,7 @@ Lorsque plusieurs personnes formant une communauté en vertu de la loi ou d’un
 La dissolution de la propriété de plusieurs sur les entreprises et les immeubles agricoles est en outre régie par la loi fédérale du 4 octobre 1991 sur le droit foncier rural[^art_654a-2].
 
 [^art_654a-1]: Introduit par l’art. 92 ch. 1. de la LF du 4 oct. 1991 sur le droit foncier rural, en vigueur depuis le 1<sup>er</sup> janv. 1994 ([RO **1993** 1410](https://fedlex.data.admin.ch/eli/oc/1993/1410_1410_1410); [FF **1988** III 889](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
-[^art_654a-2]: [RS **211.412.11**](https://fedlex.data.admin.ch/eli/cc/1993/1410_1410_1410)
+[^art_654a-2]: [RS **211.412.11**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5757)
 
 #### Titre dix-neuvième: De la propriété foncière
 
@@ -8520,7 +8551,7 @@ Lorsque, par l’exploitation licite de son fonds, notamment par des travaux de 
 Les droits de préemption sur les entreprises et les immeubles agricoles sont en outre régis par la loi fédérale du 4 octobre 1991 sur le droit foncier rural[^art_682a-2].
 
 [^art_682a-1]: Introduit par l’art. 92 ch. 1. de la LF du 4 oct. 1991 sur le droit foncier rural, en vigueur depuis le 1<sup>er</sup> janv. 1994 ([RO **1993** 1410](https://fedlex.data.admin.ch/eli/oc/1993/1410_1410_1410); [FF **1988** III 889](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
-[^art_682a-2]: [RS **211.412.11**](https://fedlex.data.admin.ch/eli/cc/1993/1410_1410_1410)
+[^art_682a-2]: [RS **211.412.11**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5757)
 
 ###### Art. 683[^art_683-1]
 
@@ -9215,7 +9246,7 @@ Celui qui prend possession d’une chose sans maître, avec la volonté d’en d
 <sup>3</sup> Les règles établies pour la prescription des créances s’appliquent à la computation des délais, à l’interruption et à la suspension de la prescription acquisitive.
 
 [^art_728-1]: Introduit par le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le 1<sup>er</sup> avr. 2003 ([RO **2003** 463](https://fedlex.data.admin.ch/eli/oc/2003/100); [FF **2002** 3885](https://fedlex.data.admin.ch/eli/fga/2002/591)[5418](https://fedlex.data.admin.ch/eli/fga/2002/895)).
-[^art_728-2]: [RS **444.1**](https://fedlex.data.admin.ch/eli/cc/2005/317)
+[^art_728-2]: [RS **444.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/7147)
 [^art_728-3]: Introduit par l’art. 32 ch. 1 de la LF du 20 juin 2003 sur le transfert des biens culturels, en vigueur depuis le 1<sup>er</sup> juin 2005 ([RO **2005** 1869](https://fedlex.data.admin.ch/eli/oc/2005/317); [FF **2002** 505](https://fedlex.data.admin.ch/eli/fga/2002/93)).
 
 ##### C. Perte de la propriété mobilière
@@ -10030,7 +10061,7 @@ Le rachat s’opère pour la somme inscrite au registre foncier comme valeur de 
 L’engagement des immeubles agricoles est en outre régi par la loi fédérale du 4 octobre 1991 sur le droit foncier rural[^art_798a-2].
 
 [^art_798a-1]: Introduit par l’art. 92 ch. 1. de la LF du 4 oct. 1991 sur le droit foncier rural, en vigueur depuis le 1<sup>er</sup> janv. 1994 ([RO **1993** 1410](https://fedlex.data.admin.ch/eli/oc/1993/1410_1410_1410); [FF **1988** III 889](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
-[^art_798a-2]: [RS **211.412.11**](https://fedlex.data.admin.ch/eli/cc/1993/1410_1410_1410)
+[^art_798a-2]: [RS **211.412.11**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5757)
 
 ###### B. Constitution et extinction
 
@@ -10874,7 +10905,7 @@ Est nulle toute clause qui autoriserait le créancier à s’approprier le gage 
 
 <sup>3</sup> L’engagement des titres intermédiés est régi exclusivement par la loi du 3 octobre 2008 sur les titres intermédiés[^art_901-1].[^art_901-2]
 
-[^art_901-1]: [RS **957.1**](https://fedlex.data.admin.ch/eli/cc/2009/450)
+[^art_901-1]: [RS **957.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11624)
 [^art_901-2]: Introduit par l’annexe ch. 1 de la LF du 3 oct. 2008 sur les titres intermédiés, en vigueur depuis le 1<sup>er</sup> janv. 2010 ([RO **2009** 3577](https://fedlex.data.admin.ch/eli/oc/2009/450); [FF **2006** 8817](https://fedlex.data.admin.ch/eli/fga/2006/1228)).
 
 ###### III. Titres représentatifs de marchandises et warrants
@@ -10899,7 +10930,7 @@ L’engagement subséquent d’une créance déjà grevée d’un droit de gage 
 
 <sup>1</sup> Le gage constitué sur des créances produisant des intérêts ou d’autres revenus périodiques, tels que des dividendes, ne s’étend, sauf convention contraire, qu’aux prestations courantes, à l’exclusion de celles qui sont échues antérieurement.
 
-<sup>2</sup> Lorsque ces prestations accessoires sont représentées par des titres particuliers, elles ne sont comprises dans le gage, sauf stipulation contraire, que si elles ont été engagées elles-mêmes conformément à la loi.<br>
+<sup>2</sup> Lorsque ces prestations accessoires sont représentées par des titres particuliers, elles ne sont comprises dans le gage, sauf stipulation contraire, que si elles ont été engagées elles-mêmes conformément à la loi.
 
 ###### II. Représentation d’actions et de parts sociales d’une société à responsabilité limitée données en gage[^ii_représentation_d_actions_et_de_parts_-1]
 
@@ -11162,7 +11193,7 @@ L’acquéreur de bonne foi auquel une chose mobilière est transférée à titr
 <sup>3</sup> La restitution est soumise d’ailleurs aux règles concernant les droits du possesseur de bonne foi.
 
 [^art_934-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le 1<sup>er</sup> avr. 2003 ([RO **2003** 463](https://fedlex.data.admin.ch/eli/oc/2003/100)466; [FF **2002** 3885](https://fedlex.data.admin.ch/eli/fga/2002/591)[5418](https://fedlex.data.admin.ch/eli/fga/2002/895)).
-[^art_934-2]: [RS **444.1**](https://fedlex.data.admin.ch/eli/cc/2005/317)
+[^art_934-2]: [RS **444.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/7147)
 [^art_934-3]: Introduit par l’art. 32 ch. 1 de la LF du 20 juin 2003 sur le transfert des biens culturels, en vigueur depuis le 1<sup>er</sup> juin 2005 ([RO **2005** 1869](https://fedlex.data.admin.ch/eli/oc/2005/317); [FF **2002** 505](https://fedlex.data.admin.ch/eli/fga/2002/93)).
 
 ###### c. Monnaie et titres au porteur
@@ -11390,7 +11421,7 @@ Le Conseil fédéral règle la recherche sur tout le pays, par les autorités qu
 <sup>2</sup> La loi fédérale du 5 octobre 2007 sur la géoinformation[^art_950-2] fixe les exigences qualitatives et techniques applicables à la mensuration officielle.
 
 [^art_950-1]: Nouvelle teneur selon l’annexe ch. II de la LF du 5 oct. 2007 sur la géoinformation, en vigueur depuis le 1<sup>er</sup> juil. 2008 ([RO **2008** 2793](https://fedlex.data.admin.ch/eli/oc/2008/388); [FF **2006** 7407](https://fedlex.data.admin.ch/eli/fga/2006/982)).
-[^art_950-2]: [RS **510.62**](https://fedlex.data.admin.ch/eli/cc/2008/388)
+[^art_950-2]: [RS **510.62**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/7338)
 
 ###### II. Tenue du registre foncier
 
@@ -11428,7 +11459,7 @@ Le Conseil fédéral règle la recherche sur tout le pays, par les autorités qu
 
 ###### Art. 954
 
-<sup>1</sup> Les cantons peuvent percevoir des émoluments pour les inscriptions au registre foncier et les travaux de mensuration qui s’y rattachent.
+<sup>1</sup> Les cantons peuvent percevoir des émoluments pour les inscriptions au registre foncier et les travaux de mensuration qui s’y rattachent.<br>
 
 <sup>2</sup> Aucun émolument n’est dû pour les inscriptions déterminées par des améliorations du sol ou par des échanges de terrains faits en vue d’arrondir une exploitation agricole.
 
@@ -11923,6 +11954,14 @@ Les dispositions de la modification du 16 décembre 2005[^art_6c-2] concernant l
 [^art_6c-1]: Introduit par l’annexe ch. 1 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1<sup>er</sup> janv. 2008 ([RO **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2949](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3745](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 [^art_6c-2]: [RO **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2949](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3745](https://fedlex.data.admin.ch/eli/fga/2004/680)
 
+###### 3. Fondations de prévoyance en faveur du personnel
+
+###### Art. 6*c*<sup>bis</sup>[^art_6cbis-1]
+
+L’autorité de surveillance compétente peut, sur demande de l’organe suprême de la fondation, modifier le but d’une fondation de prévoyance en faveur du personnel au sens de l’art. 89*a*, al. 7, créée avant l’entrée en vigueur de la modification du 14 juin 2024, lorsque la modification du but consiste en son extension aux prestations visées à l’art. 89*a*, al. 8, ch. 4.
+
+[^art_6cbis-1]: Introduit par le ch. I de la LF du 14 juin 2024 (Prestations des fondations patronales de bienfaisance), en vigueur depuis le 1<sup>er</sup> janv. 2025 ([RO **2024** 676](https://fedlex.data.admin.ch/eli/oc/2024/676); [FF **2023** 2077](https://fedlex.data.admin.ch/eli/fga/2023/2077), [2481](https://fedlex.data.admin.ch/eli/fga/2023/2481)).
+
 ##### IV. Protection de la personnalité contre la violence, les menaces et le harcèlement
 
 ###### Art. 6*d*[^art_6d-1]
@@ -11944,20 +11983,32 @@ Les procédures pendantes sont soumises au nouveau droit dès l’entrée en vig
 [^art_7-1]: Introduit par le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1<sup>er</sup> janv. 2000 ([RO **1999** 1118](https://fedlex.data.admin.ch/eli/oc/1999/149); [FF **1996** I 1](https://fedlex.data.admin.ch/eli/fga/1996/1_1_1_1)).
 [^art_7-2]: [RO **1999** 1118](https://fedlex.data.admin.ch/eli/oc/1999/149); [FF **1996** I 1](https://fedlex.data.admin.ch/eli/fga/1996/1_1_1_1)
 
-##### I<sup>bis</sup>. Divorce
-
-###### 1. Principe
+##### I<sup>bis</sup>. Annulation des mariages avec un mineur
 
 ###### Art. 7*a*[^art_7a-1]
 
-<sup>1</sup> Le divorce est régi par le nouveau droit dès l’entrée en vigueur de la loi fédérale du 26 juin 1998[^art_7a-2].
+<sup>1</sup> L’annulation des mariages avec un mineur célébrés avant l’entrée en vigueur de la modification du 14 juin 2024 est régie par le nouveau droit.
+
+<sup>2</sup> Si les deux époux ont atteint l’âge de 18 ans au moment de l’entrée en vigueur du nouveau droit, la cause d’annulation ne peut être invoquée que par l’époux qui était mineur au moment de la célébration, pour autant qu’il n’ait pas atteint l’âge de 25 ans au moment où l’action en annulation du mariage est intentée.
+
+[^art_7a-1]: Introduit par le ch. I de la LF du 14 juin 2024 (Mesures de lutte contre les mariages avec un mineur), en vigueur depuis le 1<sup>er</sup> janv. 2025 ([RO **2024** 590](https://fedlex.data.admin.ch/eli/oc/2024/590); [FF **2023** 2127](https://fedlex.data.admin.ch/eli/fga/2023/2127)).
+
+##### I<sup>ter</sup>. Divorce[^iter_divorce-1]
+
+[^iter_divorce-1]: Nouvelle teneur selon le ch. I de la LF du 14 juin 2024 (Mesures de lutte contre les mariages avec un mineur), en vigueur depuis le 1<sup>er</sup> janv. 2025 ([RO **2024** 590](https://fedlex.data.admin.ch/eli/oc/2024/590); [FF **2023** 2127](https://fedlex.data.admin.ch/eli/fga/2023/2127)).
+
+###### 1. Principe
+
+###### Art. 7*a*<sup>bis </sup>[^art_7abis-1]
+
+<sup>1</sup> Le divorce est régi par le nouveau droit dès l’entrée en vigueur de la loi fédérale du 26 juin 1998[^art_7abis-2].
 
 <sup>2</sup> La loi ne rétroagit pas à l’égard des mariages valablement dissous en conformité avec l’ancien droit; les nouvelles dispositions sur l’exécution sont applicables aux rentes et aux indemnités en capital destinées à compenser la perte du droit à l’entretien ou versées à titre d’assistance.
 
 <sup>3</sup> La modification du jugement de divorce rendu selon l’ancien droit est régie par l’ancien droit, sous réserve des dispositions relatives aux enfants et à la procédure.
 
-[^art_7a-1]: Introduit par le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1<sup>er</sup> janv. 2000 ([RO **1999** 1118](https://fedlex.data.admin.ch/eli/oc/1999/149); [FF **1996** I 1](https://fedlex.data.admin.ch/eli/fga/1996/1_1_1_1)).
-[^art_7a-2]: [RO **1999** 1118](https://fedlex.data.admin.ch/eli/oc/1999/149); [FF **1996** I 1](https://fedlex.data.admin.ch/eli/fga/1996/1_1_1_1)
+[^art_7abis-1]: Anciennement art. 7*a*. Introduit par le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1<sup>er</sup> janv. 2000 ([RO **1999** 1118](https://fedlex.data.admin.ch/eli/oc/1999/149); [FF **1996** I 1](https://fedlex.data.admin.ch/eli/fga/1996/1_1_1_1)).
+[^art_7abis-2]: [RO **1999** 1118](https://fedlex.data.admin.ch/eli/oc/1999/149); [FF **1996** I 1](https://fedlex.data.admin.ch/eli/fga/1996/1_1_1_1)
 
 ###### 2. Procès en divorce pendants
 
@@ -12004,7 +12055,7 @@ Dans les procès en divorce pendants lors de l’entrée en vigueur de la modifi
 <sup>3</sup> La rente au sens de l’ancien droit vaut comme part de rente attribuée.
 
 [^art_7e-1]: Introduit par le ch. I de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1<sup>er</sup> janv. 2017 ([RO **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [FF **2013** 4341](https://fedlex.data.admin.ch/eli/fga/2013/942)).
-[^art_7e-2]: [RS **291**](https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776)
+[^art_7e-2]: [RS **291**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6186)
 
 ##### I<sup>ter</sup>. Effets généraux du mariage
 
@@ -12036,7 +12087,7 @@ Dans le délai d’une année à compter de l’entrée en vigueur de la loi nou
 
 ###### Art. 9[^art_9-1]
 
-Les effets pécuniaires des mariages célébrés avant le 1<sup>er</sup> janvier 1912 sont régis par les dispositions du code civil, entré en vigueur à cette date sur l’application du droit ancien et du droit nouveau.
+Les effets pécuniaires des mariages célébrés avant le 1<sup>er</sup> janvier 1912 sont régis par les dispositions du code civil, entré en vigueur à cette date sur l’application du droit ancien et du droit nouveau.<br>
 
 [^art_9-1]: Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1<sup>er</sup> janv. 1988 ([RO **1986** 122](https://fedlex.data.admin.ch/eli/oc/1986/122_122_122)[153](https://fedlex.data.admin.ch/eli/oc/1986/153_153_153)art. 1; [FF **1979** II 1179](https://fedlex.data.admin.ch/eli/fga/1979/2_1191_1179_1119)).
 
@@ -12121,7 +12172,7 @@ Les époux qui étaient placés sous le régime de la séparation de biens léga
 <sup>4</sup> Les ordonnances correspondantes prévoient que les époux qui le souhaitent puissent être mentionnés comme mari et femme, respectivement comme père et mère de leurs enfants dans les documents, actes et formulaires.
 
 [^art_9g-1]: Introduit par le ch. I de la LF du 18 déc. 2020 (Mariage pour tous), en vigueur depuis le 1<sup>er</sup> janv. 2022, les al. 1, 3 et 4 en vigueur depuis le 1<sup>er</sup> juil. 2022 ([RO **2021** 747](https://fedlex.data.admin.ch/eli/oc/2021/747); [FF **2019** 8127](https://fedlex.data.admin.ch/eli/fga/2019/2985); [**2020** 1223](https://fedlex.data.admin.ch/eli/fga/2020/273)).
-[^art_9g-2]: [RS **211.231**](https://fedlex.data.admin.ch/eli/cc/2005/782)
+[^art_9g-2]: [RS **211.231**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5750)
 
 ###### 5. Contrats de mariage
 
@@ -12216,7 +12267,7 @@ Les dispositions relatives au changement de régime matrimonial sont applicables
 
 [^art_12-1]: Nouvelle teneur selon le ch. I 2 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 [^art_12-2]: Introduit par le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1<sup>er</sup> juil. 2014 ([RO **2014** 357](https://fedlex.data.admin.ch/eli/oc/2014/53); [FF **2011** 8315](https://fedlex.data.admin.ch/eli/fga/2011/1580)).
-[^art_12-3]: Rectifié par la CdR de l’Ass. féd. (art. 58, al. 1, LParl; [RS **171.10**](https://fedlex.data.admin.ch/eli/cc/2003/510)).
+[^art_12-3]: Rectifié par la CdR de l’Ass. féd. (art. 58, al. 1, LParl; [RS **171.10**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4991)).
 [^art_12-4]: Introduit par le ch. I de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1<sup>er</sup> juil. 2014 ([RO **2014** 357](https://fedlex.data.admin.ch/eli/oc/2014/53); [FF **2011** 8315](https://fedlex.data.admin.ch/eli/fga/2011/1580)).
 
 ##### III<sup>bis</sup>. Adoption
@@ -12771,7 +12822,7 @@ Sauf disposition contraire du droit fédéral, toutes les lois civiles des canto
 
 <sup>3</sup> Les cantons règlent la procédure, à moins que le code de procédure civile du 19 décembre 2008[^art_54-1] ne soit applicable.[^art_54-2]
 
-[^art_54-1]: [RS **272**](https://fedlex.data.admin.ch/eli/cc/2010/262)
+[^art_54-1]: [RS **272**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6136)
 [^art_54-2]: Nouvelle teneur selon l’annexe 1 ch. II 3 du CPC du 19 déc. 2008, en vigueur depuis le 1<sup>er</sup> janv. 2011 ([RO **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6841](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 
 #### D. Forme authentique
@@ -12799,7 +12850,7 @@ Sauf disposition contraire du droit fédéral, toutes les lois civiles des canto
 <sup>4</sup> Le Conseil fédéral édicte des dispositions d’exécution en vue d’assurer l’interopérabilité des systèmes informatiques et l’intégrité, l’authenticité et la sécurité des données.
 
 [^art_55a-1]: Introduit par le ch. I 2 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
-[^art_55a-2]: [RS **943.03**](https://fedlex.data.admin.ch/eli/cc/2016/752)
+[^art_55a-2]: [RS **943.03**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11301)
 [^art_55a-3]: Nouvelle teneur selon le ch. II 3 de la L du 18 mars 2016 sur la signature électronique, en vigueur depuis le 1<sup>er</sup> janv. 2017 ([RO **2016** 4651](https://fedlex.data.admin.ch/eli/oc/2016/752); [FF **2014** 957](https://fedlex.data.admin.ch/eli/fga/2014/171)).
 
 #### E. Concessions hydrauliques
@@ -12810,13 +12861,13 @@ Les règles suivantes sont applicables en matière de concessions hydrauliques, 
 
 Les concessions octroyées sur des eaux publiques pour trente ans au moins ou pour une durée indéterminée, sans être constituées en servitudes au profit d’un fonds, peuvent être immatriculées au registre foncier à titre de droits distincts et permanents.
 
-[^art_56-2]: Voir actuellement l’art. 59 de la LF du 22 déc. 1916 sur l’utilisation des forces hydrauliques ([RS **721.80**](https://fedlex.data.admin.ch/eli/cc/33/189_191_191)).
+[^art_56-2]: Voir actuellement l’art. 59 de la LF du 22 déc. 1916 sur l’utilisation des forces hydrauliques ([RS **721.80**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/8436)).
 
 #### F. à H. …
 
 ##### Art. 57[^art_57-2]
 
-[^art_57-2]: Abrogé par l’art. 53 al. 1 let. b de la LF du 8 nov. 1934 sur les banques et les caisses d’épargne, avec effet au 1<sup>er</sup> mars 1935 ([RO **51** 121](https://fedlex.data.admin.ch/eli/oc/51/117_121_129)et RS **10** 325; [FF **1934** I 172](https://fedlex.data.admin.ch/eli/fga/1934/1_171_172_)).
+[^art_57-2]: Abrogé par l’art. 53 al. 1 let. b de la LF du 8 nov. 1934 sur les banques et les caisses d’épargne, avec effet au 1<sup>er</sup> mars 1935 ([RO **51** 121](https://fedlex.data.admin.ch/eli/oc/51/117_121_129)et [RS **10**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4714)325; [FF **1934** I 172](https://fedlex.data.admin.ch/eli/fga/1934/1_171_172_)).
 
 #### J. Poursuite pour dettes et faillite
 
@@ -12826,8 +12877,8 @@ La loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^
 
 …[^art_58-3]
 
-[^art_58-1]: Nouvelle numérotation des quatre derniers articles, par suite de l’abrogation des art. 58 et 59 du texte original, selon le ch. I des disp. trans. CO, en vigueur depuis le 1<sup>er</sup> janv. 1912 ([RO **27** 321](https://fedlex.data.admin.ch/eli/oc/27/317_321_377); RS **2** 189; [FF **1905** II 1](https://fedlex.data.admin.ch/eli/fga/1905/2_1_1_), [**1909** III 747](https://fedlex.data.admin.ch/eli/fga/1909/3__747_), [**1911** I 695](https://fedlex.data.admin.ch/eli/fga/1911/1__695_)).
-[^art_58-2]: [RS **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_58-1]: Nouvelle numérotation des quatre derniers articles, par suite de l’abrogation des art. 58 et 59 du texte original, selon le ch. I des disp. trans. CO, en vigueur depuis le 1<sup>er</sup> janv. 1912 ([RO **27** 321](https://fedlex.data.admin.ch/eli/oc/27/317_321_377); [RS **2**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5701)189; [FF **1905** II 1](https://fedlex.data.admin.ch/eli/fga/1905/2_1_1_), [**1909** III 747](https://fedlex.data.admin.ch/eli/fga/1909/3__747_), [**1911** I 695](https://fedlex.data.admin.ch/eli/fga/1911/1__695_)).
+[^art_58-2]: [RS **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 [^art_58-3]: Les mod. peuvent être consultées au [RO **24** 245](https://fedlex.data.admin.ch/eli/oc/24/233_245_233). Pour la teneur des art. 132<sup>bis</sup>, 141 al. 3 et 258 al. 4, voir [RO **24** 245](https://fedlex.data.admin.ch/eli/oc/24/233_245_233)tit. fin. art. 60.
 
 #### K. Application du droit suisse et du droit étranger
@@ -12842,10 +12893,10 @@ La loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^
 
 …[^art_59-5]
 
-[^art_59-1]: Nouvelle numérotation des quatre derniers articles, par suite de l’abrogation des art. 58 et 59 du texte original, selon le ch. I des disp. trans. CO, en vigueur depuis le 1<sup>er</sup> janv. 1912 ([RO **27** 321](https://fedlex.data.admin.ch/eli/oc/27/317_321_377); RS **2** 189; [FF **1905** II 1](https://fedlex.data.admin.ch/eli/fga/1905/2_1_1_), [**1909** III 747](https://fedlex.data.admin.ch/eli/fga/1909/3__747_), [**1911** I 695](https://fedlex.data.admin.ch/eli/fga/1911/1__695_)).
-[^art_59-2]: [RS **2** 727; [RO **1972** 2873](https://fedlex.data.admin.ch/eli/oc/1972/2819_2873_2653)ch. II 1, [**1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237)ch. II 1, [**1986** 122](https://fedlex.data.admin.ch/eli/oc/1986/122_122_122)ch. II 1. [RO **1988** 1776](https://fedlex.data.admin.ch/eli/oc/1988/1776_1776_1776)annexe ch. I let. a]. Voir actuellement la LF du 18 déc. 1987 sur le droit international privé ([RS **291**](https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776)).
+[^art_59-1]: Nouvelle numérotation des quatre derniers articles, par suite de l’abrogation des art. 58 et 59 du texte original, selon le ch. I des disp. trans. CO, en vigueur depuis le 1<sup>er</sup> janv. 1912 ([RO **27** 321](https://fedlex.data.admin.ch/eli/oc/27/317_321_377); [RS **2**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5701)189; [FF **1905** II 1](https://fedlex.data.admin.ch/eli/fga/1905/2_1_1_), [**1909** III 747](https://fedlex.data.admin.ch/eli/fga/1909/3__747_), [**1911** I 695](https://fedlex.data.admin.ch/eli/fga/1911/1__695_)).
+[^art_59-2]: [[RS **2**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5701)727; [RO **1972** 2873](https://fedlex.data.admin.ch/eli/oc/1972/2819_2873_2653)ch. II 1, [**1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237)ch. II 1, [**1986** 122](https://fedlex.data.admin.ch/eli/oc/1986/122_122_122)ch. II 1. [RO **1988** 1776](https://fedlex.data.admin.ch/eli/oc/1988/1776_1776_1776)annexe ch. I let. a]. Voir actuellement la LF du 18 déc. 1987 sur le droit international privé ([RS **291**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6186)).
 [^art_59-3]: Abrogé par le ch. I 2 de la LF du 5 oct. 1984, avec effet au 1<sup>er</sup> janv. 1988 ([RO **1986** 122](https://fedlex.data.admin.ch/eli/oc/1986/122_122_122); [FF **1979** II 1179](https://fedlex.data.admin.ch/eli/fga/1979/2_1191_1179_1119)).
-[^art_59-4]: [RS **2** 727; [RO **1972** 2873](https://fedlex.data.admin.ch/eli/oc/1972/2819_2873_2653)ch. II 1, [**1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237)ch. II 1, [**1986** 122](https://fedlex.data.admin.ch/eli/oc/1986/122_122_122)ch. II 1. [RO **1988** 1776](https://fedlex.data.admin.ch/eli/oc/1988/1776_1776_1776)annexe ch. I let. a]. Voir actuellement la LF du 18 déc. 1987 sur le droit international privé ([RS **291**](https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776)).
+[^art_59-4]: [[RS **2**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5701)727; [RO **1972** 2873](https://fedlex.data.admin.ch/eli/oc/1972/2819_2873_2653)ch. II 1, [**1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237)ch. II 1, [**1986** 122](https://fedlex.data.admin.ch/eli/oc/1986/122_122_122)ch. II 1. [RO **1988** 1776](https://fedlex.data.admin.ch/eli/oc/1988/1776_1776_1776)annexe ch. I let. a]. Voir actuellement la LF du 18 déc. 1987 sur le droit international privé ([RS **291**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6186)).
 [^art_59-5]: Les mod. peuvent être consultées au [RO **24** 245](https://fedlex.data.admin.ch/eli/oc/24/233_245_233).
 
 #### L. Droit civil fédéral abrogé
@@ -12864,11 +12915,11 @@ Le code fédéral des obligations du 14 juin 1881[^art_60-5].
 
 <sup>3</sup> Demeurent en vigueur les lois spéciales concernant les chemins de fer, les postes, les télégraphes et téléphones, l’hypothèque et la liquidation forcée des chemins de fer, le travail dans les fabriques, la responsabilité civile des fabricants et autres chefs d’industrie, de même que toutes les lois se rapportant au droit des obligations et aux transactions mobilières et qui ont été promulguées en complément du code fédéral du 14 juin 1881.
 
-[^art_60-1]: Nouvelle numérotation des quatre derniers articles, par suite de l’abrogation des art. 58 et 59 du texte original, selon le ch. I des disp. trans. CO, en vigueur depuis le 1<sup>er</sup> janv. 1912 ([RO **27** 321](https://fedlex.data.admin.ch/eli/oc/27/317_321_377); RS **2** 189; [FF **1905** II 1](https://fedlex.data.admin.ch/eli/fga/1905/2_1_1_), [**1909** III 747](https://fedlex.data.admin.ch/eli/fga/1909/3__747_), [**1911** I 695](https://fedlex.data.admin.ch/eli/fga/1911/1__695_)).
-[^art_60-2]: Nouvelle teneur selon le ch. I des disp. trans. CO, en vigueur depuis le 1<sup>er</sup> janv. 1912 ([RO **27** 321](https://fedlex.data.admin.ch/eli/oc/27/317_321_377); RS **2** 189; [FF **1905** II 1](https://fedlex.data.admin.ch/eli/fga/1905/2_1_1_), [**1909** III 747](https://fedlex.data.admin.ch/eli/fga/1909/3__747_), [**1911** I 695](https://fedlex.data.admin.ch/eli/fga/1911/1__695_)).
+[^art_60-1]: Nouvelle numérotation des quatre derniers articles, par suite de l’abrogation des art. 58 et 59 du texte original, selon le ch. I des disp. trans. CO, en vigueur depuis le 1<sup>er</sup> janv. 1912 ([RO **27** 321](https://fedlex.data.admin.ch/eli/oc/27/317_321_377); [RS **2**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5701)189; [FF **1905** II 1](https://fedlex.data.admin.ch/eli/fga/1905/2_1_1_), [**1909** III 747](https://fedlex.data.admin.ch/eli/fga/1909/3__747_), [**1911** I 695](https://fedlex.data.admin.ch/eli/fga/1911/1__695_)).
+[^art_60-2]: Nouvelle teneur selon le ch. I des disp. trans. CO, en vigueur depuis le 1<sup>er</sup> janv. 1912 ([RO **27** 321](https://fedlex.data.admin.ch/eli/oc/27/317_321_377); [RS **2**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5701)189; [FF **1905** II 1](https://fedlex.data.admin.ch/eli/fga/1905/2_1_1_), [**1909** III 747](https://fedlex.data.admin.ch/eli/fga/1909/3__747_), [**1911** I 695](https://fedlex.data.admin.ch/eli/fga/1911/1__695_)).
 [^art_60-3]: [RO **1** 471]
 [^art_60-4]: [RO **5** 504]
-[^art_60-5]: [[RO **5** 577](https://fedlex.data.admin.ch/eli/oc/5/635_577_577), **11** 449; RS **2** 776 art. 103 al. 1]
+[^art_60-5]: [[RO **5** 577](https://fedlex.data.admin.ch/eli/oc/5/635_577_577), **11** 449; [RS **2**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5701)776 art. 103 al. 1]
 
 #### M. Dispositions finales
 
@@ -12878,11 +12929,11 @@ Le code fédéral des obligations du 14 juin 1881[^art_60-5].
 
 <sup>2</sup> Le Conseil fédéral peut, avec l’autorisation de l’Assemblée fédérale, mettre en vigueur avant cette date l’une ou l’autre des dispositions du présent code.
 
-[^art_61-6]: Nouvelle numérotation des quatre derniers articles, par suite de l’abrogation des art. 58 et 59 du texte original, selon le ch. I des disp. trans. CO, en vigueur depuis le 1<sup>er</sup> janv. 1912 ([RO **27** 321](https://fedlex.data.admin.ch/eli/oc/27/317_321_377); RS **2** 189; [FF **1905** II 1](https://fedlex.data.admin.ch/eli/fga/1905/2_1_1_), [**1909** III 747](https://fedlex.data.admin.ch/eli/fga/1909/3__747_), [**1911** I 695](https://fedlex.data.admin.ch/eli/fga/1911/1__695_)).
+[^art_61-6]: Nouvelle numérotation des quatre derniers articles, par suite de l’abrogation des art. 58 et 59 du texte original, selon le ch. I des disp. trans. CO, en vigueur depuis le 1<sup>er</sup> janv. 1912 ([RO **27** 321](https://fedlex.data.admin.ch/eli/oc/27/317_321_377); [RS **2**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5701)189; [FF **1905** II 1](https://fedlex.data.admin.ch/eli/fga/1905/2_1_1_), [**1909** III 747](https://fedlex.data.admin.ch/eli/fga/1909/3__747_), [**1911** I 695](https://fedlex.data.admin.ch/eli/fga/1911/1__695_)).
 
 ## Teneur des anciennes dispositions du titre sixième[^teneur_des_anciennes_dispositions_du_tit-1]
 
-[^teneur_des_anciennes_dispositions_du_tit-1]: RS **2** 3. Encore applicables comme droit transitoire, dans la mesure où les art. 9*a* et s. du tit. fin. (révision du droit matrimonial, du 5 oct. 1984) le prévoient.
+[^teneur_des_anciennes_dispositions_du_tit-1]: [RS **2**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5701)3. Encore applicables comme droit transitoire, dans la mesure où les art. 9*a* et s. du tit. fin. (révision du droit matrimonial, du 5 oct. 1984) le prévoient.
 
 ### Titre sixième: Du régime matrimonial
 
@@ -13156,7 +13207,7 @@ La femme peut disposer des biens matrimoniaux dans la mesure où elle a qualité
 
 <sup>3</sup> L’action révocatoire de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^art_205-1] demeure réservée.
 
-[^art_205-1]: [RS **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_205-1]: [RS **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 
 ##### D. Dettes
 
@@ -13230,7 +13281,7 @@ Le mari est tenu:
 
 <sup>2</sup> Sont nulles la cession de ce privilège et la renonciation qui pourrait y être faite au profit de certains créanciers.
 
-[^art_211-1]: [RS **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_211-1]: [RS **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 
 ##### F. Dissolution de l’union des biens
 
@@ -13372,7 +13423,7 @@ Pendant la durée de la communauté, toutes poursuites fondées sur des dettes c
 
 <sup>2</sup> Sont nulles la cession de ce privilège et la renonciation qui pourrait y être faite au profit de certains créanciers.
 
-[^art_224-1]: [RS **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_224-1]: [RS **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 
 ###### V. Dissolution de la communauté
 
