@@ -3,8 +3,8 @@ sr: "220"
 title: "Lescha federala dals 30 da mars 1911 davart la cumplettaziun dal cudesch civil svizzer (Tschintgavla part: Dretg d'obligaziuns)"
 short: "DO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20250101/rm"
-version_date: "2025-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20250708/rm"
+version_date: "2025-07-08"
 type: "Lescha federala"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Confederaziun, numnadamain en la correspundenza cun persunas da lingua rumantscha. La translaziun d’in decret federal serva a l’infurmaziun, n’ha dentant nagina validitad legala.
 
-dals 30 da mars 1911 (versiun dal 1. da schaner 2025)
+dals 30 da mars 1911 (versiun dal 8 da fanadur 2025)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -4371,7 +4371,7 @@ Il patrun dastga mo elavurar datas davart il lavurant, sche questas datas concer
 
 ###### b. En cas da mort da la mamma
 
-###### Art. 329*g*<sup>bis </sup>[^art_329gbis-1]
+###### Art. 329*g*<sup>bis</sup>[^art_329gbis-1]
 
 <sup>1</sup> Sche la mamma mora il di da la naschientscha u durant las 14 emnas suenter la naschientscha, ha l’auter genitur il dretg d’in congedi da 14 emnas; quest congedi sto vegnir retratg a partir dal di suenter la mort en furma da dis consecutivs.
 
@@ -9533,7 +9533,7 @@ Ils statuts pon conceder als participants il dretg d’avair in represchentant e
 
 ##### K. Certificats da giudida[^k_certificats_da_giudida-1]
 
-[^k_certificats_da_giudida-1]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^k_certificats_da_giudida-1]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)). La rectificaziun da la CdR da la AF dals 2 da fanadur 2025, publitgada ils 8 da fanadur 2025, concerna mo il text talian ([AS **2025** 447](https://fedlex.data.admin.ch/eli/oc/2025/447)).
 
 ###### Art. 657[^art_657-1]
 
@@ -9631,7 +9631,7 @@ Las quotas dal gudogn e dal retgav da la liquidaziun ston vegnir calculadas en l
 
 ##### B. …
 
-###### Art. 663*b*<sup>bis </sup>[^art_663bbis-1]
+###### Art. 663*b*<sup>bis</sup>[^art_663bbis-1]
 
 [^art_663bbis-1]: Integrà tras la cifra I da la LF dals 7 d’oct. 2005 (transparenza concernent las indemnisaziuns che vegnan pajadas als commembers dal cussegl d’administraziun e da la direcziun) ([AS **2006** 2629](https://fedlex.data.admin.ch/eli/oc/2006/401); [BBl **2004** 4471](https://fedlex.data.admin.ch/eli/fga/2004/731)). Abolì tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), cun effect dapi il 1. da schan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
@@ -10347,7 +10347,7 @@ Sche las infurmaziuns u l’invista vegnan refusadas u impedidas dal tuttafatg u
 
 ###### 7. Custs da l’examinaziun speziala
 
-###### Art. 697*h*<sup>bis </sup>[^art_697hbis-1]
+###### Art. 697*h*<sup>bis</sup>[^art_697hbis-1]
 
 <sup>1</sup> La societad surpiglia ils custs da l’examinaziun speziala. Ella paja er eventualas anticipaziuns dals custs.
 

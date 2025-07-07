@@ -3,8 +3,8 @@ sr: "220"
 title: "Legge federale del 30 marzo 1911 di complemento del Codice civile svizzero (Libro quinto: Diritto delle obbligazioni)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20250101/it"
-version_date: "2025-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20250708/it"
+version_date: "2025-07-08"
 type: "Legge federale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (Libro quinto: Diritto delle obbligazioni)
 
-del 30 marzo 1911 (Stato 1° gennaio 2025)
+del 30 marzo 1911 (Stato 8 luglio 2025)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -9525,9 +9525,9 @@ Lo statuto può accordare ai partecipanti il diritto di avere un rappresentante 
 
 [^art_656g-1]: Introdotto dalla cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 
-##### K. Buoni di partecipazione[^k_buoni_di_partecipazione-1]
+##### K. Buoni di godimento[^k_buoni_di_godimento-1]
 
-[^k_buoni_di_partecipazione-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^k_buoni_di_godimento-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)). Correzione della CdR dell’AF del 2 lug. 2025, pubblicata l’8 lug. 2025 ([RU **2025** 447](https://fedlex.data.admin.ch/eli/oc/2025/447)).
 
 ###### Art. 657[^art_657-1]
 

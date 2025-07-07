@@ -3,8 +3,8 @@ sr: "220"
 title: "Loi fédérale du 30 mars 1911 complétant le Code civil suisse (Livre cinquième: Droit des obligations)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20250101/fr"
-version_date: "2025-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20250708/fr"
+version_date: "2025-07-08"
 type: "Loi fédérale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (Livre cinquième: Droit des obligations)
 
-du 30 mars 1911 (État le 1<sup>er</sup> janvier 2025)
+du 30 mars 1911 (État le 8 juillet 2025)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -9539,7 +9539,7 @@ Les statuts peuvent reconnaître aux participants le droit à un représentant a
 
 ##### K. Bons de jouissance[^k_bons_de_jouissance-1]
 
-[^k_bons_de_jouissance-1]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1<sup>er</sup> janv. 2023 ([RO **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746);[**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 353](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^k_bons_de_jouissance-1]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1<sup>er</sup> janv. 2023 ([RO **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746);[**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 353](https://fedlex.data.admin.ch/eli/fga/2017/112)). Erratum de la CdR de l'Ass. féd. du 2 juil. 2025, publié le 8 juil. 2025, ne concerne que le texte italien ([RO **2025** 447](https://fedlex.data.admin.ch/eli/oc/2025/447)).
 
 ###### Art. 657[^art_657-1]
 
@@ -9637,7 +9637,7 @@ Sauf disposition contraire des statuts, les parts de bénéfice et de liquidatio
 
 ##### B. …
 
-###### Art. 663*b*<sup>bis </sup>[^art_663bbis-1]
+###### Art. 663*b*<sup>bis</sup>[^art_663bbis-1]
 
 [^art_663bbis-1]: Introduit par le ch. I de la LF du 7 oct. 2005 (Transparence des indemnités versées aux membres du conseil d’administration et de la direction) ([RO **2006** 2629](https://fedlex.data.admin.ch/eli/oc/2006/401); [FF **2004** 4223](https://fedlex.data.admin.ch/eli/fga/2004/731)). Abrogé par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), avec effet au 1<sup>er</sup> janv. 2023 ([RO **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746);[**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 353](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
