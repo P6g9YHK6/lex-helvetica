@@ -3,8 +3,8 @@ sr: "220"
 title: "Bundesgesetz vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht)"
 short: "OR"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20250708/de"
-version_date: "2025-07-08"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20251001/de"
+version_date: "2025-10-01"
 type: "Bundesgesetz"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -13,7 +13,7 @@ source_format: "xml"
 
 # Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht)
 
-vom 30. März 1911 (Stand am 8. Juli 2025)
+vom 30. März 1911 (Stand am 1. Oktober 2025)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -3254,6 +3254,13 @@ Die Vereinbarung, dass sich der Mietzins periodisch um einen bestimmten Betrag e
 
 <sup>3</sup> Die Absätze 1 und 2 gelten auch, wenn der Vermieter beabsichtigt, sonstwie den Mietvertrag einseitig zu Lasten des Mieters zu ändern, namentlich seine bisherigen Leistungen zu vermindern oder neue Nebenkosten einzuführen.
 
+<sup>4</sup> Für die Mitteilung einer Mietzinserhöhung und anderer einseitiger Vertragsänderungen genügt eine auf mechanischem Weg nachgebildete Unterschrift auf dem vorgeschriebenen Formular.[^art_269d-1]
+
+<sup>5</sup> Für die Mitteilung von Mietzinserhöhungen, die in einer Vereinbarung nach Artikel 269*c* vorgesehen sind, genügt die schriftliche Form.[^art_269d-2]
+
+[^art_269d-1]: Eingefügt durch Ziff. I des BG vom 29. Sept. 2023 (Mietrecht: Formvorschriften), in Kraft seit 1. Okt. 2025 ([AS **2025** 197](https://fedlex.data.admin.ch/eli/oc/2025/197); [BBl **2022** 2100](https://fedlex.data.admin.ch/eli/fga/2022/2100), [2624](https://fedlex.data.admin.ch/eli/fga/2022/2624)).
+[^art_269d-2]: Eingefügt durch Ziff. I des BG vom 29. Sept. 2023 (Mietrecht: Formvorschriften), in Kraft seit 1. Okt. 2025 ([AS **2025** 197](https://fedlex.data.admin.ch/eli/oc/2025/197); [BBl **2022** 2100](https://fedlex.data.admin.ch/eli/fga/2022/2100), [2624](https://fedlex.data.admin.ch/eli/fga/2022/2624)).
+
 ##### E. Anfechtung des Mietzinses
 
 ###### I. Herabsetzungsbegehren
@@ -4198,7 +4205,7 @@ Der Arbeitnehmer hat die vertraglich übernommene Arbeit in eigener Person zu le
 
 <sup>1</sup> Benützt der Arbeitnehmer im Einverständnis mit dem Arbeitgeber für seine Arbeit ein von diesem oder ein von ihm selbst gestelltes Motorfahrzeug, so sind ihm die üblichen Aufwendungen für dessen Betrieb und Unterhalt nach Massgabe des Gebrauchs für die Arbeit zu vergüten.
 
-<sup>2</sup> Stellt der Arbeitnehmer im Einverständnis mit dem Arbeitgeber selbst ein Motorfahrzeug, so sind ihm überdies die öffentlichen Abgaben für das Fahrzeug, die Prämien für die Haftpflichtversicherung und eine angemessene Entschädigung für die Abnützung des Fahrzeugs nach Massgabe des Gebrauchs für die Arbeit zu vergüten.
+<sup>2</sup> Stellt der Arbeitnehmer im Einverständnis mit dem Arbeitgeber selbst ein Motorfahrzeug, so sind ihm überdies die öffentlichen Abgaben für das Fahrzeug, die Prämien für die Haftpflichtversicherung und eine angemessene Entschädigung für die Abnützung des Fahrzeugs nach Mass-gabe des Gebrauchs für die Arbeit zu vergüten.
 
 <sup>3</sup> …[^art_327b-1]
 
@@ -9531,7 +9538,7 @@ Die Statuten können den Partizipanten einen Anspruch auf einen Vertreter im Ver
 
 ##### K. Genussscheine[^k_genussscheine-1]
 
-[^k_genussscheine-1]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020 (Aktienrecht), in Kraft seit 1. Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)). Die Berichtigung der RedK der BVers vom 2. Juli 2025, publiziert am 8. Juli 2025 betrifft nur den italienischen Text ([AS **2025** 447](https://fedlex.data.admin.ch/eli/oc/2025/447)).
+[^k_genussscheine-1]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020 (Aktienrecht), in Kraft seit 1. Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### Art. 657[^art_657-1]
 

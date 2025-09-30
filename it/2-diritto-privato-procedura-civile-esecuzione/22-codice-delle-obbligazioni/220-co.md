@@ -3,8 +3,8 @@ sr: "220"
 title: "Legge federale del 30 marzo 1911 di complemento del Codice civile svizzero (Libro quinto: Diritto delle obbligazioni)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20250708/it"
-version_date: "2025-07-08"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20251001/it"
+version_date: "2025-10-01"
 type: "Legge federale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (Libro quinto: Diritto delle obbligazioni)
 
-del 30 marzo 1911 (Stato 8 luglio 2025)
+del 30 marzo 1911 (Stato 1° ottobre 2025)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -2288,8 +2288,8 @@ Il venditore che abbia intenzionalmente ingannato il compratore non può invocar
 
 <sup>3</sup> I patti di prelazione che non fissano il prezzo sono validi nella forma scritta.[^art_216-2]
 
-[^art_216-1]: Nuovo testo giusta il. cifra II della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 ([RU **1993** 1404](https://fedlex.data.admin.ch/eli/oc/1993/1404_1404_1404); [FF **1988** III 821](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
-[^art_216-2]: Nuovo testo giusta il. cifra II della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 ([RU **1993** 1404](https://fedlex.data.admin.ch/eli/oc/1993/1404_1404_1404); [FF **1988** III 821](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
+[^art_216-1]: Nuovo testo giusta la cifra II della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 ([RU **1993** 1404](https://fedlex.data.admin.ch/eli/oc/1993/1404_1404_1404); [FF **1988** III 821](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
+[^art_216-2]: Nuovo testo giusta la cifra II della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 ([RU **1993** 1404](https://fedlex.data.admin.ch/eli/oc/1993/1404_1404_1404); [FF **1988** III 821](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
 
 ##### A<sup>bis</sup>. Durata e annotazione
 
@@ -2297,7 +2297,7 @@ Il venditore che abbia intenzionalmente ingannato il compratore non può invocar
 
 I diritti di prelazione e di ricupera possono essere convenuti per una durata di 25 anni al massimo, i diritti di compera per dieci anni al massimo, ed essere annotati nel registro fondiario.
 
-[^art_216a-1]: Introdotto dal. cifra II della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 ([RU **1993** 1404](https://fedlex.data.admin.ch/eli/oc/1993/1404_1404_1404); [FF **1988** III 821](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
+[^art_216a-1]: Introdotto dalla cifra II della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 ([RU **1993** 1404](https://fedlex.data.admin.ch/eli/oc/1993/1404_1404_1404); [FF **1988** III 821](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
 
 ##### A<sup>ter</sup>. Trasmissibilità per successione e cessione
 
@@ -2307,7 +2307,7 @@ I diritti di prelazione e di ricupera possono essere convenuti per una durata di
 
 <sup>2</sup> La cessione ammessa per contratto deve avere la stessa forma di quella richiesta per la costituzione del diritto.
 
-[^art_216b-1]: Introdotto dal. cifra II della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 ([RU **1993** 1404](https://fedlex.data.admin.ch/eli/oc/1993/1404_1404_1404); [FF **1988** III 821](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
+[^art_216b-1]: Introdotto dalla cifra II della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 ([RU **1993** 1404](https://fedlex.data.admin.ch/eli/oc/1993/1404_1404_1404); [FF **1988** III 821](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
 
 ##### A<sup>quater</sup>. Diritti di prelazione
 
@@ -2319,7 +2319,7 @@ I diritti di prelazione e di ricupera possono essere convenuti per una durata di
 
 <sup>2</sup> Non costituiscono casi di prelazione segnatamente l’attribuzione a un erede nella divisione successoria, l’incanto forzato e l’acquisto per l’adempimento di un compito pubblico.
 
-[^art_216c-1]: Introdotto dal. cifra II della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 ([RU **1993** 1404](https://fedlex.data.admin.ch/eli/oc/1993/1404_1404_1404); [FF **1988** III 821](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
+[^art_216c-1]: Introdotto dalla cifra II della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 ([RU **1993** 1404](https://fedlex.data.admin.ch/eli/oc/1993/1404_1404_1404); [FF **1988** III 821](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
 
 ###### II. Effetti del caso di prelazione, condizioni
 
@@ -2331,7 +2331,7 @@ I diritti di prelazione e di ricupera possono essere convenuti per una durata di
 
 <sup>3</sup> Salvo clausola contraria del patto di prelazione, il titolare del diritto di prelazione può acquistare il fondo alle condizioni che il venditore ha convenuto con il terzo.
 
-[^art_216d-1]: Introdotto dal. cifra II della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 ([RU **1993** 1404](https://fedlex.data.admin.ch/eli/oc/1993/1404_1404_1404); [FF **1988** III 821](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
+[^art_216d-1]: Introdotto dalla cifra II della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 ([RU **1993** 1404](https://fedlex.data.admin.ch/eli/oc/1993/1404_1404_1404); [FF **1988** III 821](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
 
 ###### III. Esercizio, perenzione
 
@@ -2339,7 +2339,7 @@ I diritti di prelazione e di ricupera possono essere convenuti per una durata di
 
 Il titolare del diritto di prelazione, se intende esercitare il suo diritto, deve farlo valere entro tre mesi nei confronti del venditore o, se il diritto è annotato nel registro fondiario, nei confronti del proprietario. Il termine decorre dal giorno nel quale il titolare ha avuto conoscenza della conclusione del contratto e del suo contenuto.
 
-[^art_216e-1]: Introdotto dal. cifra II della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 ([RU **1993** 1404](https://fedlex.data.admin.ch/eli/oc/1993/1404_1404_1404); [FF **1988** III 821](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
+[^art_216e-1]: Introdotto dalla cifra II della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 ([RU **1993** 1404](https://fedlex.data.admin.ch/eli/oc/1993/1404_1404_1404); [FF **1988** III 821](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
 
 ##### B. Vendita sotto condizione e riserva della proprietà
 
@@ -2430,7 +2430,7 @@ Nel rimanente, alla vendita dei fondi si applicano per analogia le disposizioni 
 
 ###### Art. 226*e*[^art_226e-1]
 
-[^art_226e-1]: Introdotto dalla cifra I della LF del 23 mar. 1962 ([RU **1962** 1085](https://fedlex.data.admin.ch/eli/oc/1962/1047_1082_1085); FF **1962** 593). Abrogato dal cifra I della LF del 14 dic. 1990, con effetto dal 1° lug. 1991 ([RU **1991** 974](https://fedlex.data.admin.ch/eli/oc/1991/974_974_974); [FF **1989** III 1121](https://fedlex.data.admin.ch/eli/fga/1989/3___1121), [**1990** I 103](https://fedlex.data.admin.ch/eli/fga/1990/1_120_108_103)).
+[^art_226e-1]: Introdotto dalla cifra I della LF del 23 mar. 1962 ([RU **1962** 1085](https://fedlex.data.admin.ch/eli/oc/1962/1047_1082_1085); FF **1962** 593). Abrogato dalla cifra I della LF del 14 dic. 1990, con effetto dal 1° lug. 1991 ([RU **1991** 974](https://fedlex.data.admin.ch/eli/oc/1991/974_974_974); [FF **1989** III 1121](https://fedlex.data.admin.ch/eli/fga/1989/3___1121), [**1990** I 103](https://fedlex.data.admin.ch/eli/fga/1990/1_120_108_103)).
 
 ###### Art. 226*f* a 226*k*[^art_226f-1]
 
@@ -3256,6 +3256,13 @@ La pattuizione di pigioni soggette a un determinato aumento periodico è valida 
 - c. lo comunica con la minaccia di disdetta o dando la disdetta.
 
 <sup>3</sup> I capoversi 1 e 2 si applicano anche se il locatore intende in altro modo modificare unilateralmente il contratto a svantaggio del conduttore, segnatamente diminuendo le sue prestazioni o introducendo nuove spese accessorie.
+
+<sup>4</sup> Per la comunicazione di un aumento di pigione e di altre modificazioni unilaterali del contratto è sufficiente la firma riprodotta meccanicamente sul modulo prescritto.[^art_269d-1]
+
+<sup>5</sup> Per la comunicazione di aumenti di pigioni scalari pattuite secondo l’articolo 269*c* è sufficiente la forma scritta.[^art_269d-2]
+
+[^art_269d-1]: Introdotto dalla cifra I della LF del 29 set. 2023 (Diritto di locazione: prescrizioni formali), in vigore dal 1° ott. 2025 ([RU **2025** 197](https://fedlex.data.admin.ch/eli/oc/2025/197); FF **2002** 2100, 2624).
+[^art_269d-2]: Introdotto dalla cifra I della LF del 29 set. 2023 (Diritto di locazione: prescrizioni formali), in vigore dal 1° ott. 2025 ([RU **2025** 197](https://fedlex.data.admin.ch/eli/oc/2025/197); FF **2002** 2100, 2624).
 
 ##### E. Contestazione della pigione
 
@@ -5840,7 +5847,7 @@ L’appalto è un contratto per cui l’appaltatore si obbliga a compiere un’o
 
 <sup>1</sup> Seguita la consegna dell’opera il committente, appena lo consenta l’ordinario corso degli affari, deve verificare lo stato e segnalarne all’appaltatore i difetti.
 
-<sup>2</sup> Ciascuno dei contraenti ha diritto di chiedere a sue spese la verificazione dell’opera a mezzo di periti e la dichiarazione di collaudo.<br>
+<sup>2</sup> Ciascuno dei contraenti ha diritto di chiedere a sue spese la verificazione dell’opera a mezzo di periti e la dichiarazione di collaudo.
 
 ###### b. Diritto del committente in caso di difetti
 
@@ -6316,7 +6323,7 @@ Se sono state stipulate rimunerazioni o spese sproporzionate, il mandante può c
 
 <sup>2</sup> Se non fu fissato un massimo, il destinatario, ove siano fatte delle domande evidentemente non conformi alla posizione degli interessati, deve avvisarne l’accreditante e sospenderne il pagamento, finché non abbia avuto sue istruzioni.
 
-<sup>3</sup> Il mandato contenuto nella lettera di credito non si considera accettato, se non quando l’accettazione indichi espressamente una somma determinata.<br>
+<sup>3</sup> Il mandato contenuto nella lettera di credito non si considera accettato, se non quando l’accettazione indichi espressamente una somma determinata.
 
 ##### B. Mandato di credito
 
@@ -6424,7 +6431,7 @@ Se per indicare l’occasione di conchiudere un contratto individuale di lavoro 
 
 <sup>2</sup> …[^art_418b-1]
 
-[^art_418b-1]: Abrogato dall’all.n. I lett. b della LF del 18 dic. 1987 sul diritto privato internazionale, con effetto dal 1° gen. 1989 ([RU **1988** 1776](https://fedlex.data.admin.ch/eli/oc/1988/1776_1776_1776); [FF **1983** I 239](https://fedlex.data.admin.ch/eli/fga/1983/1_263_255_239)).
+[^art_418b-1]: Abrogato dall’all. cifra I lett. b della LF del 18 dic. 1987 sul diritto privato internazionale, con effetto dal 1° gen. 1989 ([RU **1988** 1776](https://fedlex.data.admin.ch/eli/oc/1988/1776_1776_1776); [FF **1983** I 239](https://fedlex.data.admin.ch/eli/fga/1983/1_263_255_239)).
 
 ##### B. Obblighi dell’agente
 
@@ -6778,7 +6785,7 @@ Il commissionario ha un diritto di ritenzione sulle merci, nonché sul prezzo ch
 
 ###### Art. 437
 
-Se il commissionario, nei casi in cui può comperare o vendere in proprio, annunzia l’esecuzione del mandato, senza nominare la persona del compratore o del venditore, si reputa avere assunto a suo carico le obbligazioni del compratore o del venditore.<br>
+Se il commissionario, nei casi in cui può comperare o vendere in proprio, annunzia l’esecuzione del mandato, senza nominare la persona del compratore o del venditore, si reputa avere assunto a suo carico le obbligazioni del compratore o del venditore.
 
 ###### c. Decadenza dell’assunzione in proprio
 
@@ -7398,7 +7405,7 @@ Se più persone, per tutelare i loro diritti, hanno depositato presso un terzo, 
 
 <sup>3</sup> Se per l’esigibilità del debito principale è richiesto un preavviso da parte del creditore o del debitore principale, il termine non decorre, in confronto del fideiussore, che dal giorno in cui il preavviso gli è comunicato.
 
-<sup>4</sup> Quando la legislazione straniera, per esempio in materia di traffico di compensazione o di divieto di trasferimento delle divise, sopprime o limita l’obbligo del debitore principale domiciliato all’estero d’eseguire la prestazione, il fideiussore domiciliato nella Svizzera può parimenti prevalersene, a meno che vi abbia rinunziato.<br>
+<sup>4</sup> Quando la legislazione straniera, per esempio in materia di traffico di compensazione o di divieto di trasferimento delle divise, sopprime o limita l’obbligo del debitore principale domiciliato all’estero d’eseguire la prestazione, il fideiussore domiciliato nella Svizzera può parimenti prevalersene, a meno che vi abbia rinunziato.
 
 ###### d. Eccezioni
 
@@ -8055,7 +8062,7 @@ Se il registro di commercio non contiene iscrizioni in contrario, i terzi di buo
 
 <sup>1</sup> I soci autorizzati a rappresentare la società possono fare in nome di essa tutti gli atti conformi al fine della medesima.
 
-<sup>2</sup> Ogni clausola, che limitasse l’estensione di questo diritto di rappresentanza, non ha effetto in confronto dei terzi di buona fede.<br>
+<sup>2</sup> Ogni clausola, che limitasse l’estensione di questo diritto di rappresentanza, non ha effetto in confronto dei terzi di buona fede.
 
 ###### III. Revoca
 
@@ -9613,7 +9620,7 @@ Salvo diversa disposizione dello statuto, le quote d’utili netti e d’avanzo 
 
 ###### Art. 662*a*[^art_662a-1]
 
-[^art_662a-1]: Introdotto dalla cifra I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Abrogato dal n. I 1 della LF del 23 dic. 2011 (Diritto contabile), con effetto dal 1° gen. 2013 ([RU **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [FF **2008** 1321](https://fedlex.data.admin.ch/eli/fga/2008/416)).
+[^art_662a-1]: Introdotto dalla cifra I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Abrogato dal cifra I 1 della LF del 23 dic. 2011 (Diritto contabile), con effetto dal 1° gen. 2013 ([RU **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [FF **2008** 1321](https://fedlex.data.admin.ch/eli/fga/2008/416)).
 
 ###### Art. 663[^art_663-1]
 
@@ -9635,7 +9642,7 @@ Salvo diversa disposizione dello statuto, le quote d’utili netti e d’avanzo 
 
 ###### Art. 663*d a* 663*h*[^art_663d-1]
 
-[^art_663d-1]: Introdotti dalla cifra I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Abrogato dal n. I 1 della LF del 23 dic. 2011 (Diritto contabile), con effetto dal 1° gen. 2013 ([RU **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [FF **2008** 1321](https://fedlex.data.admin.ch/eli/fga/2008/416)).
+[^art_663d-1]: Introdotti dalla cifra I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Abrogato dalla cifra I n. 1 della LF del 23 dic. 2011 (Diritto contabile), con effetto dal 1° gen. 2013 ([RU **2012** 6679](https://fedlex.data.admin.ch/eli/oc/2012/810); [FF **2008** 1321](https://fedlex.data.admin.ch/eli/fga/2008/416)).
 
 ###### Art. 664 e 665[^art_664-1]
 
@@ -10351,7 +10358,7 @@ Se i ragguagli o la consultazione sono stati rifiutati in tutto o in parte o res
 
 ###### Art. 697*i*[^art_697i-1]
 
-[^art_697i-1]: Introdotto dalla cifra I n. 2 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012 ([RU **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 563](https://fedlex.data.admin.ch/eli/fga/2014/100)). Abrogato cifra I n. 1 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, con effetto dal 1° mag. 2021 ([RU **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [FF **2019** 275](https://fedlex.data.admin.ch/eli/fga/2019/18)).
+[^art_697i-1]: Introdotto dalla cifra I n. 2 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012 ([RU **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 563](https://fedlex.data.admin.ch/eli/fga/2014/100)). Abrogato dalla cifra I n. 1 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, con effetto dal 1° mag. 2021 ([RU **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [FF **2019** 275](https://fedlex.data.admin.ch/eli/fga/2019/18)).
 
 ##### K. Obbligo di annunciare dell’azionista
 
@@ -10373,7 +10380,7 @@ Se i ragguagli o la consultazione sono stati rifiutati in tutto o in parte o res
 
 ###### Art. 697*k*[^art_697k-1]
 
-[^art_697k-1]: Introdotto dalla cifra I n. 2 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012 ([RU **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 563](https://fedlex.data.admin.ch/eli/fga/2014/100)). Abrogato cifra I n. 1 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, con effetto dal 1° mag. 2021 ([RU **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [FF **2019** 275](https://fedlex.data.admin.ch/eli/fga/2019/18)).
+[^art_697k-1]: Introdotto dalla cifra I n. 2 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012 ([RU **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 563](https://fedlex.data.admin.ch/eli/fga/2014/100)). Abrogato dalla cifra I n. 1 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, con effetto dal 1° mag. 2021 ([RU **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [FF **2019** 275](https://fedlex.data.admin.ch/eli/fga/2019/18)).
 
 ###### II. Elenco degli aventi economicamente diritto
 
@@ -10695,7 +10702,7 @@ Il consiglio d’amministrazione può prevedere che gli azionisti che non sono p
 
 ###### Art. 704*a*[^art_704a-1]
 
-La deliberazione dell’assemblea generale di convertire le azioni al portatore in azioni nominative può essere presa a maggioranza dei voti emessi. Lo statuto non può stabilire condizioni che rendano più difficile la conversione.<br>
+La deliberazione dell’assemblea generale di convertire le azioni al portatore in azioni nominative può essere presa a maggioranza dei voti emessi. Lo statuto non può stabilire condizioni che rendano più difficile la conversione.
 
 [^art_704a-1]: Introdotto dalla cifra I n. 2 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 ([RU **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 563](https://fedlex.data.admin.ch/eli/fga/2014/100)).
 
@@ -10738,7 +10745,7 @@ Nessuna deliberazione può essere presa su oggetti che non siano stati debitamen
 
 <sup>3 e <sup>4</sup></sup> …[^art_706-2]
 
-<sup>5</sup> L’annullamento per sentenza delle deliberazioni ha effetto per tutti gli azionisti.<br>
+<sup>5</sup> L’annullamento per sentenza delle deliberazioni ha effetto per tutti gli azionisti.
 
 [^art_706-1]: Nuovo testo giusta la cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 [^art_706-2]: Abrogati dalla cifra I della LF del 4 ott. 1991, con effetto dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
@@ -11394,7 +11401,7 @@ Se la società è manifestamente oberata di debiti, l’ufficio di revisione ne 
 
 <sup>4</sup> Tosto che si accorgano che l’attivo non è sufficiente a coprire i debiti della società, i liquidatori incaricati di liquidare la società conformemente alle disposizioni sul fallimento devono darne notizia al giudice; questi pronuncerà il fallimento.[^art_731b-3]
 
-[^art_731b-1]: Nuovo testo giusta la cifra II della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° gen. 2021, il n. 4 è in vigore dal 1° mag. 2021 ([RU **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583), [**2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [FF **2019** 275](https://fedlex.data.admin.ch/eli/fga/2019/18)
+[^art_731b-1]: Nuovo testo giusta la cifra II della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° gen. 2021, il n. 4 è in vigore dal 1° mag. 2021 ([RU **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583), [**2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [FF **2019** 275](https://fedlex.data.admin.ch/eli/fga/2019/18)).
 [^art_731b-2]: Introdotto dalla cifra I della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° nov. 2019 ([RU **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [FF **2019** 275](https://fedlex.data.admin.ch/eli/fga/2019/18)).
 [^art_731b-3]: Introdotto dalla cifra I n. 2 della LF del 17 mar. 2017 (Diritto del registro di commercio), in vigore dal 1° gen. 2021 ([RU **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [FF **2015** 2849](https://fedlex.data.admin.ch/eli/fga/2015/956)).
 
@@ -13602,7 +13609,7 @@ Nell’assemblea generale o nella votazione per corrispondenza ogni socio ha un 
 
 ###### Art. 893*a*[^art_893a-1]
 
-Le disposizioni del diritto della società anonima concernenti il luogo di riunione e l’impiego di mezzi di comunicazione elettronici si applicano per analogia alla preparazione e allo svolgimento dell’assemblea generale.<br>
+Le disposizioni del diritto della società anonima concernenti il luogo di riunione e l’impiego di mezzi di comunicazione elettronici si applicano per analogia alla preparazione e allo svolgimento dell’assemblea generale.
 
 [^art_893a-1]: Introdotto dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
@@ -15017,7 +15024,7 @@ Nell’ambito di un processo coordinato sul piano internazionale, il Consiglio f
 
 #### Capo ottavo:[^capo_ottavo_obblighi_di_diligenza_e_tras-1] Obblighi di diligenza e trasparenza in relazione a minerali e metalli originari di zone di conflitto e al lavoro minorile
 
-[^capo_ottavo_obblighi_di_diligenza_e_tras-1]: Introdotto dai cifra I e III 1 della LF del 19 giu. 2020 (controprogetto indiretto all’iniziativa popolare «Per imprese responsabili – a tutela dell’essere umano e dell’ambiente»), in vigore dal 1° gen. 2022 ([RU **2021** 846](https://fedlex.data.admin.ch/eli/oc/2021/846); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)). Vedi anche la disp. trans. alla fine del presente testo.
+[^capo_ottavo_obblighi_di_diligenza_e_tras-1]: Introdotto dalle cifre I e III 1 della LF del 19 giu. 2020 (controprogetto indiretto all’iniziativa popolare «Per imprese responsabili – a tutela dell’essere umano e dell’ambiente»), in vigore dal 1° gen. 2022 ([RU **2021** 846](https://fedlex.data.admin.ch/eli/oc/2021/846); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)). Vedi anche la disp. trans. alla fine del presente testo.
 
 ##### A. Principio
 
@@ -18133,7 +18140,7 @@ Le disposizioni dell’ordinanza del 20 febbraio 1918[^art_13-2] concernente la 
 
 #### Art. 14[^art_14-3]
 
-[^art_14-3]: Abrogato dall’all. cifra I lett. *c* della LF del 18 dic. 1987 sul diritto privato internazionale, con effetto dal 1° gen. 1989 ([RU **1988** 1776](https://fedlex.data.admin.ch/eli/oc/1988/1776_1776_1776); [FF **1983** I 239](https://fedlex.data.admin.ch/eli/fga/1983/1_263_255_239)).
+[^art_14-3]: Abrogato dall’all. cifra I lett. c della LF del 18 dic. 1987 sul diritto privato internazionale, con effetto dal 1° gen. 1989 ([RU **1988** 1776](https://fedlex.data.admin.ch/eli/oc/1988/1776_1776_1776); [FF **1983** I 239](https://fedlex.data.admin.ch/eli/fga/1983/1_263_255_239)).
 
 ### J. Modificazioni della legge sulla esecuzione e sul fallimento
 
@@ -18269,7 +18276,7 @@ Il Consiglio federale determina l’entrata in vigore.
 - Tuttavia, allorché un debitore avrà già fruito, in virtù di decisioni della comunione prese durante il periodo di validità del precedente diritto, di agevolezze eguali o corrispondenti a quelle che prevede l’articolo 1170, ne sarà tenuto equamente conto nell’applicazione di questa disposizione.
 - Inoltre, sono applicabili le disposizioni finali e transitorie della legge federale del 18 dicembre 1936 che riforma i titoli XXIV a XXXIII del Codice delle obbligazioni.
 - 4. La presente legge abroga tutte le disposizioni ad essa contrarie, in particolare l’ordinanza del Consiglio federale del 20 febbraio 1918[^disposizioni_finali_del_capo_secondo_del-3] sulla comunione dei creditori nei prestiti per obbligazioni.
-- 5. Il Consiglio federale fissa la data dell’entrata in vigore della presente legge.<br>
+- 5. Il Consiglio federale fissa la data dell’entrata in vigore della presente legge.
 
 [^disposizioni_finali_del_capo_secondo_del-2]: Le mod. possono essere consultate alla RU **1949** I 822.
 [^disposizioni_finali_del_capo_secondo_del-3]: [[RU **34** 249](https://fedlex.data.admin.ch/eli/oc/34/231_231_249), [**35** 396](https://fedlex.data.admin.ch/eli/oc/35/297_301_396), [**36** 599](https://fedlex.data.admin.ch/eli/oc/36/623_637_599)[933](https://fedlex.data.admin.ch/eli/oc/36/893_913_933)]

@@ -3,8 +3,8 @@ sr: "220"
 title: "Federal Act of 30 March 1911 on the Amendment of the Swiss Civil Code (Part Five: The Code of Obligations)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20250708/en"
-version_date: "2025-07-08"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20251001/en"
+version_date: "2025-10-01"
 type: "Federal act"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -17,7 +17,7 @@ English is not an official language of the Swiss Confederation. This translation
 
 (Part Five: The Code of Obligations)
 
-of 30 March 1911 (Status as of 8 July 2025)
+of 30 March 1911 (Last amended on 1 October 2025)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -161,7 +161,7 @@ Where the law requires that a contract be done in writing, the requirement also 
 
 ###### Art. 13
 
-<sup>1</sup> A contract required by law to be in writing must be signed by all persons on whom it imposes obligations.
+<sup>1</sup> A contract required by law to be done in writing must be signed by all persons on whom it imposes obligations.
 
 <sup>2</sup> ...[^art_13-1]
 
@@ -3254,9 +3254,16 @@ An agreement to increase the rent periodically by fixed amounts is valid only wh
 
 - a. it is not communicated using the prescribed form;
 - b. no reasons are given;
-- c. notification of the increase is accompanied by notice to terminate or a threat of termination.
+- c. notice of the increase is accompanied by notice to terminate or a threat of termination.
 
 <sup>3</sup> Paragraphs 1 and 2 also apply where the landlord intends to make other unilateral amendments to the lease to the detriment of the tenant, for example by reducing the services provided or adding new accessory charges.
+
+<sup>4</sup> Notice of a rent increase and other unilateral contract amendments may be given by appending a signature reproduced by mechanical means to the prescribed form.[^art_269d-1]
+
+<sup>5</sup> In the case of a rent increase in accordance with an agreement under Article 269*c*, it is sufficient that notice be given in writing.[^art_269d-2]
+
+[^art_269d-1]: Inserted by No I of the FA of 29 Sept. 2023 (Tenancy Law: Formal Requirements), in force since 1 Oct. 2025 ([AS **2025** 197](https://fedlex.data.admin.ch/eli/oc/2025/197); [BBl **2022** 2100](https://fedlex.data.admin.ch/eli/fga/2022/2100), [2624](https://fedlex.data.admin.ch/eli/fga/2022/2624)).
+[^art_269d-2]: Inserted by No I of the FA of 29 Sept. 2023 (Tenancy Law: Formal Requirements), in force since 1 Oct. 2025 ([AS **2025** 197](https://fedlex.data.admin.ch/eli/oc/2025/197); [BBl **2022** 2100](https://fedlex.data.admin.ch/eli/fga/2022/2100), [2624](https://fedlex.data.admin.ch/eli/fga/2022/2624)).
 
 ##### E. Challenge to rent
 
@@ -4244,7 +4251,7 @@ The employee must carry out the contractually assumed tasks in person, unless ot
 
 ###### Art. 328*b*[^art_328b-1]
 
-The employer may handle data concerning the employee only to the extent that such data concern the employee’s suitability for his job or are necessary for the performance of the employment contract. In all other respects, the provisions of the Data Protection Act of 25 September 2020[^art_328b-2] apply.[^art_328b-3]<br>
+The employer may handle data concerning the employee only to the extent that such data concern the employee’s suitability for his job or are necessary for the performance of the employment contract. In all other respects, the provisions of the Data Protection Act of 25 September 2020[^art_328b-2] apply.[^art_328b-3]
 
 [^art_328b-1]: Inserted by Annex No 2 to the FA of 19 June 1992 on Data Protection, in force since 1 July 1993 ([AS **1993** 1945](https://fedlex.data.admin.ch/eli/oc/1993/1945_1945_1945); [BBl **1988** II 413](https://fedlex.data.admin.ch/eli/fga/1988/2_413_421_353)).
 [^art_328b-2]: [SR **235.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5993)
@@ -13382,7 +13389,7 @@ Any provisions made in the articles of association which limit liability to a sp
 
 <sup>2</sup> Irrecoverable amounts must be spread equally among the other members, and surpluses repaid once the final distribution plan has been formulated. The members’ right of recourse against each other is reserved.
 
-<sup>3</sup> The provisional determination of members’ obligations and the distribution plan are subject to challenge by appeal on procedural grounds pursuant to the Debt Enforcement and Bankruptcy Act of 11 April 1889[^art_873-1].
+<sup>3</sup> The provisional determination of members’ obligations and the distribution plan are subject to challenge by appeal pursuant to the Debt Enforcement and Bankruptcy Act of 11 April 1889[^art_873-1].
 
 <sup>4</sup> The procedure is determined by Federal Council ordinance.[^art_873-2]
 
