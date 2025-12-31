@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Code pénal suisse du 21 décembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20250801/fr"
-version_date: "2025-08-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20260101/fr"
+version_date: "2026-01-01"
 type: "Loi fédérale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -13,7 +13,7 @@ source_format: "xml"
 
 # Code pénal suisse
 
-du 21 décembre 1937 (État le 1<sup>er</sup> août 2025)
+du 21 décembre 1937 (État le 1<sup>er</sup> janvier 2026)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -3021,6 +3021,14 @@ Quiconque, en usant de violence envers une personne ou en la menaçant d’un do
 [^art_181a-1]: Introduit par le ch. I 6 de la LF du 15 juin 2012 concernant les mesures de lutte contre les mariages forcés, en vigueur depuis le 1<sup>er</sup> juil. 2013 ([RO **2013** 1035](https://fedlex.data.admin.ch/eli/oc/2013/226); [FF **2011** 2045](https://fedlex.data.admin.ch/eli/fga/2011/292)).
 [^art_181a-2]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 14 juin 2024 (Mesures de lutte contre les mariages avec un mineur), en vigueur depuis le 1<sup>er</sup> janv. 2025 ([RO **2024** 590](https://fedlex.data.admin.ch/eli/oc/2024/590); [FF **2023** 2127](https://fedlex.data.admin.ch/eli/fga/2023/2127)).
 
+#### Harcèlement
+
+##### Art. 181*b*[^art_181b-1]
+
+Quiconque, obstinément, traque, importune ou menace une personne d’une manière propre à l’entraver considérablement dans la libre détermination de sa façon de vivre, est, sur plainte, puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
+
+[^art_181b-1]: Introduit par le ch. I de la LF du 20 juin 2025 (Amélioration de la protection pénale contre le harcèlement), en vigueur depuis le 1<sup>er</sup> janv. 2026 ([RO **2025** 740](https://fedlex.data.admin.ch/eli/oc/2025/740); [FF **2024** 751](https://fedlex.data.admin.ch/eli/fga/2024/751), [1219](https://fedlex.data.admin.ch/eli/fga/2024/1219)).
+
 #### Traite d’êtres humains
 
 ##### Art. 182[^art_182-1]
@@ -3103,7 +3111,7 @@ est puni d’une peine privative de liberté d’un an au moins.[^art_185-2]
 - a. la prive de liberté sur mandat ou avec l’assentiment d’un État ou d’une organisation politique, toute indication sur le sort qui lui est réservé ou sur l’endroit où elle se trouve étant ensuite refusée, ou
 - b. refuse toute indication sur le sort qui lui est réservé ou sur l’endroit où elle se trouve, sur mandat d’un État ou d’une organisation politique ou en enfreignant une obligation légale.
 
-<sup>2</sup> Est également punissable quiconque commet l’infraction à l’étranger, s’il se trouve en Suisse et qu’il n’est pas extradé. L’art. 7, al. 4 et 5, est applicable.
+<sup>2</sup> Est également punissable quiconque commet l’infraction à l’étranger, s’il se trouve en Suisse et qu’il n’est pas extradé. L’art. 7, al. 4 et 5, est applicable.<br>
 
 [^art_185bis-1]: Introduit par l’annexe 2 ch. 1 de l’AF du 18 déc. 2015 portant approbation et mise en œuvre de la Convention internationale pour la protection de toutes les personnes contre les disparitions forcées, en vigueur depuis le 1<sup>er</sup> janv. 2017 ([RO **2016** 4687](https://fedlex.data.admin.ch/eli/oc/2016/756); [FF **2014** 437](https://fedlex.data.admin.ch/eli/fga/2014/95)).
 
@@ -3111,7 +3119,7 @@ est puni d’une peine privative de liberté d’un an au moins.[^art_185-2]
 
 ##### Art. 186[^art_186-1]
 
-Quiconque, d’une manière illicite et contre la volonté de l’ayant droit, pénètre dans une maison, dans une habitation, dans un local fermé faisant partie d’une maison, dans un espace, cour ou jardin clos et attenant à une maison, ou dans un chantier, ou y demeure au mépris de l’injonction de sortir à lui adressée par un ayant droit est, sur plainte, puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.<br>
+Quiconque, d’une manière illicite et contre la volonté de l’ayant droit, pénètre dans une maison, dans une habitation, dans un local fermé faisant partie d’une maison, dans un espace, cour ou jardin clos et attenant à une maison, ou dans un chantier, ou y demeure au mépris de l’injonction de sortir à lui adressée par un ayant droit est, sur plainte, puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
 [^art_186-1]: Nouvelle teneur selon le ch. I 1 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1<sup>er</sup> juil. 2023 ([RO **2023** 259](https://fedlex.data.admin.ch/eli/oc/2023/259); [FF **2018** 2889](https://fedlex.data.admin.ch/eli/fga/2018/1154)).
 
