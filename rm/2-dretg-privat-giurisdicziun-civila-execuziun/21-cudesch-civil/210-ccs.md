@@ -3,8 +3,8 @@ sr: "210"
 title: "Cudesch civil svizzer dals 10 da december 1907"
 short: "CCS"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20250101/rm"
-version_date: "2025-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20260101/rm"
+version_date: "2026-01-01"
 type: "Lescha federala"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Confederaziun, numnadamain en la correspundenza cun persunas da lingua rumantscha. La translaziun d’in decret federal serva a l’infurmaziun, n’ha dentant nagina validitad legala.
 
-dals 10 da december 1907 (versiun dal 1. da schaner 2025)
+dals 10 da december 1907 (versiun dal 1. da schaner 2026)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -3561,7 +3561,7 @@ Il dretg da burgais da l’uffant minoren sa drizza tenor las disposiziuns davar
 
 ###### IV. Represchentanza da l’uffant
 
-###### Art. 268*a*<sup>ter </sup>[^art_268ater-1]
+###### Art. 268*a*<sup>ter</sup>[^art_268ater-1]
 
 <sup>1</sup> L’autoritad chantunala cumpetenta per la procedura d’adopziun ordinescha sche necessari la represchentanza da l’uffant e designescha sco represchentanza ina persuna che ha experientscha en dumondas da provediment e da dretg.
 
@@ -3573,7 +3573,7 @@ Il dretg da burgais da l’uffant minoren sa drizza tenor las disposiziuns davar
 
 ###### V. Consideraziun da l’opiniun da confamigliars
 
-###### Art. 268*a*<sup>quater </sup>[^art_268aquater-1]
+###### Art. 268*a*<sup>quater</sup>[^art_268aquater-1]
 
 <sup>1</sup> Sche las persunas che vulan adoptar in uffant han descendents, sto vegnir considerada lur opiniun davart l’adopziun.
 
@@ -4443,7 +4443,7 @@ L’autoritad per la protecziun d’uffants retira la tgira genituriala:[^art_31
 
 ###### 3. Represchentanza da l’uffant
 
-###### Art. 314*a*<sup>bis </sup>[^art_314abis-1]
+###### Art. 314*a*<sup>bis</sup>[^art_314abis-1]
 
 <sup>1</sup> L’autoritad per la protecziun d’uffants ordinescha sche necessari la represchentanza da l’uffant e designescha sco procuratur ina persuna che ha experientscha en dumondas da provediment e da dretg.
 
@@ -4540,8 +4540,6 @@ L’autoritad per la protecziun d’uffants retira la tgira genituriala:[^art_31
 
 - 1. da cuntinuar cun ina procedura per la protecziun dals uffants ch’è vegnida iniziada avant la procedura giudiziala;
 - 2. d’ordinar las mesiras ch’èn immediatamain necessarias per la protecziun dals uffants, sche la dretgira n’è eventualmain betg en cas da las prender ad ura.
-
-<br>
 
 [^art_315a-1]: Integrà tras la cifra I 1 da la LF dals 25 da zer. 1976 ([AS **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [BBl **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)). Versiun tenor la cifra I 4 da la LF dals 26 da zer. 1998, en vigur dapi il 1. da schan. 2000 ([AS **1999** 1118](https://fedlex.data.admin.ch/eli/oc/1999/149); [BBl **1996** I 1](https://fedlex.data.admin.ch/eli/fga/1996/1_1_1_1)).
 [^art_315a-2]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 ([AS **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [BBl **2006** 7001](https://fedlex.data.admin.ch/eli/fga/2006/899)).
@@ -4825,7 +4823,7 @@ L’uffant sut avugà ha la medema posiziun giuridica sco l’uffant sut tgira g
 
 ###### 2. Far valair il dretg
 
-###### Art. 334<sup>bis </sup>[^art_334bis-1]
+###### Art. 334<sup>bis</sup>[^art_334bis-1]
 
 <sup>1</sup> L’indemnisaziun che tutga als uffants u als biadis po vegnir fatga valair cun la mort dal debitur.
 
@@ -10540,7 +10538,7 @@ Il dretg da pegn dal vendider, dals cunertavels u da commembers d’ina indivisi
 
 <sup>2</sup> L’inscripziun sto vegnir fatga sin il pli tard 4 mais suenter ch’els han finì lur lavur.
 
-<sup>3</sup> Ella dastga mo vegnir fatga, sche la summa da pegn è vegnida renconuschida dal proprietari u constatada da la dretgira, ed ella na po betg vegnir pretendida, sch’il proprietari presta ina garanzia suffizienta per la pretensiun annunziada.
+<sup>3</sup> Ella dastga mo vegnir fatga, sche la summa da pegn è vegnida renconuschida dal proprietari u constatada da la dretgira, ed ella na po betg vegnir pretendida, sch’il proprietari presta ina garanzia suffizienta per la pretensiun annunziada, inclusiv tschains da retard per ina durada da 10 onns.[^art_839-2]
 
 <sup>4</sup> Sch’il bain immobigliar fa incontestadamain part da la facultad administrativa e sch’il debit dal proprietari na resulta betg d’obligaziuns contractualas, sto quel star bun envers ils mastergnants u ils impressaris per las pretensiuns renconuschidas u constatadas da la dretgira, tenor las disposiziuns davart la garanzia simpla; la pretensiun sto dentant esser vegnida fatga valair vers el il pli tard 4 mais suenter la finiziun da la lavur en scrit e rendend attent a la garanzia legala.
 
@@ -10549,6 +10547,7 @@ Il dretg da pegn dal vendider, dals cunertavels u da commembers d’ina indivisi
 <sup>6</sup> Sch’i vegn constatà en ina sentenzia ch’il bain immobigliar fa part da la facultad administrativa, sto l’inscripziun provisorica dal dretg da pegn vegnir stizzada. Percunter vegn constituida la garanzia legala, sche las premissas da l’alinea 4 èn ademplidas. Cun l’inscripziun provisorica dal dretg da pegn vala il termin sco observà.
 
 [^art_839-1]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 ([AS **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [BBl **2007** 5283](https://fedlex.data.admin.ch/eli/fga/2007/756)).
+[^art_839-2]: Versiun tenor la cifra II da la LF dals 20 da dec. 2024 (mancanzas da construcziun), en vigur dapi il 1. da schan. 2026 ([AS **2025** 270](https://fedlex.data.admin.ch/eli/oc/2025/270); [BBl **2022** 2743](https://fedlex.data.admin.ch/eli/fga/2022/2743)).
 
 ###### b. Rang
 
@@ -11907,7 +11906,7 @@ L’uffizi dal register funsil po extinguer d’uffizi ina inscripziun, sche que
 
 <sup>2</sup> Quest decret sto vegnir menziunà sin ils fegls correspundents dal register funsil.
 
-<sup>3</sup> Ils chantuns reglan ils detagls e la procedura. Els pon facilitar anc pli fitg las rectificaziuns u decretar prescripziuns che divergeschan dal dretg federal.
+<sup>3</sup> Ils chantuns reglan ils detagls e la procedura. Els pon facilitar anc pli fitg las rectificaziuns u decretar prescripziuns che divergeschan dal dretg federal.**<br>**
 
 [^art_976c-1]: Integrà tras la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 ([AS **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [BBl **2007** 5283](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
@@ -12016,7 +12015,7 @@ Fatgs ch’èn bain capitads sut il domini dal dretg vegl, or dals quals i n’e
 
 ###### 1*a*. Uniuns ch’èn obligadas da s’inscriver en il register da commerzi
 
-###### Art. 6*b*<sup>bis </sup>[^art_6bbis-1]
+###### Art. 6*b*<sup>bis</sup>[^art_6bbis-1]
 
 Uniuns existentas tenor l’artitgel 61 alinea 2 ston ademplir las obligaziuns tenor ils artitgels 61*a* e 69 alinea 2 entaifer 18 mais suenter l’entrada en vigur da la midada dals 19 da mars 2021. Uniuns existentas tenor l’artitgel 61 alinea 2 cifra 3 ston plinavant sa laschar registrar en il register da commerzi entaifer quest termin.
 
@@ -12076,7 +12075,7 @@ Per proceduras ch’èn pendentas il mument da l’entrada en vigur da la midada
 
 ###### 1. Princip
 
-###### Art. 7*a*<sup>bis </sup>[^art_7abis-1]
+###### Art. 7*a*<sup>bis</sup>[^art_7abis-1]
 
 <sup>1</sup> Per il divorzi vala il dretg nov, uschespert che la Lescha federala dals 26 da zercladur 1998[^art_7abis-2] è entrada en vigur.
 
@@ -12377,7 +12376,7 @@ Las disposiziuns da la midada dals 17 da zercladur 2016 concernent il secret d�
 
 [^art_12c-1]: Integrà tras la cifra I 3 da la LF dals 30 da zer. 1972 ([AS **1972** 2819](https://fedlex.data.admin.ch/eli/oc/1972/2819_2873_2653); [BBl **1971** I 1200](https://fedlex.data.admin.ch/eli/fga/1971/1_1200_1222_85)). Versiun tenor la cifra I da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 ([AS **2017** 3699](https://fedlex.data.admin.ch/eli/oc/2017/425); [BBl **2015** 877](https://fedlex.data.admin.ch/eli/fga/2015/94)).
 
-###### Art. 12*c*<sup>bis </sup>[^art_12cbis-1]
+###### Art. 12*c*<sup>bis</sup>[^art_12cbis-1]
 
 [^art_12cbis-1]: Integrà tras la cifra 2 da l’agiunta da la LF dals 22 da zer. 2001 tar la Convenziun da Den Haag davart las adopziuns e davart las mesiras per proteger l’uffant en adopziuns internaziunalas ([AS **2002** 3988](https://fedlex.data.admin.ch/eli/oc/2002/639); [BBl **1999** 5795](https://fedlex.data.admin.ch/eli/fga/1999/1_5795_5129_4799)). Abolì tras la cifra I da la LF dals 17 da zer. 2016 (adopziun), cun effect dapi il 1. da schan. 2018 ([AS **2017** 3699](https://fedlex.data.admin.ch/eli/oc/2017/425); [BBl **2015** 877](https://fedlex.data.admin.ch/eli/fga/2015/94)).
 
@@ -12548,7 +12547,7 @@ Contribuziuns da mantegniment a l’uffant ch’èn vegnidas fixadas avant l’e
 
 ###### a. Fatgs originars
 
-###### Art. 20<sup>bis </sup>[^art_20bis-1]
+###### Art. 20<sup>bis</sup>[^art_20bis-1]
 
 La proprietad en condomini, dominada dal dretg chantunal vegl, è suttamessa a las novas prescripziuns dal nov Cudesch civil, er sch’ils plauns u sche las parts da plauns n’èn betg abitaziuns u localitads da fatschenta che furman unitads entiras.
 
@@ -12556,7 +12555,7 @@ La proprietad en condomini, dominada dal dretg chantunal vegl, è suttamessa a l
 
 ###### b. Transfurmaziuns
 
-###### Art. 20<sup>ter </sup>[^art_20ter-1]
+###### Art. 20<sup>ter</sup>[^art_20ter-1]
 
 <sup>1</sup> Ils chantuns pon er suttametter a las novas disposiziuns la proprietad en condomini ch’è vegnida inscritta en il register funsil en las furmas dal dretg ch’è entrà en vigur il 1. da schaner 1912.
 
@@ -12566,7 +12565,7 @@ La proprietad en condomini, dominada dal dretg chantunal vegl, è suttamessa a l
 
 ###### c. Rectificaziun dals registers funsils
 
-###### Art. 20<sup>quater </sup>[^art_20quater-1]
+###### Art. 20<sup>quater</sup>[^art_20quater-1]
 
 Per pudair suttametter la proprietad en condomini transfurmada a las novas prescripziuns e per inscriver la proprietad en condomini originala en il register funsil, pon ils chantuns ordinar ch’ils registers funsils vegnian rectifitgads e decretar prescripziuns da procedura spezialas per quest intent.
 

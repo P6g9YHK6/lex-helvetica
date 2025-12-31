@@ -3,8 +3,8 @@ sr: "210"
 title: "Codice civile svizzero del 10 dicembre 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20250101/it"
-version_date: "2025-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20260101/it"
+version_date: "2026-01-01"
 type: "Legge federale"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -13,7 +13,7 @@ source_format: "xml"
 
 # Codice civile svizzero
 
-del 10 dicembre 1907 (Stato 1° gennaio 2025)
+del 10 dicembre 1907 (Stato 1° gennaio 2026)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -3543,7 +3543,7 @@ La cittadinanza dell’adottato minorenne è retta dalle disposizioni sugli effe
 
 ###### V. Considerazione dell’atteggiamento dei congiunti
 
-###### Art. 268*a*<sup>quater </sup>[^art_268aquater-1]
+###### Art. 268*a*<sup>quater</sup>[^art_268aquater-1]
 
 <sup>1</sup> Va tenuto conto dell’atteggiamento dei discendenti degli aspiranti all’adozione.
 
@@ -4782,7 +4782,7 @@ Il minorenne sotto tutela ha lo stesso stato giuridico del minorenne sotto autor
 
 ###### 2. Procedura
 
-###### Art. 334<sup>bis </sup>[^art_334bis-1]
+###### Art. 334<sup>bis</sup>[^art_334bis-1]
 
 <sup>1</sup> L’indennità spettante ai figli o agli abiatici può essere fatta valere alla morte del debitore.
 
@@ -10477,7 +10477,7 @@ L’iscrizione dell’ipoteca del venditore, dei coeredi o dei membri di un’in
 
 <sup>2</sup> L’iscrizione dev’essere fatta al più tardi entro quattro mesi dal compimento del lavoro.
 
-<sup>3</sup> L’iscrizione può farsi soltanto se la somma garantita dall’ipoteca è riconosciuta dal proprietario o giudizialmente accertata; non può inoltre essere chiesta se il proprietario presta sufficiente garanzia per il credito preteso.
+<sup>3</sup> L’iscrizione può farsi soltanto se la somma garantita dall’ipoteca è riconosciuta dal proprietario o giudizialmente accertata; non può inoltre essere chiesta se il proprietario presta sufficiente garanzia per il credito preteso più gli interessi di mora per una durata di dieci anni.[^art_839-2]
 
 <sup>4</sup> Se è incontroverso che il fondo appartiene al patrimonio amministrativo e se il debito del proprietario non deriva da obblighi contrattuali, questi risponde verso gli artigiani o imprenditori, per i crediti riconosciuti o giudizialmente accertati, secondo le disposizioni sulla fideiussione semplice, purché il credito gli sia stato notificato per scritto nei quattro mesi dal compimento del lavoro con esplicito richiamo alla fideiussione legale.
 
@@ -10486,6 +10486,7 @@ L’iscrizione dell’ipoteca del venditore, dei coeredi o dei membri di un’in
 <sup>6</sup> Se è accertato con sentenza che il fondo appartiene al patrimonio amministrativo, l’iscrizione provvisoria dell’ipoteca è cancellata. Questa è sostituita dalla fideiussione legale, purché siano adempiute le condizioni di cui al capoverso 4. Il termine è considerato osservato con l’iscrizione provvisoria dell’ipoteca.
 
 [^art_839-1]: Nuovo testo giusta la cifra I n. 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 ([RU **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 4845](https://fedlex.data.admin.ch/eli/fga/2007/756)).
+[^art_839-2]: Nuovo testo giusta la cifra II della LF del 20 dic. 2024 (Difetti di costruzione), in vigore dal 1° gen. 2026 (RU **20****25** 270; FF **20****22** 2743).
 
 ###### b. Grado
 
@@ -11951,7 +11952,7 @@ I fatti verificatisi sotto l’impero del diritto anteriore, ma dai quali al mom
 
 ###### 1*a*. Associazioni tenute all’iscrizione nel registro di commercio
 
-###### Art. 6*b*<sup>bis </sup>[^art_6bbis-1]
+###### Art. 6*b*<sup>bis</sup>[^art_6bbis-1]
 
 Le associazioni già esistenti di cui all’articolo 61 capoverso 2 devono adempiere gli obblighi secondo gli articoli 61*a* e 69 capoverso 2 entro 18 mesi dall’entrata in vigore della modifica del 19 marzo 2021. Le associazioni già esistenti di cui all’articolo 61 capoverso 2 numero 3 devono inoltre, entro tale termine, farsi iscrivere nel registro di commercio.
 
@@ -12309,7 +12310,7 @@ Le disposizioni della modifica del 17 giugno 2016 relative al segreto dell’ado
 
 [^art_12c-1]: Introdotto dalla cifra I n. 3 della LF del 30 giu. 1972 ([RU **1972** 2653](https://fedlex.data.admin.ch/eli/oc/1972/2819_2873_2653); [FF **1971** II 85](https://fedlex.data.admin.ch/eli/fga/1971/2___85)). Nuovo testo giusta la cifra I della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 ([RU **2017** 3699](https://fedlex.data.admin.ch/eli/oc/2017/425); [FF **2015** 793](https://fedlex.data.admin.ch/eli/fga/2015/94)).
 
-###### Art. 12*c*<sup>bis </sup>[^art_12cbis-1]
+###### Art. 12*c*<sup>bis</sup>[^art_12cbis-1]
 
 [^art_12cbis-1]: Introdotto dall’all. n. 2 della LF del 22 giu. 2001 relativa alla Convenzione dell’Aia sull’adozione e a provvedimenti per la protezione del minore nelle adozioni internazionali, ([RU **2002** 3988](https://fedlex.data.admin.ch/eli/oc/2002/639); [FF **1999** 4799](https://fedlex.data.admin.ch/eli/fga/1999/1_5795_5129_4799)). Abrogato dalla cifra I della LF del 17 giu. 2016 (Adozione), con effetto dal 1° gen. 2018 ([RU **2017** 3699](https://fedlex.data.admin.ch/eli/oc/2017/425); [FF **2015** 793](https://fedlex.data.admin.ch/eli/fga/2015/94)).
 
@@ -12363,7 +12364,7 @@ I contributi di mantenimento del figlio fissati prima dell’entrata in vigore d
 
 ###### 2. Procedimenti pendenti
 
-###### Art. 13*c*<sup>bis </sup>[^art_13cbis-1]
+###### Art. 13*c*<sup>bis</sup>[^art_13cbis-1]
 
 <sup>1</sup> Ai procedimenti pendenti al momento dell’entrata in vigore della modifica del 20 marzo 2015 si applica il nuovo diritto.
 
