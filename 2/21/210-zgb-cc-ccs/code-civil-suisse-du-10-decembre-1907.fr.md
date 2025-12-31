@@ -3,8 +3,8 @@ sr: "210"
 title: "Code civil suisse du 10 décembre 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20250101/fr"
-version_date: "2025-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20260101/fr"
+version_date: "2026-01-01"
 type: "Loi fédérale"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -13,7 +13,7 @@ source_format: "xml"
 
 # Code civil suisse
 
-du 10 décembre 1907 (État le 1<sup>er</sup> janvier 2025)
+du 10 décembre 1907 (État le 1<sup>er</sup> janvier 2026)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -3514,7 +3514,7 @@ Le droit de cité de l’enfant mineur est déterminé par les dispositions rela
 
 ###### III. Droit de l’enfant d’être entendu
 
-###### Art. 268*a*<sup>bis </sup>[^art_268abis-1]
+###### Art. 268*a*<sup>bis</sup>[^art_268abis-1]
 
 <sup>1</sup> L’enfant est entendu personnellement et de manière appropriée par l’autorité cantonale compétente pour la procédure d’adoption ou par un tiers nommé à cet effet, pour autant que son âge ou d’autres justes motifs ne s’y opposent pas.
 
@@ -3526,7 +3526,7 @@ Le droit de cité de l’enfant mineur est déterminé par les dispositions rela
 
 ###### IV. Représentation de l’enfant
 
-###### Art. 268*a*<sup>ter </sup>[^art_268ater-1]
+###### Art. 268*a*<sup>ter</sup>[^art_268ater-1]
 
 <sup>1</sup> L’autorité cantonale compétente pour la procédure d’adoption ordonne, si nécessaire, la représentation de l’enfant et désigne une personne expérimentée dans le domaine de l’assistance et en matière juridique.
 
@@ -3538,7 +3538,7 @@ Le droit de cité de l’enfant mineur est déterminé par les dispositions rela
 
 ###### V. Prise en considération de l’opinion de membres de la parenté
 
-###### Art. 268*a*<sup>quater </sup>[^art_268aquater-1]
+###### Art. 268*a*<sup>quater</sup>[^art_268aquater-1]
 
 <sup>1</sup> Lorsque le ou les adoptants ont des descendants, leur opinion doit être prise en considération.
 
@@ -4398,7 +4398,7 @@ L’autorité de protection de l’enfant prononce le retrait de l’autorité p
 
 ###### 3. Représentation de l’enfant
 
-###### Art. 314*a*<sup>bis </sup>[^art_314abis-1]
+###### Art. 314*a*<sup>bis</sup>[^art_314abis-1]
 
 <sup>1</sup> L’autorité de protection de l’enfant ordonne, si nécessaire, la représentation de l’enfant et désigne un curateur expérimenté en matière d’assistance et dans le domaine juridique.
 
@@ -4774,7 +4774,7 @@ Le statut juridique de l’enfant sous tutelle est le même que celui de l’enf
 
 ###### 2. Réclamation
 
-###### Art. 334<sup>bis </sup>[^art_334bis-1]
+###### Art. 334<sup>bis</sup>[^art_334bis-1]
 
 <sup>1</sup> L’indemnité équitable due aux enfants ou aux petits-enfants peut être réclamée dès le décès du bénéficiaire des prestations correspondantes.
 
@@ -10467,7 +10467,7 @@ L’hypothèque légale du vendeur, des cohéritiers ou des indivis sera inscrit
 
 <sup>2</sup> L’inscription doit être obtenue au plus tard dans les quatre mois qui suivent l’achèvement des travaux.
 
-<sup>3</sup> Elle n’a lieu que si le montant du gage est établi par la reconnaissance du propriétaire ou par le juge; elle ne peut être requise si le propriétaire fournit des sûretés suffisantes au créancier.
+<sup>3</sup> Elle n’a lieu que si le montant du gage est établi par la reconnaissance du propriétaire ou par le juge; elle ne peut être requise si le propriétaire fournit des sûretés suffisantes au créancier, intérêts moratoires pour une durée de dix ans compris.[^art_839-2]
 
 <sup>4</sup> Si l’immeuble fait incontestablement partie du patrimoine administratif et que la dette ne résulte pas de ses obligations contractuelles, le propriétaire répond envers les artisans et les entrepreneurs des créances reconnues ou constatées par jugement, conformément aux règles sur le cautionnement simple, pour autant que les créanciers aient fait valoir leur créance par écrit au plus tard dans les quatre mois qui suivent l’achèvement des travaux en se prévalant du cautionnement légal.
 
@@ -10476,6 +10476,7 @@ L’hypothèque légale du vendeur, des cohéritiers ou des indivis sera inscrit
 <sup>6</sup> S’il est constaté sur la base d’un jugement que l’immeuble fait partie du patrimoine administratif, l’inscription provisoire du gage est radiée. Pour autant que les conditions prévues à l’al. 4 soient remplies, le cautionnement légal la remplace. Le délai est réputé sauvegardé par l’inscription provisoire du droit de gage.
 
 [^art_839-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
+[^art_839-2]: Nouvelle teneur selon le ch. II de la LF du 20 déc. 2024 (Défauts de construction), en vigueur depuis le 1<sup>er</sup> janv. 2026 ([RO **2025** 270](https://fedlex.data.admin.ch/eli/oc/2025/270); [FF **2022** 2743](https://fedlex.data.admin.ch/eli/fga/2022/2743)).
 
 ###### b. Rang
 
@@ -11939,7 +11940,7 @@ Les effets juridiques de faits qui se sont passés sous l’empire de la loi anc
 
 ###### 1*a*. Associations tenues de s’inscrire au registre du commerce
 
-###### Art. 6*b*<sup>bis </sup>[^art_6bbis-1]
+###### Art. 6*b*<sup>bis</sup>[^art_6bbis-1]
 
 Les associations existantes visées à l’art. 61, al. 2, doivent se conformer aux prescriptions des art. 61*a* et 69, al. 2, dans les 18 mois suivant l’entrée en vigueur de la modification du 19 mars 2021. Les associations existantes visées à l’art. 61, al. 2, ch. 3, doivent en outre, dans le même délai, s’inscrire au registre du commerce.
 
@@ -11999,7 +12000,7 @@ Les procédures pendantes sont soumises au nouveau droit dès l’entrée en vig
 
 ###### 1. Principe
 
-###### Art. 7*a*<sup>bis </sup>[^art_7abis-1]
+###### Art. 7*a*<sup>bis</sup>[^art_7abis-1]
 
 <sup>1</sup> Le divorce est régi par le nouveau droit dès l’entrée en vigueur de la loi fédérale du 26 juin 1998[^art_7abis-2].
 
@@ -12300,7 +12301,7 @@ Les dispositions de la modification du 17 juin 2016 relatives au secret de l’a
 
 [^art_12c-1]: Introduit par le ch. I 3 de la LF du 30 juin 1972 ([RO **1972** 2873](https://fedlex.data.admin.ch/eli/oc/1972/2819_2873_2653); [FF **1971** I 1222](https://fedlex.data.admin.ch/eli/fga/1971/1_1200_1222_85)). Nouvelle teneur selon le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1<sup>er</sup> janv. 2018 ([RO **2017** 3699](https://fedlex.data.admin.ch/eli/oc/2017/425); [FF **2015** 835](https://fedlex.data.admin.ch/eli/fga/2015/94)).
 
-###### Art. 12*c*<sup>bis </sup>[^art_12cbis-1]
+###### Art. 12*c*<sup>bis</sup>[^art_12cbis-1]
 
 [^art_12cbis-1]: Introduit par l’annexe ch. 2 de la LF du 22 juin 2001 relative à la Conv. de La Haye sur l’adoption et aux mesures de protection de l’enfant en cas d’adoption internationale ([RO **2002** 3988](https://fedlex.data.admin.ch/eli/oc/2002/639); [FF **1999** 5129](https://fedlex.data.admin.ch/eli/fga/1999/1_5795_5129_4799)). Abrogé par le ch. I de la LF du 17 juin 2016 (Droit de l’adoption), avec effet au 1<sup>er</sup> janv. 2018 ([RO **2017** 3699](https://fedlex.data.admin.ch/eli/oc/2017/425); [FF **2015** 835](https://fedlex.data.admin.ch/eli/fga/2015/94)).
 
@@ -12354,7 +12355,7 @@ Les contributions d’entretien destinées à l’enfant qui ont été fixées d
 
 ###### 2. Procédures en cours
 
-###### Art. 13*c*<sup>bis </sup>[^art_13cbis-1]
+###### Art. 13*c*<sup>bis</sup>[^art_13cbis-1]
 
 <sup>1</sup> Les procédures en cours à l’entrée en vigueur de la modification du 20 mars 2015 sont soumises au nouveau droit.
 
@@ -12471,7 +12472,7 @@ Les contributions d’entretien destinées à l’enfant qui ont été fixées d
 
 ###### a. Originaire
 
-###### Art. 20<sup>bis </sup>[^art_20bis-1]
+###### Art. 20<sup>bis</sup>[^art_20bis-1]
 
 La propriété par étages régie par l’ancien droit cantonal est soumise aux dispositions nouvelles, même si les étages ou parties d’étages ne constituent pas des appartements ou des locaux commerciaux formant un tout.
 
@@ -12479,7 +12480,7 @@ La propriété par étages régie par l’ancien droit cantonal est soumise aux 
 
 ###### b. Transformée
 
-###### Art. 20<sup>ter </sup>[^art_20ter-1]
+###### Art. 20<sup>ter</sup>[^art_20ter-1]
 
 <sup>1</sup> Les cantons peuvent aussi soumettre aux nouvelles dispositions la propriété par étages inscrite au registre foncier dans les formes prévues par la loi entrée en vigueur le 1<sup>er</sup> janvier 1912.
 
@@ -12489,7 +12490,7 @@ La propriété par étages régie par l’ancien droit cantonal est soumise aux 
 
 ###### c. Épuration des registres fonciers
 
-###### Art. 20<sup>quater </sup>[^art_20quater-1]
+###### Art. 20<sup>quater</sup>[^art_20quater-1]
 
 En vue de soumettre à la loi nouvelle les propriétés par étages transformées et d’inscrire les propriétés par étages originaires, les cantons peuvent prescrire l’épuration des registres fonciers et édicter à cet effet des dispositions de procédure spéciales.
 

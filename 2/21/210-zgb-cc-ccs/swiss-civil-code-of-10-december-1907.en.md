@@ -3,8 +3,8 @@ sr: "210"
 title: "Swiss Civil Code of 10 December 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20250101/en"
-version_date: "2025-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20260101/en"
+version_date: "2026-01-01"
 type: "Federal act"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 English is not an official language of the Swiss Confederation. This translation is provided for information purposes only and has no legal force.
 
-of 10 December 1907 (Status as of 1 January 2025)
+of 10 December 1907 (Status as of 1 January 2026)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -462,7 +462,7 @@ Adults subject to a general deputyship are domiciled at the location of the adul
 
 <sup>2</sup> ...[^art_28l-2]
 
-<sup>3</sup> and <sup>4</sup> ...[^art_28l-3]
+<sup>3 and <sup>4</sup></sup> ...[^art_28l-3]
 
 [^art_28l-1]: Inserted by No I of the FA of 16 Dec. 1983, in force since 1 July 1985 ([AS **1984** 778](https://fedlex.data.admin.ch/eli/oc/1984/778_778_778); [BBl **1982** II 636](https://fedlex.data.admin.ch/eli/fga/1982/2_636_661_628)).
 [^art_28l-2]: Repealed by Annex No 2 of the Civil Jurisdiction Act of 24 March 2000, with effect from 1 Jan. 2001 ([AS **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); BBl **1999** 2829).
@@ -3559,19 +3559,19 @@ The citizenship of a minor is determined by provisions governing the legal effec
 
 ###### IV. Representation for the child
 
-###### Art. 268*a*<sup>ter </sup>[^art_268ater-1]
+###### Art. 268*a*<sup>ter</sup>[^art_268ater-1]
 
 <sup>1</sup> The cantonal authority responsible for the adoption procedure shall order the child to be represented and appoint a person experienced in welfare and legal matters as the child's deputy.
 
 <sup>2</sup> If a child with the capacity to consent so requests, a representative must be appointed.
 
-<sup>3</sup> The child may challenge the rejection of his or her request by filing an objection.
+<sup>3</sup> The child may challenge the rejection of his or her request by filing an appeal.
 
 [^art_268ater-1]: Inserted by No I of the FA of 17 June 2016 (Adoption), in force since 1 Jan. 2018 ([AS **2017** 3699](https://fedlex.data.admin.ch/eli/oc/2017/425); [BBl **2015** 877](https://fedlex.data.admin.ch/eli/fga/2015/94)).
 
 ###### V. Taking account of the attitude of family members
 
-###### Art. 268*a*<sup>quater </sup>[^art_268aquater-1]
+###### Art. 268*a*<sup>quater</sup>[^art_268aquater-1]
 
 <sup>1</sup> Where the persons wishing to adopt have issue of their own, the latter’s attitude to the adoption must be taken into account.
 
@@ -4189,26 +4189,22 @@ Each spouse must give the other reasonable support in exercising parental respon
 
 [^asepties_foster_parents-1]: Amended by No I of the FA of 17 June 2016 (Adoption), in force since 1 Jan. 2018 ([AS **2017** 3699](https://fedlex.data.admin.ch/eli/oc/2017/425); [BBl **2015** 877](https://fedlex.data.admin.ch/eli/fga/2015/94)).
 
-###### Art. 300[^art_300-1]
-
-<sup>1</sup> If a child is placed in foster care with third parties, unless the relevant orders provide otherwise, these third parties exercise parental responsibility over the child in loco parentis to the extent required for the proper fulfilment of their duties.
-
-<sup>2</sup> Foster parents must be consulted before any important decisions are taken regarding the child.
-
-[^art_300-1]: Amended by No I 1 of the FA of 25 June 1976, in force since 1 Jan. 1978 ([AS **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [BBl **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
-
 ###### B. Scope
 
 ###### I. In general
 
-###### Art. 301[^art_301-1]
+###### Art. 300[^art_300-1]
+
+<sup>1</sup> If a child is placed in foster care with third parties, unless the relevant orders provide otherwise, these third parties exercise parental responsibility over the child in loco parentis to the extent required for the proper fulfilment of their duties.
+
+<sup>2</sup> Foster parents must be consulted before any important decisions are taken regarding the child. <br>**Art. 301**[^art_300-2]
 
 <sup>1</sup> The parents raise and care for a child with his or her best interests in mind and take all necessary decisions unless the child has capacity to act.
 
 <sup>1bis</sup> The parent who is taking care of the child may decide alone if:
 
 - 1. the matter is routine or urgent;
-- 2. the other parent cannot be consulted without incurring unreasonable trouble or expense.[^art_301-2]
+- 2. the other parent cannot be consulted without incurring unreasonable trouble or expense.[^art_300-3]
 
 <sup>2</sup> The child owes his or her parents obedience; according to how mature the child is, the parents shall allow the child the freedom to shape his or her own life and, wherever feasible, take due account of the child’s opinion in important matters.
 
@@ -4216,8 +4212,9 @@ Each spouse must give the other reasonable support in exercising parental respon
 
 <sup>4</sup> The parents give the child his or her first name.
 
-[^art_301-1]: Amended by No I 1 of the FA of 25 June 1976, in force since 1 Jan. 1978 ([AS **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [BBl **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
-[^art_301-2]: Inserted by No I of the FA of 21 June 2013 (Parental Responsibility), in force since 1 July 2014 ([AS **2014** 357](https://fedlex.data.admin.ch/eli/oc/2014/53); [BBl **2011** 9077](https://fedlex.data.admin.ch/eli/fga/2011/1580)).
+[^art_300-1]: Amended by No I 1 of the FA of 25 June 1976, in force since 1 Jan. 1978 ([AS **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [BBl **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
+[^art_300-2]: Amended by No I 1 of the FA of 25 June 1976, in force since 1 Jan. 1978 ([AS **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [BBl **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
+[^art_300-3]: Inserted by No I of the FA of 21 June 2013 (Parental Responsibility), in force since 1 July 2014 ([AS **2014** 357](https://fedlex.data.admin.ch/eli/oc/2014/53); [BBl **2011** 9077](https://fedlex.data.admin.ch/eli/fga/2011/1580)).
 
 ###### II. Deciding on the place of residence
 
@@ -4435,7 +4432,7 @@ The child protection authority shall withdraw parental responsibility:[^art_312-
 
 ###### 3. Representation for the child
 
-###### Art. 314*a*<sup>bis </sup>[^art_314abis-1]
+###### Art. 314*a*<sup>bis</sup>[^art_314abis-1]
 
 <sup>1</sup> If necessary, the child protection authority shall order the child to be represented and appoint a person experienced in welfare and legal matters as the child's deputy.
 
@@ -4813,7 +4810,7 @@ A child subject to guardianship has the same legal status as a child subject to 
 
 ###### 2. Asserting claims
 
-###### Art. 334<sup>bis </sup>[^art_334bis-1]
+###### Art. 334<sup>bis</sup>[^art_334bis-1]
 
 <sup>1</sup> The compensation due to children or grandchildren may be claimed on the debtor’s death.
 
@@ -5180,7 +5177,7 @@ The exercise of the right to act as representative is governed by the provisions
 - 2. a deputy with a right to act as representative in relation to medical procedures;
 - 3. any person who as a spouse or registered partner cohabits with the person lacking capacity of judgement or who regularly and personally provides him or her with support;
 - 4. any person who cohabits with the person lacking capacity of judgement and who regularly and personally provides him or her with support;
-- 5. issue who regularly and personally provide the person lacking capacity of judgement with support;
+- 5. children and descendants who regularly and personally provide the person lacking capacity of judgement with support;
 - 6. the parents, if they regularly and personally provide the person lacking capacity of judgement with support;
 - 7. siblings, if they regularly and personally provide the person lacking capacity of judgement with support.
 
@@ -8654,7 +8651,7 @@ The cantons are authorised to set minimum separation distances for plantations d
 
 ###### Art. 689
 
-<sup>1</sup> Every landowner is obliged to receive the waters flowing naturally from a higher-lying parcel of land, such as rain water, melting snow and water from unchannelled springs.
+<sup>1</sup> Every landowner is obliged to receive the waters flowing naturally from a higher-lying parcel of land, such as rainwater, melting snow and water from unchannelled springs.
 
 <sup>2</sup> No person may alter the natural course of flow to his or her neighbour’s damage.
 
@@ -9862,7 +9859,7 @@ The provisions governing the exercise of the right of reversion apply to all rig
 
 ###### Art. 779*i*[^art_779i-1]
 
-<sup>1</sup> Provided the building right is recorded in the land register, the landowner is entitled to established a lien thereon against each current holder as security for up to three annual payments.
+<sup>1</sup> Provided the building right is recorded in the land register, the landowner is entitled to establish a lien thereon against each current holder as security for up to three annual payments.
 
 <sup>2</sup> Where the remuneration does not consist of equal annual payments, the landowner is entitled to record a statutory lien for an amount aggregating three annual payments.
 
@@ -10506,7 +10503,7 @@ A lien in favour of the vendor, co-heirs or co-owners in undivided shares must b
 
 <sup>2</sup> Application for such entry must be made within four months of completion of the work.
 
-<sup>3</sup> The lien is entered only if the claim has been acknowledged by the owner or confirmed in a court judgment and may not be requested if the owner provides the claimant with adequate security.
+<sup>3</sup> The lien is entered only if the claim has been acknowledged by the owner or confirmed in a court judgment and may not be requested if the owner provides the claimant with adequate security for the claim together with default interest for the period of ten years.[^art_839-2]
 
 <sup>4</sup> If the property is indisputably administrative assets and if the owner's liability for the debt is not based on contractual obligations, the owner shall be liable to the tradesmen or building contractor for debts that are acknowledged or determined by a court in accordance with the provisions on a debt subject to a simple surety, provided a written claim for the debt making reference to the statutory surety was made against the owner no later than four months after completion of the work.
 
@@ -10515,6 +10512,7 @@ A lien in favour of the vendor, co-heirs or co-owners in undivided shares must b
 <sup>6</sup> If it is held in a court judgment that the immovable property constitutes administrative assets, the provisional recording of the lien must be deleted. It shall be replaced by the statutory surety provided the requirements of paragraph 4 are met. The deadline is met with the provisional recording of the lien.
 
 [^art_839-1]: Amended by No I 1 of the FA of 11 Dec. 2009 (Register Mortgage Certificates and other amendments to Property Law), in force since 1 Jan. 2012 ([AS **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [BBl **2007** 5283](https://fedlex.data.admin.ch/eli/fga/2007/756)).
+[^art_839-2]: Amended by No II of the FA of 20 Dec. 2024 (Construction Defects), in force since 1 Jan. 2026 ([AS **2025** 270](https://fedlex.data.admin.ch/eli/oc/2025/270); [BBl **2022** 2743](https://fedlex.data.admin.ch/eli/fga/2022/2743)).
 
 ###### b. Rank
 
@@ -11982,7 +11980,7 @@ The legal effects of circumstances which occurred while the previous law was sti
 
 ###### 1*a*. Associations that must be entered in the commercial register
 
-###### Art. 6*b*<sup>bis </sup>[^art_6bbis-1]
+###### Art. 6*b*<sup>bis</sup>[^art_6bbis-1]
 
 Existing associations in accordance with Article 61 paragraph 2 must meet the requirements specified in Articles 61*a* and 69 paragraph 2 within 18 months of the Amendment of 19 March 2021 coming into force. Existing associations in accordance with Article 61 paragraph 2 number 3 must also be entered in the commercial register within this period.
 
@@ -11999,7 +11997,7 @@ The provisions of the Amendment of 16 December 2005[^art_6c-2] relating to accou
 
 ###### 3. Employee benefits schemes
 
-###### Art. 6*c*<sup>bis </sup>[^art_6cbis-1]
+###### Art. 6*c*<sup>bis</sup>[^art_6cbis-1]
 
 The competent supervisory authority may at the request of the board of trustees amend the objects of an employee benefits scheme in accordance with Article 89*a* paragraph 7 established before the Amendment of 14 June 2024 came into force, provided the amendment of the objects involves their extension to include benefits under Article 89*a* paragraph 8 number 4.
 
@@ -12042,7 +12040,7 @@ The new law applies to proceedings that are already pending when the amendment o
 
 ###### 1. Principle
 
-###### Art. 7*a*<sup>bis </sup>[^art_7abis-1]
+###### Art. 7*a*<sup>bis</sup>[^art_7abis-1]
 
 <sup>1</sup> Divorce proceedings are governed by the new law as soon as the Federal Act of 26 June 1998[^art_7abis-2] has come into force.
 
@@ -12513,7 +12511,7 @@ The child may apply for the revision of any maintenance payments set in an appro
 
 ###### a. Original
 
-###### Art. 20<sup>bis </sup>[^art_20bis-1]
+###### Art. 20<sup>bis</sup>[^art_20bis-1]
 
 Condominium governed by the former cantonal law is subject to the new provisions of this Code even if the storeys or parts of storeys are not divided into self-contained dwellings or business units.
 
@@ -12521,7 +12519,7 @@ Condominium governed by the former cantonal law is subject to the new provisions
 
 ###### b. Converted
 
-###### Art. 20<sup>ter </sup>[^art_20ter-1]
+###### Art. 20<sup>ter</sup>[^art_20ter-1]
 
 <sup>1</sup> The cantons may also make condominium recorded in the land register in forms that accord with the law that came into force on 1 January 1912 subject to the new regulations on condominium.
 
@@ -12531,7 +12529,7 @@ Condominium governed by the former cantonal law is subject to the new provisions
 
 ###### c. Correction of the land registers
 
-###### Art. 20<sup>quater </sup>[^art_20quater-1]
+###### Art. 20<sup>quater</sup>[^art_20quater-1]
 
 In order to make the converted condominium subject to the new regulations and to register existing condominium, the cantons may order the correction of the land registers and issue special procedural regulations for this purpose.
 
@@ -12968,7 +12966,7 @@ Art. 7*a*–7*i*
 
 ## Text of the Previous Provisions[^text_of_the_previous_provisions_of_title-1] of Title Six
 
-[^text_of_the_previous_provisions_of_title-1]: BS **2** 3. These provisions apply as transitional law insofar as provided by Art. 9*a* ff. Final Title (Revision of Marital Law of 5 Oct. 1984). The provisions have not been translated into English.
+[^text_of_the_previous_provisions_of_title-1]: BS **2** 3. These provisions apply as transitional law insofar as provided by Art. 9*a* ff. Final Title (Revision of Marital Law of 5 Oct. 1984). The provisions have not been translated into English..
 
 ### Title Six: Marital Property Law
 
