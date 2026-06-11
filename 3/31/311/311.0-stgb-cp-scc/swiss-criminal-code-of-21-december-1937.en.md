@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Swiss Criminal Code of 21 December 1937"
 short: "SCC"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20260101/en"
-version_date: "2026-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20260612/en"
+version_date: "2026-06-12"
 type: "Federal act"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 English is not an official language of the Swiss Confederation. This translation is provided for information purposes only and has no legal force.
 
-of 21 December 1937 (Status as of 1 January 2026)
+of 21 December 1937 (Last amended on 12 June 2026)
 
 The Federal Assembly the Swiss Confederation,
 
@@ -444,7 +444,7 @@ If an entitled person files a complaint against one person who participated in t
 
 ###### Art. 35
 
-<sup>1</sup> The executive authority shall specify that the offender make payment within a period of between one and six months.[^art_35-1] It may stipulate payment by instalments and on request may extend the period allowed.<br>
+<sup>1</sup> The executive authority shall specify that the offender make payment within a period of between one and six months.[^art_35-1] It may stipulate payment by instalments and on request may extend the period allowed.
 
 <sup>2</sup> If there is justified suspicion that the offender will fail to pay the monetary penalty, the executive authority may request immediate payment or the provision of security.
 
@@ -509,7 +509,7 @@ If an entitled person files a complaint against one person who participated in t
 
 <sup>3</sup> The suspension of the execution of a sentence may also be refused if the offender has failed to make a reasonable effort to compensate for any loss or damage they may have caused.
 
-<sup>4</sup> A suspended sentence may be combined with a fine in accordance with Article 106.[^art_42-3]
+<sup>4</sup> A suspended sentence may be combined with a fine in accordance with Article 106.[^art_42-3] <br>
 
 [^art_42-1]: Amended by No I 1 of the FA of 19 June 2015 (Amendments to the Law of Criminal Sanctions), in force since 1 Jan. 2018 ([AS **2016** 1249](https://fedlex.data.admin.ch/eli/oc/2016/249); [BBl **2012** 4721](https://fedlex.data.admin.ch/eli/fga/2012/670)).
 [^art_42-2]: Amended by No I 1 of the FA of 19 June 2015 (Amendments to the Law of Criminal Sanctions), in force since 1 Jan. 2018 ([AS **2016** 1249](https://fedlex.data.admin.ch/eli/oc/2016/249); [BBl **2012** 4721](https://fedlex.data.admin.ch/eli/fga/2012/670)).
@@ -595,7 +595,7 @@ The court shall reduce the sentence if:
 - b. the offender was seriously provoked by the conduct of the person suffering injury;
 - c. the offender acted in a state of extreme emotion that was excusable in the circumstances or while under serious psychological stress;
 - d. the offender has shown genuine remorse, and in particular has made reparation for the injury, damage or loss caused, insofar as this may reasonably be expected of them;
-- e. the need for punishment has been substantially reduced due to the time that has elapsed since the offence, and the offender has been of good conduct in this period.<br>
+- e. the need for punishment has been substantially reduced due to the time that has elapsed since the offence, and the offender has been of good conduct in this period.
 
 ###### Effect
 
@@ -619,7 +619,7 @@ The court shall reduce the sentence if:
 
 ###### Art. 50
 
-Where a judgment must be justified, the court shall also specify the circumstances taken into account in determining the sentence and their weighting.**<br>**
+Where a judgment must be justified, the court shall also specify the circumstances taken into account in determining the sentence and their weighting.<br>
 
 ###### 5. Taking account of time spend on remand
 
@@ -659,7 +659,7 @@ If the offender has made reparation for the loss, damage or injury or made every
 
 ###### Art. 54
 
-If the offender is so seriously affected by the immediate consequences of their act that a penalty would be inappropriate, the responsible authorities shall refrain from prosecuting them, bringing them to court or punishing them.**<br>**
+If the offender is so seriously affected by the immediate consequences of their act that a penalty would be inappropriate, the responsible authorities shall refrain from prosecuting them, bringing them to court or punishing them.<br>
 
 ###### 2. General provisions
 
@@ -818,7 +818,7 @@ If the offender is so seriously affected by the immediate consequences of their 
 
 <sup>4</sup> The deprivation of liberty associated with the measure amounts to a maximum of four years. In the event of the recall to custody following release on parole, it may not exceed a maximum of six years. The measure must be revoked when the offender reaches the age of 30.
 
-<sup>5</sup> If the offender was convicted of an offence committed before reaching 18 years of age, the measure may be implemented in an institution for minors.**<br>**
+<sup>5</sup> If the offender was convicted of an offence committed before reaching 18 years of age, the measure may be implemented in an institution for minors.<br>
 
 ###### Parole
 
@@ -1010,7 +1010,7 @@ If the offender is so seriously affected by the immediate consequences of their 
 - a. a report from the institution board;
 - b. an independent specialist assessment in terms of Article 56 paragraph 4;
 - c. its hearing of a committee in accordance with Article 62*d* paragraph 2;
-- d. its hearing of the offender.**<br>**
+- d. its hearing of the offender.<br>
 
 [^art_64b-1]: Amended by No I of the FA of 24 March 2006 (Revision of the Law on Sanctions and the Register of Convictions), in force since 1 Jan. 2007 ([AS **2006** 3539](https://fedlex.data.admin.ch/eli/oc/2006/550)3544; [BBl **2005** 4689](https://fedlex.data.admin.ch/eli/fga/2005/735)).
 
@@ -1101,7 +1101,7 @@ If the offender is so seriously affected by the immediate consequences of their 
 [^art_66a-11]: [SR **0.518.12**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/1960), [**0.518.23**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/1964), [**0.518.42**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/1966), [**0.518.51**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/1967)
 [^art_66a-12]: [SR **142.20**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4851)
 [^art_66a-13]: [SR **812.121**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9339)
-[^art_66a-14]: Inserted by Annex No II 2 of the FedD of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 ([AS **2021** 360](https://fedlex.data.admin.ch/eli/oc/2021/360); [BBl **2018** 6427](https://fedlex.data.admin.ch/eli/fga/2018/2301)).
+[^art_66a-14]: Inserted by Annex No II 2 of the FedD of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 (AS 2021 360; [BBl **2018** 6427](https://fedlex.data.admin.ch/eli/fga/2018/2301)).
 [^art_66a-15]: [SR **121**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4758)
 
 ###### b. Non-mandatory expulsion
@@ -1570,7 +1570,7 @@ Solitary confinement in the form of uninterrupted separation from other prison i
 
 ###### Art. 82
 
-Where they show the required aptitude and the possibility exists, prison inmates shall be given the opportunity to undergo basic and advanced training appropriate to their skills.
+Where they show the required aptitude and the possibility exists, prison inmates shall be given the opportunity to undergo basic and advanced training appropriate to their skills. <br>
 
 ###### Wages
 
@@ -2960,9 +2960,9 @@ Any person who uses a telecommunications installation in order to cause distress
 
 ###### Art. 179<sup>novies</sup>[^art_179novies-1]
 
-Any person who without authorisation obtains personal data that are particularly sensitive and that are not publicly accessible shall be liable on complaint to a custodial sentence not exceeding three years or to a monetary penalty.
-
 [^art_179novies-1]: Inserted by Annex No 4 of the FA of 19 June 1992 on Data Protection, ([AS **1993** 1945](https://fedlex.data.admin.ch/eli/oc/1993/1945_1945_1945); [BBl **1988** II 413](https://fedlex.data.admin.ch/eli/fga/1988/2_413_421_353)). Amended by Annex 1 No II 26 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
+
+###### Any person who without authorisation obtains personal data that are particularly sensitive and that are not publicly accessible shall be liable on complaint to a custodial sentence not exceeding three years or to a monetary penalty.
 
 ##### Identity theft
 
@@ -3012,7 +3012,7 @@ Any person who, by the use of force or the threat of serious detriment or other 
 
 Any person who persistently pursues, harasses or threatens another person in a manner that is likely to significantly restrict that person’s freedom to live their life as they wish shall, on complaint, be liable to a custodial sentence not exceeding three years or a monetary penalty.
 
-[^art_181b-1]: Inserted by No I of the FA of 20 June 2025 (Improving Criminal Law Protection against Stalking), in force since 1 Jan. 2026 (AS **2025** 740; BBl **2024** 751, 1219)
+[^art_181b-1]: Inserted by No I of the FA of 20 June 2025 (Improving Criminal Law Protection against Stalking), in force since 1 Jan. 2026 ([AS **2025** 740](https://fedlex.data.admin.ch/eli/oc/2025/740); [BBl **2024** 751](https://fedlex.data.admin.ch/eli/fga/2024/751), [1219](https://fedlex.data.admin.ch/eli/fga/2024/1219)).
 
 #### Trafficking in human beings
 
@@ -3763,7 +3763,7 @@ makes alterations to weights and measures, scales or other measuring instruments
 
 makes use of forged or falsified weights and measures, scales or other measuring instruments,
 
-shall be liable to a custodial sentence not exceeding five years or to a monetary penalty. <br>
+shall be liable to a custodial sentence not exceeding five years or to a monetary penalty.
 
 #### Forfeiture
 
@@ -4128,7 +4128,7 @@ Articles 264*d*–264*j* apply in connection with international armed conflicts 
 
 <sup>4</sup> In less serious cases under paragraph 1 letters c–g, a custodial sentence of not less than one year may be imposed.
 
-[^art_264c-1]: Geneva Convention of 12 Aug. 1949 for the Amelioration of the Condition of the Wounded and Sick in Armed Forces in the Field (GA I), [SR **0.518.12**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/1960); Geneva Convention of 12 Aug. 1949 for the Amelioration of the Condition of the Wounded and Sick and Shipwrecked Members of Armed Forces at Sea (GA II), [SR **0.518.23**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/1964); Geneva Convention of 12 Aug. 1949 relative to the Treatment of Prisoners of War (GA III), [SR **0.518.42**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/1966); Geneva Convention of 12 Aug. 1949 relative to the Protection of Civilian Persons in Time of War (GA IV), [SR **0.518.51**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/1967).
+[^art_264c-1]: Geneva Convention of 12 Aug. 1949 for the Amelioration of the Condition of the Wounded and Sick in Armed Forces in the Field (GA I), [SR **0.**518**.12**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/1960); Geneva Convention of 12 Aug. 1949 for the Amelioration of the Condition of the Wounded and Sick and Shipwrecked Members of Armed Forces at Sea (GA II), [SR **0.518.23**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/1964); Geneva Convention of 12 Aug. 1949 relative to the Treatment of Prisoners of War (GA III), [SR **0.518.42**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/1966); Geneva Convention of 12 Aug. 1949 relative to the Protection of Civilian Persons in Time of War (GA IV), [SR **0.518.51**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/1967).
 
 #### 3. Other war crimes
 
@@ -4586,7 +4586,7 @@ Public officials also include employees of undertakings in terms of the Railways
 [^art_286-1]: Amended by No I of the FA of 5 Oct. 1950, in force since 5 Jan. 1951 ([AS **1951** 1](https://fedlex.data.admin.ch/eli/oc/1951/1_1_1)16; BBl **1949** 1 1249).
 [^art_286-2]: [SR **742.101**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/8719)
 [^art_286-3]: [SR **745.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/8886)
-[^art_286-4]: [[AS **2009** 5597](https://fedlex.data.admin.ch/eli/oc/2009/679), [6019](https://fedlex.data.admin.ch/eli/oc/2009/737); [**2012** 5619](https://fedlex.data.admin.ch/eli/oc/2012/656)No I 5; [**2013** 1603](https://fedlex.data.admin.ch/eli/oc/2013/375). [AS **2016** 1845](https://fedlex.data.admin.ch/eli/oc/2016/328)Annex No I 1]. See now: the FA of 25 Sept. 2015 ([SR **742.41**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/8823)).
+[^art_286-4]: [AS 2009 5597, 6019; **2012** 5619 No I 5; **2013** 1603. [AS **2016** 1845](https://fedlex.data.admin.ch/eli/oc/2016/328)Annex No I 1]. See now: the FA of 25 Sept. 2015 ([SR **742.41**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/8823)).
 [^art_286-5]: [SR **745.2**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/8894)
 [^art_286-6]: Amended by Art. 11 para. 2 of the FA of 18 June 2010 on the Security Units of Public Transport Companies, in force since 1 Oct. 2011 ([AS **2011** 3961](https://fedlex.data.admin.ch/eli/oc/2011/565); [BBl **2010** 891](https://fedlex.data.admin.ch/eli/fga/2010/156)[915](https://fedlex.data.admin.ch/eli/fga/2010/158)).
 
@@ -4916,7 +4916,7 @@ Any public official who, with the intention of securing a gain for themselves or
 
 ##### Art. 314[^art_314-1]
 
-Any member of an authority or public official who, in the course of a legal transaction and, with the intention of obtaining an unlawful advantage for themselves or another, damages the public interests that they have a duty to safeguard shall be liable to a custodial sentence not exceeding five years or to a monetary penalty.<br>
+Any member of an authority or public official who, in the course of a legal transaction and, with the intention of obtaining an unlawful advantage for themselves or another, damages the public interests that they have a duty to safeguard shall be liable to a custodial sentence not exceeding five years or to a monetary penalty.
 
 [^art_314-1]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 ([AS **2023** 259](https://fedlex.data.admin.ch/eli/oc/2023/259); [BBl **2018** 2827](https://fedlex.data.admin.ch/eli/fga/2018/1154)).
 
@@ -4953,7 +4953,7 @@ shall be liable to a custodial sentence not exceeding five years or to a monetar
 [^art_317bis-2]: [SR **121**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4758)
 [^art_317bis-3]: Amended by Annex No II 2 of the FedD of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 ([AS **2021** 360](https://fedlex.data.admin.ch/eli/oc/2021/360); [BBl **2018** 6427](https://fedlex.data.admin.ch/eli/fga/2018/2301)).
 [^art_317bis-4]: Amended by Annex No II 5 of the Intelligence Service Act of 25 Sept. 2015, in force since 1 Sept. 2017 ([AS **2017** 4095](https://fedlex.data.admin.ch/eli/oc/2017/494); [BBl **2014** 2105](https://fedlex.data.admin.ch/eli/fga/2014/407)).
-[^art_317bis-5]: [SR **312.2**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6221)
+[^art_317bis-5]: [SR 312**.2**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6221)
 [^art_317bis-6]: Inserted by Annex No 3 of the FA of 23 Dec. 2011 on Extra-Procedural Witness Protection, in force since 1 Jan. 2013 ([AS **2012** 6715](https://fedlex.data.admin.ch/eli/oc/2012/814); [BBl **2011** 1](https://fedlex.data.admin.ch/eli/fga/2011/1)).
 
 #### Issuing a false medical certificate
@@ -5610,11 +5610,11 @@ The competent federal authorities may only disclose personal data if there is a 
 
 <sup>2</sup> The FADP[^art_352-2] applies to the exchange of information in connection with searches for missing persons and the identification of unknown persons and for administrative purposes.[^art_352-3]
 
-<sup>3</sup> The Federal Office may provide information directly to the Central Bureaus of other states provided the recipient state is subject to the INTERPOL data protection regulations.
-
 [^art_352-1]: [SR **351.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6277)
 [^art_352-2]: [SR **235.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5993)
 [^art_352-3]: Amended by Annex 1 No II 26 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
+
+###### <sup>3</sup> The Federal Office may provide information directly to the Central Bureaus of other states provided the recipient state is subject to the INTERPOL data protection regulations.
 
 ##### d. Financial aid and other payments[^d_financial_aid_and_other_payments-1]
 
@@ -5641,16 +5641,16 @@ The Confederation may provide financial aid and make payments to INTERPOL.
 - g. the cantonal police authorities;
 - h. the cantonal migration authorities.[^art_354-3]
 
-<sup>3</sup> Personal data that relates data in accordance with paragraph 1 shall be processed in separate information systems; the procedure is subject to the provisions of the Federal Act of 13 June 2008[^art_354-4] on Federal Police Information Systems, the Asylum Act of 26 June 1998[^art_354-5] and the Foreign Nationals and Integration Act of 16 December 2005[^art_354-6] and the Customs Act of 18 March 2005[^art_354-7].<br>
+<sup>3</sup> Personal data that relates to data in accordance with paragraph 1 shall be processed in separate information systems; the procedure is subject to the provisions of the Federal Act of 13 June 2008[^art_354-4] on Federal Police Information Systems, the Asylum Act of 26 June 1998[^art_354-5], the Foreign Nationals and Integration Act of 16 December 2005[^art_354-6], the Federal Act of 20 June 2003[^art_354-7] on the Information System on Matters relating to Foreign Nationals and Asylum, and the Customs Act of 18 March 2005[^art_354-8].[^art_354-9]
 
 <sup>4</sup> The data may be used:
 
-- a. until the expiry of the deadlines for the deletion of DNA profiles specified in Articles 16–19 des DNA Profiling Act of 20 June 2003[^art_354-8]; or
-- b.[^art_354-9] in the case of a conviction for a contravention: for up to five years from the date of the judgment, provided the judgment is final.[^art_354-10]
+- a. until the expiry of the deadlines for the deletion of DNA profiles specified in Articles 16–19 des DNA Profiling Act of 20 June 2003[^art_354-10]; or
+- b.[^art_354-11] in the case of a conviction for a contravention: for up to five years from the date of the judgment, provided the judgment is final.[^art_354-12]
 
-<sup>5</sup> The Federal Council shall regulate the details, and in particular the retention period for data that is recorded outside criminal proceedings, the deletion procedure and cooperation with the cantons. It shall regulate the transmission of criminal records data by the competent federal authorities and the cantons.[^art_354-11]
+<sup>5</sup> The Federal Council shall regulate the details, and in particular the retention period for data that is recorded outside criminal proceedings, the deletion procedure and cooperation with the cantons. It shall regulate the transmission of criminal records data by the competent federal authorities and the cantons.[^art_354-13]
 
-<sup>6</sup> SEM or the Federal Office of Police (fedpol) may transmit the data in an automated procedure to the national section of the Schengen Information System (SIS) for the purpose of issuing alerts.[^art_354-12]
+<sup>6</sup> SEM or the Federal Office of Police (fedpol) may transmit the data in an automated procedure to the national section of the Schengen Information System (SIS) for the purpose of issuing alerts.[^art_354-14]
 
 [^art_354-1]: Amended by Annex 1 No 3 of the Criminal Records Register Act of 17 June 2016, in force since 23 Jan. 2023 ([AS **2022** 600](https://fedlex.data.admin.ch/eli/oc/2022/600); [BBl **2014** 5713](https://fedlex.data.admin.ch/eli/fga/2014/1229)).
 [^art_354-2]: The name of this administrative unit was changed in application of Art. 20 para. 2 of the Publications Ordinance of 7 Oct. 2015 ([SR **170.512.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4976)).
@@ -5658,12 +5658,14 @@ The Confederation may provide financial aid and make payments to INTERPOL.
 [^art_354-4]: [SR **361**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6307)
 [^art_354-5]: [SR **142.31**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4878)
 [^art_354-6]: [SR **142.20**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4851)
-[^art_354-7]: [SR **631.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/7812)
-[^art_354-8]: [SR **363**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6319)
-[^art_354-9]: Amended by Annex No 1 of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 ([AS **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [BBl **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
-[^art_354-10]: Amended by Annex 2 No 1 of the FedD of 18 Dec. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of the Legislation on the Establishment, Operation and Use of the Schengen Information System (SIS), in force since 23. Jan. 2023 ([AS **2021** 365](https://fedlex.data.admin.ch/eli/oc/2021/365); [**2022** 638](https://fedlex.data.admin.ch/eli/oc/2022/638); [BBl **2020** 3465](https://fedlex.data.admin.ch/eli/fga/2020/794)).
-[^art_354-11]: Amended by Annex 2 No 1 of the FedD of 18 Dec. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of the Legislation on the Establishment, Operation and Use of the Schengen Information System (SIS), in force since 23. Jan. 2023 ([AS **2021** 365](https://fedlex.data.admin.ch/eli/oc/2021/365); [**2022** 638](https://fedlex.data.admin.ch/eli/oc/2022/638); [BBl **2020** 3465](https://fedlex.data.admin.ch/eli/fga/2020/794)).
-[^art_354-12]: Inserted by Annex 2 No 1 of the FedD of 18 Dec. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of the Legislation on the Establishment, Operation and Use of the Schengen Information System (SIS), in force since 23. Jan. 2023 ([AS **2021** 365](https://fedlex.data.admin.ch/eli/oc/2021/365); [**2022** 638](https://fedlex.data.admin.ch/eli/oc/2022/638); [BBl **2020** 3465](https://fedlex.data.admin.ch/eli/fga/2020/794)).
+[^art_354-7]: [SR **142.51**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4898)
+[^art_354-8]: [SR **631.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/7812)
+[^art_354-9]: Amended by Annex 1 No 4 of the FedD of 26 Sept. 2025 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of Regulation (EU) 2024/1358 on the establishment of ‘Eurodac’ for the comparison of biometric data, in force since 12 June 2026 ([AS **2026** 231](https://fedlex.data.admin.ch/eli/oc/2026/231); [BBl **2025** 1478](https://fedlex.data.admin.ch/eli/fga/2025/1478)).
+[^art_354-10]: [SR **363**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6319)
+[^art_354-11]: Amended by Annex No 1 of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 ([AS **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [BBl **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
+[^art_354-12]: Amended by Annex 2 No 1 of the FedD of 18 Dec. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of the Legislation on the Establishment, Operation and Use of the Schengen Information System (SIS), in force since 23. Jan. 2023 ([AS **2021** 365](https://fedlex.data.admin.ch/eli/oc/2021/365); [**2022** 638](https://fedlex.data.admin.ch/eli/oc/2022/638); [BBl **2020** 3465](https://fedlex.data.admin.ch/eli/fga/2020/794)).
+[^art_354-13]: Amended by Annex 2 No 1 of the FedD of 18 Dec. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of the Legislation on the Establishment, Operation and Use of the Schengen Information System (SIS), in force since 23. Jan. 2023 ([AS **2021** 365](https://fedlex.data.admin.ch/eli/oc/2021/365); [**2022** 638](https://fedlex.data.admin.ch/eli/oc/2022/638); [BBl **2020** 3465](https://fedlex.data.admin.ch/eli/fga/2020/794)).
+[^art_354-14]: Inserted by Annex 2 No 1 of the FedD of 18 Dec. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of the Legislation on the Establishment, Operation and Use of the Schengen Information System (SIS), in force since 23. Jan. 2023 ([AS **2021** 365](https://fedlex.data.admin.ch/eli/oc/2021/365); [**2022** 638](https://fedlex.data.admin.ch/eli/oc/2022/638); [BBl **2020** 3465](https://fedlex.data.admin.ch/eli/fga/2020/794)).
 
 #### 4. …
 
@@ -5685,7 +5687,7 @@ The Confederation may provide financial aid and make payments to INTERPOL.
 
 <sup>3</sup> At the same time as passing on data, the Federal Office of Police shall notify Europol of the purpose for which the data is provided as well as of any restrictions with regard to its processing to which it is itself subject in accordance with federal or cantonal legislation.
 
-<sup>4</sup> The exchange of personal data with Europol is regarded as equivalent to an exchange with a competent authority of a Schengen State (Art. 349*b*).[^art_355a-4]
+<sup>4</sup> The exchange of personal data with Europol is regarded as equivalent to an exchange with a competent authority of a Schengen State (Art. 349*b*).[^art_355a-4] <br>
 
 [^art_355a-1]: Inserted by Art. 2 of the FedD of 7 Oct. 2005 on the Approval and Implementation of the Agreement between Switzerland and Europol, in force since 1 April 2006 ([AS **2006** 1017](https://fedlex.data.admin.ch/eli/oc/2006/180)1018; [BBl **2005** 983](https://fedlex.data.admin.ch/eli/fga/2005/131)).
 [^art_355a-2]: Amended by Annex 2 No 1 of the FedD of 18 Dec. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of the Legislation on the Establishment, Operation and Use of the Schengen Information System (SIS), in force since 1 Sept. 2023 ([AS **2021** 365](https://fedlex.data.admin.ch/eli/oc/2021/365); [**2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2020** 3465](https://fedlex.data.admin.ch/eli/fga/2020/794)).
@@ -5754,7 +5756,7 @@ The federal and cantonal police authorities shall implement the provisions of th
 
 ###### Art. 357[^art_357-1]
 
-<sup>1</sup> Fedpol is the national contact point for the exchange of dactyloscopic data and personal data in accordance with Articles 6, 11, 15 and 16 paragraph 3 of Decision 2008/615/JHA[^art_357-2].
+<sup>1</sup> Fedpol is the national contact point for the exchange of dactyloscopic data and personal data in accordance with Articles 6, 11, 15 and 16 paragraph 3 of Decision 2008/615/JHA[^art_357-2].<br>
 
 <sup>2</sup> As the contact point, fedpol performs the following tasks in particular:
 
@@ -5772,12 +5774,13 @@ The federal and cantonal police authorities shall implement the provisions of th
 
 <sup>4</sup> The Federal Roads Office (FEDRO) is the national contact point for the exchange of data on owners or operators of vehicles and vehicle data in accordance with Article 12 paragraph 2 of Decision 2008/615/JHA. As the contact point, FEDRO grants the requesting contracting state access to the vehicle and vehicle operator data in the IVZ vehicles subsystem for the purposes of Article 12 paragraph 1 of Decision 2008/615/JHA. Access to the data is granted in accordance with Article 15 and Chapter 3 of the Annex to the Decision 2008/616/JHA[^art_357-3].
 
-<sup>5</sup> Terrorist offences within the meaning of Article 16 of Decision 2008/615/JHA are the felonies and misdemeanours referred to in Article 111*j* paragraph 6 letter a of the Foreign Nationals and Integration Act of 16 December 2005[^art_357-4].
+<sup>5</sup> Terrorist offences within the meaning of Article 16 of Decision 2008/615/JHA are the felonies and misdemeanours referred to in Annex 3 number 22 of the Schengen Information Exchange Act of 21 March 2025[^art_357-4].[^art_357-5]
 
 [^art_357-1]: Amended by Annex No 3 of the FD of 1 Oct. 2021 on the Approval and Implementation of the Agreement between Switzerland and the EU on the stepping up of cross-border cooperation (Prüm cooperation) and of the Eurodac Protocol between Switzerland, the EU and the Principality of Liechtenstein regarding access to Eurodac for law enforcement purposes, in force since 1 Aug. 2025 ([AS **2025** 348](https://fedlex.data.admin.ch/eli/oc/2025/348), [401](https://fedlex.data.admin.ch/eli/oc/2025/401); [BBl **2021** 738](https://fedlex.data.admin.ch/eli/fga/2021/738)).
 [^art_357-2]: See footnote to Art. 356 para. 2.
 [^art_357-3]: Council Decision 2008/616/JHA of 23 June 2008 on the implementation of Decision 2008/615/JHA on the stepping up of cross-border cooperation, particularly in combating terrorism and cross-border crime, OJ. L 210 of 6.8.2008, p. 12.
-[^art_357-4]: [SR **142.20**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4851)
+[^art_357-4]: [SR **362.2**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6316)
+[^art_357-5]: Amended by Annex 1 No 4 of the FedD of 26 Sept. 2025 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of Regulation (EU) 2024/1358 on the establishment of Eurodac for the comparison of biometric data, in force since 12 June 2026 ([AS **2026** 231](https://fedlex.data.admin.ch/eli/oc/2026/231); [BBl **2025** 1478](https://fedlex.data.admin.ch/eli/fga/2025/1478)).
 
 ###### Art. 358–361[^art_358-1]
 
@@ -5902,7 +5905,7 @@ Legally binding decisions issued on the basis of federal or cantonal criminal la
 
 <sup>1</sup> The cantons may enter into agreements on the joint establishment and operation of institutions and facilities or secure themselves a right of joint use of the institutions and facilities belonging to other cantons.
 
-<sup>2</sup> The cantons shall inform each other of the special features of their institutions and facilities, and in particular of the range of care, treatment and employment services; they shall cooperate in the allocation of prison inmates to institutions and facilities. <br>
+<sup>2</sup> The cantons shall inform each other of the special features of their institutions and facilities, and in particular of the range of care, treatment and employment services; they shall cooperate in the allocation of prison inmates to institutions and facilities.
 
 ##### Licensing of private institutions
 

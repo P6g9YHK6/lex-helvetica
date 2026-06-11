@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Cudesch penal svizzer dals 21 da december 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20260101/rm"
-version_date: "2026-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20260612/rm"
+version_date: "2026-06-12"
 type: "Lescha federala"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Confederaziun, numnadamain en la correspundenza cun persunas da lingua rumantscha. La translaziun d’in decret federal serva a l’infurmaziun, n’ha dentant nagina validitad legala.
 
-dals 21 da december 1937 (versiun dal 1. da schaner 2026)
+dals 21 da december 1937 (versiun dals 12 da zercladur 2026)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -5626,16 +5626,16 @@ La Confederaziun po conceder ad INTERPOL agids finanzials ed indemnisaziuns.
 - g. las autoritads chantunalas da polizia;
 - h. las autoritads chantunalas da migraziun.[^art_354-3]
 
-<sup>3</sup> Las datas da persunas che sa refereschan a datas tenor l’alinea 1 vegnan elavuradas en sistems d’infurmaziun separads; en quest connex valan las disposiziuns da la Lescha federala dals 13 da zercladur 2008[^art_354-4] davart ils sistems d’infurmaziun da polizia da la Confederaziun, da la Lescha d’asil dals 26 da zercladur 1998[^art_354-5], da la Lescha federala dals 16 da december 2005[^art_354-6] davart las persunas estras e l’integraziun e da la Lescha da duana dals 18 da mars 2005[^art_354-7].
+<sup>3</sup> Las datas da persunas che sa refereschan a datas tenor l’alinea 1 vegnan elavuradas en sistems d’infurmaziun separads; en quest connex valan las disposiziuns da la Lescha federala dals 13 da zercladur 2008[^art_354-4] davart ils sistems d’infurmaziun da polizia da la Confederaziun, da la Lescha d’asil dals 26 da zercladur 1998[^art_354-5], da la Lescha federala dals 16 da december 2005[^art_354-6] davart las persunas estras e l’integraziun, da la Lescha federala dals 20 da zercladur 2003[^art_354-7] davart il sistem d’infurmaziun per il sectur da las persunas estras e da l’asil e da la Lescha da duana dals 18 da mars 2005[^art_354-8].[^art_354-9]
 
 <sup>4</sup> Las datas dastgan vegnir duvradas:
 
-- a. fin a la scadenza dals termins per stizzar ils profils dal DNA tenor ils artitgels 16–19 da la Lescha dals 20 da zercladur 2003[^art_354-8] davart ils profils dal DNA; u<br>
-- b.[^art_354-9] en cas d’ina condemnaziun pervia d’in surpassament: durant 5 onns a partir da la data da la sentenzia, sche quella ha survegnì forza legala.[^art_354-10]
+- a. fin a la scadenza dals termins per stizzar ils profils dal DNA tenor ils artitgels 16–19 da la Lescha dals 20 da zercladur 2003[^art_354-10] davart ils profils dal DNA; u
+- b.[^art_354-11] en cas d’ina condemnaziun pervia d’in surpassament: durant 5 onns a partir da la data da la sentenzia, sche quella ha survegnì forza legala.[^art_354-12]
 
-<sup>5</sup> Il Cussegl federal regla ils detagls, en spezial la durada da la conservaziun da las datas ch’èn vegnidas registradas ordaifer ina procedura penala, la procedura per stizzar las datas e la collavuraziun cun ils chantuns. El regla la transmissiun da las datas dal servetsch d’identificaziun tras las autoritads federalas cumpetentas e tras ils chantuns.[^art_354-11]
+<sup>5</sup> Il Cussegl federal regla ils detagls, en spezial la durada da la conservaziun da las datas ch’èn vegnidas registradas ordaifer ina procedura penala, la procedura per stizzar las datas e la collavuraziun cun ils chantuns. El regla la transmissiun da las datas dal servetsch d’identificaziun tras las autoritads federalas cumpetentas e tras ils chantuns.[^art_354-13]
 
-<sup>6</sup> Cun l’intent da la publicaziun en il sistem d’infurmaziun da Schengen (SIS) po il SEM u l’Uffizi federal da polizia (fedpol) transferir las datas – cun agid d’ina procedura automatisada – en la part naziunala dal Sistem d’infurmaziun da Schengen (N-SIS) ed en il SIS.[^art_354-12]
+<sup>6</sup> Cun l’intent da la publicaziun en il sistem d’infurmaziun da Schengen (SIS) po il SEM u l’Uffizi federal da polizia (fedpol) transferir las datas – cun agid d’ina procedura automatisada – en la part naziunala dal Sistem d’infurmaziun da Schengen (N-SIS) ed en il SIS.[^art_354-14]
 
 [^art_354-1]: Versiun tenor la cifra 3 da l’agiunta 1 da la LF dals 17 da zer. 2016 davart il register penal, en vigur dapi ils 23 da schan. 2023 ([AS **2022** 600](https://fedlex.data.admin.ch/eli/oc/2022/600); [BBl **2014** 5713](https://fedlex.data.admin.ch/eli/fga/2014/1229)).
 [^art_354-2]: La designa ziun da l’unitad administrativa è vegnida adattada applitgond l’art. 20 al. 2 da l’O dals 7 d’oct. 2015 davart las publicaziuns uffizialas (SR **170.512.1**).
@@ -5643,12 +5643,14 @@ La Confederaziun po conceder ad INTERPOL agids finanzials ed indemnisaziuns.
 [^art_354-4]: [SR **361**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6307)
 [^art_354-5]: [SR **142.31**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4878)
 [^art_354-6]: [SR **142.20**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4851)
-[^art_354-7]: [SR **631.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/7812)
-[^art_354-8]: [SR **363**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6319)
-[^art_354-9]: Versiun tenor la cifra 1 da l’agiunta 1 da la LF dals 17 da dec. 2021, en vigur dapi il 1. d’avust 2023 ([AS **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [BBl **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
-[^art_354-10]: Versiun tenor la cifra 1 da l’agiunta 2 dal COF dals 18 da dec. 2020 davart l’approvaziun e la realisaziun dals barats da notas tranter la Svizra e la UE concernent la surpigliada da las basas giuridicas davart l’instituziun, il manaschi e l’utilisaziun dal sistem d’infurmaziun da Schengen (SIS), en vigur dapi ils 23 da schan. 2023 ([AS **2021** 365](https://fedlex.data.admin.ch/eli/oc/2021/365); [2022](https://fedlex.data.admin.ch/eli/oc/2021/2022)[638](https://fedlex.data.admin.ch/eli/oc/2021/638); [BBl **2020** 3465](https://fedlex.data.admin.ch/eli/fga/2020/794)).
-[^art_354-11]: Versiun tenor la cifra 1 da l’agiunta 2 dal COF dals 18 da dec. 2020 davart l’approvaziun e la realisaziun dals barats da notas tranter la Svizra e la UE concernent la surpigliada da las basas giuridicas davart l’instituziun, il manaschi e l’utilisaziun dal sistem d’infurmaziun da Schengen (SIS), en vigur dapi ils 23 da schan. 2023 ([AS **2021** 365](https://fedlex.data.admin.ch/eli/oc/2021/365); [2022](https://fedlex.data.admin.ch/eli/oc/2021/2022)[638](https://fedlex.data.admin.ch/eli/oc/2021/638); [BBl **2020** 3465](https://fedlex.data.admin.ch/eli/fga/2020/794)).
-[^art_354-12]: Integrà tras la cifra 1 da l’agiunta 2 dal COF dals 18 da dec. 2020 davart l’approvaziun e la realisaziun dals barats da notas tranter la Svizra e la UE concernent la surpigliada da las basas giuridicas davart l’instituziun, il manaschi e l’utilisaziun dal sistem d’infurmaziun da Schengen (SIS), en vigur dapi ils 23 da schan. 2023 ([AS **2021** 365](https://fedlex.data.admin.ch/eli/oc/2021/365); [2022](https://fedlex.data.admin.ch/eli/oc/2021/2022)[638](https://fedlex.data.admin.ch/eli/oc/2021/638); [BBl **2020** 3465](https://fedlex.data.admin.ch/eli/fga/2020/794)).
+[^art_354-7]: [SR **142.51**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4898)
+[^art_354-8]: [SR **631.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/7812)
+[^art_354-9]: Versiun tenor la cifra 4 da l’agiunta 1 dal COF dals 26 da sett. 2025 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la UE concernent la surpigliada da l’Ordinaziun (UE) 2024/1358 davart l’installaziun dad Eurodac per la cumparegliaziun da datas biometricas, en vigur dapi ils 12 da zer. 2026 ([AS **2026** 231](https://fedlex.data.admin.ch/eli/oc/2026/231); [BBl **2025** 1478](https://fedlex.data.admin.ch/eli/fga/2025/1478)).
+[^art_354-10]: [SR **363**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6319)
+[^art_354-11]: Versiun tenor la cifra 1 da l’agiunta 1 da la LF dals 17 da dec. 2021, en vigur dapi il 1. d’avust 2023 ([AS **2023** 309](https://fedlex.data.admin.ch/eli/oc/2023/309); [BBl **2021** 44](https://fedlex.data.admin.ch/eli/fga/2021/44)).
+[^art_354-12]: Versiun tenor la cifra 1 da l’agiunta 2 dal COF dals 18 da dec. 2020 davart l’approvaziun e la realisaziun dals barats da notas tranter la Svizra e la UE concernent la surpigliada da las basas giuridicas davart l’instituziun, il manaschi e l’utilisaziun dal sistem d’infurmaziun da Schengen (SIS), en vigur dapi ils 23 da schan. 2023 ([AS **2021** 365](https://fedlex.data.admin.ch/eli/oc/2021/365); [2022](https://fedlex.data.admin.ch/eli/oc/2021/2022)[638](https://fedlex.data.admin.ch/eli/oc/2021/638); [BBl **2020** 3465](https://fedlex.data.admin.ch/eli/fga/2020/794)).
+[^art_354-13]: Versiun tenor la cifra 1 da l’agiunta 2 dal COF dals 18 da dec. 2020 davart l’approvaziun e la realisaziun dals barats da notas tranter la Svizra e la UE concernent la surpigliada da las basas giuridicas davart l’instituziun, il manaschi e l’utilisaziun dal sistem d’infurmaziun da Schengen (SIS), en vigur dapi ils 23 da schan. 2023 ([AS **2021** 365](https://fedlex.data.admin.ch/eli/oc/2021/365); [2022](https://fedlex.data.admin.ch/eli/oc/2021/2022)[638](https://fedlex.data.admin.ch/eli/oc/2021/638); [BBl **2020** 3465](https://fedlex.data.admin.ch/eli/fga/2020/794)).
+[^art_354-14]: Integrà tras la cifra 1 da l’agiunta 2 dal COF dals 18 da dec. 2020 davart l’approvaziun e la realisaziun dals barats da notas tranter la Svizra e la UE concernent la surpigliada da las basas giuridicas davart l’instituziun, il manaschi e l’utilisaziun dal sistem d’infurmaziun da Schengen (SIS), en vigur dapi ils 23 da schan. 2023 ([AS **2021** 365](https://fedlex.data.admin.ch/eli/oc/2021/365); [2022](https://fedlex.data.admin.ch/eli/oc/2021/2022)[638](https://fedlex.data.admin.ch/eli/oc/2021/638); [BBl **2020** 3465](https://fedlex.data.admin.ch/eli/fga/2020/794)).
 
 #### 4. …
 
@@ -5757,12 +5759,13 @@ Ils organs da polizia da la Confederaziun e dals chantuns exequeschan las dispos
 
 <sup>4</sup> L’Uffizi federal da vias è il post da contact naziunal tenor l’artitgel 12 alinea 2 dal Conclus 2008/615/JI per il barat da datas davart vehichels sco er davart proprietaris u possessurs da vehichels. Sco post da contact permetta l’Uffizi federal da vias al stadi contractant consultant d’acceder a las datas davart vehichels e davart lur possessurs en il subsistem SIAC Vehichels per ils intents tenor l’artitgel 12 alinea 1 dal Conclus 2008/615/JI. L’access a las datas ha lieu tenor l’artitgel 15 sco er tenor il chapitel 3 da l’agiunta dal Conclus 2008/616/JI[^art_357-3].
 
-<sup>5</sup> Sco malfatgs terroristics en il senn da l’artitgel 16 dal Conclus 2008/615/JI valan ils crims e delicts numnads en l’artitgel 111j alinea 6 litera a da la Lescha federala dals 16 da december 2005[^art_357-4] davart las persunas estras e l’integraziun.
+<sup>5</sup> Sco malfatgs terroristics en il senn da l’artitgel 16 dal Conclus 2008/615/JI valan ils crims e delicts numnads en l’agiunta 3 cifra 22 da la Lescha dals 21 da mars 2025[^art_357-4] davart il barat d’infurmaziuns Schengen.[^art_357-5]
 
 [^art_357-1]: Versiun tenor la cifra 3 da l’agiunta dal COF dal 1. d’oct 2021 davart l’approvaziun e la realisaziun da la cunvegna tranter la Svizra e la UE concernent l’approfundaziun da la cooperaziun transcunfinala (cooperaziun Prüm) e dal Protocol Eurodac tranter la Svizra, la UE ed il Principadi da Liechtenstein concernent l’access ad Eurodac per intents da la prevenziun da privels e da la persecuziun penala, en vigur dapi il 1. d’avust 2025 ([AS **2025** 348](https://fedlex.data.admin.ch/eli/oc/2025/348), [401](https://fedlex.data.admin.ch/eli/oc/2025/401); [BBl **2021** 738](https://fedlex.data.admin.ch/eli/fga/2021/738)).
 [^art_357-2]: Conclus 2008/615/JI dal Cussegl dals 23 da zer. 2008 concernent l’approfundaziun da la cooperaziun transcunfinala, en spezial per cumbatter il terrorissem e la criminalitad transcunfinala, versiun tenor ABl. L 210 dals 6 d’avust 2008, p. 1.
 [^art_357-3]: Conclus 2008/616/JI dal Cussegl dals 23 da zer. 2008 pertutgant la realisaziun dal Conclus 2008/615/JI concernent l’approfundaziun da la cooperaziun transcunfinala, en spezial per cumbatter il terrorissem e la criminalitad transcunfinala, ABl. L 210 dals 6 d’avust 2008, p. 12.
-[^art_357-4]: [SR **142.20**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4851)
+[^art_357-4]: [SR **362.2**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6316)
+[^art_357-5]: Versiun tenor la cifra 4 da l’agiunta 1 dal COF dals 26 da sett. 2025 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la UE concernent la surpigliada da l’Ordinaziun (UE) 2024/1358 davart l’installaziun dad Eurodac per la cumparegliaziun da datas biometricas, en vigur dapi ils 12 da zer. 2026 ([AS **2026** 231](https://fedlex.data.admin.ch/eli/oc/2026/231); [BBl **2025** 1478](https://fedlex.data.admin.ch/eli/fga/2025/1478)).
 
 ###### Art. 358–361[^art_358-1]
 
