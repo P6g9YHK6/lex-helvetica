@@ -3,8 +3,8 @@ sr: "210"
 title: "Cudesch civil svizzer dals 10 da december 1907"
 short: "CCS"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20260101/rm"
-version_date: "2026-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20260701/rm"
+version_date: "2026-07-01"
 type: "Lescha federala"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Confederaziun, numnadamain en la correspundenza cun persunas da lingua rumantscha. La translaziun d’in decret federal serva a l’infurmaziun, n’ha dentant nagina validitad legala.
 
-dals 10 da december 1907 (versiun dal 1. da schaner 2026)
+dals 10 da december 1907 (versiun dal 1. da fanadur 2026)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -2832,7 +2832,7 @@ L’urden dals bains da la cuminanza dals bains cumpiglia ils bains cuminaivels 
 
 ###### Art. 224
 
-<sup>1</sup> Tras contract matrimonial pon ils consorts excluder da la cuminanza tschertas valurs da facultad u tscherts geners da valurs da facultad, sco bains immobigliars, l’acquist tras la lavur d’in consort u valurs da facultad, cun las qualas quel pratitgescha ina professiun u maina ina interpresa.
+<sup>1</sup> Tras contract matrimonial pon ils consorts excluder da la cuminanza tschertas valurs da facultad u tscherts geners da valurs da facultad, sco bains immobigliars, il gudogn tras lavur d’in consort u valurs da facultad, cun las qualas quel pratitgescha ina professiun u maina ina interpresa.
 
 <sup>2</sup> Ils retgavs da questas valurs da facultad na vegnan betg assegnads als bains cuminaivels, sch’i n’è betg fixà insatge auter.
 
@@ -3828,7 +3828,7 @@ Ils geniturs ed ils uffants debiteschan vicendaivlamain tut agid, tut resguard e
 
 <sup>2</sup> Ils geniturs procuran cuminaivlamain, mintga genitur tenor sias forzas, per in mantegniment duì da l’uffant e surpiglian en spezial ils custs da la tgira, da l’educaziun, da la scolaziun e da las mesiras da protecziun da l’uffant.[^art_276-3]
 
-<sup>3</sup> Ils geniturs èn deliberads da l’obligaziun da mantegniment, uschenavant ch’ins po pretender da l’uffant ch’el paja ses mantegniment ord l’acquist tras sia lavur u cun auters meds finanzials.
+<sup>3</sup> Ils geniturs èn deliberads da l’obligaziun da mantegniment, uschenavant ch’ins po pretender da l’uffant ch’el paja ses mantegniment ord il gudogn tras sia lavur u cun auters meds finanzials.
 
 [^art_276-1]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 ([AS **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [BBl **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 [^art_276-2]: Versiun tenor la cifra I da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 ([AS **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [BBl **2014** 529](https://fedlex.data.admin.ch/eli/fga/2014/98)).
@@ -4248,13 +4248,17 @@ Mintga consort ha da gidar e da represchentar l’auter en moda adequata tar l�
 
 ###### Art. 302[^art_302-1]
 
-<sup>1</sup> Ils geniturs han d’educar l’uffant tenor lur relaziuns sco er da promover e da proteger ses svilup corporal, spiertal e moral.
+<sup>1</sup> Ils geniturs han d’educar l’uffant tenor lur relaziuns sco er da promover e da proteger ses svilup corporal, spiertal e moral. En spezial han els d’educar l’uffant senza applitgar violenza, en spezial senza chastis corporals u auters tractaments umiliants.[^art_302-2]
 
 <sup>2</sup> Els han da procurar per l’uffant, particularmain er per l’uffant cun impediments corporals u spiertals‚ ina scolaziun generala e professiunala adequata, che correspunda uschenavant sco pussaivel a sias abilitads ed a sias preferenzas.
 
 <sup>3</sup> Per quest intent duain els collavurar en moda adattada cun la scola e – nua che las circumstanzas pretendan quai – cun las instituziuns publicas e d’utilitad publica da l’agid per la giuventetgna.
 
+<sup>4</sup> Ils chantuns procuran ch’ils geniturs e l’uffant possian sa drizzar cuminaivlamain u individualmain a posts da cussegliaziun en cas da difficultads en l’educaziun.[^art_302-3]
+
 [^art_302-1]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 ([AS **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [BBl **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
+[^art_302-2]: Integrà la segunda frasa tras la cifra I da la LF dals 26 da sett. 2025 (educaziun senza violenza), en vigur dapi il 1. da fan. 2026 ([AS **2026** 94](https://fedlex.data.admin.ch/eli/oc/2026/94); [BBl **2024** 2516](https://fedlex.data.admin.ch/eli/fga/2024/2516)).
+[^art_302-3]: Integrà tras la cifra I da la LF dals 26 da sett. 2025 (educaziun senza violenza), en vigur dapi il 1. da fan. 2026 ([AS **2026** 94](https://fedlex.data.admin.ch/eli/oc/2026/94); [BBl **2024** 2516](https://fedlex.data.admin.ch/eli/fga/2024/2516)).
 
 ###### IV. Educaziun religiusa[^iv_educaziun_religiusa-1]
 
@@ -4267,8 +4271,6 @@ Mintga consort ha da gidar e da represchentar l’auter en moda adequata tar l�
 <sup>2</sup> In contract che limitescha questa cumpetenza è nunvalaivel.
 
 <sup>3</sup> L’uffant che ha cumplenì il 16avel onn da vegliadetgna ha il dretg da decider sez davart sia confessiun.
-
-<br>
 
 [^art_303-1]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 ([AS **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [BBl **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
@@ -4641,7 +4643,7 @@ Cun prescripziuns adattadas garanteschan ils chantuns la collavuraziun correspun
 
 [^art_322-1]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 ([AS **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [BBl **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
-###### III. Acquist tras la lavur, facultad commerziala
+###### III. Gudogn tras lavur, facultad commerziala
 
 ###### Art. 323[^art_323-1]
 
@@ -4787,11 +4789,11 @@ L’uffant sut avugà ha la medema posiziun giuridica sco l’uffant sut tgira g
 
 ###### Art. 332
 
-<sup>1</sup> L’urden, al qual ils cussedents èn suttamess‚ ha da prender adequatamain resguard dals interess da tut ils participads.
+<sup>1</sup> L’urden, al qual ils cussadents èn suttamess‚ ha da prender adequatamain resguard dals interess da tut ils participads.
 
-<sup>2</sup> Als cussedents duai en spezial vegnir concedida la libertad ch’è necessaria per lur scolaziun, per lur lavur professiunala e per ils basegns religius.
+<sup>2</sup> Als cussadents duai en spezial vegnir concedida la libertad ch’è necessaria per lur scolaziun, per lur lavur professiunala e per ils basegns religius.
 
-<sup>3</sup> Il chau da la famiglia ha da tegnair en salv las chaussas appurtadas dals cussedents e las ha da segirar cunter donns cun il medem quità sco sias atgnas.
+<sup>3</sup> Il chau da la famiglia ha da tegnair en salv las chaussas appurtadas dals cussadents e las ha da segirar cunter donns cun il medem quità sco sias atgnas.
 
 **<br>**
 
@@ -4799,9 +4801,9 @@ L’uffant sut avugà ha la medema posiziun giuridica sco l’uffant sut tgira g
 
 ###### Art. 333
 
-<sup>1</sup> Sch’in cussedent ch’è minoren u che ha in impediment spiertal, che stat sut curatella cumplessiva u che patescha d’in disturbi psichic chaschuna in donn, è il chau da la famiglia responsabel per quai, nun ch’el possia cumprovar d’avair exequì la surveglianza en moda usitada e cun l’attenziun che vegn pretendida tenor las circumstanzas.[^art_333-1]
+<sup>1</sup> Sch’in cussadent ch’è minoren u che ha in impediment spiertal, che stat sut curatella cumplessiva u che patescha d’in disturbi psichic chaschuna in donn, è il chau da la famiglia responsabel per quai, nun ch’el possia cumprovar d’avair exequì la surveglianza en moda usitada e cun l’attenziun che vegn pretendida tenor las circumstanzas.[^art_333-1]
 
-<sup>2</sup> Il chau da la famiglia è obligà da procurar ch’in cussedent che ha in impediment spiertal u che patescha d’in disturbi psichic na chaschunia betg in privel u in donn per el sez u per auters.[^art_333-2]
+<sup>2</sup> Il chau da la famiglia è obligà da procurar ch’in cussadent che ha in impediment spiertal u che patescha d’in disturbi psichic na chaschunia betg in privel u in donn per el sez u per auters.[^art_333-2]
 
 <sup>3</sup> En cas da basegn duai el sa drizzar a l’autoritad cumpetenta, per che las mesiras necessarias possian vegnir prendidas.
 
@@ -6312,7 +6314,7 @@ La part obligatorica importa la mesadad dal dretg d’ierta legal.
 
 <sup>1</sup> La part disponibla vegn calculada tenor il stadi da la facultad dal testader il mument da sia mort.
 
-<sup>2</sup> Ils debits dal testader, las expensas per la sepultura, per la sigillaziun e per l’inventarisaziun da l’ierta sco er il mantegniment dals cussedents durant in mais ston vegnir deducids da l’ierta.
+<sup>2</sup> Ils debits dal testader, las expensas per la sepultura, per la sigillaziun e per l’inventarisaziun da l’ierta sco er il mantegniment dals cussadents durant in mais ston vegnir deducids da l’ierta.
 
 ###### 2. Donaziuns tranter vivs
 
@@ -7643,7 +7645,7 @@ Il plant dal legatari surannescha suenter 10 onns dapi ch’el ha survegnì la c
 
 <sup>2</sup> Durant quest temp ha la mamma il dretg da giudida da la facultad cuminaivel, uschenavant che quai è necessari per ses mantegniment.
 
-###### D. Dretgs dals cussedents
+###### D. Dretgs dals cussadents
 
 ###### Art. 606
 
@@ -11190,9 +11192,15 @@ Sche la surdada ha lieu tranter absents, è ella exequida, cur che la chaussa è
 
 <sup>1</sup> Mintga possessur dastga sa defender cun forza cunter usurpaziuns.
 
-<sup>2</sup> Sch’el è vegnì privà da la chaussa tras violenza u en moda clandestina, dastga el sa patrunar immediatamain dal bain immobigliar cun stgatschar l’usurpader e puspè prender davent la chaussa movibla da l’usurpader ch’el ha traplà en flagranti e persequità directamain.
+<sup>2</sup> Sch’el è vegnì privà d’in bain immobigliar tras violenza u en moda clandestina, dastga el puspè sa patrunar da ses bain immobigliar cun stgatschar il delinquent, quai entaifer in termin adequat suenter ch’el ha survegnì enconuschientscha dal fatg.[^art_926-1]
 
-<sup>3</sup> El sto dentant s’abstegnair da mintga act da violenza che n’è betg giustifitgà tenor las circumstanzas.
+<sup>3</sup> Sch’el è vegnì privà d’ina chaussa movibla tras violenza u en moda clandestina, dastga el puspè prender davent la chaussa dal delinquent ch’el ha traplà en flagranti e persequità directamain.[^art_926-2]
+
+<sup>4</sup> Las autoritads cumpetentas al concedan a temp util l’agid ch’i dovra tenor las circumstanzas. El dastga mo sa defender sez, sche l’agid uffizial n’è betg disponibel a temp util, e sto s’abstegnair da mintga act da violenza che n’è betg giustifitgà tenor las circumstanzas.[^art_926-3]
+
+[^art_926-1]: Versiun tenor la cifra I da la LF dals 20 da zer. 2025 (protecziun dal possess da bains immobigliars en cas d’intervenziuns illegitimas), en vigur dapi il 1. da fan. 2026 ([AS **2026** 16](https://fedlex.data.admin.ch/eli/oc/2026/16); [BBl **2024** 116](https://fedlex.data.admin.ch/eli/fga/2024/116)).
+[^art_926-2]: Versiun tenor la cifra I da la LF dals 20 da zer. 2025 (protecziun dal possess da bains immobigliars en cas d’intervenziuns illegitimas), en vigur dapi il 1. da fan. 2026 ([AS **2026** 16](https://fedlex.data.admin.ch/eli/oc/2026/16); [BBl **2024** 116](https://fedlex.data.admin.ch/eli/fga/2024/116)).
+[^art_926-3]: Integrà tras la cifra I da la LF dals 20 da zer. 2025 (protecziun dal possess da bains immobigliars en cas d’intervenziuns illegitimas), en vigur dapi il 1. da fan. 2026 ([AS **2026** 16](https://fedlex.data.admin.ch/eli/oc/2026/16); [BBl **2024** 116](https://fedlex.data.admin.ch/eli/fga/2024/116)).
 
 ###### 2. Plant pervia da privaziun dal possess
 
@@ -11906,7 +11914,7 @@ L’uffizi dal register funsil po extinguer d’uffizi ina inscripziun, sche que
 
 <sup>2</sup> Quest decret sto vegnir menziunà sin ils fegls correspundents dal register funsil.
 
-<sup>3</sup> Ils chantuns reglan ils detagls e la procedura. Els pon facilitar anc pli fitg las rectificaziuns u decretar prescripziuns che divergeschan dal dretg federal.**<br>**
+<sup>3</sup> Ils chantuns reglan ils detagls e la procedura. Els pon facilitar anc pli fitg las rectificaziuns u decretar prescripziuns che divergeschan dal dretg federal.
 
 [^art_976c-1]: Integrà tras la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 ([AS **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [BBl **2007** 5283](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
