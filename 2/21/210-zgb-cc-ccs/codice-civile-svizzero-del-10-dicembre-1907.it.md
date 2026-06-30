@@ -3,8 +3,8 @@ sr: "210"
 title: "Codice civile svizzero del 10 dicembre 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20260101/it"
-version_date: "2026-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20260701/it"
+version_date: "2026-07-01"
 type: "Legge federale"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -13,7 +13,7 @@ source_format: "xml"
 
 # Codice civile svizzero
 
-del 10 dicembre 1907 (Stato 1° gennaio 2026)
+del 10 dicembre 1907 (Stato 1° luglio 2026)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -4215,13 +4215,17 @@ Ogni coniuge deve all’altro adeguata assistenza nell’esercizio dell’autori
 
 ###### Art. 302[^art_302-1]
 
-<sup>1</sup> I genitori devono educare il figlio secondo la loro condizione, promuovendone e proteggendone lo sviluppo fisico, intellettuale e morale.
+<sup>1</sup> I genitori devono educare il figlio secondo la loro condizione, promuovendone e proteggendone lo sviluppo fisico, intellettuale e morale. In particolare, devono educarlo senza ricorrere alla violenza, segnatamente senza punizioni corporali né altri trattamenti degradanti.[^art_302-2]
 
 <sup>2</sup> Essi devono procurare al figlio, particolarmente se infermo di corpo o di mente, un’appropriata istruzione generale e professionale, conforme quanto possibile alle sue attitudini e inclinazioni.
 
 <sup>3</sup> A tal fine, essi devono cooperare appropriatamente con la scuola e, ove le circostanze lo richiedano, con le istituzioni pubbliche e d’utilità pubblica per l’aiuto alla gioventù.
 
+<sup>4</sup> I Cantoni provvedono affinché, in caso di difficoltà educative, i genitori e il figlio possano rivolgersi, insieme o separatamente, a consultori.[^art_302-3]
+
 [^art_302-1]: Nuovo testo giusta la cifra I n. 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 ([RU **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
+[^art_302-2]: Per. introdotto dalla cifra I della LF del 26 set. 2026 (Educazione non violenta), in vigore dal 1° lug. 2026 ([RU **2026** 94](https://fedlex.data.admin.ch/eli/oc/2026/94); [FF **2024** 2516](https://fedlex.data.admin.ch/eli/fga/2024/2516)).
+[^art_302-3]: Introdotto dalla cifra I della LF del 26 set. 2026 (Educazione non violenta), in vigore dal 1° lug. 2026 ([RU **2026** 94](https://fedlex.data.admin.ch/eli/oc/2026/94); [FF **2024** 2516](https://fedlex.data.admin.ch/eli/fga/2024/2516)).
 
 ###### IV. Educazione religiosa[^iv_educazione_religiosa-1]
 
@@ -4233,7 +4237,7 @@ Ogni coniuge deve all’altro adeguata assistenza nell’esercizio dell’autori
 
 <sup>2</sup> Ogni convenzione che limiti questo diritto è nulla.
 
-<sup>3</sup> Il figlio che ha compiuto il sedicesimo anno di età decide liberamente circa la propria confessione religiosa.<br>
+<sup>3</sup> Il figlio che ha compiuto il sedicesimo anno di età decide liberamente circa la propria confessione religiosa.
 
 [^art_303-1]: Nuovo testo giusta la cifra I n. 1 della LF del 25 giu. 1976, in vigore dal 1° gen. 1978 ([RU **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
@@ -4276,7 +4280,7 @@ Ogni coniuge deve all’altro adeguata assistenza nell’esercizio dell’autori
 
 <sup>1</sup> Il figlio sotto l’autorità parentale e capace di discernimento può agire per la comunione domestica col consenso dei genitori, e in tal caso non obbliga se stesso, ma i genitori.
 
-<sup>2</sup> Se i genitori sono impediti di agire o i loro interessi in un affare sono in collisione con quelli del figlio, l’autorità di protezione dei minori nomina un curatore o provvede essa stessa all’affare.[^art_306-2]<br>
+<sup>2</sup> Se i genitori sono impediti di agire o i loro interessi in un affare sono in collisione con quelli del figlio, l’autorità di protezione dei minori nomina un curatore o provvede essa stessa all’affare.[^art_306-2]
 
 <sup>3</sup> In caso di collisione di interessi, i poteri dei genitori decadono per legge nell’affare di cui si tratta.[^art_306-3]
 
@@ -4699,7 +4703,7 @@ Il minorenne sotto tutela ha lo stesso stato giuridico del minorenne sotto autor
 
 <sup>1</sup> Chi vive in condizioni agiate è tenuto a soccorrere i parenti in linea ascendente e discendente quando senza di ciò essi cadessero nel bisogno.
 
-<sup>2</sup> È fatto salvo l’obbligo di mantenimento dei genitori e del coniuge o del partner registrato.[^art_328-2]<br>
+<sup>2</sup> È fatto salvo l’obbligo di mantenimento dei genitori e del coniuge o del partner registrato.[^art_328-2]
 
 [^art_328-1]: Nuovo testo giusta la cifra I n. 4 della LF del 26 giu. 1998, in vigore dal 1° gen. 2000 ([RU **1999** 1118](https://fedlex.data.admin.ch/eli/oc/1999/149); [FF **1996** I 1](https://fedlex.data.admin.ch/eli/fga/1996/1_1_1_1)).
 [^art_328-2]: Nuovo testo giusta l’all. n. 8 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 ([RU **2005** 5685](https://fedlex.data.admin.ch/eli/oc/2005/782); [FF **2003** 1165](https://fedlex.data.admin.ch/eli/fga/2003/194)).
@@ -6797,7 +6801,7 @@ Gli acquisti a causa di morte risultanti dalla legge e le liberalità a causa di
 
 <sup>1</sup> La riduzione è sopportata nella medesima proporzione da tutti gli eredi e legatari istituiti, eccettoché una diversa intenzione non risulti dalla disposizione.
 
-<sup>2</sup> Dovendosi ridurre le liberalità ad un beneficato che sia debitore alla sua volta di legati, egli può chiedere, sotto la stessa riserva, che tali legati sieno ridotti in proporzione.<br>
+<sup>2</sup> Dovendosi ridurre le liberalità ad un beneficato che sia debitore alla sua volta di legati, egli può chiedere, sotto la stessa riserva, che tali legati sieno ridotti in proporzione.
 
 ###### 2. Legato di cosa singola
 
@@ -7237,7 +7241,7 @@ L’apposizione dei sigilli può essere ordinata nei casi previsti dal diritto c
 
 <sup>1</sup> Il termine per rinunciare è di tre mesi.
 
-<sup>2</sup> Esso decorre, per gli eredi legittimi, dal momento in cui ebbero conoscenza della morte del loro autore, a meno che provino di aver conosciuto più tardi l’apertura della successione; per gli eredi istituiti, dal momento in cui hanno ricevuto la comunicazione officiale della disposizione che li riguarda.<br>
+<sup>2</sup> Esso decorre, per gli eredi legittimi, dal momento in cui ebbero conoscenza della morte del loro autore, a meno che provino di aver conosciuto più tardi l’apertura della successione; per gli eredi istituiti, dal momento in cui hanno ricevuto la comunicazione officiale della disposizione che li riguarda.
 
 ###### b. In caso di inventario
 
@@ -7788,7 +7792,7 @@ La ripresa e l’imputazione di aziende e fondi agricoli sono rette dalla legge 
 
 <sup>1</sup> La collazione si fa a norma del valore della liberalità al momento dell’aperta successione o, per le cose precedentemente alienate, secondo il loro prezzo di vendita.
 
-<sup>2</sup> Le spese fatte, le deteriorazioni ed i frutti percepiti sono computati fra gli eredi secondo le regole del possesso.<br>
+<sup>2</sup> Le spese fatte, le deteriorazioni ed i frutti percepiti sono computati fra gli eredi secondo le regole del possesso.
 
 ###### D. Spese di educazione
 
@@ -7874,7 +7878,7 @@ L’azione di rescissione del contratto di divisione è soggetta alle norme dell
 
 <sup>2</sup> L’azione di regresso si propone anzitutto contro l’erede che aveva assunto il debito.
 
-<sup>3</sup> Salvo contraria disposizione, gli eredi devono del resto contribuire al pagamento dei debiti in proporzione delle loro quote.**<br>**
+<sup>3</sup> Salvo contraria disposizione, gli eredi devono del resto contribuire al pagamento dei debiti in proporzione delle loro quote.
 
 ## Libro quarto: Dei diritti reali
 
@@ -8043,7 +8047,7 @@ I lavori di manutenzione, di riparazione e di rinnovazione necessari a conservar
 
 <sup>1</sup> Le spese d’amministrazione, le imposte ed altri aggravi derivanti dalla comproprietà, o che incombono alla cosa comune, sono sopportati dai comproprietari in proporzione delle loro quote, salvo patto contrario.
 
-<sup>2</sup> Il comproprietario che ha sopportato più della sua parte di tali spese può chiederne compenso agli altri nella stessa proporzione.<br>
+<sup>2</sup> Il comproprietario che ha sopportato più della sua parte di tali spese può chiederne compenso agli altri nella stessa proporzione.
 
 [^art_649-1]: Nuovo testo giusta la cifra I della LF del 19 dic. 1963, in vigore dal 1° gen. 1965 ([RU **1964** 1009](https://fedlex.data.admin.ch/eli/oc/1964/993_989_1009); FF **1962** 1809).
 
@@ -8115,7 +8119,7 @@ Le disposizioni concernenti l’esclusione d’un comproprietario si applicano p
 
 <sup>2</sup> Il giudice può obbligare la parte a cui è attribuito l’animale a versare un adeguato indennizzo alla controparte; egli ne determina liberamente l’ammontare secondo il suo apprezzamento.
 
-<sup>3</sup> Il tribunale adotta le necessarie misure provvisionali, segnatamente in relazione alla sistemazione provvisoria dell’animale.<br>
+<sup>3</sup> Il tribunale adotta le necessarie misure provvisionali, segnatamente in relazione alla sistemazione provvisoria dell’animale.
 
 [^art_651a-1]: Introdotto dalla cifra I della LF del 4 ott. 2002 (Articolo di principio sugli animali), in vigore dal 1° apr. 2003 ([RU **2003** 463](https://fedlex.data.admin.ch/eli/oc/2003/100); [FF **2002** 3734](https://fedlex.data.admin.ch/eli/fga/2002/591)[5207](https://fedlex.data.admin.ch/eli/fga/2002/895)).
 
@@ -8211,7 +8215,7 @@ Lo scioglimento della proprietà collettiva di aziende e fondi agricoli è inolt
 
 <sup>1</sup> Il contratto traslativo della proprietà richiede per la sua validità l’atto pubblico.
 
-<sup>2</sup> Le disposizioni a causa di morte e le convenzioni matrimoniali devono essere fatte nelle forme prescritte dal diritto successorio e matrimoniale.<br>
+<sup>2</sup> Le disposizioni a causa di morte e le convenzioni matrimoniali devono essere fatte nelle forme prescritte dal diritto successorio e matrimoniale.
 
 ###### 2. Occupazione
 
@@ -8251,7 +8255,7 @@ Lo scioglimento della proprietà collettiva di aziende e fondi agricoli è inolt
 
 <sup>2</sup> Nella designazione dei territori dev’essere presa in considerazione la natura dei fondi interessati.
 
-<sup>3</sup> L’appartenenza di un fondo a un tale territorio dev’essere comunicata in maniera adeguata agli interessati e menzionata nel registro fondiario.<br>
+<sup>3</sup> L’appartenenza di un fondo a un tale territorio dev’essere comunicata in maniera adeguata agli interessati e menzionata nel registro fondiario.
 
 [^art_660a-1]: Introdotto dalla cifra I della LF del 4 ott. 1991, in vigore dal 1° gen. 1994 ([RU **1993** 1404](https://fedlex.data.admin.ch/eli/oc/1993/1404_1404_1404); [FF **1988** III 821](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
 
@@ -8422,7 +8426,7 @@ Nei casi in cui il valore della costruzione superi manifestamente quello del suo
 
 <sup>2</sup> Tale diritto può essere iscritto nel registro fondiario come servitù.
 
-<sup>3</sup> Qualora l’opera sporgente sia fatta senza diritto, ma il vicino danneggiato non abbia fatto opposizione alla stessa a tempo debito, malgrado che fosse riconoscibile, il giudice può, se le circostanze lo esigono, accordare mediante equa indennità, al costruttore in buona fede il diritto reale sull’opera o la proprietà del terreno.<br>
+<sup>3</sup> Qualora l’opera sporgente sia fatta senza diritto, ma il vicino danneggiato non abbia fatto opposizione alla stessa a tempo debito, malgrado che fosse riconoscibile, il giudice può, se le circostanze lo esigono, accordare mediante equa indennità, al costruttore in buona fede il diritto reale sull’opera o la proprietà del terreno.
 
 ###### 3. Diritto di superficie
 
@@ -9380,7 +9384,7 @@ L’estensione dei diritti di passaggio, quali i sentieri nei campi e nei boschi
 
 <sup>1</sup> Se per l’esercizio della servitù sono necessarie delle opere, spetta all’avente diritto il mantenerle.
 
-<sup>2</sup> Se le opere servono anche gli interessi del fondo serviente, la manutenzione è fatta in comune, in proporzione dei rispettivi vantaggi. Una diversa convenzione vincola l’acquirente del fondo dominante o del fondo serviente se risulta dai documenti giustificativi del registro fondiario.[^art_741-1]<br>
+<sup>2</sup> Se le opere servono anche gli interessi del fondo serviente, la manutenzione è fatta in comune, in proporzione dei rispettivi vantaggi. Una diversa convenzione vincola l’acquirente del fondo dominante o del fondo serviente se risulta dai documenti giustificativi del registro fondiario.[^art_741-1]
 
 [^art_741-1]: Nuovo testo giusta la cifra I n. 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 ([RU **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 4845](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
@@ -9426,7 +9430,7 @@ L’estensione dei diritti di passaggio, quali i sentieri nei campi e nei boschi
 
 <sup>2</sup> Esso attribuisce all’usufruttuario il pieno godimento della cosa, salvo contraria disposizione.
 
-<sup>3</sup> L’esercizio dell’usufrutto su un fondo può anche essere limitato a una determinata parte di un edificio o del fondo.[^art_745-1]<br>
+<sup>3</sup> L’esercizio dell’usufrutto su un fondo può anche essere limitato a una determinata parte di un edificio o del fondo.[^art_745-1]
 
 [^art_745-1]: Introdotto dalla cifra I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004 ([RU **2003** 4121](https://fedlex.data.admin.ch/eli/oc/2003/613); [FF **2002** 4208](https://fedlex.data.admin.ch/eli/fga/2002/775)).
 
@@ -10054,7 +10058,7 @@ Il riscatto si fa per la somma iscritta nel registro come valore totale dell’o
 
 <sup>1</sup> Nella costituzione del pegno immobiliare si deve specialmente indicare il fondo dato in pegno.
 
-<sup>2</sup> Le parti di un fondo non possono essere costituite in pegno prima che la divisione sia iscritta nel registro fondiario.<br>
+<sup>2</sup> Le parti di un fondo non possono essere costituite in pegno prima che la divisione sia iscritta nel registro fondiario.
 
 ###### b. Più fondi
 
@@ -10486,7 +10490,7 @@ L’iscrizione dell’ipoteca del venditore, dei coeredi o dei membri di un’in
 <sup>6</sup> Se è accertato con sentenza che il fondo appartiene al patrimonio amministrativo, l’iscrizione provvisoria dell’ipoteca è cancellata. Questa è sostituita dalla fideiussione legale, purché siano adempiute le condizioni di cui al capoverso 4. Il termine è considerato osservato con l’iscrizione provvisoria dell’ipoteca.
 
 [^art_839-1]: Nuovo testo giusta la cifra I n. 1 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 ([RU **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 4845](https://fedlex.data.admin.ch/eli/fga/2007/756)).
-[^art_839-2]: Nuovo testo giusta la cifra II della LF del 20 dic. 2024 (Difetti di costruzione), in vigore dal 1° gen. 2026 (RU **20****25** 270; FF **20****22** 2743).
+[^art_839-2]: Nuovo testo giusta la cifra II della LF del 20 dic. 2024 (Difetti di costruzione), in vigore dal 1° gen. 2026 ([RU **2025** 270](https://fedlex.data.admin.ch/eli/oc/2025/270); [FF **2022** 2743](https://fedlex.data.admin.ch/eli/fga/2022/2743)).
 
 ###### b. Grado
 
@@ -10977,7 +10981,7 @@ Il pegno posteriore di un credito richiede per la sua validità l’avviso scrit
 
 <sup>2</sup> I Cantoni possono stabilire che questa autorizzazione sia data soltanto ad istituti pubblici del Cantone o dei Comuni o ad istituti di utilità pubblica.
 
-<sup>3</sup> Essi possono imporre tasse particolari sull’esercizio di tali imprese.<br>
+<sup>3</sup> Essi possono imporre tasse particolari sull’esercizio di tali imprese.
 
 ###### II. Durata
 
@@ -11129,9 +11133,15 @@ Se la consegna ha luogo fra assenti, essa è compiuta con la consegna della cosa
 
 <sup>1</sup> Ogni possessore ha il diritto di difendersi con la forza contro l’altrui illecita violenza.
 
-<sup>2</sup> Se la cosa gli è tolta violentemente o clandestinamente egli può riprenderne immediatamente il possesso espellendone l’usurpatore se si tratta di un immobile o, se si tratta di una cosa mobile, togliendola all’usurpatore colto sul fatto od immediatamente inseguito.
+<sup>2</sup> Se un fondo gli è tolto violentemente o clandestinamente, egli può riprenderne il possesso espellendone l’usurpatore entro un congruo termine dal momento in cui ne è venuto a conoscenza.[^art_926-1]
 
-<sup>3</sup> Egli deve astenersi da ogni via di fatto non giustificata dalle circostanze.
+<sup>3</sup> Se una cosa mobile gli è tolta violentemente o clandestinamente, egli può toglierla all’usurpatore colto sul fatto e immediatamente inseguito.[^art_926-2]
+
+<sup>4</sup> Le autorità competenti gli garantiscono tempestivamente l’intervento richiesto dalle circostanze. Può farsi ragione da sé soltanto se l’intervento delle autorità non può essere ottenuto tempestivamente e deve astenersi da ogni via di fatto non giustificata dalle circostanze.[^art_926-3]
+
+[^art_926-1]: Nuovo testo giusta la cifra I della LF del 20 giu. 2025 (Protezione del possesso di fondi contro l’altrui illecita violenza), in vigore dal 1° lug. 2026 ([RU **2026** 16](https://fedlex.data.admin.ch/eli/oc/2026/16); [FF **2024** 116](https://fedlex.data.admin.ch/eli/fga/2024/116)).
+[^art_926-2]: Nuovo testo giusta la cifra I della LF del 20 giu. 2025 (Protezione del possesso di fondi contro l’altrui illecita violenza), in vigore dal 1° lug. 2026 ([RU **2026** 16](https://fedlex.data.admin.ch/eli/oc/2026/16); [FF **2024** 116](https://fedlex.data.admin.ch/eli/fga/2024/116)).
+[^art_926-3]: Introdotto dalla cifra I della LF del 20 giu. 2025 (Protezione del possesso di fondi contro l’altrui illecita violenza), in vigore dal 1° lug. 2026 ([RU **2026** 16](https://fedlex.data.admin.ch/eli/oc/2026/16); [FF **2024** 116](https://fedlex.data.admin.ch/eli/fga/2024/116)).
 
 ###### 2. Azione di reintegra
 
@@ -11219,7 +11229,7 @@ Il denaro ed i titoli al portatore non possono essere rivendicati contro il dete
 
 <sup>1</sup> Chi ha acquistato il possesso della cosa mobile non essendo in buona fede, può sempre essere costretto alla restituzione da parte del precedente possessore.
 
-<sup>2</sup> Se però lo stesso possessore precedente non l’aveva acquistata in buona fede, egli non può rivendicarla da un possessore susseguente.<br>
+<sup>2</sup> Se però lo stesso possessore precedente non l’aveva acquistata in buona fede, egli non può rivendicarla da un possessore susseguente.
 
 ###### 5. Presunzione per i fondi
 
@@ -12767,7 +12777,7 @@ Le disposizioni di questo codice sui diritti reali sono applicabili in generale 
 
 <sup>2</sup> I Cantoni possono prescrivete che queste forme, anche prima o senza l’introduzione del registro fondiario, abbiano gli effetti di questo per la nascita, la trasmissione, le modificazioni e l’estinzione dei diritti reali.
 
-<sup>3</sup> Per contro, fin che non sia introdotto il registro fondiario od un altro organo di pubblicità parificato al medesimo, non possono verificarsi gli effetti derivanti dal registro a favore dei terzi di buona fede.<br>
+<sup>3</sup> Per contro, fin che non sia introdotto il registro fondiario od un altro organo di pubblicità parificato al medesimo, non possono verificarsi gli effetti derivanti dal registro a favore dei terzi di buona fede.
 
 #### F. Prescrizione
 
@@ -12887,7 +12897,7 @@ Le concessioni di acque pubbliche, in quanto siano date per almeno trent’anni 
 
 La legge federale dell’11 aprile 1889[^art_58-2] sulla esecuzione e sul fallimento rimarrà modificata come segue dall’entrata in vigore del presente codice:
 
-…[^art_58-3]<br>
+…[^art_58-3]
 
 [^art_58-1]: Nuova numerazione degli ultimi quattro articoli, risultante dall’abrogazione degli articoli 58 e 59 originari, giusta la cifra I delle disp. trans. CO, in vigore dal 1° gen. 1912 ([RU **27** 377](https://fedlex.data.admin.ch/eli/oc/27/317_321_377)e CS **2** 193; ediz. ted. BBl **1905** II 1, **1909** III 725, **1911** I 845, ediz. franc. FF **1905** II 1, **1909** III 747, **1911** I 695).
 [^art_58-2]: [RS **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
@@ -13121,7 +13131,7 @@ Se un coniuge afferma che un oggetto è bene riservato deve fornirne la prova.
 
 <sup>2</sup> Il marito è proprietario dei beni da lui apportati e di ogni sostanza coniugale che non sia apporto della moglie.
 
-<sup>3</sup> Le rendite della moglie ed i frutti naturali dei di lei apporti diventano proprietà del marito dal momento della scadenza o della separazione, sotto riserva delle disposizioni circa i beni riservati.<br>
+<sup>3</sup> Le rendite della moglie ed i frutti naturali dei di lei apporti diventano proprietà del marito dal momento della scadenza o della separazione, sotto riserva delle disposizioni circa i beni riservati.
 
 ###### III. Prova
 
@@ -13275,7 +13285,7 @@ Il marito è responsabile:
 
 <sup>2</sup> Se esistono dei crediti del marito, sono dedotti.
 
-<sup>3</sup> La moglie ricupera in proprietà gli enti patrimoniali che si rinvengono in natura.<br>
+<sup>3</sup> La moglie ricupera in proprietà gli enti patrimoniali che si rinvengono in natura.
 
 ###### 2. Privilegio
 
@@ -13534,7 +13544,7 @@ Il coniuge superstite può domandare che nella divisione i beni da esso apportat
 
 <sup>2</sup> Se muore uno dei figli lasciando discendenti, gli altri membri della comunione possono domandarne l’esclusione.
 
-<sup>3</sup> Morendo senza discendenti, la sua parte rimane in comune, riservato ogni diritto degli eredi estranei alla comunione.<br>
+<sup>3</sup> Morendo senza discendenti, la sua parte rimane in comune, riservato ogni diritto degli eredi estranei alla comunione.
 
 ###### 5. Modo della divisione
 

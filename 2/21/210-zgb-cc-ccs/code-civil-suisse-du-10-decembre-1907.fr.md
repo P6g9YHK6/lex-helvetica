@@ -3,8 +3,8 @@ sr: "210"
 title: "Code civil suisse du 10 décembre 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20260101/fr"
-version_date: "2026-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20260701/fr"
+version_date: "2026-07-01"
 type: "Loi fédérale"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -13,7 +13,7 @@ source_format: "xml"
 
 # Code civil suisse
 
-du 10 décembre 1907 (État le 1<sup>er</sup> janvier 2026)
+du 10 décembre 1907 (État le 1<sup>er</sup> juillet 2026)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -4208,13 +4208,17 @@ Chaque époux est tenu d’assister son conjoint de façon appropriée dans l’
 
 ###### Art. 302[^art_302-1]
 
-<sup>1</sup> Les père et mère sont tenus d’élever l’enfant selon leurs facultés et leurs moyens et ils ont le devoir de favoriser et de protéger son développement corporel, intellectuel et moral.
+<sup>1</sup> Les parents sont tenus d’élever l’enfant selon leurs facultés et leurs moyens et ont le devoir de favoriser et de protéger son développement corporel, intellectuel et moral. En particulier, ils sont tenus de l’élever sans recourir à la violence, notamment sans châtiments corporels ni autres traitements dégradants.[^art_302-2]
 
 <sup>2</sup> Ils doivent donner à l’enfant, en particulier à celui qui est atteint de déficiences physiques ou mentales, une formation générale et professionnelle appropriée, correspondant autant que possible à ses goûts et à ses aptitudes.
 
 <sup>3</sup> À cet effet, ils doivent collaborer de façon appropriée avec l’école et, lorsque les circonstances l’exigent, avec les institutions publiques et d’utilité publique de protection de la jeunesse.
 
+<sup>4</sup> Les cantons veillent à ce que les parents et l’enfant puissent s’adresser, ensemble ou séparément, à des offices de consultation en cas de difficultés dans l’éducation.[^art_302-3]
+
 [^art_302-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
+[^art_302-2]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2025 (Éducation sans violence), en vigueur depuis le 1<sup>er </sup>juil. 2026 ([RO **2026** 94](https://fedlex.data.admin.ch/eli/oc/2026/94); [FF **2024** 2516](https://fedlex.data.admin.ch/eli/fga/2024/2516)).
+[^art_302-3]: Introduit par le ch. I de la LF du 26 sept. 2025 (Éducation sans violence), en vigueur depuis le 1<sup>er </sup>juil. 2026 ([RO **2026** 94](https://fedlex.data.admin.ch/eli/oc/2026/94); [FF **2024** 2516](https://fedlex.data.admin.ch/eli/fga/2024/2516)).
 
 ###### IV. Éducation religieuse[^iv_éducation_religieuse-1]
 
@@ -4226,7 +4230,7 @@ Chaque époux est tenu d’assister son conjoint de façon appropriée dans l’
 
 <sup>2</sup> Sont nulles toutes conventions qui limiteraient leur liberté à cet égard.
 
-<sup>3</sup> L’enfant âgé de 16 ans révolus a le droit de choisir lui-même sa confession.<br>
+<sup>3</sup> L’enfant âgé de 16 ans révolus a le droit de choisir lui-même sa confession.
 
 [^art_303-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1<sup>er</sup> janv. 1978 ([RO **1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237); [FF **1974** II 1](https://fedlex.data.admin.ch/eli/fga/1974/2_1_1_1)).
 
@@ -4458,7 +4462,7 @@ L’autorité de protection de l’enfant prononce le retrait de l’autorité p
 
 <sup>3</sup> Les personnes soumises au secret professionnel en vertu du code pénal sont tenues de collaborer si l’intéressé les y a autorisées ou que l’autorité supérieure ou l’autorité de surveillance les a déliées du secret professionnel à la demande de l’autorité de protection de l’enfant. L’art. 13 de la loi du 23 juin 2000 sur les avocats[^art_314e-3] est réservé.
 
-<sup>4</sup> Les autorités administratives et les tribunaux fournissent les documents nécessaires, établissent les rapports officiels et communiquent les informations requises, à moins que des intérêts dignes de protection ne s’y opposent.<br>
+<sup>4</sup> Les autorités administratives et les tribunaux fournissent les documents nécessaires, établissent les rapports officiels et communiquent les informations requises, à moins que des intérêts dignes de protection ne s’y opposent.
 
 [^art_314e-1]: Introduit par le ch. I de la LF du 15 déc. 2017 (Protection de l’enfant), en vigueur depuis le 1<sup>er</sup> janv. 2019 ([RO **2018** 2947](https://fedlex.data.admin.ch/eli/oc/2018/450); [FF **2015** 3111](https://fedlex.data.admin.ch/eli/fga/2015/838)).
 [^art_314e-2]: [RS **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
@@ -8522,7 +8526,7 @@ Lorsque, par l’exploitation licite de son fonds, notamment par des travaux de 
 
 ###### Art. 681*b*[^art_681b-1]
 
-<sup>1</sup> La convention supprimant ou modifiant un droit de préemption légal n’est valable que si elle est passée en la forme authentique. Elle peut être annotée au registre foncier lorsque le droit de préemption appartient au propriétaire actuel d’un autre immeuble.<br>
+<sup>1</sup> La convention supprimant ou modifiant un droit de préemption légal n’est valable que si elle est passée en la forme authentique. Elle peut être annotée au registre foncier lorsque le droit de préemption appartient au propriétaire actuel d’un autre immeuble.
 
 <sup>2</sup> Après la survenance du cas de préemption, le titulaire peut renoncer par écrit à exercer un droit de préemption légal.
 
@@ -9375,7 +9379,7 @@ Les droits de passage, tels que le passage à pied ou à char, ou en saison mort
 
 <sup>1</sup> Le propriétaire du fonds dominant entretient les ouvrages nécessaires à l’exercice de la servitude.
 
-<sup>2</sup> Si ces ouvrages sont également utiles au propriétaire grevé, la charge de l’entretien incombe aux deux parties, en proportion de leur intérêt. Une convention dérogeant à ce principe n’oblige l’acquéreur du fonds dominant ou du fonds servant que si elle résulte des pièces justificatives du registre foncier.[^art_741-1]<br>
+<sup>2</sup> Si ces ouvrages sont également utiles au propriétaire grevé, la charge de l’entretien incombe aux deux parties, en proportion de leur intérêt. Une convention dérogeant à ce principe n’oblige l’acquéreur du fonds dominant ou du fonds servant que si elle résulte des pièces justificatives du registre foncier.[^art_741-1]
 
 [^art_741-1]: Nouvelle teneur selon le ch. I 1 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1<sup>er</sup> janv. 2012 ([RO **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [FF **2007** 5015](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
@@ -11119,9 +11123,15 @@ La tradition est parfaite entre absents par la remise de la chose à l’acquér
 
 <sup>1</sup> Le possesseur a le droit de repousser par la force tout acte d’usurpation ou de trouble.
 
-<sup>2</sup> Il peut, lorsque la chose lui a été enlevée par violence ou clandestinement, la reprendre aussitôt, en expulsant l’usurpateur s’il s’agit d’un immeuble et, s’il s’agit d’une chose mobilière, en l’arrachant au spoliateur surpris en flagrant délit ou arrêté dans sa fuite.
+<sup>2</sup> Lorsqu’un immeuble lui a été enlevé par violence ou clandestinement, il peut le reprendre dans un délai raisonnable après en avoir eu connaissance, en expulsant l’usurpateur.[^art_926-1]
 
-<sup>3</sup> Il doit s’abstenir de toutes voies de fait non justifiées par les circonstances.
+<sup>3</sup> Lorsqu’une chose mobilière lui a été enlevée par violence ou clandestinement, il peut la reprendre en l’arrachant au spoliateur surpris en flagrant délit ou arrêté dans sa fuite.[^art_926-2]
+
+<sup>4</sup> Les autorités compétentes lui assurent en temps utile l’aide requise par les circonstances. Le possesseur ne peut recourir à la force que si l’intervention de l’autorité ne pouvait être obtenue en temps utile et il doit s’abstenir de toutes voies de fait non justifiées par les circonstances.[^art_926-3]
+
+[^art_926-1]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2025 (Protection contre les atteintes à la possession d’un immeuble), en vigueur depuis le 1<sup>er</sup> juil. 2026 ([RO **2026** 16](https://fedlex.data.admin.ch/eli/oc/2026/16); [FF **2024** 116](https://fedlex.data.admin.ch/eli/fga/2024/116)).
+[^art_926-2]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2025 (Protection contre les atteintes à la possession d’un immeuble), en vigueur depuis le 1<sup>er</sup> juil. 2026 ([RO **2026** 16](https://fedlex.data.admin.ch/eli/oc/2026/16); [FF **2024** 116](https://fedlex.data.admin.ch/eli/fga/2024/116)).
+[^art_926-3]: Introduit par le ch. I de la LF du 20 juin 2025 (Protection contre les atteintes à la possession d’un immeuble), en vigueur depuis le 1<sup>er</sup> juil. 2026 ([RO **2026** 16](https://fedlex.data.admin.ch/eli/oc/2026/16); [FF **2024** 116](https://fedlex.data.admin.ch/eli/fga/2024/116)).
 
 ###### 2. Réintégrande
 
@@ -11460,7 +11470,7 @@ Le Conseil fédéral règle la recherche sur tout le pays, par les autorités qu
 
 ###### Art. 954
 
-<sup>1</sup> Les cantons peuvent percevoir des émoluments pour les inscriptions au registre foncier et les travaux de mensuration qui s’y rattachent.<br>
+<sup>1</sup> Les cantons peuvent percevoir des émoluments pour les inscriptions au registre foncier et les travaux de mensuration qui s’y rattachent.
 
 <sup>2</sup> Aucun émolument n’est dû pour les inscriptions déterminées par des améliorations du sol ou par des échanges de terrains faits en vue d’arrondir une exploitation agricole.
 
@@ -12088,7 +12098,7 @@ Dans le délai d’une année à compter de l’entrée en vigueur de la loi nou
 
 ###### Art. 9[^art_9-1]
 
-Les effets pécuniaires des mariages célébrés avant le 1<sup>er</sup> janvier 1912 sont régis par les dispositions du code civil, entré en vigueur à cette date sur l’application du droit ancien et du droit nouveau.<br>
+Les effets pécuniaires des mariages célébrés avant le 1<sup>er</sup> janvier 1912 sont régis par les dispositions du code civil, entré en vigueur à cette date sur l’application du droit ancien et du droit nouveau.
 
 [^art_9-1]: Nouvelle teneur selon le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1<sup>er</sup> janv. 1988 ([RO **1986** 122](https://fedlex.data.admin.ch/eli/oc/1986/122_122_122)[153](https://fedlex.data.admin.ch/eli/oc/1986/153_153_153)art. 1; [FF **1979** II 1179](https://fedlex.data.admin.ch/eli/fga/1979/2_1191_1179_1119)).
 
