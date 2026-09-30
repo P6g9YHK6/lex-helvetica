@@ -3,8 +3,8 @@ sr: "220"
 title: "Legge federale del 30 marzo 1911 di complemento del Codice civile svizzero (Libro quinto: Diritto delle obbligazioni)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20260101/it"
-version_date: "2026-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20261001/it"
+version_date: "2026-10-01"
 type: "Legge federale"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (Libro quinto: Diritto delle obbligazioni)
 
-del 30 marzo 1911 (Stato 1° gennaio 2026)
+del 30 marzo 1911 (Stato 1° ottobre 2026)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -2129,7 +2129,7 @@ Nel commercio del bestiame (cavalli, asini, muli, bovini, pecore, capre e maiali
 
 <sup>4</sup> Se i difetti di una cosa integrata in un’opera immobiliare conformemente all’uso cui è normalmente destinata hanno causato i difetti dell’opera, il compratore deve darne notizia entro 60 giorni. Dei difetti non riconoscibili mediante l’ordinario esame deve dare notizia entro 60 giorni dalla loro scoperta. La pattuizione di termini più brevi è inefficace.[^art_201-1]
 
-[^art_201-1]: Introdotzo dalla cifra I della LF del 20 dic. 2024 (Difetti di costruzione), in vigore dal 1° gen. 2026 ([RU **2025** 270](https://fedlex.data.admin.ch/eli/oc/2025/270); [FF **2022** 2743](https://fedlex.data.admin.ch/eli/fga/2022/2743))
+[^art_201-1]: Introdotto dalla cifra I della LF del 20 dic. 2024 (Difetti di costruzione), in vigore dal 1° gen. 2026 ([RU **2025** 270](https://fedlex.data.admin.ch/eli/oc/2025/270); [FF **2022** 2743](https://fedlex.data.admin.ch/eli/fga/2022/2743))
 
 ###### b. Nel commercio del bestiame
 
@@ -2362,9 +2362,11 @@ L’alienazione di fondi agricoli è inoltre retta dalla legge federale del 4 ot
 [^art_218-1]: Nuovo testo giusta l’art. 92 n.2 della LF del 4 ott. 1991 sul diritto fondiario rurale, in vigore dal 1° gen. 1994 ([RU **1993** 1410](https://fedlex.data.admin.ch/eli/oc/1993/1410_1410_1410); [FF **1988** III 821](https://fedlex.data.admin.ch/eli/fga/1988/3_953_889_821)).
 [^art_218-2]: [RS **211.412.11**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5757)
 
-##### D. Garanzia I. Per la misura[^d_garanziai_per_la_misura-1]
+##### D. Garanzia
 
-[^d_garanziai_per_la_misura-1]: Nuovo testo giusta la cifra I della LF del 20 dic. 2024 (Difetti di costruzione), in vigore dal 1° gen. 2026 ([RU **2025** 270](https://fedlex.data.admin.ch/eli/oc/2025/270); [FF **2022** 2743](https://fedlex.data.admin.ch/eli/fga/2022/2743))
+###### I. Per la misura[^i_per_la_misura-1]
+
+[^i_per_la_misura-1]: Nuovo testo giusta la cifra I della LF del 20 dic. 2024 (Difetti di costruzione), in vigore dal 1° gen. 2026 ([RU **2025** 270](https://fedlex.data.admin.ch/eli/oc/2025/270); [FF **2022** 2743](https://fedlex.data.admin.ch/eli/fga/2022/2743))
 
 ###### Art. 219
 
@@ -8917,9 +8919,9 @@ La società dev’essere iscritta nel registro di commercio del luogo in cui ha 
 
 <sup>1</sup> Le azioni emesse prima dell’iscrizione della società nel registro di commercio sono nulle; la nullità non influisce sugli obblighi derivanti dalla loro sottoscrizione.[^art_644-1]
 
-<sup>2</sup> Chi emette azioni prima dell’iscrizione risponde d’ogni danno derivato dall’emissione.<br>
-
 [^art_644-1]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+
+###### <sup>2</sup> Chi emette azioni prima dell’iscrizione risponde d’ogni danno derivato dall’emissione.
 
 ###### III. Obbligazioni assunte prima dell’iscrizione
 
@@ -9493,7 +9495,7 @@ La deliberazione dell’assemblea generale concernente la riduzione del capitale
 
 - 1. l’istituzione di una verifica speciale nel caso in cui l’assemblea generale abbia respinto tale proposta;
 - 2. lo scioglimento della società per sentenza del giudice;
-- 3. l’annuncio dell’avente diritto economico secondo l’articolo 697*j*.
+- 3.[^art_656b-2] …
 
 <sup>5</sup> I valori soglia vanno calcolati in base:
 
@@ -9506,6 +9508,7 @@ La deliberazione dell’assemblea generale concernente la riduzione del capitale
 - 2. il diritto di chiedere l’iscrizione di oggetti all’ordine del giorno e il diritto di proposta.
 
 [^art_656b-1]: Introdotto dalla cifra I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Nuovo testo giusta la cifra I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_656b-2]: Abrogato dall’all. n. 2 della L del 26 set. 2025 sulla trasparenza delle persone giuridiche, con effetto dal 1° ott. 2026 ([RU **2026** 323](https://fedlex.data.admin.ch/eli/oc/2026/323); [FF **2024** 1607](https://fedlex.data.admin.ch/eli/fga/2024/1607)).
 
 ###### III. Statuto giuridico del partecipante
 
@@ -10400,58 +10403,19 @@ Se i ragguagli o la consultazione sono stati rifiutati in tutto o in parte o res
 
 [^art_697i-1]: Introdotto dalla cifra I n. 2 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012 ([RU **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 563](https://fedlex.data.admin.ch/eli/fga/2014/100)). Abrogato dalla cifra I n. 1 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, con effetto dal 1° mag. 2021 ([RU **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [FF **2019** 275](https://fedlex.data.admin.ch/eli/fga/2019/18)).
 
-##### K. Obbligo di annunciare dell’azionista
-
-###### I. Annuncio dell’avente diritto economico delle azioni
+##### K. …
 
 ###### Art. 697*j*[^art_697j-1]
 
-<sup>1</sup> Chi, da solo o d’intesa con terzi, acquista azioni di una società i cui diritti di partecipazione non sono quotati in borsa, ottenendo in tal modo una partecipazione che raggiunge o supera il limite del 25 per cento del capitale azionario o dei diritti di voto, deve annunciare entro un mese alla società il nome, il cognome e l’indirizzo della persona fisica per la quale, in definitiva, agisce (avente economicamente diritto).
-
-<sup>2</sup> Se l’azionista è una persona giuridica o una società di persone, quale avente economicamente diritto deve essere annunciata ogni persona fisica che controlla l’azionista in applicazione per analogia dell’articolo 963 capoverso 2. Se non esiste una simile persona, l’azionista lo deve annunciare alla società.
-
-<sup>3</sup> Se è una società di capitali i cui diritti di partecipazione sono quotati in borsa, è controllato ai sensi dell’articolo 963 capoverso 2 da una società di questo tipo o la controlla, l’azionista deve annunciare solo questo fatto nonché la ditta e la sede della società di capitali.
-
-<sup>4</sup> L’azionista deve annunciare alla società, entro tre mesi, ogni modifica del nome, del cognome o dell’indirizzo dell’avente economicamente diritto.
-
-<sup>5</sup> L’obbligo di annunciare non sussiste se le azioni rivestono la forma di titoli contabili e sono depositate presso un ente di custodia in Svizzera o iscritte nel registro principale. La società designa l’ente di custodia.
-
-[^art_697j-1]: Introdotto dalla cifra I n. 2 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, ([RU **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 563](https://fedlex.data.admin.ch/eli/fga/2014/100)). Nuovo testo giusta il n. dalla cifra I n. 1 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° nov. 2019 ([RU **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [FF **2019** 275](https://fedlex.data.admin.ch/eli/fga/2019/18)).
+[^art_697j-1]: Introdotto dalla cifra I n. 2 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, ([RU **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 563](https://fedlex.data.admin.ch/eli/fga/2014/100)). Abrogato dall’all. n. 2 della L del 26 set. 2025 sulla trasparenza delle persone giuridiche, con effetto dal 1° ott. 2026 ([RU **2026** 323](https://fedlex.data.admin.ch/eli/oc/2026/323); [FF **2024** 1607](https://fedlex.data.admin.ch/eli/fga/2024/1607)).
 
 ###### Art. 697*k*[^art_697k-1]
 
 [^art_697k-1]: Introdotto dalla cifra I n. 2 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012 ([RU **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 563](https://fedlex.data.admin.ch/eli/fga/2014/100)). Abrogato dalla cifra I n. 1 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, con effetto dal 1° mag. 2021 ([RU **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [FF **2019** 275](https://fedlex.data.admin.ch/eli/fga/2019/18)).
 
-###### II. Elenco degli aventi economicamente diritto
+###### Art. 697*l* e Art. 697*m*[^art_697l-1]
 
-###### Art. 697*l*[^art_697l-1]
-
-<sup>1</sup> La società tiene un elenco degli aventi economicamente diritto ad essa annunciati.
-
-<sup>2</sup> L’elenco menziona il nome e il cognome nonché l’indirizzo degli aventi economicamente diritto.
-
-<sup>3</sup> I documenti giustificativi su cui si fonda un annuncio di cui all’articolo 697*j* devono essere conservati per dieci anni dopo la cancellazione della persona dall’elenco.
-
-<sup>4</sup> L’elenco deve essere tenuto in modo che sia possibile accedervi in ogni momento in Svizzera.
-
-[^art_697l-1]: Introdotto dalla cifra I n. 2 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012 ([RU **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 563](https://fedlex.data.admin.ch/eli/fga/2014/100)). Nuovo testo giusta la cifra I n. 1 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° mag. 2021 ([RU **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [FF **2019** 275](https://fedlex.data.admin.ch/eli/fga/2019/18)).
-
-###### III. Inosservanza degli obblighi di annunciare[^iii_inosservanza_degli_obblighi_di_annun-1]
-
-[^iii_inosservanza_degli_obblighi_di_annun-1]: Nuovo testo giusta la cifra I n. 1 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° mag. 2021 ([RU **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [FF **2019** 275](https://fedlex.data.admin.ch/eli/fga/2019/18)).
-
-###### Art. 697*m*[^art_697m-1]
-
-<sup>1</sup> I diritti sociali inerenti alle azioni il cui acquisto è soggetto agli obblighi di annunciare sono sospesi fintanto che l’azionista non abbia ottemperato a tali obblighi.
-
-<sup>2</sup> L’azionista può far valere i diritti patrimoniali inerenti a tali azioni soltanto se ha ottemperato agli obblighi di annunciare.
-
-<sup>3</sup> Se l’azionista non ottempera agli obblighi di annunciare entro un mese dall’acquisto dell’azione, i suoi diritti patrimoniali decadono. Se vi ottempera in un secondo tempo, può far valere i diritti patrimoniali sorti a decorrere da tale data.[^art_697m-2]
-
-<sup>4</sup> Il consiglio d’amministrazione provvede affinché nessun azionista eserciti i propri diritti in violazione degli obblighi di annunciare.
-
-[^art_697m-1]: Introdotto dalla cifra I n. 2 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 ([RU **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 563](https://fedlex.data.admin.ch/eli/fga/2014/100)).
-[^art_697m-2]: Vedi anche la disp. trans. della mod del 12 dic. 2014 alla fine del presente testo.
+[^art_697l-1]: Introdotti dalla cifra I n. 2 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012 ([RU **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 563](https://fedlex.data.admin.ch/eli/fga/2014/100)). Abrogati dall’all. n. 2 della L del 26 set. 2025 sulla trasparenza delle persone giuridiche, con effetto dal 1° ott. 2026 ([RU **2026** 323](https://fedlex.data.admin.ch/eli/oc/2026/323); [FF **2024** 1607](https://fedlex.data.admin.ch/eli/fga/2024/1607)).
 
 ##### L. Tribunale arbitrale
 
@@ -10934,7 +10898,7 @@ Ogni amministratore può esigere dal presidente, indicando i motivi, la convocaz
 
 <sup>5</sup> Se il presidente respinge una domanda di ragguagli, di audizione o di consultazione, decide il consiglio d’amministrazione.
 
-<sup>6</sup> Rimangono salvi gli ordinamenti o le decisioni del consiglio d’amministrazione che ampliano il diritto degli amministratori di ottenere ragguagli e di consultare i documenti.**<br>**
+<sup>6</sup> Rimangono salvi gli ordinamenti o le decisioni del consiglio d’amministrazione che ampliano il diritto degli amministratori di ottenere ragguagli e di consultare i documenti.
 
 [^art_715a-1]: Introdotto dalla cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
 
@@ -11027,10 +10991,11 @@ Ogni amministratore può esigere dal presidente, indicando i motivi, la convocaz
 
 <sup>3</sup> Almeno un amministratore dev’essere autorizzato a rappresentare la società.
 
-<sup>4</sup> La società deve poter essere rappresentata da una persona domiciliata in Svizzera. Questa persona deve essere un membro del consiglio d’amministrazione o un direttore. Essa deve avere accesso al libro delle azioni e all’elenco di cui all’articolo 697*l*, sempre che l’elenco non sia tenuto da un intermediario finanziario.[^art_718-2]
+<sup>4</sup> La società deve poter essere rappresentata da una persona domiciliata in Svizzera. Questa persona deve essere un membro del consiglio d’amministrazione o un direttore. Essa deve avere accesso al libro delle azioni e all’elenco di cui all’articolo 697*l*, sempre che l’elenco non sia tenuto da un intermediario finanziario. Essa deve avere accesso al libro delle azioni.[^art_718-2][^art_718-3]
 
 [^art_718-1]: Nuovo testo giusta la cifra I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
-[^art_718-2]: Introdotto dalla cifra I n. 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)). Nuovo testo giusta la cifra I n. 2 della LF del 12 dic. 2015 concernente l attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 ([RU **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 563](https://fedlex.data.admin.ch/eli/fga/2014/100)).
+[^art_718-2]: Per. introdotto dall’all. n. 2 della L del 26 set. 2025 sulla trasparenza delle persone giuridiche, in vigore dal 1° ott. 2026 ([RU **2026** 323](https://fedlex.data.admin.ch/eli/oc/2026/323); [FF **2024** 1607](https://fedlex.data.admin.ch/eli/fga/2024/1607)).
+[^art_718-3]: Introdotto dalla cifra I n. 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)). Nuovo testo giusta la cifra I n. 2 della LF del 12 dic. 2015 concernente l attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 ([RU **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 563](https://fedlex.data.admin.ch/eli/fga/2014/100)).
 
 ###### 2. Estensione e limitazione
 
@@ -11046,7 +11011,7 @@ Ogni amministratore può esigere dal presidente, indicando i motivi, la convocaz
 
 ###### Art. 718*b*[^art_718b-1]
 
-Se all’atto della conclusione di un contratto la società è rappresentata dalla persona con cui conclude il contratto, questo dev’essere steso per scritto. Tale esigenza non si applica alle operazioni correnti per le quali la prestazione della società non supera 1000 franchi.**<br>**
+Se all’atto della conclusione di un contratto la società è rappresentata dalla persona con cui conclude il contratto, questo dev’essere steso per scritto. Tale esigenza non si applica alle operazioni correnti per le quali la prestazione della società non supera 1000 franchi.
 
 [^art_718b-1]: Introdotto dalla cifra I della LF del 4 ott. 1991 ([RU **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [FF **1983** II 713](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Nuovo testo giusta la cifra I n. 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
@@ -11425,25 +11390,26 @@ Se la società è manifestamente oberata di debiti, l’ufficio di revisione ne 
 
 - 1. la società è priva di uno degli organi prescritti;
 - 2. uno degli organi prescritti della società non è composto correttamente;
-- 3. la società non tiene conformemente alle prescrizioni il libro delle azioni o l’elenco degli aventi economicamente diritto ad essa annunciati;
+- 3.[^art_731b-1] la società non tiene il libro delle azioni conformemente alle prescrizioni;
 - 4. la società ha emesso azioni al portatore senza avere titoli di partecipazione quotati in borsa o senza che le azioni al portatore rivestano la forma di titoli contabili;
-- 5. la società non ha più domicilio legale presso la sua sede.[^art_731b-1]
+- 5. la società non ha più domicilio legale presso la sua sede.[^art_731b-2]
 
 <sup>1bis</sup> Il giudice può segnatamente:
 
 - 1. assegnare alla società, sotto comminatoria di scioglimento, un termine per ripristinare la situazione legale;
 - 2. nominare l’organo mancante o un commissario;
-- 3. pronunciare lo scioglimento della società e ordinarne la liquidazione secondo le prescrizioni applicabili al fallimento.[^art_731b-2]
+- 3. pronunciare lo scioglimento della società e ordinarne la liquidazione secondo le prescrizioni applicabili al fallimento.[^art_731b-3]
 
 <sup>2</sup> Se nomina l’organo mancante o un commissario, il giudice ne determina la durata del mandato. Obbliga la società a farsi carico delle spese e a versare un anticipo alle persone nominate.
 
 <sup>3</sup> In caso di gravi motivi, la società può chiedere al giudice la revoca di persone da lui nominate.
 
-<sup>4</sup> Tosto che si accorgano che l’attivo non è sufficiente a coprire i debiti della società, i liquidatori incaricati di liquidare la società conformemente alle disposizioni sul fallimento devono darne notizia al giudice; questi pronuncerà il fallimento.[^art_731b-3]
+<sup>4</sup> Tosto che si accorgano che l’attivo non è sufficiente a coprire i debiti della società, i liquidatori incaricati di liquidare la società conformemente alle disposizioni sul fallimento devono darne notizia al giudice; questi pronuncerà il fallimento.[^art_731b-4]
 
-[^art_731b-1]: Nuovo testo giusta la cifra II della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° gen. 2021, il n. 4 è in vigore dal 1° mag. 2021 ([RU **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583), [**2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [FF **2019** 275](https://fedlex.data.admin.ch/eli/fga/2019/18)).
-[^art_731b-2]: Introdotto dalla cifra I della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° nov. 2019 ([RU **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [FF **2019** 275](https://fedlex.data.admin.ch/eli/fga/2019/18)).
-[^art_731b-3]: Introdotto dalla cifra I n. 2 della LF del 17 mar. 2017 (Diritto del registro di commercio), in vigore dal 1° gen. 2021 ([RU **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [FF **2015** 2849](https://fedlex.data.admin.ch/eli/fga/2015/956)).
+[^art_731b-1]: Nuovo testo giusta l’all. n. 2 della L del 26 set. 2025 sulla trasparenza delle persone giuridiche, in vigore dal 1° ott. 2026 ([RU **2026** 323](https://fedlex.data.admin.ch/eli/oc/2026/323); [FF **2024** 1607](https://fedlex.data.admin.ch/eli/fga/2024/1607)).
+[^art_731b-2]: Nuovo testo giusta la cifra II della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° gen. 2021, il n. 4 è in vigore dal 1° mag. 2021 ([RU **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583), [**2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [FF **2019** 275](https://fedlex.data.admin.ch/eli/fga/2019/18)).
+[^art_731b-3]: Introdotto dalla cifra I della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° nov. 2019 ([RU **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [FF **2019** 275](https://fedlex.data.admin.ch/eli/fga/2019/18)).
+[^art_731b-4]: Introdotto dalla cifra I n. 2 della LF del 17 mar. 2017 (Diritto del registro di commercio), in vigore dal 1° gen. 2021 ([RU **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [FF **2015** 2849](https://fedlex.data.admin.ch/eli/fga/2015/956)).
 
 #### Capo quarto:[^capo_quarto_retribuzioni_nelle_società_l-1] Retribuzioni nelle società le cui azioni sono quotate in borsa
 
@@ -11765,15 +11731,15 @@ La società sciolta entra in liquidazione, tranne nei casi di fusione, di scissi
 
 Terminata la liquidazione, i liquidatori devono notificare all’ufficio del registro di commercio l’estinzione della ditta.
 
-###### V. Conservazione del libro delle azioni, dei libri della società e dell’elenco
+###### V. Conservazione del libro delle azioni e dei libri della società
 
 ###### Art. 747[^art_747-1]
 
-<sup>1</sup> Il libro delle azioni, i libri della società e l’elenco di cui all’articolo 697*l*, nonché i documenti giustificativi su cui si fonda, devono essere conservati in un luogo sicuro per dieci anni a contare dalla cancellazione della società. Tale luogo è designato dai liquidatori o, in mancanza d’accordo tra di essi, dall’ufficio del registro di commercio.
+<sup>1</sup> Il libro delle azioni e i libri della società devono essere conservati in un luogo sicuro per dieci anni a contare dalla cancellazione della società. Tale luogo è designato dai liquidatori o, in mancanza d’accordo tra di essi, dall’ufficio del registro di commercio.
 
-<sup>2</sup> Il libro delle azioni e l’elenco devono essere tenuti in modo che sia possibile accedervi in ogni momento in Svizzera.
+<sup>2</sup> Il libro delle azioni deve essere tenuto in modo che sia possibile accedervi in ogni momento in Svizzera.
 
-[^art_747-1]: Nuovo testo giusta la cifra I n. 2 della LF del 12 dic. 2015 concernente l attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 ([RU **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 563](https://fedlex.data.admin.ch/eli/fga/2014/100)).
+[^art_747-1]: Nuovo testo giusta l’all. n. 2 della L del 26 set. 2025 sulla trasparenza delle persone giuridiche, in vigore dal 1° ott. 2026 ([RU **2026** 323](https://fedlex.data.admin.ch/eli/oc/2026/323); [FF **2024** 1607](https://fedlex.data.admin.ch/eli/fga/2024/1607)).
 
 ##### C. Scioglimento senza liquidazione
 
@@ -12355,21 +12321,11 @@ Le disposizioni del diritto della società anonima si applicano per analogia all
 [^art_790-1]: Per. introdotto dalla cifra I n. 2 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 ([RU **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 563](https://fedlex.data.admin.ch/eli/fga/2014/100)).
 [^art_790-2]: Introdotto dalla cifra I n. 2 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 ([RU **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 563](https://fedlex.data.admin.ch/eli/fga/2014/100)).
 
-###### III<sup>bis</sup>. Annuncio dell’avente economicamente diritto alle quote sociali
+###### III<sup>bis</sup>. …
 
 ###### Art. 790*a*[^art_790a-1]
 
-<sup>1</sup> Chi, da solo o d’intesa con terzi, acquista quote sociali, ottenendo in tal modo una partecipazione che raggiunge o supera il limite del 25 per cento del capitale sociale o dei diritti di voto, deve annunciare entro un mese alla società il nome, il cognome e l’indirizzo della persona fisica per la quale, in definitiva, agisce (avente economicamente diritto).
-
-<sup>2</sup> Se il socio è una persona giuridica o una società di persone, quale avente economicamente diritto deve essere annunciata ogni persona fisica che controlla il socio in applicazione per analogia dell’articolo 963 capoverso 2. Se non esiste una simile persona, il socio lo deve annunciare alla società.
-
-<sup>3</sup> Se è una società di capitali i cui diritti di partecipazione sono quotati in borsa, è controllato ai sensi dell’articolo 963 capoverso 2 da una società di questo tipo o la controlla, il socio deve annunciare solo questo fatto nonché la ditta e la sede della società di capitali.
-
-<sup>4</sup> Il socio deve annunciare alla società, entro tre mesi, ogni modifica del nome, del cognome o dell’indirizzo dell’avente economicamente diritto.
-
-<sup>5</sup> Le disposizioni del diritto della società anonima riguardanti l’elenco degli aventi economicamente diritto (art. 697*l*) e le conseguenze dell’inosservanza degli obblighi di annunciare (art. 697*m*) sono applicabili per analogia.
-
-[^art_790a-1]: Introdotto dalla cifra I n. 2 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012 ([RU **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 563](https://fedlex.data.admin.ch/eli/fga/2014/100)). Nuovo testo giusta il n. dalla cifra I n. 1 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° nov. 2019 ([RU **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [FF **2019** 275](https://fedlex.data.admin.ch/eli/fga/2019/18)).
+[^art_790a-1]: Introdotto dalla cifra I n. 2 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012 ([RU **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 563](https://fedlex.data.admin.ch/eli/fga/2014/100)). Abrogato dall’all. n. 2 della L del 26 set. 2025 sulla trasparenza delle persone giuridiche, con effetto dal 1° ott. 2026 ([RU **2026** 323](https://fedlex.data.admin.ch/eli/oc/2026/323); [FF **2024** 1607](https://fedlex.data.admin.ch/eli/fga/2024/1607)).
 
 ###### IV. Iscrizione nel registro di commercio
 
@@ -12466,7 +12422,7 @@ I versamenti suppletivi effettuati possono essere rimborsati, in tutto o in part
 
 <sup>3</sup> L’oggetto e l’estensione degli obblighi di fornire prestazioni accessorie connesse a una quota sociale, come pure gli altri elementi che risultino essenziali secondo le circostanze, devono essere determinati nello statuto. Quest’ultimo può prevedere che i dettagli siano disciplinati in un regolamento dell’assemblea dei soci.
 
-<sup>4</sup> Gli obblighi statutari di effettuare pagamenti in denaro o di fornire altre prestazioni di carattere patrimoniale sono retti dalle disposizioni concernenti i versamenti suppletivi se sono volti a soddisfare un fabbisogno di capitale proprio della società e non è prevista alcuna controprestazione adeguata.<br>
+<sup>4</sup> Gli obblighi statutari di effettuare pagamenti in denaro o di fornire altre prestazioni di carattere patrimoniale sono retti dalle disposizioni concernenti i versamenti suppletivi se sono volti a soddisfare un fabbisogno di capitale proprio della società e non è prevista alcuna controprestazione adeguata.
 
 ###### III. Introduzione susseguente
 
@@ -12778,16 +12734,17 @@ I gerenti e i terzi che si occupano della gestione devono trattare allo stesso m
 
 <sup>2</sup> Lo statuto può disciplinare altrimenti la rappresentanza, fermo restando che almeno un gerente deve essere autorizzato a rappresentare la società. Lo statuto può prevedere che i dettagli siano disciplinati in un regolamento.
 
-<sup>3</sup> La società deve poter essere rappresentata da una persona domiciliata in Svizzera. Questa persona deve essere un gestore o un direttore. Essa deve avere accesso al libro delle azioni e all’elenco degli aventi economicamente diritto di cui all’articolo 697*l*.[^art_814-1]
+<sup>3</sup> La società deve poter essere rappresentata da una persona domiciliata in Svizzera. Questa persona deve essere un gestore o un direttore. Essa deve avere accesso al libro delle quote.[^art_814-1][^art_814-2]
 
 <sup>4</sup> Le disposizioni del diritto della società anonima si applicano per analogia all’estensione e alla limitazione del potere di rappresentanza e ai contratti conclusi tra la società e il suo rappresentante.
 
 <sup>5</sup> Le persone autorizzate a rappresentare la società firmano per essa aggiungendo alla ditta sociale la propria firma.
 
-<sup>6</sup> …[^art_814-2]
+<sup>6</sup> …[^art_814-3]
 
-[^art_814-1]: Nuovo testo giusta la cifra I n. 2 della LF del 12 dic. 2015 concernente l attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 ([RU **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 563](https://fedlex.data.admin.ch/eli/fga/2014/100)).
-[^art_814-2]: Abrogato dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), con effetto dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_814-1]: Nuovo testo del per. giusta dall’all. n. 2 della L del 26 set. 2025 sulla trasparenza delle persone giuridiche, in vigore dal 1° ott. 2026 ([RU **2026** 323](https://fedlex.data.admin.ch/eli/oc/2026/323); [FF **2024** 1607](https://fedlex.data.admin.ch/eli/fga/2024/1607)).
+[^art_814-2]: Nuovo testo giusta la cifra I n. 2 della LF del 12 dic. 2015 concernente l attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 ([RU **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 563](https://fedlex.data.admin.ch/eli/fga/2014/100)).
+[^art_814-3]: Abrogato dalla cifra I della LF del 19 giu. 2020 (Diritto della società anonima), con effetto dal 1° gen. 2023 ([RU **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [FF **2017** 325](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### VII. Revoca di gerenti; revoca del potere di rappresentanza
 
@@ -13693,7 +13650,7 @@ Lo statuto può delegare una parte dei doveri e dei poteri dell’amministrazion
 
 <sup>1</sup> Lo statuto può autorizzare l’assemblea generale o l’amministrazione a delegare la gestione o parte di essa e la rappresentanza della società a uno o più gerenti, direttori od altre persone, anche non soci.
 
-<sup>2</sup> La società deve poter essere rappresentata da una persona domiciliata in Svizzera. Questa persona deve essere un amministratore, un gestore o un direttore. Essa deve avere accesso all’elenco dei soci di cui all’articolo 837.[^art_898-2]<br>
+<sup>2</sup> La società deve poter essere rappresentata da una persona domiciliata in Svizzera. Questa persona deve essere un amministratore, un gestore o un direttore. Essa deve avere accesso all’elenco dei soci di cui all’articolo 837.[^art_898-2]
 
 [^art_898-1]: Nuovo testo giusta la cifra I n. 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 ([RU **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2841](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3545](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 [^art_898-2]: Nuovo testo giusta la cifra I n. 2 della LF del 12 dic. 2015 concernente l attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 ([RU **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [FF **2014** 563](https://fedlex.data.admin.ch/eli/fga/2014/100)).
@@ -14030,7 +13987,7 @@ L’ingresso d’una società cooperativa in una federazione non può avere per 
 
 <sup>2quater</sup> L’ufficio cantonale del registro di commercio intima all’ente giuridico di prendere le misure necessarie.[^art_928a-7]
 
-<sup>3</sup> Per le informazioni e le comunicazioni non sono dovuti emolumenti.**<br>**
+<sup>3</sup> Per le informazioni e le comunicazioni non sono dovuti emolumenti.
 
 [^art_928a-1]: [RS **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
 [^art_928a-2]: [RS **321.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6242)
@@ -14050,11 +14007,14 @@ L’ingresso d’una società cooperativa in una federazione non può avere per 
 
 <sup>3</sup> La registrazione dei dati nella banca dati centrale delle persone spetta agli uffici del registro di commercio. L’autorità federale di alta vigilanza sul registro di commercio provvede affinché i dati delle persone fisiche siano gratuitamente accessibili per la consultazione individuale via Internet.[^art_928b-3]
 
+<sup>3bis</sup> Il Consiglio federale può estendere la banca dati centrale delle persone ai dati delle persone non iscritte nel registro di commercio registrate in un sistema d’informazione della Confederazione per verificare l’identità delle stesse. A tal fine può autorizzare le autorità federali a consultare e a registrare dati in tale banca dati. Il Consiglio federale disciplina l’accesso ai dati registrati dalle autorità federali nella banca dati centrale delle persone.[^art_928b-4]
+
 <sup>4</sup> La Confederazione è responsabile della sicurezza dei sistemi d’informazione e della legalità del trattamento dei dati.
 
 [^art_928b-1]: Nuovo testo giusta la cifra I n. 1 della LF del 18 mar. 2022 sulla lotta contro l’abuso del fallimento, in vigore dal 1° gen. 2025 ([RU **2023** 628](https://fedlex.data.admin.ch/eli/oc/2023/628); [FF **2019** 4321](https://fedlex.data.admin.ch/eli/fga/2019/1847)).
 [^art_928b-2]: Nuovo testo giusta la cifra I n. 1 della LF del 18 mar. 2022 sulla lotta contro l’abuso del fallimento, in vigore dal 1° gen. 2025 ([RU **2023** 628](https://fedlex.data.admin.ch/eli/oc/2023/628); [FF **2019** 4321](https://fedlex.data.admin.ch/eli/fga/2019/1847)).
 [^art_928b-3]: Per. introdotto dalla cifra I n. 1 della LF del 18 mar. 2022 sulla lotta contro l’abuso del fallimento, in vigore dal 1° gen. 2025 ([RU **2023** 628](https://fedlex.data.admin.ch/eli/oc/2023/628); [FF **2019** 4321](https://fedlex.data.admin.ch/eli/fga/2019/1847)).
+[^art_928b-4]: Introdotto dall’all. n. 2 della L del 26 set. 2025 sulla trasparenza delle persone giuridiche, in vigore dal 1° ott. 2026 ([RU **2026** 323](https://fedlex.data.admin.ch/eli/oc/2026/323); [FF **2024** 1607](https://fedlex.data.admin.ch/eli/fga/2024/1607)).
 
 #### D. Numero AVS[^d_numero_avs-1]
 
@@ -14236,7 +14196,7 @@ L’ufficio del registro di commercio può punire con un’ammenda fino a 5000 f
 - 5. la prescrizione del diritto di riscuotere gli emolumenti;
 - 6. la quota degli emolumenti riscossi dai Cantoni da versare alla Confederazione.
 
-<sup>3</sup> Nel disciplinare gli emolumenti, il Consiglio federale osserva il principio di equivalenza e quello della copertura dei costi.<br>
+<sup>3</sup> Nel disciplinare gli emolumenti, il Consiglio federale osserva il principio di equivalenza e quello della copertura dei costi.
 
 #### J. Tutela giurisdizionale
 
@@ -14354,7 +14314,7 @@ La ditta di una società commerciale o di una società cooperativa deve distingu
 
 ###### Art. 954
 
-La ditta precedente può essere conservata se il nome, in essa contenuto, del titolare o di un socio è stato cambiato per legge o per decisione dell’autorità competente.<br>
+La ditta precedente può essere conservata se il nome, in essa contenuto, del titolare o di un socio è stato cambiato per legge o per decisione dell’autorità competente.
 
 #### B. Obbligo di usare la ditta o il nome
 

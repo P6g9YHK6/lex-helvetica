@@ -3,8 +3,8 @@ sr: "220"
 title: "Federal Act of 30 March 1911 on the Amendment of the Swiss Civil Code (Part Five: The Code of Obligations)"
 short: "CO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20260101/en"
-version_date: "2026-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20261001/en"
+version_date: "2026-10-01"
 type: "Federal act"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -17,7 +17,7 @@ English is not an official language of the Swiss Confederation. This translation
 
 (Part Five: The Code of Obligations)
 
-of 30 March 1911 (Last amended on 1 January 2026)
+of 30 March 1911 (Last amended on 1 October 2026)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -6275,7 +6275,7 @@ If it is anticipated that the mandator will become permanently incapable of judg
 
 Actions taken by the mandatee before he became aware of the termination of the mandate are binding on the mandator or his heir as if the contract had still been in force.
 
-#### <sup>Section One</sup><sup>bis</sup> <sup>:</sup>[^section_onebis_the_marriage_or_partnersh-1] The Marriage or Partnership Brokerage Mandate
+#### <sup>Section One</sup><sup><sup>bis</sup></sup> <sup>:</sup>[^section_onebis_the_marriage_or_partnersh-1] The Marriage or Partnership Brokerage Mandate
 
 [^section_onebis_the_marriage_or_partnersh-1]: Inserted by Annex No 2 to the FA of 26 June 1998, in force since 1 Jan. 2000 ([AS **1999** 1118](https://fedlex.data.admin.ch/eli/oc/1999/149); [BBl **1996** I 1](https://fedlex.data.admin.ch/eli/fga/1996/1_1_1_1)).
 
@@ -9503,7 +9503,7 @@ The resolution of the general meeting on reducing the share capital must be done
 
 - 1. instigating a special investigation in the event that a related motion is rejected by the general meeting;
 - 2. dissolving the company by court judgment;
-- 3. giving notice of the beneficial owner in accordance with Article 697*j*.
+- 3.[^art_656b-2] …
 
 <sup>5</sup> They shall be calculated:
 
@@ -9515,7 +9515,8 @@ The resolution of the general meeting on reducing the share capital must be done
 - 1. for the right to convene the general meeting;
 - 2. for the right to table agenda items and motions.
 
-[^art_656b-1]: Inserted by No I of the FA of 4 Oct. 1991 ([AS **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [BBl **1983** II 745](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_656b-1]: Inserted by No I of the FA of 4 Oct. 1991 ([AS **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [BBl **1983** II 745](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 ([AS **2020** <sup>4005</sup>](https://fedlex.data.admin.ch/eli/oc/2020/746)<sup>; 2022 109; BBl 2017 399).</sup>
+[^art_656b-2]: Repealed by Annex No 2 of the FA of 26 Sept. 2025 on the Transparency of Legal Persons and the Identification of Beneficial Owners, with effect from 1 Oct. 2026 ([AS **2026** 323](https://fedlex.data.admin.ch/eli/oc/2026/323); [BBl **2024** 1607](https://fedlex.data.admin.ch/eli/fga/2024/1607)).
 
 ###### III. Legal status of the participation certificate holders
 
@@ -10410,57 +10411,19 @@ Where information or inspection is wholly or partly refused or made impossible, 
 
 [^art_697i-1]: Inserted by No I 2 of the FA of 12 Dec. 2014 on the Implementation of the revised recommendations 2012 of the Financial Action Task Force ([AS **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [BBl **2014** 605](https://fedlex.data.admin.ch/eli/fga/2014/100)). Repealed by No I 1 of the FA of 21 June 2019 on the Implementation of the Recommendations of the Global Forum on Transparency and the Exchange of Information for Tax Purposes, with effect from 1 May 2021 ([AS **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [BBl **2019** 279](https://fedlex.data.admin.ch/eli/fga/2019/18)).
 
-##### K. Obligation of shareholder to give notice
-
-###### I. Notice of beneficial owner of shares
+##### K. …
 
 ###### Art. 697*j*[^art_697j-1]
 
-<sup>1</sup> Any person who alone or by agreement with third parties acquires shares in a company whose participation rights are not listed on a stock exchange, and thus reaches or exceeds the threshold of 25 per cent of the share capital or right to vote must within one month give notice to the company of the first name and surname and the address of the natural person for whom it is ultimately acting (the beneficial owner).
-
-<sup>2</sup> If the shareholder is a legal entity or partnership, each natural person that controls the shareholder in analogous application of Article 963 paragraph 2 must be recorded as a beneficial owner. If there is no such person, the shareholder must give notice of this to the company.
-
-<sup>3</sup> If the shareholder is a company whose participation rights are listed on a stock exchange, if the shareholder is controlled by such a company in accordance with Article 963 paragraph 2, or if the shareholder controls such a company in this sense, it must only give notice of this fact and provide details of the company’s name and registered office.
-
-<sup>4</sup> The shareholder must give notice to the company within three months of any change to the first name or surname or to the address of the beneficial owner.
-
-<sup>5</sup> The obligation to give notice does not apply if the shares are organised as intermediated securities and deposited with a custodian in Switzerland or entered in the main register. The company shall designate the custodian.
-
-[^art_697j-1]: Inserted by No I 2 of the FA of 12 Dec. 2014 on the Implementation of the revised recommendations 2012 of the Financial Action Task Force ([AS **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [BBl **2014** 605](https://fedlex.data.admin.ch/eli/fga/2014/100)). Amended by No I 1 of the FA of 21 June 2019 on the Implementation of the Recommendations of the Global Forum on Transparency and the Exchange of Information for Tax Purposes, in force since 1 Nov. 2019 ([AS **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [BBl **2019** 279](https://fedlex.data.admin.ch/eli/fga/2019/18)).
+[^art_697j-1]: Inserted by No I 2 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force ([AS **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [BBl **2014** 605](https://fedlex.data.admin.ch/eli/fga/2014/100)). Repealed by Annex No 2 of the FA of 26 Sept. 2025 on the Transparency of Legal Persons and the Identification of Beneficial Owners, with effect from 1 Oct. 2026 ([AS **2026** 323](https://fedlex.data.admin.ch/eli/oc/2026/323); [BBl **2024** 1607](https://fedlex.data.admin.ch/eli/fga/2024/1607)).
 
 ###### Art. 697*k*[^art_697k-1]
 
 [^art_697k-1]: Inserted by No I 2 of the FA of 12 Dec. 2014 on the Implementation of the revised recommendations 2012 of the Financial Action Task Force ([AS **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [BBl **2014** 605](https://fedlex.data.admin.ch/eli/fga/2014/100)). Repealed by No I 1 of the FA of 21 June 2019 on the Implementation of the Recommendations of the Global Forum on Transparency and the Exchange of Information for Tax Purposes, with effect from 1 May 2021 ([AS **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [BBl **2019** 279](https://fedlex.data.admin.ch/eli/fga/2019/18)).
 
-###### II. Register of beneficial owners
+###### Art. 697*l* and 697*m*[^art_697l-1]
 
-###### Art. 697*l*[^art_697l-1]
-
-<sup>1</sup> The company shall keep a register of the beneficial owners that have been notified to the company.
-
-<sup>2</sup> This register shall contain the first name and surname and the address of the beneficial owners.<br>
-
-<sup>3</sup> The documents on which notice under Article 697*j* are based must be retained for ten years following the person’s deletion from the register.
-
-<sup>4</sup> The register must be kept in such a way that it can be accessed in Switzerland at any time.
-
-[^art_697l-1]: Inserted by No I 2 of the FA of 12 Dec. 2014 on the Implementation of the revised recommendations 2012 of the Financial Action Task Force ([AS **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [BBl **2014** 605](https://fedlex.data.admin.ch/eli/fga/2014/100)). Amended by No I 1 of the FA of 21 June 2019 on the Implementation of the Recommendations of the Global Forum on Transparency and the Exchange of Information for Tax Purposes, in force since 1 May 2021 ([AS **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [BBl **2019** 279](https://fedlex.data.admin.ch/eli/fga/2019/18)).
-
-###### III. Failure to comply with obligations to give notice[^iii_failure_to_comply_with_obligations_t-1]
-
-[^iii_failure_to_comply_with_obligations_t-1]: Amended by No I 1 of the FA of 21 June 2019 on the Implementation of the Recommendations of the Global Forum on Transparency and the Exchange of Information for Tax Purposes, in force since 1 May 2021 ([AS **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [BBl **2019** 279](https://fedlex.data.admin.ch/eli/fga/2019/18)).
-
-###### Art. 697*m*[^art_697m-1]
-
-<sup>1</sup> For as long as the shareholder fails to comply with their obligations to give notice, the membership rights conferred by the shares in respect of which notice of acquisition must be given shall be suspended.
-
-<sup>2</sup> The shareholder may only exercise the property rights conferred by the shares if they have complied with their obligations to give notice.
-
-<sup>3</sup> If the shareholder fails to comply with their obligations to give notice within one month of acquiring the shares, the property rights lapse. If they give notice at a later date, they may exercise the property rights arising from that date.
-
-<sup>4</sup> The board of directors shall ensure that no shareholders exercise their rights while in breach of their obligations to give notice.
-
-[^art_697m-1]: Inserted by No I 2 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revised recommendations of the Financial Action Task Force, in force since 1 July 2015 ([AS **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [BBl **2014** 605](https://fedlex.data.admin.ch/eli/fga/2014/100)).
+[^art_697l-1]: Inserted by No I 2 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force ([AS **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [BBl **2014** 605](https://fedlex.data.admin.ch/eli/fga/2014/100)). Repealed by Annex No 2 of the FA of 26 Sept. 2025 on the Transparency of Legal Persons and the Identification of Beneficial Owners, with effect from 1 Oct. 2026 ([AS **2026** 323](https://fedlex.data.admin.ch/eli/oc/2026/323); [BBl **2024** 1607](https://fedlex.data.admin.ch/eli/fga/2024/1607)).
 
 ##### L. Arbitral tribunal
 
@@ -11033,10 +10996,11 @@ Any member of the board of directors may request that the chair convene a meetin
 
 <sup>3</sup> At least one member of the board of directors must be authorised to represent the company.
 
-<sup>4</sup> The company must be able to be represented by one person who is resident in Switzerland. This person must be a member of the board of directors or an executive officer. They must have access to the share register and to the register under Article 697*l*, unless this register is kept by a financial intermediary.[^art_718-2]
+<sup>4</sup> The company must be able to be represented by one person who is resident in Switzerland. This person must be a member of the board of directors or an executive officer. They must have access to the share register.[^art_718-2][^art_718-3]
 
 [^art_718-1]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 ([AS **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [BBl **1983** II 745](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)).
-[^art_718-2]: Inserted by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names) ([AS **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [BBl **2002** 3148](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3969](https://fedlex.data.admin.ch/eli/fga/2004/680)). Amended by No I 2 of the FA of 12 Dec. 2014 on the Implementation of the revised recommendations 2012 of the Financial Action Task Force, in force since 1 July 2015 ([AS **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [BBl **2014** 605](https://fedlex.data.admin.ch/eli/fga/2014/100)).
+[^art_718-2]: Third sentence amended by Annex No 2 of the FA of 26 Sept. 2025 on the Transparency of Legal Persons and the Identification of Beneficial Owners, in force since 1 Oct. 2026 ([AS **2026** 323](https://fedlex.data.admin.ch/eli/oc/2026/323); [BBl **2024** 1607](https://fedlex.data.admin.ch/eli/fga/2024/1607)).
+[^art_718-3]: Inserted by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names) ([AS **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [BBl **2002** 3148](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3969](https://fedlex.data.admin.ch/eli/fga/2004/680)). Amended by No I 2 of the FA of 12 Dec. 2014 on the Implementation of the revised recommendations 2012 of the Financial Action Task Force, in force since 1 July 2015 ([AS **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [BBl **2014** 605](https://fedlex.data.admin.ch/eli/fga/2014/100)).
 
 ###### 2. Scope and restriction
 
@@ -11112,7 +11076,7 @@ The company shall be liable for any loss or damage caused by unauthorised acts c
 
 <sup>1</sup> If the most recent annual accounts indicate that the assets less the liabilities no longer cover half of the sum of the share capital, the statutory capital reserve not to be repaid to the shareholders and the statutory retained earnings, the board of directors shall take measures to rectify the loss of capital. It shall take, where necessary, further measures to restructure the company or shall request the general meeting to approve such measures if they fall within the competence of the general meeting.
 
-<sup>2</sup> If the company does not have an external auditor, the most recent annual accounts must also undergo a limited audit by a licensed auditor before their approval by the general meeting. The board of directors shall appoint the licensed auditor.<br>
+<sup>2</sup> If the company does not have an external auditor, the most recent annual accounts must also undergo a limited audit by a licensed auditor before their approval by the general meeting. The board of directors shall appoint the licensed auditor.
 
 <sup>3</sup> The audit requirement in paragraph 2 does not apply if the board of directors applies for a debt restructuring moratorium.
 
@@ -11433,25 +11397,26 @@ If the company is obviously overindebted and the board of directors fails to not
 
 - 1. The company lacks any of the required corporate bodies.
 - 2. A required corporate body is not composed correctly.
-- 3. The company is not keeping the share register or the register of its reported beneficial owners in accordance with the regulations.
+- 3.[^art_731b-1] The company is not keeping the share register in accordance with the regulations.
 - 4. The company has issued bearer shares without having equity securities listed on a stock exchange or organising the bearer shares as intermediated securities.
-- 5. The company is no longer legally domiciled at its seat.[^art_731b-1]
+- 5. The company is no longer legally domiciled at its seat.[^art_731b-2]
 
 <sup>1bis</sup> The court may in particular:
 
 - 1. allow the company a period of time, under threat of its dissolution, within which to re-establish the lawful situation;
 - 2. appoint the required corporate body or an administrator;
-- 3. dissolve the company and order its liquidation according to the regulations on insolvency proceedings.[^art_731b-2]
+- 3. dissolve the company and order its liquidation according to the regulations on insolvency proceedings.[^art_731b-3]
 
 <sup>2</sup> If the court appoints the required corporate body or an administrator, it determines the duration for which the appointment is valid. It shall requires the company to bear the costs and to make an advance payment to the appointed persons.
 
 <sup>3</sup> If there is good cause, the company may request the court to remove the persons the court has appointed.
 
-<sup>4</sup> The liquidators appointed to liquidate the company under the bankruptcy provisions shall notify the court as soon as they establish overindebtedness; the court opens the bankruptcy proceedings.[^art_731b-3]
+<sup>4</sup> The liquidators appointed to liquidate the company under the bankruptcy provisions shall notify the court as soon as they establish overindebtedness; the court opens the bankruptcy proceedings.[^art_731b-4]
 
-[^art_731b-1]: Amended by No II of the FA of 21 June 2019 on Implementing the Recommendations of the Global Forum on Transparency and Exchange of Information for Tax Purposes, in force since 1 Jan. 2021, No 4 in force from 1 May 2021 ([AS **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583), [**2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [BBl **2019** 279](https://fedlex.data.admin.ch/eli/fga/2019/18)).
-[^art_731b-2]: Inserted by No I 1 of the FA of 21 June 2019 on the Implementation of the Recommendations of the Global Forum on Transparency and the Exchange of Information for Tax Purposes, in force since 1 Nov. 2019 ([AS **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [BBl **2019** 279](https://fedlex.data.admin.ch/eli/fga/2019/18)).
-[^art_731b-3]: Inserted by No I 2 of the FA of 17 March 2017 (Commercial Register Law), in force since 1 Jan. 2021 ([AS **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [BBl **2015** 3617](https://fedlex.data.admin.ch/eli/fga/2015/956)).
+[^art_731b-1]: Amended by Annex No 2 of the FA of 26 Sept. 2025 on the Transparency of Legal Persons and the Identification of Beneficial Owners, in force since 1 Oct. 2026 ([AS **2026** 323](https://fedlex.data.admin.ch/eli/oc/2026/323); [BBl **2024** 1607](https://fedlex.data.admin.ch/eli/fga/2024/1607)).
+[^art_731b-2]: Amended by No II of the FA of 21 June 2019 on Implementing the Recommendations of the Global Forum on Transparency and Exchange of Information for Tax Purposes, in force since 1 Jan. 2021, No 4 in force from 1 May 2021 ([AS **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583), [**2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [BBl **2019** 279](https://fedlex.data.admin.ch/eli/fga/2019/18)).
+[^art_731b-3]: Inserted by No I 1 of the FA of 21 June 2019 on the Implementation of the Recommendations of the Global Forum on Transparency and the Exchange of Information for Tax Purposes, in force since 1 Nov. 2019 ([AS **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [BBl **2019** 279](https://fedlex.data.admin.ch/eli/fga/2019/18)).
+[^art_731b-4]: Inserted by No I 2 of the FA of 17 March 2017 (Commercial Register Law), in force since 1 Jan. 2021 ([AS **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [BBl **2015** 3617](https://fedlex.data.admin.ch/eli/fga/2015/956)).
 
 #### Section Four:[^section_four_remuneration_in_companies_w-1] Remuneration in Companies whose Shares are Listed on a Stock Exchange
 
@@ -11773,15 +11738,15 @@ The dissolved company shall enter into liquidation, except in cases involving a 
 
 On completion of the liquidation process, the liquidators shall apply to the commercial register office for the deletion of the business name.
 
-###### V. Retention of the share register, accounting records and register
+###### V. Retention of the share register and accounting records
 
 ###### Art. 747[^art_747-1]
 
-<sup>1</sup> The share register, the accounting records and the register under Article 697*l* and the underlying documents must be kept in a safe place for ten years following the deletion of the company. This place shall be decided by the liquidators or if they are unable to agree, by the commercial register office.
+<sup>1</sup> The company’s share register and accounting records must be kept in a safe place for ten years following the deletion of the company. This place shall be decided by the liquidators or, if they are unable to agree, by the commercial register office.
 
-<sup>2</sup> The share register and the register must be retained in such a manner that they can be accessed at any time in Switzerland.
+<sup>2</sup> The share register must be retained in such a manner that it can be accessed at any time in Switzerland.
 
-[^art_747-1]: Amended by No I 2 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revised recommendations of the Financial Action Task Force, in force since 1 July 2015 ([AS **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [BBl **2014** 605](https://fedlex.data.admin.ch/eli/fga/2014/100)).
+[^art_747-1]: Amended by Annex No 2 of the FA of 26 Sept. 2025 on the Transparency of Legal Persons and the Identification of Beneficial Owners, in force since 1 Oct. 2026 ([AS **2026** 323](https://fedlex.data.admin.ch/eli/oc/2026/323); [BBl **2024** 1607](https://fedlex.data.admin.ch/eli/fga/2024/1607)).
 
 ##### C. Dissolution without liquidation
 
@@ -12363,21 +12328,11 @@ The provisions of the law on companies limited by shares apply accordingly to th
 [^art_790-1]: Second sentence inserted by No I 2 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revised recommendations of the Financial Action Task Force, in force since 1 July 2015 ([AS **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [BBl **2014** 605](https://fedlex.data.admin.ch/eli/fga/2014/100)).
 [^art_790-2]: Inserted by No I 2 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revised recommendations of the Financial Action Task Force, in force since 1 July 2015 ([AS **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [BBl **2014** 605](https://fedlex.data.admin.ch/eli/fga/2014/100)).
 
-###### III<sup>bis</sup>. Notice of the beneficial owner of the capital contributions
+###### III<sup>bis</sup>. …
 
 ###### Art. 790*a*[^art_790a-1]
 
-<sup>1</sup> Any person who alone or by agreement with third parties acquires capital contributions and thus reaches or exceeds the threshold of 25 per cent of the nominal capital or rights to vote must within one month give notice to the company of the first name and surname and the address of the natural person for whom it is ultimately acting (the beneficial owner).
-
-<sup>2</sup> If the company member is a legal entity or partnership, each natural person that controls the company member in analogous application of Article 963 paragraph 2 must be recorded as a beneficial owner. If there is no such person, the company member must give notice of this to the company.
-
-<sup>3</sup> If the company member is a company whose participation rights are listed on a stock exchange, if the company member is controlled by such a company in accordance with Article 963 paragraph 2, or if the company member controls such a company in this sense, it must only give notice of this fact and provide details of the company’s name and registered office.
-
-<sup>4</sup> The company member must within three months give notice to the company of any change to the first name or surname or the address of the beneficial owner.
-
-<sup>5</sup> The provisions of the law on companies limited by shares relating to the register of beneficial owners (Art. 697*l*) and the consequences of failing to comply with the obligations to give notice (Art. 697*m*) apply mutatis mutandis.
-
-[^art_790a-1]: Inserted by No I 2 of the FA of 12 Dec. 2014 on the Implementation of the revised recommendations 2012 of the Financial Action Task Force ([AS **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [BBl **2014** 605](https://fedlex.data.admin.ch/eli/fga/2014/100)). Amended by No I 1 of the FA of 21 June 2019 on the Implementation of the Recommendations of the Global Forum on Transparency and the Exchange of Information for Tax Purposes, in force since 1. Nov. 2019 ([AS **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [BBl **2019** 279](https://fedlex.data.admin.ch/eli/fga/2019/18)).
+[^art_790a-1]: Inserted by No I 2 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force ([AS **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [BBl **2014** 605](https://fedlex.data.admin.ch/eli/fga/2014/100)). Repealed by Annex No 2 of the FA of 26 Sept. 2025 on the Transparency of Legal Persons and the Identification of Beneficial Owners, with effect from 1 Oct. 2026 ([AS **2026** 323](https://fedlex.data.admin.ch/eli/oc/2026/323); [BBl **2024** 1607](https://fedlex.data.admin.ch/eli/fga/2024/1607)).
 
 ###### IV. Entry in the commercial register
 
@@ -12786,16 +12741,17 @@ The managing directors and third parties who are involved in management must tre
 
 <sup>2</sup> The articles of association may adopt alternative provisions on representation, but at least one managing director must be authorised to represent the company. The articles of association may refer to regulations that set out the details.
 
-<sup>3</sup> The company must be able to be represented by a person who is resident in Switzerland. This person must be a managing director or a manager. They must have access to the register of capital contributions and to the register of beneficial owners under Article 697*l*.[^art_814-1]
+<sup>3</sup> The company must be able to be represented by a person who is resident in Switzerland. This person must be a managing director or a manager. They must have access to the register of capital contributions.[^art_814-1]<sup>,</sup>[^art_814-2]
 
 <sup>4</sup> The relevant provisions on companies limited by shares apply to the extent of and restrictions on the right to act as a representative and to contracts between the company and the person that is representing it.
 
 <sup>5</sup> The persons authorised to represent the company must sign on its behalf by appending their signature to the business name.
 
-<sup>6</sup> …[^art_814-2]
+<sup>6</sup> …[^art_814-3]
 
-[^art_814-1]: Amended by No I 2 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revised recommendations of the Financial Action Task Force, in force since 1 July 2015 ([AS **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [BBl **2014** 605](https://fedlex.data.admin.ch/eli/fga/2014/100)).
-[^art_814-2]: Repealed by No I of the FA of 19 June 2020 (Company Law), with effect from 1 Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_814-1]: Third sentence amended by Annex No 2 of the FA of 26 Sept. 2025 on the Transparency of Legal Persons and the Identification of Beneficial Owners, in force since 1 Oct. 2026 ([AS **2026** 323](https://fedlex.data.admin.ch/eli/oc/2026/323); [BBl **2024** 1607](https://fedlex.data.admin.ch/eli/fga/2024/1607)).
+[^art_814-2]: Amended by No I 2 of the FA of 12 Dec. 2014 on the Implementation of the revised recommendations 2012 of the Financial Action Task Force, in force since 1 July 2015 ([AS **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [BBl **2014** 605](https://fedlex.data.admin.ch/eli/fga/2014/100)).
+[^art_814-3]: Repealed by No I of the FA of 19 June 2020 (Company Law), with effect from 1 Jan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### VII. Removal of managing directors; Revocation of the right to represent the company
 
@@ -14035,7 +13991,7 @@ Accession to a cooperative union may not bring with it any obligations for the m
 
 <sup>2</sup> Unless the law provides otherwise, federal and cantonal courts and administrative authorities shall notify the commercial register offices of facts that require registration, amendment or deletion in the commercial register.
 
-<sup>2bis</sup> The federal supervisory authority for the commercial register shall ensure that the central database on persons does not contain entries that are incompatible with any activity prohibition order under Article 67 des Criminal Code[^art_928a-1], Article 50 of the Military Criminal Code of 13 June 1927[^art_928a-2] or Article 16*a* paragraph 1 of the Juvenile Criminal Law Act of 20 June 2003[^art_928a-3]. It shall in particular verify whether activity prohibition orders notified in accordance with Article 64*a* of the Criminal Records Register Act of 17 June 2016[^art_928a-4] are compatible with the functions entered in the central database for persons.[^art_928a-5]
+<sup>2bis</sup> The federal supervisory authority for the commercial register shall ensure that the central database on persons does not contain entries that are incompatible with any activity prohibition order under Article 67 of the Criminal Code[^art_928a-1], Article 50 of the Military Criminal Code of 13 June 1927[^art_928a-2] or Article 16*a* paragraph 1 of the Juvenile Criminal Law Act of 20 June 2003[^art_928a-3]. It shall in particular verify whether activity prohibition orders notified in accordance with Article 64*a* of the Criminal Records Register Act of 17 June 2016[^art_928a-4] are compatible with the functions entered in the central database for persons.[^art_928a-5]
 
 <sup>2ter</sup> If they establish incompatibility, they shall inform the cantonal commercial register office concerned.[^art_928a-6]
 
@@ -14061,11 +14017,14 @@ Accession to a cooperative union may not bring with it any obligations for the m
 
 <sup>3</sup> The commercial register offices are responsible for compiling the data for the central database on persons. The federal supervisory authority for the commercial register shall make the data on natural persons available free of charge on the internet for individual queries.[^art_928b-3]
 
+<sup>3bis</sup> The Federal Council may extend the central database on persons to include data on persons who are not recorded in the commercial register, but who are recorded in a federal information system, in order to verify the identity of these persons. To this end, it may authorise the federal authorities to query and enter data into this database. It shall regulate access to data entered into the central database on persons by federal authorities.[^art_928b-4]
+
 <sup>4</sup> The Confederationis responsible for the security of the information systems and the legality of the data processing.
 
 [^art_928b-1]: Amended by No I 1 of the FA of 18 March 2022 on Combating Abuse of Bankruptcy Procedures, in force since 1 Jan. 2025 ([AS **2023** 628](https://fedlex.data.admin.ch/eli/oc/2023/628); [BBl **2019** 5193](https://fedlex.data.admin.ch/eli/fga/2019/1847)).
 [^art_928b-2]: Amended by No I 1 of the FA of 18 March 2022 on Combating Abuse of Bankruptcy Procedures, in force since 1 Jan. 2025 ([AS **2023** 628](https://fedlex.data.admin.ch/eli/oc/2023/628); [BBl **2019** 5193](https://fedlex.data.admin.ch/eli/fga/2019/1847)).
 [^art_928b-3]: Second sentence inserted by No I 1 of the FA of 18 March 2022 on Combating Abuse of Bankruptcy Procedures, in force since 1 Jan. 2025 ([AS **2023** 628](https://fedlex.data.admin.ch/eli/oc/2023/628); [BBl **2019** 5193](https://fedlex.data.admin.ch/eli/fga/2019/1847)).
+[^art_928b-4]: Inserted by Annex No 2 of the FA of 26 Sept. 2025 on the Transparency of Legal Persons and the Identification of Beneficial Owners, in force since 1 Oct. 2026 ([AS **2026** 323](https://fedlex.data.admin.ch/eli/oc/2026/323); [BBl **2024** 1607](https://fedlex.data.admin.ch/eli/fga/2024/1607)).
 
 #### D. OASI number[^d_oasi_number_and_personal_number-1] and personal number
 
@@ -14077,7 +14036,7 @@ Accession to a cooperative union may not bring with it any obligations for the m
 
 <sup>2</sup> They shall only disclose the OASI number to other authorities and institutions that require the number to carry out their statutory duties in connection with the commercial register and that are entitled to make systematic use of the number.
 
-<sup>3</sup> Natural persons recorded in the central database for persons shall also be allocated a non-descriptive personal number.
+<sup>3</sup> Natural persons recorded in the central database on persons shall also be allocated a non-descriptive personal number.
 
 #### E. Registration, amendment and deletion
 
@@ -15226,7 +15185,7 @@ The special provisions governing negotiable securities, such as bills of exchang
 
 <sup>2</sup> If fungible negotiable securities are entrusted to a bailee for collective custody, the bailor acquires on deposit joint fractional title to the negotiable securities of the same class belonging to the collective holding. In order to determine the fractional share, the nominal value or in the case of securities without nominal value, the number of securities, is decisive.
 
-<sup>3</sup> A bailor has the right at any time, irrespective of the involvement or consent of the other bailors to withdraw negotiable securities from the collective holding to the extent of his share.**<br>**
+<sup>3</sup> A bailor has the right at any time, irrespective of the involvement or consent of the other bailors to withdraw negotiable securities from the collective holding to the extent of his share.<br>
 
 [^art_973a-1]: Inserted by Annex No 3 of the Uncertificated Securities Act of 3 Oct. 2008, in force since 1 Jan. 2010 ([AS **2009** 3577](https://fedlex.data.admin.ch/eli/oc/2009/450); [BBl **2006** 9315](https://fedlex.data.admin.ch/eli/fga/2006/1228)).
 
@@ -15528,7 +15487,7 @@ A bill of exchange contains:
 - 5. the bill domicile;
 - 6. the name of the person to whom or to whose order payment is to be made;
 - 7. the date and the place of issue;
-- 8. the drawer’s signature.**<br>**
+- 8. the drawer’s signature.<br>
 
 ###### 2. Required content lacking
 
@@ -16210,7 +16169,7 @@ The acceptance for honour is noted on the bill of exchange; it must be signed by
 
 <sup>1</sup> Where the bill of exchange is accepted for honour by persons resident at the bill domicile or the persons indicated on the bill as being willing to pay in case of need are resident at the bill domicile, the holder must present the bill to all such persons no later than the day after the day on which the time limit for protest for non-payment expires and, where applicable, must arrange protest for failure to make payment for honour.
 
-<sup>2</sup> Any failure to make timely protest releases the person who appended the emergency address or in whose honour the bill was accepted and the subsequent endorsers.**<br>**
+<sup>2</sup> Any failure to make timely protest releases the person who appended the emergency address or in whose honour the bill was accepted and the subsequent endorsers.<br>
 
 ###### c. Consequence of refusal
 
@@ -16760,7 +16719,7 @@ Where the cheque was somehow lost by a former bearer, a new bearer who has gaine
 
 ###### Art. 1117
 
-Where a cheque is payable at a place where the calendar is different from that of the place of issue, the issue date is determined according to the calendar of the place of payment.**<br>**
+Where a cheque is payable at a place where the calendar is different from that of the place of issue, the issue date is determined according to the calendar of the place of payment.<br>
 
 ###### 4. Delivery to clearing house
 
@@ -17321,7 +17280,7 @@ Documents of title to goods issued by a warehouse keeper or carrier as negotiabl
 
 <sup>1</sup> Representation of bond creditors requires a written power of attorney, unless such representation has its basis in law.
 
-<sup>2</sup> The borrower is excluded from representing bond creditors with right to vote.**<br>**
+<sup>2</sup> The borrower is excluded from representing bond creditors with right to vote.<br>
 
 ###### IV. Procedure
 
@@ -17611,7 +17570,7 @@ Where limited liability companies acquired their own capital contributions befor
 
 <sup>1</sup> Obligations under the articles of association to pay additional capital contributions that were established before this Act comes into force and that exceed twice the nominal value of the capital contributions, remain legally valid and may only be reduced by following the procedure under Article 795*c*.
 
-<sup>2</sup> Otherwise, the new provisions apply after this Act comes into force, in particular in relation to the call for additional capital contributions.**<br>**
+<sup>2</sup> Otherwise, the new provisions apply after this Act comes into force, in particular in relation to the call for additional capital contributions.<br>
 
 ### G. External auditor
 
@@ -18129,7 +18088,7 @@ Where companies limited by shares, partnerships limited by shares and cooperativ
 
 <sup>2</sup> Cooperatives, whose members are personally liable for the obligations of the cooperative only by virtue of Article 689 of the previous Code of Obligations[^art_7-3], remain subject to the provisions of the previous law for five years.
 
-<sup>3</sup> During this period, resolutions on the full or partial exclusion of personal liability or an express finding of liability may be passed in the general meeting by an absolute majority of the votes cast. Article 889 paragraph 2 on departure does not apply.**<br>**
+<sup>3</sup> During this period, resolutions on the full or partial exclusion of personal liability or an express finding of liability may be passed in the general meeting by an absolute majority of the votes cast. Article 889 paragraph 2 on departure does not apply.<br>
 
 [^art_7-3]: [AS **27** 317](https://fedlex.data.admin.ch/eli/oc/27/317_321_377)
 

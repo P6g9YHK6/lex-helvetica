@@ -3,8 +3,8 @@ sr: "220"
 title: "Lescha federala dals 30 da mars 1911 davart la cumplettaziun dal cudesch civil svizzer (Tschintgavla part: Dretg d'obligaziuns)"
 short: "DO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20260101/rm"
-version_date: "2026-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20261001/rm"
+version_date: "2026-10-01"
 type: "Lescha federala"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Confederaziun, numnadamain en la correspundenza cun persunas da lingua rumantscha. La translaziun d’in decret federal serva a l’infurmaziun, n’ha dentant nagina validitad legala.
 
-dals 30 da mars 1911 (versiun dal 1. da schaner 2026)
+dals 30 da mars 1911 (versiun dal 1. d’october 2026)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -9501,7 +9501,7 @@ Il conclus da la radunanza generala davart la reducziun dal chapital d’aczias 
 
 - 1. d’introducir in’examinaziun speziala en cas che la radunanza generala refusa ina dumonda correspundenta;
 - 2. da dissolver la societad tras la sentenzia d’ina dretgira;
-- 3. d’annunziar la persuna che ha il dretg economic tenor l’artitgel 697*j*.
+- 3.[^art_656b-2] …
 
 <sup>5</sup> Las valurs da sava vegnan calculadas:
 
@@ -9514,6 +9514,7 @@ Il conclus da la radunanza generala davart la reducziun dal chapital d’aczias 
 - 2. dal dretg da tractandaziun ed il dretg da far propostas.
 
 [^art_656b-1]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991 ([AS **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [BBl **1983** II 745](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_656b-2]: Abolì tras la cifra 2 da l’agiunta da la LF dals 26 da sett. 2025 davart la transparenza da las persunas giuridicas e l’identificaziun da las persunas che han il dretg economic, cun effect dapi il 1. d’oct. 2026 ([AS **2026** 323](https://fedlex.data.admin.ch/eli/oc/2026/323); [BBl **2024** 1607](https://fedlex.data.admin.ch/eli/fga/2024/1607)).
 
 ###### III. Posiziun giuridica dal participant
 
@@ -10408,57 +10409,19 @@ Sche las infurmaziuns u l’invista vegnan refusadas u impedidas dal tuttafatg u
 
 [^art_697i-1]: Integrà tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012 ([AS **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [BBl **2014** 605](https://fedlex.data.admin.ch/eli/fga/2014/100)). Abolì tras la cifra I 1 da la LF dals 21 da zer. 2019 davart la realisaziun da las recumandaziuns dal Forum global per la transparenza ed il barat d’infurmaziuns per intents fiscals, cun effect dapi il 1. da matg 2021 ([AS **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [BBl **2019** 279](https://fedlex.data.admin.ch/eli/fga/2019/18)).
 
-##### K. Obligaziun d’annunzia da l’acziunari
-
-###### I. Annunzia da la persuna che ha il dretg economic da las aczias
+##### K. …
 
 ###### Art. 697*j*[^art_697j-1]
 
-<sup>1</sup> Tgi che acquista – sulet u en enclegientscha cuminaivla cun terzas persunas – aczias d’ina societad, da la quala ils dretgs da participaziun n’èn betg quotads a la bursa, e cuntanscha u surpassa uschia la limita da 25 pertschient dal chapital d’aczias u dals dretgs da votar, sto annunziar a la societad entaifer 1 mais il prenum ed il num e l’adressa da la persuna natirala, per la quala el agescha la finala (persuna che ha il dretg economic).
-
-<sup>2</sup> Sche l’acziunari è ina persuna giuridica u ina societad da persunas, sto mintga persuna natirala che controllescha l’acziunari applitgond l’artitgel 963 alinea 2 tenor il senn, vegnir annunziada sco persuna che ha il dretg economic. Sch’i n’existan naginas talas persunas, sto l’acziunari annunziar quai a la societad.
-
-<sup>3</sup> Sche l’acziunari è ina societad da chapital, da la quala ils dretgs da participaziun èn quotads a la bursa, sch’el vegn controllà d’ina tala societad en il senn da l’artitgel 963 alinea 2 u sch’el controllescha ina tala societad en quest senn, sto el annunziar mo quest fatg sco er la firma e la sedia da la societad da chapital.
-
-<sup>4</sup> L’acziunari sto annunziar a la societad entaifer 3 mais mintga midada dal prenum, dal num u da l’adressa da la persuna che ha il dretg economic.
-
-<sup>5</sup> L’obligaziun d’annunzia n’exista betg, sche las aczias èn concepidas sco vaglias contabilisadas ed èn deponidas en in lieu da deposit en Svizra u èn inscrittas en il register principal. La societad designescha il lieu da deposit.
-
-[^art_697j-1]: Integrà tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012 ([AS **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [BBl **2014** 605](https://fedlex.data.admin.ch/eli/fga/2014/100)). Versiun tenor la cifra I 1 da la LF dals 21 da zer. 2019 davart la realisaziun da las recumandaziuns dal Forum global per la transparenza ed il barat d’infurmaziuns per intents fiscals, en vigur dapi il 1. da nov. 2019 ([AS **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [BBl **2019** 279](https://fedlex.data.admin.ch/eli/fga/2019/18)).
+[^art_697j-1]: Integrà tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012 ([AS **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [BBl **2014** 605](https://fedlex.data.admin.ch/eli/fga/2014/100)). Abolì tras la cifra 2 da l’agiunta da la LF dals 26 da sett. 2025 davart la transparenza da las persunas giuridicas e l’identificaziun da las persunas che han il dretg economic, cun effect dapi il 1. d’oct. 2026 ([AS **2026** 323](https://fedlex.data.admin.ch/eli/oc/2026/323); [BBl **2024** 1607](https://fedlex.data.admin.ch/eli/fga/2024/1607)).
 
 ###### Art. 697*k*[^art_697k-1]
 
 [^art_697k-1]: Integrà tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012 ([AS **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [BBl **2014** 605](https://fedlex.data.admin.ch/eli/fga/2014/100)). Abolì tras la cifra I 1 da la LF dals 21 da zer. 2019 davart la realisaziun da las recumandaziuns dal Forum global per la transparenza ed il barat d’infurmaziuns per intents fiscals, cun effect dapi il 1. da matg 2021 ([AS **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [BBl **2019** 279](https://fedlex.data.admin.ch/eli/fga/2019/18)).
 
-###### II. Glista da las persunas che han il dretg economic
+###### Art. 697*l* e 697*m*[^art_697l-1]
 
-###### Art. 697*l*[^art_697l-1]
-
-<sup>1</sup> La societad maina ina glista davart las persunas che han il dretg economic e ch’èn vegnidas annunziadas ad ella.
-
-<sup>2</sup> Questa glista cuntegna il prenum ed il num sco er l’adressa da las persunas che han il dretg economic.
-
-<sup>3</sup> Ils mussaments che resultan d’ina annunzia tenor l’artitgel 697*j* ston vegnir conservads durant 10 onns suenter che la persuna è vegnida stritgada da la glista.
-
-<sup>4</sup> La glista sto vegnir manada uschia, ch’igl è pussaivel d’acceder da tut temp a tala en Svizra.
-
-[^art_697l-1]: Integrà tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012 ([AS **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [BBl **2014** 605](https://fedlex.data.admin.ch/eli/fga/2014/100)). Versiun tenor la cifra I 1 da la LF dals 21 da zer. 2019 davart la realisaziun da las recumandaziuns dal Forum global per la transparenza ed il barat d’infurmaziuns per intents fiscals, en vigur dapi il 1. da matg 2021 ([AS **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [BBl **2019** 279](https://fedlex.data.admin.ch/eli/fga/2019/18)).
-
-###### III. Inobservanza da las obligaziuns d’annunzia[^iii_inobservanza_da_las_obligaziuns_d_an-1]
-
-[^iii_inobservanza_da_las_obligaziuns_d_an-1]: Versiun tenor la cifra I 1 da la LF dals 21 da zer. 2019 davart la realisaziun da las recumandaziuns dal Forum global per la transparenza ed il barat d’infurmaziuns per intents fiscals, en vigur dapi il 1. da matg 2021 ([AS **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [BBl **2019** 279](https://fedlex.data.admin.ch/eli/fga/2019/18)).
-
-###### Art. 697*m*[^art_697m-1]
-
-<sup>1</sup> Uschè ditg che l’acziunari n’ha betg ademplì sias obligaziuns d’annunzia, na po el betg far diever da ses dretgs da commembranza ch’èn colliads cun las aczias, da las qualas l’acquist sto vegnir annunzià.
-
-<sup>2</sup> Ils dretgs da facultad ch’èn colliads cun talas aczias po l’acziunari far valair pir, cur ch’el ha ademplì sias obligaziuns d’annunzia.
-
-<sup>3</sup> Sche l’acziunari n’ademplescha betg sias obligaziuns d’annunzia entaifer 1 mais suenter l’acquist da las aczias, van ils dretgs da facultad a perder. Sch’el ademplescha pli tard questas obligaziuns, po el far valair ils dretgs da facultad che resultan a partir da quest mument.
-
-<sup>4</sup> Il cussegl d’administraziun procura che nagins acziunaris na fetschian diever da lur dretgs violond las obligaziuns d’annunzia.
-
-[^art_697m-1]: Integrà tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il 1. da fan. 2015 ([AS **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [BBl **2014** 605](https://fedlex.data.admin.ch/eli/fga/2014/100)).
+[^art_697l-1]: Integrà tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012 ([AS **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [BBl **2014** 605](https://fedlex.data.admin.ch/eli/fga/2014/100)). Abolì tras la cifra 2 da l’agiunta da la LF dals 26 da sett. 2025 davart la transparenza da las persunas giuridicas e l’identificaziun da las persunas che han il dretg economic, cun effect dapi il 1. d’oct. 2026 ([AS **2026** 323](https://fedlex.data.admin.ch/eli/oc/2026/323); [BBl **2024** 1607](https://fedlex.data.admin.ch/eli/fga/2024/1607)).
 
 ##### L. Dretgira da cumpromiss
 
@@ -10756,7 +10719,7 @@ Davart la conversiun d’aczias al possessur en aczias al num po la radunanza ge
 
 ###### Art. 704*b*[^art_704b-1]
 
-Davart tractandas che n’èn betg vegnidas annunziadas duidamain, na pon vegnir prendidas naginas decisiuns; exceptadas da quai èn propostas da convocar ina radunanza generala extraordinaria, da realisar in’examinaziun speziala e d’eleger in post da revisiun.
+Davart tractandas che n’èn betg vegnidas annunziadas duidamain, na pon vegnir prendidas naginas decisiuns; exceptadas da quai èn propostas da convocar ina radunanza generala extraordinaria, da realisar in’examinaziun speziala e d’eleger in post da revisiun.**<br>**
 
 [^art_704b-1]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
@@ -10804,7 +10767,7 @@ Davart tractandas che n’èn betg vegnidas annunziadas duidamain, na pon vegnir
 
 <sup>2</sup> Sch’il cussegl d’administraziun porta plant, nominescha la dretgira in represchentant per la societad.
 
-<sup>3</sup> ...[^art_706a-2]
+<sup>3</sup> ...[^art_706a-2]**<br>**
 
 [^art_706a-1]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 ([AS **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); BBl **1983** II745).
 [^art_706a-2]: Abolì tras la cifra II 5 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008, cun effect dapi il 1. da schan. 2011 ([AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914)).
@@ -10990,7 +10953,7 @@ Inditgond ils motivs, po mintga commember dal cussegl d’administraziun pretend
 
 <sup>4</sup> Sin dumonda dals acziunaris e dals crediturs da la societad che fan valair in interess degn da vegnir protegì, als orientescha il cussegl d’administraziun en scrit u en furma electronica davart l’organisaziun da la gestiun.
 
-<sup>5</sup> Sche la gestiun n’è betg vegnida transferida, vegn ella exequida cuminaivlamain da tut ils commembers dal cussegl d’administraziun.
+<sup>5</sup> Sche la gestiun n’è betg vegnida transferida, vegn ella exequida cuminaivlamain da tut ils commembers dal cussegl d’administraziun.**<br>**
 
 [^art_716b-1]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991 ([AS **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); [BBl **1983** II 745](https://fedlex.data.admin.ch/eli/fga/1983/2_745_757_713)). Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
@@ -11030,10 +10993,11 @@ Inditgond ils motivs, po mintga commember dal cussegl d’administraziun pretend
 
 <sup>3</sup> Almain in commember dal cussegl d’administraziun sto esser autorisà da represchentar la societad.
 
-<sup>4</sup> La societad sto pudair vegnir represchentada tras ina persuna ch’è domiciliada en Svizra. Questa persuna sto appartegnair al cussegl d’administraziun u esser directura. Ella sto avair access al register da las aczias sco er a la glista tenor l’artitgel 697*l*, nun che questa glista vegnia manada d’in intermediari finanzial.[^art_718-2]
+<sup>4</sup> La societad sto pudair vegnir represchentada tras ina persuna ch’è domiciliada en Svizra. Questa persuna sto appartegnair al cussegl d’administraziun u esser directura. Ella sto avair access al register da las aczias.[^art_718-2][^art_718-3]
 
 [^art_718-1]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 ([AS **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); BBl **1983** II745).
-[^art_718-2]: Integrà tras la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas; [AS **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [BBl **2002** 3148](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3969](https://fedlex.data.admin.ch/eli/fga/2004/680)). Versiun tenor la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il 1. da fan. 2015 ([AS **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [BBl **2014** 605](https://fedlex.data.admin.ch/eli/fga/2014/100)).
+[^art_718-2]: Versiun da la terza frasa tenor la cifra 2 da l’agiunta da la LF dals 26 da sett. 2025 davart la transparenza da las persunas giuridicas e l’identificaziun da las persunas che han il dretg economic, en vigur dapi il 1. d’oct. 2026 ([AS **2026** 323](https://fedlex.data.admin.ch/eli/oc/2026/323); [BBl **2024** 1607](https://fedlex.data.admin.ch/eli/fga/2024/1607)).
+[^art_718-3]: Integrà tras la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns dal dretg d’aczias, d’associaziuns, dal register da commerzi e da firmas) ([AS **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [BBl **2002** 3148](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3969](https://fedlex.data.admin.ch/eli/fga/2004/680)). Versiun tenor la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il 1. da fan. 2015 ([AS **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [BBl **2014** 605](https://fedlex.data.admin.ch/eli/fga/2014/100)).
 
 ###### 2. Dimensiun e restricziun
 
@@ -11041,7 +11005,7 @@ Inditgond ils motivs, po mintga commember dal cussegl d’administraziun pretend
 
 <sup>1</sup> Las persunas ch’èn autorisadas da represchentar la societad pon far – en num da la societad – tut ils acts giuridics che pon vegnir cumpigliads da l’intent da la societad.
 
-<sup>2</sup> Ina restricziun da questa autorisaziun da represchentanza n’ha nagin effect vers terzas persunas da buna fai; exceptadas èn las disposiziuns ch’èn inscrittas en il register da commerzi concernent la represchentanza exclusiva da la sedia principala u d’ina filiala ubain concernent la represchentanza cuminaivla da la societad.**<br>**
+<sup>2</sup> Ina restricziun da questa autorisaziun da represchentanza n’ha nagin effect vers terzas persunas da buna fai; exceptadas èn las disposiziuns ch’èn inscrittas en il register da commerzi concernent la represchentanza exclusiva da la sedia principala u d’ina filiala ubain concernent la represchentanza cuminaivla da la societad.
 
 [^art_718a-1]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 ([AS **1992** 733](https://fedlex.data.admin.ch/eli/oc/1992/733_733_733); BBl **1983** II745).
 
@@ -11143,7 +11107,7 @@ La societad è responsabla per il donn ch’ina persuna, ch’è incumbensada cu
 
 ###### Art. 725*c*[^art_725c-1]
 
-<sup>1</sup> Per eliminar ina perdita da chapital tenor l’artitgel 725*a* u ina surdebitaziun tenor l’artitgel 725*b* dastga, en cas nua che la valur reala da bains immobigliars u da participaziuns è s’augmentada sur ils custs d’acquisiziun u da producziun, lur valur vegnir augmentada maximalmain fin a questa plivalur. L’import da revalitaziun sto figurar separadamain en la reserva legala dal gudogn sco reserva da revalitaziun.<sup><br></sup>
+<sup>1</sup> Per eliminar ina perdita da chapital tenor l’artitgel 725*a* u ina surdebitaziun tenor l’artitgel 725*b* dastga, en cas nua che la valur reala da bains immobigliars u da participaziuns è s’augmentada sur ils custs d’acquisiziun u da producziun, lur valur vegnir augmentada maximalmain fin a questa plivalur. L’import da revalitaziun sto figurar separadamain en la reserva legala dal gudogn sco reserva da revalitaziun.
 
 <sup>2</sup> La revalitaziun è mo admissibla, sch’il post da revisiun u – en cas che la societad n’ha betg in post da revisiun – in revisur admess conferma en scrit che las disposiziuns legalas vegnian observadas.
 
@@ -11430,25 +11394,26 @@ Sche la societad è evidentamain indebitada e sch’il cussegl d’administraziu
 
 - 1. a la societad manca in dals organs prescrits;
 - 2. in dals organs da la societad prescrits n’è betg cumponì correctamain;
-- 3. la societad na maina betg tenor las prescripziuns il register da las aczias u la glista davart las persunas che han il dretg economic e ch’èn vegnidas annunziadas ad ella;
+- 3.[^art_731b-1] la societad na maina il register da las aczias betg tenor las prescripziuns;
 - 4. la societad ha emess aczias al possessur senza avair quotà titels da participaziun a la bursa u senza avair concepì las aczias al possessur sco vaglias contabilisadas;
-- 5. la societad n’ha pli nagin domicil legal a sia sedia.[^art_731b-1]
+- 5. la societad n’ha pli nagin domicil legal a sia sedia.[^art_731b-2]
 
 <sup>1bis</sup> La dretgira po en spezial:
 
 - 1. fixar a la societad in termin per restabilir il stadi legal, smanatschond da dissolver la societad;
 - 2. nominar l’organ mancant u in curatur;
-- 3. dissolver la societad ed ordinar sia liquidaziun tenor las prescripziuns davart il concurs.[^art_731b-2]
+- 3. dissolver la societad ed ordinar sia liquidaziun tenor las prescripziuns davart il concurs.[^art_731b-3]
 
 <sup>2</sup> Sche la dretgira nominescha l’organ mancant u in curatur, fixescha ella la durada, per la quala la nominaziun è valaivla. Ella oblighescha la societad da surpigliar ils custs e da pajar ina provisiun a las persunas nominadas.
 
 <sup>3</sup> En cas da motivs impurtants po la societad pretender da la dretgira ch’ella revocheschia persunas ch’ella ha nominà.
 
-<sup>4</sup> Uschespert ch’ils liquidaturs incumbensads da liquidar la societad tenor las prescripziuns davart il concurs constateschan ina surdebitaziun, ston els infurmar la dretgira; quella declera il concurs.[^art_731b-3]
+<sup>4</sup> Uschespert ch’ils liquidaturs incumbensads da liquidar la societad tenor las prescripziuns davart il concurs constateschan ina surdebitaziun, ston els infurmar la dretgira; quella declera il concurs.[^art_731b-4]
 
-[^art_731b-1]: Versiun tenor la cifra II da la LF dals 21 da zer. 2019 davart la realisaziun da las recumandaziuns dal Forum global per la transparenza ed il barat d’infurmaziuns per intents fiscals, en vigur dapi il 1. da schan. 2021, cifra 4 en vigur dapi il 1. da matg 2021 ([AS **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583), [**2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [BBl **2019** 279](https://fedlex.data.admin.ch/eli/fga/2019/18)).
-[^art_731b-2]: Integrà tras la cifra I 1 da la LF dals 21 da zer. 2019 davart la realisaziun da las recumandaziuns dal Forum global per la transparenza ed il barat d’infurmaziuns per intents fiscals, en vigur dapi il 1. da nov. 2019 ([AS **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [BBl **2019** 279](https://fedlex.data.admin.ch/eli/fga/2019/18)).
-[^art_731b-3]: Integrà tras la cifra I 2 da la LF dals 17 da mars 2017 (dretg dal register da commerzi), en vigur dapi il 1. da schan. 2021 ([AS **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [BBl **2015** 3617](https://fedlex.data.admin.ch/eli/fga/2015/956)).
+[^art_731b-1]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 26 da sett. 2025 davart la transparenza da las persunas giuridicas e l’identificaziun da las persunas che han il dretg economic, en vigur dapi il 1. d’oct. 2026 ([AS **2026** 323](https://fedlex.data.admin.ch/eli/oc/2026/323); [BBl **2024** 1607](https://fedlex.data.admin.ch/eli/fga/2024/1607)).
+[^art_731b-2]: Versiun tenor la cifra II da la LF dals 21 da zer. 2019 davart la realisaziun da las recumandaziuns dal Forum global per la transparenza ed il barat d’infurmaziuns per intents fiscals, en vigur dapi il 1. da schan. 2021, cifra 4 en vigur dapi il 1. da matg 2021 ([AS **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583), [**2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [BBl **2019** 279](https://fedlex.data.admin.ch/eli/fga/2019/18)).
+[^art_731b-3]: Integrà tras la cifra I 1 da la LF dals 21 da zer. 2019 davart la realisaziun da las recumandaziuns dal Forum global per la transparenza ed il barat d’infurmaziuns per intents fiscals, en vigur dapi il 1. da nov. 2019 ([AS **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [BBl **2019** 279](https://fedlex.data.admin.ch/eli/fga/2019/18)).
+[^art_731b-4]: Integrà tras la cifra I 2 da la LF dals 17 da mars 2017 (dretg dal register da commerzi), en vigur dapi il 1. da schan. 2021 ([AS **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [BBl **2015** 3617](https://fedlex.data.admin.ch/eli/fga/2015/956)).
 
 #### Quart chapitel:[^quart_chapitel_indemnisaziuns_en_societa-1] Indemnisaziuns en societads cun aczias quotadas ad ina bursa
 
@@ -11770,15 +11735,15 @@ La societad dissolvida entra en liquidaziun, cun resalva dals cas da la fusiun, 
 
 Suenter che la liquidaziun è finida, ston ils liquidaturs annunziar l’extincziun da la firma a l’uffizi dal register da commerzi.
 
-###### V. Conservaziun dal register da las aczias, dals cudeschs da fatschenta e da la glista
+###### V. Conservaziun dal register da las aczias e dals cudeschs da fatschenta
 
 ###### Art. 747[^art_747-1]
 
-<sup>1</sup> Il register da las aczias, ils cudeschs da fatschenta e la glista tenor l’artitgel 697*l* sco er ils mussaments che resultan da tala ston vegnir conservads en in lieu segir durant 10 onns suenter l’extincziun da la societad. Quest lieu vegn designà dals liquidaturs u – sche quels na vegnan betg da sa cunvegnir – da l’uffizi dal register da commerzi.
+<sup>1</sup> Il register da las aczias ed ils cudeschs da fatschenta da la societad ston vegnir conservads en in lieu segir durant 10 onns suenter l’extincziun da la societad. Quest lieu vegn designà dals liquidaturs u – sche quels na vegnan betg da sa cunvegnir – da l’uffizi dal register da commerzi.
 
-<sup>2</sup> Il register da las aczias sco er la glista ston vegnir conservads uschia, ch’igl è pussaivel d’acceder da tut temp a tals en Svizra.
+<sup>2</sup> Il register da las aczias sto vegnir conservà uschia, ch’igl è pussaivel d’acceder da tut temp a tal en Svizra.
 
-[^art_747-1]: Versiun tenor la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il 1. da fan. 2015 ([AS **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [BBl **2014** 605](https://fedlex.data.admin.ch/eli/fga/2014/100)).
+[^art_747-1]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 26 da sett. 2025 davart la transparenza da las persunas giuridicas e l’identificaziun da las persunas che han il dretg economic, en vigur dapi il 1. d’oct. 2026 ([AS **2026** 323](https://fedlex.data.admin.ch/eli/oc/2026/323); [BBl **2024** 1607](https://fedlex.data.admin.ch/eli/fga/2024/1607)).
 
 ##### C. Dissoluziun senza liquidaziun
 
@@ -12360,21 +12325,11 @@ Per la cessiun da quotas da basa da societads surdebitadas senza activitad comme
 [^art_790-1]: Integrà la segunda frasa tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il 1. da fan. 2015 ([AS **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [BBl **2014** 605](https://fedlex.data.admin.ch/eli/fga/2014/100)).
 [^art_790-2]: Integrà tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il 1. da fan. 2015 ([AS **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [BBl **2014** 605](https://fedlex.data.admin.ch/eli/fga/2014/100)).
 
-###### III<sup>bis</sup>. Annunzia da la persuna che ha il dretg economic da las quotas da basa
+###### III<sup>bis</sup>. …
 
 ###### Art. 790*a*[^art_790a-1]
 
-<sup>1</sup> Tgi che acquista – sulet u en enclegientscha cuminaivla cun terzas persunas – quotas da basa e cuntanscha u surpassa uschia la limita da 25 pertschient dal chapital da basa u dals dretg da votar, sto annunziar a la societad entaifer 1 mais il prenum, il num e l’adressa da la persuna natirala, per la quala el agescha la finala (persuna che ha il dretg economic).
-
-<sup>2</sup> Sch’il societari è ina persuna giuridica u ina societad da persunas, sto mintga persuna natirala che controllescha il societari applitgond l’artitgel 963 alinea 2 tenor il senn, vegnir annunziada sco persuna che ha il dretg economic. Sch’i n’existan naginas talas persunas, sto il societari annunziar quai a la societad.
-
-<sup>3</sup> Sch’il societari è ina societad da chapital, da la quala ils dretgs da participaziun èn quotads a la bursa, sch’el vegn controllà d’ina tala societad en il senn da l’artitgel 963 alinea 2 u sch’el controllescha ina tala societad en quest senn, sto el annunziar mo quest fatg sco er la firma e la sedia da questa societad da chapital.
-
-<sup>4</sup> Il societari sto annunziar a la societad entaifer 3 mais mintga midada dal prenum, dal num u da l’adressa da la persuna che ha il dretg economic.
-
-<sup>5</sup> Las disposiziuns dal dretg d’aczias concernent la glista da las persunas che han il dretg economic (art. 697*l*) e las consequenzas da l’inobservanza da las obligaziuns d’annunzia (art. 697*m*) èn applitgablas tenor il senn.
-
-[^art_790a-1]: Integrà tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012 ([AS **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [BBl **2014** 605](https://fedlex.data.admin.ch/eli/fga/2014/100)). Versiun tenor la cifra I 1 da la LF dals 21 da zer. 2019 davart la realisaziun da las recumandaziuns dal Forum global per la transparenza ed il barat d’infurmaziuns per intents fiscals, en vigur dapi il 1. da nov. 2019 ([AS **2019** 3161](https://fedlex.data.admin.ch/eli/oc/2019/583); [BBl **2019** 279](https://fedlex.data.admin.ch/eli/fga/2019/18)).
+[^art_790a-1]: Integrà tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012 ([AS **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [BBl **2014** 605](https://fedlex.data.admin.ch/eli/fga/2014/100)). Abolì tras la cifra 2 da l’agiunta da la LF dals 26 da sett. 2025 davart la transparenza da las persunas giuridicas e l’identificaziun da las persunas che han il dretg economic, cun effect dapi il 1. d’oct. 2026 ([AS **2026** 323](https://fedlex.data.admin.ch/eli/oc/2026/323); [BBl **2024** 1607](https://fedlex.data.admin.ch/eli/fga/2024/1607)).
 
 ###### IV. Inscripziun en il register da commerzi
 
@@ -12783,16 +12738,17 @@ Ils mainagestiun sco er terzas persunas che sa fatschentan cun la gestiun ston t
 
 <sup>2</sup> Ils statuts pon reglar la represchentanza en moda divergenta. Almain in mainagestiun sto dentant avair il dretg da represchentar la societad. Areguard ils detagls pon ils statuts renviar ad in reglament.
 
-<sup>3</sup> La societad sto pudair vegnir represchentada tras ina persuna ch’è domiciliada en Svizra. Questa persuna sto esser gestiunaria u directura. Ella sto avair access al register da participaziun sco er a la glista da las persunas che han il dretg economic tenor l’artitgel 697*l*.[^art_814-1]
+<sup>3</sup> La societad sto pudair vegnir represchentada tras ina persuna ch’è domiciliada en Svizra. Questa persuna sto esser gestiunaria u directura. Ella sto avair access al register da participaziun.[^art_814-1][^art_814-2]
 
 <sup>4</sup> Areguard la dimensiun ed areguard la limitaziun da l’autorisaziun da represchentanza sco er areguard ils contracts tranter la societad e la persuna che la represchenta èn applitgablas correspundentamain las prescripziuns dal dretg d’aczias.
 
 <sup>5</sup> Las persunas che han il dretg da represchentar la societad ston suttascriver agiuntond lur suttascripziun a la firma da la societad.
 
-<sup>6</sup> …[^art_814-2]
+<sup>6</sup> …[^art_814-3]
 
-[^art_814-1]: Versiun tenor la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il 1. da fan. 2015 ([AS **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [BBl **2014** 605](https://fedlex.data.admin.ch/eli/fga/2014/100)).
-[^art_814-2]: Abolì tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), cun effect dapi il 1. da schan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_814-1]: Versiun da la terza frasa tenor la cifra 2 da l’agiunta da la LF dals 26 da sett. 2025 davart la transparenza da las persunas giuridicas e l’identificaziun da las persunas che han il dretg economic, en vigur dapi il 1. d’oct. 2026 ([AS **2026** 323](https://fedlex.data.admin.ch/eli/oc/2026/323); [BBl **2024** 1607](https://fedlex.data.admin.ch/eli/fga/2024/1607)).
+[^art_814-2]: Versiun tenor la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il 1. da fan. 2015 ([AS **2015** 1389](https://fedlex.data.admin.ch/eli/oc/2015/289); [BBl **2014** 605](https://fedlex.data.admin.ch/eli/fga/2014/100)).
+[^art_814-3]: Abolì tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), cun effect dapi il 1. da schan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 
 ###### VII. Revocaziun dals mainagestiun; retratga da l’autorisaziun da represchentanza
 
@@ -13260,7 +13216,7 @@ Ils dretgs ch’ils associads han en fatgs da l’associaziun, en spezial aregua
 
 <sup>2</sup> L’invista dals cudeschs da fatschenta e da la correspundenza è permessa mo cun l’autorisaziun expressiva da la radunanza generala u sin fundament d’in conclus da l’administraziun e cun la cundiziun ch’il secret da fatschenta vegnia mantegnì.
 
-<sup>3</sup> La dretgira po disponer che l’associaziun dettia a l’associà – cun agid d’extracts legalisads da ses cudeschs da fatschenta u da correspundenzas – infurmaziuns davart tscherts fatgs ch’èn relevants per pudair exequir il dretg da controlla. Ils interess da l’associaziun na dastgan betg vegnir periclitads tras questa disposiziun.
+<sup>3</sup> La dretgira po disponer che l’associaziun dettia a l’associà – cun agid d’extracts legalisads da ses cudeschs da fatschenta u da correspundenzas – infurmaziuns davart tscherts fatgs ch’èn relevants per pudair exequir il dretg da controlla. Ils interess da l’associaziun na dastgan betg vegnir periclitads tras questa disposiziun.<sup><br></sup>
 
 <sup>4</sup> Il dretg da controlla dals associads na dastga vegnir abolì u restrenschì ni dals statuts ni dal conclus d’in organ da l’associaziun.
 
@@ -14056,13 +14012,16 @@ Per ils commembers da l’associaziun participanta na dastga la participaziun ad
 
 <sup>2</sup> La registraziun da las datas en la banca da datas centrala da las unitads giuridicas è chaussa da l’autoritad da surveglianza suprema da la Confederaziun per il register da commerzi.[^art_928b-2] Quella renda accessiblas las datas publicas da las unitads giuridicas per consultaziuns singulas gratuitas en l’internet.
 
-<sup>3</sup> La registraziun da las datas en la banca da datas centrala da las persunas è chaussa dals uffizis dal register da commerzi. L’autoritad da surveglianza suprema da la Confederaziun per il register da commerzi procura, che las datas da las persunas natiralas sajan accessiblas gratuitamain en l’internet per consultaziuns singulas.[^art_928b-3]
+<sup>3</sup> La registraziun da las datas en la banca da datas centrala da las persunas è chaussa dals uffizis dal register da commerzi. L’autoritad da surveglianza suprema da la Confederaziun per il register da commerzi procura, che las datas da las persunas natiralas sajan accessiblas gratuitamain en l’internet per consultaziuns singulas.[^art_928b-3]<br>
+
+<sup>3bis</sup> Il Cussegl federal po extender la banca da datas centrala da las persunas sin datas da persunas betg inscrittas en il register da commerzi, ch’èn registradas en in sistem d’infurmaziun da la Confederaziun, per controllar l’identitad da questas persunas. Per quest intent po el permetter a las autoritads federalas da consultar sco er da registrar datas en questa banca da datas. El regla l’access a las datas che las autoritads federalas registreschan en la banca da datas centrala da las persunas.[^art_928b-4]
 
 <sup>4</sup> La Confederaziun è responsabla per la segirezza dals sistems d’infurmaziun e per la legalitad da l’elavuraziun da las datas.
 
 [^art_928b-1]: Versiun tenor la cifra I 1 da la LF dals 18 da mars 2022 davart il cumbat cunter il concurs abusiv, en vigur dapi il 1. da schan. 2025 ([AS **2023** 628](https://fedlex.data.admin.ch/eli/oc/2023/628); [BBl **2019** 5193](https://fedlex.data.admin.ch/eli/fga/2019/1847)).
 [^art_928b-2]: Versiun tenor la cifra I 1 da la LF dals 18 da mars 2022 davart il cumbat cunter il concurs abusiv, en vigur dapi il 1. da schan. 2025 ([AS **2023** 628](https://fedlex.data.admin.ch/eli/oc/2023/628); [BBl **2019** 5193](https://fedlex.data.admin.ch/eli/fga/2019/1847)).
 [^art_928b-3]: Integrà la segunda frasa tras la cifra I 1 da la LF dals 18 da mars 2022 davart il cumbat cunter il concurs abusiv, en vigur dapi il 1. da schan. 2025 ([AS **2023** 628](https://fedlex.data.admin.ch/eli/oc/2023/628); [BBl **2019** 5193](https://fedlex.data.admin.ch/eli/fga/2019/1847)).
+[^art_928b-4]: Integrà tras la cifra 2 da l’agiunta da la LF dals 26 da sett. 2025 davart la transparenza da las persunas giuridicas e l’identificaziun da las persunas che han il dretg economic, en vigur dapi il 1. d’oct. 2026 ([AS **2026** 323](https://fedlex.data.admin.ch/eli/oc/2026/323); [BBl **2024** 1607](https://fedlex.data.admin.ch/eli/fga/2024/1607)).
 
 #### D. Numer da la AVS[^d_numer_da_la_avs_e_numer_persunal-1] e numer persunal
 
@@ -14363,7 +14322,7 @@ La firma d’ina societad commerziala u d’ina associaziun sto sa distinguer cl
 
 ###### Art. 954
 
-La firma vertenta po vegnir mantegnida, sch’il num dal possessur da la fatschenta u d’in societari ch’è cuntegnì en quella firma è vegnì midà tras la lescha u tras l’autoritad cumpetenta.
+La firma vertenta po vegnir mantegnida, sch’il num dal possessur da la fatschenta u d’in societari ch’è cuntegnì en quella firma è vegnì midà tras la lescha u tras l’autoritad cumpetenta.<br>
 
 #### B. Obligaziun da duvrar la firma ed il num
 
