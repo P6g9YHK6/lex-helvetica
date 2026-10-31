@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Schweizerisches Strafgesetzbuch vom 21. Dezember 1937"
 short: "StGB"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20261001/de"
-version_date: "2026-10-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20261101/de"
+version_date: "2026-11-01"
 type: "Bundesgesetz"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -13,7 +13,7 @@ source_format: "xml"
 
 # Schweizerisches Strafgesetzbuch
 
-vom 21. Dezember 1937 (Stand am 1. Oktober 2026)
+vom 21. Dezember 1937 (Stand am 1. November 2026)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -3922,7 +3922,9 @@ Wer die Bevölkerung durch Androhen oder Vorspiegeln einer Gefahr für Leib, Leb
 [^art_260ter-1]: Eingefügt durch Ziff. I des BG vom 18. März 1994 ([AS **1994** 1614](https://fedlex.data.admin.ch/eli/oc/1994/1614_1614_1614); [BBl **1993** III 277](https://fedlex.data.admin.ch/eli/fga/1993/3_277_269_193)). Fassung gemäss Anhang Ziff. II 2 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats zur Verhütung des Terrorismus mit dem dazugehörigen Zusatzprotokoll sowie über die Verstärkung des strafrechtlichen Instrumentariums gegen Terrorismus und organisierte Kriminalität, in Kraft seit 1. Juli 2021 ([AS **2021** 360](https://fedlex.data.admin.ch/eli/oc/2021/360); [BBl **2018** 6427](https://fedlex.data.admin.ch/eli/fga/2018/2301)).
 [^art_260ter-2]: [SR **0.518.12**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/1960), [**0.518.23**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/1964), [**0.518.42**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/1966), [**0.518.51**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/1967)
 
-#### Gefährdung der öffentlichen Sicherheit mit Waffen
+#### Gefährdung der öffentlichen Sicherheit mit Waffen[^gefährdung_der_öffentlichen_sicherheit_m-1]
+
+[^gefährdung_der_öffentlichen_sicherheit_m-1]: Die Änderung aus Anhang 3 Ziff. 5 des Flugpassagierdatengesetzes vom 21. März 2025, in Kraft seit 1. Nov. 2026 betrifft nur den französischen Text ( [[AS **2025** 739](https://www.fedlex.admin.ch/eli/oc/2025/739/de)](https://fedlex.data.admin.ch/eli/oc/2025/739); [**2026** 510](https://fedlex.data.admin.ch/eli/oc/2026/510); [BBl **2024** 1485](https://fedlex.data.admin.ch/eli/fga/2024/1485)).
 
 ##### Art. 260<sup>quater</sup>[^art_260quater-1]
 
