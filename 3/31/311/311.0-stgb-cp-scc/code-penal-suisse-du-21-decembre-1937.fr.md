@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Code pénal suisse du 21 décembre 1937"
 short: "CP"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20261001/fr"
-version_date: "2026-10-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20261101/fr"
+version_date: "2026-11-01"
 type: "Loi fédérale"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -13,7 +13,7 @@ source_format: "xml"
 
 # Code pénal suisse
 
-du 21 décembre 1937 (État le 1<sup>er</sup> octobre 2026)
+du 21 décembre 1937 (État le 1<sup>er</sup> novembre 2026)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -3975,7 +3975,9 @@ Quiconque jette l’alarme dans la population par la menace ou l’annonce falla
 [^art_260ter-1]: Introduit par le ch. I de la LF du 18 mars 1994 ([RO **1994** 1614](https://fedlex.data.admin.ch/eli/oc/1994/1614_1614_1614); [FF **1993** III 269](https://fedlex.data.admin.ch/eli/fga/1993/3_277_269_193)). Nouvelle teneur selon l’annexe ch. II 2 de l’AF du 25 sept. 2020 portant approbation et mise en œuvre de la Convention du Conseil de l’Europe pour la prévention du terrorisme et de son Protocole additionnel et concernant le renforcement des normes pénales contre le terrorisme et le crime organisé, en vigueur depuis le 1<sup>er</sup> juil. 2021 ([RO **2021** 360](https://fedlex.data.admin.ch/eli/oc/2021/360); [FF **2018** 6469](https://fedlex.data.admin.ch/eli/fga/2018/2301)).
 [^art_260ter-2]: [RS **0.518.12**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/1960), [**0.518.23**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/1964), [**0.518.42**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/1966), [**0.518.51**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/1967)
 
-#### Remise d’armes pour la commission d’une infraction
+#### Mise en danger de la sécurité publique au moyen d’armes[^mise_en_danger_de_la_sécurité_publique_a-1]
+
+[^mise_en_danger_de_la_sécurité_publique_a-1]: Nouvelle teneur selon l’annexe 3 ch. 5 de la LF du 21 mars 2025 sur les données relatives aux passagers aériens, en vigueur depuis le 1<sup>er</sup> nov. 2026 ([RO **2025** 739](https://fedlex.data.admin.ch/eli/oc/2025/739); [**2026** 510](https://fedlex.data.admin.ch/eli/oc/2026/510); [FF **2024** 1485](https://fedlex.data.admin.ch/eli/fga/2024/1485)).
 
 ##### Art. 260<sup>quater</sup>[^art_260quater-1]
 

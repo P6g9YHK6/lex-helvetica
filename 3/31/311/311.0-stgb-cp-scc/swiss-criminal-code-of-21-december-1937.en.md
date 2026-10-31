@@ -3,8 +3,8 @@ sr: "311.0"
 title: "Swiss Criminal Code of 21 December 1937"
 short: "SCC"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20261001/en"
-version_date: "2026-10-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20261101/en"
+version_date: "2026-11-01"
 type: "Federal act"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 English is not an official language of the Swiss Confederation. This translation is provided for information purposes only and has no legal force.
 
-of 21 December 1937 (Last amended on 1 October 2026)
+of 21 December 1937 (Last amended on 1 November 2026)
 
 The Federal Assembly the Swiss Confederation,
 
@@ -23,7 +23,7 @@ based on Article 123 paragraphs 1 and 3 of the Federal Constitution[^preamble-1]
 
 decrees:
 
-[^preamble-1]: [SR **101**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4715)
+[^preamble-1]: AS **54** 757, **57** 1328 and BS **3** 203 SR **101**
 [^preamble-2]: Amended by No I of the FA of 30 Sept. 2011 in force since 1 July 2012 ([AS **2012** 2575](https://fedlex.data.admin.ch/eli/oc/2012/310); [BBl **2010** 5651](https://fedlex.data.admin.ch/eli/fga/2010/992)[5677](https://fedlex.data.admin.ch/eli/fga/2010/994)).
 [^preamble-3]: [BBl **1918** IV 1](https://fedlex.data.admin.ch/eli/fga/1918/4_1_1_1)
 
@@ -2958,19 +2958,15 @@ Any person who uses a telecommunications installation in order to cause distress
 
 ##### Obtaining personal data without authorisation
 
-###### Art. 179<sup>novies</sup>[^art_179novies-1]
-
-Any person who without authorisation obtains personal data that are particularly sensitive and that are not publicly accessible shall be liable on complaint to a custodial sentence not exceeding three years or to a monetary penalty. <br>
-
-[^art_179novies-1]: Inserted by Annex No 4 of the FA of 19 June 1992 on Data Protection, ([AS **1993** 1945](https://fedlex.data.admin.ch/eli/oc/1993/1945_1945_1945); [BBl **1988** II 413](https://fedlex.data.admin.ch/eli/fga/1988/2_413_421_353)). Amended by Annex 1 No II 26 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
-
 ##### Identity theft
 
-###### Art. 179<sup>decies</sup>[^art_179decies-1]
+###### Art. 179<sup>novies</sup>[^art_179novies-1]
+
+Any person who without authorisation obtains personal data that are particularly sensitive and that are not publicly accessible shall be liable on complaint to a custodial sentence not exceeding three years or to a monetary penalty.
 
 Any person who uses the identity of another person without that person’s consent in order to harm that person or in order to obtain an unlawful advantage for themselves or another shall be liable on complaint to a custodial sentence not exceeding one year or to a monetary penalty.
 
-[^art_179decies-1]: Inserted by Annex 1 No II 26 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
+[^art_179novies-1]: Inserted by Annex No 4 of the FA of 19 June 1992 on Data Protection, ([AS **1993** 1945](https://fedlex.data.admin.ch/eli/oc/1993/1945_1945_1945); [BBl **1988** II 413](https://fedlex.data.admin.ch/eli/fga/1988/2_413_421_353)). Amended by Annex 1 No II 26 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
 ### Title Four: Felonies and Misdemeanours against Liberty
 
@@ -3939,7 +3935,9 @@ shall be liable to a custodial sentence not exceeding ten years or to a monetary
 [^art_260ter-1]: Inserted by No I of the FA of 18 March 1994 ([AS **1994** 1614](https://fedlex.data.admin.ch/eli/oc/1994/1614_1614_1614)1618; [BBl **1993** III 277](https://fedlex.data.admin.ch/eli/fga/1993/3_277_269_193)). Amended by Annex No II 2 of the FedD of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 ([AS **2021** 360](https://fedlex.data.admin.ch/eli/oc/2021/360); [BBl **2018** 6427](https://fedlex.data.admin.ch/eli/fga/2018/2301)).
 [^art_260ter-2]: [SR **0.518.12**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/1960), [**0.518.23**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/1964), [**0.518.42**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/1966), [**0.518.51**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/1967)
 
-#### Endangering public safety with weapons
+#### Endangering public safety with weapons[^endangering_public_safety_with_weapons-1]
+
+[^endangering_public_safety_with_weapons-1]: The amendment from Annex 3 No 5 of the Passenger Name Records Act of 21 March 2025, in force since 1 Nov. 2026, concerns the French text only ( [[AS **2025** 739](AS 2025 739)](https://fedlex.data.admin.ch/eli/oc/2025/739), [**2026** 510](https://fedlex.data.admin.ch/eli/oc/2026/510); [BBl **2024** 1485](https://fedlex.data.admin.ch/eli/fga/2024/1485)).
 
 ##### Art. 260<sup>quater</sup>[^art_260quater-1]
 

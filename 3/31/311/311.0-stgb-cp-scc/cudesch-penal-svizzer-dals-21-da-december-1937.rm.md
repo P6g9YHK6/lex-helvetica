@@ -6,7 +6,7 @@ eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
 version_eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799/20260612/rm"
 version_date: "2026-06-12"
 stale: true
-current_version_date: "2026-10-01"
+current_version_date: "2026-11-01"
 type: "Lescha federala"
 adopted: "1937-12-21"
 in_force_since: "1942-01-01"
