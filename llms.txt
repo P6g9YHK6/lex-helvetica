@@ -1,0 +1,60 @@
+# Lex Helvetica
+
+> Swiss federal law (the Classified Compilation, SR) with its full history since 1875, and the law of the 26 cantons, as Markdown files in git. Built every day from Fedlex, the publication platform of the Swiss federal government, and from the cantons' own collections (LexWork) and LexFind.
+
+Unofficial mirror: only the official publications are legally binding (https://www.fedlex.admin.ch for federal law, each canton's collection for its own). For federal law, German, French and Italian are the official languages and equally authoritative; English and Romansh are translations for information. A canton's law is in its own official languages.
+
+The pages of the website only hold the beginning of a law, scripts load the rest. Read the Markdown files instead:
+
+- Current text: `https://raw.githubusercontent.com/P6g9YHK6/lex-helvetica-<lang>/main/<path>`, with `<lang>` one of de, fr, it, rm, en
+- Text as it stood on 1 January of a year: `https://raw.githubusercontent.com/P6g9YHK6/lex-helvetica-<lang>/stand/<year>-01-01/<path>`, the same path with the tag in place of `main`. Tags start in 1876 for German and in 1995 for English. A 404 means there is no text for that date: the law did not exist yet, or Fedlex has no digital version that old (common before 2000), or no translation. The versions that exist are in `https://p6g9yhk6.github.io/lex-helvetica/data/laws/<id>.json`.
+- Paths are in the language of the repository and come from the lists below
+- Each file starts with YAML metadata: SR number, title, ELI (the link on Fedlex), date of the version, adoption and entry into force
+- Articles are headings (`Art. 8`, `§ 8` in some cantons), amendments are explained in the footnotes
+- Cantonal law is in the folder `Kantone/` (de), `Cantons/` (fr), `Cantoni/` (it), `Chantuns/` (rm), one folder per canton, numbered as in the canton's collection; the lists below hold federal law only
+
+When citing, give the SR number, the article and the date of the version.
+
+## Main laws
+
+- [SR 101: Federal Constitution of 18 April 1999 of the Swiss Confederation (Cst.)](https://raw.githubusercontent.com/P6g9YHK6/lex-helvetica-en/main/1%20State/10%20Federal%20Constitution/101%20Federal%20Constitution%20of%20the%20Swiss%20Confederation%20%28Cst.%29.md)
+- [SR 142.20: Federal Act of 16 December 2005 on Foreign Nationals (FNA)](https://raw.githubusercontent.com/P6g9YHK6/lex-helvetica-en/main/1%20State/14%20Citizenship%2C%20residence%2C%20permanent%20residence/142%20Migration/142.2%20Ausl%C3%A4nderinnen%20und%20Ausl%C3%A4nder/142.20%20Federal%20Act%20on%20Foreign%20Nationals%20%28FNA%29.md)
+- [SR 142.31: Asylum Act of 26 June 1998 (AsylA)](https://raw.githubusercontent.com/P6g9YHK6/lex-helvetica-en/main/1%20State/14%20Citizenship%2C%20residence%2C%20permanent%20residence/142%20Migration/142.3%20Fl%C3%BCchtlinge/142.31%20Asylum%20Act%20%28AsylA%29.md)
+- [SR 151.1: Federal Act of 24 March 1995 on Gender Equality (Gender Equality Act, GEA)](https://raw.githubusercontent.com/P6g9YHK6/lex-helvetica-en/main/1%20State/15%20Fundamental%20rights/151%20Equality%20of%20rights/151.1%20Federal%20Act%20on%20Gender%20Equality%20%28Gender%20Equality%20Act%2C%20GEA%29.md)
+- [SR 161.1: Federal Act of 17 December 1976 on Political Rights](https://raw.githubusercontent.com/P6g9YHK6/lex-helvetica-en/main/1%20State/16%20Political%20rights/161.1%20Federal%20Act%20on%20Political%20Rights.md)
+- [SR 171.10: Federal Act of 13 December 2002 on the Federal Assembly (Parliament Act, ParlA)](https://raw.githubusercontent.com/P6g9YHK6/lex-helvetica-en/main/1%20State/17%20Federal%20authorities/171%20Federal%20Assembly/171.1%20Organisation%20und%20Verfahren/171.10%20Federal%20Act%20on%20the%20Federal%20Assembly%20%28Parliament%20Act%2C%20ParlA%29.md)
+- [SR 172.021: Federal Act of 20 December 1968 on Administrative Procedure (Administrative Procedure Act, APA)](https://raw.githubusercontent.com/P6g9YHK6/lex-helvetica-en/main/1%20State/17%20Federal%20authorities/172%20Federal%20Council%20and%20Federal%20Administration/172.0%20Allgemeine%20Organisation/172.02%20Verwaltungsverfahren/172.021%20Federal%20Act%20on%20Administrative%20Procedure%20%28Administrative%20Procedure%20Act%2C%20APA%29.md)
+- [SR 173.110: Bundesgesetz vom 17. Juni 2005 über das Bundesgericht (Bundesgerichtsgesetz, BGG)](https://raw.githubusercontent.com/P6g9YHK6/lex-helvetica-de/main/1%20Staat/17%20Bundesbeh%C3%B6rden/173%20Eidgen%C3%B6ssische%20richterliche%20Beh%C3%B6rden/173.1%20Bundesgericht/173.11%20Organisation/173.110%20Bundesgesetz%20%C3%BCber%20das%20Bundesgericht%20%28Bundesgerichtsgesetz%2C%20BGG%29.md): in German, no English translation
+- [SR 210: Swiss Civil Code of 10 December 1907 (CC)](https://raw.githubusercontent.com/P6g9YHK6/lex-helvetica-en/main/2%20Private%20law/21%20Civil%20Code/210%20Swiss%20Civil%20Code%20%28CC%29.md)
+- [SR 220: Federal Act of 30 March 1911 on the Amendment of the Swiss Civil Code (Part Five: The Code of Obligations) (CO)](https://raw.githubusercontent.com/P6g9YHK6/lex-helvetica-en/main/2%20Private%20law/22%20Code%20of%20Obligations/220%20Federal%20Act%20on%20the%20Amendment%20of%20the%20Swiss%20Civil%20Code%20%28Part%20Five%20-%20The%20Code%20of%20Obligations%29.md)
+- [SR 235.1: Federal Act of 25 September 2020 on Data Protection (Data Protection Act, FADP)](https://raw.githubusercontent.com/P6g9YHK6/lex-helvetica-en/main/2%20Private%20law/23%20Intellectual%20property%20and%20data%20protection/235%20Data%20protection/235.1%20Federal%20Act%20on%20Data%20Protection%20%28Data%20Protection%20Act%2C%20FADP%29.md)
+- [SR 241: Federal Act of 19 December 1986 on Unfair Competition (Unfair Competition Act, UCA)](https://raw.githubusercontent.com/P6g9YHK6/lex-helvetica-en/main/2%20Private%20law/24%20Unfair%20Competition/241%20Federal%20Act%20on%20Unfair%20Competition%20%28Unfair%20Competition%20Act%2C%20UCA%29.md)
+- [SR 251: Federal Act of 6 October 1995 on Cartels and other Restraints of Competition (Cartel Act, CartA)](https://raw.githubusercontent.com/P6g9YHK6/lex-helvetica-en/main/2%20Private%20law/25%20Cartels/251%20Federal%20Act%20on%20Cartels%20and%20other%20Restraints%20of%20Competition%20%28Cartel%20Act%2C%20CartA%29.md)
+- [SR 272: Swiss Civil Procedure Code of 19 December 2008 (Civil Procedure Code, CPC)](https://raw.githubusercontent.com/P6g9YHK6/lex-helvetica-en/main/2%20Private%20law/27%20Civil%20procedure/272%20Swiss%20Civil%20Procedure%20Code%20%28Civil%20Procedure%20Code%2C%20CPC%29.md)
+- [SR 281.1: Federal Act of 11 April 1889 on Debt Enforcement and Bankruptcy (DEBA)](https://raw.githubusercontent.com/P6g9YHK6/lex-helvetica-en/main/2%20Private%20law/28%20Enforcement%20and%20bankruptcy/281%20Ordinary%20procedure%20in%20enforcement%20and%20bankruptcy/281.1%20Federal%20Act%20on%20Debt%20Enforcement%20and%20Bankruptcy%20%28DEBA%29.md)
+- [SR 291: Federal Act on Private International Law (PILA)](https://raw.githubusercontent.com/P6g9YHK6/lex-helvetica-en/main/2%20Private%20law/29%20Private%20International%20Law/291%20Federal%20Act%20on%20Private%20International%20Law%20%28PILA%29.md)
+- [SR 311.0: Swiss Criminal Code of 21 December 1937 (SCC)](https://raw.githubusercontent.com/P6g9YHK6/lex-helvetica-en/main/3%20Criminal%20law/31%20Ordinary%20criminal%20law/311%20Swiss%20Criminal%20Code/311.0%20Swiss%20Criminal%20Code%20%28SCC%29.md)
+- [SR 312.0: Swiss Criminal Procedure Code of 5 October 2007 (Criminal Procedure Code, CrimPC)](https://raw.githubusercontent.com/P6g9YHK6/lex-helvetica-en/main/3%20Criminal%20law/31%20Ordinary%20criminal%20law/312%20Criminal%20procedure/312.0%20Swiss%20Criminal%20Procedure%20Code%20%28Criminal%20Procedure%20Code%2C%20CrimPC%29.md)
+- [SR 641.20: Federal Act of 12 June 2009 on Value Added Tax (Value Added Tax Act, VAT Act)](https://raw.githubusercontent.com/P6g9YHK6/lex-helvetica-en/main/6%20Finance/64%20Taxation/641.2%20Value%20Added%20Tax/641.20%20Federal%20Act%20on%20Value%20Added%20Tax%20%28Value%20Added%20Tax%20Act%2C%20VAT%20Act%29.md)
+- [SR 642.11: Bundesgesetz vom 14. Dezember 1990 über die direkte Bundessteuer (DBG)](https://raw.githubusercontent.com/P6g9YHK6/lex-helvetica-de/main/6%20Finanzen/64%20Steuern/642.1%20Direkte%20Steuern/642.11%20Bundesgesetz%20%C3%BCber%20die%20direkte%20Bundessteuer%20%28DBG%29.md): in German, no English translation
+- [SR 741.01: Strassenverkehrsgesetz vom 19. Dezember 1958 (SVG)](https://raw.githubusercontent.com/P6g9YHK6/lex-helvetica-de/main/7%20%C3%96ffentliche%20Werke/74%20Verkehr/741%20Strassenverkehr/741.0%20Allgemeine%20Bestimmungen/741.01%20Strassenverkehrsgesetz%20%28SVG%29.md): in German, no English translation
+- [SR 814.01: Federal Act of 7 October 1983 on the Protection of the Environment (Environmental Protection Act, EPA)](https://raw.githubusercontent.com/P6g9YHK6/lex-helvetica-en/main/8%20Health/81%20Health/814%20Protecting%20the%20ecological%20balance/814.0%20Im%20Allgemeinen/814.01%20Federal%20Act%20on%20the%20Protection%20of%20the%20Environment%20%28Environmental%20Protection%20Act%2C%20EPA%29.md)
+- [SR 822.11: Bundesgesetz vom 13. März 1964 über die Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz, ArG)](https://raw.githubusercontent.com/P6g9YHK6/lex-helvetica-de/main/8%20Gesundheit/82%20Arbeit/822%20Arbeitnehmerschutz/822.1%20Arbeit%20in%20Industrie%2C%20Gewerbe%20und%20Handel/822.11%20Bundesgesetz%20%C3%BCber%20die%20Arbeit%20in%20Industrie%2C%20Gewerbe%20und%20Handel%20%28Arbeitsgesetz%2C%20ArG%29.md): in German, no English translation
+- [SR 830.1: Bundesgesetz vom 6. Oktober 2000 über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG)](https://raw.githubusercontent.com/P6g9YHK6/lex-helvetica-de/main/8%20Gesundheit/83%20Sozialversicherung/830%20Allgemeiner%20Teil%20des%20Sozialversicherungsrechts/830.1%20Bundesgesetz%20%C3%BCber%20den%20Allgemeinen%20Teil%20des%20Sozialversicherungsrechts%20%28ATSG%29.md): in German, no English translation
+- [SR 831.10: Bundesgesetz vom 20. Dezember 1946 über die Alters- und Hinterlassenenversicherung (AHVG)](https://raw.githubusercontent.com/P6g9YHK6/lex-helvetica-de/main/8%20Gesundheit/83%20Sozialversicherung/831%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung/831.1%20Alters-%20und%20Hinterlassenenversicherung/831.10%20Bundesgesetz%20%C3%BCber%20die%20Alters-%20und%20Hinterlassenenversicherung%20%28AHVG%29.md): in German, no English translation
+- [SR 832.10: Bundesgesetz vom 18. März 1994 über die Krankenversicherung (KVG)](https://raw.githubusercontent.com/P6g9YHK6/lex-helvetica-de/main/8%20Gesundheit/83%20Sozialversicherung/832%20Kranken-%20und%20Unfallversicherung/832.1%20Krankenversicherung/832.10%20Bundesgesetz%20%C3%BCber%20die%20Krankenversicherung%20%28KVG%29.md): in German, no English translation
+
+## Every federal law in force
+
+- [German](https://p6g9yhk6.github.io/lex-helvetica/llms-de.txt): 17807 laws
+- [French](https://p6g9yhk6.github.io/lex-helvetica/llms-fr.txt): 11031 laws
+- [Italian](https://p6g9yhk6.github.io/lex-helvetica/llms-it.txt): 6401 laws
+- [Romansh](https://p6g9yhk6.github.io/lex-helvetica/llms-rm.txt): 501 laws
+- [English](https://p6g9yhk6.github.io/lex-helvetica/llms-en.txt): 265 laws
+
+## Optional
+
+- [Full text in English](https://p6g9yhk6.github.io/lex-helvetica/llms-full.txt): every law in force with an English translation in one file, very large
+- [Upcoming changes](https://p6g9yhk6.github.io/lex-helvetica/data/upcoming.json): published, not in force yet
+- [Every law and its versions](https://p6g9yhk6.github.io/lex-helvetica/data/index.json): details of one law, with a commit per version, in `https://p6g9yhk6.github.io/lex-helvetica/data/laws/<id>.json`
+- [Repository](https://github.com/P6g9YHK6/lex-helvetica): all languages as git history, one commit per amending act

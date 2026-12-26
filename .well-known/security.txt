@@ -1,0 +1,4 @@
+Contact: https://github.com/P6g9YHK6/lex-helvetica/security/advisories/new
+Expires: 2027-06-23T00:00:00Z
+Preferred-Languages: en, fr, de, it
+Policy: https://github.com/P6g9YHK6/lex-helvetica/blob/main/SECURITY.md

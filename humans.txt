@@ -1,0 +1,7 @@
+Lex Helvetica
+
+Maintainer: P6g9YHK6, https://github.com/P6g9YHK6
+Source of the law texts: Fedlex, https://www.fedlex.admin.ch (federal law); the cantons' collections and LexFind, https://www.lexfind.ch (cantonal law)
+Repository: https://github.com/P6g9YHK6/lex-helvetica
+Found an error? https://github.com/P6g9YHK6/lex-helvetica/issues/new/choose
+Last update: 2026-12-25
