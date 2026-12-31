@@ -5,6 +5,8 @@ short: "CCS"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
 version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20260701/rm"
 version_date: "2026-07-01"
+stale: true
+current_version_date: "2027-01-01"
 type: "Lescha federala"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
